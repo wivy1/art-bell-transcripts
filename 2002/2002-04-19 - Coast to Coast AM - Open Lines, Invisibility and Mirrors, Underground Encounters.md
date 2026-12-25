@@ -1269,7 +1269,13 @@ Are you Art Bell?
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
 [01:26:18] Caller 18 (recording):  
-Hi. Hello. Who am I calling?
+Hi.
+
+[01:26:19] Art Bell (recording):  
+Hello.
+
+[01:26:21] Caller 18 (recording):  
+Who am I calling?
 
 [01:26:22] Art Bell (recording):  
 Well, now with regard to who you're calling, you would know more about that than I would.
@@ -1709,10 +1715,10 @@ And to you.
 [01:49:44] Art Bell:  
 What?
 
-What do you say about that? What a talent, and what a waste of talent, you know, for a DVD disc. West of the Rockies, you're on the air. Good morning.
+What do you say about that? What a talent, and what a waste of talent, you know, for a DVD disc. West of the Rockies, you're on the air. Good morning. Hello.
 
-[01:49:56] Caller 22 (Trace):  
-Hello. Hello.
+[01:49:57] Caller 22 (Trace):  
+Hello.
 
 [01:49:57] Art Bell:  
 Yes.
@@ -2404,7 +2410,13 @@ It sure is. We're talking about people who have had experiences being invisible.
 Back into the night we go. That little slice of invisibility. The night gives you that anyway, doesn't it? But we're talking about something far more concrete here. Good morning. You're on the air.
 
 [02:33:01] Caller 28 (Jeremy):  
-Hello. Hello. Hi. How you doing? This is Jeremy from St. Louis, listening to you on KTRS.
+Hello.
+
+[02:33:02] Art Bell:  
+Hello.
+
+[02:33:02] Caller 28 (Jeremy):  
+Hi. How you doing? This is Jeremy from St. Louis, listening to you on KTRS.
 
 [02:33:07] Art Bell:  
 Yes. Oh, the monster in the Midwest there.

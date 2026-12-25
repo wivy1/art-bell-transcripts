@@ -133,7 +133,7 @@ And again, well, can you make it? Can you make a judgment or even a guess about 
 All I could say is they were on the other side of South Mountain, and from where I was at, South Mountain was probably 8 to 10 miles away.
 
 [00:10:25] Art Bell:  
-Okay, eight to ten miles plus then. Yes, and how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
+Okay, 8 to 10 miles plus then. Yes, and how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
 
 [00:10:46] Caller 1 (David Johnson):  
 No, probably the only reference is the landing lights on the seven thirty-seven that we were that was turning into the other runway. Were probably four or five times smaller, but of course-

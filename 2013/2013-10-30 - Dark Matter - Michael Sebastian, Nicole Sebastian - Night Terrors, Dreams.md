@@ -1316,7 +1316,7 @@ That is fascinating because I don't remember it.
 Yeah, well, it's been about 12 years ago for I guess for you, so you had a lot of dreams.
 
 [02:22:33] Art Bell:  
-Even twelve years ago, I think I would remember that. I remember I had one out of body happened in Paris, France while we were on vacation. So I think I would remember that. To be honest with you, I mean that's a big event if you're dreaming virtually every night of being somebody else. No, I'm sorry, I don't recall that. So there you have it. Hello, Jeff. Jeff in Idaho. Turn your radio off, please. Off, Jeff. Off. Turn it off. Ah, there you go. That's better. Hello, Jeff. No, he's not there. So he just called us to play the radio. Really, Dave in Indiana, it's your turn. Hi.
+Even 12 years ago, I think I would remember that. I remember I had one out of body happened in Paris, France while we were on vacation. So I think I would remember that. To be honest with you, I mean that's a big event if you're dreaming virtually every night of being somebody else. No, I'm sorry, I don't recall that. So there you have it. Hello, Jeff. Jeff in Idaho. Turn your radio off, please. Off, Jeff. Off. Turn it off. Ah, there you go. That's better. Hello, Jeff. No, he's not there. So he just called us to play the radio. Really, Dave in Indiana, it's your turn. Hi.
 
 [02:23:22] Caller 5 (Dave):  
 Hey, how you doing, Art?
@@ -1340,7 +1340,7 @@ Oh my god!
 On the bed.
 
 [02:23:56] Art Bell:  
-That's horrible. Horrible. I mean, do you know there actually there's a webcam that watches an underpass which has a million warnings. You know, it's like twelve feet or something like that. And this webcam just watches all the time while these trucks run into this thing and shave off the top of the truck. Just exactly what you're talking about. I've seen it. Yeah, it's hilarious because it's awful. And your dream, you know what, buddy? I'd stay the heck out of the top bunk if I were-
+That's horrible. Horrible. I mean, do you know there actually there's a webcam that watches an underpass which has a million warnings. You know, it's like 12 feet or something like that. And this webcam just watches all the time while these trucks run into this thing and shave off the top of the truck. Just exactly what you're talking about. I've seen it. Yeah, it's hilarious because it's awful. And your dream, you know what, buddy? I'd stay the heck out of the top bunk if I were-
 
 [02:24:32] Caller 5 (Dave):  
 And right before I right before they hit the overpass in my dream, I was banging on the cabinet to tell my co-driver that this overpass was too low, and when I woke up, I was at the foot of the bed, halfway off the bed, holding myself up on the floor.

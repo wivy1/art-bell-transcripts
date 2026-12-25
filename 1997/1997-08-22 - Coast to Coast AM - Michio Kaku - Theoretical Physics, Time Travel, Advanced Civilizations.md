@@ -775,7 +775,7 @@ Well, NASA itself admits that 2,300 people could be killed in a maximum accident
 How many people?
 
 [01:36:12] Michio Kaku:  
-2,300 would die of cancer by ingesting plutonium into their lungs, and would come down with a fatal disease because they've got plutonium exposure. Now that's NASA's numbers. I've looked at NASA's numbers because you know I'm a physicist. I can go through their computer calculations pretty quickly. Sure. And I think they've underestimated the dangers by a factor of a hundred. I think that perhaps 200,000 people could be killed in a maximum accident because they have all their radiation landing within two square miles. Now, give me a break. The winds blow more than two miles.
+2,300 would die of cancer by ingesting plutonium into their lungs, and would come down with a fatal disease because they've got plutonium exposure. Now that's NASA's numbers. I've looked at NASA's numbers because you know I'm a physicist. I can go through their computer calculations pretty quickly. Sure. And I think they've underestimated the dangers by a factor of a hundred. I think that perhaps 200,000 people could be killed in a maximum accident because they have all their radiation landing within 2 square miles. Now, give me a break. The winds blow more than 2 miles.
 
 [01:36:46] Art Bell:  
 Indeed, they do.

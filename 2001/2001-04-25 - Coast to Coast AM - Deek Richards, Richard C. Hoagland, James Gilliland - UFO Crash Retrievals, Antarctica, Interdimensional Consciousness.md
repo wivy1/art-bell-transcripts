@@ -1745,7 +1745,7 @@ And from our sources, we were told the same thing that it's a code phrase in the
 Yeah.
 
 [01:19:28] Richard C. Hoagland:  
-UFOs do not use nukes, okay, boys and girls. That's not what they do. They have much more advanced, sophisticated physics and technology. U.S. technology uses nukes, and as I explained on the show last night, since the 1960s, our government, the Atomic Energy Commission, Los Alamos, you know, the big national labs, have been involved in the development of a nuclear boring device. Get this, Art, which could go through solid rock at the rate of six miles per hour.
+UFOs do not use nukes, okay, boys and girls. That's not what they do. They have much more advanced, sophisticated physics and technology. U.S. technology uses nukes, and as I explained on the show last night, since the 1960s, our government, the Atomic Energy Commission, Los Alamos, you know, the big national labs, have been involved in the development of a nuclear boring device. Get this, Art, which could go through solid rock at the rate of 6 miles per hour.
 
 [01:19:58] Art Bell:  
 Right. You gave me the patent number for it.

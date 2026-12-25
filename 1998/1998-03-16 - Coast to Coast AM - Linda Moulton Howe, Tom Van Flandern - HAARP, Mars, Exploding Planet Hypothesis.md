@@ -134,7 +134,7 @@ As I say, it's only a quarter built, and we've been working on it ten years. See
 And who keeps changing and putting in these numbers? Congress, and that's with the unknown as far as you're concerned.
 
 [00:28:06] John Heckscher (recording):  
-Well, we know where it comes from. It comes out of the Senate Appropriations Committee. But you see, that's everybody votes on that. All senators. I mean, you know, it's not one- One senator may put it in, but another senator from another state will put something else in. So you know that's how politics works. You vote for this, I'll vote for that. And when it's fully constructed, will cover about ten acres.
+Well, we know where it comes from. It comes out of the Senate Appropriations Committee. But you see, that's everybody votes on that. All senators. I mean, you know, it's not one- One senator may put it in, but another senator from another state will put something else in. So you know that's how politics works. You vote for this, I'll vote for that. And when it's fully constructed, will cover about 10 acres.
 
 [00:28:38] Linda Moulton Howe (recording):  
 And when do you think it'll be done?
@@ -407,7 +407,7 @@ Very interesting. Now, would it be possible that something could collide with ou
 Lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
 
 [01:04:37] Art Bell:  
-It is, but let us define big trouble. If we were hit by, say, an asteroid five miles wide made of very dense material, what would result be?
+It is, but let us define big trouble. If we were hit by, say, an asteroid 5 miles wide made of very dense material, what would result be?
 
 [01:04:48] Tom Van Flandern:  
 The result would be devastation of the biosphere. There would be, of course, a huge impact crater in a one locale, such as the Chicxulub crater that we mentioned in the Yucatan, and that would send a lot of dust and debris up into the atmosphere, and there would be global darkening and nuclear winters, so to speak, for several years, and it would kill a lot of vegetation, a lot of life, both in on land and in the oceans. But it would probably not be fatal to life on Earth. It would just be very unpleasant for a very long time.
@@ -1395,7 +1395,7 @@ Dallas, huh? Okay.
 And I wanted to ask you. I started listening to your show about a year ago, and I was curious as to when you started the your actual regular show as it is presently.
 
 [02:46:04] Art Bell:  
-About almost fourteen years ago now.
+About almost 14 years ago now.
 
 [02:46:08] Caller 8 (Dale):  
 When you started out, you just had a few stations, and you just kept on adding stations.

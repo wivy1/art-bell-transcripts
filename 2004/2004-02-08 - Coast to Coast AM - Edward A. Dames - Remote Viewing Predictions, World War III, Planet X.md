@@ -1598,7 +1598,7 @@ Sometimes when we're under stress, especially me, to perform. I think one of the
 That's right.
 
 [02:04:51] Edward A. Dames:  
-And I was I had a bunch of commercial projects, and I if I had to do over again, I wouldn't do it. But I thought that she was dead, and her body was washed up in the Potomac near a particular bridge. And she was her body was actually found about five miles away from that in the ground. So that was a glaring error. That and I don't work like that anymore. I'm more careful.
+And I was I had a bunch of commercial projects, and I if I had to do over again, I wouldn't do it. But I thought that she was dead, and her body was washed up in the Potomac near a particular bridge. And she was her body was actually found about 5 miles away from that in the ground. So that was a glaring error. That and I don't work like that anymore. I'm more careful.
 
 [02:05:16] Art Bell:  
 And to what do you attribute the errors when you do have them? Stress? I mean, has that a big one or not so much?

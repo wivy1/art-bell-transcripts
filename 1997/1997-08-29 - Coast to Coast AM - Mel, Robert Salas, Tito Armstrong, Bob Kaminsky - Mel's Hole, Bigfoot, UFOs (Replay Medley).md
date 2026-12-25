@@ -1010,7 +1010,7 @@ There, that's a good point.
 The one pound weight on the end is insignificant. And he wouldn't even. It could be hung up on something and or laying on the bottom or something, and he would never know it.
 
 [00:37:20] Art Bell:  
-Yeah, but he put lifesavers down forty five hundred feet. So even if what you're saying is true, this is still by a long shot the deepest hole ever. Ever, ever.
+Yeah, but he put lifesavers down 4,500 feet. So even if what you're saying is true, this is still by a long shot the deepest hole ever. Ever, ever.
 
 [00:37:31] Caller 11 (Conrad):  
 Well, that's that assumes it's even that deep. The one thought that you had that I thought was very valid was the temperature as you go farther down into the ground.
@@ -1235,7 +1235,7 @@ I got this thing down here by a thousand feet. I've been planning this thing now
 I wouldn't be surprised. You're making a mistake.
 
 [01:01:40] Caller 12 (Jimmy Joe):  
-Scrambling somebody down there. He's got some afterburners on because I can see him. He's about five miles out. That old boy is cranking. Yes, sir. And I see something opening up here on the ground. It's the. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just. They're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I got to make this turn.
+Scrambling somebody down there. He's got some afterburners on because I can see him. He's about 5 miles out. That old boy is cranking. Yes, sir. And I see something opening up here on the ground. It's the. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just. They're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I got to make this turn.
 
 [01:02:16] Art Bell:  
 All right.
@@ -1529,7 +1529,7 @@ Just basically said, "Come on, we're going in."
 We're going in.
 
 [01:19:52] Caller 13 (Dan Doty):  
-Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got this feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming. Jesus Christ! He's as big as a house. And I wasn't going to go. Well, let me examine this closely. We both darted back out, real quick.
+Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got this feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming. Jesus Christ! He's as big as a house. And I wasn't going to go. Well, let me examine this closely. We both darted back out, real quick.
 
 [01:20:32] Art Bell:  
 So that was encounter number one, huh?

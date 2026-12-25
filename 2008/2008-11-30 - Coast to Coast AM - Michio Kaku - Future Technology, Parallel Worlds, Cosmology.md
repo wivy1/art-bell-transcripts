@@ -380,7 +380,7 @@ And a very interesting one indeed. Although you wouldn't think that it would aff
 Yeah, and well, it would cause some atmospheric instability to have all that gas, hot gas from the bottom, suddenly rise up, and it causes atmospheric disturbances, which may disturb the airplanes. But who knows for sure?
 
 [01:05:03] Art Bell:  
-That's just one theory. Haven't thought of that one. All right, I've got a story here, very interesting story. A team of researchers claim they can create a mammoth. This is not a joke. Now, a mammoth from ancient DNA for ten million dollars, and they'd be willing to do so. Actually, and begin to sell them to zoos around the world. The price seems high, but it's around the same amount that museums have recently paid for dinosaur fossils. But they're talking here about an actual recreated mammoth.
+That's just one theory. Haven't thought of that one. All right, I've got a story here, very interesting story. A team of researchers claim they can create a mammoth. This is not a joke. Now, a mammoth from ancient DNA for $10 million, and they'd be willing to do so. Actually, and begin to sell them to zoos around the world. The price seems high, but it's around the same amount that museums have recently paid for dinosaur fossils. But they're talking here about an actual recreated mammoth.
 
 [01:05:35] Michio Kaku:  
 Yeah, the story I think is probably bogus, but the idea itself is now being seriously considered by reputable scientists. We've mapped roughly 80% now of the mammoth genome, and this is something that was once thought to be impossible.
@@ -980,7 +980,7 @@ I was in Geneva. I was also in Geneva filming with BBC two years ago. I touched 
 Wow!
 
 [02:12:13] Michio Kaku:  
-And the tube itself is only about four inches or so in diameter, but it is 27 kilometers in circumference, or about 17 miles in circumference. And we hope to recreate a mini, mini, mini, mini big bang, a teensy weensy little bang bang, which has less energy, by the way, than a firecracker. If you actually calculate the energy of the collision, is you couldn't even light a light bulb with the energy. But of course, the media never covered that. The media only looked at the firecracker.
+And the tube itself is only about 4 inches or so in diameter, but it is 27 kilometers in circumference, or about 17 miles in circumference. And we hope to recreate a mini, mini, mini, mini big bang, a teensy weensy little bang bang, which has less energy, by the way, than a firecracker. If you actually calculate the energy of the collision, is you couldn't even light a light bulb with the energy. But of course, the media never covered that. The media only looked at the firecracker.
 
 [02:12:40] Art Bell:  
 Absolutely harmless. In fact, it'll just be a nothing, right?

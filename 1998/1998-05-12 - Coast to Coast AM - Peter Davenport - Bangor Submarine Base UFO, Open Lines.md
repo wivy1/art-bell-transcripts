@@ -374,7 +374,7 @@ He has trees down in the left hand corner.
 All right,
 
 [00:44:34] Peter Davenport:  
-And there, up above them, is an oval shaped object. He's looking apparently at the bottom side of a disc, which is tipped about thirty or thirty five degrees. He estimated away from him, so he is getting now a very good look at the bottom of the craft, and on the outside ring on the bottom of that craft, like a donut, a very bright section, and in the center, like a donut hole that occupies about a third of the diameter of the bottom of the disc,
+And there, up above them, is an oval shaped object. He's looking apparently at the bottom side of a disc, which is tipped about 30 or 35 degrees. He estimated away from him, so he is getting now a very good look at the bottom of the craft, and on the outside ring on the bottom of that craft, like a donut, a very bright section, and in the center, like a donut hole that occupies about a third of the diameter of the bottom of the disc,
 
 [00:45:10] Art Bell:  
 Right.
@@ -440,7 +440,7 @@ Yeah. And I don't wish to come down too hard on him personally. It's the policy 
 Fine. Let's do the setup.
 
 [00:49:14] Peter Davenport:  
-Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age sixteen, who was driving with his mother up about twenty miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
+Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age sixteen, who was driving with his mother up about 20 miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
 
 [00:49:51] Art Bell:  
 All right. Here we go.

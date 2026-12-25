@@ -134,7 +134,13 @@ Exactly. My question is, I have two questions. Perhaps you could answer. I don't
 Well, with regard to the deepest she's found, that would have been in Peru. Now, she did mention artifacts. She didn't get specific about what artifacts she had found. She said they leave them intact where they are. With regard to the deepest hole, that's she. She said it. In fact, the Russians are the ones who have drilled the deepest hole, and there is one hell of a story that goes with it. Now, the Russians drilled a hole so deep. This was a- Remember now, we've got the story somewhere, and I. Every time I do this, I bring the story back. It was a Reuters story. That's what it was. Reuters about these Russian these Russians who drilled the deepest hole in the world. Now, Reuters went on to say that after they got down, God knows how far they lowered microphones. This was all allegedly in Siberia. They lowered microphones into this hole, and the scientists did some recording. And as the story goes, after they heard this recording, they stopped drilling the hole. The scientists split. The whole project ended. Now, some years ago, I was sent what purports to be what was recorded in that hole. And now, maybe when you hear it here, you're going to perhaps understand why those scientists split and why the project ended. And when all of that happened. Now, if this is indeed the legit audio from that, I think you'll understand why they freaked out. Here's what they heard. That, ladies and gentlemen, is what we affectionately call the voices from hell. Now, I know it seems ludicrous, but again, Reuters reported the details. This audio followed to me a few years ago, and I hold this pretty close to the vest. This was a really deep hole, and after hearing that, everybody took off. And whatever else you think, if you heard that recording and you were a scientist and you had been part of the drilling team, what would you do? Would you stick around? Would you go over and put your ear to the hole to see if you could personally hear it? Huh? Probably not, right? I don't know. West of the Rockies, you're on the air. Hello.
 
 [00:36:15] Caller 4 (Josh):  
-Hello. Hello. Hello. Yeah, I was calling. My name is Josh. I'm calling from Los Angeles, in California.
+Hello.
+
+[00:36:16] Art Bell:  
+Hello.
+
+[00:36:17] Caller 4 (Josh):  
+Hello. Yeah, I was calling. My name is Josh. I'm calling from Los Angeles, in California.
 
 [00:36:21] Art Bell:  
 Yes. Yes, Josh.

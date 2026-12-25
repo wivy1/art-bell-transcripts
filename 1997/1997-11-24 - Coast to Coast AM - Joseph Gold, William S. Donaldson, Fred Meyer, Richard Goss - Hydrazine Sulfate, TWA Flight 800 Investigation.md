@@ -429,7 +429,7 @@ Although it's a gray area. Now we were scheduled fly on an air refueling route. 
 So, in other words, had there been something going on, if they had not viewed it as a possible conflict to your flight plan, you might not have been notified.
 
 [01:04:08] Fred Meyer:  
-Might not, because if it were happening in the, if it were a Navy exercise in Whiskey 106, ten miles south of the beach, and we're only planning to be two miles south of the beach, they probably would not have noticed.
+Might not, because if it were happening in the, if it were a Navy exercise in Whiskey 106, 10 miles south of the beach, and we're only planning to be 2 miles south of the beach, they probably would not have noticed.
 
 [01:04:21] Art Bell:  
 All right, Major, I think that we've got as much from you as we can have. Except, I just want to ask one more question. The most explosive, no pun intended, part of your testimony is that you saw a high explosive ordnance, a detonation. How certain are you that's what it was?

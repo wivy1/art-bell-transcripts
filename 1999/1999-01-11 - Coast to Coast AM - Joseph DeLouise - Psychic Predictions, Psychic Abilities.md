@@ -1429,7 +1429,7 @@ Not with him. A real nice guy, and you know.
 Well, much as you say, everybody's got the ability. It's not apparent.
 
 [01:40:11] Joseph DeLouise:  
-It's not apparent because you answered it. People are too busy. You know, people go to the 900 numbers. Didn't I tell you about twenty five years ago? People came to me and they wanted to do this professionally on television because they were seeing me or hearing me do it and on the air. And he says, "Hey, that's fun. We can make money." So you know, from then on, they got the 900 numbers. People are making millions of dollars, getting so-called advice, and you know.
+It's not apparent because you answered it. People are too busy. You know, people go to the 900 numbers. Didn't I tell you about 25 years ago? People came to me and they wanted to do this professionally on television because they were seeing me or hearing me do it and on the air. And he says, "Hey, that's fun. We can make money." So you know, from then on, they got the 900 numbers. People are making millions of dollars, getting so-called advice, and you know.
 
 [01:40:41] Art Bell:  
 You know the part of the ad that kills me when they run ads for that is only certified psychics. Well, where is it they certify psychics?
@@ -2860,7 +2860,7 @@ Remember, I had a lady come to me, and I told her I feel real good with your job
 But that's like generic advice. I mean, that almost happens to everybody who loses a job, they end up with something better. That I mean, the grass is always greener.
 
 [02:46:34] Joseph DeLouise:  
-I remember about twenty-five years ago on WLS, I was giving readings, you know, personal readings. Lady called up, and I says, "I see four children around you." She says, "You're absolutely crazy. I don't have any children. I wouldn't have any children." About six years later, she calls me up. She says, "Joseph, you were right." I says, "What?" She says, "Mike's, my son, and my grand, and my daughter-in-law were in a terrible accident. Both of them got killed. I ended up with the kids." What else do you see? I says, "How do I know?"
+I remember about 25 years ago on WLS, I was giving readings, you know, personal readings. Lady called up, and I says, "I see four children around you." She says, "You're absolutely crazy. I don't have any children. I wouldn't have any children." About six years later, she calls me up. She says, "Joseph, you were right." I says, "What?" She says, "Mike's, my son, and my grand, and my daughter-in-law were in a terrible accident. Both of them got killed. I ended up with the kids." What else do you see? I says, "How do I know?"
 
 [02:47:05] Art Bell:  
 West of the Rockies, you're on the air with Joseph DeLouise. Where are you, please?

@@ -218,7 +218,7 @@ Okay, well, that was the first place we were going to go. So to get there, you g
 These images are on our website, by the way.
 
 [00:28:13] Tom Danley:  
-All right. Yeah, I saw those are good pictures too. Much better than the ones I took. Anyway, once you're in the first layer above the king's chamber, it has a ceiling that's about three feet high or so, maybe a little bit while the other guys were dragging the batteries and the lights and the camera up, I was looking around and saw a hole in the wall, which I had read in the Tompkins book was a robber's cave from a long time ago. Anyway, I went in there and it went in about well, the wall is about almost three feet thick, so it went in three feet and then turned.
+All right. Yeah, I saw those are good pictures too. Much better than the ones I took. Anyway, once you're in the first layer above the king's chamber, it has a ceiling that's about 3 feet high or so, maybe a little bit while the other guys were dragging the batteries and the lights and the camera up, I was looking around and saw a hole in the wall, which I had read in the Tompkins book was a robber's cave from a long time ago. Anyway, I went in there and it went in about well, the wall is about almost 3 feet thick, so it went in 3 feet and then turned.
 
 [00:28:57] Richard C. Hoagland:  
 Now this wall is the granite wall, correct? On the south side of that first chamber, the so-called Davison's chamber above the grand gallery, above the king's chamber.

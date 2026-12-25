@@ -403,7 +403,7 @@ They can do fuzzy reasoning on a limited basis, just as your car, if it has a fu
 All right. Very quickly, what is the difference between the fastest or best home computer you can get right now and the best that you think our government has?
 
 [00:58:20] Bart Kosko:  
-Well, the government-I think it's quantity. The government has, for example, in Fort Meade, something like twenty-seven acres of underground acres of computers, the best computers running full time to process lots of intel data and who knows what else. The sheer, as Lenin apparently said, quantity has a quality all its own. I think that's the difference. Right, the sheer number of the things.
+Well, the government-I think it's quantity. The government has, for example, in Fort Meade, something like 27 acres of underground acres of computers, the best computers running full time to process lots of intel data and who knows what else. The sheer, as Lenin apparently said, quantity has a quality all its own. I think that's the difference. Right, the sheer number of the things.
 
 [00:58:40] Art Bell:  
 So when it comes time to replace their computers when they get outdated, it's one hell of a big expense, right?

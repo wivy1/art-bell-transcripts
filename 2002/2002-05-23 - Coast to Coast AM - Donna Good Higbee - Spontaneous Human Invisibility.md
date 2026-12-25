@@ -716,7 +716,7 @@ And he walked up on ahead of them a little bit to I don't know why, just was on 
 I know.
 
 [01:15:37] Donna Good Higbee:  
-And so he stopped, and he turned around, and he started to walk back towards them. Now he can still hear himself. He can hear them. It wasn't until he got three feet in front of them and said, "What's wrong with you? I'm right here," that they could see him again.
+And so he stopped, and he turned around, and he started to walk back towards them. Now he can still hear himself. He can hear them. It wasn't until he got 3 feet in front of them and said, "What's wrong with you? I'm right here," that they could see him again.
 
 [01:15:52] Art Bell:  
 And then suddenly, now, did they report? In other words, do you have stories from the witnesses of seeing people suddenly appear? Do you have as many stories that way as you do of those who have disappeared?

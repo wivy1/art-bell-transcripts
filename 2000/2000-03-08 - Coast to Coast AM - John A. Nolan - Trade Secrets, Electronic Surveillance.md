@@ -1934,10 +1934,10 @@ Military-industrial complex. The military. Right there you are.
 The military-industrial complex.
 
 [01:52:41] Art Bell:  
-Two thousand dollars, and you haven't used any lifelines. The military-industrial complex. So yeah, many presidents have had severe warnings for us about what they had is, you know, really they had everything right. So what's going on? What they are administering it scares them, or they wouldn't have said these things.
+$2,000, and you haven't used any lifelines. The military-industrial complex. So yeah, many presidents have had severe warnings for us about what they had is, you know, really they had everything right. So what's going on? What they are administering it scares them, or they wouldn't have said these things.
 
 [01:53:01] Caller 10 (John):  
-Art, get this figure. We've spent six trillion dollars on our military since World War II, adjusted for inflation. That's fourteen trillion dollars. That's fifty thousand dollars for every man, woman, and child in this country right now, we do not have a defense against some two-bit dictator that gets his hands on some nuclear weapon.
+Art, get this figure. We've spent $6 trillion on our military since World War II, adjusted for inflation. That's $14 trillion. That's $50,000 for every man, woman, and child in this country right now, we do not have a defense against some two-bit dictator that gets his hands on some nuclear weapon.
 
 [01:53:20] Art Bell:  
 Well, now just a moment there. There is where I'll stop you, and I'll ask John. See, the thing is, actually, we do have a defense against that. We have this intelligence community that, on the one hand, seems so so intrusive, so anti-constitutional, so un-American in every way you can think of, but on the other hand, they are defending us against exactly that kind of thing, right, John?

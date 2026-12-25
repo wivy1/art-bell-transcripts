@@ -2918,10 +2918,16 @@ Fabulous.
 The Canadians teach the the us in the States, Art a way to truly look at integrating a world perspective.
 
 [03:19:37] Art Bell:  
-All right, here here we go. West of the Rockies, you're on the air with Dannion Brinkley.
+All right, here here we go. West of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [03:19:41] Caller 20 (Cindy):  
-Hello. Hello. Hello. Hi, my name's Cindy, and Dannion, I saw you a few weeks ago at the Marriott.
+Hello.
+
+[03:19:42] Art Bell:  
+Hello.
+
+[03:19:43] Caller 20 (Cindy):  
+Hi, my name's Cindy, and Dannion, I saw you a few weeks ago at the Marriott.
 
 [03:19:51] Art Bell:  
 A dumb Marriott. Where are you?

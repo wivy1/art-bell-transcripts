@@ -338,7 +338,13 @@ I I wondered if you'd ever given any thought to using the power of your audience
 Well, I guess if you were going to use it right now, sir, you'd be wanting to work on the India-Pakistan problem. That seems a little more urgent, perhaps. But here's the thing, and let me explain this again to everybody. This is a really serious power, and you may be shaking your head or laughing or something. But if you've been a listener through the experiments that we have done, numbering now more than two hands full of fingers, the successful, incredible, unbelievable experiments, and yet absolutely documented, because we did each one on the air here, painstakingly over a period now of actually years. And one thing that I resigned myself to was that I wasn't going to tamper with large forces, you know. In fact, since I don't know a doggone thing about this power except that it appears to be real, people wanted me to turn hurricanes, you know, and avoid this and avoid that. And certainly, I can understand a lot of people would say, for God's sakes, avoid nuclear war, use it that way. But not understanding the power, you really have to imagine that the law of unintended consequences. I hate even uttering that sentence on this program. Could be operative, and you could end up causing something with regard to those two countries that would be just the worst scenario you can imagine. I'm not saying that would happen, and I'm not saying it wouldn't. I'm saying I don't think I would want to be director of an effort of that magnitude right now. I don't just don't know enough about this power. West of the Rockies, you're on the air.
 
 [00:31:08] Caller 4 (Newbreed):  
-Good morning. Good morning. Newbreed here.
+Good morning.
+
+[00:31:09] Art Bell:  
+Good morning.
+
+[00:31:10] Caller 4 (Newbreed):  
+Newbreed here.
 
 [00:31:11] Art Bell:  
 Yes, sir.
@@ -1726,7 +1732,7 @@ Oh, you're local. So there's it's not like the ocean's going to come in. There's
 Times time is closing in, sir.
 
 [02:07:24] Caller 9 (Don):  
-I see water under the eaves of the roof, and I realize later on that dream was showing me that there's going to be a tidal bore. I'm about two miles from the ocean. That's going to pull the ocean in here up ten to fifteen feet higher.
+I see water under the eaves of the roof, and I realize later on that dream was showing me that there's going to be a tidal bore. I'm about 2 miles from the ocean. That's going to pull the ocean in here up ten to fifteen feet higher.
 
 [02:07:36] Art Bell:  
 Oh yeah, yeah. So water at the eaves of the roofs. Ed, how much of a part do you think that you know mass dreams and mass feelings of impending doom and catastrophic event right there on the horizon? How much weight should be put to all of that?
@@ -1915,7 +1921,13 @@ Yeah.
 Yeah. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [02:20:13] Caller 13:  
-Hello. Hello. Hello, Major Art Bell, thank you for taking my call. I have a couple of quick questions, and I'll get off the air. Number one, something personally that happened to me: since I was about 13, I'm 30 now. Until I was about 25, I was able to put myself asleep by viewing as if I was flying over grids or surfaces and seeing, pinpointing a hole, diving into it, and then I would level out again. And the further I would go, the further into sleep I would get. I don't do this anymore because the last time that I did it, out of nowhere, I I heard a metallic sounding voice, and a caller about a year and a half ago described the same thing, and I called in and I didn't get on, but it reminded me of my experience, and I'm wondering if the major has any comments on, in a raw sense, if this has anything to do with remote viewing in a kind of a naive way, or what I probably encountered. The voice said to me, "Who are you?" and it was very ominous and enough to kind of scare me straight. And I'm wondering if, in your travels, remote viewing, if you've ever encountered anything that has come into your path, whether it be an entity or another remote viewer.
+Hello.
+
+[02:20:13] Art Bell:  
+Hello.
+
+[02:20:13] Caller 13:  
+Hello, Major Art Bell, thank you for taking my call. I have a couple of quick questions, and I'll get off the air. Number one, something personally that happened to me: since I was about 13, I'm 30 now. Until I was about 25, I was able to put myself asleep by viewing as if I was flying over grids or surfaces and seeing, pinpointing a hole, diving into it, and then I would level out again. And the further I would go, the further into sleep I would get. I don't do this anymore because the last time that I did it, out of nowhere, I I heard a metallic sounding voice, and a caller about a year and a half ago described the same thing, and I called in and I didn't get on, but it reminded me of my experience, and I'm wondering if the major has any comments on, in a raw sense, if this has anything to do with remote viewing in a kind of a naive way, or what I probably encountered. The voice said to me, "Who are you?" and it was very ominous and enough to kind of scare me straight. And I'm wondering if, in your travels, remote viewing, if you've ever encountered anything that has come into your path, whether it be an entity or another remote viewer.
 
 [02:21:33] Art Bell:  
 Okay, that very much like that confronted you. Obviously, was communicating directly to you, Ed.

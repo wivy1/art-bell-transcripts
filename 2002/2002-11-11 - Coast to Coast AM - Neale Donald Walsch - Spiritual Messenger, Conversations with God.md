@@ -54,7 +54,7 @@ Even gave them swords so that people who were not impressed could be dealt with,
 But to everybody who has served in the armed forces on behalf of everybody at Coast to Coast, we salute you. So in a moment, open lines. I'm George Noory. Don't touch your dial, and this is Coast to Coast AM.
 
 [00:15:51] George Noory:  
-And welcome back to Coast to Coast. I'm George Noory. By the way, if you ever want to email me, all you have to do to go to Art Bell's website is go to www.artbell.com. You click on Interact Email Hosts and fire away like this one: ‘George, about ten years ago, I was living in a home in Baltimore, Maryland, with my two young daughters, and I was talking on the phone with my brother, who was a bachelor at the time, living alone.
+And welcome back to Coast to Coast. I'm George Noory. By the way, if you ever want to email me, all you have to do to go to Art Bell's website is go to www.artbell.com. You click on Interact Email Hosts and fire away like this one: ‘George, about 10 years ago, I was living in a home in Baltimore, Maryland, with my two young daughters, and I was talking on the phone with my brother, who was a bachelor at the time, living alone.
 
 My two girls were on the living room floor watching TV in front of me when my brother and myself heard clear as a bell the voice of a little girl say "Hello," and he at first thought it was one of my children picking up the second phone in the house, and when I told them that they were on the floor in front of me and that the phone I was on, I could clearly see across the room with the handheld phone on its base. Two nights later, I heard someone call, "Mommy." I checked my girls, who were sound asleep, and upon going down the hallway to the kitchen, I heard what was directly behind me the voice say, "Mommy" again.
 
@@ -167,7 +167,7 @@ And I'm trying to find a spot to pull over, which up there in the South Plains i
 And I bet it rains so hard it actually hurts when it hits your skin.
 
 [00:22:01] Caller 2 (Tom):  
-Yes, and it's it. Well, the truck I had the windows up completely, and I was getting drenched inside the truck. That's how hard it was raining. It was coming from the left side, then it comes from straight on, then from the right side. And I got, I just kept on going. I was heavy. I was eighty thousand pounds in a tanker. I just kept on going. First truck stop, I little fuel stop. I pull over, and Highway Patrol's out there, and they said, "Where'd you come from?" I said, "Back east." He says, "You know, there's a tornado on the ground there." I said, "I think I was in it."
+Yes, and it's it. Well, the truck I had the windows up completely, and I was getting drenched inside the truck. That's how hard it was raining. It was coming from the left side, then it comes from straight on, then from the right side. And I got, I just kept on going. I was heavy. I was 80,000 pounds in a tanker. I just kept on going. First truck stop, I little fuel stop. I pull over, and Highway Patrol's out there, and they said, "Where'd you come from?" I said, "Back east." He says, "You know, there's a tornado on the ground there." I said, "I think I was in it."
 
 [00:22:31] George Noory:  
 You probably were. You probably were. Did you? But it was so dark, you really couldn't see the thing, could you?

@@ -452,7 +452,7 @@ Well, my expertise has always been in these sort of interdimensional worlds, and
 You were- wait a minute. You were flashing these at the sky?
 
 [00:58:04] Stuart Wilde:  
-Yeah, with a million candle watt lamp, you know. Because I was out in Australia, where I live, some of the time, south of Sydney, and I was watching these movements in the sky. And I'd see something like fly, let's say twenty degrees left, stop, and then fly back again. You know, so I just started flashing it. I was kind of playing around, and then bit by bit, like all of a sudden, these lights started flashing back, and then eventually it got to the point where like the rays were like coming through my walls, and I believe that they are interdimensional rather than necessarily extraterrestrial.
+Yeah, with a million candle watt lamp, you know. Because I was out in Australia, where I live, some of the time, south of Sydney, and I was watching these movements in the sky. And I'd see something like fly, let's say 20 degrees left, stop, and then fly back again. You know, so I just started flashing it. I was kind of playing around, and then bit by bit, like all of a sudden, these lights started flashing back, and then eventually it got to the point where like the rays were like coming through my walls, and I believe that they are interdimensional rather than necessarily extraterrestrial.
 
 [00:58:37] Art Bell:  
 Slow up, back up. The greys were coming through your walls.
@@ -1151,7 +1151,7 @@ Well, that's probably correct because I mean they may be generating, you know, s
 Yes. What do you think then? I think I know what you think, but I'll make you say it. What do you think?
 
 [01:56:27] Stuart Wilde:  
-There's well, I mean, I cannot say categorically that I know how Cro-Magnon man appeared, but it would seem that if there was a little bit of genetic interference and you got five or ten thousand, you know, men and women going thirty thousand years ago, eventually Cro-Magnon man was faster and brighter than the Neanderthals, and the Neanderthals died out, and Cro-Magnon man appeared. You know, but it is a mystery that's never been explained archaeologically as to how suddenly 30,000 years ago we all appeared here.
+There's well, I mean, I cannot say categorically that I know how Cro-Magnon man appeared, but it would seem that if there was a little bit of genetic interference and you got five or ten thousand, you know, men and women going 30,000 years ago, eventually Cro-Magnon man was faster and brighter than the Neanderthals, and the Neanderthals died out, and Cro-Magnon man appeared. You know, but it is a mystery that's never been explained archaeologically as to how suddenly 30,000 years ago we all appeared here.
 
 [01:56:55] Art Bell:  
 Yes, that's quite correct. Do you lean toward the? You recall 2001 and the obelisk? In other words, was there intervention?

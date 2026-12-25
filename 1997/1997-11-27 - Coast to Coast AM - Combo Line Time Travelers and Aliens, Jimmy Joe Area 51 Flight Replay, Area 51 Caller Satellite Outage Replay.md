@@ -868,7 +868,7 @@ I got this thing down here by a thousand feet. I've been planning this thing now
 I wouldn't be surprised. You're making a mistake.
 
 [00:54:11] Caller 8 (Jimmy Joe) (recording):  
-No, scrambling somebody down there. He's got the afterburners on because I can see him. He's about five miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's the. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the ground, and just. They're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
+No, scrambling somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's the. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the ground, and just. They're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
 
 [00:54:47] Art Bell (recording):  
 All right.

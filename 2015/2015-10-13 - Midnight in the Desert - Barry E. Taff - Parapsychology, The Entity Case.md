@@ -427,7 +427,7 @@ Right. All of this seems to be linked with us living beings at some point, and i
 Yes,
 
 [00:55:35] Barry E. Taff:  
-And each chair was numbered beneath it. And she described the chair she sat in by number. Then we describe a big house in the Hollywood Hills, three stories, and a big baby grand piano. That could have been anything. Then we start describing a tall man, over six feet, handsome, strong, dressed in all black: black shirt, black pants, black boots, black gloves, black hat, black cape, black hat, black sword, black mask. We thought we were losing our mind.
+And each chair was numbered beneath it. And she described the chair she sat in by number. Then we describe a big house in the Hollywood Hills, three stories, and a big baby grand piano. That could have been anything. Then we start describing a tall man, over 6 feet, handsome, strong, dressed in all black: black shirt, black pants, black boots, black gloves, black hat, black cape, black hat, black sword, black mask. We thought we were losing our mind.
 
 [00:56:02] Art Bell:  
 Okay.

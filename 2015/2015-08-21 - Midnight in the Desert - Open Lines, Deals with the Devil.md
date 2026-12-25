@@ -730,7 +730,7 @@ Oh, Art, uber Roswells from New Orleans.
 Thank you. How's New Orleans? By the way?
 
 [00:39:00] Caller 9 (Matt):  
-I wanted to tell you about ten years. Well, ten years ago this week, I was listening to you as Hurricane Katrina approached. I believe you were talking to a friend of yours that worked at a Lake Charles station,
+I wanted to tell you about ten years. Well, 10 years ago this week, I was listening to you as Hurricane Katrina approached. I believe you were talking to a friend of yours that worked at a Lake Charles station,
 
 [00:39:12] Art Bell:  
 Right?

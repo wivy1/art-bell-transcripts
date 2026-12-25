@@ -1090,13 +1090,13 @@ That is the other side. That's the other side. We're with our loved ones, our an
 What can you tell me, if anything, Sylvia, about the nature of the other side?
 
 [01:38:42] Sylvia Browne:  
-Well, you know, it's three feet up off the ground. Now, why is it three feet up off the ground? I don't have a clue, but I do know that it goes at a higher vibration. Now, that's not just my. One day I got up and decided I was going to say this. I mean, this was from years and years of doing, listening to people that were Islamic or Muslim, rather Presbyterian, Episcopalian, Buddhist, and everyone, whether they were in death and dying mode, whether they were in regressive therapy mode, whether they were in astral projection mode or in dream mode, everyone began to see the same and report to me the same topography, the Hall of Wisdom, the Hall of Records, where we go, where we check in, the work that we do, the research that we do, the animal husbandry, the gardening. It's a beautiful place. See, it's just exactly like, and I think Plato said it better than anyone. He said we're nothing more than the shadows on the wall of the cave. We're the world. We are the world of antimatter. That's the world of true matter.
+Well, you know, it's 3 feet up off the ground. Now, why is it 3 feet up off the ground? I don't have a clue, but I do know that it goes at a higher vibration. Now, that's not just my. One day I got up and decided I was going to say this. I mean, this was from years and years of doing, listening to people that were Islamic or Muslim, rather Presbyterian, Episcopalian, Buddhist, and everyone, whether they were in death and dying mode, whether they were in regressive therapy mode, whether they were in astral projection mode or in dream mode, everyone began to see the same and report to me the same topography, the Hall of Wisdom, the Hall of Records, where we go, where we check in, the work that we do, the research that we do, the animal husbandry, the gardening. It's a beautiful place. See, it's just exactly like, and I think Plato said it better than anyone. He said we're nothing more than the shadows on the wall of the cave. We're the world. We are the world of antimatter. That's the world of true matter.
 
 [01:39:52] Art Bell:  
 And it's three feet above the ground.
 
 [01:39:55] Sylvia Browne:  
-Now, what's interesting, if you've ever heard anybody talk about ghosts, they've always said, "Why do they seem to be floating?" Well, they're not. They're walking on their own ground level. For God's sake, it's three feet up off the ground.
+Now, what's interesting, if you've ever heard anybody talk about ghosts, they've always said, "Why do they seem to be floating?" Well, they're not. They're walking on their own ground level. For God's sake, it's 3 feet up off the ground.
 
 [01:40:09] Art Bell:  
 Oh, what a good point! Others, theoretical physicists, really brilliant minds, have described other dimensions, which is another way of saying another vibratory level. You said vibration, right? So

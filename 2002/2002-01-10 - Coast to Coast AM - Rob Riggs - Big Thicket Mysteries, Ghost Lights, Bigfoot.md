@@ -1538,7 +1538,7 @@ Yeah.
 Want in? A lot of dog lovers aren't going to want to hear that, but they don't. Yeah. Well, anything else, sir?
 
 [01:35:46] Caller 2:  
-Well, the- the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about two miles from where we lived, and we followed the tracks from where I was when it happened, about three, four hundred yards back in the wood line, and they stopped. That was it. No more.
+Well, the- the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about 2 miles from where we lived, and we followed the tracks from where I was when it happened, about three, four hundred yards back in the wood line, and they stopped. That was it. No more.
 
 [01:36:17] Rob Riggs:  
 Did you look in the trees?

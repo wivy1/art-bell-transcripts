@@ -261,7 +261,7 @@ Well, you know, I just wanted to add a potential to that, if I may.
 You may.
 
 [00:32:40] Caller 5:  
-I worked for a guy a few years ago who had a company that was devoted to well, one of the divisions was devoted to landmine detection, and they found out a way of fluorescing, you know, target areas in front of, like, say, a moving vehicle at convoy speed, which was six kilometers an hour or something like that, and they had a two to three hundred meter, you know, fluorescent range, and it would pick up landmines based on all six nitrate-based propellants, you know, and which, you know, to quite a degree is a lot like gunpowder.
+I worked for a guy a few years ago who had a company that was devoted to well, one of the divisions was devoted to landmine detection, and they found out a way of fluorescing, you know, target areas in front of, like, say, a moving vehicle at convoy speed, which was 6 kilometers an hour or something like that, and they had a two to three hundred meter, you know, fluorescent range, and it would pick up landmines based on all six nitrate-based propellants, you know, and which, you know, to quite a degree is a lot like gunpowder.
 
 [00:33:13] Art Bell:  
 Right.

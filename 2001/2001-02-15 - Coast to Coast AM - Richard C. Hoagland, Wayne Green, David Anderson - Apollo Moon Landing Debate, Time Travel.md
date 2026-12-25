@@ -368,7 +368,7 @@ Okay, here's a point I thought was very well made, and that was the radiation. T
 How did the film get through that?
 
 [00:17:09] Art Bell:  
-These are good questions. It was a wafer-thin covering, and they showed it almost aluminum foil. Certainly not you know inches of lead or anything like that or three feet of lead, Richard.
+These are good questions. It was a wafer-thin covering, and they showed it almost aluminum foil. Certainly not you know inches of lead or anything like that or 3 feet of lead, Richard.
 
 [00:17:21] Richard C. Hoagland:  
 Okay, on the Enterprise website, as part of our discussion of this, we have a technical document from NASA called Technical Note TN D-7080, Apollo Experience Report: Protection Against Radiation, by Robert English, Richard Benson, J. Bailey, C. Brown from the Manned Spacecraft Center in March of 1973.

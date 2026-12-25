@@ -152,7 +152,7 @@ Yes, sir. It was Pahrump. That's where I was. That's where I went.
 I see.
 
 [00:30:27] Caller 4:  
-But anyway, I have. I told you about six years ago that me and my friend forty years ago was driving around Los Angeles, getting 456 miles to the gallon of gas.
+But anyway, I have. I told you about six years ago that me and my friend 40 years ago was driving around Los Angeles, getting 456 miles to the gallon of gas.
 
 [00:30:41] Art Bell:  
 Using - use - Excuse me. Using what?

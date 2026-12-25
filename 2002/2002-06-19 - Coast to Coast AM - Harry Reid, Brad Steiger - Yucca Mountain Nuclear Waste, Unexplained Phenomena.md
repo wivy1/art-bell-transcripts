@@ -788,7 +788,7 @@ Right?
 Would these be more genetically close to what once was than are the rest of us, or what?
 
 [01:10:14] Brad Steiger:  
-Well, again, that topic is dealt with in in this special. There is the genetic giant, and then what is that? Well, I hate to say disease, but it's in a sense a disease. That you know, the acromegalia. The people grow nine feet tall, but you know they really they have trouble walking. Their internal organs are are usually not in very good shape.
+Well, again, that topic is dealt with in in this special. There is the genetic giant, and then what is that? Well, I hate to say disease, but it's in a sense a disease. That you know, the acromegalia. The people grow 9 feet tall, but you know they really they have trouble walking. Their internal organs are are usually not in very good shape.
 
 [01:10:43] Art Bell:  
 Right.
@@ -1300,7 +1300,7 @@ I'm in Indianapolis, and I've been listening a long time, but I had to call beca
 Yes. Yes.
 
 [01:34:22] Caller 2 (Lee):  
-Okay, about ten years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
+Okay, about 10 years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
 
 [01:35:19] Unknown Speaker 4:  
 Right.

@@ -200,7 +200,7 @@ We've had just the strangest weather here. I live a little over an hour from the
 I know, I know, Chris. There's another story on NOAA about the last three months being the warmest recorded in history. Now, I've been getting this again and again and again and again. The story comes up about every three months. Now that's beginning to tell us something.
 
 [00:23:22] Caller 4 (Chris):  
-Well, what's really weird is not even a week ago it was about 50 degrees. Then two days ago we had thunder showers move. Now Tuesday our forecasted weather is a high of eight degrees above zero and a low of minus two.
+Well, what's really weird is not even a week ago it was about 50 degrees. Then two days ago we had thunder showers move. Now Tuesday our forecasted weather is a high of 8 degrees above zero and a low of minus two.
 
 [00:23:38] Art Bell:  
 I know this is February, so it's wrong.

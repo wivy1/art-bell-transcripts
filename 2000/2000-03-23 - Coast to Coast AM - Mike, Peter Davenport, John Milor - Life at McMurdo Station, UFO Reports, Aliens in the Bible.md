@@ -206,7 +206,7 @@ Yes.
 The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, the permanent ice, is just about 2 miles down the road.
 
 [00:14:19] Art Bell:  
-Two miles.
+2 miles.
 
 [00:14:20] Mike:  
 And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
@@ -359,7 +359,7 @@ If you could get all the way down to the 300 foot level, drill that far down, I 
 They've actually gone farther. The 300 foot is just the ice shelf. That's the frozen ocean part, the frozen Ross Sea. That was what would normally be open water, but it's just so darn cold. Excuse me. It was freezing. Now over the continent itself, the ice is as much as 3 miles thick.
 
 [00:27:47] Art Bell:  
-Three miles thick.
+3 miles thick.
 
 [00:27:49] Mike:  
 Many people aren't aware that the elevation at the surface at the South Pole, where the South Pole Station is, is over 10,000 feet, and that's you know elevation because they're sitting on 10,000 feet worth of ice, basically.

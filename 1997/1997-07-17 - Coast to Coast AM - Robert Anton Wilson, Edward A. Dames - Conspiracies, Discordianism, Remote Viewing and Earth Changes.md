@@ -2329,7 +2329,7 @@ Okay. Basically. Okay. Right now I'm 26 years old. At the time, and we ran into 
 You know, it's interesting that you should mention. In other words, it was done in essence with a computer. Is that correct?
 
 [02:45:02] Caller 26 (Steve):  
-Yeah, it's actually a five story complex which is about three acres and it's extremely powerful. But now
+Yeah, it's actually a five story complex which is about 3 acres and it's extremely powerful. But now
 
 [02:45:10] Art Bell:  
 The reason I give some credence to what you're saying is because IBM actually is working right now on the transportation of a matter. They actually are working on that. There's all kinds of stories you can go look it up. IBM is really working on that teleportation, and so it might follow that what you're saying would lead to a form of time travel. Eventually, it was that the genesis of it.

@@ -1017,7 +1017,7 @@ Monsanto.
 Hopefully, but they don't say what they're hoping for, though.
 
 [01:33:53] Caller 7 (Bob):  
-Right. It was reported ten years ago by Greenpeace: Monsanto was putting toxins into the Mississippi, and it wasn't reported very heavily.
+Right. It was reported 10 years ago by Greenpeace: Monsanto was putting toxins into the Mississippi, and it wasn't reported very heavily.
 
 [01:34:03] Art Bell:  
 Well, that may or may not be true.
@@ -1047,7 +1047,7 @@ They have to put their waste somewhere, and it was probably easiest for them to 
 I see. So that's an allegation by Greenpeace, then.
 
 [01:34:40] Caller 7 (Bob):  
-Well, I saw a Greenpeace map ten years ago that reported all the.
+Well, I saw a Greenpeace map 10 years ago that reported all the.
 
 [01:34:45] Art Bell:  
 Yeah, but because Greenpeace says it so doesn't mean it's so. I mean, they're not flawless either.

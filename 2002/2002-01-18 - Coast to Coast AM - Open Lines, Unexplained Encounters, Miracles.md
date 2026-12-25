@@ -196,7 +196,7 @@ Yes,
 And you know you punch enough numbers, like especially phoning home and letting one or two rings go home and letting them know you arrived at your destination safe and sound. Yes, plus the high energy of a car electrical system that found a.
 
 [00:34:55] Art Bell:  
-You believe what that you well now three watts is pretty powerful for a cell phone, no question about that, and you probably irradiated your brain.
+You believe what that you well now 3 watts is pretty powerful for a cell phone, no question about that, and you probably irradiated your brain.
 
 [00:35:03] Caller 3 (Tom):  
 Well, alternate reality transition didn't take much more of a breeze for Jimmy Stewart, in It's a Wonderful Life.

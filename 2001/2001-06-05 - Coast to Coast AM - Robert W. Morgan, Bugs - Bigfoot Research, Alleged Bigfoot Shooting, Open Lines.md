@@ -418,7 +418,7 @@ right?
 That he would then send you hundreds of millions of dollars. It just happens to be caught in some bank account in Nigeria, right?
 
 [00:39:34] Caller 8:  
-Yes, sir. All I had to do was advance him fifty thousand dollars, and he'd make me a millionaire over the weekend.
+Yes, sir. All I had to do was advance him $50,000, and he'd make me a millionaire over the weekend.
 
 [00:39:41] Art Bell:  
 Right. I wonder. You know, every time I see it, and I get a lot of emails, so I see a lot of them. I wonder how many people fall for that.
@@ -2941,7 +2941,7 @@ Calling from Denver, and you know I was deer hunting about four years ago with a
 Broke its neck.
 
 [02:59:44] Caller 15:  
-Broke its neck, and the second one came up out of the bushes. What he did is he had spooked these deer up to the first one up on top. They carried it over the hill, and I guess they presumed to eat it or whatever. And me and my partner were kind of freaked out about all this, and we were in there about eight miles.
+Broke its neck, and the second one came up out of the bushes. What he did is he had spooked these deer up to the first one up on top. They carried it over the hill, and I guess they presumed to eat it or whatever. And me and my partner were kind of freaked out about all this, and we were in there about 8 miles.
 
 [03:00:02] Art Bell:  
 Well, first of all, I've heard reports both ways that Bigfoot is a vegetarian, that Bigfoot is a meat eater. Maybe both, Robert.

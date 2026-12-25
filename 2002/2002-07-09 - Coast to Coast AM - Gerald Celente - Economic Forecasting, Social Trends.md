@@ -1809,7 +1809,13 @@ Oh, this is what I said earlier about you know the trend old trends leading to a
 West of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:21:26] Caller 17:  
-Hi. Hello. Hello. Hi. I'm listening to KIXW, Clear Channel in Hesperia, California. Actually, it's located in Victorville.
+Hi. Hello.
+
+[02:21:27] Art Bell:  
+Hello.
+
+[02:21:28] Caller 17:  
+Hi. I'm listening to KIXW, Clear Channel in Hesperia, California. Actually, it's located in Victorville.
 
 [02:21:37] Art Bell:  
 All right. Welcome.

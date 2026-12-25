@@ -143,7 +143,7 @@ No, no, antibiotics, and they are developing resistance to certain chicken disea
 Well, I think that's a government statement, but I do know for a fact that the women with their houseplants, they were just, and they started doing it in Colombia and in Peru. You know, the word gets out. Who's got the best houseplants?
 
 [00:26:14] Art Bell:  
-Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, two foot long rats. Wildcard line, you're on the air,
+Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2 foot long rats. Wildcard line, you're on the air,
 
 [00:26:41] Caller 3 (Tony):  
 Hi. How you doing, Art?
@@ -1358,7 +1358,7 @@ At any rate, having said all that, is it is this a natural cycle that that human
 The proverbial reset button.
 
 [02:19:36] Edward A. Dames:  
-The defrag and reboot, and there'll be a few people left though to start this process rolling again. I think that's why there's a lot of ambiguity, a confusion in the records. Our records stretch back to maybe nine thousand years ago, but that we're saying this event maybe ten to twelve thousand years in its cycle, periodicity, and our records just don't go quite back that far, and so a lot of information is lost.
+The defrag and reboot, and there'll be a few people left though to start this process rolling again. I think that's why there's a lot of ambiguity, a confusion in the records. Our records stretch back to maybe 9,000 years ago, but that we're saying this event maybe ten to twelve thousand years in its cycle, periodicity, and our records just don't go quite back that far, and so a lot of information is lost.
 
 [02:20:08] Art Bell:  
 All right. Some.

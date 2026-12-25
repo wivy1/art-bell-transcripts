@@ -2860,7 +2860,7 @@ As you know, the entire Stargate program is kind of built around that potential.
 Yes.
 
 [02:23:29] William Buhlman:  
-I mean, you know, the military was trained to spy on the Soviets using the same kind of, let's just say, ability. Fifty million dollars was spent by the military in Fort Meade. I'm from Maryland originally.
+I mean, you know, the military was trained to spy on the Soviets using the same kind of, let's just say, ability. $50 million was spent by the military in Fort Meade. I'm from Maryland originally.
 
 [02:23:43] Art Bell:  
 Remote viewer on tomorrow night.

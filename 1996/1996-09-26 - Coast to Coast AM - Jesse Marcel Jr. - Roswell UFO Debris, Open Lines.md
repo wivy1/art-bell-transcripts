@@ -719,7 +719,10 @@ And poor old you, you were just 12 years old.
 Yeah, just a little kid, you know. Here, here it is, you know, 50 years later.
 
 [00:39:59] Art Bell:  
-A little foggy-eyed at one or two in the morning
+A little foggy-eyed at one or two in the morning-
+
+[00:40:01] Jesse Marcel Jr.:  
+Yeah.
 
 [00:40:01] Art Bell:  
 And trying to always recollect things from... Yikes.

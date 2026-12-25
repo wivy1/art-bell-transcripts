@@ -95,7 +95,7 @@ May I ask a question here?
 Anything?
 
 [00:12:44] Art Bell:  
-Only single level, I think. If just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your five hundred pound bombs? Would would that create an IR signature of the sort they saw? and then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
+Only single level, I think. If just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your 500 pound bombs? Would would that create an IR signature of the sort they saw? and then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
 
 [00:13:18] Richard C. Hoagland:  
 Yeah, of course it would be. The problem is that the bomb itself would not create the kind of sustained infrared signature that would indicate an aircraft crash.

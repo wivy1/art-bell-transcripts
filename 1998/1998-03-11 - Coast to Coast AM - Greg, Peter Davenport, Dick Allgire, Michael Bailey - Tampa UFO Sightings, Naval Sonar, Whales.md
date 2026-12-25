@@ -842,7 +842,7 @@ Well, pinging is one thing, and this low frequency may be another, because scien
 All right, we have three photographs that you kindly supplied over the last hour now on the website. Tell people what's up there.
 
 [01:16:30] Dick Allgire:  
-The first is the research vessel, the Cory Chouest, C O R Y C H O U E S T. It is named after the Chouest family, which is a family that I believe provided the ship. So it was named after this donor, the Chouest. That's the name. It's a research vessel. It's an orange and white ship. As we were, it was seven miles off the coast of Kona on the Big Island. We took a Zodiac boat out to it. I used my own digital camera to take a picture of it as we approached.
+The first is the research vessel, the Cory Chouest, C O R Y C H O U E S T. It is named after the Chouest family, which is a family that I believe provided the ship. So it was named after this donor, the Chouest. That's the name. It's a research vessel. It's an orange and white ship. As we were, it was 7 miles off the coast of Kona on the Big Island. We took a Zodiac boat out to it. I used my own digital camera to take a picture of it as we approached.
 
 [01:17:06] Art Bell:  
 And that's what's on the website.

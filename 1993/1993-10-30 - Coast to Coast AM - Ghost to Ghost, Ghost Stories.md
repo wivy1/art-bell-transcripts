@@ -677,7 +677,7 @@ And this concerns the old mining camp of Virginia City, where the big mines, exc
 Yes, sir.
 
 [01:01:02] Caller 12:  
-Seven hundred miles in that big labyrinth, and I was having lunch with my parents in Virginia City, and knocking at the back door, and came an old friend of my dad's, very agitated, a big lump on his forehead, and it was split, his cuts and blood was coming down. So, folks patched him up, and he like many of the old retired miners, he liked to roam through the abandoned mines, take samples out and stuff like that, and he was at in a mine called the Ward Mine, southeast of Virginia City.
+700 miles in that big labyrinth, and I was having lunch with my parents in Virginia City, and knocking at the back door, and came an old friend of my dad's, very agitated, a big lump on his forehead, and it was split, his cuts and blood was coming down. So, folks patched him up, and he like many of the old retired miners, he liked to roam through the abandoned mines, take samples out and stuff like that, and he was at in a mine called the Ward Mine, southeast of Virginia City.
 
 [01:01:38] Art Bell:  
 Is that W A R D Ward?

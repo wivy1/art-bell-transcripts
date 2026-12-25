@@ -676,7 +676,7 @@ Hope you have him on soon.
 Maybe.
 
 [00:55:57] Caller 11:  
-Yeah, I called. I wanted to run some of this story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about fifteen years ago or so. These guys were from Louisiana, and they would go out to, it wasn't the bay. I think it was down to the ocean, and they would go crabbing or something like that, frogging late at night.
+Yeah, I called. I wanted to run some of this story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about 15 years ago or so. These guys were from Louisiana, and they would go out to, it wasn't the bay. I think it was down to the ocean, and they would go crabbing or something like that, frogging late at night.
 
 [00:56:26] Art Bell:  
 Yes.

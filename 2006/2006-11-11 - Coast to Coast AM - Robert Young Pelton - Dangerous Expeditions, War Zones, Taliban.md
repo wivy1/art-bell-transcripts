@@ -276,7 +276,7 @@ Hey, it's Greg from Cincinnati. How you doing, Art?
 Good.
 
 [00:24:55] Caller 5 (Greg):  
-Good afternoon. Listen, about ten years ago, I was on the road and I turned on the radio and I caught you right in the middle of what you were saying. You said that you had gotten a jolt of electricity that was so powerful that your jaw locked open for a half an hour.
+Good afternoon. Listen, about 10 years ago, I was on the road and I turned on the radio and I caught you right in the middle of what you were saying. You said that you had gotten a jolt of electricity that was so powerful that your jaw locked open for a half an hour.
 
 [00:25:13] Art Bell:  
 That's correct.

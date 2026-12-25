@@ -121,7 +121,7 @@ Hi, Art. This is Rose of Durango.
 Hello, Rose.
 
 [00:26:55] Caller 3 (Rose):  
-About twenty years ago, when I was in college, I rented a room in an old, hundred-year-old house. It's called the Gable House. Now, this house was an old, dusty brick color, a dark red, dusty color, with a black roof. And it was called the Gable House because it had these turrets and large gables and balconies, that sort of a thing. It was built in the late 1800s by a rich man. It later turned into the first hospital Durango ever had.
+About 20 years ago, when I was in college, I rented a room in an old, hundred-year-old house. It's called the Gable House. Now, this house was an old, dusty brick color, a dark red, dusty color, with a black roof. And it was called the Gable House because it had these turrets and large gables and balconies, that sort of a thing. It was built in the late 1800s by a rich man. It later turned into the first hospital Durango ever had.
 
 [00:27:28] Art Bell:  
 I lived in a home just like it, hon.

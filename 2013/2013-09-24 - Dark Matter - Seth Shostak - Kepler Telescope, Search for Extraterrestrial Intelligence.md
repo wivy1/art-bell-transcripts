@@ -1371,7 +1371,7 @@ Yeah, I did know that he had won the Pulitzer Nobel Prize. That's news to me. I 
 I wasn't. I didn't know about that either.
 
 [02:27:35] Seth Shostak:  
-Yeah, but I have. Yes, I've met John Mack. In fact, I had breakfast with him in some small town in Canada. Unfortunately, he died. You know, I don't know, maybe ten years ago in a traffic accident in London.
+Yeah, but I have. Yes, I've met John Mack. In fact, I had breakfast with him in some small town in Canada. Unfortunately, he died. You know, I don't know, maybe 10 years ago in a traffic accident in London.
 
 [02:27:47] Art Bell:  
 In London, yes.

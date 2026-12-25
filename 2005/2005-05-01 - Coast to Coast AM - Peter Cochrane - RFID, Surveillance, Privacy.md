@@ -576,7 +576,7 @@ For human beings, not a satellite. It has to be more local. But if you know, sha
 Yeah, if you've got a cell phone, sure, they can pinpoint virtually wherever you are, and that cell phone doesn't have to be on making a call for that location to be made, right?
 
 [00:53:48] Peter Cochrane:  
-Correct. It just has to be on because when it is on, it does communicate with the base stations because the system has to know where you are so that you can receive calls at all times, and so it depends on the sophistication of the system. You can tell where someone is within a few tens of meters or ten kilometers. It depends on the sophistication.
+Correct. It just has to be on because when it is on, it does communicate with the base stations because the system has to know where you are so that you can receive calls at all times, and so it depends on the sophistication of the system. You can tell where someone is within a few tens of meters or 10 kilometers. It depends on the sophistication.
 
 [00:54:11] Art Bell:  
 Yes, I was going to ask about that. In other words, is it making use of some sort of GPS signal in combination with a cell phone location?

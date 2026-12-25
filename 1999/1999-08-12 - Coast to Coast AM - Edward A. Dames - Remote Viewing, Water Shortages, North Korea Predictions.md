@@ -458,7 +458,7 @@ Well, that was an earlier version. This is a larger. This is a more advanced ver
 All right.
 
 [00:40:54] Edward A. Dames:  
-So, let's say they just fire another one. Well, that would eventuate in some instead of squeezing out more concessions from Japan and the United States and South Korea, all it would do is make those three nations angrier, and we'd probably cut some of our assistance. But they've got a trump card now that appears to be developing very interesting one. As I've mentioned in the past, North Korea probably has enough plutonium, had enough plutonium ten years ago to produce maybe one or two nuclear weapons.
+So, let's say they just fire another one. Well, that would eventuate in some instead of squeezing out more concessions from Japan and the United States and South Korea, all it would do is make those three nations angrier, and we'd probably cut some of our assistance. But they've got a trump card now that appears to be developing very interesting one. As I've mentioned in the past, North Korea probably has enough plutonium, had enough plutonium 10 years ago to produce maybe one or two nuclear weapons.
 
 [00:41:30] Art Bell:  
 Yes, I've heard that.

@@ -86,7 +86,7 @@ We are roughly on the equator, in a hundred mile wide crater called Gusev.
 Gusev.
 
 [00:07:00] Richard C. Hoagland:  
-And you were right. It is an ancient impact site. At least they think it's ancient. I think it may be more recent. And it's filled with sediments. There's a huge river, an ancient river that flows into it from the south with a huge talus apron, like a Mississippi delta that extends about halfway into the crater. And this rover is sitting at the end of that delta, hopefully not too far from the center of the landing ellipse, which is 39 miles long and three miles wide.
+And you were right. It is an ancient impact site. At least they think it's ancient. I think it may be more recent. And it's filled with sediments. There's a huge river, an ancient river that flows into it from the south with a huge talus apron, like a Mississippi delta that extends about halfway into the crater. And this rover is sitting at the end of that delta, hopefully not too far from the center of the landing ellipse, which is 39 miles long and 3 miles wide.
 
 [00:07:31] Art Bell:  
 All right, this is a bit long.
@@ -413,7 +413,7 @@ Thank you, sir. I wanted to talk to you real quick about a craft that we believe
 Oh yes.
 
 [00:23:09] Caller 1:  
-It we the first time we saw it, it looked like remember those spaceships they had in Space: 1999, that TV series from about twenty-five years ago.
+It we the first time we saw it, it looked like remember those spaceships they had in Space: 1999, that TV series from about 25 years ago.
 
 [00:23:18] Art Bell:  
 I do. You're correct. I have other friends who, on a regular basis, see the aurora. So it is up there flying around.

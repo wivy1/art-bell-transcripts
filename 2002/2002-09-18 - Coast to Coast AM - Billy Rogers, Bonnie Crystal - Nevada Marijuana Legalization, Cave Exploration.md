@@ -1938,7 +1938,7 @@ Yes, yes, that's not far from you, and it's part of Death Valley National Monume
 And what do we know about that?
 
 [02:29:39] Bonnie Crystal:  
-Well, it's a water filled. I say Death Valley National Monument. It's a park now. I'm sorry, Death Valley Park, but it is a water filled cave, and it is it has pupfish. It has a strong current of water. We lost some cave divers in that. Three cave divers died about ten years ago in that cave, so it can be very dangerous.
+Well, it's a water filled. I say Death Valley National Monument. It's a park now. I'm sorry, Death Valley Park, but it is a water filled cave, and it is it has pupfish. It has a strong current of water. We lost some cave divers in that. Three cave divers died about 10 years ago in that cave, so it can be very dangerous.
 
 [02:30:06] Art Bell:  
 So that is that the reason you don't? I mean, going down in a cave is bad enough, but then going down into water under a cave just seems like over the top to me.

@@ -821,7 +821,13 @@ Will do.
 Okay. Take care. And then, of course, any prisoners out there are welcome to respond. You know, we're still not taking snail mail. Don't send snail mail till I get this damn anthrax thing straightened out. We're not taking snail mail, so which really ticks me off. That anyway. Now I'm hearing that we may never hear who did the anthrax thing because it could have been some sort of inside job-that's big rumor out there right now. East of the Rockies, you are on the air. Hello. Hello. Going once. You better speak. Going twice. Last chance. I can hear you. You're not there. Okay, goodbye. West of the Rockies, you're on the air. Hello.
 
 [00:49:54] Caller 8:  
-Hello. Hello. Hi, Art.
+Hello.
+
+[00:49:55] Art Bell:  
+Hello.
+
+[00:49:55] Caller 8:  
+Hi, Art.
 
 [00:49:56] Art Bell:  
 Hi.
@@ -935,7 +941,7 @@ This is an incredibly true story. I have to tell you.
 All right, that's better. Go ahead, sir.
 
 [00:52:59] Caller 9 (Chuck):  
-All right. Probably about fifteen years ago or so, I was hanging out at my friend's house, and he had three cats who always got along. He had a gray tabby, one that kind of looked like Yeti, the orangey color tabby thing, and this really, really old, the white Persian thing, and they always got along. But one day, this big orange fat tabby came to the back of the door. The sliding glass door was open. The screen door was shut. It was summertime, and the three cats were sitting there in a semicircle, looking at this cat. And they just sat there and kind of looked at each other. And I remember saying to my friend Stav, "I said, you know, what's with the cats? You know, we're sitting there, we're looking at the cats.
+All right. Probably about 15 years ago or so, I was hanging out at my friend's house, and he had three cats who always got along. He had a gray tabby, one that kind of looked like Yeti, the orangey color tabby thing, and this really, really old, the white Persian thing, and they always got along. But one day, this big orange fat tabby came to the back of the door. The sliding glass door was open. The screen door was shut. It was summertime, and the three cats were sitting there in a semicircle, looking at this cat. And they just sat there and kind of looked at each other. And I remember saying to my friend Stav, "I said, you know, what's with the cats? You know, we're sitting there, we're looking at the cats.
 
 [00:53:34] Art Bell:  
 Yeah.
@@ -1217,7 +1223,13 @@ And they may have already done it to Mars, and they could be doing it to us.
 So, in other words, Mars could actually now be a habitable planet for whoever's up there, and they could be converting our atmosphere to that that would suit them, which would be more like Mars. I get it. I see. Well, that would be entirely unsatisfactory, you know, for all the humans and even maybe the microbes. Now, I don't exactly know what the you know the atmosphere on Mars is like, but it wouldn't be good. Now, if that's the beginning of the change that we're getting right now, huh? That would just not be satisfactory. West of the Rockies, you're on the air.
 
 [01:06:40] Caller 12:  
-Hello. Hello. How are you?
+Hello.
+
+[01:06:41] Art Bell:  
+Hello.
+
+[01:06:41] Caller 12:  
+How are you?
 
 [01:06:42] Art Bell:  
 I'm okay.

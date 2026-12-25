@@ -56,7 +56,7 @@ Yeah,
 And you said, I mean, it's
 
 [00:09:26] Dannion Brinkley:  
-Not like, Art. It's not like the old days when they cut your chest wide open. In the old days, they split me from my neck all the way down to my stomach and they spread it open. They have it's now like four inch stuff. You know, it's not like it's tough, but science is better. I've learned a lot about medicine in eight years. But when we finish, and so they were going to have to do that, and then watch it, and you'd have to thin the blood for surgery. You can't, I can't have blood that coagulates, which would keep me alive, because that'll clog my heart valve and my heart would stop.
+Not like, Art. It's not like the old days when they cut your chest wide open. In the old days, they split me from my neck all the way down to my stomach and they spread it open. They have it's now like 4 inch stuff. You know, it's not like it's tough, but science is better. I've learned a lot about medicine in eight years. But when we finish, and so they were going to have to do that, and then watch it, and you'd have to thin the blood for surgery. You can't, I can't have blood that coagulates, which would keep me alive, because that'll clog my heart valve and my heart would stop.
 
 [00:10:03] Art Bell:  
 Right,

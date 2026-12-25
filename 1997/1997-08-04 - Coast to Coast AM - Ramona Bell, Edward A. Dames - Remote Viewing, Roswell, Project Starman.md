@@ -707,7 +707,7 @@ Well, let me tell you first that the scientists that we worked with, when querie
 So you concentrated on the technical aspects, propulsion systems, that sort of thing.
 
 [01:09:15] Ed Dames:  
-In those days, about ten years ago, we do other things now.
+In those days, about 10 years ago, we do other things now.
 
 [01:09:19] Art Bell:  
 Can you give us any sense? I don't know what you're able to talk about, what you're not. So I just have to probe, do the best I can. What can you tell us about propulsion systems?

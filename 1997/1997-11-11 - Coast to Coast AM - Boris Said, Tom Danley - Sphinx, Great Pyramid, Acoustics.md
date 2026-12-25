@@ -104,7 +104,7 @@ All right. The reason for the connection to the research between sonic levitatio
 Two and a half tons. Some of those stones weigh, and some of the ones down in the lower temples, in the Sphinx Temple and the Valley Temple, weigh upwards of two hundred tons.
 
 [00:11:05] Art Bell:  
-Uh huh. So in the range of twenty to two hundred tons, Tom, what can you levitate?
+Uh huh. So in the range of 20 to 200 tons, Tom, what can you levitate?
 
 [00:11:12] Tom Danley:  
 Well, I can't levitate anything. No, it's, in theory, you could still do it. But it would be difficult to produce that much sound, and for low frequencies, would be rather dangerous sound levels for the people that were involved, you know, being around. It's possible though that sound was used for other things too.
@@ -731,7 +731,7 @@ They indicate that they may be filled with rubble or some substance. They're not
 Yes.
 
 [01:18:52] Boris Said:  
-Yes. And at the bottom of that well chamber, Dobecki's radar shows two and a half meters down under this what we consider to be a fake sarcophagus lid, this polished black granite slab. Under that is a cavity, which is two and a half meters wide, has a domed ceiling, and according to Dr. Dobecki, heads off in the direction of the Sphinx precisely, descending it at an angle of about twenty five degrees.
+Yes. And at the bottom of that well chamber, Dobecki's radar shows two and a half meters down under this what we consider to be a fake sarcophagus lid, this polished black granite slab. Under that is a cavity, which is two and a half meters wide, has a domed ceiling, and according to Dr. Dobecki, heads off in the direction of the Sphinx precisely, descending it at an angle of about 25 degrees.
 
 [01:19:21] Art Bell:  
 So you think that is the beginning of the tunnel that would take you down to the chamber below the Sphinx?

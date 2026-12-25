@@ -872,7 +872,7 @@ You know, it appears that they may have used to be one and a half. It appears th
 Oh, one is enough if used to turn the whole world upside down. There's no question about that. So you believe they have one and a half or three?
 
 [01:50:52] Edward A. Dames:  
-They had enough plutonium ten years ago to make one and a half warheads.
+They had enough plutonium 10 years ago to make one and a half warheads.
 
 [01:51:00] Art Bell:  
 Gotcha. All right, Ed. Hold on, we're at the top of the hour already. I'm Art Bell. This is Coast to Coast AM.

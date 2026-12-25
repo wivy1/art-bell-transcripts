@@ -1893,7 +1893,13 @@ Hi, Art. This is Doc from Denton, Texas.
 Yes, Sir.
 
 [02:35:28] Caller 36 (Doc):  
-I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky.
+I was wanting to call about the sighting that was seen here in the DFW area.
+
+[02:35:34] Art Bell:  
+Yes.
+
+[02:35:35] Caller 36 (Doc):  
+It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky.
 
 [02:35:43] Art Bell:  
 I know. I'm hearing a lot about it.

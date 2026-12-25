@@ -98,7 +98,7 @@ Well, the really oil discovery peaked in 1961, so there's virtually there. It is
 Ah, that's interesting.
 
 [00:10:59] Matt Savinar:  
-So they really aren't there. I mean, there we may find an occasional field, but it's pretty slim pickings at this point. We I'll put it this way: there was the Jack #2 find, which everybody got all hyped up about about a year ago, and you saw all over the media, people are like, oh, this means peak oil is not a problem. Well, hold on a minute. It was only 15 billion barrels, which would put we consume 30 billion barrels a year. The peak occurs at the halfway point. So, if the 15 billion barrel estimate was the most optimistic estimate, that puts the peak off by 7.5 billion barrels, which means which buys us maybe an extra four months. To make matters worse, the oil is five miles below the ocean. We the companies would not be looking for oil five miles below the ocean if there was oil anywhere else left to be found.
+So they really aren't there. I mean, there we may find an occasional field, but it's pretty slim pickings at this point. We I'll put it this way: there was the Jack #2 find, which everybody got all hyped up about about a year ago, and you saw all over the media, people are like, oh, this means peak oil is not a problem. Well, hold on a minute. It was only 15 billion barrels, which would put we consume 30 billion barrels a year. The peak occurs at the halfway point. So, if the 15 billion barrel estimate was the most optimistic estimate, that puts the peak off by 7.5 billion barrels, which means which buys us maybe an extra four months. To make matters worse, the oil is 5 miles below the ocean. We the companies would not be looking for oil 5 miles below the ocean if there was oil anywhere else left to be found.
 
 [00:11:47] Art Bell:  
 Well, what you said earlier was more worrisome. I mean, if you spend $10 billion looking for oil and you only get $8 billion worth of oil, no company is going to do that very long.
@@ -473,7 +473,7 @@ Thank you very much. That's a that's a that's a great tribute from you.
 Listen, the first the first book I read was Flight of the Old Dog, and
 
 [00:42:46] Dale Brown:  
-That was twenty. That was twenty years ago. Twenty years, almost to the day.
+That was twenty. That was 20 years ago. Twenty years, almost to the day.
 
 [00:42:51] Art Bell:  
 Twenty years ago, you flew B-52s, right?

@@ -953,7 +953,7 @@ That was a great band because in those days that was the only shortwave band whe
 Yeah, it's it's really a shame that all this has happened because now, of course, when the sunspot cycle gets good, CBers hear each other all over the world, and it just makes it unusable for what it was intended. It really should have been up in VHF or UHF. All right, enough of that. The final question is: What is the price range for a basic setup to get started?
 
 [01:25:30] Wayne Green:  
-Well, certainly, if you are going to operate on two meters, you can get something for around two hundred dollars. It'll do a nice job.
+Well, certainly, if you are going to operate on two meters, you can get something for around $200. It'll do a nice job.
 
 [01:25:36] Art Bell:  
 So you don't have to spend a fortune.
@@ -1676,7 +1676,7 @@ Yes, sir.
 When will the world be told, other than now?
 
 [01:55:21] Caller 8 (Robert):  
-Well, is we, you know, we're kind of like Hewlett Packard was when they started, you know, in the garage with five hundred dollars. We're just we've got it done, and now what we have to do is just get it to where it resonates, you know, on the rest of the bands.
+Well, is we, you know, we're kind of like Hewlett Packard was when they started, you know, in the garage with $500. We're just we've got it done, and now what we have to do is just get it to where it resonates, you know, on the rest of the bands.
 
 [01:55:39] Art Bell:  
 You're suggesting then this antenna will work equally well at seven megahertz or three point five or whatever.

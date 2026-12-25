@@ -3443,7 +3443,7 @@ And I would just like to make a couple statements real quick. First of all, you 
 Really?
 
 [02:57:35] Caller 28 (Steve):  
-Yes, the Japanese invented it maybe ten years ago.
+Yes, the Japanese invented it maybe 10 years ago.
 
 [02:57:39] Art Bell:  
 So you think that's why the air might be getting cold?

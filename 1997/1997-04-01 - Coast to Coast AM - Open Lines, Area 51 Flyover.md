@@ -133,7 +133,7 @@ I got this thing down here by a thousand. I've been planning this thing now. I'm
 I wouldn't be surprised. You're making a mistake.
 
 [00:06:24] Caller 1 (Jimmy Joe):  
-No, I'm seeing somebody down there. He's got the afterburners on because I can see him. He's about five miles out. That old boy is crankin'. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the with the ground, and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
+No, I'm seeing somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy is crankin'. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the with the ground, and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
 
 [00:07:00] Art Bell:  
 All right.

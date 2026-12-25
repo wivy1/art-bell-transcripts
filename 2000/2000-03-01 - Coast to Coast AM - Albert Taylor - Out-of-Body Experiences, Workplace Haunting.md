@@ -2319,7 +2319,7 @@ That I added to it, which is, it talks about the new book also to Hell and Back 
 So in other words, people would be actually wise if they can get the hardbound edition to grab that because it's not going to be around.
 
 [02:32:33] Albert Taylor:  
-Exactly, it's not going to be around soon. I'm not exactly sure because Dutton is the publisher, but it's still available on `Amazon.com`. I think it's about nineteen dollars or something like that.
+Exactly, it's not going to be around soon. I'm not exactly sure because Dutton is the publisher, but it's still available on `Amazon.com`. I think it's about $19 or something like that.
 
 [02:32:43] Art Bell:  
 A lot of people, Al, who are having these precursor symptoms to an out of body experience, are going to want to either read your book or talk to you. So you do have an email address.

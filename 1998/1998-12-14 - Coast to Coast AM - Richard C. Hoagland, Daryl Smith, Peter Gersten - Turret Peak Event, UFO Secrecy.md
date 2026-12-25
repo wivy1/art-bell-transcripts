@@ -546,7 +546,7 @@ Exactly.
 Richard?
 
 [00:35:17] Richard C. Hoagland:  
-There's something under Turret Peak that does not belong there in a tunnel system, either ancient or new. That's electromagnetic in nature. That's intermittent. That affects weather and affects weather enough so that other radar can see the effect on the weather fifty, sixty, one hundred miles away. And there's a dozen of these or more scattered around the United States. Most of them over known military installations, and their purpose tonight is totally unknown. But I strongly suspect it is a shield system, a hyperdimensional scalar technology
+There's something under Turret Peak that does not belong there in a tunnel system, either ancient or new. That's electromagnetic in nature. That's intermittent. That affects weather and affects weather enough so that other radar can see the effect on the weather 50, 60, 100 miles away. And there's a dozen of these or more scattered around the United States. Most of them over known military installations, and their purpose tonight is totally unknown. But I strongly suspect it is a shield system, a hyperdimensional scalar technology
 
 [00:35:53] Art Bell:  
 Against what?

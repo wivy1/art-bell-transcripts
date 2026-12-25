@@ -158,7 +158,7 @@ Oh sure, with the naked in the southern hemisphere.
 Ah.
 
 [00:15:51] Richard C. Hoagland:  
-With the naked eye, they're having a more distant view than we had when it came in, because it came in over the northern, you know, hemisphere of the Earth, over the northern ecliptic pole of the solar system, and it's leaving by the southern route, making a kind of a U turn at ninety degrees to our orbit. So the southern hemisphere is being regaled now with some of the views, not as close, obviously. After May fifth, it crossed the ecliptic heading south, and it's receding. I don't know exactly how far out it is tonight, but it with a pair of binoculars or a decent telescope, it's really still quite spectacular.
+With the naked eye, they're having a more distant view than we had when it came in, because it came in over the northern, you know, hemisphere of the Earth, over the northern ecliptic pole of the solar system, and it's leaving by the southern route, making a kind of a U turn at 90 degrees to our orbit. So the southern hemisphere is being regaled now with some of the views, not as close, obviously. After May fifth, it crossed the ecliptic heading south, and it's receding. I don't know exactly how far out it is tonight, but it with a pair of binoculars or a decent telescope, it's really still quite spectacular.
 
 [00:16:28] Art Bell:  
 Okay.
@@ -1411,7 +1411,7 @@ So now we have an extraordinary because that means you know you got to back time
 Right
 
 [01:50:48] Richard C. Hoagland:  
-To coincide thirty years ago with this Pathfinder landing on Mars. I also ran the numbers for the city of Phoenix. And the city of Phoenix figures in crucially, because at the moment that Pathfinder lands, if you're looking at the sky over Phoenix, which is broad daylight, all right, in the sky, Sirius and Orion will mimic the Sirius Orion configuration over the Viking One landing site on Mars at that landing. And just for good measure, because that meant that somehow Phoenix, the rebirth of the new from the old, in the symbology, the connection to Leo, this American city sitting out there in the Southwest tonight, had be part of this equation, this grand, extraordinary plan from the beginning.
+To coincide 30 years ago with this Pathfinder landing on Mars. I also ran the numbers for the city of Phoenix. And the city of Phoenix figures in crucially, because at the moment that Pathfinder lands, if you're looking at the sky over Phoenix, which is broad daylight, all right, in the sky, Sirius and Orion will mimic the Sirius Orion configuration over the Viking One landing site on Mars at that landing. And just for good measure, because that meant that somehow Phoenix, the rebirth of the new from the old, in the symbology, the connection to Leo, this American city sitting out there in the Southwest tonight, had be part of this equation, this grand, extraordinary plan from the beginning.
 
 So, I went back to the computer and plugged in the numbers for when Neil and Buzz landed 30 years ago on the moon. And at that moment, remember, I said Phoenix is at 33.30 degrees.
 

@@ -411,7 +411,7 @@ They can write to CAUS and sign up for the monthly newsletter, which is which is
 Obviously.
 
 [00:34:00] Peter Gersten:  
-And and that that charge is twenty dollars for twelve issues.
+And and that that charge is $20 for twelve issues.
 
 [00:34:04] Art Bell:  
 All right, that's not at all expensive. No problem there.

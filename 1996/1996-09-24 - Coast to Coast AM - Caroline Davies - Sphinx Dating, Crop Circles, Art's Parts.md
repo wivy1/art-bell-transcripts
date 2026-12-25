@@ -3239,7 +3239,7 @@ How's this going to affect the nursery rhymes in the future? How about something
 Oh my God.
 
 [03:03:44] Art Bell:  
-Get lost, sir. Okay. Goodbye. He's right, though, isn't he? Somebody said this to me earlier. Going back to the subject of cats for a moment. Art, after wetting my cat's tail with water, I discovered that an applied voltage of only nine volts caused the feline to rise to over forty centimeters. I believe a voltage far less than a million volts would enable the cat to actually reach sufficient acceleration to achieve escape velocity from Earth. That's Tim in Saint Paul, Minnesota. Ah, Tim, we're going to have to set the bureau after you. Wildcard line, you're on the air. Hello.
+Get lost, sir. Okay. Goodbye. He's right, though, isn't he? Somebody said this to me earlier. Going back to the subject of cats for a moment. Art, after wetting my cat's tail with water, I discovered that an applied voltage of only nine volts caused the feline to rise to over 40 centimeters. I believe a voltage far less than a million volts would enable the cat to actually reach sufficient acceleration to achieve escape velocity from Earth. That's Tim in Saint Paul, Minnesota. Ah, Tim, we're going to have to set the bureau after you. Wildcard line, you're on the air. Hello.
 
 [03:04:31] Caller 50 (Gerhardt):  
 Good morning, sir.

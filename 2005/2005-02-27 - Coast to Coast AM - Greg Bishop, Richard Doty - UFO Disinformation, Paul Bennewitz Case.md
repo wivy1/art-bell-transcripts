@@ -2384,7 +2384,7 @@ Hi, everybody.
 Hello.
 
 [02:28:09] Caller 18:  
-I wanted to say I'm not debunking Roswell, but I wanted to talk to you about the Fox show that special that they did, whatever, about ten years ago or so.
+I wanted to say I'm not debunking Roswell, but I wanted to talk to you about the Fox show that special that they did, whatever, about 10 years ago or so.
 
 [02:28:20] Art Bell:  
 Oh, that's a good subject. Sure.

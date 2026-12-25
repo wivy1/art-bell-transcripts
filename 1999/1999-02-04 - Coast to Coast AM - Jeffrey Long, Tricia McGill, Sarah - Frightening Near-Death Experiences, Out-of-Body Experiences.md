@@ -994,7 +994,7 @@ That one I didn't have to go into though. That one I managed to. There was no su
 You looked at it and said, "Wow. Enough of this place."
 
 [00:59:01] Art Bell:  
-All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown sixty feet by an automobile.
+All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown 60 feet by an automobile.
 
 [01:00:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.

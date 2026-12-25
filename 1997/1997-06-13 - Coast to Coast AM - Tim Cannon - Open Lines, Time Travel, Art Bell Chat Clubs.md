@@ -609,7 +609,7 @@ Yeah, well, we were by golly, we were all confused about this time. There's no l
 What? Say what? Now, wait a minute. Wait a minute. That's absolutely beyond the realm of all possibility. Now, people should get out a map and look at where Kodiak Island, Alaska, is, and then look down where Texas is, and that cannot possibly be. You swear on every of the nautical Bible that what you're telling me is true.
 
 [00:48:46] Caller 5 (Darren):  
-But you want to hear what happened, Art? This is where it really gets strange. I am in Texas waters. Okay, that's two thousand miles away. Well, actually, probably more than two thousand miles. We're probably about thirty-five to four thousand miles away.
+But you want to hear what happened, Art? This is where it really gets strange. I am in Texas waters. Okay, that's 2,000 miles away. Well, actually, probably more than 2,000 miles. We're probably about thirty-five to four thousand miles away.
 
 [00:48:59] Art Bell:  
 Yeah,
@@ -1830,7 +1830,7 @@ Right.
 If the AM dial was gone, I'd be really upset.
 
 [01:50:59] Caller 21:  
-And then that's my lights were going forward, and there wasn't any fog or anything to obstruct my view. But I noticed something different about the road, and you know, it's that late at night. I was cruising probably eighty, eighty-five miles an hour, and I started slowing down, and the road just started getting really bumpy. I mean, it just it looked like there were not craters, but just potholes. The road looked like the jackhammer crew had gone through.
+And then that's my lights were going forward, and there wasn't any fog or anything to obstruct my view. But I noticed something different about the road, and you know, it's that late at night. I was cruising probably 80, 85 miles an hour, and I started slowing down, and the road just started getting really bumpy. I mean, it just it looked like there were not craters, but just potholes. The road looked like the jackhammer crew had gone through.
 
 [01:51:28] Art Bell:  
 All right, look, I'm coming up on a break, and your story is really, really good. So, do you mind holding over?

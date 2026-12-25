@@ -2161,7 +2161,7 @@ And he said, "Just like if anybody else shook your hand, solid and real."
 That's very unusual. Normally, spirits are unable to manifest that physically.
 
 [01:50:07] Caller 23 (Patty):  
-Well, he actually came to another time after this, but on this occasion, the odd thing is in the morning. You know, he's telling us the story, and we're kind of going, "Oh yeah, all right, sure." You know, right? And but we looked, and there was Pepsi cans on the table, and he said, "This is." We were thirty miles from a store that was, even if there would have been one open, you know, at this time and night.
+Well, he actually came to another time after this, but on this occasion, the odd thing is in the morning. You know, he's telling us the story, and we're kind of going, "Oh yeah, all right, sure." You know, right? And but we looked, and there was Pepsi cans on the table, and he said, "This is." We were 30 miles from a store that was, even if there would have been one open, you know, at this time and night.
 
 [01:50:32] Art Bell:  
 Yep. Well, again, you know, there's something about those who take their own lives. I don't know what. I just know there is something different, and by percentage, there are many more of them than of others, and I don't know what that means.

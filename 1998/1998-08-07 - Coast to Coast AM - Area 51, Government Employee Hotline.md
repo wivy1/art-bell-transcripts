@@ -916,7 +916,7 @@ Yeah. Well, you know, I'm here to tell you one thing. I've never in my life seen
 Like a star.
 
 [00:43:02] Caller 7 (Fred):  
-Like a star, but it was that at sundown, and I figured, well, maybe this might be a satellite, for instance. But there were five of them, and there were sort of three of them were abreast, two of them were trailing, and they went from horizon to say mid horizon or mid vertical sky, yes, in about well maybe fifteen to twenty seconds, and then we were looking at and saying, "Boy, this is really something. We've never seen anything quite like five satellites grouped like this." And then the two that were trailing did a ninety degree and went to the east.
+Like a star, but it was that at sundown, and I figured, well, maybe this might be a satellite, for instance. But there were five of them, and there were sort of three of them were abreast, two of them were trailing, and they went from horizon to say mid horizon or mid vertical sky, yes, in about well maybe fifteen to twenty seconds, and then we were looking at and saying, "Boy, this is really something. We've never seen anything quite like five satellites grouped like this." And then the two that were trailing did a 90 degree and went to the east.
 
 [00:43:40] Art Bell:  
 Huh. Satellites don't do that.

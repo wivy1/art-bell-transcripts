@@ -171,7 +171,7 @@ Okay,
 Continue. You're frozen.
 
 [00:17:34] Adam Ambrose:  
-Well, so I'm essentially paralyzed. I mean, I can't move-not just paralyzed with fear, but physically can't move my legs, like a statue. So this is something. Also, again, I've experienced that before, so I wasn't particularly alarmed by that aspect of it. But this creature got very close to me, and the translucent ball dissipated. It disappeared, and the creature was just standing in front of me. I mean, two feet in front of me.
+Well, so I'm essentially paralyzed. I mean, I can't move-not just paralyzed with fear, but physically can't move my legs, like a statue. So this is something. Also, again, I've experienced that before, so I wasn't particularly alarmed by that aspect of it. But this creature got very close to me, and the translucent ball dissipated. It disappeared, and the creature was just standing in front of me. I mean, 2 feet in front of me.
 
 [00:18:10] Art Bell:  
 Holy mackerel!

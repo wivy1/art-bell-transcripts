@@ -476,7 +476,7 @@ No, that's going to be that was going to be my next point.
 I mean, you know, you'd be knocking on the door and there'd be no answer.
 
 [00:36:01] Caller 9:  
-Oh, absolutely not. I mean, and they when they televised this and they talked about how this underground installation was for the Congress and the presidential people and how they had enough food and water the last twenty five years down there. They had pools. They had electric subways
+Oh, absolutely not. I mean, and they when they televised this and they talked about how this underground installation was for the Congress and the presidential people and how they had enough food and water the last 25 years down there. They had pools. They had electric subways
 
 [00:36:19] Art Bell:  
 Hardened against brimstone.
@@ -575,7 +575,7 @@ Sure.
 When's your mom going to be on again?
 
 [00:39:20] Art Bell:  
-Well, when she gets out this way, you know, she lives three thousand miles away.
+Well, when she gets out this way, you know, she lives 3,000 miles away.
 
 [00:39:25] Caller 11 (Jesse):  
 Well, start nagging her.
@@ -614,7 +614,7 @@ I just wondered if you know. I mean, I've listened quite a bit.
 I don't think the ETs need any sort of planetary lineup to make a showing if they want to.
 
 [00:40:53] Caller 12 (John):  
-Oh, I agree with that. I was just wondering if the number of sightings and a sense of frequency. I mean, what was it last night? They said something about something was tracked and it was twenty five miles long or something.
+Oh, I agree with that. I was just wondering if the number of sightings and a sense of frequency. I mean, what was it last night? They said something about something was tracked and it was 25 miles long or something.
 
 [00:41:11] Art Bell:  
 Yes.
@@ -680,7 +680,7 @@ Very dense snow. I'll tell you that.
 You were far enough north, weren't you, that the great ice storm missed you.
 
 [00:47:38] Stanton Friedman:  
-Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in eighteen years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it. Wow! And people worry about that, but we did not lose power. Over four hundred thousand people in Maine did, and of course Quebec and Ontario had over a million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
+Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in eighteen years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it. Wow! And people worry about that, but we did not lose power. Over 400,000 people in Maine did, and of course Quebec and Ontario had over a million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
 
 [00:48:16] Art Bell:  
 I'll tell you, it really has, and it's clobbering California right now.
@@ -752,7 +752,7 @@ Well, the show about abductions. What I was told actually was that Dick Clark Pr
 You didn't like that, did you?
 
 [00:56:03] Stanton Friedman:  
-Well, I was. I spent three days of my life. I was interviewed for three hours. They used, I would say, thirty seconds, not quite, of my interview. People acted. I got a lot of email as a result of this program. As if the interviewee has all kinds of control, knows everything in advance. That's nonsense. Never happens that way. And even when you're live, I was on. I've been on loads of programs, but Nightline, for example, a very respectable program. Oh yes, the program was to be about the UFO cover-up, the cosmic Watergate. I was on to be on with Philip Klass, who says there ain't none, if you will. I'm going in with my blacked-out government documents from the National Security Agency and the CIA. They would not allow me to bring those on camera, even though the show is about cover-up, and these prove that there is one. I argued for several minutes, but you don't win.
+Well, I was. I spent three days of my life. I was interviewed for three hours. They used, I would say, 30 seconds, not quite, of my interview. People acted. I got a lot of email as a result of this program. As if the interviewee has all kinds of control, knows everything in advance. That's nonsense. Never happens that way. And even when you're live, I was on. I've been on loads of programs, but Nightline, for example, a very respectable program. Oh yes, the program was to be about the UFO cover-up, the cosmic Watergate. I was on to be on with Philip Klass, who says there ain't none, if you will. I'm going in with my blacked-out government documents from the National Security Agency and the CIA. They would not allow me to bring those on camera, even though the show is about cover-up, and these prove that there is one. I argued for several minutes, but you don't win.
 
 [00:57:02] Art Bell:  
 What did they say?
@@ -908,7 +908,7 @@ Well, we're going to deal with the large-scale scientific studies. We will prove
 Wow.
 
 [01:11:43] Stanton Friedman:  
-Undoubtedly. Well, I know where it is. I'll undoubtedly show the kind of accelerations people can withstand, contrary to the opinions of the noisy negativists. We'll make sure people know what's been going on. I did a show in England on June 27th, three days after the crash test dummies, the time travelers were announced. It was called the Strange but True. There were three of us on the good guys versus three bad guys, if you will. It was set up as a debate. It wasn't. It was clips and live interviews. There were debunkers at the studio and so forth. All during the show, this illustrates the major impact that Air Force explanation. All during the show, you could call one number to say yes, and another one no to the question, "Do you think aliens have visited Earth?" Now, a hundred thousand people registered their votes. This was on the independent television network all over England. 92% said yes. That's an overwhelming kind of number, you know.
+Undoubtedly. Well, I know where it is. I'll undoubtedly show the kind of accelerations people can withstand, contrary to the opinions of the noisy negativists. We'll make sure people know what's been going on. I did a show in England on June 27th, three days after the crash test dummies, the time travelers were announced. It was called the Strange but True. There were three of us on the good guys versus three bad guys, if you will. It was set up as a debate. It wasn't. It was clips and live interviews. There were debunkers at the studio and so forth. All during the show, this illustrates the major impact that Air Force explanation. All during the show, you could call one number to say yes, and another one no to the question, "Do you think aliens have visited Earth?" Now, 100,000 people registered their votes. This was on the independent television network all over England. 92% said yes. That's an overwhelming kind of number, you know.
 
 [01:12:48] Art Bell:  
 More support than our president has.
@@ -992,7 +992,7 @@ Otherwise, the tests were meaningless.
 Of course,
 
 [01:20:09] Stanton Friedman:  
-And the picture shows the crash test dummy actually being a little taller than he was, about six feet,
+And the picture shows the crash test dummy actually being a little taller than he was, about 6 feet,
 
 [01:20:15] Art Bell:  
 What? It was about six feet.
@@ -1073,7 +1073,7 @@ My guest is a real nuclear physicist.
 Back. Stan, we were talking about Roswell and what was real about Roswell. Have you read the Philip J. Corso book?
 
 [01:29:45] Stanton Friedman:  
-Yes, I have. Of course, I've met the Corso and Bill Birnes. A fairly negative response. I mean, first as a physicist, I'm offended by no references, most of anything, some inconsistencies from place to place. Second, the checking I've done hasn't given me a lot of faith in things. For example, on a radio program, not yours, I asked Colonel Corso. I said, "How is it that you know the exact date, July sixth, when you saw that body at Fort Belvedere?" You know, well, I know when I was transferred to Fort Riley. Well, that was March or April. That doesn't. Members of the control group, the Majestic Twelve group. Well, we had about a dozen boards connected with the National Security Council at that time. Well, this wasn't a group that met, you know, Thursdays for lunch. I think he got it from my book, or Birnes did. When he was in Italy, according to two Italian researchers, they told me this in Brazil. It's been a busy year. He spent I don't know ten days over there. He told them that he. If you look at his military record, no room in there. He was mixed up with missile battalions. I checked with Sandia, both the military and the lab side. Ain't listed there. You know, my buddy Wilbert Smith, the Canadian. Wilbert died of a brain tumor in the early '60s. Wilbert was at the Department of Transport. He wasn't in the military. How could that be? In other words, and there were a number of other claims being you know what's the basis. Also, the whole book is predicated basically that on the notion that Corso wound up saving the world single-handedly. It almost says that in the language. But not until after he got involved, which was 1961, and frankly, what happened between one, the people who were members of that control group weren't do nothing type people. They were exactly the opposite. So I accept the basic notion, and I talk about it in my book, Top Secret/MAJIC, that what he says that you would sort of slip it into industry. Right. It's a simple thing to do. You give some people new things to work with. Let them think it's a Russian stuff. That part I don't object to, but the absence of any activity from '47 to '61 also. He claims he was head of the foreign technology group of the army under General Trudeau. I've got a roster from the army archives of all the people under Trudeau. It's I don't know four pages long. There were only two people in the foreign technology group. He was the junior officer. The senior officer unfortunately just died within the last several months. Never had a chance to talk to him. He was ill and in the hospital and so forth. But he was. There were two people in the group, and he was the junior officer. So it seemed he ended his role in whatever he did, and so I'm still-it's in my gray basket at best. A lot of deception. I think it was an exploitation book. That's about the best I can say. Right.
+Yes, I have. Of course, I've met the Corso and Bill Birnes. A fairly negative response. I mean, first as a physicist, I'm offended by no references, most of anything, some inconsistencies from place to place. Second, the checking I've done hasn't given me a lot of faith in things. For example, on a radio program, not yours, I asked Colonel Corso. I said, "How is it that you know the exact date, July sixth, when you saw that body at Fort Belvedere?" You know, well, I know when I was transferred to Fort Riley. Well, that was March or April. That doesn't. Members of the control group, the Majestic Twelve group. Well, we had about a dozen boards connected with the National Security Council at that time. Well, this wasn't a group that met, you know, Thursdays for lunch. I think he got it from my book, or Birnes did. When he was in Italy, according to two Italian researchers, they told me this in Brazil. It's been a busy year. He spent I don't know 10 days over there. He told them that he. If you look at his military record, no room in there. He was mixed up with missile battalions. I checked with Sandia, both the military and the lab side. Ain't listed there. You know, my buddy Wilbert Smith, the Canadian. Wilbert died of a brain tumor in the early '60s. Wilbert was at the Department of Transport. He wasn't in the military. How could that be? In other words, and there were a number of other claims being you know what's the basis. Also, the whole book is predicated basically that on the notion that Corso wound up saving the world single-handedly. It almost says that in the language. But not until after he got involved, which was 1961, and frankly, what happened between one, the people who were members of that control group weren't do nothing type people. They were exactly the opposite. So I accept the basic notion, and I talk about it in my book, Top Secret/MAJIC, that what he says that you would sort of slip it into industry. Right. It's a simple thing to do. You give some people new things to work with. Let them think it's a Russian stuff. That part I don't object to, but the absence of any activity from '47 to '61 also. He claims he was head of the foreign technology group of the army under General Trudeau. I've got a roster from the army archives of all the people under Trudeau. It's I don't know four pages long. There were only two people in the foreign technology group. He was the junior officer. The senior officer unfortunately just died within the last several months. Never had a chance to talk to him. He was ill and in the hospital and so forth. But he was. There were two people in the group, and he was the junior officer. So it seemed he ended his role in whatever he did, and so I'm still-it's in my gray basket at best. A lot of deception. I think it was an exploitation book. That's about the best I can say. Right.
 
 [01:33:11] Art Bell:  
 Well, if there really was a crash at Roswell, on a recovery of a craft and body, we saw a technology to back engineer and examine.
@@ -1085,7 +1085,7 @@ Oh yes, of course, of course, no question about it. Now remember, some people ha
 That brings us to some of the stuff that was sent to me. You know, this bismuth magnesium stuff. Nobody, as you know, has they can't grow it, they can't reproduce it at all, and it remains, by the way, to this day, very much a mystery. As you know, Linda Howe has really gone to work on this.
 
 [01:35:05] Stanton Friedman:  
-Yeah, yeah, and you know the one kicker you need is is it something from a highly classified military project? Now, when I say the cost It's important for cars, but if it's part of a laser weapon system or a nuclear weapon system, a the general world would never know about it, and b cost doesn't really matter. So that's one of the kickers that anything new and really different, and certainly bismuth and magnesium is different. If it were part of a military thing, you'd never know about it. You know, you'd have no reference point. But the reason to prove something is extraterrestrial, not so. No, not so. I mean, look at all the look. Look at superconductors. They're weird materials: yttrium, barium, strontium oxides with copper. I mean, it's crazy. But all those elements are from you know, and so and look at today's micro integrated circuits, you know the Pentium business, that whole thing. If you took some of this stuff fifty years ago, you couldn't analyze it. You certainly couldn't duplicate it.
+Yeah, yeah, and you know the one kicker you need is is it something from a highly classified military project? Now, when I say the cost It's important for cars, but if it's part of a laser weapon system or a nuclear weapon system, a the general world would never know about it, and b cost doesn't really matter. So that's one of the kickers that anything new and really different, and certainly bismuth and magnesium is different. If it were part of a military thing, you'd never know about it. You know, you'd have no reference point. But the reason to prove something is extraterrestrial, not so. No, not so. I mean, look at all the look. Look at superconductors. They're weird materials: yttrium, barium, strontium oxides with copper. I mean, it's crazy. But all those elements are from you know, and so and look at today's micro integrated circuits, you know the Pentium business, that whole thing. If you took some of this stuff 50 years ago, you couldn't analyze it. You certainly couldn't duplicate it.
 
 [01:36:15] Art Bell:  
 Be magic.
@@ -1238,7 +1238,7 @@ Yeah, they're finding that out in California right now.
 Yeah. How big are the waves? I saw a picture in the paper that's scary.
 
 [01:55:00] Art Bell:  
-I live there. I never saw waves like that. Thirty feet, Stan. East of the Rockies, you're on the air with Stanton Friedman. Good morning.
+I live there. I never saw waves like that. 30 feet, Stan. East of the Rockies, you're on the air with Stanton Friedman. Good morning.
 
 [01:55:06] Caller 14:  
 Hello. Hello. I have a question about the American Computer Company, Jack Shulman, and his confrontation with Bell Labs and AT&T about the origin of the transistor. Do you have anything to add about that?
@@ -1289,10 +1289,10 @@ Yeah.
 And of course, the French developed the Concorde, and the Russians copied the Concorde. It was called the Concordski or something like that. And they did not successfully a whole lot of them. Even blueprints in front of them that they had, spirited out of France, they couldn't get it right.
 
 [01:59:52] Stanton Friedman:  
-I'm not surprised at that. And you know, one thing they did do well, they sort of copied a B-29 after the war, National Security Council meetings in the late '40s and early '50s were very concerned because here they were flying all these bombers that were you know Chinese copies. They had a B-29, very advanced technology. And you know it's easy to say, well, let me see, here's an engine. Yeah, I can make one like that. Well, it takes materials that can stand high temperature, for example. How do you make those to tight tolerances? The old joke used to be Army equipment cost you a buck a pound, and Air Force equipment cost you fifty bucks a pound because the cheaper stuff that you know is in our life that is quite remarkable by yesterday's standards. I got a computer on my desk that people would have killed for. You what? Ten years ago.
+I'm not surprised at that. And you know, one thing they did do well, they sort of copied a B-29 after the war, National Security Council meetings in the late '40s and early '50s were very concerned because here they were flying all these bombers that were you know Chinese copies. They had a B-29, very advanced technology. And you know it's easy to say, well, let me see, here's an engine. Yeah, I can make one like that. Well, it takes materials that can stand high temperature, for example. How do you make those to tight tolerances? The old joke used to be Army equipment cost you a buck a pound, and Air Force equipment cost you fifty bucks a pound because the cheaper stuff that you know is in our life that is quite remarkable by yesterday's standards. I got a computer on my desk that people would have killed for. You what? 10 years ago.
 
 [02:00:46] Art Bell:  
-Yes. Now, now we're on the edge of the Pentium II 333-megahertz processor. Yeah. Speeds are doubling every eighteen months. Storage.
+Yes. Now, now we're on the edge of the Pentium II 333-megahertz processor. Yeah. Speeds are doubling every 18 months. Storage.
 
 [02:00:55] Stanton Friedman:  
 And I'm lucky to make Pentium chips, isn't though?
@@ -1400,7 +1400,7 @@ Now, if we put anywhere near that effort into sort of a grand jury on UFOs, we'd
 Well, if you were to try to blow the lid off of all of this, Stan, how would you do it? You talk about the cosmic conspiracy.
 
 [02:11:48] Stanton Friedman:  
-Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than twenty five years old, unless the agencies will all be declassified. More than twenty-five years old, and April of two thousand. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told sixteen people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
+Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than twenty five years old, unless the agencies will all be declassified. More than twenty-five years old, and April of two thousand. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told 16 people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
 
 [02:12:37] Art Bell:  
 Wow.
@@ -1436,7 +1436,7 @@ Yeah, I would hope so. Thousands of pictures of extraterrestrial stuff. Well, ce
 About that, yes,
 
 [02:15:03] Stanton Friedman:  
-Some number like that. Let's say five million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that Fifties were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over sixty thousand feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
+Some number like that. Let's say five million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that Fifties were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over 60,000 feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
 
 [02:15:43] Art Bell:  
 Nor have I.
@@ -1502,7 +1502,7 @@ Oh yes, very much so, and I've spent a lot of time with some of the big wheels. 
 Oh yes,
 
 [02:21:44] Stanton Friedman:  
-And that offers the hope of I'll call it a genetic cure. That's a very simplistic phrase, but you know what I mean of fixing what nature didn't do right. And so, if you're going to do a survey of a planet looking for a new genetic material, and B, so that you've got something that the locals might want, you got to pick up an awful large number of samples to get all the crazy gene or that gene or the other gene. And for example, a hemophilia, one in five thousand males has it. If you only pick up three hundred people, you're missing the course of other genetic diseases. So, you know, I can imagine when the big day comes, they say, "Okay, guys, we know how to cure your diseases." In doing that until you can feed your people. Obviously, and you idiots haven't learned to do that. You're spending your money on weapons. I'd be with people. That might be one reason for abducting people. Another grad student studying the behavior of Earthlings. You have a lot of stories of people being shown, I'll call it pictures. That's a crude way of saying it. Scenes, if you will, and getting their reactions. Maybe they're the alien psychologists trying to understand what makes these people tick. You know, this is a strange planet. There's a lot of weird behavior. We let 35,000 children die every day. That was the number as of two, three years needlessly from preventable disease and starvation, and we spend three quarters of a trillion dollars a year. We earthlings on things military. What's wrong with these people?
+And that offers the hope of I'll call it a genetic cure. That's a very simplistic phrase, but you know what I mean of fixing what nature didn't do right. And so, if you're going to do a survey of a planet looking for a new genetic material, and B, so that you've got something that the locals might want, you got to pick up an awful large number of samples to get all the crazy gene or that gene or the other gene. And for example, a hemophilia, one in five thousand males has it. If you only pick up 300 people, you're missing the course of other genetic diseases. So, you know, I can imagine when the big day comes, they say, "Okay, guys, we know how to cure your diseases." In doing that until you can feed your people. Obviously, and you idiots haven't learned to do that. You're spending your money on weapons. I'd be with people. That might be one reason for abducting people. Another grad student studying the behavior of Earthlings. You have a lot of stories of people being shown, I'll call it pictures. That's a crude way of saying it. Scenes, if you will, and getting their reactions. Maybe they're the alien psychologists trying to understand what makes these people tick. You know, this is a strange planet. There's a lot of weird behavior. We let 35,000 children die every day. That was the number as of two, three years needlessly from preventable disease and starvation, and we spend three quarters of a trillion dollars a year. We earthlings on things military. What's wrong with these people?
 
 [02:23:24] Art Bell:  
 Are you familiar with Professor Michio Kaku?

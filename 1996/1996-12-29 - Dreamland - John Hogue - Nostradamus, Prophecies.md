@@ -131,7 +131,7 @@ I'm in Seattle.
 Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has been.
 
 [00:18:17] John Hogue:  
-I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
+I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like 2 feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
 And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly.
@@ -322,7 +322,7 @@ Well, it is a it's the question of the cart or the horse. Although the Book of R
 John, do you believe the Antichrist lives now?
 
 [00:46:01] John Hogue:  
-The Antichrist is, I see it is, is that which chooses not to grow, and I see the Messiah as the collective consciousness, the will to become human beings. I don't see it as personifications. I think that's where a lot of people may miss what's coming because. Jesus, who even quoted verbatim some of Buddha's ideas like doing to others what you haven't done to you, comes. It was totally not in the mainstream's agenda. And now what we have is people, collectively in the mainstream, expecting a Jesus Christ from two thousand years ago to basically come again. And as all too predictable, the vast majority of people will miss the actual event because of their prejudice.
+The Antichrist is, I see it is, is that which chooses not to grow, and I see the Messiah as the collective consciousness, the will to become human beings. I don't see it as personifications. I think that's where a lot of people may miss what's coming because. Jesus, who even quoted verbatim some of Buddha's ideas like doing to others what you haven't done to you, comes. It was totally not in the mainstream's agenda. And now what we have is people, collectively in the mainstream, expecting a Jesus Christ from 2,000 years ago to basically come again. And as all too predictable, the vast majority of people will miss the actual event because of their prejudice.
 
 [00:47:00] Art Bell:  
 East of the Rockies, you're on the air with John Hogue. Good evening.

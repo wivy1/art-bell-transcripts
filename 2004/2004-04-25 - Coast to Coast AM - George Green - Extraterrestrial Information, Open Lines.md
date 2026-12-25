@@ -1949,7 +1949,7 @@ I didn't find anything odd about your guest. I mean, I hear Republican whitejock
 Well, it wasn't so much his politics at all, as it was the disjointed manner in which the presentation was made.
 
 [01:53:49] Caller 19 (Steve):  
-Well, he sure seemed to have a problem with Democrats. But the reason I was calling, as long as a kid growing up here in the '70s and '80s, I used to lie on my back and watch the military plane fly over, and they would leave a contrail, and the contrail looked to be about two inches trailing behind the plane, and you could tell they were military planes because
+Well, he sure seemed to have a problem with Democrats. But the reason I was calling, as long as a kid growing up here in the '70s and '80s, I used to lie on my back and watch the military plane fly over, and they would leave a contrail, and the contrail looked to be about 2 inches trailing behind the plane, and you could tell they were military planes because
 
 [01:54:12] Art Bell:  
 You mean your observation of it at ground level, right?

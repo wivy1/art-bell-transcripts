@@ -326,7 +326,7 @@ Yes, I have, Art. In fact, I took it to the- I went to the wife. Took the wife t
 What does she say?
 
 [00:37:39] Caller 4 (Don):  
-She never even noticed it until I mentioned it to her. But I went over. I live six miles away. I went over to where I took it to have it tested today. And I was in there talking to the people, and they said, "Well, we'll send it to OSU and have it tested." And I walked out of the doors, walked out to the parking lot, looked at all the cars in the parking lot, and I walked back in there. I said, "Can one of you people come out here, please, and look at these cars?"
+She never even noticed it until I mentioned it to her. But I went over. I live 6 miles away. I went over to where I took it to have it tested today. And I was in there talking to the people, and they said, "Well, we'll send it to OSU and have it tested." And I walked out of the doors, walked out to the parking lot, looked at all the cars in the parking lot, and I walked back in there. I said, "Can one of you people come out here, please, and look at these cars?"
 
 [00:38:06] Art Bell:  
 Yeah.

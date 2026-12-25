@@ -410,7 +410,7 @@ Yeah, Art. My name's Eric. I'm in East Missoula, Montana.
 Yes, Eric.
 
 [00:35:22] Caller 7 (Eric):  
-Back about twelve years ago, I, me and my dad and a close family friend of ours were traveling back to my hometown of Troy, and we saw something that maybe you could shed some light on because I know that you got a lot of UFO experience there with you.
+Back about 12 years ago, I, me and my dad and a close family friend of ours were traveling back to my hometown of Troy, and we saw something that maybe you could shed some light on because I know that you got a lot of UFO experience there with you.
 
 [00:35:40] Art Bell:  
 Not really. I mean, I've talked about the subject a great deal and seen a couple. That's about it.

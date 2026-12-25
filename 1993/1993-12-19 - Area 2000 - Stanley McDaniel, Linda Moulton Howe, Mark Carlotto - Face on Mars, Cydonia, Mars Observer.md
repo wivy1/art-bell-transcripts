@@ -315,7 +315,7 @@ Vincent DiPietro and Gregory Molenaar and Dr. John Brandenburg, who are another 
 I'm not totally familiar with all of the objects that are there. Are there any what would appear to be classic pyramids?
 
 [00:32:48] Stanley McDaniel:  
-Well, there is a group of faceted objects. Facets, in other words, they have sides that seem to be fairly regular, like pyramids, about eight miles west of the face, and then south of the face, and south of that group, which is called the city, is the huge object called the D&M pyramid, which also appears to have evenly faceted sides.
+Well, there is a group of faceted objects. Facets, in other words, they have sides that seem to be fairly regular, like pyramids, about 8 miles west of the face, and then south of the face, and south of that group, which is called the city, is the huge object called the D&M pyramid, which also appears to have evenly faceted sides.
 
 [00:33:18] Art Bell:  
 The reason I pursued that is because, of course, the pyramids in Egypt were mathematically quite precise, and I think oriented in a mathematically precise manner.

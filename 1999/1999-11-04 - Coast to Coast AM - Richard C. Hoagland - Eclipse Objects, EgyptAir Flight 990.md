@@ -394,7 +394,7 @@ Yeah.
 And if there was no Arctic, then the world must have been mostly water.
 
 [00:36:11] Caller 2 (Eric):  
-Well, unless there was some Arctic at another point on Earth. Well, you see, right now at the moment the Arctic is actually rebounding. The land I'm sitting on right now is is rising at about the rate of about four inches a year. Better than sinking. Yeah, but they say the southern part of the of the continent, more closer to where you are, is actually sinking. I'm sinking. Well, not where you are, but actually further south. Much further south. Pretty far south.
+Well, unless there was some Arctic at another point on Earth. Well, you see, right now at the moment the Arctic is actually rebounding. The land I'm sitting on right now is is rising at about the rate of about 4 inches a year. Better than sinking. Yeah, but they say the southern part of the of the continent, more closer to where you are, is actually sinking. I'm sinking. Well, not where you are, but actually further south. Much further south. Pretty far south.
 
 [00:36:37] Art Bell:  
 How far south?

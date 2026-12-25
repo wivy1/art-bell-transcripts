@@ -3131,7 +3131,7 @@ Because I cared more for the animals I had at that time. I had one cow and one h
 Yeah, but again, sir, let's be realistic here. In a courtroom, assuming that any judge would ever let you bring a cow into the courtroom, how would the cow act as a character witness for you?
 
 [02:55:04] Caller 43:  
-To prove a point that I care more for my animals than for measly four hundred dollars that was stolen out of the store.
+To prove a point that I care more for my animals than for measly $400 that was stolen out of the store.
 
 [02:55:12] Art Bell:  
 Oh boy, I'll tell you.

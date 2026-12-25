@@ -1500,7 +1500,7 @@ Well, I think that Rare Earth and this whole idea is certainly an end member tha
 Okay, but even critical evaluation might include the following: any life sufficiently advanced to get here might well only study us, accounting for the sightings, the mutilations, the abductions, the sorts of things that we do hear about. It might account for that. I mean, they wouldn't necessarily make contact with us. They might only sort of monitor us and consider that we're going to blow ourselves to pieces more than likely, or you know the climate will get us, or whatever. That we won't make it.
 
 [02:24:08] Peter Ward:  
-Yeah, that's one point of view. But something just happened two weeks ago that made me really wonder even about any of the sightings. We just spotted an asteroid that whizzed by, as you know, and it was only thirty meters across.
+Yeah, that's one point of view. But something just happened two weeks ago that made me really wonder even about any of the sightings. We just spotted an asteroid that whizzed by, as you know, and it was only 30 meters across.
 
 [02:24:20] Art Bell:  
 Right.
@@ -1512,7 +1512,7 @@ Now to see something that is between us and the moon-that's a long distance away
 Yes.
 
 [02:24:27] Peter Ward:  
-Indicates that our ability and our looking in space is unbelievable. Spaceships smaller than thirty meters-it's hard for me to imagine tiny little spaceships. In other words, if they were out there, we would see them. There would be record of this. So to get around that, you almost have to invoke really far out energy.
+Indicates that our ability and our looking in space is unbelievable. Spaceships smaller than 30 meters-it's hard for me to imagine tiny little spaceships. In other words, if they were out there, we would see them. There would be record of this. So to get around that, you almost have to invoke really far out energy.
 
 [02:24:48] Art Bell:  
 You don't have to invoke so much. No, you don't. Look, we can make aircraft that are almost completely stealthy. They're stealthy to radar. They're on the verge, if not already, making an invisible to the eye craft. So you don't have to think too many generations ahead in technological advancement to imagine that they can hide from us if they wanted to.

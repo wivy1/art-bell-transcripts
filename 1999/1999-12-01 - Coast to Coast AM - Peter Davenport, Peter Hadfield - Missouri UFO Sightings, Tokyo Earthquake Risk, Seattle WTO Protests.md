@@ -1201,7 +1201,7 @@ Were not arrested. For for hours last night, they let 200 people run rampant in 
 Well, you see, that's what I was complaining about, in essence, with regard to the coverage. Again and again, all they show is the violence, the tear gas, the looting, that whatever, the breaking, the vandalism, all of that. That's all they show, and they ignore the issues behind the gazillions of people who protested peacefully, who really want a voice in what's going on, and that's the real issue. And they're just sliding right by that, and they're feeding us this violence again and again and again.
 
 [02:16:59] Caller 5:  
-It is now illegal to buy a gas mask in Seattle. You will be fined five hundred dollars and put in jail for up to six months for possessing one in the downtown area.
+It is now illegal to buy a gas mask in Seattle. You will be fined $500 and put in jail for up to six months for possessing one in the downtown area.
 
 [02:17:08] Art Bell:  
 Really?

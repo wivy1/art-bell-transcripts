@@ -730,7 +730,7 @@ But if the the moon is is two weeks later at apogee, the far point, rather than 
 All right, look, let's get back to it because they want to hear it. So you've given us a window now through the sixth of July, a particularly dangerous time, and you predict to occur within this time the following:
 
 [00:47:04] Jim Berkland:  
-A three and a half to six magnitude earthquake, and people, you don't necessarily focus on the six; you can focus at the lesser. Within seventy miles, one degree of San Jose; within one hundred and forty miles of Los Angeles; within seventy miles of Seattle; and somewhere around the Pacific Ring of Fire, expect a major quake, a seven or better.
+A three and a half to six magnitude earthquake, and people, you don't necessarily focus on the six; you can focus at the lesser. Within 70 miles, 1 degree of San Jose; within 140 miles of Los Angeles; within 70 miles of Seattle; and somewhere around the Pacific Ring of Fire, expect a major quake, a seven or better.
 
 [00:47:29] Art Bell:  
 So, and that could be our part of the Ring of Fire

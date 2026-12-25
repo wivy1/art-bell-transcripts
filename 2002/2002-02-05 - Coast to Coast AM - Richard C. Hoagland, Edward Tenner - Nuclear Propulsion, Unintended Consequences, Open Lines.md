@@ -1562,7 +1562,7 @@ I'm inclined to agree. What I did is I put an external antenna on it, and I'm ta
 Well, there you go.
 
 [01:43:44] Caller 10 (Dennis):  
-Isn't that crazy? Yeah. Anyway, the reason I called, sir, is that back in it was either '79 or '80. I lived over in the San Francisco Bay Area, Silicon Valley. I was driving to work, and every time I tell this story, people think I'm nuts. But I thought if anyone, and maybe you've got some information on this. All right. I was driving to work about a three-mile stretch, and I looked over. I was doing about fifty, fifty-five in my car. I looked off to the left, and about thirty feet off the ground was a round sphere. Is the best way to describe it, like a round ball that was chrome in color. That looked about to be maybe twice to three times the size of a basketball.
+Isn't that crazy? Yeah. Anyway, the reason I called, sir, is that back in it was either '79 or '80. I lived over in the San Francisco Bay Area, Silicon Valley. I was driving to work, and every time I tell this story, people think I'm nuts. But I thought if anyone, and maybe you've got some information on this. All right. I was driving to work about a three-mile stretch, and I looked over. I was doing about fifty, fifty-five in my car. I looked off to the left, and about 30 feet off the ground was a round sphere. Is the best way to describe it, like a round ball that was chrome in color. That looked about to be maybe twice to three times the size of a basketball.
 
 [01:44:31] Art Bell:  
 Mm-hmm.

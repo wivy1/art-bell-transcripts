@@ -165,7 +165,7 @@ Well, as it turns out, you have to understand a little background on this. I'm a
 All right, what did you look Back up? What did you see exactly?
 
 [00:28:15] John Velez:  
-Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't hurt your eyes to look at it. About oh god, maybe thirty feet long and fifteen feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
+Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't hurt your eyes to look at it. About oh god, maybe 30 feet long and 15 feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
 
 [00:28:44] Art Bell:  
 Over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
@@ -1027,7 +1027,7 @@ Right, right. And ran outside and and sitting you know standing next to this til
 Oh no rise and fall
 
 [01:46:46] Charles Watson:  
-As each wave passed by and then and as they passed by me it was almost like I was surfing and we were about fifty miles maybe sixty miles from the epicenter and
+As each wave passed by and then and as they passed by me it was almost like I was surfing and we were about 50 miles maybe 60 miles from the epicenter and
 
 [01:46:57] Art Bell:  
 As a geologist you're sort of dispassionately standing there going cool

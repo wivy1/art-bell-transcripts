@@ -560,7 +560,7 @@ There's a Chinese general involved in this. He's an unindicted co-conspirator. O
 Well, again, my point though, I can see I can see how far they would go, and then I can also see that if they went past a certain point, they would trigger what would hurt them. It would be devastating to their economy, and they are concerned about their economy.
 
 [01:06:36] Charles R. Smith:  
-There's no doubt about that, but they don't believe that we would ever do it. They hold one trillion dollars in Treasury bills. They know full well that if we start playing these little games with let's dance around the maypole and what can we cut off today, all they have to do is start dumping treasury bills.
+There's no doubt about that, but they don't believe that we would ever do it. They hold $1 trillion in Treasury bills. They know full well that if we start playing these little games with let's dance around the maypole and what can we cut off today, all they have to do is start dumping treasury bills.
 
 [01:06:57] Charles R. Smith:  
 So at their highest level, they certainly do not believe in at any one point, and we're not reinforcing any sort of strong message back to them.

@@ -2281,7 +2281,7 @@ Hi. Good morning. I have a question for Ed. He mentioned earlier about IRS possi
 Well, those records are really stored at the county level, and they're first put on microfiche or microfilm. The court record, both at the local police level and maybe at the national level, which is the National Crime Information Center may get screwed up for a short while, but the actual record itself, which exists in the county, is going to be there, and you know will be kept more or less as a hard copy. But the system could go down, and they could lose. And many states have lost a great deal of their criminal histories that they had on computer.
 
 [02:36:09] Caller 14 (Angela):  
-Okay, I don't have a criminal history myself, but the reason I'm asking, my husband is originally from Mexico, and he applied for permanent residency here after we married. And he, one of the requirements to prove, he had to have a background check and all of this, and he needed to show an arrest record if he had had one, and he had had a DUI like ten years ago. They had to look this up in their computers at the courthouse here, and they could only go back five years.
+Okay, I don't have a criminal history myself, but the reason I'm asking, my husband is originally from Mexico, and he applied for permanent residency here after we married. And he, one of the requirements to prove, he had to have a background check and all of this, and he needed to show an arrest record if he had had one, and he had had a DUI like 10 years ago. They had to look this up in their computers at the courthouse here, and they could only go back five years.
 
 [02:36:42] Edmund Pankau:  
 Right.

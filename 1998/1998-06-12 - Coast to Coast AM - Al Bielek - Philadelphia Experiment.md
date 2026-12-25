@@ -1808,7 +1808,7 @@ Yeah.
 You think they're pompous?
 
 [02:02:32] Caller 22 (Jim):  
-A little bit and condescending, from what I've heard. Been listening to you about two months now, and they've got to get to the mainstream press deals in the here and now. They don't understand or don't see what the relevance is to what happened ten thousand years ago to our lives today. In other words, news is north, east, south, and west, as you know.
+A little bit and condescending, from what I've heard. Been listening to you about two months now, and they've got to get to the mainstream press deals in the here and now. They don't understand or don't see what the relevance is to what happened 10,000 years ago to our lives today. In other words, news is north, east, south, and west, as you know.
 
 [02:03:03] Art Bell:  
 I'm going to be doing an interview later today with the New York Times. What would you suggest I say?

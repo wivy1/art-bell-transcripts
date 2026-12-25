@@ -398,7 +398,7 @@ Right here, Art.
 Good, good, good. All right, let me repose the question to you, and that is regarding Hubble's resolution that Hubble can resolve roughly one pixel at the distance of Mars, or about one point five miles. Would that be about right?
 
 [00:55:57] Ray Villard:  
-No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was sixty million miles away.
+No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was 60,000,000 miles away.
 
 [00:56:09] Ray Villard:  
 Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was 13 miles across.

@@ -1136,7 +1136,7 @@ And mostly your scientists and scholars who are giving the presentations, but it
 Oh?
 
 [01:14:56] Dean Radin:  
-For example, ten years ago I may have mentioned the invisible college.
+For example, 10 years ago I may have mentioned the invisible college.
 
 [01:15:03] Art Bell:  
 I think you did. Yes.

@@ -271,7 +271,7 @@ You just basically said, "Come on, we're going in."
 We're going in.
 
 [00:10:07] Dan Doty:  
-Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
+Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
 
 [00:10:47] Art Bell:  
 So that was encounter number one, huh?

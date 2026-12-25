@@ -1380,7 +1380,7 @@ I think we think so. I think we think so is the answer, Lynne.
 Yes, we absolutely do. And I think what's interesting is that what I was really interested in is scientists are finding that this idea, this quantum entanglement, where as you say, there's this instant effect of one particle on the other across all time and space. They're now finding this occurs in big things too. It occurs in atoms between atoms and molecules. And what's important about that is these are the building blocks of the real sticks and stones world we see out there. And if non-locality or entanglement occurs in that, it means it occurs in the world at large. And so we, yes, we do think that this is part of a mechanism that this is a regular part of life. It occurs in bodies, it occurs between stars, it occurs between all kinds of big things, not just in the quantum world.
 
 [02:11:36] Caller 12 (Bob):  
-It seems like there's some sort of connection I have with this show in a way too. Art, I called you four times in a row ten years ago. I tried four times, got through four times. I haven't called again until now, and I got through tonight twice. What does that say about some sort of projected intention?
+It seems like there's some sort of connection I have with this show in a way too. Art, I called you four times in a row 10 years ago. I tried four times, got through four times. I haven't called again until now, and I got through tonight twice. What does that say about some sort of projected intention?
 
 [02:11:51] Art Bell:  
 Wow, Bob, I don't know what that says. You're on the west of the Rockies line. A lot of people trying to get through on that line, so I have no idea.

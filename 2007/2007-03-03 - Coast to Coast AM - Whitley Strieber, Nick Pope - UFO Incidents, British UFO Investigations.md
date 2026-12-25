@@ -862,7 +862,7 @@ No, no, I can answer that. I have never seen or touched anything that I believe 
 All right, good enough. Let's go to Phoenix, Arizona. Matt, you're on with Nick Pope.
 
 [02:11:00] Caller 3 (Matt):  
-Hi, this is Matt from Phoenix. Yes. Good evening, gentlemen. I have a question that I've had for some 23 years now. I was standing in the middle of the desert with my dad in early early morning, and I saw a meteorite falling. And I tapped my dad and said, "Hey, look at that!" And he turned and looked and saw it. And it continued to fall until about ten degrees off of the horizon, where it made a right angle turn and continued all the way across the horizon, out of sight. And it kept its tail.
+Hi, this is Matt from Phoenix. Yes. Good evening, gentlemen. I have a question that I've had for some 23 years now. I was standing in the middle of the desert with my dad in early early morning, and I saw a meteorite falling. And I tapped my dad and said, "Hey, look at that!" And he turned and looked and saw it. And it continued to fall until about 10 degrees off of the horizon, where it made a right angle turn and continued all the way across the horizon, out of sight. And it kept its tail.
 
 [02:11:41] Art Bell:  
 Well, that was no meteor. Meteors do not make right angle turns, right, Nick?

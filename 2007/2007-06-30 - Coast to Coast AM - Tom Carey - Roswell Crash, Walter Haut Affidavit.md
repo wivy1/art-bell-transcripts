@@ -68,7 +68,7 @@ I also wanted to tell you a wild and strange story that happened to me just a li
 Really?
 
 [00:24:48] Caller 2 (Ralph):  
-Now this is it. Gets a little weirder. We're looking around, and we all of a sudden we see these weird footprints coming out of what where the fire was heading. Kind of, I guess the direction would have been heading kind of northwest. And we see a series of them. We start walking along. There's like eight feet between each one. The bottom half of this print was cloven. The top half of it was almost in a three prongs on top of a rectangle, almost like a crown.
+Now this is it. Gets a little weirder. We're looking around, and we all of a sudden we see these weird footprints coming out of what where the fire was heading. Kind of, I guess the direction would have been heading kind of northwest. And we see a series of them. We start walking along. There's like 8 feet between each one. The bottom half of this print was cloven. The top half of it was almost in a three prongs on top of a rectangle, almost like a crown.
 
 [00:25:16] Art Bell:  
 So you set something horrible loose on the world.
@@ -329,13 +329,13 @@ In in nineteen, really not then.
 Well, I don't know about. Well, how do you know? Really,
 
 [00:38:15] Art Bell:  
-I mean, sixty years ago.
+I mean, 60 years ago.
 
 [00:38:17] Caller 7:  
 Pardon?
 
 [00:38:18] Art Bell:  
-That was sixty years ago, now, sir.
+That was 60 years ago, now, sir.
 
 [00:38:21] Caller 7:  
 Yeah, I know, but you are you telling me you don't really know, Art? Nobody really knows.
@@ -953,7 +953,7 @@ So it you know, speculating along those lines, yeah, you you know, makes as much
 All right, you, I take it, are quite familiar, I hope, with Lieutenant Corso's Philip Corso's book and his testimony.
 
 [01:45:12] Tom Carey:  
-Well, it's ten years ago. I know the basics of it.
+Well, it's 10 years ago. I know the basics of it.
 
 [01:45:18] Art Bell:  
 Okay, I had the fortune to interview Colonel Corso. Oh gosh, I think a total of three or four times, perhaps, and he articulated some of the technology that he alleges he passed on from the Roswell crash to American industry. You know about all that?

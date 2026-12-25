@@ -457,7 +457,7 @@ I was researching everything I could get my hands on, from quantum physics to se
 All right, so you go to the Knights of the Temple and you're at initiation, and what does that consist of, or can you not?
 
 [00:53:51] Philip Gardiner:  
-Well, I'll tell you. No, I no, I don't go along to these things anymore whatsoever. So you know, if anybody wants to join, I'll put you in my will, and yeah, I'll tell you exactly what happened in initiation. We I turned up to this place. It was actually somebody's home, and it was out in the back garden. You could imagine this is probably about ten acres, so it's a big garden. And they've got this kind of is it's an underground sort of thing, a bit like you know the old wartime. What did you call them? They used to build them in the back gardens. I forgot what we call them now, but it's kind of a bunker in the back garden.
+Well, I'll tell you. No, I no, I don't go along to these things anymore whatsoever. So you know, if anybody wants to join, I'll put you in my will, and yeah, I'll tell you exactly what happened in initiation. We I turned up to this place. It was actually somebody's home, and it was out in the back garden. You could imagine this is probably about 10 acres, so it's a big garden. And they've got this kind of is it's an underground sort of thing, a bit like you know the old wartime. What did you call them? They used to build them in the back gardens. I forgot what we call them now, but it's kind of a bunker in the back garden.
 
 [00:54:30] Art Bell:  
 A bunker, okay.

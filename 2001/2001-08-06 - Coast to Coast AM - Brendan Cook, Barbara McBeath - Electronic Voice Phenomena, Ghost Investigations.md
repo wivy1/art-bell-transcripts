@@ -2153,7 +2153,7 @@ I do believe that there are forces out there that many people don't would not kn
 Now, is it possible that if somebody in the audience goes out to try this without the same, in quotes, healthy attitude that you all have. They might get a very different kind of response.
 
 [02:15:08] Barbara McBeath:  
-Yes, they could. But I believe that I, my own personal belief is that a actual ghost will not be the kind of entity that would throw a person ten feet. I believe that there are entities out there.
+Yes, they could. But I believe that I, my own personal belief is that a actual ghost will not be the kind of entity that would throw a person 10 feet. I believe that there are entities out there.
 
 [02:15:31] Art Bell:  
 Well, I hate to burst your bubble, and I don't want to do that. But I have interviewed a number of ghost investigators, some of the very best, frankly, and some of them have been levitated off the floor. Others have had pretty horrific things done to them, and I'm sure in the field you've heard these stories. So it may not have happened to you, you know what happens.

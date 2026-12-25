@@ -1160,7 +1160,7 @@ Find out where how to get to Manastash Road, and go up towards the mountain. You
 Yes,
 
 [01:26:34] Red Elk:  
-Look and watch for about eight miles. Then start looking to your left. Well, first off to your right, you'll see a tiny little corral, and immediately after the corral, a bridge going over the Manastash Creek. Right after you cross that little bridge on the left side, you'll see what is called the government gate. It never existed until the government bought it, and it was up within three days after they got it.
+Look and watch for about 8 miles. Then start looking to your left. Well, first off to your right, you'll see a tiny little corral, and immediately after the corral, a bridge going over the Manastash Creek. Right after you cross that little bridge on the left side, you'll see what is called the government gate. It never existed until the government bought it, and it was up within three days after they got it.
 
 [01:27:02] Art Bell:  
 That's what Mel said. Yeah.

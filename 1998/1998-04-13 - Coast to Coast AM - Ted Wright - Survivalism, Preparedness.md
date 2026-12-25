@@ -1802,7 +1802,7 @@ It's not just going to be stored; they're actually going to be using it.
 Well, I've not heard of those plans. I hope that's true, although I don't know how wild I am about mini suns going off near me either. Wildcard line, you're on the air with Ted Wright. Hello.
 
 [02:01:10] Caller 16 (Helen):  
-Thank you. This is Helen from Cincinnati. Hi. I would like to say that we 10 years ago the Fernald uranium processing plant was closed down around here, and they operated under the guise of a fertilizer plant, but it was really uranium. And there was a money settlement and a medical checkup for those living within six miles, but we didn't know any of that, so we moved in here 10 years ago, two miles from the plant.
+Thank you. This is Helen from Cincinnati. Hi. I would like to say that we 10 years ago the Fernald uranium processing plant was closed down around here, and they operated under the guise of a fertilizer plant, but it was really uranium. And there was a money settlement and a medical checkup for those living within 6 miles, but we didn't know any of that, so we moved in here 10 years ago, two miles from the plant.
 
 [02:01:36] Art Bell:  
 Boy,

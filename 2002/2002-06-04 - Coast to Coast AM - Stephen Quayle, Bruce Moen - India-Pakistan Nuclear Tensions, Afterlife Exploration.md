@@ -1670,7 +1670,13 @@ Yeah. As I said before, this this focus twenty seven place, a place where no one
 Okay, east of the Rockies, you're on the air with Bruce Moen. Hello.
 
 [02:15:07] Caller 3:  
-Hello. Hello. Am I on the air?
+Hello.
+
+[02:15:07] Art Bell:  
+Hello.
+
+[02:15:08] Caller 3:  
+Am I on the air?
 
 [02:15:09] Art Bell:  
 I think you are. Yeah. I hope you are. If you're not, we're in trouble.

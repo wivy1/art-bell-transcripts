@@ -394,7 +394,7 @@ Confirming for you, that was a missile launch. You all saw the missile. In fact,
 Well, it has been many, many years ago that I interviewed Dr. Brian Weiss on a program called Dreamland that Whitley now hosts. And how many? How long ago, Doctor? Any idea?
 
 [00:51:21] Brian L. Weiss:  
-Oh, it was at least ten years ago.
+Oh, it was at least 10 years ago.
 
 [00:51:23] Art Bell:  
 Ten years ago. Wow, a decade. Welcome back to the program.

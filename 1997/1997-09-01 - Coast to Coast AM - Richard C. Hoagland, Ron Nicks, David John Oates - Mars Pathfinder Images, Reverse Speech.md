@@ -1280,7 +1280,7 @@ This picture, this panorama, which is a stunning panorama, is so early that the 
 Right.
 
 [01:47:14] Richard C. Hoagland:  
-And right over the edge of the rover, the solar panel of the rover, which is crouched down, it hasn't been popped up to its full two foot height. There is something which, for all the world, looks like. I mean, Ron calls it a motor, an electric motor, and I call it a gyro, and it's basically the same kind of thing. What it is a is a toroidal, donut-shaped structure with internal detail, fins and armature and couplings and fairings and complex geometry around it. Clearly sitting right off the edge of the panel, a few inches away from the rover panel of the lander itself.
+And right over the edge of the rover, the solar panel of the rover, which is crouched down, it hasn't been popped up to its full 2 foot height. There is something which, for all the world, looks like. I mean, Ron calls it a motor, an electric motor, and I call it a gyro, and it's basically the same kind of thing. What it is a is a toroidal, donut-shaped structure with internal detail, fins and armature and couplings and fairings and complex geometry around it. Clearly sitting right off the edge of the panel, a few inches away from the rover panel of the lander itself.
 
 [01:48:02] Art Bell:  
 Ron, is that what you see too?

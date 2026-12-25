@@ -251,7 +251,7 @@ All right, Richard, may I interject and give you a little bit of news?
 Absolutely.
 
 [00:39:26] Art Bell:  
-I just received the fax, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over 10,000 people. It is hovering over the town at an altitude of about ten thousand feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
+I just received the fax, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over 10,000 people. It is hovering over the town at an altitude of about 10,000 feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
 
 [00:39:58] Richard C. Hoagland:  
 Well, what we need is video, and we need to get it to Keith, and we need to get it up on the web so we can all look at it.

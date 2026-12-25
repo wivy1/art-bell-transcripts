@@ -3239,7 +3239,7 @@ Hey, Ripper mate. Well, I was just up in your wonderful land about three or four
 How much do they charge per hour, or month, or week, or how? How do they charge you in Australia?
 
 [04:27:47] Caller 33 (Mark):  
-Well, most of them charge. They have different kinds of plans. The one I'm on is forty dollars, forty hours a month. And anything over forty hours, then it's two dollars an hour.
+Well, most of them charge. They have different kinds of plans. The one I'm on is $40, forty hours a month. And anything over forty hours, then it's $2 an hour.
 
 [04:27:59] Art Bell:  
 Wow.

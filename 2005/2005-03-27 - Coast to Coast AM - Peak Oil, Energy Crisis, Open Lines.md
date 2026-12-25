@@ -261,7 +261,7 @@ Every Monday morning.
 Yeah, you've got it. So, I mean, it just rises like crazy. At what price?
 
 [00:36:50] Caller 5:  
-Well, I'm in Canada, so right now we pay approximately. Well, tonight it was 83.5 cents a liter. So there's four liters in a gallon. So for American viewers, we're currently paying in London, Ontario, $3.34 a gallon.
+Well, I'm in Canada, so right now we pay approximately. Well, tonight it was 83.5 cents a liter. So there's 4 liters in a gallon. So for American viewers, we're currently paying in London, Ontario, $3.34 a gallon.
 
 [00:37:08] Art Bell:  
 Yikes! We don't have viewers in either country. We have listeners, though.
@@ -1356,7 +1356,7 @@ The other guy kind of stole my thunder about the refineries there, but I don't t
 Yeah, I wonder how much it actually is. Do you know?
 
 [01:39:56] Caller 18 (Larry):  
-Actually, I give you a good example here. I'm a truck driver, and an independent truck driver. Okay. I had a 1994 truck, and I was getting approximately seven miles a gallon.
+Actually, I give you a good example here. I'm a truck driver, and an independent truck driver. Okay. I had a 1994 truck, and I was getting approximately 7 miles a gallon.
 
 [01:40:07] Art Bell:  
 Right.

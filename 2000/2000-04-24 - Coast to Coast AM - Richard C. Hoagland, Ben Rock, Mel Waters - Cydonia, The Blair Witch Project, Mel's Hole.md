@@ -719,7 +719,7 @@ It was, you know, I talked the day I sent you the fax. I sent you the fax, and t
 Yep.
 
 [00:30:18] Mel Waters:  
-And so I went out there, and then I came back home. I was living, I wasn't living at the property there because, well, our dwelling unit there got caved in from the snowstorm there. You know, some of these little tin shacks here don't hold up to when you get two feet of snow on top. So we moved. You know, I had rented an apartment in Ellensburg, and so you know, I went back to the apartment that night, and that's when I talked to you. I don't remember.
+And so I went out there, and then I came back home. I was living, I wasn't living at the property there because, well, our dwelling unit there got caved in from the snowstorm there. You know, some of these little tin shacks here don't hold up to when you get 2 feet of snow on top. So we moved. You know, I had rented an apartment in Ellensburg, and so you know, I went back to the apartment that night, and that's when I talked to you. I don't remember.
 
 [00:30:43] Art Bell:  
 All right, and then it was a day or two or whatever. You went back. You went back to the property.

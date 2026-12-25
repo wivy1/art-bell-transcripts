@@ -797,7 +797,7 @@ Uh-huh. In Virginia Beach this last summer, you were asked how deep they drilled
 Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's something like that. You know, I. If I said four, from five, I can tell you the exact date when I see you in May. The exact. All right. Drilling exactly.
 
 [01:06:18] Art Bell:  
-Doctor Dobecki wants to go down twelve meters. Twelve meters. Yes, twelve meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
+Doctor Dobecki wants to go down 12 meters. 12 meters. Yes, 12 meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
 
 [01:06:44] Zahi Hawass:  
 Sure, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
@@ -836,7 +836,7 @@ Yeah.
 But I don't know about the 1999. But it could happen. I don't know.
 
 [01:10:09] Caller 3 (Howard):  
-Well, it's important. They made arrangements about ten years ago to be there, and then so it's going to be a very big event. Yeah, of course. Then, are you aware that there was an A&E program that, like, oh, there's a professor that says that there was pre-Columbian oceanic voyages by the Egyptians, and they were able to get herbs from Latin America, and then there was a German toxicologist, and also a Manchester Museum Egyptologist that confirmed that there was. They looked into the hair of these mummies in Venice and different parts of Europe, and then they found that there was cocaine, hashish, and tobacco in them. Are you aware of that?
+Well, it's important. They made arrangements about 10 years ago to be there, and then so it's going to be a very big event. Yeah, of course. Then, are you aware that there was an A&E program that, like, oh, there's a professor that says that there was pre-Columbian oceanic voyages by the Egyptians, and they were able to get herbs from Latin America, and then there was a German toxicologist, and also a Manchester Museum Egyptologist that confirmed that there was. They looked into the hair of these mummies in Venice and different parts of Europe, and then they found that there was cocaine, hashish, and tobacco in them. Are you aware of that?
 
 [01:10:51] Zahi Hawass:  
 No, I. We did a conference five years ago in Denver, Colorado, with other scholars from South America and Mexico to prove any connection. But we did not really find any connection between the Egyptian and those people. But this idea that you are telling me, I never heard of it. This is the first time that I hear about it.

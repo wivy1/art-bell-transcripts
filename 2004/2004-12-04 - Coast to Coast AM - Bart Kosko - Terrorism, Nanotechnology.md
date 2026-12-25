@@ -1560,7 +1560,7 @@ A big no, wish I could say otherwise.
 That's a really big no. That's no to God, no to the afterlife, no to all of that.
 
 [02:14:28] Bart Kosko:  
-Not necessarily no to God, Art, but I'm not convinced of that. I think God's too big a thing for a little three pounds of meat we call a brain. But the evidence so far is what we call mind is, in effect, a software like processing of mechanics of the brain, and we understand a lot about that now.
+Not necessarily no to God, Art, but I'm not convinced of that. I think God's too big a thing for a little 3 pounds of meat we call a brain. But the evidence so far is what we call mind is, in effect, a software like processing of mechanics of the brain, and we understand a lot about that now.
 
 [02:14:46] Art Bell:  
 You know, well, a fair amount. I don't know how much we actually know about the brain yet. We've it's still pretty big frontier, isn't it?

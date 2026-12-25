@@ -2037,7 +2037,7 @@ Well, it's not generally baloney. It's always baloney. And even with a with a 12
 Do you know how many movies you're going to ruin for me now? I mean, I have seen people blown from one side of the room through a window and then fall about a hundred stories.
 
 [02:41:35] Alexander Jason:  
-I know, and that's why I've made that tape where I stand on one leg and get shot with a bulletproof vest to show that a bullet doesn't do that. And it's just that if someone comes up behind you and sticks you in the rear with a pin, you might jump two feet in the air. That's not the force of the pin or the metal or the angle, the velocity of it's just your reaction.
+I know, and that's why I've made that tape where I stand on one leg and get shot with a bulletproof vest to show that a bullet doesn't do that. And it's just that if someone comes up behind you and sticks you in the rear with a pin, you might jump 2 feet in the air. That's not the force of the pin or the metal or the angle, the velocity of it's just your reaction.
 
 [02:41:51] Art Bell:  
 I bet you have not had a lot of consultant jobs in Hollywood, have you?

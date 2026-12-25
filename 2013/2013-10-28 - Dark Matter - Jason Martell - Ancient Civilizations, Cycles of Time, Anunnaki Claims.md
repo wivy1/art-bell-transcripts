@@ -474,7 +474,7 @@ Thank you. Now to top that off, to top that off, the powering of that device, I 
 Explain a Baghdad battery.
 
 [01:07:16] Jason Martell:  
-Yes, they found about a dozen of these in ancient in southern Iraq that date back to times of Sumer and such, 2,500, 3,000 BC, and essentially it's a clay pot about six inches tall, with a copper lining and an iron rod down the center, and we've scientifically known for sure that it creates an electrical charge when we introduce any weak acidic acid.
+Yes, they found about a dozen of these in ancient in southern Iraq that date back to times of Sumer and such, 2,500, 3,000 BC, and essentially it's a clay pot about 6 inches tall, with a copper lining and an iron rod down the center, and we've scientifically known for sure that it creates an electrical charge when we introduce any weak acidic acid.
 
 [01:07:44] Art Bell:  
 Yeah, and probably four volts would have been achievable, and so that's what you used.

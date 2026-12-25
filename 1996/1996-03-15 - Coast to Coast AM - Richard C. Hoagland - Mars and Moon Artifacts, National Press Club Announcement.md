@@ -519,7 +519,7 @@ Anyway, so it came in, and I looked at it several times. I showed it to some of 
 Yes, correct.
 
 [00:49:02] Richard C. Hoagland:  
-Okay, when they passed within about 50 miles. So those are already on your board. What you want to do when I complete this process is you want to compare this photo, which is a TV image frame grabbed from a terrestrial television camera sitting on a beach, 15 to 1 zoom lens, all right, looking up, slant range roughly 600 miles through the Earth's atmosphere, at this tethered satellite, which is a 13 mile long piece of string, on the end of a five foot white ball. All right, and in the next few minutes, I'll have this prepared and I will uplink it to Keith Rowland and we'll post it on the board.
+Okay, when they passed within about 50 miles. So those are already on your board. What you want to do when I complete this process is you want to compare this photo, which is a TV image frame grabbed from a terrestrial television camera sitting on a beach, 15 to 1 zoom lens, all right, looking up, slant range roughly 600 miles through the Earth's atmosphere, at this tethered satellite, which is a 13 mile long piece of string, on the end of a 5 foot white ball. All right, and in the next few minutes, I'll have this prepared and I will uplink it to Keith Rowland and we'll post it on the board.
 
 [00:49:41] Art Bell:  
 All right, and again, for the man who faxed me, when you take into account the size of the tether, sun, or no sun, there is no way on God's green earth that the human eye is going to be able to perceive it. No way.

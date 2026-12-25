@@ -1220,7 +1220,7 @@ Yeah, I'm pretty close to the mountains, so.
 Okay.
 
 [01:46:00] Caller 6 (Alfred):  
-Well, anyway, my question is, I seen a documentary on TV. It was on the Learning Channel. It was about two weekends ago. And in this documentary, they showed this crater in the Antarctic that was four miles wide and about 350 feet deep. Well, anyway, when they took a seismograph reading, and they found this peak underneath it, they're believing that this could be a volcano. You heard anything about this?
+Well, anyway, my question is, I seen a documentary on TV. It was on the Learning Channel. It was about two weekends ago. And in this documentary, they showed this crater in the Antarctic that was 4 miles wide and about 350 feet deep. Well, anyway, when they took a seismograph reading, and they found this peak underneath it, they're believing that this could be a volcano. You heard anything about this?
 
 [01:46:33] Lori Toye:  
 Boy, I haven't heard anything about that, but I do know in the prophecies that they said that we would see an activation of the Ring of Fire. But I didn't ever know the Ring of Fire went to Georgia.

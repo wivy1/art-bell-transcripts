@@ -453,7 +453,7 @@ Good evening, Art. This is Sally calling from Vancouver, Canada.
 Okay, Sally.
 
 [00:49:45] Caller 6 (Sally):  
-I've listened to you on CFUN 1410. I've never called you before, but I listen to you a lot. I do enjoy your topics on prophecy and the pyramids and this current topic. I turned tuned in late, so I heard something about the weather. I don't know what this horrific thing is. I'm visually impaired and I don't have an internet. But I wanted to it brought to mind some in Vancouver here. The weather is quite mild on the coast, but we always had snow in December, January, February. But some number of years ago, maybe ten years ago, I noticed that in winter there was no snow at all. We had several winters where the grass was green and it was very spring-like, and you know nobody seemed to notice it. I kept saying to people, "Did you notice there's something different? The weather's changed." And they said, "Well, you know, there wasn't much reaction." I kept saying.
+I've listened to you on CFUN 1410. I've never called you before, but I listen to you a lot. I do enjoy your topics on prophecy and the pyramids and this current topic. I turned tuned in late, so I heard something about the weather. I don't know what this horrific thing is. I'm visually impaired and I don't have an internet. But I wanted to it brought to mind some in Vancouver here. The weather is quite mild on the coast, but we always had snow in December, January, February. But some number of years ago, maybe 10 years ago, I noticed that in winter there was no snow at all. We had several winters where the grass was green and it was very spring-like, and you know nobody seemed to notice it. I kept saying to people, "Did you notice there's something different? The weather's changed." And they said, "Well, you know, there wasn't much reaction." I kept saying.
 
 [00:50:42] Art Bell:  
 Well, that's because for most people it's the weather, and it always changes. I mean, it's not a topic of world a class discussion. You know, it does change. I mean, it gets really cold for a while, really hot for a while, but there are trends that are much larger than those and what we're discussing tonight is the current in the Atlantic Ocean. We have a report tonight, out just hours now, indicating that this current is slowing and may be about to stop. And should that occur, Great Britain and that part of Europe would suddenly become frozen.
@@ -1934,7 +1934,7 @@ Well, it's interesting how these things tie in together.
 Yes, in a disturbing way it is, I suppose. If you had, of course, a climate change at the pace they're talking about here, it might be a lot more than a quarter of the species.
 
 [01:54:02] Caller 25 (John):  
-Yeah, that's true. Anyway, I've been working out here. I'm a security guard out here out in California City, and I sit up on this hill, and I'm like six miles away from the main runway over at Edwards Air Force Base.
+Yeah, that's true. Anyway, I've been working out here. I'm a security guard out here out in California City, and I sit up on this hill, and I'm like 6 miles away from the main runway over at Edwards Air Force Base.
 
 [01:54:12] Art Bell:  
 That must be interesting duty. What do you get to see?

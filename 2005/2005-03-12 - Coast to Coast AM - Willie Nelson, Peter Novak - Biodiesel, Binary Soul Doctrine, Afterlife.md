@@ -67,7 +67,7 @@ Plus, Willie, I'm sure it's self perpetuating. As you tool on down the highway, 
 Well, you know, I told you that story. You know about you know when I was accepting a environmental award in L.A. a few weeks ago, and I was telling them that me and my wife have automobiles that are environmentally friendly that runs on biodiesel. And I said the other night I pulled my car in the garage and closed the door, left the motor running, went to sleep, woke up the next morning, I'd gained five pounds. It is that safe.
 
 [00:15:04] Art Bell:  
-Other than the five pounds, that's a true story?
+Other than the 5 pounds, that's a true story?
 
 [00:15:08] Willie Nelson:  
 Well, no, I didn't do that, but I thought it was funny.

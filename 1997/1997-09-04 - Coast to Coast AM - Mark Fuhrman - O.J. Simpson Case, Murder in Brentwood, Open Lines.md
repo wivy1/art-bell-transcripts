@@ -1934,7 +1934,7 @@ Is Norman Vaughn.
 Norman Vaughn, huh?
 
 [03:37:41] Caller 13:  
-And the Vaughn Mountain in Antarctica is named after him. But anyway, to make a long story short, Bill, who I work with, is in his seventies now. Both these two characters are like your friend up there who climbs the towers still at seventy-six. Vaughn is planning on going on a nine hundred mile dog sled trip through the Arctic here pretty soon, and he wanted Bill to come up there and go with him. But anyway, to make a long story short, Bill and I were listening to this lady on the radio, and she talked about how Byrd flew his plane into the inner Earth down in Antarctica.
+And the Vaughn Mountain in Antarctica is named after him. But anyway, to make a long story short, Bill, who I work with, is in his seventies now. Both these two characters are like your friend up there who climbs the towers still at seventy-six. Vaughn is planning on going on a 900 mile dog sled trip through the Arctic here pretty soon, and he wanted Bill to come up there and go with him. But anyway, to make a long story short, Bill and I were listening to this lady on the radio, and she talked about how Byrd flew his plane into the inner Earth down in Antarctica.
 
 [03:38:17] Art Bell:  
 Yes.

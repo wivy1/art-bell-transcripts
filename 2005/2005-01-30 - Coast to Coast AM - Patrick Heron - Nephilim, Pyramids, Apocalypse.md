@@ -919,7 +919,7 @@ I'm saying it the other way around. I'm saying the reason that these names are o
 Well, I understand that, and-
 
 [01:32:59] Patrick Heron:  
-There's a place in Macedonia, or 35 miles from Thessaloniki, called Apollonia, which means the place of Apollo. There was a place about six miles from the Gulf of Corinth called Delphi. Now, Delphi was the most famous oracle of Apollo. His temple, his theatre, and his treasures were there. And Delphinus, incidentally, is a constellation in the star sign Capricorn in the northern hemisphere. And Delphi is obviously named after Delphinus.
+There's a place in Macedonia, or 35 miles from Thessaloniki, called Apollonia, which means the place of Apollo. There was a place about 6 miles from the Gulf of Corinth called Delphi. Now, Delphi was the most famous oracle of Apollo. His temple, his theatre, and his treasures were there. And Delphinus, incidentally, is a constellation in the star sign Capricorn in the northern hemisphere. And Delphi is obviously named after Delphinus.
 
 [01:33:33] Art Bell:  
 But all of this does not prove that these characters were as real as the myths make them.

@@ -4545,7 +4545,7 @@ Your her hair. I used to book a little music. I used to be a talent agent, Art.
 Uh huh.
 
 [03:12:45] Caller 62 (Mike) (recording):  
-And one of the ladies I worked with in the office, she got her hair fixed at the same place that Crystal does. And she was down there, and she was talking about it one day. And I had to pick her up one day too, and we were going to lunch. So I went in to get the the lady that I worked with. Crystal was in there getting her hair done, and she had six beauticians. They were rolling her hair, and they were using these forty-six ounce cans like tomato juice and lime juice and things come in.
+And one of the ladies I worked with in the office, she got her hair fixed at the same place that Crystal does. And she was down there, and she was talking about it one day. And I had to pick her up one day too, and we were going to lunch. So I went in to get the the lady that I worked with. Crystal was in there getting her hair done, and she had six beauticians. They were rolling her hair, and they were using these 46 ounce cans like tomato juice and lime juice and things come in.
 
 [03:13:16] Art Bell (recording):  
 Ah, you're kidding.

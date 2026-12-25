@@ -1520,7 +1520,7 @@ And and they've flown a couple of spacecraft with with that, including satellite
 Wow.
 
 [02:04:20] Ramon E. Lopez:  
-Electricity to accelerate the gas because with normal chemical propulsion, burning stuff, you can only get about eight kilometers per second, or so in in thrust, but with electric propulsion, in principle, you could get hundreds of kilometers per second of thrust. So a very small amount of propellant will push you a lot further. So there are all kinds of ideas for interesting and novel ways to to move spacecraft around, and solar sails are one of them. I think solar sails will fly.
+Electricity to accelerate the gas because with normal chemical propulsion, burning stuff, you can only get about 8 kilometers per second, or so in in thrust, but with electric propulsion, in principle, you could get hundreds of kilometers per second of thrust. So a very small amount of propellant will push you a lot further. So there are all kinds of ideas for interesting and novel ways to to move spacecraft around, and solar sails are one of them. I think solar sails will fly.
 
 [02:04:52] Art Bell:  
 You do?

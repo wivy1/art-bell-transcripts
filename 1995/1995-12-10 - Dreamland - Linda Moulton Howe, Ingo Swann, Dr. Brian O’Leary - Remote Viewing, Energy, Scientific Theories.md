@@ -133,13 +133,13 @@ Sometimes the flow of my program scares me. I don't know how we do it. In other 
 I just felt that this was really important, and it was very interesting to hear right from the inventors' mouths. And I, and me, Linda Moulton Howe. My address is post office box five thirty eight Huntingdon Valley, Pennsylvania. The zip code is one nine zero zero six. And I do keep confidences on names for anybody who wants to communicate with me. My fax number is area code 215-491-9840, and the eight hundred toll free number for information about my books and documentaries that that have focused on investigations of the animal mutilations, crop circles, the human abduction syndrome, government knowledge cover-up, all of that. The number is 800-707-9993. That's 800-707-9993, and I always look forward to hearing from our viewers. There are some amazing stories out there.
 
 [00:13:14] Art Bell:  
-Well, you're still back in your TV days, unless they're staring at the grill of the radio. Listeners,
+Well, you're still back in your TV days, unless they're staring at the grill of the radio.
 
 [00:13:18] Linda Moulton Howe:  
-Listeners,
+Listeners.
 
-[00:13:19] Linda Moulton Howe:  
-And viewers.
+[00:13:21] Linda Moulton Howe:  
+Listeners and viewers.
 
 [00:13:21] Art Bell:  
 Yeah, there you are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda.

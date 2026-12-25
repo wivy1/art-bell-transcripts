@@ -1167,7 +1167,7 @@ I'd say a few. I'm betting you somewhere around a third of the folks have compac
 Yes.
 
 [01:17:34] Richard Perez:  
-Refrigerators are a prime example. A modern Energy Star refrigerator is going to consume oh somewhere between a half and a third of the amount of energy as one that was made oh say ten years ago, and a quarter of the energy of one that was made twenty years ago.
+Refrigerators are a prime example. A modern Energy Star refrigerator is going to consume oh somewhere between a half and a third of the amount of energy as one that was made oh say 10 years ago, and a quarter of the energy of one that was made 20 years ago.
 
 [01:17:53] Art Bell:  
 That blew me away.

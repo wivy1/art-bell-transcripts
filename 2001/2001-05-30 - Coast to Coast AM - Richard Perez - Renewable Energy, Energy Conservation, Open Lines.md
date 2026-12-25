@@ -1124,7 +1124,7 @@ That is, per day, and yes, that if everybody was to move to efficient refrigerat
 A bit more expensive, but- and you know, here's something for everybody to bear in mind: the California blackouts that are forecast to spread are happening because of a difference of just a few megawatts here and there. I mean, they really get tipped over the edge, I believe, by just a relatively few megawatts, don't they?
 
 [01:14:53] Richard Perez:  
-Yes, it could be as small as two megawatts, and they start blacking out different areas.
+Yes, it could be as small as 2 megawatts, and they start blacking out different areas.
 
 [01:15:02] Art Bell:  
 And a typical large power plant of the kind you talked about puts out how much power?
@@ -1490,7 +1490,7 @@ If we eliminate things that we call phantom loads; these are appliances that you
 Really?
 
 [01:36:14] Richard Perez:  
-Yeah. The rule of thumb is every buck that you spend on an efficient appliance in a renewable energy system will save you three dollars on system components. So we start; we give the house an efficiency job, and then that $40,000 to $50,000 bill for a solar electric system will drop to $15,000, and we've seen them go in as low as $6,000.
+Yeah. The rule of thumb is every buck that you spend on an efficient appliance in a renewable energy system will save you $3 on system components. So we start; we give the house an efficiency job, and then that $40,000 to $50,000 bill for a solar electric system will drop to $15,000, and we've seen them go in as low as $6,000.
 
 [01:36:34] Art Bell:  
 So I'm going to be doing it backwards here, but I'm going to do it nevertheless. I went out and got you know the off grid part done, and now I need to go. Obviously, I ignored the whole house. What you told me tonight, just one aspect of it, I didn't even think of. Dumb.
@@ -2342,7 +2342,7 @@ I just close off the vent that comes down in my bedroom because I'm not in there
 Well, I'm going to look into it.
 
 [02:32:12] Caller 16 (Nancy):  
-It's really well worth it. It's come a far distance from the old systems that you that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very very hard, and it's like I said, it's about eight inches thick, and there's only one panel. There's not.
+It's really well worth it. It's come a far distance from the old systems that you that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very very hard, and it's like I said, it's about 8 inches thick, and there's only one panel. There's not.
 
 [02:32:28] Art Bell:  
 All right, listen, I've got to run. Okay, I'll check into it. Thank you very much, and I will check into it. I've been dying to try it.
@@ -2723,7 +2723,7 @@ Well, I discussed that with Mr. Perez a little earlier.
 Oh, I'm sorry, I must have missed that.
 
 [02:53:13] Art Bell:  
-You did miss it. Yes. Once you get six feet down, the temperature remains a very is a constant, a rather reasonable constant, and you really wouldn't have to heat or air condition if you actually had a house down there. Otherwise, you can put devices down there that will translate the heat from your house and cool in the summer and then the opposite.
+You did miss it. Yes. Once you get 6 feet down, the temperature remains a very is a constant, a rather reasonable constant, and you really wouldn't have to heat or air condition if you actually had a house down there. Otherwise, you can put devices down there that will translate the heat from your house and cool in the summer and then the opposite.
 
 [02:53:44] Caller 25 (Roan):  
 This is different than that. This house is above the ground completely. It's an ordinary looking tract house.
@@ -2801,7 +2801,7 @@ and they put a measuring device on my refrigerator.
 Right,
 
 [02:59:18] Caller 27:  
-and told me that it was costing me twenty dollars a month to run the refrigerator.
+and told me that it was costing me $20 a month to run the refrigerator.
 
 [02:59:22] Art Bell:  
 That's right. They're right.

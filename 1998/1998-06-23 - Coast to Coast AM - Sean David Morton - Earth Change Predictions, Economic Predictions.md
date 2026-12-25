@@ -623,7 +623,7 @@ By the way, I've said this before on the air, and I'll say it again because I th
 Congratulations.
 
 [01:03:29] Art Bell:  
-Thank you. And the Newsweek, not photographer, but reporter, was out here at the house. You know, doing the interview. He was here for several hours, and in the middle of the interview, all of a sudden you hear this, pop pop outside, and we all went running outside, and here is the biggest damn black helicopter you ever saw in your whole life at about two hundred feet, screaming across the desert floor, headed straight out to Area 51.
+Thank you. And the Newsweek, not photographer, but reporter, was out here at the house. You know, doing the interview. He was here for several hours, and in the middle of the interview, all of a sudden you hear this, pop pop outside, and we all went running outside, and here is the biggest damn black helicopter you ever saw in your whole life at about 200 feet, screaming across the desert floor, headed straight out to Area 51.
 
 [01:03:55] Sean David Morton:  
 Yeah.

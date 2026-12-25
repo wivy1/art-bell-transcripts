@@ -720,7 +720,7 @@ Yes.
 Oh my God! I mean, that's like something out of I don't know some invasions movie or something. You know, that's incredible.
 
 [00:56:42] Sue Watson:  
-It was incredible. It was incredible, and we got to watch it for over five. I'm sure it was over five minutes. It took a long time to go those two miles. We were watching.
+It was incredible. It was incredible, and we got to watch it for over five. I'm sure it was over five minutes. It took a long time to go those 2 miles. We were watching.
 
 [00:56:52] Art Bell:  
 Yes. What did you think at the time? I know you're in a kind of a state of shock, but I mean, you see a laser go down, and what do you think that we're under attack? Did that occur to you, or what? What did you think was happening?

@@ -495,7 +495,7 @@ Well, the Vatican for decades has been pumping money into observational astronom
 Attempting to prove to themselves through science, which we've been discussing tonight, a reason to believe?
 
 [00:57:55] Hugh Ross:  
-Well, King David said three thousand years ago, the heavens declare the glory of God, and therefore those coming from a biblical perspective have got some extra motivation to go out and look at the heavens to see what they can see of God's glory. And I think that's where the Vatican is developing a lot of their initiatives. And hey, it's not just the Vatican; there are many within the Protestant persuasion and also Eastern Orthodox that have a strong motivation to study astronomy.
+Well, King David said 3,000 years ago, the heavens declare the glory of God, and therefore those coming from a biblical perspective have got some extra motivation to go out and look at the heavens to see what they can see of God's glory. And I think that's where the Vatican is developing a lot of their initiatives. And hey, it's not just the Vatican; there are many within the Protestant persuasion and also Eastern Orthodox that have a strong motivation to study astronomy.
 
 [00:58:26] Art Bell:  
 Do you think there's any possibility that they are looking for a sign or an object that they believe, for some reason, may be headed toward Earth or interact with Earth in some manner.

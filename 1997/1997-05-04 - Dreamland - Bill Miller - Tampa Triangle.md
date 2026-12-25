@@ -628,7 +628,7 @@ Where sound waves were propagated through liquid, which caused within a hundredt
 Uh huh,
 
 [00:45:23] Caller 2 (Mike):  
-It could superheat the blood, which could heat to that ten thousand degrees.
+It could superheat the blood, which could heat to that 10,000 degrees.
 
 [00:45:30] Art Bell:  
 That's interesting. That's I appreciate that call. I guess that's as good an explanation as any, but not good enough. In other words, I still, in my wildest dreams, cannot imagine what something made mainly of water can suddenly just burn burn to a cinder, leaving everything around it basically untouched. It's wild. Speaking of wild, wild card line, you're on the air with Captain Miller.

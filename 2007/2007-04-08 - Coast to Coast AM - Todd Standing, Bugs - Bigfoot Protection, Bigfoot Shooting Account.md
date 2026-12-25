@@ -1571,7 +1571,7 @@ Okay.
 Did you ever, for a moment, did you ever feel just like really disoriented, like you were? Did you ever get like a shiver up your spine? Like, did you ever did you feel anything that just was really out of the ordinary?
 
 [02:14:12] Bugs:  
-You want to know something? I can't go anywhere near that spot at night, it scares the hell out of me still. But during, I mean, I tell you what, I have a farm that's about ten miles from there, and I have alfalfa, and I have to bale it at night. And you want to know something? It scares me to go out there and bale at night because I don't know if they'll come get me.
+You want to know something? I can't go anywhere near that spot at night, it scares the hell out of me still. But during, I mean, I tell you what, I have a farm that's about 10 miles from there, and I have alfalfa, and I have to bale it at night. And you want to know something? It scares me to go out there and bale at night because I don't know if they'll come get me.
 
 [02:14:35] Art Bell:  
 Hey Bugs, have you over these years? It's been a lot of years now. Guilt. Have you lived with a lot of guilt over that?

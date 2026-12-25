@@ -256,7 +256,7 @@ Yes, and
 Didn't even make the news. Maybe it got washed away by whitewater. This is.
 
 [00:33:31] Caller 3 (Steve):  
-It did make the news. I seen it on television myself. But they they have a their own generator there on the Freeman compound, and I want to understand they got about six thousand gallons of fuel to run it. The only thing the townspeople up there were telling me is this generator they have on the Freeman compound is probably not big enough to run their well, their pump in their well.
+It did make the news. I seen it on television myself. But they they have a their own generator there on the Freeman compound, and I want to understand they got about 6,000 gallons of fuel to run it. The only thing the townspeople up there were telling me is this generator they have on the Freeman compound is probably not big enough to run their well, their pump in their well.
 
 [00:33:58] Art Bell:  
 Yeah, it's probably 220 and draws draws a lot of starting current. A real deep well or something.
@@ -514,7 +514,7 @@ Anyway, it's something to think about.
 Okay, on the on what we call Art's Parts.
 
 [00:43:02] Caller 8 (Scott):  
-Oh yes, those parts. I have looked at the pictures, and I have a couple of comments on those. First of all, one is positive and one is negative. The positive. Well, first the negative is I think that Linda Moulton Howe said that they were exactly six millimeters.
+Oh yes, those parts. I have looked at the pictures, and I have a couple of comments on those. First of all, one is positive and one is negative. The positive. Well, first the negative is I think that Linda Moulton Howe said that they were exactly 6 millimeters.
 
 [00:43:22] Art Bell:  
 Okay, we are not going to have time for this. We've got a newscast coming up, and all I could do is ask you to hold on.
@@ -1041,7 +1041,7 @@ You were talking about the night shift and trying to give somebody some hints wh
 That's right.
 
 [01:12:24] Caller 18 (Chris):  
-I've worked nights for twelve years, and what I've learned is that if you work in very bright light at night and keep your your room as dark as you can get it during the day, you can change your biological clock around and change your your rhythm. But you are absolutely correct when you say do not try and sleep at night on your days off. It will just throw you all out of kilter.
+I've worked nights for 12 years, and what I've learned is that if you work in very bright light at night and keep your your room as dark as you can get it during the day, you can change your biological clock around and change your your rhythm. But you are absolutely correct when you say do not try and sleep at night on your days off. It will just throw you all out of kilter.
 
 [01:12:45] Art Bell:  
 I know. I'm paying for it tonight.
@@ -1598,7 +1598,7 @@ Up until I started listening, I also have another question for you.
 Sure.
 
 [01:35:52] Caller 27:  
-That five foot egg. You heard anything more on that?
+That 5 foot egg. You heard anything more on that?
 
 [01:35:55] Art Bell:  
 It was a hoax.
@@ -2100,7 +2100,7 @@ And the neck alone.
 Yup.
 
 [01:53:21] Caller 34:  
-So if I got one, you know those collars that you can get for fighting dogs that are that are like three inches wide with spikes on them.
+So if I got one, you know those collars that you can get for fighting dogs that are that are like 3 inches wide with spikes on them.
 
 [01:53:28] Art Bell:  
 Yes.
@@ -2721,10 +2721,7 @@ Well, that's what he said, and she seemed to prove it outright. Because okay, sh
 Well, first of all, there is no code license.
 
 [02:22:36] Caller 43:  
-Yeah,
-
-[02:22:37] Caller 43:  
-She's got that.
+Yeah, she's got that.
 
 [02:22:37] Art Bell:  
 That's the obvious way to. Oh, she's already got it.
@@ -3081,7 +3078,7 @@ Well, I don't see any difference now? It's all dirty money.
 No, it's not.
 
 [02:40:33] Caller 48:  
-Well, as I said, the concept of dirty money came in when the Catholic Church got into banking three hundred years ago.
+Well, as I said, the concept of dirty money came in when the Catholic Church got into banking 300 years ago.
 
 [02:40:39] Art Bell:  
 Yeah.
@@ -3393,13 +3390,13 @@ Not yet, but if you're desperate for something, I know a lot of truckers, and if
 And one other thing, how big are those? I couldn't tell by the picture the the size of how big this thing would be.
 
 [02:54:48] Art Bell:  
-Well, they are reputed to be about four feet tall.
+Well, they are reputed to be about 4 feet tall.
 
 [02:54:52] Caller 52 (Al):  
-About four foot.
+About 4 foot.
 
 [02:54:53] Art Bell:  
-When they're on their hind legs, about four feet tall. Yeah.
+When they're on their hind legs, about 4 feet tall. Yeah.
 
 [02:54:55] Caller 52 (Al):  
 Do they have wings, or I couldn't tell? I could see the hands sticking out, but I.

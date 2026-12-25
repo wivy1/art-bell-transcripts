@@ -51,7 +51,7 @@ Oklahoma City, ABC, ABC had an explosion. The only story they had on Oklahoma Ci
 
 Now, a Quickening update, if you will. You tell me there are now at least 22 people known dead in the large earthquake southwest of Athens, Greece. Last night at this time, I think we reported about eight dead. I saw them pulling one child out of rubble. 
 
-There was a very rare, very rare earthquake right near the Vermont-New Hampshire border, about ten miles of Saint. Let's see, ten miles south of St. Johnsbury, Vermont, or about forty miles west southwest of Berlin, New Hampshire, at 6:13 a.m. Mountain Daylight Time today. Only a magnitude of 3.8, but this is one of those rare areas in the country where you're not supposed to have earthquakes. You're hardly ever supposed to have earthquakes. So who knows what's going on? Something. A lot of people feel it. I'm one of them. 
+There was a very rare, very rare earthquake right near the Vermont-New Hampshire border, about 10 miles of Saint. Let's see, 10 miles south of St. Johnsbury, Vermont, or about 40 miles west southwest of Berlin, New Hampshire, at 6:13 a.m. Mountain Daylight Time today. Only a magnitude of 3.8, but this is one of those rare areas in the country where you're not supposed to have earthquakes. You're hardly ever supposed to have earthquakes. So who knows what's going on? Something. A lot of people feel it. I'm one of them. 
 
 I've got quite a bit on the militias this morning, but I'll tell you what. It's Friday night, Saturday morning. Let us begin. West of the Rockies, you are on the air. Good morning. Hello there.
 

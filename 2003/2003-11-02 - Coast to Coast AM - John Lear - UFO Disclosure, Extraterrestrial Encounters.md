@@ -713,7 +713,7 @@ Well, that's the story that never can be told, right?
 That's right, and that's why they can't let the little the first thing out because it's all going to lead up to that.
 
 [01:38:02] Art Bell:  
-Did you at some point, I don't know, ten years ago, get completely satisfied? Did you like sit down at your desk one day and say, "Okay, for John Lear, I know as much as I need to know now. I'm satiated, book closed."
+Did you at some point, I don't know, 10 years ago, get completely satisfied? Did you like sit down at your desk one day and say, "Okay, for John Lear, I know as much as I need to know now. I'm satiated, book closed."
 
 [01:38:21] John Lear:  
 That was part of it, and part of it was the continual and there's a word for it. Very subtle harassment. Very subtle, nothing you could put your finger on, but you know nothing went right. And then when I quit talking about it, you know things improved, got a job, you know, and as long as I kept my mouth shut, everything was fine.

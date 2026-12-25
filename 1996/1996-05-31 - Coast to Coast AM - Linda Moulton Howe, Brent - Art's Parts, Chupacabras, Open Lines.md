@@ -50,7 +50,7 @@ Now, in these first tests three weeks ago, we looked at four of those ten differ
 Maybe you better describe the entirety of the first shipment, just at least briefly, so people understand what it is that was sent to me.
 
 [00:08:45] Linda Moulton Howe:  
-Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares, and amid the squares there are two ellipses. well, two ellipticals that our scientist has, and a circle, a very thin, less than one millimeter, ten inch long, one and a half inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
+Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares, and amid the squares there are two ellipses. well, two ellipticals that our scientist has, and a circle, a very thin, less than one millimeter, 10 inch long, 1.5 inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
 
 [00:09:25] Art Bell:  
 Yes.
@@ -80,7 +80,7 @@ That's right. Well, right now, what I'm going to focus on would be in the upper 
 When
 
 [00:10:24] Linda Moulton Howe:  
-In the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as one to two microns. When you hear microns, think of a blood cell. A blood cell is about seven microns in diameter. Right. So something that is one to two microns is one seventh or two sevenths the size of a blood cell.
+In the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as 1 to 2 microns. When you hear microns, think of a blood cell. A blood cell is about 7 microns in diameter. Right. So something that is 1 to 2 microns is one seventh or two sevenths the size of a blood cell.
 
 [00:11:13] Art Bell:  
 Right.

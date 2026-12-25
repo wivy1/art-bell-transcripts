@@ -3228,7 +3228,7 @@ Controversy in a Florida school district. Officials there have mandated that spo
 Congress approving a bailout plan for farmers whose crops were destroyed by Hurricane Floyd. USA's Jon Decker reports.
 
 [03:52:08] Jon Decker:  
-The bill is the second big bailout in as many years for producers clobbered by low commodity prices, drought, and flooding. The size of this year's bailout is nearly three billion dollars more than what Congress approved a year ago. And congressional leaders are considering additional assistance for producers whose farms were washed out last month by Hurricane Floyd. The package now goes to President Clinton for his expected signature. Jon Decker, USA Radio News, Washington.
+The bill is the second big bailout in as many years for producers clobbered by low commodity prices, drought, and flooding. The size of this year's bailout is nearly $3 billion more than what Congress approved a year ago. And congressional leaders are considering additional assistance for producers whose farms were washed out last month by Hurricane Floyd. The package now goes to President Clinton for his expected signature. Jon Decker, USA Radio News, Washington.
 
 [03:52:34] Jason Walker:  
 Well, troubling news from Uncle Sam. The Agriculture Department says at least ten percent of the households in eighteen states and the District of Columbia are going hungry. On Wall Street yesterday, Dow Industrials lost 185 points, closing at 10,232. The Nasdaq was off 71 points for the session at 2,801. Jason Walker with news on the USA Radio Network.

@@ -2293,7 +2293,7 @@ KSB or KSBK?
 KSBK.
 
 [02:29:27] Caller 37:  
-Of course. It's forty-six years ago. I was stationed over there. I used to listen to them. In fact, one day when we had a day off, we went up to the station.
+Of course. It's 46 years ago. I was stationed over there. I used to listen to them. In fact, one day when we had a day off, we went up to the station.
 
 [02:29:38] Art Bell:  
 Ryukyuso, we were, and we were up. I think I can't remember second, third floor, second floor, I think, and no third floor, and or even more. And yes, it was. It was an awesome time. We were the only commercial broadcast station in the whole Far East.

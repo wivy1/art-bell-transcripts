@@ -3149,7 +3149,7 @@ Yeah, and then and this is like you know big stuff you know super big stuff, but
 Yeah,
 
 [02:16:45] Mel Waters:  
-And at that point I assume that it sunk even deeper than it you know than it was and that last time he said it was about like five feet deep so this thing was pretty deep out there. They keep on bringing it in heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
+And at that point I assume that it sunk even deeper than it you know than it was and that last time he said it was about like 5 feet deep so this thing was pretty deep out there. They keep on bringing it in heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
 
 [02:17:09] Art Bell:  
 Hey, Mel, I wonder if this is the way the holes got made in the first place.

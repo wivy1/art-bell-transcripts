@@ -675,7 +675,7 @@ I did.
 When did you do this?
 
 [01:01:39] Caller 2:  
-It was approximately ten years ago.
+It was approximately 10 years ago.
 
 [01:01:43] Art Bell:  
 Ten years ago.
@@ -1128,7 +1128,7 @@ Yeah.
 Yeah, it was him. Did he look in any way less than fully visibly human? Was there anything ghostly about him?
 
 [01:24:21] Caller 4 (Gene):  
-No, not at all. He looked just like anybody else. And the clue was he was a big guy. He was over six feet, very obese. The clothes he was wearing: a Hawaiian shirt and white pants and sandals. And I mean, I put two and two together, and you know, I went. The doc and I went up to the cafeteria. This is you know two o'clock in the morning, and he told me he sees people all the time too.
+No, not at all. He looked just like anybody else. And the clue was he was a big guy. He was over 6 feet, very obese. The clothes he was wearing: a Hawaiian shirt and white pants and sandals. And I mean, I put two and two together, and you know, I went. The doc and I went up to the cafeteria. This is you know two o'clock in the morning, and he told me he sees people all the time too.
 
 [01:24:46] Art Bell:  
 My God, if that happened to me, I'd be the one needing CPR.

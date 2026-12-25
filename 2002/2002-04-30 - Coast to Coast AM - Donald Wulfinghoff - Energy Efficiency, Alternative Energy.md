@@ -482,7 +482,7 @@ And people couldn't get to work, and they had various silly rationing schemes.
 Oh yes.
 
 [00:53:58] Donald Wulfinghoff:  
-And long gas lines. Well, the trouble now is it isn't 1973 any longer. I'm still sitting in the same place that I was then, but now the suburbs have moved out 40 miles, and where people back in those days would commute perhaps four miles to work, now they may commute as much as 40 miles to work. If we had the same disruption of energy supply, it would completely shut us down.
+And long gas lines. Well, the trouble now is it isn't 1973 any longer. I'm still sitting in the same place that I was then, but now the suburbs have moved out 40 miles, and where people back in those days would commute perhaps 4 miles to work, now they may commute as much as 40 miles to work. If we had the same disruption of energy supply, it would completely shut us down.
 
 [00:54:29] Art Bell:  
 What would it do to the economy? I mean, completely shut us down. Sort of lay out what that would do to our economic situation.
@@ -1007,7 +1007,7 @@ Yeah, there you go.
 And so those are super. And so subdivide the heating and cooling. Then next item is simply select high efficiency models of all your appliances.
 
 [01:27:57] Art Bell:  
-Okay, that's. I understand you can really make a big difference that way. I mean, a refrigerator like the one I have made ten years ago, as compared to what is available today, how much difference is there in energy?
+Okay, that's. I understand you can really make a big difference that way. I mean, a refrigerator like the one I have made 10 years ago, as compared to what is available today, how much difference is there in energy?
 
 [01:28:09] Donald Wulfinghoff:  
 Let's not say. Let's not compare it to a ten year ago refrigerator. Let's compare it to a thirty year ago refrigerator. Maybe a third as much.
@@ -1307,7 +1307,7 @@ That's correct. It's got to work. If you build the bridge, the bridge is not all
 Okay. Well, let's say we embark on an immediate program. That means going back to government subsidies for alternative energy, heavy government subsidies, so people will find it financially attractive to do it, even if it's not really economically attractive. Our government can make it economically attractive. We've done that before.
 
 [01:53:02] Donald Wulfinghoff:  
-I've had very long conversations about this, for example, with Denis Hayes, who's the head of the Earth Day program. Yeah. Very very brilliant man. He is very much in favor of a massive program to say we are going to spend one million dollars on photovoltaics.
+I've had very long conversations about this, for example, with Denis Hayes, who's the head of the Earth Day program. Yeah. Very very brilliant man. He is very much in favor of a massive program to say we are going to spend $1 million on photovoltaics.
 
 [01:53:22] Art Bell:  
 And you?

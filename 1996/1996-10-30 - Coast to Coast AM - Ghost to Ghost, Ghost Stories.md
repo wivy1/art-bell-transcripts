@@ -1810,7 +1810,7 @@ Good morning, Mr. Bell.
 Good morning.
 
 [01:38:41] Caller 20:  
-Well, this story goes back about fifteen years ago, up in Washington State.
+Well, this story goes back about 15 years ago, up in Washington State.
 
 [01:38:44] Art Bell:  
 All right, are you in Washington?

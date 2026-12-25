@@ -1301,7 +1301,7 @@ Yeah, I do so much around here.
 Oh, what do you presently get?
 
 [01:53:15] Caller 1 (recording):  
-Five dollars.
+$5.
 
 [01:53:17] Art Bell (recording):  
 So you don't want much then. You want a ten times boost in your allowance.

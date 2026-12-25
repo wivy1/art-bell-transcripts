@@ -1265,7 +1265,7 @@ Here's something I've always wondered about. Are Russian missiles sufficiently a
 Yes, because in the Nixon administration, we transferred that very accurate technology to them, and that technology transfer has just taken place this year to China as well for the special ball bearing technology, which allowed them to get down within a hundred-foot error probable circle.
 
 [01:38:40] Art Bell:  
-All right. Listen, I'm going to ask a selfish, selfish question. In most prophecy, I'm doomed where I live. I live about sixty-five miles west of Las Vegas in the desert, serious desert. What would you?
+All right. Listen, I'm going to ask a selfish, selfish question. In most prophecy, I'm doomed where I live. I live about 65 miles west of Las Vegas in the desert, serious desert. What would you?
 
 [01:38:59] Joel Skousen:  
 Nevada? Well,

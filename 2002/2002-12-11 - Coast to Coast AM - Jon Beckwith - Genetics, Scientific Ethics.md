@@ -944,7 +944,7 @@ Yeah, I would think so. I mean, I think there've been some, you know, interestin
 Yes,
 
 [01:57:59] Jon Beckwith:  
-Which really is to me one of the best. You know, although I've raised many problems about genetics, it's one of the best examples of how sort of the rapid progress in knowledge has allowed one to develop drugs that one couldn't have imagined, say twenty years ago or so. That one couldn't imagine ways of developing them.
+Which really is to me one of the best. You know, although I've raised many problems about genetics, it's one of the best examples of how sort of the rapid progress in knowledge has allowed one to develop drugs that one couldn't have imagined, say 20 years ago or so. That one couldn't imagine ways of developing them.
 
 [01:58:18] Art Bell:  
 But that actually isn't curing AIDS, is it?

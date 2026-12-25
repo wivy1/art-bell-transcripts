@@ -1769,7 +1769,7 @@ Over that long distance, two hundred thousand miles, the hyperdimensional effect
 Well, that's a very interesting contention.
 
 [02:08:09] Richard C. Hoagland:  
-We have a thousand of them. Physics is specific predictions based on empirical models, and that's why I can't wait to get you know. There's a guy out in California who I met. I met his family in the University of Utah, who apparently is so upset with NASA only putting fifty thousand dollars into the Podkletnov experiment.
+We have a thousand of them. Physics is specific predictions based on empirical models, and that's why I can't wait to get you know. There's a guy out in California who I met. I met his family in the University of Utah, who apparently is so upset with NASA only putting $50,000 into the Podkletnov experiment.
 
 [02:08:31] Art Bell:  
 Yes. The anti-gravity.

@@ -143,7 +143,7 @@ Maybe I have both evil and an angel and an evil spirit. I don't know, mixed up t
 Maybe two nights ago, what happened in your home?
 
 [00:08:30] Stephanie:  
-Okay, this is pretty pretty pretty scary. Okay, it was two days before Father's Day, and my seven and a half year old daughter, she woke up panicked, and she said she saw three small aliens. She said they were about like her height, about four feet, and she just the way she described them, they were green, they had horns, they had big yellow eyes with eight fingers, eight toes, and she said they had four eyes, the two regular eyes in the middle of the face, and one eye on each side of the ears.
+Okay, this is pretty pretty pretty scary. Okay, it was two days before Father's Day, and my seven and a half year old daughter, she woke up panicked, and she said she saw three small aliens. She said they were about like her height, about 4 feet, and she just the way she described them, they were green, they had horns, they had big yellow eyes with eight fingers, eight toes, and she said they had four eyes, the two regular eyes in the middle of the face, and one eye on each side of the ears.
 
 [00:09:03] Art Bell:  
 Really?

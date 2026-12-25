@@ -2017,7 +2017,7 @@ Yeah, I would say that that's an old, old story. You know, one of the strange co
 Well, you have given us a very great deal to think about. I would like you to plug your book, which is the Seekers, The Seeker's Handbook, right?
 
 [02:53:25] John Lash:  
-Well, The Seeker's Handbook is one of my books that came out twelve years ago. The book that I'd like to refer to now is The Gnostic Legacy, ah, which will be coming out from Chelsea Green in October, a forthcoming book. And this book will really lay out in great detail and with clarity, I hope, a lot of the points that we've been discussing here tonight, Art. And -
+Well, The Seeker's Handbook is one of my books that came out 12 years ago. The book that I'd like to refer to now is The Gnostic Legacy, ah, which will be coming out from Chelsea Green in October, a forthcoming book. And this book will really lay out in great detail and with clarity, I hope, a lot of the points that we've been discussing here tonight, Art. And -
 
 [02:53:46] Art Bell:  
 And I'm sorry, when again, please?

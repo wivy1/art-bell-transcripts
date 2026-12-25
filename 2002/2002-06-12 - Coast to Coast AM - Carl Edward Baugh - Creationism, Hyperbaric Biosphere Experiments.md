@@ -934,7 +934,7 @@ I believe you because you have really hit a secret, Art, and I'm very serious. T
 How large?
 
 [01:21:59] Carl Edward Baugh:  
-Well, about ten years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was thirteen years of age, showed up at a mission station to get her inoculations. She was thirteen years of age and was already 10 feet 4 inches tall.
+Well, about 10 years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was thirteen years of age, showed up at a mission station to get her inoculations. She was thirteen years of age and was already 10 feet 4 inches tall.
 
 [01:22:17] Art Bell:  
 Holy smokes!
@@ -1856,7 +1856,13 @@ She was very gracious. I didn't invite that plug, but I appreciate her calling.
 Oh, absolutely! First time caller line. You're on the air with Doctor Baugh. Hello.
 
 [02:42:56] Caller 15 (Matthew):  
-Hello. Hello. This is Matthew from Memphis, Tennessee.
+Hello.
+
+[02:42:57] Art Bell:  
+Hello.
+
+[02:42:58] Caller 15 (Matthew):  
+This is Matthew from Memphis, Tennessee.
 
 [02:43:01] Art Bell:  
 Hey, Matthew.

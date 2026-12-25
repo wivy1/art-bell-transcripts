@@ -1369,7 +1369,7 @@ With peculiarities.
 Okay.
 
 [02:01:43] Roger Leir:  
-Then he went over to the table and they pulled the drapesheet back and he looked at this thing's face and I guess he was akin to falling over. He knew that it wasn't human and he knew that it wasn't some kind of deformity that he had ever seen before, but it was some kind of a bipedal creature, two arms and two legs, and he described it as being less than five feet tall. The skin was brown and what he called reticulated. And he-
+Then he went over to the table and they pulled the drapesheet back and he looked at this thing's face and I guess he was akin to falling over. He knew that it wasn't human and he knew that it wasn't some kind of deformity that he had ever seen before, but it was some kind of a bipedal creature, two arms and two legs, and he described it as being less than 5 feet tall. The skin was brown and what he called reticulated. And he-
 
 [02:02:16] Art Bell:  
 What does that mean?

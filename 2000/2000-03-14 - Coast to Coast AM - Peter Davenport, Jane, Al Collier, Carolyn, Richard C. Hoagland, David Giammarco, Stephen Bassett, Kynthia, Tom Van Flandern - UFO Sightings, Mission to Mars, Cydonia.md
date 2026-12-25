@@ -887,7 +887,7 @@ The Monuments of Mars: A City on the Edge of Forever,
 Which you wrote how long ago?
 
 [01:04:53] Richard C. Hoagland:  
-I started it twenty years ago.
+I started it 20 years ago.
 
 [01:04:54] Art Bell:  
 Twenty years ago,

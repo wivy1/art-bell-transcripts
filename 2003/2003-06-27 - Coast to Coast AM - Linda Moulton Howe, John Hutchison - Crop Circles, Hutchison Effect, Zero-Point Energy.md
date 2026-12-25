@@ -56,7 +56,7 @@ All right. Well, joining all of this is Holland. Holland now has three formation
 Montenegro, what everybody should be looking at right now.
 
 [00:12:40] Linda Moulton Howe:  
-Yes, it really is fascinating. Montegranaro, as they say, is in central Italy, near the Adriatic Sea, and this photograph was taken about two kilometers outside of Montegranaro. By there were three teenage boys, and they were walking along a field. It was about 5:30 in the afternoon.
+Yes, it really is fascinating. Montegranaro, as they say, is in central Italy, near the Adriatic Sea, and this photograph was taken about 2 kilometers outside of Montegranaro. By there were three teenage boys, and they were walking along a field. It was about 5:30 in the afternoon.
 
 [00:13:02] Art Bell:  
 I mean, I just realized I slaughtered that. I looked down at the spelling of it. Is it? It is Montegranaro. Montegranaro, Monte Grunero, Italy.
@@ -1708,7 +1708,7 @@ Yeah, because you can walk around with this thing. I'm not kidding. You can. Boy
 And and relay this information to you in what way?
 
 [01:53:06] John Hutchison:  
-In basically a bar graph. If you walk around, let's say a building, and some kids. What I want to try and do is get out for kids for around twenty dollars or something like that, mass market, like a mass manufacturing.
+In basically a bar graph. If you walk around, let's say a building, and some kids. What I want to try and do is get out for kids for around $20 or something like that, mass market, like a mass manufacturing.
 
 [01:53:18] Art Bell:  
 Hit me again. What is it measuring, please? You get a bar graph that's measuring what?
@@ -2769,7 +2769,7 @@ Well, it's actually a hell of a good question. Can you can you believe then that
 I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, art, it can be done.
 
 [02:39:28] Art Bell:  
-Well, that might take more. Five million dollars doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, five million wouldn't be anything at all. So that's quite an offer.
+Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, five million wouldn't be anything at all. So that's quite an offer.
 
 [02:39:44] John Hutchison:  
 Yes, my offer there that I sent out, but done on a Manhattan-style project with proper scientists, well-renowned scientists that you and I both know, like Hal Puthoff and others we both know, it could be done. I'm sure of it. A team effort.

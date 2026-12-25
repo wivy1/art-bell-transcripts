@@ -98,7 +98,7 @@ Yeah. Okay. Point two. Just last time I went to the doctor, I thought, you know,
 Okay.
 
 [00:11:41] Art Bell:  
-And so I said, let me try it. And he wrote up. I think what was it? It was a prescription for I don't know ten or twenty of them or something like that. It came to some. I think it was twenty. Came to 400 bucks. Four hundred dollars?!
+And so I said, let me try it. And he wrote up. I think what was it? It was a prescription for I don't know ten or twenty of them or something like that. It came to some. I think it was twenty. Came to 400 bucks. $400?!
 
 [00:12:02] Ronald Klatz:  
 How outrageous is that?

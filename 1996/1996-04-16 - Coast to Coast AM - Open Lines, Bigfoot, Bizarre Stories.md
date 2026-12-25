@@ -1768,7 +1768,7 @@ But
 right. But what I'm saying is, you could you could by putting as the appropriate amount of powder in create a bullet with that. No,
 
 [01:46:05] Caller 27:  
-no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back four feet.
+no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back 4 feet.
 
 [01:46:27] Art Bell:  
 Yeah. In other words, the creature may have reacted in that manner when it was hit. Is that not possible?
@@ -2334,7 +2334,7 @@ Well, absolutely, we're going to check this out, and not necessarily the possibl
 Sometimes it is, but when you have shot something and buried it and know where you buried it and took photographs of it, then it seems to me you've got something that somebody in your position would at least follow up on.
 
 [02:15:54] Caller 35 (Fred):  
-Absolutely, there's no doubt about it. I would check this out, and and please understand, I believe in Bigfoot too. I, you know, my sister lived in Vancouver, Washington, for a long period of time, and I was in the area. And you know, in that country, you can walk past something three feet away and you wouldn't see it. It's unbelievable the rainforest, and there's, I'd say, there's real strong possibility Bigfoot exists. I don't have a problem with that. I have a little problem with Bug's story.
+Absolutely, there's no doubt about it. I would check this out, and and please understand, I believe in Bigfoot too. I, you know, my sister lived in Vancouver, Washington, for a long period of time, and I was in the area. And you know, in that country, you can walk past something 3 feet away and you wouldn't see it. It's unbelievable the rainforest, and there's, I'd say, there's real strong possibility Bigfoot exists. I don't have a problem with that. I have a little problem with Bug's story.
 
 [02:16:30] Art Bell:  
 All right, I appreciate your input. Thank you very much. And there is some more input now. Whenever anybody has told a story on this program or any other, any story that you hear from anybody, it will be picked apart six ways from Sunday. I would say, based on the faxes that I've received, I probably got about a hundred faxes here, and about 80 or 90% of them seem to believe the story. About that percentage, so there you go. West of the Rockies, you're on the air. Hi.

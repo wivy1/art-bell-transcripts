@@ -17,7 +17,13 @@ Let me tell you something. I think a lot of people, maybe even me included, if t
 Right, into the night. Open lines right up until the top of the hour. And by the way, at the top of the hour tonight, we're going to have Candice DeLong. She was an FBI agent, retired now. Incidentally, during the time between now and the top of the hour, since you're going to go to website anyway and probably look at this time machine story, the Vatican time machine story, you might check out tonight's guest and then take a look at at my guest coming up tonight. I, you know, I interviewed Candice one time previously, and I had never, I never seen her photograph. And somebody tonight prior to the interview sent me the photograph of Candice. Oh my goodness! Clarice, big time, Look at her! Aye aye aye! What a photograph! That'll be in in the next hour. So we're going to plunge into open lines right now. East of the Rockies, you're on the air. Top of the morning.
 
 [00:24:58] Caller 1 (Jeff):  
-Hello. Hello. I can't believe I finally got through. I've been trying for two years.
+Hello.
+
+[00:24:58] Art Bell:  
+Hello.
+
+[00:24:59] Caller 1 (Jeff):  
+I can't believe I finally got through. I've been trying for two years.
 
 [00:25:02] Art Bell:  
 Believe! Well, believe it, sir. You have.
@@ -149,7 +155,13 @@ Right now I'm in L.A. and I've driven to Oceanside. I spent a day out in Oceansi
 Well, okay, they may be. Thank you very much. Two separate stories, but I I appreciate your reporting to us. Anyway, I I don't know that I would connect the apparent cessation of the chemtrail activity with the death of the birds-that might be a bit of a reach. In fact, both-I want to know about the death of the birds. He mentioned Oceanside and other areas in Southern California. Said he was in L.A. now. So, if anybody else out there is confirming those stories, I'd like to obviously follow up on it. The first part he said certainly is accurate. I've received a lot of information indicating that chemtrail activity seems to have either lessened or stopped. So it's something I'm monitoring very carefully. Thank you. A wild card line-you're on the air. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [00:34:28] Caller 4 (Terry):  
-Hello. Hello. Yeah, this is Terry. I'm from Lake City, Florida.
+Hello.
+
+[00:34:28] Art Bell:  
+Hello.
+
+[00:34:29] Caller 4 (Terry):  
+Yeah, this is Terry. I'm from Lake City, Florida.
 
 [00:34:32] Art Bell:  
 Okay, what's up?

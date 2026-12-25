@@ -1035,7 +1035,7 @@ Absolutely, because you chose it. And see, this is what people run into that mak
 How much of a sketch of the other side do you really have? I mean, you already said a little bit, but everybody is so curious, assuming that you go to a reasonable place,
 
 [01:40:27] Sylvia Browne:  
-Right? It's really strange enough. It's not in the sky. It's three feet up off the ground. It goes at a higher vibration than we do, and it's as solid as more solid. I'm told than you know than we are, and that's almost impossible because we touch ourselves, we touch a stool, we say, "My God, you know, I'm solid."
+Right? It's really strange enough. It's not in the sky. It's 3 feet up off the ground. It goes at a higher vibration than we do, and it's as solid as more solid. I'm told than you know than we are, and that's almost impossible because we touch ourselves, we touch a stool, we say, "My God, you know, I'm solid."
 
 [01:40:50] Art Bell:  
 So you're saying that there's absolute physicality plus on the other side.

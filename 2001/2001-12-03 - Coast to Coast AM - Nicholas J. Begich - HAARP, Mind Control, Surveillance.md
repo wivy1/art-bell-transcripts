@@ -308,7 +308,7 @@ But Art, there is a device that would be revolutionary. I think I heard you musi
 Well, a magic carpet is what I wanted when I was seven. Well, now what I want is an anti-grav type device of some sort that yes would hover.
 
 [00:28:00] Caller 7 (Gary):  
-Such a thing as anti-gravity, I don't know, but a thing that would do just that does exist. There's an actual patent taken out on it. I've seen they built a flying model of it, about three feet square.
+Such a thing as anti-gravity, I don't know, but a thing that would do just that does exist. There's an actual patent taken out on it. I've seen they built a flying model of it, about 3 feet square.
 
 [00:28:10] Art Bell:  
 Well, look, I've been interviewing Moller, and I need to interview him again on the flying car. Sure, there's all kinds of plans out there, but

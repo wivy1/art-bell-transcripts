@@ -1882,7 +1882,7 @@ Okay,
 I met with him up in Boulder, Colorado, along with Hancock and Bauval and John West and those people. And he, David Hatcher Childress, has written extensively about that column.
 
 [02:14:28] Caller 7 (Mark):  
-Cool. It was like fifteen years ago that I read that.
+Cool. It was like 15 years ago that I read that.
 
 [02:14:32] Gregg Braden:  
 Sure, it's a metal we've never seen in this world before. It doesn't rust. It doesn't deteriorate. It's based in an alloy that doesn't seem to be anything from the technology that we have today.

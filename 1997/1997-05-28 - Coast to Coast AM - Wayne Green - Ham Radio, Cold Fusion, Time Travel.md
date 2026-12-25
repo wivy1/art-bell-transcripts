@@ -56,7 +56,7 @@ No, I enjoyed that, and I came close to getting into a thing similar to what you
 Really?
 
 [00:05:28] Wayne Green:  
-But lordy, that was fifty years ago, and I was an engineer announcer down at WSPB in Sarasota, Florida, and they-I was doing such a nice job of ad-libbing and talking about things that they offered me a whole morning show.
+But lordy, that was 50 years ago, and I was an engineer announcer down at WSPB in Sarasota, Florida, and they-I was doing such a nice job of ad-libbing and talking about things that they offered me a whole morning show.
 
 [00:05:45] Art Bell:  
 That's how it begins.

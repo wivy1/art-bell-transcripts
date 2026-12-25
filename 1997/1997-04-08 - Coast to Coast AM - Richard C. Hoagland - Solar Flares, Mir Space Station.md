@@ -236,7 +236,7 @@ We have known.
 Is headed the blob straight at Earth.
 
 [00:12:11] Richard C. Hoagland:  
-No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by seven degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, nineteen and a half degrees, is pretty near the equator.
+No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by 7 degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, nineteen and a half degrees, is pretty near the equator.
 
 [00:12:47] Art Bell:  
 Right.

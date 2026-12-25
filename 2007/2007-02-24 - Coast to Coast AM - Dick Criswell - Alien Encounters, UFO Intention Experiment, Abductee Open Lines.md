@@ -530,7 +530,7 @@ That is correct.
 All right. When was that, and what was that?
 
 [00:47:09] Dick Criswell:  
-It was in 1953 when I lived in Wheeling, West Virginia. We lived on a farm, and I was playing one day in my yard. We had a we had about thirty acres on this farm, and out of nowhere, I'd never seen a craft or anything like that. But these two greys appeared, and the greys were about three foot tall, three and a half foot tall, and of course, you know the typical with the cranium heads and so forth. And the interesting thing, Art, when they would talk to me, they wouldn't move their lips. It was just kind of like if you've ever experienced like a Bose Wave system, this was in my head. It was kind of telepathic,
+It was in 1953 when I lived in Wheeling, West Virginia. We lived on a farm, and I was playing one day in my yard. We had a we had about 30 acres on this farm, and out of nowhere, I'd never seen a craft or anything like that. But these two greys appeared, and the greys were about three foot tall, three and a half foot tall, and of course, you know the typical with the cranium heads and so forth. And the interesting thing, Art, when they would talk to me, they wouldn't move their lips. It was just kind of like if you've ever experienced like a Bose Wave system, this was in my head. It was kind of telepathic,
 
 [00:48:05] Art Bell:  
 Right?

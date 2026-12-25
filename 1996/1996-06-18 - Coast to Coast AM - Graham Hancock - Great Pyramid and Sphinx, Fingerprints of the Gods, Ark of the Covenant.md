@@ -376,7 +376,7 @@ And then they did a long interview with me. That was about the theme of my book,
 Yes, yes.
 
 [00:46:06] Graham Hancock:  
-Well, as we explored the possibility of a lost civilization all around the world. Yes, it was an excellent program. And interestingly enough, Bill Cote, who made that program, was deluged with hate mail by established academics. In fact, there was a campaign to try to get that program pulled off the air. I mean, America. I was always told was supposed to be the home of freedom of speech. But when I read this ream of hate mail, which piles up about three feet tall, I suddenly realised that there's a whole movement in this country that does not want people to speak out.
+Well, as we explored the possibility of a lost civilization all around the world. Yes, it was an excellent program. And interestingly enough, Bill Cote, who made that program, was deluged with hate mail by established academics. In fact, there was a campaign to try to get that program pulled off the air. I mean, America. I was always told was supposed to be the home of freedom of speech. But when I read this ream of hate mail, which piles up about 3 feet tall, I suddenly realised that there's a whole movement in this country that does not want people to speak out.
 
 [00:46:37] Art Bell:  
 Was it aired in Britain?

@@ -1391,7 +1391,7 @@ So there's going to be another big brouhaha in the central part of Nevada about,
 Well then good. How's it going to get here?
 
 [01:44:26] Sean David Morton:  
-Ha ha ha. Exactly. So physical achievements: the four minute mile was broken twelve years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
+Ha ha ha. Exactly. So physical achievements: the four minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
 
 [01:45:01] Art Bell:  
 You're ignoring Pittsburgh and all

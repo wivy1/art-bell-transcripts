@@ -863,7 +863,7 @@ And of course they can take the image and rotate it and all that. And the thing 
 Well, yes, according to you, that cave art could not be thirty.
 
 [01:05:03] Steve Grohman:  
-No, no, no, no, no, absolutely not. No, it's not that old. But I'm just saying, even the evolutionists, they'll talk about these things and they'll throw this stuff out at us, but we never really think it through, because even if that timing was correct, it's impossible for somebody thirty thousand years ago to have known what they look like because they're not going to find the bones till 1841.
+No, no, no, no, no, absolutely not. No, it's not that old. But I'm just saying, even the evolutionists, they'll talk about these things and they'll throw this stuff out at us, but we never really think it through, because even if that timing was correct, it's impossible for somebody 30,000 years ago to have known what they look like because they're not going to find the bones till 1841.
 
 [01:05:23] Art Bell:  
 Steve, when you go outside at night and you look at the stars and you realize, I don't know if you were, where is it you are now.

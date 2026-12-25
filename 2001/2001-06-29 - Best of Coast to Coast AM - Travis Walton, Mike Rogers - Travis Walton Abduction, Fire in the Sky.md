@@ -186,7 +186,7 @@ Whew. So that's close. That's that's a close encounter. All right. Then the movi
 Yeah. I was thinking that this thing was just going to zip off and be gone. You know, the way it is when you catch sight of a yeah of a wild animal in the woods. You know, you're just going to glimpse it and it's going to be gone. And so I was in a hurry to get up to it before it left.
 
 [00:08:59] Art Bell:  
-Here's where I got to stop you for a second, Travis. You know, in the horror movies, when inevitably the lady, you hear this noise, this horrible noise, and inevitably she goes the one place she shouldn't go-down to the basement, where something eats her. So, in other words, here you are with a pretty frightening thing going on-a ship hovering, what, twenty feet above the ground or something-and you get out of the truck and go under it.
+Here's where I got to stop you for a second, Travis. You know, in the horror movies, when inevitably the lady, you hear this noise, this horrible noise, and inevitably she goes the one place she shouldn't go-down to the basement, where something eats her. So, in other words, here you are with a pretty frightening thing going on-a ship hovering, what, 20 feet above the ground or something-and you get out of the truck and go under it.
 
 [00:09:26] Travis Walton:  
 It's kind of a crazy impulse.

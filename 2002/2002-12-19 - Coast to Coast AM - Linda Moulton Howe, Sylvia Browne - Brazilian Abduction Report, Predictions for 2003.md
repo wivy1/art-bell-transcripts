@@ -1172,7 +1172,7 @@ Oh, I do. I believe because we're in a polar tilt. So, being in a polar tilt, yo
 You are not the first to talk about a polar tilt, so many of my guests lately have been saying it. So many of them have been saying it.
 
 [01:41:19] Sylvia Browne:  
-I think it was thirty years ago, and everybody said, you know, she's really a nice person, but she's not. In fact, it was validated, I guess, in about 1970 when I was on People Are Talking up here in Northern California, and I said, you know, we're in a polar tilt. I got letters saying, you know, we really like you. We think you're sweet, but you're crazy. But I thought then, look at our climate changes. Like I said, look at our glaciers melting. Of course, we're in a polar tilt.
+I think it was 30 years ago, and everybody said, you know, she's really a nice person, but she's not. In fact, it was validated, I guess, in about 1970 when I was on People Are Talking up here in Northern California, and I said, you know, we're in a polar tilt. I got letters saying, you know, we really like you. We think you're sweet, but you're crazy. But I thought then, look at our climate changes. Like I said, look at our glaciers melting. Of course, we're in a polar tilt.
 
 [01:41:49] Art Bell:  
 And Atlantis, the Atlantis, will begin to show itself.

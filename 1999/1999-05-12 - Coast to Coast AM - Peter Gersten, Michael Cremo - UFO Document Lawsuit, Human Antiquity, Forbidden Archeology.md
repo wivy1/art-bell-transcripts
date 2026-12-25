@@ -1900,7 +1900,7 @@ Yeah, they were cursed like Nebuchadnezzar for you know some disobedience that t
 Not exactly in that way. No, that's very interesting. Do you know some of the names of the preachers who preach like that?
 
 [02:38:37] Caller 3:  
-Maybe no, I don't. This is like maybe ten years ago.
+Maybe no, I don't. This is like maybe 10 years ago.
 
 [02:38:40] Michael Cremo:  
 Okay.

@@ -1007,7 +1007,7 @@ Boy, I'll tell you, Dianne. I can underscore that one for you. I've been in this
 Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least eight ounces of water every hour.
 
 [01:14:04] Art Bell:  
-Every hour, eight ounces.
+Every hour, 8 ounces.
 
 [01:14:05] Dianne Arcangel:  
 Every hour, at least eight ounces.

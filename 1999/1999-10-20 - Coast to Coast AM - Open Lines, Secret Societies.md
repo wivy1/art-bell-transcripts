@@ -702,7 +702,7 @@ Oh yes, that's a thing. I went to their university down in San Jose one summer, 
 Why, pray tell, after six years, would you leave?
 
 [00:50:46] Caller 4:  
-Oh, they kind of the fellow that was in charge of it died, and a lot of people left at about that same time. I don't know what kind of shape they're in now, but they were founded by this one fellow named Lewis, and he died, and his son took over, and he and it was the younger Lewis that was in charge when I was a member, and then that fellow died, and a lot of people left at that point, and that was about ten years ago.
+Oh, they kind of the fellow that was in charge of it died, and a lot of people left at about that same time. I don't know what kind of shape they're in now, but they were founded by this one fellow named Lewis, and he died, and his son took over, and he and it was the younger Lewis that was in charge when I was a member, and then that fellow died, and a lot of people left at that point, and that was about 10 years ago.
 
 [00:51:15] Art Bell:  
 All right, I really appreciate your input. Thank you very much.

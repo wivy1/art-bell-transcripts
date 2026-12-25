@@ -1058,7 +1058,7 @@ Studies show that, and the federal rules of evidence and most state rules of evi
 Yep, yep, yep.
 
 [01:52:15] Bart Kosko:  
-DNA, but in general, it's difficult to argue your case with those kind of numbers, and especially when there's someone on the other side challenging it. There's a very famous case that I go over in my statistics class of about ten plus, no more than that. Now, twenty years ago, it went all the way to the Supreme Court, dealing with a statistical regression. And it's funny, Art, to watch district court wrestle with this mathematical concept.
+DNA, but in general, it's difficult to argue your case with those kind of numbers, and especially when there's someone on the other side challenging it. There's a very famous case that I go over in my statistics class of about ten plus, no more than that. Now, 20 years ago, it went all the way to the Supreme Court, dealing with a statistical regression. And it's funny, Art, to watch district court wrestle with this mathematical concept.
 
 [01:52:39] Art Bell:  
 Yes.

@@ -449,7 +449,7 @@ Oh, I see, I see. All right, all right. At any rate, we've got Darren, and I ask
 Okay, Darren, why don't you tell us a little bit about what happened to you growing up in Glenrock?
 
 [00:58:06] Darren Young:  
-My own personal earliest strange experience with any of this. It does extend back further into the family. My grandmother and my mother had both seen UFOs around that area. Right. But we were coming back in '72 from Montana, right? And in between Sheridan and Casper, we ran into a thunderstorm. A thunderstorm and was had to slow down to probably about thirty miles an hour along the road. Tremendous thunderstorm. Right. And I was playing at the window in the passenger side.
+My own personal earliest strange experience with any of this. It does extend back further into the family. My grandmother and my mother had both seen UFOs around that area. Right. But we were coming back in '72 from Montana, right? And in between Sheridan and Casper, we ran into a thunderstorm. A thunderstorm and was had to slow down to probably about 30 miles an hour along the road. Tremendous thunderstorm. Right. And I was playing at the window in the passenger side.
 
 [00:58:49] Whitley Strieber:  
 You were how old at this point?

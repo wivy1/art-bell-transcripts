@@ -491,10 +491,10 @@ You're very welcome.
 Bye bye.
 
 [00:38:32] Art Bell:  
-Take care. Yeah, we just stood there, we sat there. You know, you've got to remember we had a 195-foot tower up above us, and so you can imagine we were giving that to some fairly serious thought. You're on the air.
+Take care. Yeah, we just stood there, we sat there. You know, you've got to remember we had a 195-foot tower up above us, and so you can imagine we were giving that to some fairly serious thought. You're on the air. Hi.
 
 [00:38:46] Caller 8:  
-Hi. Hi, I'm from Las Vegas.
+Hi, I'm from Las Vegas.
 
 [00:38:48] Art Bell:  
 Las Vegas, yes, ma'am.

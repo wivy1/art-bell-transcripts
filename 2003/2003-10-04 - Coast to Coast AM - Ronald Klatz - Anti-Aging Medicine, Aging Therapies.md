@@ -776,19 +776,19 @@ Including plastic surgery and hormones?
 Yes, sir. The whole magilla.
 
 [01:18:29] Ronald Klatz:  
-First year, probably twenty-five, thirty thousand dollars. Second year, ten thousand dollars or less.
+First year, probably twenty-five, thirty thousand dollars. Second year, $10,000 or less.
 
 [01:18:38] Art Bell:  
 Now,
 
 [01:18:40] Ronald Klatz:  
-If you took out the plastic surgery and the expensive hormones. You could do a program for as low as two thousand dollars a year.
+If you took out the plastic surgery and the expensive hormones. You could do a program for as low as $2,000 a year.
 
 [01:18:49] Art Bell:  
 No, but I wanted the the whole works.
 
 [01:18:51] Ronald Klatz:  
-The whole works. Yeah, the first year, if you're going to get plastics, you know, plastics alone are going to be ten, twenty, you know, ten or twenty thousand dollars. I mean, you may get by with five thousand dollars. Let me break it down. The nutritional, non-hormonal, non-drug therapy program of anti-aging medicine, which covers about 80% of what we do, is about two thousand to three thousand dollars a year. If you add on top of that hormones and drug therapy, you're probably looking another two thousand to three, four thousand dollars a year.
+The whole works. Yeah, the first year, if you're going to get plastics, you know, plastics alone are going to be ten, twenty, you know, ten or twenty thousand dollars. I mean, you may get by with $5,000. Let me break it down. The nutritional, non-hormonal, non-drug therapy program of anti-aging medicine, which covers about 80% of what we do, is about two thousand to three thousand dollars a year. If you add on top of that hormones and drug therapy, you're probably looking another two thousand to three, four thousand dollars a year.
 
 [01:19:24] Art Bell:  
 Okay.
@@ -1315,7 +1315,7 @@ Is regeneration and rejuvenation of every system in our bodies. Stem cells are b
 So then, where might this lead?
 
 [01:54:50] Ronald Klatz:  
-It could lead to major breakthroughs that would lead to vast expanses in life expectancy. And the really good news is, the government just last week announced the NIH announced it is going to free up two billion dollars to allow stem cell research to go forward. You know, there was this moratorium on stem cell research because of religious issues,
+It could lead to major breakthroughs that would lead to vast expanses in life expectancy. And the really good news is, the government just last week announced the NIH announced it is going to free up $2 billion to allow stem cell research to go forward. You know, there was this moratorium on stem cell research because of religious issues,
 
 [01:55:12] Art Bell:  
 Abortion. Yes,
@@ -1369,7 +1369,7 @@ I I never saw it being a religious issue from the beginning. Neither did any of 
 Huh. So full speed ahead on stem cells now,
 
 [01:57:03] Ronald Klatz:  
-Huh? It seems so. Two billion dollars is going to buy a lot of research.
+Huh? It seems so. $2 billion is going to buy a lot of research.
 
 [01:57:06] Art Bell:  
 All right. Let us suppose that we did actually reach virtual immortality. The world would have to, by necessity, be a very different place, wouldn't it?

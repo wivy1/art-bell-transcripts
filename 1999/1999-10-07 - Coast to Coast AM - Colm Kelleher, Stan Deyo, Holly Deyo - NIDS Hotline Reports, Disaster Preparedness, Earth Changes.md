@@ -353,7 +353,7 @@ Not that I'm aware of.
 No, same here. All right. Well, so you stand ready to take and would like to have more reports.
 
 [00:35:09] Colm Kelleher:  
-Yes, but I should mention that that I know two shows ago we said that we had a NIDS publication, a book that's still actually on sale for fifteen dollars at the same hotline number. If you call in on the hotline number, you can.
+Yes, but I should mention that that I know two shows ago we said that we had a NIDS publication, a book that's still actually on sale for $15 at the same hotline number. If you call in on the hotline number, you can.
 
 [00:35:31] Art Bell:  
 What is the book? What is the book?
@@ -1563,7 +1563,7 @@ Hi, Holly. This is Kimberly from Dayton, Ohio. I'm glad your book's out. I've go
 All right, I have some suggestions about the latter. What do you think about the bartering scheme if things fall apart? What recommendations do you make, Holly or Stan?
 
 [02:22:30] Holly Deyo:  
-It depends on how much money you're speaking of. If you're talking about you know twenty thousand dollars, obviously you're probably not going to want to put all of that into food stuffs. But you can't eat silver, and you can't eat a gold coin. If you're looking for the short hedge over you know Y2K, and then want to cash back out and put those funds back into the market or whatever, very possibly yes, you want to put some money in coin. But as Stan and I have always said, it's best to have the hard goods. You can either consume those yourselves with as medical supplies, a pup tent, food things, beverages, or whatever else you might need in a disaster, those things are good for yourself or for bartering.
+It depends on how much money you're speaking of. If you're talking about you know $20,000, obviously you're probably not going to want to put all of that into food stuffs. But you can't eat silver, and you can't eat a gold coin. If you're looking for the short hedge over you know Y2K, and then want to cash back out and put those funds back into the market or whatever, very possibly yes, you want to put some money in coin. But as Stan and I have always said, it's best to have the hard goods. You can either consume those yourselves with as medical supplies, a pup tent, food things, beverages, or whatever else you might need in a disaster, those things are good for yourself or for bartering.
 
 [02:23:20] Art Bell:  
 All right. She asked then about antibiotics, and I will offer this much without saying any more because I don't want to specifically have anybody break the law. But there are other countries around the world that do not require doctors' prescriptions for antibiotics. So that's just a piece of information people might file away in the back of their minds. Other than that, Holly, what would you suggest to somebody who might, in the middle of some sort of emergency, get an infection and not have access to a doctor to write a prescription?

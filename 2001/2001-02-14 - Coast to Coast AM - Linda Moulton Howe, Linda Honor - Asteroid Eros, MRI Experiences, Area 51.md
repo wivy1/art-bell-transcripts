@@ -2075,7 +2075,7 @@ I'm saying since then there's been throughout my life, you know at random you mi
 Yeah. Yes.
 
 [03:24:23] Caller 15 (Chris):  
-But since the MRI scan ten years ago, this has been going on a lot more than just coincidence.
+But since the MRI scan 10 years ago, this has been going on a lot more than just coincidence.
 
 [03:24:29] Art Bell:  
 Well, that's not so unreasonable. I mean, we know that an MRI is an incredible electromagnetic field, and we know that changes in the brain are possible, and we know you have abilities that you don't use and parts of your brain you don't use, so it may have turned something on.
@@ -2594,7 +2594,7 @@ Exactly. So I stayed where I was and I — I believe I even turned my lights off
 In other words, why call attention to yourself, right?
 
 [03:45:38] Caller 17:  
-Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about fifty feet before they got to the bridge they made a sharp right hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
+Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about 50 feet before they got to the bridge they made a sharp right hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
 
 [03:46:29] Art Bell:  
 Wow.
@@ -2618,7 +2618,7 @@ No. I've been asked that before. But it was a crisp, cold wintery evening where 
 Right.
 
 [03:47:06] Caller 17:  
-So the air was crisp and clean and no, I didn't notice that at all. But when I could see that they had went right up over the bank and up the side of the mountain. Then I knew that they were their intention was not going to be aggression against me. And so then I inched my way along the bridge. As soon as I knew that they were up over the snowbank and going up the side of the mountain or the little hill there. And I approached very slowly. And by the time I got to the place where they had gone over the snowbank, they were already thirty feet already up the hill where the treeline was. So I knew that they — they knew I was not aggressive towards them. They knew I was — I knew they were not aggressive towards me.
+So the air was crisp and clean and no, I didn't notice that at all. But when I could see that they had went right up over the bank and up the side of the mountain. Then I knew that they were their intention was not going to be aggression against me. And so then I inched my way along the bridge. As soon as I knew that they were up over the snowbank and going up the side of the mountain or the little hill there. And I approached very slowly. And by the time I got to the place where they had gone over the snowbank, they were already 30 feet already up the hill where the treeline was. So I knew that they — they knew I was not aggressive towards them. They knew I was — I knew they were not aggressive towards me.
 
 [03:48:03] Art Bell:  
 But you have seen an entire Sasquatch family?
@@ -2651,7 +2651,7 @@ That's the male. And then the mother —
 A good 24.
 
 [03:49:37] Caller 17:  
-She walked along at the side. You could see the footprints of the baby. Three separate beings went up that hill and I went back there the next day. I didn't have a camera. But I went there right up to the place where it was. I went over a little embankment of snow and started to go up the little hill. And I was walking on the surface of the snow. And the footprints had sunk way down about two feet into the snow.
+She walked along at the side. You could see the footprints of the baby. Three separate beings went up that hill and I went back there the next day. I didn't have a camera. But I went there right up to the place where it was. I went over a little embankment of snow and started to go up the little hill. And I was walking on the surface of the snow. And the footprints had sunk way down about 2 feet into the snow.
 
 [03:50:10] Art Bell:  
 Well that's one whale of a tale. And you swear —
@@ -2975,7 +2975,7 @@ That's what it was.
 I did the reading of it. But at the end — you're talking about the one where at the end the eyes went to blank pools of light?
 
 [04:09:18] Caller 21:  
-Yes, sir. This was in my house fourteen years ago when I was living in, oddly enough, the northeastern corner of Utah, I was asleep. It was very, very late at night. I remember I lived in a small room. My bed was in a small room that had a — it was a basement room so the only window looked out into a window well so there was very little light coming in my room at all. Just pitch black. And I head a noise kind of like someone bouncing a wet tennis ball on concrete. That's about the best way I've been able to describe it.
+Yes, sir. This was in my house 14 years ago when I was living in, oddly enough, the northeastern corner of Utah, I was asleep. It was very, very late at night. I remember I lived in a small room. My bed was in a small room that had a — it was a basement room so the only window looked out into a window well so there was very little light coming in my room at all. Just pitch black. And I head a noise kind of like someone bouncing a wet tennis ball on concrete. That's about the best way I've been able to describe it.
 
 [04:09:59] Art Bell:  
 A wet tennis ball on concrete? I can picture that. I can hear that.

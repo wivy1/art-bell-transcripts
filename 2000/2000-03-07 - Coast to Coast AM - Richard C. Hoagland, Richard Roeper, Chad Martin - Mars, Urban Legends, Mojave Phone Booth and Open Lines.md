@@ -18,7 +18,7 @@ You know, actually, every single one of my political expectation fears has come 
 Now, this is serious. This is very serious. What you're about to hear is very serious, and so you pay very close attention. Richard C. Hoagland wrote the book on Mars called *The Monuments of Mars*, and he wrote that. How long ago, Richard?
 
 [00:04:30] Richard C. Hoagland:  
-Oh, almost twenty years ago.
+Oh, almost 20 years ago.
 
 [00:04:32] Art Bell:  
 Thank you. All right, let me continue. Now, twenty years ago, *The Monuments of Mars*. Richard C. Hoagland was at one time an advisor to NASA. He worked with Walter C. Cronkite. Hello there, Walter C. Cronkite, Daddy, the man everybody trusted more than anybody else in the world. Richard C. Hoagland won the Angstrom Science Award. He's been a regular guest on my show for how long? Do you figure, Richard?
@@ -2238,7 +2238,7 @@ Once for about 20 minutes, it got really cold.
 Did you? The desert has unique characteristics. In other words, during the day it warms up very nicely, and it's like a spring day in most places a lot of times. And then at night, the minute the sun goes down, as you must well know, it gets cold out there, baby. And if the wind's blowing, it's really cold.
 
 [02:16:51] Chad Martin:  
-Oh, you know it. I've never I've never seen temperature extremes swing like that. You know, I'm watching this beautiful beautiful sunset setting over these volcanic cinder cones. I'm standing out there going, this is beautiful. It's about 55 degrees. The second I can't see the sun, it feels like it's twenty degrees. I couldn't believe it. I'm just freezing to death.
+Oh, you know it. I've never I've never seen temperature extremes swing like that. You know, I'm watching this beautiful beautiful sunset setting over these volcanic cinder cones. I'm standing out there going, this is beautiful. It's about 55 degrees. The second I can't see the sun, it feels like it's 20 degrees. I couldn't believe it. I'm just freezing to death.
 
 [02:17:12] Art Bell:  
 Okay, I want to try something here, Chad.

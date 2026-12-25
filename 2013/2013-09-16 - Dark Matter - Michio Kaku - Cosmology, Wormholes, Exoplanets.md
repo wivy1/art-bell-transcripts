@@ -533,7 +533,7 @@ Well, I think with nuclear energy, there is definitely that possibility because 
 How big?
 
 [01:22:32] Michio Kaku:  
-Well, it's going to be miles long. We have a linear collider outside San Francisco at Stanford. It's two miles long, and this is going to be many multiples of that. So it's going to be miles and miles long, a linear collider that slams electrons into anti-electrons, and we hope to find, you know, particles beyond the Higgs. That is,
+Well, it's going to be miles long. We have a linear collider outside San Francisco at Stanford. It's 2 miles long, and this is going to be many multiples of that. So it's going to be miles and miles long, a linear collider that slams electrons into anti-electrons, and we hope to find, you know, particles beyond the Higgs. That is,
 
 [01:22:57] Art Bell:  
 So for people who are not collider familiar, most of us, what's the deal? The bigger the collider, miles and miles and miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?

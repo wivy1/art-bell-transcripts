@@ -1341,7 +1341,7 @@ Yeah. Well, there's there's several different ones. Some of some of these propul
 Okay.
 
 [01:17:31] Fred Bell:  
-There's one ship that flies. An associate of mine was in it. He works. It was as a codename. He works for the CIA, and he was in it wearing a zero G suit, meaning you know it was developed by the Navy SEALs, where they go down like five thousand feet underwater and they breathe a liquid in their in their lungs, so their lungs don't collapse.
+There's one ship that flies. An associate of mine was in it. He works. It was as a codename. He works for the CIA, and he was in it wearing a zero G suit, meaning you know it was developed by the Navy SEALs, where they go down like 5,000 feet underwater and they breathe a liquid in their in their lungs, so their lungs don't collapse.
 
 [01:17:51] Art Bell:  
 You know what, Doctor? It's funny you should say that. I just got an article today. They have now. They just announced developed a liquid that you can breathe,

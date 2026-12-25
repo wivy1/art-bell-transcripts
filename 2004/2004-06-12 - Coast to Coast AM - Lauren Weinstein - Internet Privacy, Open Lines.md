@@ -1331,7 +1331,7 @@ Which sounds kind of neat. Now the problems that have come up is that most of th
 I've noticed that.
 
 [01:55:40] Lauren Weinstein:  
-Yeah, so you could have a situation where everything you buy and everything you use, and people are talking about having this RFID technology on just about everything, could be tracked later. So you could be walking down the street, and anybody could just be kind of waving a wand, and or maybe be fifty feet away. You wouldn't even know it, and keeping track. They know what's in your wallet. There's talk about putting RFID in money. This is very seriously under consideration for the euro, and it could come our way. So you could kind of add up the contents of someone's wallet from a distance. That might be interesting, and of course, then there's the issue of RFID implants.
+Yeah, so you could have a situation where everything you buy and everything you use, and people are talking about having this RFID technology on just about everything, could be tracked later. So you could be walking down the street, and anybody could just be kind of waving a wand, and or maybe be 50 feet away. You wouldn't even know it, and keeping track. They know what's in your wallet. There's talk about putting RFID in money. This is very seriously under consideration for the euro, and it could come our way. So you could kind of add up the contents of someone's wallet from a distance. That might be interesting, and of course, then there's the issue of RFID implants.
 
 [01:56:22] Art Bell:  
 Implants?

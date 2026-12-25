@@ -872,7 +872,7 @@ Oh, okay. I had a experience about two years ago in August, September, somewhere
 Okay.
 
 [00:37:42] Caller 8:  
-I saw literally a forty minute show from 4:20 to five o'clock, and it was they had lights going around it. It was it looked like it had been a triangular type of ship. I stood out there. It was amazing. I ran out. I ran out in the street where there was more street where it could have seen me. It was about six miles southeast of me, and I'm in Central Fresno. I jumped up, down, waved my arms, thinking that how would it ever see me at that distance? But it did. It came forward towards me.
+I saw literally a forty minute show from 4:20 to five o'clock, and it was they had lights going around it. It was it looked like it had been a triangular type of ship. I stood out there. It was amazing. I ran out. I ran out in the street where there was more street where it could have seen me. It was about 6 miles southeast of me, and I'm in Central Fresno. I jumped up, down, waved my arms, thinking that how would it ever see me at that distance? But it did. It came forward towards me.
 
 [00:38:09] Art Bell:  
 You think it responded to you?

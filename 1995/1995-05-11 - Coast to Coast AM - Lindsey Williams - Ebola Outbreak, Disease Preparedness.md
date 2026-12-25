@@ -233,7 +233,7 @@ Now she said if that doorknob stays moist, it can stay there for seven to ten, m
 No. Well, all right, but not then airborne in the sense that achoo, I sneeze, and somebody a couple feet away from me comes down with the same flu virus.
 
 [00:27:06] Lindsey Williams:  
-She stated that a sneeze or a cough, or maybe even talking rather loudly at times, that a person seven feet away can be touched by the particles that come out of your mouth and nose. This was this person's explanation of airborne.
+She stated that a sneeze or a cough, or maybe even talking rather loudly at times, that a person 7 feet away can be touched by the particles that come out of your mouth and nose. This was this person's explanation of airborne.
 
 [00:27:24] Art Bell:  
 All right. Let's say it's as serious as this. Now, again, I'm going to come back to the question and press you on it, Lindsey. If you were going to try to stop this from a public health point of view, what do you do?

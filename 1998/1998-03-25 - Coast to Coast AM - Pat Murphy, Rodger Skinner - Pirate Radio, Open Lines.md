@@ -2393,7 +2393,7 @@ Yes, I am.
 [01:56:32] Art Bell:  
 All right. Just before, I hope everybody has their paper and pencil. If not, go get it now. We're about to give the information on the Association of Clandestine Radio Enthusiasts.
 
-When I was a lot younger, maybe twenty years ago, Pat, a friend of mine in the Bay Area and myself in the twelve to thirteen megahertz area used to talk to SAC bombers. B-52s, and you know what? They would talk back. They would talk briefly, but they would engage. I guess they were bored up there. You know that those were the days when B-52s would go out and fly, and they'd be up for twelve or thirteen hours or more and come back.
+When I was a lot younger, maybe 20 years ago, Pat, a friend of mine in the Bay Area and myself in the twelve to thirteen megahertz area used to talk to SAC bombers. B-52s, and you know what? They would talk back. They would talk briefly, but they would engage. I guess they were bored up there. You know that those were the days when B-52s would go out and fly, and they'd be up for twelve or thirteen hours or more and come back.
 
 [01:57:18] Pat Murphy:  
 That's right.

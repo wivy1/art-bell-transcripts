@@ -182,7 +182,7 @@ Well, that's one of the big secrets about the Cold War is that we were making is
 Well, I understand. I remember a lot of German resistance. Yeah, boy, I can see why they wouldn't be.
 
 [00:07:41] Robert O. Dean:  
-But what we did is we developed these systems, and they turned out to be rather efficient forty pound packages, and now they fit into a suitcase. Yeah, and that's the thing that scares the hell out of me is because there may be a bunch of them out there running loose.
+But what we did is we developed these systems, and they turned out to be rather efficient 40 pound packages, and now they fit into a suitcase. Yeah, and that's the thing that scares the hell out of me is because there may be a bunch of them out there running loose.
 
 [00:07:56] Art Bell:  
 Well, then maybe you could tell me this. I have heard that we've got these hot response teams looking for exactly this kind of thing. Now, is it possible that somebody could get something like a suitcase nuke into this country without it being detected, one way or the other. I assume that we have tremendous detection techniques. I hope we do.

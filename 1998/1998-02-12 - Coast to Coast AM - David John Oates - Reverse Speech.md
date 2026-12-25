@@ -539,7 +539,7 @@ The Washington lottery.
 Yes, that's right. You win an intern.
 
 [00:36:03] David John Oates:  
-Oh, I see. And then she gets paid five million dollars, right?
+Oh, I see. And then she gets paid $5 million, right?
 
 [00:36:06] Art Bell:  
 Oh, you heard that, huh?

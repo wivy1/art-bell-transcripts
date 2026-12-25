@@ -122,7 +122,7 @@ Okay.
 That, from some, diesel truck. They make those kind of rings.
 
 [00:06:17] Keith:  
-Well, I'll tell you, Art. I've been driving trucks for, 22 years. Now you drive January. I've never seen anything like that. Now I have seen a diesel blow a smoke ring, but this smoke ring, if that's what it was, was probably three miles to the north of me, and I could have drove four semis through it, if not more, side by side.
+Well, I'll tell you, Art. I've been driving trucks for, 22 years. Now you drive January. I've never seen anything like that. Now I have seen a diesel blow a smoke ring, but this smoke ring, if that's what it was, was probably 3 miles to the north of me, and I could have drove four semis through it, if not more, side by side.
 
 [00:06:39] Art Bell:  
 How, high in the air do you think it was? I mean, it's framed against the cloud.

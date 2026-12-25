@@ -937,7 +937,7 @@ Oh, incredible report! Yes.
 Just a comment about David Blaine. Just to one thing, I noticed when I watched those programs during his levitation act that he always seems to back himself off from his audience, immediate audience. So he requires about like a ten foot clearance from the audience before he does his levitation.
 
 [01:08:26] Art Bell:  
-Yeah, but even so, ten feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.
+Yeah, but even so, 10 feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.
 
 [01:08:43] Caller 17:  
 Well, I don't think he actually levitates. I think it's some optical illusion of some sort. But getting back to Linda Moulton Howe's report,
@@ -1846,7 +1846,7 @@ This is John, [unclear] John from [unclear: Goodland], Minnesota.
 Hi, John.
 
 [01:55:55] Caller 27 (John):  
-What's really not a speculation or an illusion is the change in the weather that's really been frightening me. I'm a hunter up here in northern Minnesota, and I'm fifty two years old, and I've been watching the weather pretty closely for a number of decades now. It is changing. In November, the high is normally about thirty six degrees, and the low is about oh fifteen sixteen degrees or so. Right. What we normally do is shoot a deer and hang it up in a tree, and when we ever we get around to it, we'll coat up, you know, three days later or who knows when. But the first half of November up here was fifty and sixty degree temperatures for the first full half of November.
+What's really not a speculation or an illusion is the change in the weather that's really been frightening me. I'm a hunter up here in northern Minnesota, and I'm fifty two years old, and I've been watching the weather pretty closely for a number of decades now. It is changing. In November, the high is normally about 36 degrees, and the low is about oh fifteen sixteen degrees or so. Right. What we normally do is shoot a deer and hang it up in a tree, and when we ever we get around to it, we'll coat up, you know, three days later or who knows when. But the first half of November up here was fifty and sixty degree temperatures for the first full half of November.
 
 [01:56:31] Art Bell:  
 Right.

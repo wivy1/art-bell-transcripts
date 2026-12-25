@@ -908,7 +908,7 @@ Pennsylvania.
 Well, welcome.
 
 [01:41:04] Caller 8:  
-Hello. You're talking about ball lightning. Well, maybe. Okay. When I was twelve, I stepped out on the porch of my uncle's house. It was about 10 a.m. in the morning, and about two feet in front of me, this ball about the size of a basketball, made of what appeared to be some sort of electrical charge, just passed in front of me, scared the life out of me, and I ran in the house, came back out, and was gone.
+Hello. You're talking about ball lightning. Well, maybe. Okay. When I was twelve, I stepped out on the porch of my uncle's house. It was about 10 a.m. in the morning, and about 2 feet in front of me, this ball about the size of a basketball, made of what appeared to be some sort of electrical charge, just passed in front of me, scared the life out of me, and I ran in the house, came back out, and was gone.
 
 [01:41:37] Art Bell:  
 Well, you know that. There you go. See, that would be my reaction. Ball of energy right in front of me. Goodbye. Exactly. I'm out of here. And and so you did that. And when you came back, it was gone.

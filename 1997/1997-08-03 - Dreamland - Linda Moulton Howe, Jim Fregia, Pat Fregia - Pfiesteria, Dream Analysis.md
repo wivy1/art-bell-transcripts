@@ -1406,7 +1406,7 @@ That's correct. You have to resolve the problem.
 All right, first-time caller line. You're on the air with the Dream Team. Hi.
 
 [02:38:34] Caller 10:  
-Okay. Hello. Hello. Hello. I'll tell you what. I wanted to find out about a dream that I had quite some time ago. Now, I normally don't dream, as I know about it. I don't know anything about it. But I had this cute dream. I went into a theater and they were having a stage show, and I sat down in the front row seat, and on the apron, out from the came a goldfish about two feet tall, on his tail, and he had his black silk top hat and a little black cane, and he did a tap dance in the spotlight and went off.
+Okay. Hello. Hello. Hello. I'll tell you what. I wanted to find out about a dream that I had quite some time ago. Now, I normally don't dream, as I know about it. I don't know anything about it. But I had this cute dream. I went into a theater and they were having a stage show, and I sat down in the front row seat, and on the apron, out from the came a goldfish about 2 feet tall, on his tail, and he had his black silk top hat and a little black cane, and he did a tap dance in the spotlight and went off.
 
 [02:39:12] Art Bell:  
 Where are you calling from?

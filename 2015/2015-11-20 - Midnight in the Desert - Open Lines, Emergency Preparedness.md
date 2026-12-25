@@ -1753,7 +1753,7 @@ Yeah, gotta hurry those up a little
 Bit. Okay, the animal jumped right up over top of that bridge, landed in front of me, and it looked like a rabbit. It looked like it was covered in some kind of oil, like it came out of a tar slick. But the damn thing must have jumped about 15 feet to get over top of that bridge.
 
 [01:53:45] Art Bell:  
-How does a rabbit covered with oil jump fifteen feet?
+How does a rabbit covered with oil jump 15 feet?
 
 [01:53:50] Caller 22:  
 Well, anyway, it bolted and it ran like a rabbit, about 4 feet tall, and it had the ears and everything. 4 feet tall. Well, I saw it, and I sure as hell wasn't hallucinating. I the rest of the street and everything didn't disappear, so I don't believe I was hallucinating. Everything else I saw around me was perfectly the same.

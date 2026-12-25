@@ -716,7 +716,7 @@ Wow. Man, that's a good one. Christian tore her clothes. I clearly hear that. No
 And you know what's nice is a lot of these EVPs that we're picking up off the laptop now have been, I think, some of the clearest that we have ever recorded.
 
 [01:07:44] Barbara McBeath:  
-And a note on number one: I was sitting next to Brendan, recording with my digital recorder on that first voice that said it ran away, and I didn't pick that up at all. And we were probably three at the farthest away from each other, three feet.
+And a note on number one: I was sitting next to Brendan, recording with my digital recorder on that first voice that said it ran away, and I didn't pick that up at all. And we were probably three at the farthest away from each other, 3 feet.
 
 [01:08:04] Art Bell:  
 So two machines, but only one gets it.

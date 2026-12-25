@@ -86,7 +86,7 @@ Uh huh. And could you ask the what is the gentleman's name you're having on this
 Oh, from Jane's? Nick. Nick Cook.
 
 [00:33:27] Caller 1 (Reba):  
-Oh, Nick Cook. Yeah. Could you? I am curious to find out. In 1995, when we moved here, I and my daughter were coming back from town. We live about seven miles south southwest of Colville, and we saw a white. Well, it wasn't white, but it wasn't blue either. It was a chrome, I guess I'd call it. And there was no light coming from it, no light going, you know, up or down. It was just this big globe, a big ball, and it must have been about I don't know, maybe four or five miles from our location.
+Oh, Nick Cook. Yeah. Could you? I am curious to find out. In 1995, when we moved here, I and my daughter were coming back from town. We live about 7 miles south southwest of Colville, and we saw a white. Well, it wasn't white, but it wasn't blue either. It was a chrome, I guess I'd call it. And there was no light coming from it, no light going, you know, up or down. It was just this big globe, a big ball, and it must have been about I don't know, maybe four or five miles from our location.
 
 [00:34:06] Art Bell:  
 Yeah.
@@ -1225,7 +1225,13 @@ That many people would much rather this information was not out there. So you kn
 Yes, of course you could. West of the Rockies, you're on the air with Nick Cook. Hi.
 
 [02:39:19] Caller 8 (Keith):  
-Hello. Hello. Hi. How you doing?
+Hello.
+
+[02:39:19] Art Bell:  
+Hello.
+
+[02:39:20] Caller 8 (Keith):  
+Hi. How you doing?
 
 [02:39:21] Art Bell:  
 Okay, sir. Where are you?

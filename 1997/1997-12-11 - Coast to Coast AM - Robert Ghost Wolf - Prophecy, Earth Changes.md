@@ -1250,7 +1250,7 @@ The people or the beasts?
 The people, the Indian.
 
 [02:20:17] Robert Ghost Wolf:  
-They were here. Okay, I don't think it was even records of the fact that maybe five hundred years ago they were still hunting mastodons in New Mexico.
+They were here. Okay, I don't think it was even records of the fact that maybe 500 years ago they were still hunting mastodons in New Mexico.
 
 [02:20:28] Caller 5 (Gordon):  
 Okay. The second is I am from Canada originally, and I spent some time with the Kaska and the Tahltan Indian. I don't know if you're familiar with them.

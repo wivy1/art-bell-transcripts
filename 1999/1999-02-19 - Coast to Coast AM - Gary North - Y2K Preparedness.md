@@ -44,7 +44,7 @@ Yeah, that would be an example.
 Yes.
 
 [00:06:35] Gary North:  
-Now that's when I got into this, and I have put personally, and I've lost track, but somewhere between 4,000 and 5,000 hours into researching the project. Which, were it not for the World Wide Web, I could not have done, and I don't think anybody else could have done. It's a tremendous tool to get this kind of information. So, now this is not to say that because I'm a programmer, I don't know anything about it. It means that I'm coming at it from the point of view of a normal person who's trying to figure out what are the implications. Now, secondly, what is the problem? The problem is in saving two digits out of an 80-digit punch card forty years ago.
+Now that's when I got into this, and I have put personally, and I've lost track, but somewhere between 4,000 and 5,000 hours into researching the project. Which, were it not for the World Wide Web, I could not have done, and I don't think anybody else could have done. It's a tremendous tool to get this kind of information. So, now this is not to say that because I'm a programmer, I don't know anything about it. It means that I'm coming at it from the point of view of a normal person who's trying to figure out what are the implications. Now, secondly, what is the problem? The problem is in saving two digits out of an 80-digit punch card 40 years ago.
 
 [00:07:20] Art Bell:  
 I think most people remember the cards, the IBM cards that came spitting out of computers and went little trays.

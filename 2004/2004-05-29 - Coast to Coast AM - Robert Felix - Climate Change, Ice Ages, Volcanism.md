@@ -116,7 +116,7 @@ Columbia, South Carolina.
 All right, Paul, go ahead.
 
 [00:31:33] Caller 3 (Paul):  
-Well, thirty years ago, I dreamed about buildings falling down in New York City, and then 9/11 happened. Five buildings fell down. Thirty years ago, also, I dreamed about a tidal wave hitting New York City, and that it froze and became a solid sheet of ice. And I saw previews of the movie. I haven't seen the movie yet, where it shows New York freezing over, and then the movie trailers, which shows tornadoes. And every time I dream about tornadoes, they happen. Like April 19th, I dreamed about three tornadoes, and forty of them hit Illinois. So I don't think it's science. I think it's more. I don't think it's science fiction. I think the movie is more science.
+Well, 30 years ago, I dreamed about buildings falling down in New York City, and then 9/11 happened. Five buildings fell down. Thirty years ago, also, I dreamed about a tidal wave hitting New York City, and that it froze and became a solid sheet of ice. And I saw previews of the movie. I haven't seen the movie yet, where it shows New York freezing over, and then the movie trailers, which shows tornadoes. And every time I dream about tornadoes, they happen. Like April 19th, I dreamed about three tornadoes, and forty of them hit Illinois. So I don't think it's science. I think it's more. I don't think it's science fiction. I think the movie is more science.
 
 [00:32:12] Art Bell:  
 Well, have you ever thought of the following possibility: Maybe you're doing it. Maybe you're making this happen. Maybe it's you, like with the Krell in Forbidden Planet, where those meters keep going up, and you're using endless amounts of power to turn your imagination into horrible reality, sir. I appreciate. I know. I appreciate your call.
@@ -986,7 +986,7 @@ And lava starts pouring out. They have rift volcanoes in Iceland where you can a
 I remember that.
 
 [01:36:40] Robert Felix:  
-It was a coaxial called coaxial volcano. It was about four miles long, and the thing about these underwater volcanoes is they pump lava into the sea that is 2,100 degrees hot. That's ten times the boiling point, and the water boils. There's.
+It was a coaxial called coaxial volcano. It was about 4 miles long, and the thing about these underwater volcanoes is they pump lava into the sea that is 2,100 degrees hot. That's ten times the boiling point, and the water boils. There's.
 
 [01:36:58] Art Bell:  
 How do you know? Could you tell me how that then converts, in the way it modifies the ocean water it's connected with? In other words, a certain mass of a lava will heat how much water to what degree?
@@ -1721,7 +1721,7 @@ Yeah, but one more quickie. So if Yellowstone does go off, are you saying that t
 Well, let's see. There would be a 20 degree drop globally, which would have. Now you're going to get into some very interesting consequences here when you begin talking about a 20 degree drop of temperature, Robert. What would that bring with it?
 
 [02:23:40] Robert Felix:  
-Well, that the main thing it's going to bring with it is the lack of food. And again, this is a big if. But if Yellowstone goes off and you've got seven feet of ash, you've got all of that ash landing on the rivers, and then when it rains, all of that ash is going into the rivers and washing into the seas.
+Well, that the main thing it's going to bring with it is the lack of food. And again, this is a big if. But if Yellowstone goes off and you've got 7 feet of ash, you've got all of that ash landing on the rivers, and then when it rains, all of that ash is going into the rivers and washing into the seas.
 
 [02:23:57] Art Bell:  
 Right.

@@ -933,7 +933,7 @@ Nuclear-powered vehicles that could go from here to New York, which I have been,
 Ten years ago, General.
 
 [01:54:41] General A:  
-Over ten years ago, the vehicles they have now I wouldn't even attempt to define you. Be you couldn't comprehend what's going on. The vehicles, the weapons that the United States has right now, we just reveal to our enemies, so to say, if there are any left in the world, the type of what can I say, type of armament we have. That's why. That's why all of a sudden the world has been so quiet and peaceful.
+Over 10 years ago, the vehicles they have now I wouldn't even attempt to define you. Be you couldn't comprehend what's going on. The vehicles, the weapons that the United States has right now, we just reveal to our enemies, so to say, if there are any left in the world, the type of what can I say, type of armament we have. That's why. That's why all of a sudden the world has been so quiet and peaceful.
 
 [01:55:20] Art Bell:  
 Wow. General, you said something earlier that I found intriguing. You said you're not worried about the military. You said you're worried about others, civilians, or people that are in control of these programs that have nothing to do with the military. Would that be proper characterization?

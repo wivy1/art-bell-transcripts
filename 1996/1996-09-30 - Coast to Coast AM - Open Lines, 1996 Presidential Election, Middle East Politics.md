@@ -1447,7 +1447,7 @@ And we just barely dodged a bullet in becoming a biosphere area.
 Well, what would have happened had you become a biosphere area? What would that have meant?
 
 [01:40:43] Caller 23 (Jerry):  
-Okay, it would have meant about let's see, three million acres of private, public land would have been part of the reserve. And what happens is they take basically three areas. One area is a core area that does not allow human habitation; it's strictly wilding, you know, the rewilding of America. Then they an area around that that has limited access, and then a third area around that where they allow humans.
+Okay, it would have meant about let's see, 3,000,000 acres of private, public land would have been part of the reserve. And what happens is they take basically three areas. One area is a core area that does not allow human habitation; it's strictly wilding, you know, the rewilding of America. Then they an area around that that has limited access, and then a third area around that where they allow humans.
 
 [01:41:24] Art Bell:  
 Well, that's interesting. I've never been exactly sure about all that, but no humans, huh? Biosphere.

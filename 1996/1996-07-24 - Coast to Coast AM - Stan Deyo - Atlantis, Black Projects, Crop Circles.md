@@ -227,7 +227,7 @@ Is that there are a number of thermal increases north and west of the Great Lake
 I am aware. Yes, does that that that would be volcanic related stuff, wouldn't it?
 
 [00:29:39] Stan Deyo:  
-That that's correct. There's a there's a subsea volcano that's I think it's about three thousand feet the top of three thousand feet under or something like that under the ocean surface is apparently about to to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
+That that's correct. There's a there's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
 
 [00:30:09] Art Bell:  
 Stan, hey, I've got an idea. What what are you in the middle of right now?

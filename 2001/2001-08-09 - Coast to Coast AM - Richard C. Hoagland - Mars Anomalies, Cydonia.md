@@ -3443,7 +3443,7 @@ Now, one of the cool things in our paper is that we have a painting by Arthur Cl
 Mm-hmm.
 
 [02:35:32] Richard C. Hoagland:  
-About ten years ago, he published a book called The Snows of Olympus. That's back when computers were kind of newer, and he was all jazzed by something called Vistapro, which allowed him to mock up synthetic worlds in the computer.
+About 10 years ago, he published a book called The Snows of Olympus. That's back when computers were kind of newer, and he was all jazzed by something called Vistapro, which allowed him to mock up synthetic worlds in the computer.
 
 [02:35:46] Art Bell:  
 Right.

@@ -1519,7 +1519,7 @@ It's normally fourteen ninety five in the bookstores, but we will offer it to an
 All right.
 
 [02:10:30] Chuck Missler:  
-And it's normally twenty dollars a year, but we'll throw that in. So if they will call 888, 778, s—eight, uh, 7884. Seven—let me put it this way: 888-77-TRUTH. 888-77-TRUTH. The numbers are actually seven—
+And it's normally $20 a year, but we'll throw that in. So if they will call 888, 778, s—eight, uh, 7884. Seven—let me put it this way: 888-77-TRUTH. 888-77-TRUTH. The numbers are actually seven—
 
 [02:10:47] Art Bell:  
 All right, let me get. Be sure I've got the numbers straight. Is it 1-888?

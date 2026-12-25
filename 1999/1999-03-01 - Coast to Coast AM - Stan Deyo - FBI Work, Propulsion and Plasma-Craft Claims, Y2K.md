@@ -978,7 +978,7 @@ That's correct.
 And so you actually, do what people do on a farm.
 
 [01:52:39] Stan Deyo:  
-Well, we're not totally farmers. I mean, we've got six cattle coming here. That's all we can put on nine acres. It's not much. And digging dams and planting, you know, veggie gardens for ourselves and putting food stores in and getting all the stuff ready that we've told people about. And we're doing that at the same time we're telling people what to do because we've been doing it ourselves.
+Well, we're not totally farmers. I mean, we've got six cattle coming here. That's all we can put on 9 acres. It's not much. And digging dams and planting, you know, veggie gardens for ourselves and putting food stores in and getting all the stuff ready that we've told people about. And we're doing that at the same time we're telling people what to do because we've been doing it ourselves.
 
 [01:52:59] Art Bell:  
 All right, Stan. Hold on. Hold on. Top of the hour. We'll be right back. Stan Deyo is my guest. This is Coast to Coast AM.

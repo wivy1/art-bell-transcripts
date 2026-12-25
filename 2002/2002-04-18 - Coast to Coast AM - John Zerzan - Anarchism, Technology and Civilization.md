@@ -257,7 +257,13 @@ Yeah, I do too, but I don't think so. It'll be when the oil is not being such go
 West of the Rockies, you're on the air. Hello.
 
 [00:43:24] Caller 4 (Andrea):  
-Hello. Hello. Yeah, this is Andrea.
+Hello.
+
+[00:43:25] Art Bell:  
+Hello.
+
+[00:43:26] Caller 4 (Andrea):  
+Yeah, this is Andrea.
 
 [00:43:27] Art Bell:  
 Andrea, hello.
@@ -338,10 +344,10 @@ I don't know. We'll ask.
 But I'm really wondering why there's never been a real movie or TV special about Tesla. Is it so? You know, is he so against the?
 
 [00:45:45] Art Bell:  
-That's an awfully good point. Why has nothing ever been done by Hollywood about Tesla? Boy, what a good point! I appreciate the call. Thank you. Isn't that a good point? Why hasn't there ever been a Tesla movie, or has there been? And I just don't know about it. What an incredible potential movie that would be when you think about it, right? Just absolutely incredible. I mean, you could take the reality of Tesla, which is wild enough, and combine it with the myth of Tesla, and oh my, what a feature film you could produce! I have this feeling we constantly give away million dollar ideas on the show, which is fine. First time caller line, you're on the air.
+That's an awfully good point. Why has nothing ever been done by Hollywood about Tesla? Boy, what a good point! I appreciate the call. Thank you. Isn't that a good point? Why hasn't there ever been a Tesla movie, or has there been? And I just don't know about it. What an incredible potential movie that would be when you think about it, right? Just absolutely incredible. I mean, you could take the reality of Tesla, which is wild enough, and combine it with the myth of Tesla, and oh my, what a feature film you could produce! I have this feeling we constantly give away million dollar ideas on the show, which is fine. First time caller line, you're on the air. Hello.
 
-[00:46:36] Caller 5:  
-Hello. Hello, Art Bell. This is a
+[00:46:37] Caller 5:  
+Hello, Art Bell. This is a
 
 [00:46:40] Art Bell:  
 That would be me. Yes.
@@ -470,7 +476,7 @@ An arrest has been made in a celebrated murder case
 At five thirty this afternoon. Detectives with the Los Angeles Police Department robbery homicide division arrested actor Robert Blake for the murder of his wife, 44-year-old Bonny Lee Bakley.
 
 [00:56:45] Jason Walker:  
-LA Police Chief Bernard Parks. Also arrested was Blake's bodyguard, but police say that Blake was the triggerman in the murder. Bakley was gunned down nearly a year ago. In the Ray Lewis civil assault case, an all-female jury has acquitted the football star, the Baltimore Ravens star linebacker, accused by two women of assaulting them in 1999. And the plaintiffs have been ordered to pay Lewis five thousand dollars each for malicious prosecution. Family members who lost loved ones on United Flight 93 have heard the chilling tape of the cockpit voice recorder. Some, however, chose not to listen after being warned by the FBI the tape was very graphic. This is USA Radio News.
+LA Police Chief Bernard Parks. Also arrested was Blake's bodyguard, but police say that Blake was the triggerman in the murder. Bakley was gunned down nearly a year ago. In the Ray Lewis civil assault case, an all-female jury has acquitted the football star, the Baltimore Ravens star linebacker, accused by two women of assaulting them in 1999. And the plaintiffs have been ordered to pay Lewis $5,000 each for malicious prosecution. Family members who lost loved ones on United Flight 93 have heard the chilling tape of the cockpit voice recorder. Some, however, chose not to listen after being warned by the FBI the tape was very graphic. This is USA Radio News.
 
 [00:57:59] Jason Walker:  
 Health officials warning of the possible dangers of the abortion drug known as RU-486. We have more on that story from USA's Jon Decker. The

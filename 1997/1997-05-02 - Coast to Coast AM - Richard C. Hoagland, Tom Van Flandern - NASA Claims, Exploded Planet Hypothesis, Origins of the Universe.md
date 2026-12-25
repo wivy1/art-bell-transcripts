@@ -138,7 +138,7 @@ Well, it's actually a little more interesting. In the last week, since Tom and I
 Yes.
 
 [00:12:02] Richard C. Hoagland:  
-And I've been particularly zeroing in on the professional observatories and the major research institutions like the Lunar and Planetary Lab at the University of Arizona, or the Pic du Midi page from the observatory, which is fourteen thousand feet up in the southern part of France in the so-called Pyrenees Mountains between Italy and France, and many others. The European Southern Observatory, which is headed in Germany, but has telescopes down in the southern hemisphere in I think it's South America, isn't it?
+And I've been particularly zeroing in on the professional observatories and the major research institutions like the Lunar and Planetary Lab at the University of Arizona, or the Pic du Midi page from the observatory, which is 14,000 feet up in the southern part of France in the so-called Pyrenees Mountains between Italy and France, and many others. The European Southern Observatory, which is headed in Germany, but has telescopes down in the southern hemisphere in I think it's South America, isn't it?
 
 [00:12:36] Tom Van Flandern:  
 Yes, that's right
@@ -1443,7 +1443,7 @@ And I have never seen in any other discussion of acquiring data where NASA has m
 All right, Richard.
 
 [02:02:58] Richard C. Hoagland:  
-Now what they have said is that target the Viking landers set down in 1976. Now this is just common sense, all right. The Viking landers are little tiny things, right? Smaller than this living room. You know they're almost like three or four coffee tables put end to end.
+Now what they have said is that they will target the Viking landers set down in 1976. Now this is just common sense, all right. The Viking landers are little tiny things, right? Smaller than this living room. You know they're almost like three or four coffee tables put end to end.
 
 [02:03:14] Art Bell:  
 Right, but you're getting ahead.
@@ -1629,7 +1629,7 @@ They are afraid, Richard. Come on, because they're afraid it will degenerate int
 Wait, wait, wait, wait, let me back up here. NASA is a government agency.
 
 [02:17:37] Art Bell:  
-Understand?
+I understand.
 
 [02:17:38] Richard C. Hoagland:  
 Like every other government agency, they are ultimately accountable to the American people. All right. Just because they're dealing in a technical area doesn't make them any less accountable or any less subject to the potential criticism.

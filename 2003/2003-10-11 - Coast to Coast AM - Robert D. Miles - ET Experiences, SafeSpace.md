@@ -256,7 +256,7 @@ But I hear I hear you well.
 Okay, good.
 
 [00:37:14] Caller 4 (Joe):  
-Okay, so I I enjoyed that last with our listener on that Fatima, because I was thinking you're back on Columbus weekend in the 13th of Fatima. Hey, Mary appeared. Seventy thousand people saw that miracle over there.
+Okay, so I I enjoyed that last with our listener on that Fatima, because I was thinking you're back on Columbus weekend in the 13th of Fatima. Hey, Mary appeared. 70,000 people saw that miracle over there.
 
 [00:37:28] Art Bell:  
 Oh, with regard to the third secret of Fatima, as you know, I did many interviews with Father Malachi Martin.
@@ -412,7 +412,7 @@ We weren't experienced sailors, and so we learned a lot. We missed San Francisco
 Now that alone must have been one hell of a cruise from the coast all the way to Hawaii.
 
 [00:48:39] Robert D. Miles:  
-Yeah, it sure was. It actually took us twenty four days, and we sat in the middle for seven days with no wind.
+Yeah, it sure was. It actually took us 24 days, and we sat in the middle for seven days with no wind.
 
 [00:48:44] Art Bell:  
 Wow.
@@ -430,7 +430,7 @@ Well, they call it the doldrums.
 The doldrums. When you hit the doldrums, is it like you start to wonder? Hey, you know, we might die out here. I mean, after three three days, say of it, you'd start to wonder, wouldn't you?
 
 [00:49:13] Robert D. Miles:  
-Oh, not only do you wonder, you begin to worry because in our case, we were running short of food and supplies. We had calculated the voyage might take twenty days.
+Oh, not only do you wonder, you begin to worry because in our case, we were running short of food and supplies. We had calculated the voyage might take 20 days.
 
 [00:49:23] Art Bell:  
 Right.
@@ -825,7 +825,7 @@ The Jupiter flight, and I told you it was going to get bizarre.
 It's, it's getting there, all right. Well, for one thing, I want to understand the other end of this teleportation. I mean, the average person, if they suddenly, bam, like that, were standing in LaGuardia when they'd been on a ship in Hawaii. They would fall down on the floor. They'd be disoriented. They-I don't know something. I mean, were you just suddenly boom there?
 
 [01:10:44] Robert D. Miles:  
-I was there, probably fifty feet away from the ticket counter. And again, Art, there was no fear. And
+I was there, probably 50 feet away from the ticket counter. And again, Art, there was no fear. And
 
 [01:10:55] Art Bell:  
 But you were standing without any disorientation.
@@ -1137,7 +1137,7 @@ So, are you telling me the first time you looked out that the the world was alre
 That's correct.
 
 [01:21:13] Art Bell:  
-Oh, so, but you you felt no excitement. That's very interesting because, of course, as you know, trying to escape the Earth's atmosphere requires a very great deal of oomph, as in millions of pounds of thrust, and you feel many G's as you accelerate to eighteen thousand miles an hour in a craft that we build to get away from the Earth. But you know, I'm told that in these kinds of craft that you're describing, the effects of gravity and acceleration are somehow negated, so that you felt nothing is very interesting.
+Oh, so, but you you felt no excitement. That's very interesting because, of course, as you know, trying to escape the Earth's atmosphere requires a very great deal of oomph, as in millions of pounds of thrust, and you feel many G's as you accelerate to 18,000 miles an hour in a craft that we build to get away from the Earth. But you know, I'm told that in these kinds of craft that you're describing, the effects of gravity and acceleration are somehow negated, so that you felt nothing is very interesting.
 
 [01:21:50] Robert D. Miles:  
 Yeah, they do it different.

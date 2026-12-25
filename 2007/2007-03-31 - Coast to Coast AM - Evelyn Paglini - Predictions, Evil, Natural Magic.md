@@ -1035,7 +1035,7 @@ Right, they have a double-edged sword. Naturally, there is always a positive and
 Oh, thank you.
 
 [01:36:55] Evelyn Paglini:  
-And it was ten years ago that you set a precedent. You had the courage to push the envelope because no one had ever talked about witchcraft, magic, and the supernatural before, let alone for five hours.
+And it was 10 years ago that you set a precedent. You had the courage to push the envelope because no one had ever talked about witchcraft, magic, and the supernatural before, let alone for five hours.
 
 [01:37:09] Art Bell:  
 I know.
@@ -1314,7 +1314,7 @@ Yes.
 I thought so. All right, here comes Billy in Iowa. Billy, you're on with Evelyn.
 
 [01:59:15] Caller 15 (Billy):  
-Ah, good morning. Hi. I had called you last year and talked to you about this. I deliver newspapers and I had a Grim Reaper, the Grim Reaper, grab me. Okay, he put his hand on my shoulder and all I could see was his long fingers. He had on the black cloak. He must have stood eight feet tall, and he leaned over and he was looking at me, but I could not see his face.
+Ah, good morning. Hi. I had called you last year and talked to you about this. I deliver newspapers and I had a Grim Reaper, the Grim Reaper, grab me. Okay, he put his hand on my shoulder and all I could see was his long fingers. He had on the black cloak. He must have stood 8 feet tall, and he leaned over and he was looking at me, but I could not see his face.
 
 [01:59:42] Art Bell:  
 I remember that call.

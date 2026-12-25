@@ -326,7 +326,7 @@ But remember, they're handing this out to reporters, and reporters would go down
 Sure.
 
 [00:36:13] William S. Donaldson:  
-It's important. When the reason that it's important is that there's two more data hits on the angle of attack system before the system before it's it shuts off with power, and they happen a quarter second after the main data line, and then a half second after. And what it shows is that this angle of attack vane goes up to 106 degrees, then a quarter second later it's back down to 30 degrees, and a quarter second after that it's back down to three degrees, which is essentially normal position. Now, what that means is that this data is real.
+It's important. When the reason that it's important is that there's two more data hits on the angle of attack system before the system before it's it shuts off with power, and they happen a quarter second after the main data line, and then a half second after. And what it shows is that this angle of attack vane goes up to 106 degrees, then a quarter second later it's back down to 30 degrees, and a quarter second after that it's back down to 3 degrees, which is essentially normal position. Now, what that means is that this data is real.
 
 [00:36:50] Art Bell:  
 That's exactly what it records the entire event.

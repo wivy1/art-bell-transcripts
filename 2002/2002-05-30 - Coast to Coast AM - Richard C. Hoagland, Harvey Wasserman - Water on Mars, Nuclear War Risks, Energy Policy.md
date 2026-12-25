@@ -1332,7 +1332,7 @@ Right?
 You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you as you know slows down neutrons, and so boron is mixed in with the liquid that's in the in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
 
 [01:24:52] Art Bell:  
-And you're telling me it got to within three. It went through six inches of this stuff.
+And you're telling me it got to within three. It went through 6 inches of this stuff.
 
 [01:24:57] Harvey Wasserman:  
 Yes.
@@ -1845,10 +1845,10 @@ Are you?
 Absolutely, I love hearing from the vox populi here.
 
 [02:02:40] Art Bell:  
-All right, well, I'll tell you, no telling what awaits here. So here we go. First time caller line, you're on the air with Harvey Wasserman.
+All right, well, I'll tell you, no telling what awaits here. So here we go. First time caller line, you're on the air with Harvey Wasserman. Hi.
 
 [02:02:48] Caller 1 (Brian):  
-Hi. Hi. How you doing, Art? My name is Brian. I'm a PhD student in nuclear engineering down here in Texas, and I have to counter some of the statements that were made by your guest in the first part of the show.
+Hi. How you doing, Art? My name is Brian. I'm a PhD student in nuclear engineering down here in Texas, and I have to counter some of the statements that were made by your guest in the first part of the show.
 
 [02:03:01] Art Bell:  
 Yeah, go for it.
@@ -2094,10 +2094,10 @@ That's right.
 And that happened in 1963. Finally, thank God. And prior to that, Sakharov and others like him estimated that millions of people were dying as a result of the testing of nuclear weapons that are much smaller than the ones that even India and Pakistan have today, and much cleaner. And so, you know, we have a problem.
 
 [02:12:56] Art Bell:  
-Well, nobody seems to be able to answer the question of what a war between them really would mean. But again, I suspect the answer is somewhere, perhaps in the middle. Wildcard line. Pretty and pretty. No, of course it's not. Wildcard line. You're on the air with Harvey Wasserman.
+Well, nobody seems to be able to answer the question of what a war between them really would mean. But again, I suspect the answer is somewhere, perhaps in the middle. Wildcard line. Pretty and pretty. No, of course it's not. Wildcard line. You're on the air with Harvey Wasserman. Hi.
 
 [02:13:11] Caller 2:  
-Hi. Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least 15,000 people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
+Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least 15,000 people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
 
 [02:13:31] Art Bell:  
 That's right. Looking at the population in that part of Nevada and Utah,

@@ -3470,10 +3470,16 @@ That's right. That's right. A number of people complained about that, but I gues
 Oh yeah. Oh yeah. No question. It goes back to T. Townsend Brown.
 
 [03:45:26] Art Bell:  
-Okay, all the way from Norway. Thank you very much. So short on time here. First time caller line. You're on the air with Richard C. Hoagland.
+Okay, all the way from Norway. Thank you very much. So short on time here. First time caller line. You're on the air with Richard C. Hoagland. Hello.
 
 [03:45:33] Caller 9 (Cameron):  
-Hello. Hello. Hi. Hi. My name is Cameron. I'm calling from Toronto.
+Hello.
+
+[03:45:34] Art Bell:  
+Hi.
+
+[03:45:35] Caller 9 (Cameron):  
+Hi. My name is Cameron. I'm calling from Toronto.
 
 [03:45:37] Art Bell:  
 Toronto. Yes, sir.

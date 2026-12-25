@@ -1249,7 +1249,7 @@ Some comments are part of the plan.
 Richard, Bill in Kauai, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they, you said glass, couldn't they as easily be ice with that kind of reflectivity?
 
 [01:10:30] Richard C. Hoagland:  
-Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: 50, 60, 70 degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
+Well, the problem with ice is you have to look at where they're located. They're at about 40 degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: 50, 60, 70 degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
 
 [01:10:56] Art Bell:  
 Yes,

@@ -572,7 +572,7 @@ That's a very interesting topic for me because I'm a big advocate of you know sp
 All right, Doctor.
 
 [00:49:16] Jerry Pournelle:  
-Yeah, well, our publisher, the late Judy Lynn Del Rey, always wanted us to do a sequel to Footfall called Harpanet for President, in which the alien runs for president. The the captured one, the the one that had come over to the to the to the Dreamer Fifth herd, Orion would work. It was originally put together. Concept was originally put together by Freeman Dyson of the Institute of Advanced Studies and Ted Taylor, a nuclear weapons designer, and you could with an Orion put about a four million pound package on the moon in one whack. Just do it.
+Yeah, well, our publisher, the late Judy Lynn Del Rey, always wanted us to do a sequel to Footfall called Harpanet for President, in which the alien runs for president. The the captured one, the the one that had come over to the to the to the Dreamer Fifth herd, Orion would work. It was originally put together. Concept was originally put together by Freeman Dyson of the Institute of Advanced Studies and Ted Taylor, a nuclear weapons designer, and you could with an Orion put about a 4,000,000 pound package on the moon in one whack. Just do it.
 
 [00:50:03] Art Bell:  
 What is

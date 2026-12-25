@@ -572,10 +572,10 @@ And his level of integrity was such that I would come far closer to believing hi
 Well, thanks, Art.
 
 [00:53:52] Art Bell:  
-You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air.
+You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air. Hello.
 
-[00:54:25] Caller 10:  
-Hello. Hello there, Art.
+[00:54:26] Caller 10:  
+Hello there, Art.
 
 [00:54:27] Art Bell:  
 Hi.
@@ -770,7 +770,13 @@ Remember, folks, we're only talking about a scenario, but it is one that many pe
 Oh, this is interesting. PJ in San Antonio, Texas. Brace yourself, says Art. Don't forget, there'll be plenty of food around for those with iron stomachs. Human flesh. Yes, that's that's sick. I know, but if you're hungry enough, human burger. Anyone? Well, PJ, I don't know. I don't know. That I probably draw the line there. I think I would draw the line there. I would perish before I take a bite out of a forearm. You know, I really just don't think I'd do that. But you know, I wasn't on the mountain either. They were, and they did. Not all, but most. So I don't know. It's hard to know, you know, what the human would do in in conditions of that sort. Maybe anything. Maybe in today's world, you've got to almost believe that anyway, huh? First time caller line, you're on the air. Hello.
 
 [01:06:11] Caller 12:  
-Hello. Hello. I'm so excited to talk to you tonight.
+Hello.
+
+[01:06:11] Art Bell:  
+Hello.
+
+[01:06:12] Caller 12:  
+Art, I'm so excited to talk to you tonight.
 
 [01:06:15] Art Bell:  
 Well, a burger. S. Yes.
@@ -1004,7 +1010,19 @@ Oh yeah. Yeah.
 It's got to be something. Yeah, it's got to be something, and I I presume it's it as likely as not that it's big machines digging deep. Gee, I wonder what they're digging for. Same down in New Mexico. That'd be another likely place you'd dig, right? And what do they have in Taos? They've got another big hum going on. That hum means something. Big clawing machines out there digging luxurious little golden parachute places for government people and other important people, right? West of the Rockies, you're on the air. Hello.
 
 [01:13:32] Caller 15 (Dan):  
-Hello. Hello. Hello. Hello. Yeah, I didn't hear a bleep or anything, I think.
+Hello.
+
+[01:13:32] Art Bell:  
+Hello.
+
+[01:13:33] Caller 15 (Dan):  
+Hello.
+
+[01:13:34] Art Bell:  
+Hello.
+
+[01:13:35] Caller 15 (Dan):  
+Yeah, I didn't hear a bleep or anything, I think.
 
 [01:13:37] Art Bell:  
 We don't have a bleep or anything. We just have a hello.

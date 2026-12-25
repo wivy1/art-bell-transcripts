@@ -793,7 +793,7 @@ Well, well, she- anyway, yeah, yeah. Well, she said, "I know what you're saying,
 And we don't have a lot of time now, so.
 
 [00:54:57] Caller 10 (Russ):  
-Okay. All right. I was sleeping in my room and the whole light was on. This was when I was just a kid and, I looked over towards the doorway, and there were two dark figures standing out in my doorway. I don't know what they were, but they had these- like they were shadows, and they were- they had hats on, and they were about, I would say, about three feet tall.
+Okay. All right. I was sleeping in my room and the whole light was on. This was when I was just a kid and, I looked over towards the doorway, and there were two dark figures standing out in my doorway. I don't know what they were, but they had these- like they were shadows, and they were- they had hats on, and they were about, I would say, about 3 feet tall.
 
 [00:55:22] Art Bell:  
 Oh, we know what they are. And we know what they are.

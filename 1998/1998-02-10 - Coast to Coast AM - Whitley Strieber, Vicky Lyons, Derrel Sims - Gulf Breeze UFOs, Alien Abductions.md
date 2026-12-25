@@ -347,7 +347,7 @@ But it started on the last Wednesday when I was driving to my partner's house to
 And
 
 [00:28:56] Vicki Lyons:  
-I estimated it to be about a mile away, and it was just spectacular. It was just hanging there, and I didn't think it was moving. But it's hard to say when you're driving seventy miles an hour down an interstate. But it was so clear, the day was just brilliantly blue, not a cloud anywhere. And the amazing thing was, I was pondering pulling over and trying to get off the interstate, and just as I was looking at it and pondering leaving the interstate, this object crossed over my path so fast that the speed was absolutely indescribable. My eyes could not follow it; it was just too fast for human eyes.
+I estimated it to be about a mile away, and it was just spectacular. It was just hanging there, and I didn't think it was moving. But it's hard to say when you're driving 70 miles an hour down an interstate. But it was so clear, the day was just brilliantly blue, not a cloud anywhere. And the amazing thing was, I was pondering pulling over and trying to get off the interstate, and just as I was looking at it and pondering leaving the interstate, this object crossed over my path so fast that the speed was absolutely indescribable. My eyes could not follow it; it was just too fast for human eyes.
 
 [00:29:31] Art Bell:  
 Well, who got the video?

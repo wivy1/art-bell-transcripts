@@ -209,7 +209,7 @@ They're going to be actually photographs that involve a mutilation that is relat
 There was quite a number of what they called cattle mutilation all over the high desert. Bend sits right on the edge of forest with another ridge of mountain and more forest, and that opens up into eastern Oregon, which is all high desert. It's open cattle range.
 
 [00:27:29] Linda Moulton Howe (recording):  
-And the current place where there have been these calf deaths in Brothers, Oregon, is only about ten miles from Sand Springs.
+And the current place where there have been these calf deaths in Brothers, Oregon, is only about 10 miles from Sand Springs.
 
 [00:27:40] Dwain Wright (recording):  
 Yes, it's a crow flies about 10 miles across the desert. Sand Springs was a watering station where they had large watering troughs. And an old rancher lived in a small travel trailer in the forest and trees to kind of overwatch open range herds and to keep the water tanks full.
@@ -824,7 +824,7 @@ We recall this story of the lander that took life experiments aboard it in the 7
 Well, what would lead you to believe there could be life at the microbial level there now?
 
 [01:12:11] John Brandenburg:  
-Well, we understand life better than we did back in 1976. People in 1976 thought life was sort of something you grow in a petri dish, but now we know that life thrives two miles down in just lava. It you know it thrives in the center of nuclear reactors, swimming pool nuclear reactors. Life is far more adventurous and durable than anybody thought.
+Well, we understand life better than we did back in 1976. People in 1976 thought life was sort of something you grow in a petri dish, but now we know that life thrives 2 miles down in just lava. It you know it thrives in the center of nuclear reactors, swimming pool nuclear reactors. Life is far more adventurous and durable than anybody thought.
 
 [01:12:42] Art Bell:  
 If life is this common, you two, then why has my why hasn't my friend at SETI, Dr. Shostak, received anything just yet?
@@ -1184,7 +1184,7 @@ The best we can really do now in climatological modeling is that they put a lot 
 Well, there's still a lot of argument and controversy about how much of this is the hand of man, how much is perhaps some sort of natural cyclical event, or is it both, one compounding the other?
 
 [01:36:23] Monica Rix Paxson:  
-It's absolutely a coinci- a coincidence of several factors. We have some increased solar radiation from solar flares. We have had some changes. For example, our atmosphere has reduced tremendously; about five miles. That's receded, so we have less protection from our own atmosphere.
+It's absolutely a coinci- a coincidence of several factors. We have some increased solar radiation from solar flares. We have had some changes. For example, our atmosphere has reduced tremendously; about 5 miles. That's receded, so we have less protection from our own atmosphere.
 
 [01:36:48] Art Bell:  
 It has.

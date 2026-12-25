@@ -563,7 +563,7 @@ So anyway, my wife went to California with one of her girlfriends, seeing a bunc
 Right. Okay.
 
 [00:26:59] Caller 1 (Marshall):  
-Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and our basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs. Walking upstairs. Oh, walking right past me, probably twenty feet away. I'm going, whoa! There's somebody else in the house.
+Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and our basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs. Walking upstairs. Oh, walking right past me, probably 20 feet away. I'm going, whoa! There's somebody else in the house.
 
 [00:27:25] Art Bell:  
 Oh, you but yeah, people sit and they listen to this, and it just sort of they hear this, but honest, to God, truth. You cannot understand the terror when you've got a deadbolt and someone's in your house.

@@ -2456,7 +2456,7 @@ I am a police officer in a major Southern California city. I've been doing polic
 You think that number is going up significantly?
 
 [02:11:52] Caller 15 (Mike):  
-Since I came on twelve years ago, that number is tripled. In fact, a large part of the shift, the 10-hour shift that I work is spent on some days handling people who either want to commit suicide, who are having mental difficulties, any type of anxiety disorders. People are on medication or not taking medication, and it's affecting their behavior. But yeah, that amount has tripled in the last 12 years, at least as far as I'm concerned.
+Since I came on 12 years ago, that number is tripled. In fact, a large part of the shift, the 10-hour shift that I work is spent on some days handling people who either want to commit suicide, who are having mental difficulties, any type of anxiety disorders. People are on medication or not taking medication, and it's affecting their behavior. But yeah, that amount has tripled in the last 12 years, at least as far as I'm concerned.
 
 [02:12:25] Art Bell:  
 Or at least as we judge normalcy to us, what we're calling mental illness. There is obviously some major change going on.

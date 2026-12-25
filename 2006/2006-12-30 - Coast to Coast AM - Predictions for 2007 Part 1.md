@@ -1646,7 +1646,7 @@ Listen. My old boss lady she forbid me to get next year.
 Fully understand that. All right, prediction number thirty-seven, sir. It is what?
 
 [02:04:12] Caller 37 (Harlan):  
-Okay, I visualize a midastre plane and and I visualize a corner of your house, and I see six feet from the corner, I see a... books on one side, a small table with the lamp on the right side by a window, thick wall, light colored. Anyway, between the first and the third, next time you go to use that lamp, the light bulb's going to blow out.
+Okay, I visualize a midastre plane and and I visualize a corner of your house, and I see 6 feet from the corner, I see a... books on one side, a small table with the lamp on the right side by a window, thick wall, light colored. Anyway, between the first and the third, next time you go to use that lamp, the light bulb's going to blow out.
 
 [02:04:38] Art Bell:  
 Okay, I need a. So that is your prediction. A blown light bulb.

@@ -1373,7 +1373,7 @@ Excuse me, I'm sorry.
 I say there's going to be a. You know, they've had these drives in the past in other areas, usually it results in one thing: higher prices. They've had water conservation, and areas have actually done better than expected. People really conserve a lot of water, and then you know the thanks they get for it is a higher water bill because the company has to make a profit. They're not pumping a lot of water; they're not making a lot of money. Right? It's got the always has the consumer is always the loser.
 
 [01:11:42] Stuart H. Rodman:  
-Well, you know that's a really good point, and in fact, I'd like to point out that for many of us, whether or not there are Y2K equipment failures, whether or not there is bad weather, the disaster, Art, has already happened. The disaster has already happened for many people. A conservative estimate of the cost of the Y2K repair effort in the electric utility industries-a conservative estimate is two billion dollars.
+Well, you know that's a really good point, and in fact, I'd like to point out that for many of us, whether or not there are Y2K equipment failures, whether or not there is bad weather, the disaster, Art, has already happened. The disaster has already happened for many people. A conservative estimate of the cost of the Y2K repair effort in the electric utility industries-a conservative estimate is $2 billion.
 
 [01:12:06] Art Bell:  
 Wow!

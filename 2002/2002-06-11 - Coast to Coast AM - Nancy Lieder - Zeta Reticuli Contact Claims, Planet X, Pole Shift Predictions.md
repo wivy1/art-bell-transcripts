@@ -170,7 +170,13 @@ Exactly. And I'm one person. I you know I've been pretty reticent on the issue f
 Let me put it to you this way, sir: there's politics, and then there's reality, and the truth, and the two are not always the same. In fact, actually, the two almost always are in opposition, particularly with the truth part. Eventually, the science will become overwhelming. It's on its way there now, rapidly. Just overwhelming, and you know it's the truth. I mean, everybody can see it. Who cares to look? The changes that are going on, the droughts, the incredible changes in our weather. So you know, but this caller's central point is dead on. You know, the lack of any public discussion about this is astounding. Now, on this only slightly positive side, there are a lot of mainstream articles starting to hit the presses that are giving some pretty dire warnings. But it hasn't caught up to mainstream discussion yet, and that's pretty much because of the politics. East of the Rockies, you're on the air. Good morning.
 
 [00:29:25] Caller 3 (Chuck):  
-Hello. Hello. Hi, my name's Chuck. I'm calling right now from Colorado Springs, Colorado, but I live in Denver, and I can give you kind of an update on where the fire is and what's going on here.
+Hello.
+
+[00:29:25] Art Bell:  
+Hello.
+
+[00:29:26] Caller 3 (Chuck):  
+Hi, my name's Chuck. I'm calling right now from Colorado Springs, Colorado, but I live in Denver, and I can give you kind of an update on where the fire is and what's going on here.
 
 [00:29:33] Art Bell:  
 Yeah, please.

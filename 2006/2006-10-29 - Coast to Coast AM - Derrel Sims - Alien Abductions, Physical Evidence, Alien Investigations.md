@@ -1109,7 +1109,7 @@ Yes, sir.
 Wildcard line, your turn with Derrel Sims. Hi.
 
 [02:32:02] Caller 17 (Chuck):  
-Hello. This is Chuck in Rockford, and I had a sighting that was about forty years ago to the almost to the day, and there was a lot of well, there was a lot of high-profile people that had the same sighting. One was George Romney, and he was-he's been a governor, you know, and a presidential candidate. Do you have any records on that particular UFO activity?
+Hello. This is Chuck in Rockford, and I had a sighting that was about 40 years ago to the almost to the day, and there was a lot of well, there was a lot of high-profile people that had the same sighting. One was George Romney, and he was-he's been a governor, you know, and a presidential candidate. Do you have any records on that particular UFO activity?
 
 [02:32:31] Derrel Sims:  
 I do not have the records on that per se. There, I'm sure there are investigators that are, and it's going to be fairly easy to find out if that's available or not.

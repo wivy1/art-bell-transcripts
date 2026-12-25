@@ -1115,7 +1115,7 @@ That was, to quote Ferris Bueller, "If one has the means and the wherewithal, I 
 Was that fun?
 
 [01:22:32] Brian Walker:  
-Oh man, you first walk around and look at the size of this thing. It's a massive jet. This thing doesn't have any aluminum or titanium, and it's all stainless steel. The exhaust nozzles are almost five feet in diameter. There's two of them, and the intakes alone could suck up a cow or a Volkswagen. And when you climb up and get in this little tiny cockpit, this with this massive, massive piece of machinery behind you.
+Oh man, you first walk around and look at the size of this thing. It's a massive jet. This thing doesn't have any aluminum or titanium, and it's all stainless steel. The exhaust nozzles are almost 5 feet in diameter. There's two of them, and the intakes alone could suck up a cow or a Volkswagen. And when you climb up and get in this little tiny cockpit, this with this massive, massive piece of machinery behind you.
 
 [01:23:00] Art Bell:  
 What did you do? Pay the Russians?
@@ -1763,7 +1763,7 @@ The garments I'll be wearing would protect me even if I was outside the capsule 
 The capsule itself will be pressurized, right?
 
 [01:59:26] Brian Walker:  
-The capsule is pressurized to five pounds per square inch, and in case of a cabin pressure loss, that's why I have the suit on. That's basically one extra backup. I do not expect the cabin to lose pressure, but that's one of the things you have to prepare for because the difference between living and dying at that point is whether you're prepared for cabin.
+The capsule is pressurized to 5 pounds per square inch, and in case of a cabin pressure loss, that's why I have the suit on. That's basically one extra backup. I do not expect the cabin to lose pressure, but that's one of the things you have to prepare for because the difference between living and dying at that point is whether you're prepared for cabin.
 
 [01:59:47] Art Bell:  
 There won't be any little oxygen mask falling down.

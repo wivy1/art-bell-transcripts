@@ -424,7 +424,7 @@ Well, it probably started on a day in May, about 13 years ago, there was, and we
 What evidence were you seeing?
 
 [00:45:29] Ted Bryant:  
-We were seeing in a sheltered location some angular bits of rock jammed into a crevice at the back of a rock platform, only about two meters above sea level. But usual waves would round boulders and over time, so we knew that the boulders hadn't been subject to wave action much because they were angular, and they were just jammed tight into this crevice, and that was disturbing because waves can
+We were seeing in a sheltered location some angular bits of rock jammed into a crevice at the back of a rock platform, only about 2 meters above sea level. But usual waves would round boulders and over time, so we knew that the boulders hadn't been subject to wave action much because they were angular, and they were just jammed tight into this crevice, and that was disturbing because waves can
 
 [00:45:58] Art Bell:  
 As in slammed there?
@@ -544,7 +544,7 @@ Depends how big you want it, and I don't think we've got down quite a reality ye
 All right, let's go with that. What if that hit?
 
 [01:01:20] Ted Bryant:  
-I guess literally all hell would break loose. It would if it hit land. It would certainly leave an impact crater, and that would put enormous amounts of dust into the atmosphere. It would then send out a or heat the atmosphere. It would send out a fireball in a radial direction from the point source. Depending upon the rock that it hit, if it hit carbonate, it would vaporize the carbonate, and carbonate is the coral reef and stuff made out of shell, and that would put enormous amounts of CO2 into the atmosphere. If it hit the ocean, it might not leave an impact in the ocean because the ocean is just like at high speed, and these things come in about ten miles a second.
+I guess literally all hell would break loose. It would if it hit land. It would certainly leave an impact crater, and that would put enormous amounts of dust into the atmosphere. It would then send out a or heat the atmosphere. It would send out a fireball in a radial direction from the point source. Depending upon the rock that it hit, if it hit carbonate, it would vaporize the carbonate, and carbonate is the coral reef and stuff made out of shell, and that would put enormous amounts of CO2 into the atmosphere. If it hit the ocean, it might not leave an impact in the ocean because the ocean is just like at high speed, and these things come in about 10 miles a second.
 
 [01:02:12] Art Bell:  
 Ten miles a second.
@@ -598,7 +598,7 @@ And I don't think that many objects would withstand a vapor at 5,000 degrees Cel
 Then a thirty-foot wave would come along and wipe it all away.
 
 [01:05:53] Ted Bryant:  
-It would clean it up nicely. Yeah, yeah. Minimum of thirty feet. Yeah.
+It would clean it up nicely. Yeah, yeah. Minimum of 30 feet. Yeah.
 
 [01:06:00] Art Bell:  
 You know, Ted, there are a lot of people, particularly people that listen to this program, who believe that it's possible that previous civilizations in billions of years may have actually life may have sprung forth on Earth before even come to some sort of technological degree, and then been essentially wiped out by something like what you're talking about. And of course, that many years ago, there probably would have been more Earth-crossing type large rocks that would have been perhaps able to do this. And so could all if a big enough rock were to hit Earth, big enough, could it literally wipe out an entire civilization and most signs of it?

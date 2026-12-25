@@ -587,7 +587,7 @@ Yeah.
 Yeah. Okay.
 
 [00:51:12] William H. Doleman:  
-In any event, though, you know, all we could do is go with the information that we were provided, and that was that there was a gouge, and that the initial impact end it was as much as two feet deep. Beyond that, we do go into speculation. I found something that looked pretty unusual, and I really literally sat there looking at that thing late in the tenth day of the project, and I went holy, and I won't repeat the rest of it.
+In any event, though, you know, all we could do is go with the information that we were provided, and that was that there was a gouge, and that the initial impact end it was as much as 2 feet deep. Beyond that, we do go into speculation. I found something that looked pretty unusual, and I really literally sat there looking at that thing late in the tenth day of the project, and I went holy, and I won't repeat the rest of it.
 
 [00:51:37] Art Bell:  
 Yeah, I got it.

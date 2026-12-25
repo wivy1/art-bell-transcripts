@@ -628,7 +628,7 @@ Positive results.
 Well, professor, how do they know?
 
 [01:11:28] Rupert Sheldrake:  
-Well, I think that how the dogs know is an example of telepathy, and the reason I say that is because we've tested all the ordinary things like routines. Is it just a routine time? No, because we've had people come home at non-routine times, at randomly chosen times. I page them on a pager at randomly chosen times to go home. Is it hearing or smelling the person? Well, no, because we have them at least five miles away.
+Well, I think that how the dogs know is an example of telepathy, and the reason I say that is because we've tested all the ordinary things like routines. Is it just a routine time? No, because we've had people come home at non-routine times, at randomly chosen times. I page them on a pager at randomly chosen times to go home. Is it hearing or smelling the person? Well, no, because we have them at least 5 miles away.
 
 [01:11:57] Art Bell:  
 Sure.

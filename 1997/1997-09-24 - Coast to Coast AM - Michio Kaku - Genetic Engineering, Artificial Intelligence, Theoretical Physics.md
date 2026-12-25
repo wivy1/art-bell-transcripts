@@ -1988,7 +1988,7 @@ Other than that, right?
 Other than New York City or Los Angeles disappearing suddenly?
 
 [02:55:52] Michio Kaku:  
-That's right. Other than that, no problem. That's right. So I told him that maybe it's not such a good idea to bake a black hole in your basement. Oh, but the calculations are doable. I went over them myself, right? And there it is. It's conceivable that again, for a type two civilization that can manipulate stellar energies, they can cook a small black hole in a lab. So with a very small event horizon, the event horizon perhaps only maybe ten feet across, and open up the looking glass.
+That's right. Other than that, no problem. That's right. So I told him that maybe it's not such a good idea to bake a black hole in your basement. Oh, but the calculations are doable. I went over them myself, right? And there it is. It's conceivable that again, for a type two civilization that can manipulate stellar energies, they can cook a small black hole in a lab. So with a very small event horizon, the event horizon perhaps only maybe 10 feet across, and open up the looking glass.
 
 [02:56:19] Art Bell:  
 We're really going to have an interesting future, aren't we?

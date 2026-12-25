@@ -2978,7 +2978,7 @@ Why do we have people. Why do we have to put people up there? We have the
 Well, most people on the planet now. They are born, live, and die within 100 miles of where they live. Uh huh. You could build a craft 100 miles in diameter, and they would never know the difference.
 
 [02:40:43] Jan Newcombe Hodges:  
-Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, three miles in diameter, it would float by itself. Now you could fill that thing up with people, and away you go.
+Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, 3 miles in diameter, it would float by itself. Now you could fill that thing up with people, and away you go.
 
 [02:40:53] Art Bell:  
 You do sound like you have a lot in common, Jan. Do you have some way that this caller?

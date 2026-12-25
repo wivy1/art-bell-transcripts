@@ -70,7 +70,7 @@ Yeah, I want to mention about Tesla. I'm still waiting for our great Tesla movie
 I don't know a thing about it. Is there supposed to be one?
 
 [00:16:40] Caller 2 (Ed):  
-Ah, well, about twenty years ago, I think the man who produced the Kennedy assassination movie-
+Ah, well, about 20 years ago, I think the man who produced the Kennedy assassination movie-
 
 [00:16:50] Art Bell:  
 Was he going to do something on Tesla?

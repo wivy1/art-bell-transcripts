@@ -423,7 +423,7 @@ And then they - after that, they went a little farther up in the clearing, and h
 Wow.
 
 [00:54:27] Richard Boylan:  
-And his guess, what was going on? And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of four feet tall or slightly less size, who were dressed in hooded black robes with the put over their heads so that their faces were in the shadows. They they put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
+And his guess, what was going on? And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of 4 feet tall or slightly less size, who were dressed in hooded black robes with the put over their heads so that their faces were in the shadows. They they put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
 
 This was a very straight-laced kind of guy. It's almost like the ETs were telling him, loosen up and kind of go with it.
 

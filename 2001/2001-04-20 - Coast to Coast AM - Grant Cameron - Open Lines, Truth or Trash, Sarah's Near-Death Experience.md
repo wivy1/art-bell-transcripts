@@ -3110,7 +3110,7 @@ And the writing, on these black suits, the writing was in, like, in a silver gli
 Did they? No, wait. The bodies. Can you remember what the faces looked like? I mean, was it like humans? Were there noses, mouths, ears?
 
 [02:41:17] Caller 33 (Deek Richards):  
-Humanoid. They were humanoid. Some of them were face down. Some of them were face down. You know, like you were walking and then you just plopped right down. Yeah. And I didn't get a real good look. Close of an inspection to where I was right down there, kneeling to them like picking up a stone. I was about four feet from them.
+Humanoid. They were humanoid. Some of them were face down. Some of them were face down. You know, like you were walking and then you just plopped right down. Yeah. And I didn't get a real good look. Close of an inspection to where I was right down there, kneeling to them like picking up a stone. I was about 4 feet from them.
 
 [02:41:36] Art Bell:  
 All right. All right.
@@ -3320,7 +3320,7 @@ So yes, it was a big bang, a thud, and then you heard the concussion. And I mean
 Did you see any of the interior of the craft?
 
 [02:51:15] Caller 33 (Deek Richards):  
-The only interior part of the craft that I saw is where the gouge was, where the tubes were, and these tubes were like five inches in diameter, you know. And we couldn't really- because some of it was still down in the dirt, and you would literally have to be down on the ground and look up inside of it. Okay.
+The only interior part of the craft that I saw is where the gouge was, where the tubes were, and these tubes were like 5 inches in diameter, you know. And we couldn't really- because some of it was still down in the dirt, and you would literally have to be down on the ground and look up inside of it. Okay.
 
 [02:51:34] Art Bell:  
 To- in other words, the way the tear was, you'd have to be down at ground level looking up.

@@ -1127,7 +1127,7 @@ Yeah, somewhere in there.
 If you go skydiving, for instance, you can go up to that altitude and jump. Now, if you start getting the higher you go above that, of course, then you begin suffering hypoxia and you start losing your ability to, you know, comprehend what's going on. And of course, flying an airplane or anything like that.
 
 [01:33:25] Art Bell:  
-But again, you're going thirty miles. So what I'm asking is, where does the oxygen really start?
+But again, you're going 30 miles. So what I'm asking is, where does the oxygen really start?
 
 [01:33:29] Brian Walker:  
 Well, I'm going to be in a fully pressurized. The capsule is fully pressurized. It'll be pressurized to six psi. And then also one of the nice things here is that I managed to talk to Russian space agency into selling me a spacesuit, and I bought this. I have the same exact.
@@ -1193,7 +1193,7 @@ Yep.
 But that's why I have the spacesuit. Now, the length of time, of course, that I could survive in the spacesuit depends on the life support system it's connected to. Since this flight will only be about in duration fifteen to twenty minutes long, the amount of air supply and the life support system that the spacesuit's hooked to has to only be a very short duration.
 
 [01:35:38] Art Bell:  
-Tell me something. What will the view be like at thirty miles? You must know what it'll look like, Russ.
+Tell me something. What will the view be like at 30 miles? You must know what it'll look like, Russ.
 
 [01:35:47] Brian Walker:  
 Well, I'll tell you. From looking at it from the MiG, and there's pictures on my website that I took from the MiG at 80,000 feet. You know, at that altitude, you could see the you could see a very well defined curvature of the Earth.
@@ -1967,7 +1967,7 @@ No, no, no. I'm going to stay in. I'm going to stay in the capsule. The capsule.
 That leads into my second question.
 
 [02:16:47] Brian Walker:  
-So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only two miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around eight to ten thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.
+So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only 2 miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around eight to ten thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.
 
 [02:17:08] Art Bell:  
 Boy, it sure would be impressive for the people on the ground if you can come nearly back to the launch point. Yeah, that would be awesome. Yeah, sweet.

@@ -778,7 +778,7 @@ Well, I have data from Bruce DePalma. Remember my old friend Bruce?
 Sure.
 
 [00:55:54] Richard C. Hoagland:  
-Who twenty years ago produced a version, guys, of a crop circle in the laboratory using his rotational experiments. That's where I first got on to the possibility of connecting the crop circles with the Cydonia and other phenomena we were looking at back in the '80s, and it turns out that you can create these using what DePalma brought to bear in the laboratory.
+Who 20 years ago produced a version, guys, of a crop circle in the laboratory using his rotational experiments. That's where I first got on to the possibility of connecting the crop circles with the Cydonia and other phenomena we were looking at back in the '80s, and it turns out that you can create these using what DePalma brought to bear in the laboratory.
 
 [00:56:20] Art Bell:  
 Well, that's why Colin's original theory of the Earth's magnetism was certainly made a lot of sense as one's very strong contender, one strong possibility. But certainly, we've turned a corner around that right now with these glyphs.

@@ -479,7 +479,7 @@ Well, listen. Thanks for the call, sir.
 Okay. Thank you.
 
 [00:26:31] Art Bell:  
-You take care. Yeah. That was Pizza Punch, and I've never really told you about that. That's what we decided to call it. If we ever put the stuff on the market, we would have to somehow travel back to Paris, and find this little tiny Italian restaurant. I think it was about like twenty miles outside of Paris, the center of Paris, and thank the guy or compensate him in some way if we ever decided to market what we call Pizza Punch. It's the damnedest thing on pizza you have ever tasted. It is superb. Absolutely superb, and the world doesn't know about it yet. Well, they do now, sort of. So he hoarded a little bit of it. Something. Wildcard line, you're on the air.
+You take care. Yeah. That was Pizza Punch, and I've never really told you about that. That's what we decided to call it. If we ever put the stuff on the market, we would have to somehow travel back to Paris, and find this little tiny Italian restaurant. I think it was about like 20 miles outside of Paris, the center of Paris, and thank the guy or compensate him in some way if we ever decided to market what we call Pizza Punch. It's the damnedest thing on pizza you have ever tasted. It is superb. Absolutely superb, and the world doesn't know about it yet. Well, they do now, sort of. So he hoarded a little bit of it. Something. Wildcard line, you're on the air.
 
 [00:27:14] Caller 6:  
 Hi, how you doing, Art?

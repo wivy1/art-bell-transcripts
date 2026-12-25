@@ -170,7 +170,7 @@ Very quick.
 Sure.
 
 [00:11:46] Caller 2 (Chris):  
-About ten years ago, my grandfather unfortunately passed away, and two nights before he passed away, he was awake in the living room late in the evening. You know, when someone gets ill, they start losing their mind a little bit.
+About 10 years ago, my grandfather unfortunately passed away, and two nights before he passed away, he was awake in the living room late in the evening. You know, when someone gets ill, they start losing their mind a little bit.
 
 [00:12:03] Art Bell:  
 Yes.

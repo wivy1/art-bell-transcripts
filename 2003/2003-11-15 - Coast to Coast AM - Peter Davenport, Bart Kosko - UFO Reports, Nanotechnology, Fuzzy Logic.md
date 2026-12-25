@@ -116,7 +116,7 @@ No. It seemed to me, as much as I could tell, that they were lights that were of
 Okay.
 
 [00:16:01] Caller 1 (Jeffrey):  
-That I got to be watching this, and so the lights didn't move apart or change in orientation to each other as far as I could tell. And what's interesting also is that I can't find anyone else who saw it, and I have lots of friends who were out looking at the eclipse, and including a whole crew of people who were on a hill in a park about two miles away who didn't see it.
+That I got to be watching this, and so the lights didn't move apart or change in orientation to each other as far as I could tell. And what's interesting also is that I can't find anyone else who saw it, and I have lots of friends who were out looking at the eclipse, and including a whole crew of people who were on a hill in a park about 2 miles away who didn't see it.
 
 [00:16:25] Art Bell:  
 Oh, that's very odd. Now, to you, does that mean that these lights were that close to you that they would not have seen it. Do you suppose, or what?

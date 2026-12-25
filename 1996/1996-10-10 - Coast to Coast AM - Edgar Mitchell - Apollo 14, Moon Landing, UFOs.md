@@ -1712,7 +1712,7 @@ Me too, me too, and also I got a quick question for Art Bell.
 Yes, sir.
 
 [02:09:10] Caller 11:  
-Art, your triangular craft. I've seen something similar to it in St. Louis. It was quiet, very quiet, no, hardly any sound. Roughly about forty-five feet across, triangular, flat bottom, black top, gray bottom.
+Art, your triangular craft. I've seen something similar to it in St. Louis. It was quiet, very quiet, no, hardly any sound. Roughly about 45 feet across, triangular, flat bottom, black top, gray bottom.
 
 [02:09:28] Art Bell:  
 Well, I thank you for the report. I look. What happened to me was close up, unmistakable. It wasn't a light in the sky. It was a craft. It was right above me. There's no question about what I saw. The question is only in my mind whether we made it, back engineered it, or it came from elsewhere, and I don't have that answer.

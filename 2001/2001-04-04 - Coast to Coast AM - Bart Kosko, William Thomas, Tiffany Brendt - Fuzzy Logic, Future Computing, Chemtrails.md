@@ -956,7 +956,7 @@ Yes, he really confirmed that theory. He nailed that down. And here's something 
 All right, we're very well, very short on time. Tiffany, what did happen to the weather?
 
 [00:38:26] Tiffany Brendt:  
-Well, I can say that after they sprayed on the 12th, we had a very large snowstorm, and in mid-March, that's a little unusual for Maine. But worse yet, since it has become spring, we had two snowstorms that equaled almost four feet. So since the 20th, we have had two snowstorms that were quite large.
+Well, I can say that after they sprayed on the 12th, we had a very large snowstorm, and in mid-March, that's a little unusual for Maine. But worse yet, since it has become spring, we had two snowstorms that equaled almost 4 feet. So since the 20th, we have had two snowstorms that were quite large.
 
 [00:38:48] Art Bell:  
 All right, Tiffany, I want to. We've got to begin summing up here. This gentleman, then, we know through you firsthand to be who he says he is.

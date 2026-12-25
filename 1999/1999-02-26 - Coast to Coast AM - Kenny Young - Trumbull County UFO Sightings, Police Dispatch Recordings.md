@@ -1301,7 +1301,7 @@ All right, I'm buying this 100%.
 Are you know, is that location anywhere near a hospital?
 
 [01:03:46] Roy Ann Rudolph (recording):  
-We are close to a hospital, but the location is away from. As low as they said it was to the ground, it would be approximately five miles away from the hospital. We're closer to that end of town. Is closer like out towards the Vienna line, Vienna Airbase area, and that's what I thought maybe it was related to.
+We are close to a hospital, but the location is away from. As low as they said it was to the ground, it would be approximately 5 miles away from the hospital. We're closer to that end of town. Is closer like out towards the Vienna line, Vienna Airbase area, and that's what I thought maybe it was related to.
 
 [01:04:03] Unknown Speaker 10 (recording):  
 Yeah, we haven't had anything go on. You know, nothing come from that direction.

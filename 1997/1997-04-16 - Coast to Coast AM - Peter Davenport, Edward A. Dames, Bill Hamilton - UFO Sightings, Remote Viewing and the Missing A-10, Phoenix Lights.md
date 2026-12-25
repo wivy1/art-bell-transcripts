@@ -245,7 +245,7 @@ Right.
 I was doing the same thing during the break. I agree with this gentleman, and thank you very much for correcting us. The troposphere is the lowest stratum in the atmosphere, and it again goes up to about 10 or 11 miles only. So, this object that we're talking about, Art, must have been pretty high, but relatively
 
 [00:33:59] Caller 1:  
-Close to the surface, within let's say five to ten miles of the surface. that makes it very interesting, in my opinion.
+Close to the surface, within let's say 5 to 10 miles of the surface. that makes it very interesting, in my opinion.
 
 [00:34:06] Art Bell:  
 It sure does. And again, the fact that that it actually, whatever it was, cast a shadow on the Earth, kind of cast doubt in my mind on the possibility that it could have been some sort of strange artifact captured by several cameras, which seems unlikely at best anyway. Would you agree?

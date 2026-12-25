@@ -1730,7 +1730,7 @@ How you doing? About 15 years ago, I was staying at my parents' house, and my co
 There in Phoenix?
 
 [02:03:01] Caller 9 (Tim):  
-Yeah, in Phoenix. And we went for a walk to the store, just you know, just a block down the road. And we saw all these people gathered around the intersection, and it's no street light, you know, just a like a stop sign type area. And here in the middle of the street, we saw two little white tennis shoes in a cross crosswalk. And about ten yards in front of it was something covered in a green blanket, and then something just in front of that was covered in like some black hefty bag material. And this lady was struck in the crosswalk. She had been long overdue in the neighborhood. She was in her 80s and she had her little shopping cart there. Let I'm having one of those out of the body experiences like you are. Can I catch my breath?
+Yeah, in Phoenix. And we went for a walk to the store, just you know, just a block down the road. And we saw all these people gathered around the intersection, and it's no street light, you know, just a like a stop sign type area. And here in the middle of the street, we saw two little white tennis shoes in a cross crosswalk. And about 10 yards in front of it was something covered in a green blanket, and then something just in front of that was covered in like some black hefty bag material. And this lady was struck in the crosswalk. She had been long overdue in the neighborhood. She was in her 80s and she had her little shopping cart there. Let I'm having one of those out of the body experiences like you are. Can I catch my breath?
 
 [02:03:51] Art Bell:  
 Sure.

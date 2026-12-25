@@ -1678,7 +1678,7 @@ Yes, indeed. Morning, everybody. We're doing predictions. We're talking about so
 Yes, I'm on the northern part, which we got it continuously for about all three days. It kept going back and forth between north and the south. It kept oscillating back and forth, and that's why it's such a deep snow this time because it kept going back and forth and dumping off the lake.
 
 [01:46:57] Art Bell:  
-It's really true that there are parts of Buffalo under seven feet of snow.
+It's really true that there are parts of Buffalo under 7 feet of snow.
 
 [01:47:02] Caller 17 (Carol):  
 Right. Yes, because it's been cumulative, but that's mostly in like South Buffalo and down around the southern suburbs, West Seneca, Lackawanna, where there's a.

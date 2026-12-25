@@ -721,7 +721,7 @@ Well, I had emailed my story into you, and it's not that it's so scary, but I th
 Definitely, that'll do.
 
 [00:44:20] Caller 6 (Cindy):  
-Okay. Well, about twelve years ago, my father passed away unexpectedly. He had a heart attack, and so he wasn't able to say goodbye to my sister and myself. But what was interesting is that for 35 years he had worked for Oscar Mayer Company, and most of us know that's the manufacturing plant where they make the different lunch meats, hot dogs, etc.
+Okay. Well, about 12 years ago, my father passed away unexpectedly. He had a heart attack, and so he wasn't able to say goodbye to my sister and myself. But what was interesting is that for 35 years he had worked for Oscar Mayer Company, and most of us know that's the manufacturing plant where they make the different lunch meats, hot dogs, etc.
 
 [00:44:44] Art Bell:  
 I think hot dogs when you say that.
@@ -1654,7 +1654,7 @@ Well, you'll understand why.
 All right.
 
 [01:38:35] Caller 16 (Peter):  
-About twenty years ago, I was very very deeply in love with somebody, but it just it couldn't happen, and I.
+About 20 years ago, I was very very deeply in love with somebody, but it just it couldn't happen, and I.
 
 [01:38:48] Art Bell:  
 She belonged to another.

@@ -119,7 +119,7 @@ In other words, here you were doing something that they they weren't going to do
 Oh yeah, you know, and those guys were yelling at me to get away from there. And the more they talked, and the closer I got, the scarier I got. And by the time I got up there, I'd slowed down and I was thinking about, you know, maybe this wasn't such a smart thing to do.
 
 [00:05:22] Art Bell:  
-So it was twenty feet above you, right?
+So it was 20 feet above you, right?
 
 [00:05:25] Travis Walton:  
 Yeah, it was hovering there, and I didn't quite get under it because there was this big pile of logging slash that was kind of like in my way. But before I even got all the way up to that point, there was a sound. The sound that it was making suddenly got louder, and that startled me.

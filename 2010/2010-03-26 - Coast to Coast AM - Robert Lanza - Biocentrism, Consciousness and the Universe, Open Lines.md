@@ -970,7 +970,7 @@ So, and then I just had a little story, an unrelated story. We had time. I had a
 Okay, very quickly because we're coming up on a break, and so.
 
 [02:15:41] Caller 12:  
-And so, yeah, he was out there spending the night on his truck on the back of his truck, and he was woken up in the middle of the night by a humming noise, and he looked up to his left, and there was a black object that appeared to be humming and maybe spinning about four feet away from him, and it sat there, and he looked at it, and it observed him.
+And so, yeah, he was out there spending the night on his truck on the back of his truck, and he was woken up in the middle of the night by a humming noise, and he looked up to his left, and there was a black object that appeared to be humming and maybe spinning about 4 feet away from him, and it sat there, and he looked at it, and it observed him.
 
 [02:16:12] Art Bell:  
 Very quickly. We're- we're now- well-

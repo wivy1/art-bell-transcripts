@@ -958,7 +958,7 @@ Yeah, sure.
 That's how it works. In other words, they say, " Look, we want somebody to put rockets on this car and crashed it into the side of the mountain to to to like this urban legend, and then you get to bid on that.
 
 [01:12:05] Ky Michaelson:  
-Right. First off, that motor has approximately a thousand pounds of thrust, and for like 15 seconds thereabouts, that that won't give you the kind of speed in a three or four thousand pound car. But I will tell you, there's a guy by the name of Bobby Tatroe. Well, he's passed away now, but and Walter Arfons that built a car called the Wingfoot Express. It had twenty four JATO bottles on, and it went just under five hundred miles an hour at the salt flats. And if you look at my website, you'll see it in there.
+Right. First off, that motor has approximately a thousand pounds of thrust, and for like 15 seconds thereabouts, that that won't give you the kind of speed in a three or four thousand pound car. But I will tell you, there's a guy by the name of Bobby Tatroe. Well, he's passed away now, but and Walter Arfons that built a car called the Wingfoot Express. It had twenty four JATO bottles on, and it went just under 500 miles an hour at the salt flats. And if you look at my website, you'll see it in there.
 
 [01:12:37] Art Bell:  
 So
@@ -1176,7 +1176,7 @@ No, I haven't seen that.
 Gear Girl jumps off this building into a. You know, she's saying, " Well, you're on a burning building, you know, and your your life is at risk. And Gear Girl jumps off into a trash dumpster, which it looks to me like it's loaded with packing peanuts and stuff like that. Sure. So you're not going to likely find one with packing peanuts in it. But could you really save your life jumping off six or eight stories into a trash dumpster?
 
 [01:25:48] Ky Michaelson:  
-Well, you can in the cardboard boxes. That was what I mean. That's what they used to do. They used to stack cardboard boxes, and I mean, guys have jumped sixty feet in the cardboard boxes.
+Well, you can in the cardboard boxes. That was what I mean. That's what they used to do. They used to stack cardboard boxes, and I mean, guys have jumped 60 feet in the cardboard boxes.
 
 [01:25:59] Art Bell:  
 You'd have to know how many cardboard boxes.

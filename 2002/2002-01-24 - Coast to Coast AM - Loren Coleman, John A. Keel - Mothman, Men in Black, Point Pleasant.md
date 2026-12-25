@@ -1649,7 +1649,7 @@ And scientists aren't interested in that kind of thing.
 But why not?
 
 [02:15:12] John A. Keel:  
-Because they're afraid of the unknown. They want to be able to explain it. There, whatever happens, you know, there's there are ice caves all over, and these are just holes in the ground that are filled with ice, and they're only you know ten feet down, and nobody knows how why it's so cold in there, and we have all kinds of scientific anomalies, and very few scientists allow themselves to look into it.
+Because they're afraid of the unknown. They want to be able to explain it. There, whatever happens, you know, there's there are ice caves all over, and these are just holes in the ground that are filled with ice, and they're only you know 10 feet down, and nobody knows how why it's so cold in there, and we have all kinds of scientific anomalies, and very few scientists allow themselves to look into it.
 
 [02:15:49] Art Bell:  
 Well, you know, there's really a good reason for that, and that is because they're all subject to peer pressure and they're all subject to grant money needs. And when you go and you start investigating apparent bottomless holes and things like that, you get in trouble.

@@ -649,7 +649,7 @@ Rather than a surface-to-air missile.
 Right.
 
 [01:17:46] Caller 3:  
-Now I've called this into the to the FBI, but of course you never get any feedback from anybody. But then then I heard two ladies. There were three interviews with telephone people on the beach. Two out of these three people initially. Now we're all getting the feedback that there was a bright light and then then an explosion. The bright light at eight thousand feet, which is a lot of confusion there too. There is
+Now I've called this into the to the FBI, but of course you never get any feedback from anybody. But then then I heard two ladies. There were three interviews with telephone people on the beach. Two out of these three people initially. Now we're all getting the feedback that there was a bright light and then then an explosion. The bright light at 8,000 feet, which is a lot of confusion there too. There is
 
 [01:18:13] Art Bell:  
 Because some people say it was some say it was eight thousand, and I'm hearing figures up to thirteen thousand. Now, which is it?

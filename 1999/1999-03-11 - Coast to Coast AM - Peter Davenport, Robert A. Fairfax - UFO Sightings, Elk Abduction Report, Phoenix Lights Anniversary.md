@@ -691,7 +691,7 @@ Yeah. It was a very mysterious situation. If I can jump in there, Bob.
 Yeah. Go ahead.
 
 [00:53:40] Peter Davenport:  
-Bob examined it more than I did, although we were standing. I mean, just two feet from this animal, a very healthy, well-fed, pregnant female elk. No broken bones, no bullet wound. We rolled her over with another gentleman, who is very experienced in these matters. We could find no overt sign of injury, bullet hole, or anything. And it is common for wild animals to die. Of course,
+Bob examined it more than I did, although we were standing. I mean, just 2 feet from this animal, a very healthy, well-fed, pregnant female elk. No broken bones, no bullet wound. We rolled her over with another gentleman, who is very experienced in these matters. We could find no overt sign of injury, bullet hole, or anything. And it is common for wild animals to die. Of course,
 
 [00:54:12] Art Bell:  
 Is it your hypothesis, gentlemen, that you examined possibly the elk that was had been taken up?

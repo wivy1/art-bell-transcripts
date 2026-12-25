@@ -655,7 +655,7 @@ Well, I published my findings of that ten-year search in a book called The Hunt 
 Prove it to me.
 
 [00:55:26] Nick Cook:  
-There were numerous experiments. There have been numerous experiments done, but perhaps one of the more peer-reviewed experimentations was something was an experiment done by a guy called a Russian called Evgeny Podkletnov, who was experimenting with superconductors. Those are materials that that do not lose their electrical that have no electrical resistance effectively. Now he wasn't looking for an anti-gravitational effect when he was doing his experiment, kind of ten years ago, but he found that when he dangled a weight above a superconductor, that it lost around 3% of its weight.
+There were numerous experiments. There have been numerous experiments done, but perhaps one of the more peer-reviewed experimentations was something was an experiment done by a guy called a Russian called Evgeny Podkletnov, who was experimenting with superconductors. Those are materials that that do not lose their electrical that have no electrical resistance effectively. Now he wasn't looking for an anti-gravitational effect when he was doing his experiment, kind of 10 years ago, but he found that when he dangled a weight above a superconductor, that it lost around 3% of its weight.
 
 [00:56:07] Art Bell:  
 That's right.

@@ -128,7 +128,7 @@ Oh God, yes, and that has not happened. I have dreamed about it, but it has not 
 I can imagine the Crusher Maru, and just to look up and see this steel bearing down on you. That how much of a danger is that when you're sailing?
 
 [00:08:07] Susan Meckley:  
-If you're in the shipping lanes, yes. From on the 3,000-mile trip across, I must have run across maybe six or seven large ships, but the closest one only came about three miles away. So I'm not really in much of the shipping lanes.
+If you're in the shipping lanes, yes. From on the 3,000-mile trip across, I must have run across maybe six or seven large ships, but the closest one only came about 3 miles away. So I'm not really in much of the shipping lanes.
 
 [00:08:24] Art Bell:  
 Some friends and I were having a discussion, Susan. You have radar on board of some kind, right?

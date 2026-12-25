@@ -656,7 +656,7 @@ Ah, that's a sixty four thousand dollar question. If you take a look at the orig
 Okay, then why, professor, do you think they did not do it.
 
 [01:06:45] Michio Kaku:  
-If you listen to the videotape very carefully, okay, they simply say they scouted out targets in the northeast. They seriously considered looking at quote nuclear installations, according to one translation that I've seen. They didn't say Indian Point specifically, but you know, two plus two is four. Indian Point is the only large nuclear installation in this area, and they don't say in the tape why they went for World Trade Center. I suspect that it was an easier target. Indian Point is a very small reactor from you know from five miles up, while the World Trade Center is visible from five miles up, and so I think probably logistically it was easier for these pilots to zero in on the World Trade Center rather than Indian Point.
+If you listen to the videotape very carefully, okay, they simply say they scouted out targets in the northeast. They seriously considered looking at quote nuclear installations, according to one translation that I've seen. They didn't say Indian Point specifically, but you know, two plus two is four. Indian Point is the only large nuclear installation in this area, and they don't say in the tape why they went for World Trade Center. I suspect that it was an easier target. Indian Point is a very small reactor from you know from 5 miles up, while the World Trade Center is visible from 5 miles up, and so I think probably logistically it was easier for these pilots to zero in on the World Trade Center rather than Indian Point.
 
 [01:07:35] Art Bell:  
 Okay, so for these reasons, then and others, including waste storage, they want to put very close to me out here. I take it that you do not support continued or renewed building of fission plants.
@@ -944,7 +944,7 @@ But let's be real about this. Okay, it could set off a panic. It could set off a
 Or even probably superior to us.
 
 [01:40:47] Michio Kaku:  
-Probably they will be because our technology is only three hundred years old. You know, three hundred years ago we didn't have much technology to talk about at all, and in outer space, three hundred years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about ten billion years old. So the chances are that they these civilizations could be a million years ahead of us.
+Probably they will be because our technology is only three hundred years old. You know, 300 years ago we didn't have much technology to talk about at all, and in outer space, three hundred years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about ten billion years old. So the chances are that they these civilizations could be a million years ahead of us.
 
 [01:41:13] Art Bell:  
 How much do you know about the protocols?
@@ -1250,7 +1250,7 @@ People are wondering how come it's a European machine? How come it's not an Amer
 Isn't that what we do with most of our money, throwing holes?
 
 [02:10:25] Michio Kaku:  
-That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, eleven billion dollars was too much for Congress. Now, of course, we spend half a trillion dollars in Iraq, but ten billion dollars was considered too much. Well, the Europeans are not shy about this. They spent ten billion dollars building their machine, and it's going to go online in just a few more months. Now,
+That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, $11 billion was too much for Congress. Now, of course, we spend half a trillion dollars in Iraq, but ten billion dollars was considered too much. Well, the Europeans are not shy about this. They spent ten billion dollars building their machine, and it's going to go online in just a few more months. Now,
 
 [02:10:52] Art Bell:  
 It is exciting. Is it possible, Professor, that we will be able to figure out what happened to antimatter? Where antimatter? I mean, did it? It's going to be somewhere.

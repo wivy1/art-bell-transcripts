@@ -684,7 +684,7 @@ Yes.
 Prior to these events, thirty minutes or so, everything starts going berserk. Now, how can that be?
 
 [01:11:34] T. Lee Baumann:  
-You know, thirty years ago, I would have dismissed such experiments as you know nonsense.
+You know, 30 years ago, I would have dismissed such experiments as you know nonsense.
 
 [01:11:40] T. Lee Baumann:  
 Just yeah, as nonsense, or there was an explanation lying out there somewhere. We would just find it, you know, eventually. But any more, no, I do not believe in accidents anymore. So I that does not shock me as much as many might think it would.

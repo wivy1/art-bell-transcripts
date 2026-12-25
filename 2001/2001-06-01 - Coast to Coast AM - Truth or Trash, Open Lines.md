@@ -4882,7 +4882,7 @@ Maybe that's what the diver was using an aqua phone, right?
 An aqua phone.
 
 [03:08:03] Caller 97:  
-I'd say this happened to me ten years ago.
+I'd say this happened to me 10 years ago.
 
 [03:08:08] Art Bell:  
 Okay.

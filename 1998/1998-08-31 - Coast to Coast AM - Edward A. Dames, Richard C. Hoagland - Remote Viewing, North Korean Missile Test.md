@@ -941,7 +941,7 @@ I think you're giving yourself too much power, Art. If you say that, that's just
 Okay. Or that things you would say or somebody who would say scare the hell out of people about a crash that's coming or even a default that's coming, precipitating panic, which of course is reflected rather immediately in the markets,
 
 [01:06:01] Ed Dames:  
-The crash is here. I mean, make no bones about it. This was only the event of seventy years ago was equal to what happened, you know, in this last a week. So for all intents and purposes, this is very close to a crash.
+The crash is here. I mean, make no bones about it. This was only the event of 70 years ago was equal to what happened, you know, in this last a week. So for all intents and purposes, this is very close to a crash.
 
 [01:06:19] Art Bell:  
 Well, you and I'll tell this audience one more time. You faxed me desperately on Thursday last, saying that you had to get on the air and warn people about a financial event or disaster that was immediately ahead. And of course, I was sick Thursday and Friday, so you didn't get on the air. It didn't get said, but I'm telling the audience it's the truth. Now, you wanted to say then what you have said tonight. Is that correct?

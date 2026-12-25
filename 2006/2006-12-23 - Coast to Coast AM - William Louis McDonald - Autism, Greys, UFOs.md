@@ -197,7 +197,7 @@ What did it say? Very quickly, we're almost
 Okay.
 
 [00:40:07] Caller 6 (Jill):  
-That the Department of Energy has awarded Oak Ridge National Laboratory twelve billion dollars to build the first full-size cold fusion reactor.
+That the Department of Energy has awarded Oak Ridge National Laboratory $12 billion to build the first full-size cold fusion reactor.
 
 [00:40:17] Art Bell:  
 Really?

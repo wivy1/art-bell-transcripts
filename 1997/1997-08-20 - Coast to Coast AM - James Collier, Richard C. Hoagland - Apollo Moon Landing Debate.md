@@ -355,7 +355,7 @@ One quarter the size.
 One quarter the size.
 
 [00:40:31] Richard C. Hoagland:  
-Now, the field of view of the Hasselblads, and I mean we've got all the spec sheets for the. They had bayonet lenses, which means they had snapped in lenses because they were wearing these bulky gloves, so they couldn't thread lenses in and out of the camera. So they had to be snapped in and snapped out. And we've got lists of what the focal length of the lenses were and what the field of view was. And you do all those calculations. The Earth in these shots that I saw and my team saw at NSSDC for two days was precisely two degrees across.
+Now, the field of view of the Hasselblads, and I mean we've got all the spec sheets for the. They had bayonet lenses, which means they had snapped in lenses because they were wearing these bulky gloves, so they couldn't thread lenses in and out of the camera. So they had to be snapped in and snapped out. And we've got lists of what the focal length of the lenses were and what the field of view was. And you do all those calculations. The Earth in these shots that I saw and my team saw at NSSDC for two days was precisely 2 degrees across.
 
 [00:41:01] Art Bell:  
 All right, James. Do you have any arguments for that?
@@ -409,7 +409,7 @@ I went to Grumman who built the LEM, and every bit of what every how what though
 Why
 
 [00:46:16] James Collier:  
-Not? They could not because it was 250. Now let me explain what Richard said. He said, and it's what the New York Times said that they landed on the edge of night, and that it really was only nice, balmy, eighty degrees, like in Miami Beach. Well, first of all, even on the equator here on Earth, as soon as the sun cracks the corner, that temperature soars to over a hundred and twenty degrees. So I don't buy that whatsoever. And secondly, I have NASA video showing them there in high noon with no shadow, and it was two hundred and fifty degrees. And any film they had, any video, anything with emulsion would have melted.
+Not? They could not because it was 250. Now let me explain what Richard said. He said, and it's what the New York Times said that they landed on the edge of night, and that it really was only nice, balmy, 80 degrees, like in Miami Beach. Well, first of all, even on the equator here on Earth, as soon as the sun cracks the corner, that temperature soars to over a hundred and twenty degrees. So I don't buy that whatsoever. And secondly, I have NASA video showing them there in high noon with no shadow, and it was two hundred and fifty degrees. And any film they had, any video, anything with emulsion would have melted.
 
 [00:47:00] Art Bell:  
 Richard,
@@ -1639,7 +1639,7 @@ Galileo's law is
 James. What good is the tape if you don't put your proof on your?
 
 [01:49:33] James Collier:  
-Because Galileo's law is consistent, so I didn't deal with it at all. It's consistent. Something will drop on Earth no matter what its weight, the same speed, thirty-two feet per second. The same. It doesn't make any difference. The only thing that won't.
+Because Galileo's law is consistent, so I didn't deal with it at all. It's consistent. Something will drop on Earth no matter what its weight, the same speed, 32 feet per second. The same. It doesn't make any difference. The only thing that won't.
 
 [01:49:46] Richard C. Hoagland:  
 What about that terminal velocity? If a bullet will reach a terminal velocity, a feather will reach a much slower terminal velocity because its air resistance per unit mass is much greater.
@@ -1761,7 +1761,7 @@ I know, but the soil they took soil samples. They hand pounded a core into the g
 And they had incredible difficulty pounding it in a few feet away in other places.
 
 [02:00:07] James Collier:  
-Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a ten thousand pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo sixteen shot of it that's in everybody's book in their home that they can go look at
+Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000 pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo sixteen shot of it that's in everybody's book in their home that they can go look at
 
 [02:00:30] Richard C. Hoagland:  
 Crater on any of the missions. Look at Apollo eleven. Look at twelve. Look at fourteen. It didn't blow a crater, right? Huh?
@@ -1854,7 +1854,7 @@ Okay.
 The outer belt. Well, the outer belt is composed of electrons, and it varies in intensity. You know, it sometimes there's more, sometimes there's less. It depends on solar flare activity, the loading factors, the phase of the moon. Even has something to do with it, but it all depends. Radiation dose depends on the amount of dosage and the rate at which you fly through it. We flew through the Van Allen belts at very high velocity.
 
 [02:03:10] James Collier:  
-Well, you went what twenty six thousand miles an hour?
+Well, you went what 26,000 miles an hour?
 
 [02:03:12] Richard C. Hoagland:  
 Well, it was decreasing as you're obviously falling uphill,
@@ -2297,7 +2297,7 @@ Yeah, it isn't in there. The cone, the docking cone, is in the tunnel. The drogu
 The drogue is not the. Is not the cone.
 
 [02:40:20] James Collier:  
-There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only three feet in reality, and I show you this in the video because I go and I videotape a real LM at three feet between the top ceiling and the top of the bell. He dives down seven feet and he never touches the bell. His entire length of his six foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
+There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only 3 feet in reality, and I show you this in the video because I go and I videotape a real LM at 3 feet between the top ceiling and the top of the bell. He dives down 7 feet and he never touches the bell. His entire length of his 6 foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
 
 [02:40:55] Richard C. Hoagland:  
 What? I happen to know that they used anamorphic lenses and that the distortion of those lenses-

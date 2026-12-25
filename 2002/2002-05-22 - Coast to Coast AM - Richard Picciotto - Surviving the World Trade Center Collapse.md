@@ -1151,7 +1151,7 @@ Yeah, actually, I just I said just the opposite. I said I thought I was dead.
 You thought you were dead. Oh gee,
 
 [01:35:03] Richard Picciotto:  
-I was black. I was basically covered. I had maybe six inches of debris, dust, and rubble on top of me, and I thought I was dead. They couldn't see anything, and again, the silence. You know, after this immense, tremendous noise, the loudest noise ever heard in my life. In eight seconds, it was over, and then it was like deathly silence. There was no after effect, no after noise. It was just deathly silent.
+I was black. I was basically covered. I had maybe 6 inches of debris, dust, and rubble on top of me, and I thought I was dead. They couldn't see anything, and again, the silence. You know, after this immense, tremendous noise, the loudest noise ever heard in my life. In eight seconds, it was over, and then it was like deathly silence. There was no after effect, no after noise. It was just deathly silent.
 
 [01:35:33] Art Bell:  
 You didn't hear anybody else moaning, crying, yelling.

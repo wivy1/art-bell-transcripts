@@ -991,10 +991,10 @@ Oh, don't we
 Know it? Don't we all know it? And very convincing fakes. And I, however, I do think that that this is a that there's some things about this. I I think in on the whole, I was probably more convinced than the others were by this. I wouldn't say that I was convinced it was real, but I I was convinced that it deserves a serious look.
 
 [01:07:12] Art Bell:  
-All right, there is a designation at the bottom of the still photograph I've got. It says DNI forward slash twenty seven zero four forward slash colon zero one colon zero five colon twenty one. DNI. Any idea what that means? No
+All right, there is a designation at the bottom of the still photograph I've got. It says DNI forward slash twenty seven zero four forward slash colon zero one colon zero five colon twenty one. DNI. Any idea what that means?
 
 [01:07:29] Whitley Strieber:  
-Idea what any of that means.
+No idea what any of that means.
 
 [01:07:30] Art Bell:  
 Was that was that present through the entire video?

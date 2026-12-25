@@ -23,7 +23,7 @@ Yeah, I bet it's great. At about three o'clock in the morning, the phone rings a
 Yeah, and they're calling from the bar.
 
 [00:09:41] Art Bell:  
-Yeah, about eighty years ago. Yep. Anyway, listen. What do you think of my report here at the beginning? Now that was something the size of a battleship, seen not by one but by three commercial airliners.
+Yeah, about 80 years ago. Yep. Anyway, listen. What do you think of my report here at the beginning? Now that was something the size of a battleship, seen not by one but by three commercial airliners.
 
 [00:09:53] Peter Davenport:  
 Yeah, it's a very interesting report, and you know, as many reports as we take at the National UFO Reporting Center, we don't come close to getting even a significant fraction of all the reports that are reported to UFO investigators around the world. So there are a lot of reports that come to us that surprise even me.

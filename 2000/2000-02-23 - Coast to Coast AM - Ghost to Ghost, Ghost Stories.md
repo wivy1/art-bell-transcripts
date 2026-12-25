@@ -489,7 +489,7 @@ Your father has been shot.
 [00:46:55] Caller 4 (Letty):  
 Exactly, and quick. That was it. I got very sick. You know, I vomited and everything. Ran to the bathroom and vomited. Woke my aunt up. You know, something's wrong. Something's wrong. She's like, "What?" I said, "You know, the phone just rang." She's like, "I didn't hear the phone ring." I said, "Yes, it did. The phone rang." And no, no, no. You know, you just had a bad dream. Go back to sleep. No, I can't go to sleep. So I went in, laid on the couch. She went to bed. It says his sister, my father's sister. She went to bed. I'm lying there on the couch, and I know something's wrong. So I get up and I call my uncle, my mother's brother, and I ask him to let my grandmother know that something's happened to my father. And he's the same way. He's like, no, just go. You know, you just had a bad dream. Go back to sleep. Go back to sleep.
 
-[00:47:41] Unknown Speaker 2:  
+[00:47:41] Art Bell:  
 Yeah.
 
 [00:47:41] Caller 4 (Letty):  
@@ -839,7 +839,7 @@ Yes.
 [01:00:25] Caller 6 (Tony):  
 Well, I was going out to the school bus, and this kid, this guy, had about eight kids, and he was a flight engineer for Pan Am, I believe.
 
-[01:00:35] Unknown Speaker 3:  
+[01:00:35] Art Bell:  
 Right.
 
 [01:00:36] Caller 6 (Tony):  
@@ -944,19 +944,19 @@ Okay.
 [01:03:52] Caller 7 (Ken):  
 And so I called, and they said Kimberly's real upset. She won't tell us what's wrong. She wants to talk to you.
 
-[01:04:02] Unknown Speaker 4:  
+[01:04:02] Art Bell:  
 Huh.
 
 [01:04:03] Caller 7 (Ken):  
 So I go over and I talk to her, and she says, "Daddy, grandma's here."
 
-[01:04:10] Unknown Speaker 5:  
+[01:04:10] Art Bell:  
 Huh.
 
 [01:04:11] Caller 7 (Ken):  
 I said, "What do you mean, Kimmy?" Says, "Grandma's here. I see grandma in the house."
 
-[01:04:16] Unknown Speaker 6:  
+[01:04:16] Art Bell:  
 Huh.
 
 [01:04:17] Caller 7 (Ken):  
@@ -1004,7 +1004,7 @@ I mean. No, I wouldn't tell her that either. Had she been very close to her gran
 [01:05:40] Caller 7 (Ken):  
 Yes, she was very close to her grandmother. Last two years, her grandma was alive. She was living with with my ex wife. She was very sick, and my daughter helped take care of her.
 
-[01:05:53] Unknown Speaker 5:  
+[01:05:53] Art Bell:  
 Huh.
 
 [01:05:53] Caller 7 (Ken):  
@@ -1115,10 +1115,10 @@ I don't know what it is either, but I do know it's real. We're going to have to 
 [01:09:54] Art Bell:  
 But it's real. In the night, in the dark, a thousand eyes or more. I'm Art Bell, and this is Ghost to Ghost AM.
 
-[01:10:10] Unknown Speaker 7:  
+[01:10:10] Unknown Speaker 2:  
 Oh,
 
-[01:10:12] Unknown Speaker 8:  
+[01:10:12] Unknown Speaker 3:  
 That
 
 [01:10:30] Caller 1 (Dean):  
@@ -1136,7 +1136,7 @@ Yeah, I know. And
 [01:11:21] Caller 1 (Dean):  
 Literally, this girl from probably a state of a party about thirty or forty people. For some reason, we just kind of hooked into each other and started talking.
 
-[01:11:29] Unknown Speaker 9:  
+[01:11:29] Unknown Speaker 4:  
 It has,
 
 [01:11:29] Art Bell:  
@@ -1195,13 +1195,13 @@ All of the alcohol just fell out of your system.
 [01:14:50] Caller 1 (Dean):  
 Oh, it's an amazing sobering effect. It's almost like when the Christmas lights turn on and the cop pulls you over.
 
-[01:14:54] Unknown Speaker 10:  
+[01:14:54] Art Bell:  
 Yeah, that's right.
 
 [01:14:55] Caller 1 (Dean):  
 And at that moment, I had my moment of clarity. So I'm looking up and I'm just trying to get my bearings, and I see the birds. Yeah, I'm thinking to myself, "This is beautiful. This is different." And in the back of me, suddenly, hear this voice, and she's going, and she's quoting Bible prophecy about the seven white birds that would complete the full circle. And as I'm watching this and listening to this, thinking to myself, "This is interesting." It is just, I mean, I'm talking the words and the birds and everything was going perfectly. And finally, as she completes the prophecy, I'm just sitting here, really numb. In about, I must have been about five seconds, but I don't know how long. I turn around, she's gone. I'm like, okay, you know, let's not play fun here. You know, you got me spooked out with the Bible prophecy thing. You know, where are you? I looked everywhere. All right, no sign of her. I terror. I mean, I literally not to say I did a hard target search, but I looked and called and screamed and everything. And literally, I stood on the hill, stood on the hill and, you know, where are you, Clarity? Where are you? I'm sure the cops were probably coming because I'm kind of like some drunk man screaming for Clarity.
 
-[01:15:52] Unknown Speaker 9:  
+[01:15:52] Art Bell:  
 Oh god!
 
 [01:15:52] Caller 1 (Dean):  
@@ -1585,7 +1585,7 @@ Yeah.
 [01:31:51] Caller 13:  
 To give us some sign, and so we go around the circle about three or four times, and nothing happens.
 
-[01:31:58] Unknown Speaker 11:  
+[01:31:58] Unknown Speaker 5:  
 Yeah.
 
 [01:31:59] Caller 13:  
@@ -1654,19 +1654,19 @@ All right,
 [01:34:20] Art Bell:  
 Take care. Yeah, sure. Let's let's do Lucifer first. Great idea. I'm Art Bell, and this is Ghost to Ghost A. M. emanating from the high desert where it's cold and dark out there. Very, very dark out there.
 
-[01:35:14] Unknown Speaker 11:  
+[01:35:14] Unknown Speaker 5:  
 I
 
 [01:35:16] Caller 14:  
 Go in.
 
-[01:35:19] Unknown Speaker 12:  
+[01:35:19] Unknown Speaker 6:  
 Yo.
 
 [01:35:20] Caller 14:  
 I hear this music, kind of like organ, real kind of slow organ music, real soft.
 
-[01:35:27] Unknown Speaker 13:  
+[01:35:27] Art Bell:  
 Yes.
 
 [01:35:27] Caller 14:  
@@ -1687,7 +1687,7 @@ I said, " I didn't come to view the body, but if it'll make you feel better, I w
 [01:36:37] Art Bell:  
 Like you're from another planet, or
 
-[01:36:38] Unknown Speaker 14:  
+[01:36:38] Unknown Speaker 7:  
 Yeah,
 
 [01:36:39] Caller 14:  
@@ -1717,7 +1717,7 @@ My point of view, he already knows that you're sightless, and he's trying to sca
 [01:37:46] Caller 14:  
 I wasn't sure, but see, I still thought it was a real person.
 
-[01:37:50] Unknown Speaker 15:  
+[01:37:50] Art Bell:  
 Yeah.
 
 [01:37:50] Caller 14:  
@@ -1783,7 +1783,7 @@ Apparently, he didn't know what a phone was.
 [01:41:04] Art Bell:  
 Yeah. And
 
-[01:41:06] Unknown Speaker 16:  
+[01:41:06] Unknown Speaker 8:  
 Phone,
 
 [01:41:06] Caller 14:  
@@ -1867,7 +1867,7 @@ So short on time, so you've got to you've got to get to it real quick.
 [01:43:24] Caller 15:  
 Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the, the mirror of the truck.
 
-[01:43:37] Unknown Speaker 17:  
+[01:43:37] Unknown Speaker 9:  
 Yeah.
 
 [01:43:37] Caller 15:  
@@ -1912,7 +1912,7 @@ Mm-hmm. That's pretty amazing. But ever since then, I totally believed him becau
 [01:44:26] Art Bell:  
 Hey, as they say, seeing, sir, is believing. We've got a break here at the top of the hour. I'm Art Bell, and this is Ghost to Ghost AM. And we're getting some real butts. Old saying goes, "Don't touch that dial."
 
-[01:44:48] Unknown Speaker 18:  
+[01:44:48] Unknown Speaker 10:  
 So you're thinking
 
 [01:44:50] Caller 16:  
@@ -2153,7 +2153,7 @@ We feel the whole room is dropped like 15 degrees. Needless to say, we kept. Oka
 Yep.
 
 [01:55:55] Caller 18:  
-The one girl, the one the girlfriend, she's had problems in her apartment. They had a huge, big picture, which goes about probably about four feet in length. It was held up by airplane wire. She came home; it was gone. She couldn't figure out where it was, and boy, the boyfriend was sleeping. He's a light sleeper. They go looking for it, and it's behind the stereo, the cabinet. They look. The airplane wire is looks like it was melted, right in the middle, where the main where the hook would be, and slid down and smashed all the glasses everywhere.
+The one girl, the one the girlfriend, she's had problems in her apartment. They had a huge, big picture, which goes about probably about 4 feet in length. It was held up by airplane wire. She came home; it was gone. She couldn't figure out where it was, and boy, the boyfriend was sleeping. He's a light sleeper. They go looking for it, and it's behind the stereo, the cabinet. They look. The airplane wire is looks like it was melted, right in the middle, where the main where the hook would be, and slid down and smashed all the glasses everywhere.
 
 [01:56:33] Art Bell:  
 Uh huh.

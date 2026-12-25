@@ -200,7 +200,7 @@ Well, let me lay out the problem so that everybody understands what's going on. 
 Right.
 
 [00:19:45] Richard C. Hoagland:  
-We are surrounded by an oxygen nitrogen atmosphere with a speck of other stuff in it, and because of ultraviolet light and the copious supply of oxygen in our atmosphere, supplied basically by living organisms, green plants, mostly microscopic green plants in the oceans. Okay. We produce such amounts of oxygen that at the upper level of the atmosphere, at the transition between the so-called troposphere and the stratosphere, about forty miles up, the ultraviolet from the sun produces a form of oxygen called ozone. Instead of O two, it's O three. It's three oxygen atoms stuck together.
+We are surrounded by an oxygen nitrogen atmosphere with a speck of other stuff in it, and because of ultraviolet light and the copious supply of oxygen in our atmosphere, supplied basically by living organisms, green plants, mostly microscopic green plants in the oceans. Okay. We produce such amounts of oxygen that at the upper level of the atmosphere, at the transition between the so-called troposphere and the stratosphere, about 40 miles up, the ultraviolet from the sun produces a form of oxygen called ozone. Instead of O two, it's O three. It's three oxygen atoms stuck together.
 
 [00:20:29] Art Bell:  
 Right.

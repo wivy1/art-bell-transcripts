@@ -1532,7 +1532,7 @@ Well, this is the inner queen. She better darn well know it.
 You realize, to most people, how crazy this whole inner earth thing sounds.
 
 [02:46:05] Red Elk:  
-Well, look, Mister Bell. Inside the earth, where the lizards have claimed their realm, it is really our own military should learn this. They walk down through the tunnels that connect their caves and homes in the caves, and it's really strange. Their body heat or whatever lights the tunnels about twenty thirty feet in front of them, and it goes out about ten feet behind them. And even though you and I would, you know, peek our head up and look at the tunnel, you couldn't see anything. You're so far down, you poke your eye.
+Well, look, Mister Bell. Inside the earth, where the lizards have claimed their realm, it is really our own military should learn this. They walk down through the tunnels that connect their caves and homes in the caves, and it's really strange. Their body heat or whatever lights the tunnels about twenty thirty feet in front of them, and it goes out about 10 feet behind them. And even though you and I would, you know, peek our head up and look at the tunnel, you couldn't see anything. You're so far down, you poke your eye.
 
 [02:46:44] Art Bell:  
 Well, that would seem like an appropriate evolutionary path for a being that lived beneath the ground, where there's not light as we understand it.

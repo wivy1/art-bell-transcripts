@@ -218,7 +218,7 @@ Well, let me just continue a little bit with what I've got here and see how you 
 Well, of course, it would not be uniformly distributed. It would be focused, you know, at the site of the disaster. And most of the concerns that I have seen are not concerns expressed during the launch. They are concerns expressed because of the trajectory, which is being designed by the spacecraft engineers to bring Cassini back around near the Earth, for a kind of a powered swing by out to Saturn, a kind of a gravity assist maneuver. And concern has been raised that NASA may miss, that they may target it too close to the Earth, and instead of missing the Earth and making a kind of a screaming left-hand turn, and being tossed into the outer solar system, it may re-enter. That's been the concern that I have seen, and in which case, if that were to take place, and the fuel cask were to rupture, or burn through, or any of the other scenarios, you would yes have plutonium in a streak across the skies of wherever the entry point was located.
 
 [00:35:59] Art Bell:  
-Seventy-three pounds of it.
+73 pounds of it.
 
 [00:36:01] Richard C. Hoagland:  
 Seventy-three pounds. The fact of the matter is that we have had comparable amounts on the most catastrophic disaster we've experienced in the space age, which is Apollo thirteen, when that plutonium on that lunar module re-entered at twenty-five thousand miles per hour over the Pacific, and nothing was found.

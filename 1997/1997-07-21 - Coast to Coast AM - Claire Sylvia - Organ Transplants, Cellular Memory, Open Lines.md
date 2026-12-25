@@ -694,7 +694,7 @@ I was wondering if you've ever had any dreams yourself that have come to pass.
 Interesting. You should ask that. If I had any dreams that have come to pass, no, actually not.
 
 [00:49:38] Caller 14 (Topsy):  
-Well, I have. I've had quite a few prophetic dreams, and I've had two dreams that I had about thirty-three years ago. One of them was I saw a UFO in this dream, and I said, " What is that?" I was walking down this road, and a voice from up over my head said, " African mold," and I've never had anybody's ever been able to help me interpret that.
+Well, I have. I've had quite a few prophetic dreams, and I've had two dreams that I had about 33 years ago. One of them was I saw a UFO in this dream, and I said, " What is that?" I was walking down this road, and a voice from up over my head said, " African mold," and I've never had anybody's ever been able to help me interpret that.
 
 [00:50:04] Art Bell:  
 African mold.

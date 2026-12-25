@@ -605,7 +605,7 @@ And then I didn't respond fast because I don't. I've learned to certain degrees 
 No more football. Yeah. All right. You wrote a book called You wrote a book called The Keepers. How long ago did you write this book?
 
 [01:22:37] Jim Sparks:  
-I started it almost ten years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to move it, and Random House bought it, and they held it for three years, but they never published it, and then John, as in John Mack, introduced
+I started it almost 10 years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to move it, and Random House bought it, and they held it for three years, but they never published it, and then John, as in John Mack, introduced
 
 [01:23:06] Jim Sparks:  
 The book here a couple of years ago to, or the manuscript at the time to Granite Publishing, and they're the ones that have it now, and it's published.
