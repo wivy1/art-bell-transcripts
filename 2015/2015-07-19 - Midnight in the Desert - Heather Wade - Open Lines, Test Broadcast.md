@@ -2203,7 +2203,7 @@ Right.
 And His Holiness looked up and thought. He looked down and thought the crowds there, twenty or thirty people, were looking at me, thinking I had hurt the Dalai Lama somehow because he delayed so long. And he finally said, "I'll have to think about it. I don't know." And at the time, I thought it was a very easy question, but later I've discovered it was a very difficult question.
 
 [02:19:11] Art Bell:  
-Obviously, well, that's an amazing story. I really want to thank you for you know for calling tonight, especially all the way from Thailand. That's a that's an incredible call. Thank you.
+Obviously, well, that's an amazing story. I really want to thank you for you know for calling tonight, especially all the way from Thailand. That's an incredible call. Thank you.
 
 [02:19:25] Caller 19 (Charlie):  
 Well, thank you for allowing me in. And as I say, I've been fighting. And fifteen minutes to get the system here to respond.
