@@ -1006,7 +1006,7 @@ And I just call, say that I enjoy your show.
 Well, thank you.
 
 [02:21:28] Caller 6 (Sal):  
-It's very interesting and very, very interesting. I listen to your to your show every morning, and I just I just can't get enough of your show. That's I just hope to listen more and
+It's very interesting and very, very interesting. I listen to your show every morning, and I just can't get enough of your show. That's I just hope to listen more and
 
 [02:21:41] Art Bell:  
 More. All right, my friend. Thank you. That's very kind. I feel the same way about it. I can't get enough of my own show. I love doing this. I'm sure you can tell. It is and has been a labor of love, and but more and more and more as time goes on, absolutely a labor of love.

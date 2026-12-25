@@ -1736,7 +1736,7 @@ Okay.
 Now, here's what I can possibly do. You send me a three-dollar priority stamp. I can tape it this Saturday, and send it to you.
 
 [02:17:01] Art Bell:  
-You mean the the program?
+You mean the program?
 
 [02:17:03] Caller 12:  
 Right.
