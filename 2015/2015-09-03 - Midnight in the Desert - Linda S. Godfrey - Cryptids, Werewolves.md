@@ -653,7 +653,7 @@ Very cool. Wow.
 Yeah, cool. I guess unless you happen to meet it. Let's go to some questions. Let's go to some questions.
 
 [01:17:57] Art Bell:  
-Ty on Skype. You're on the air with with Linda.
+Ty on Skype. You're on the air with Linda.
 
 [01:18:01] Caller 1 (Ty):  
 Hi. Can you hear me?

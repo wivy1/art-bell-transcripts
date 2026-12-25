@@ -257,7 +257,7 @@ A couple? Just a couple?
 Well,
 
 [00:29:54] Art Bell:  
-okay. All right. Where Where are you?
+okay. All right. Where are you?
 
 [00:29:56] Caller 4 (Steve):  
 Ogden, Utah.

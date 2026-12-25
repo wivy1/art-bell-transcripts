@@ -2031,7 +2031,7 @@ Definitely.
 I guess I would interpret it to mean yes, maybe so. Maybe it'll rain tomorrow. Maybe not. I'll follow the sun. I think that sort of means, maybe it can happen. Maybe it will happen, but who knows?
 
 [02:33:13] Caller 20 (Drew):  
-Yeah, I've been I've been following that, particularly on your show too. And that seems to be. I mean, it seems all these people that you have on your show, a lot of the area seems to lead to the same place. You know. I mean, the sun.
+Yeah, I've been following that, particularly on your show too. And that seems to be. I mean, it seems all these people that you have on your show, a lot of the area seems to lead to the same place. You know. I mean, the sun.
 
 [02:33:29] Art Bell:  
 Oh, do I agree.
@@ -2142,7 +2142,7 @@ Hey, I'm all right.
 I was just you're talking about the the thing that they said, the answer they gave to.
 
 [02:37:31] Art Bell:  
-How How are you doing? You sound a little out of it there.
+How are you doing? You sound a little out of it there.
 
 [02:37:34] Caller 22:  
 Yeah, kind of tired.

@@ -1988,7 +1988,7 @@ East of the Rockies, you're on the air with Jim Motavalli. Hello.
 Hello. Am I on, Bill?
 
 [02:42:46] Art Bell:  
-You you were on the air. That's why that on the air part means something.
+You were on the air. That's why that on the air part means something.
 
 [02:42:50] Caller 17:  
 I think you gentlemen are doing an outstanding function here tonight, and I believe the book is very important. It's very difficult for the mind to absorb the fact that it's hot in Europe now, and there's going to be an ice sheet there in the future.

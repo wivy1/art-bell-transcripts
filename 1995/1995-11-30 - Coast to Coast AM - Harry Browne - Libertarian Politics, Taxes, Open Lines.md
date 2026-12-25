@@ -1022,7 +1022,7 @@ Some more for other technologies and so on. There is no shortage of frequencies.
 All right, I get the idea. East of the Rockies, you're on the air with Harry Browne. Hi.
 
 [01:56:29] Caller 9:  
-Hi, Art. Thanks for having Harry on the on the program. And
+Hi, Art. Thanks for having Harry on the program. And
 
 [01:56:32] Art Bell:  
 Sure,

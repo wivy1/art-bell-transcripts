@@ -2116,7 +2116,7 @@ I'm on the air right now.
 Well, you better be, or if you're not, I'm not, and we're in trouble.
 
 [02:22:30] Caller 33:  
-Can I can I turn off my radio right now?
+Can I turn off my radio right now?
 
 [02:22:33] Art Bell:  
 No, turn it up. Turn it up louder.

@@ -3009,7 +3009,7 @@ Uh huh. I just called to say that Hale-Bopp is up there. It's quite beautiful.
 You can see it now.
 
 [02:52:25] Caller 25 (Sam):  
-Oh no, not right now. But about four thirty in the morning, I'm in west, and I also called to ask you what is HARP. HARP. I've been listening. I I just got on your show.
+Oh no, not right now. But about four thirty in the morning, I'm in west, and I also called to ask you what is HARP. HARP. I've been listening. I just got on your show.
 
 [02:52:39] Art Bell:  
 HARP is a project in Alaska.

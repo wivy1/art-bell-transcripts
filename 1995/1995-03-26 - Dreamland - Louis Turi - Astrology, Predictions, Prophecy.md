@@ -362,7 +362,7 @@ Okay.
 And so you're going to give those dates out when?
 
 [00:26:07] Louis Turi:  
-Shall I give them out again to the to the audience?
+Shall I give them out again to the audience?
 
 [00:26:09] Art Bell:  
 Well, if you would like, we've given them out already. Okay. But go ahead and give them out again.

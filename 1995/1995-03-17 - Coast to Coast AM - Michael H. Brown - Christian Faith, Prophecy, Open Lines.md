@@ -2272,7 +2272,7 @@ And so it has begun.
 Yes, and it, it, it's, it's [unclear: discerning and brightening]. But you know, I noticed tonight with your callers, there haven't been a lot of people calling in that, you know, they, they just, they are so disconcerted by all of this with the word the quickening and the millennium and this that and the other. They just can't seem to accept what the hell is happening in our country and all over the world.
 
 [03:02:23] Art Bell:  
-All right, ma'am, I, I have got to run, but thank you.
+All right, ma'am, I have got to run, but thank you.
 
 Well, look, I'm, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
 
