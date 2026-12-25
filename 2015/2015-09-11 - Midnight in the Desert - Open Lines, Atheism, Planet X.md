@@ -2266,7 +2266,7 @@ Hi, Art. This is Timothy. I'm calling from Hendersonville, Tennessee.
 Okay.
 
 [01:48:10] Caller 27 (Timothy, Candlelight LM):  
-I wanted I wanted to talk to Matt.
+I wanted to talk to Matt.
 
 [01:48:13] Art Bell:  
 Okay, I can arrange it, Matt.
