@@ -78,7 +78,7 @@ Right.
 We love you.
 
 [00:16:04] Art Bell:  
-Okay. Thank you very much. That's an impossibility. The archives are owned by what is now called iHeartRadio, and that's the old archives. Now we've we have begun to build very substantial archives, I might add, on this program. So if you are a time traveler, you've already got hours and hours and hours and hours of archives, and we continue to build new ones every night. Let's go to Skype and Stephen. Hello.
+Okay. Thank you very much. That's an impossibility. The archives are owned by what is now called iHeartRadio, and that's the old archives. Now we have begun to build very substantial archives, I might add, on this program. So if you are a time traveler, you've already got hours and hours and hours and hours of archives, and we continue to build new ones every night. Let's go to Skype and Stephen. Hello.
 
 [00:16:38] Caller 3 (Stephen):  
 Hello, Art. How are you doing tonight?
