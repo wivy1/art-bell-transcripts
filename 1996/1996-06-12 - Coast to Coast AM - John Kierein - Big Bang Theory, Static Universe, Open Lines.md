@@ -1160,7 +1160,7 @@ Oh, okay.
 All right?
 
 [01:58:21] Caller 19 (Lloyd):  
-Okay, thank you very much, and I enjoy your show—immen—immensely.
+Okay, thank you very much, and I enjoy your show immensely.
 
 [01:58:22] Art Bell:  
 Thanks. Thank you, uh, and take care. Don't forget, folks, all the latest of the scientific report is up on my website now. New Chupa picture as well. Think what you will of that. My website is `www.artbell.com`. You better get up there and take a look. Send me a fax. Let me know what you think. We'll be right back.
