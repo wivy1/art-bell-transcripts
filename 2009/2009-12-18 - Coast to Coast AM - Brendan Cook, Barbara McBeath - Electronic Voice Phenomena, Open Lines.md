@@ -131,7 +131,7 @@ Hello, Art.
 Good morning, Art.
 
 [00:27:55] Art Bell:  
-Good morning. It's- it is the two of you, right?
+Good morning. It is the two of you, right?
 
 [00:27:58] Barbara McBeath:  
 Yes.
