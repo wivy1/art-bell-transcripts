@@ -338,7 +338,7 @@ Well, that would tell you how long that candle will burn down. You know, when it
 Well, could determine that almost forensically once you had determined the burn time for a 7 inch candle.
 
 [00:32:22] Kent Hovind:  
-Okay, let's get the burn time. Suppose we watch it and find out it burns an inch an hour. Right there you go. When we walked in, we determined two scientific things: it is 7 inches tall; it is burning one inch every hour.
+Okay, let's get the burn time. Suppose we watch it and find out it burns an inch an hour. Right there you go. When we walked in, we determined two scientific things: it is 7 inches tall; it is burning 1 inch every hour.
 
 [00:32:33] Art Bell:  
 Right.

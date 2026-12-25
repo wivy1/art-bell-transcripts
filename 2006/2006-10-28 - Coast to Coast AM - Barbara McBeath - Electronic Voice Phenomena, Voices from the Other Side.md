@@ -1236,7 +1236,7 @@ Well, my grandparents were spiritualists, and I was raised in a very active home
 Well, I guess I meant when did you begin with EVP?
 
 [01:47:45] Barbara McBeath:  
-Oh, probably in the last-it's been within ten years.
+Oh, probably in the last-it's been within 10 years.
 
 [01:47:51] Art Bell:  
 Last 10 years. All right, all right. Still in the mortician's home, we've got number thirteen coming up.

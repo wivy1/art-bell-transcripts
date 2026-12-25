@@ -2337,7 +2337,7 @@ Sometimes it is, but when you have shot something and buried it and know where y
 Absolutely, there's no doubt about it. I would check this out, and and please understand, I believe in Bigfoot too. I, you know, my sister lived in Vancouver, Washington, for a long period of time, and I was in the area. And you know, in that country, you can walk past something 3 feet away and you wouldn't see it. It's unbelievable the rainforest, and there's, I'd say, there's real strong possibility Bigfoot exists. I don't have a problem with that. I have a little problem with Bug's story.
 
 [02:16:30] Art Bell:  
-All right, I appreciate your input. Thank you very much. And there is some more input now. Whenever anybody has told a story on this program or any other, any story that you hear from anybody, it will be picked apart six ways from Sunday. I would say, based on the faxes that I've received, I probably got about a hundred faxes here, and about 80 or 90% of them seem to believe the story. About that percentage, so there you go. West of the Rockies, you're on the air. Hi.
+All right, I appreciate your input. Thank you very much. And there is some more input now. Whenever anybody has told a story on this program or any other, any story that you hear from anybody, it will be picked apart six ways from Sunday. I would say, based on the faxes that I've received, I probably got about 100 faxes here, and about 80 or 90% of them seem to believe the story. About that percentage, so there you go. West of the Rockies, you're on the air. Hi.
 
 [02:17:09] Caller 36 (Lone Eagle):  
 Yes. Good evening, Art.

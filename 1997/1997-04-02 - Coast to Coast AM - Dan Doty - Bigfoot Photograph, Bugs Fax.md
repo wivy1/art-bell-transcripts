@@ -80,7 +80,7 @@ Well, a lot of towns in Missouri are kind of spread out. They're usually interco
 Right.
 
 [00:04:49] Dan Doty:  
-And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about 5 miles by about two and a half miles large. It was a very large wilderness area.
+And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about 5 miles by about 2.5 miles large. It was a very large wilderness area.
 
 [00:05:02] Art Bell:  
 All right.

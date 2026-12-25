@@ -830,7 +830,7 @@ Oh no.
 And that means across time, the past, the future, the present, they all mix together in what you view.
 
 [00:57:21] Lyn Buchanan:  
-Sure. One of the things in the controlled remote viewing is that in all respects, we treat time and space exactly the same with the same rules. It's just as easy to say move back ten years as it is to say move back 10 feet.
+Sure. One of the things in the controlled remote viewing is that in all respects, we treat time and space exactly the same with the same rules. It's just as easy to say move back 10 years as it is to say move back 10 feet.
 
 [00:57:41] Art Bell:  
 So when you access this, it you know the parallel to Google seems like a pretty good one, is it?

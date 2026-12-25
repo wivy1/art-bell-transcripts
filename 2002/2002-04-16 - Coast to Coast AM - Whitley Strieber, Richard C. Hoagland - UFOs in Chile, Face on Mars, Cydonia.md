@@ -1826,7 +1826,7 @@ Well, but it's not that-that's that's the beginning. That's not the end. All rig
 It's so hard, though, to convince. You know, it gets down to the math, and you've got to understand the math. And when you understand the math, I understand the crystal clarity that comes to you. But the average person in the audience, if you look, if you can figure a way to explain this to people so that they are actually going to understand it, have at it, Richard.
 
 [02:12:23] Richard C. Hoagland:  
-Well, I've only spent what twenty years doing this, and I went over to `amazon.com` tonight because I wanted to make sure that Keith had the latest link up. And you know how they have basically public reviews of your books.
+Well, I've only spent what 20 years doing this, and I went over to `amazon.com` tonight because I wanted to make sure that Keith had the latest link up. And you know how they have basically public reviews of your books.
 
 [02:12:36] Art Bell:  
 Sure.

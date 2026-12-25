@@ -3529,7 +3529,7 @@ That's right. Times sixteen.
 Times six point two.
 
 [02:28:30] Caller 95 (Seth):  
-Well, four hundred per ounce times 16 ounces in a pound. I found six point two pounds.
+Well, four hundred per ounce times 16 ounces in a pound. I found 6.2 pounds.
 
 [02:28:36] Art Bell:  
 Good heavens to Betsy! What a story! All right, we'll put that one to the panel. Now that's cool. That is really cool. I've got to know one thing, Seth.

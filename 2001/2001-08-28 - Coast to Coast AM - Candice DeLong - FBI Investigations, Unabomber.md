@@ -929,7 +929,7 @@ Absolutely. Yeah. You know, so that you're minimizing the risk to yourself.
 How hard was it getting through the academy?
 
 [00:50:16] Candice DeLong:  
-I think the toughest part for me was, well, it's a bit stressful. I mean, I had given up a really good job, and I had a four-year-old son back at home with his dad. His dad and I had split up, but you know, I had left a lot. And I think the hardest part for me would have been to face the humiliation if I hadn't gotten through. Fortunately, because I had dated an agent, he kind of whipped me into shape before I went. You know, with exaggerating the stories of what would be required of me physically. I mean, telling me I had to run two miles in 10 minutes. Well, not being a runner, I had no idea that that would have made me an Olympian. So for six months, I just ran every day until finally I got myself down to about a six and a half minute mile, and then of course when I got to the academy to find out that that was fabulous, I was pretty happy about it.
+I think the toughest part for me was, well, it's a bit stressful. I mean, I had given up a really good job, and I had a four-year-old son back at home with his dad. His dad and I had split up, but you know, I had left a lot. And I think the hardest part for me would have been to face the humiliation if I hadn't gotten through. Fortunately, because I had dated an agent, he kind of whipped me into shape before I went. You know, with exaggerating the stories of what would be required of me physically. I mean, telling me I had to run 2 miles in 10 minutes. Well, not being a runner, I had no idea that that would have made me an Olympian. So for six months, I just ran every day until finally I got myself down to about a six and a half minute mile, and then of course when I got to the academy to find out that that was fabulous, I was pretty happy about it.
 
 [00:51:06] Art Bell:  
 Did you call him and say, "Hey, I've got a bone to pick with you,"
@@ -1865,7 +1865,7 @@ Well, without getting into gruesome and horrible details about how she was murde
 An investigative tool,
 
 [01:50:46] Candice DeLong:  
-Right? 95% of the time, approximately 95% of the time, a child under ten years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under ten years old killed in their own home and they died of a skull fracture,
+Right? 95% of the time, approximately 95% of the time, a child under 10 years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under 10 years old killed in their own home and they died of a skull fracture,
 
 [01:51:21] Art Bell:  
 Right?

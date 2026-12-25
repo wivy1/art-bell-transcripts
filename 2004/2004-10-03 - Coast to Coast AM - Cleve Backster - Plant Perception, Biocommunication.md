@@ -680,7 +680,7 @@ And the bottom of the page, you'll see the wild excitation, and I thought, "Well
 All right, folks, for those of you that unfortunately cannot see what we're talking about right now, it's kind of like an earthquake-a strip. You know, when you see an earthquake, the pen goes up and down, right? Well, these-it's just like that, and it's a very long period. How long on this top graph, Cleve? Were you monitoring? How much time does that represent?
 
 [00:52:06] Cleve Backster:  
-The recording goes at 6 inches a minute, and there are five seconds in between each of those vertical lines that you see there.
+The recording goes at 6 inches a minute, and there are 5 seconds in between each of those vertical lines that you see there.
 
 [00:52:13] Art Bell:  
 I see.

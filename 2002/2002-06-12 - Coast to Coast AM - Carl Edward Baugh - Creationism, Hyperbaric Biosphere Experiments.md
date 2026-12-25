@@ -934,7 +934,7 @@ I believe you because you have really hit a secret, Art, and I'm very serious. T
 How large?
 
 [01:21:59] Carl Edward Baugh:  
-Well, about 10 years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was 13 years of age, showed up at a mission station to get her inoculations. She was thirteen years of age and was already 10 feet 4 inches tall.
+Well, about 10 years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was 13 years of age, showed up at a mission station to get her inoculations. She was 13 years of age and was already 10 feet 4 inches tall.
 
 [01:22:17] Art Bell:  
 Holy smokes!

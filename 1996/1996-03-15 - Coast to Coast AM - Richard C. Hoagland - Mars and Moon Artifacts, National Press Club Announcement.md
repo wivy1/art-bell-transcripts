@@ -609,7 +609,7 @@ You get a round black sheath. You get a bright copper thing in the center. That'
 Correct. That's right. Yes.
 
 [00:52:16] Richard C. Hoagland:  
-The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the five-foot satellite at the top 13 miles above it. I rest my case.
+The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the 5-foot satellite at the top 13 miles above it. I rest my case.
 
 [00:52:34] Art Bell:  
 Oh.

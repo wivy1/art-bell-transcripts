@@ -665,7 +665,7 @@ Well, when we were there, it's been off limits intermittently. Depends on the po
 Right.
 
 [00:49:04] Gregg Braden:  
-He said, "Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by 50%. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about twenty-two thousand years. If they're off by 50%, it's still eleven thousand years. And that kind of data, the Egyptian archaeologists, they have to look at that.
+He said, "Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by 50%. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about 22,000 years. If they're off by 50%, it's still 11,000 years. And that kind of data, the Egyptian archaeologists, they have to look at that.
 
 [00:49:42] Art Bell:  
 I believe, Gregg, that it that in fact there were prior high, technologically achieving civilizations on Earth that may have come and gone many times. I believe that almost without question.

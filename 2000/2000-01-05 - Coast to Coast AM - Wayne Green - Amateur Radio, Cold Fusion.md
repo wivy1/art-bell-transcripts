@@ -971,7 +971,7 @@ But I bet Art spent more than that.
 Well, yeah, sure. Of course, you can always spend more than that. But the fact of the matter is, you can buy secondhand equipment. It doesn't have to be brand new. You can even still build stuff if you want to. But you can go out and you can get a piece of second-hand gear. That-
 
 [01:25:58] Wayne Green:  
-Oh shucks, amateur radio equipment twenty years old is just as good as the current equipment as far as what you can hear and what you can talk to.
+Oh shucks, amateur radio equipment 20 years old is just as good as the current equipment as far as what you can hear and what you can talk to.
 
 [01:26:06] Art Bell:  
 Well, I'm not sure about that, but it's very functional. I would agree with that much at least. All right, Wayne, cold fusion. The world desperately, desperately. I mean, we have solar power and wind power. I've been moving really hard toward that myself. But I don't know that it's-
@@ -2168,7 +2168,7 @@ Oh yeah.
 What we want to do is with this experimenters group, we're going to build these experiments and test them, and we want to put together a newsletter and sell it.
 
 [02:15:37] Wayne Green:  
-Well, of course, my recommendation on that is to buy a used, and it doesn't hardly make any difference how old it is. A used Macintosh, and get PageMaker, and you're in business. Okay. And a used laser printer. My golly, I've got a laser printer here that's ten years old and it's still going.
+Well, of course, my recommendation on that is to buy a used, and it doesn't hardly make any difference how old it is. A used Macintosh, and get PageMaker, and you're in business. Okay. And a used laser printer. My golly, I've got a laser printer here that's 10 years old and it's still going.
 
 [02:15:56] Caller 11 (Chris):  
 Yeah, those things are beasts.
@@ -2816,7 +2816,7 @@ Yep. And Wayne was right on the money.
 That's right.
 
 [02:47:29] Art Bell:  
-And people were calling him a fool then, and they call him a fool a lot of times now. But the fact of the matter is, he's always, even at seventy-seven years of age now, he's years ahead of his time. That's why I have him on the air.
+And people were calling him a fool then, and they call him a fool a lot of times now. But the fact of the matter is, he's always, even at 77 years of age now, he's years ahead of his time. That's why I have him on the air.
 
 [02:47:42] Caller 19 (Ken):  
 I certainly have a lot more respect for his editorials now, and comparing his old issues, it's uncanny the way his old ideas on digital modes of communication back then.

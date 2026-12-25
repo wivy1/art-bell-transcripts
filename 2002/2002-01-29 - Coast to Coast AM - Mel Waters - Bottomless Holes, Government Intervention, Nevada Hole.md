@@ -995,7 +995,7 @@ It was there on the same places where he had gone to?
 Now you believe so strongly in the powers of this hole. I know that as one condition, well, I'm getting ahead of myself. The government came and took your hole. It's well documented.
 
 [00:57:32] Mel Waters:  
-There was quite a period of time there where after the program, all hell had broken loose, and I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like two feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property. So it was a real mess out there. Anyway, I'd taken an apartment in town, and so you know it was the next day or whatever. I go back there, and I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate and clear the accident, and that I'm you know not to you know they will let me know when I can come back.
+There was quite a period of time there where after the program, all hell had broken loose, and I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like 2 feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property. So it was a real mess out there. Anyway, I'd taken an apartment in town, and so you know it was the next day or whatever. I go back there, and I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate and clear the accident, and that I'm you know not to you know they will let me know when I can come back.
 
 [00:58:31] Art Bell:  
 Now, this bear in mind, everybody. This was after our immediately after our broadcast.
@@ -2189,7 +2189,7 @@ Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-
 All right, Mel has confirmed one thing for us. We found the image on the TerraServer that Mel refers that has a big white square exactly where Mel's hole would be in Washington. Now, Mel is connected with Native Americans here in my state in Nevada and the Basques, and they've led him to this second well covered with metal. It's got a metal collar all the way around it, and get this, folks, going all the way down inside the well, the metal continues as far as the eye can see, or as they have been able to thus far detect. More in a moment. Coming up on Thursday, by the way, I've got Jan Lamprecht here, who's an advocate of the Hollow Earth theory, and that may in some way relate to what we're talking about tonight. I have no idea. We'll find out. In the meantime, Mel. So you've got this metal around the hole, about you said a foot or two high.
 
 [01:46:54] Mel Waters:  
-Two feet high.
+2 feet high.
 
 [01:46:54] Art Bell:  
 2 feet high. And 2 feet wide, and the hole is 9 feet in diameter. And as far as you can see, the metal continues down. This is no geographic hole. This is no volcano vent. Or if it is, it's been modified by somebody.

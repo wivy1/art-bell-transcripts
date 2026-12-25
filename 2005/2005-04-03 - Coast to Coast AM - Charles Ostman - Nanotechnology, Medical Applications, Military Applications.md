@@ -588,7 +588,7 @@ If you wish, but but one way to one way to measure this process, in other words,
 Apparently.
 
 [00:50:00] Charles Ostman:  
-So in that context, there's over a thousand companies now producing something to do with nanotech.
+So in that context, there's over 1,000 companies now producing something to do with nanotech.
 
 [00:50:04] Art Bell:  
 There you go. That's what I said. It's happening now. But let's back up, Charles. There are a lot of people. Honestly, you're going to have to do the 101.

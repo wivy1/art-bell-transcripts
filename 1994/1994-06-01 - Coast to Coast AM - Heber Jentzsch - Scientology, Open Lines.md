@@ -1013,7 +1013,7 @@ We can't even handle the ones coming across now.
 [01:42:38] Caller 14:  
 Well, I think they're going to have to get their population under control. We can't be the drain for the world's population problem, and I think that's Mexico's population.
 
-I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than eighteen years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in 14 years.
+I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than 18 years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in 14 years.
 
 [01:43:30] Art Bell:  
 Wow. All right, I appreciate your call, sir. I've got to run. Thank you very much. But wow is my response. That's a big population burden. There is no question about it. And what'll happen, I think, before it doubles again. On the toll free line, you're on the air. Hello.
@@ -1610,7 +1610,7 @@ It is all night long. Ah, come on, Larry, stay up late. I thought some of you mi
 
 Art Bell, I thought you might like to hear our strange story, the case of the unscrewed light bulbs.
 
-It happened mid last summer at my daughter's house, which is a large two-story Georgian-style mansion with a full basement. The house is about sixty years old. It's got high ceilings, ten, twelve feet. They've lived in it for about 27 years. Last summer, the lights, some lamps and some ceiling flush fixtures with a frame which has to be pried off to change a bulb, these lights started not working here and there in different rooms. Thinking they were burnt-out bulbs, when she went to change them, she found out they were unscrewed.
+It happened mid last summer at my daughter's house, which is a large two-story Georgian-style mansion with a full basement. The house is about 60 years old. It's got high ceilings, ten, twelve feet. They've lived in it for about 27 years. Last summer, the lights, some lamps and some ceiling flush fixtures with a frame which has to be pried off to change a bulb, these lights started not working here and there in different rooms. Thinking they were burnt-out bulbs, when she went to change them, she found out they were unscrewed.
 
 I need to mention here she has three boys, ages thirteen, eleven, and nine at the time.
 
@@ -1884,7 +1884,7 @@ He says, "Let's get prepared for war."
 That's correct.
 
 [02:20:42] Caller 26 (Doctor Democrat):  
-But I don't think it's worth. 40 years ago, Art, we lost fifty thousand men in three years, and I don't think it's fair. I don't think it's prudent. We cannot.
+But I don't think it's worth. 40 years ago, Art, we lost 50,000 men in three years, and I don't think it's fair. I don't think it's prudent. We cannot.
 
 [02:20:51] Art Bell:  
 I didn't say I think there should be a meat grinder. I said war, Doc, and I also talked to you about nuclear weapons. I'm of the view that if it comes to war and they come across, we should use them.

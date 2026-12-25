@@ -1177,7 +1177,7 @@ Yes, I am.
 Okay, let's hear your story, Van.
 
 [01:33:13] Caller 16:  
-Well, I became a vampire on June 8th, 1966. I was approximately twenty five years old at the time.
+Well, I became a vampire on June 8th, 1966. I was approximately 25 years old at the time.
 
 [01:33:19] Art Bell:  
 June

@@ -2857,7 +2857,7 @@ That's really great.
 It is. I quit once, and I faltered, and then I quit again, and I haven't touched a cigarette now in months and months and months.
 
 [02:14:59] Caller 48 (Craig Bond):  
-It's going to be ten years for me. My mother passed away 10 years ago in April, and I was watching her on a cancer watch, and I just couldn't see walking outside of the hospital and smoking in front of the hospital, and that's what made me quit.
+It's going to be 10 years for me. My mother passed away 10 years ago in April, and I was watching her on a cancer watch, and I just couldn't see walking outside of the hospital and smoking in front of the hospital, and that's what made me quit.
 
 [02:15:16] Art Bell:  
 Well, whatever the reason, that's excellent. If it did it, I the hardest thing for me, frankly, was what I'm doing right now. When I'm on the air, I associate being on the air and radio with smoking, and so if I can get through a night on the air, which I, of course, now can without smoking, I've got it made.
