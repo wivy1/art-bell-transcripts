@@ -397,7 +397,7 @@ Well, not about that particular scar. She is- she's kind of a a new recruit, so 
 I see.
 
 [00:35:57] Katharina Wilson:  
-She is is still reading my book, which she's finding quite interesting, and so we're we're taking the questions slowly. She- she's about, oh, I think, a little over halfway through the book, so we'll get to that.
+She is still reading my book, which she's finding quite interesting, and so we're taking the questions slowly. She- she's about, oh, I think, a little over halfway through the book, so we'll get to that.
 
 [00:36:11] Art Bell:  
 Okay, how many- how many of your memories, Katharina, are now vivid?
@@ -1474,7 +1474,7 @@ All right, on the toll-free line, you're on the air with Katharina Wilson. Hi.
 Hi. This is- let me turn my radio down.
 
 [01:51:42] Art Bell:  
-Thank you. Where, where are you calling from, sir?
+Thank you. Where are you calling from, sir?
 
 [01:51:45] Caller 10:  
 I'm calling from San Diego, California.

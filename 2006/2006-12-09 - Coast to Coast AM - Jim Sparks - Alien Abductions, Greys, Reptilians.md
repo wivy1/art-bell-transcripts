@@ -40,7 +40,7 @@ Your oh, that was it, huh?
 I have a comment. Kudos.
 
 [00:21:43] Art Bell:  
-You love that show, or what? I we don't get to see it over here. We don't get that show over here, and I miss it horribly. So, so I've missed the last better part of the year of that program. But oh well. Anyway, if that's it, fine.
+You love that show, or what? I we don't get to see it over here. We don't get that show over here, and I miss it horribly. So, I've missed the last better part of the year of that program. But oh well. Anyway, if that's it, fine.
 
 [00:21:58] Caller 1 (Yvonne):  
 Oh, I wanted to say something else.
@@ -868,7 +868,7 @@ They did those tests. All right, listen. I still want to know about the ships.
 Yeah, that's what's going to lead to that.
 
 [01:58:36] Art Bell:  
-All right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it.
+All right, good. We're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it.
 
 [01:58:54] Art Bell:  
 Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment.

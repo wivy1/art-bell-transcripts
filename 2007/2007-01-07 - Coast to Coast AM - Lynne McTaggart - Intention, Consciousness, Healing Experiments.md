@@ -280,7 +280,7 @@ Yeah, did so. I had a request. Maybe you could go ahead and do that special requ
 That possibility?
 
 [00:24:15] Art Bell:  
-You mean you mean an Area Fifty One line?
+You mean an Area Fifty One line?
 
 [00:24:18] Caller 3 (Chris):  
 Uh huh. The Spill the Beans line, maybe sometime.
