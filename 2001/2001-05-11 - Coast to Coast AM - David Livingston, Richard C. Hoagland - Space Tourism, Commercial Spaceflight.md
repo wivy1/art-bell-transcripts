@@ -485,7 +485,7 @@ And at Golden Gate, I had to defend the proposal. I did not have to defend the d
 Well, how did you defend it?
 
 [00:54:19] David Livingston:  
-I stood up there, and I had done a year's worth of research on space tourism. I had found a few books on the topic. I showed that there was literary material on the topic that was legitimate and not crackpot oriented. There had been a couple of articles in prominent magazines by now on space tourism, and there were and still are, rhetorical statements by NASA that claim to support space tourism, and I used those statements. And most of the people on the committee thought that this was totally inappropriate for a, for their school. That that this was not a business school subject. But ultimately, I prevailed, but only by one vote. And the people that were not supportive of me were not happy that I prevailed, and they did not really think it would reflect well, on the university and its standards, and did not want me to do that dissertation. They wanted me to do something on real estate or hotel management or financial investment. Of course, I by this time had no interest in that stuff anymore in my life.
+I stood up there, and I had done a year's worth of research on space tourism. I had found a few books on the topic. I showed that there was literary material on the topic that was legitimate and not crackpot oriented. There had been a couple of articles in prominent magazines by now on space tourism, and there were and still are, rhetorical statements by NASA that claim to support space tourism, and I used those statements. And most of the people on the committee thought that this was totally inappropriate for a, for their school. That this was not a business school subject. But ultimately, I prevailed, but only by one vote. And the people that were not supportive of me were not happy that I prevailed, and they did not really think it would reflect well, on the university and its standards, and did not want me to do that dissertation. They wanted me to do something on real estate or hotel management or financial investment. Of course, I by this time had no interest in that stuff anymore in my life.
 
 [00:55:29] Art Bell:  
 Well, hotel management might apply eventually to space commerce.
@@ -677,7 +677,7 @@ Well, most of the people that I know in the space tourism community that are rea
 Interesting. Okay. Well, I'll just let my audience know. Mr. Bigelow, Robert Bigelow, will be with us May 17th, Thursday, May 17th.
 
 [01:09:10] David Livingston:  
-Now, now the big issue, of course, is that we need a cost-effective, certified passenger-carrying vehicle to get people up to whatever the hotel is going to be.
+Now the big issue, of course, is that we need a cost-effective, certified passenger-carrying vehicle to get people up to whatever the hotel is going to be.
 
 [01:09:19] Art Bell:  
 That's right. That's right.
@@ -1226,7 +1226,7 @@ That's right. You've got NASA's own study. You've got technology can do this. Th
 Well, David, with your dissertation, wouldn't you be the right one to write up a business plan like that?
 
 [01:54:17] David Livingston:  
-Well, I-I've actually just entered into a book deal with an agent in San Francisco to produce a book from my dissertation on how to make businesses in space viable, and probably within a year, hopefully, you know, we'll be able to put this book out on the market, probably called "The Sky's the Limit: The New Space Economy."
+Well, I've actually just entered into a book deal with an agent in San Francisco to produce a book from my dissertation on how to make businesses in space viable, and probably within a year, hopefully, you know, we'll be able to put this book out on the market, probably called "The Sky's the Limit: The New Space Economy."
 
 [01:54:37] Richard C. Hoagland:  
 Nice title.
@@ -1736,7 +1736,7 @@ Well, he went to win some money and to do a prize. Exactly. And Amelia Earhart, 
 All right, tell them what the X Prize is.
 
 [02:29:40] David Livingston:  
-The X Prize is is is a contest that's going to award $10 million to the winner of a contest where they have a reusable launch vehicle that can take the equivalent of three adults to I think it's 62 miles above the Earth, which is space.
+The X Prize is a contest that's going to award $10 million to the winner of a contest where they have a reusable launch vehicle that can take the equivalent of three adults to I think it's 62 miles above the Earth, which is space.
 
 [02:29:55] Art Bell:  
 Good and close to the phone, dude.
@@ -2252,7 +2252,7 @@ So for Father's Day, they came up with the idea to take the International Space 
 No, it's a very important one.
 
 [03:02:21] David Livingston:  
-No, it's another evidence of the fact how NASA just can't seem to get a grasp on doing something that that has to pay.
+No, it's another evidence of the fact how NASA just can't seem to get a grasp on doing something that has to pay.
 
 [03:02:28] Art Bell:  
 No, it's a yeah, it's a no, it's not small. It's big. In other words, if I mean, you can just imagine the millions and tens of millions of dollars that would flow from anything advertised on the space station.
@@ -2387,7 +2387,7 @@ Oh yes.
 Yes. Because the Russians have Goldin over the proverbial barrel, they have the Soyuzes. They, Goldin needs those Soyuz escape vehicles. So every time the Russians go up, they said they're going to fill that third seat with a paying guy. And there ain't nothing that Goldin can do about it. So we're going to have more examples. Number two, because of the NASA study and all the other studies David's talked about tonight, we know there is tremendous amounts of money to be made in orbit. And as he also laid out earlier in the program, the main impediment on Wall Street is to thinking it can be done. They know there's money to be made, but they think there's no way to get from A to Z. Now we know they know there's a way to get from A to Z. So with these two forcing functions and a little bit of leadership in the Congress from John McCain and this audience using the cattle prods. I think some pretty astonishing things can happen because we're right at the edge of the razor blade. We're at that point where when you blow on it or put it, push it with a feather, it will fall off the cliff.
 
 [03:10:45] David Livingston:  
-It's definitely happening, and I'm seeing the business plans coming in that that are reasonable and realistic. I'm seeing a different quality in the way the papers are being presented and the types of programs. I'm seeing a lunar conference where they're actually presenting viable plans to do business on the moon and in lunar orbit and on lunar missions back and forth. And these people aren't wasting their time. They're anticipating that all of this is going to happen and unfold in a reasonable amount of time, and the groundwork is being laid for it right now. And Dennis Tito broke these windows open, and it's just going to, I believe, keep growing and growing and growing. Maybe a little slow for a while, but it's there. And as I said earlier, the Dan Goldins of the world, the Lori Garvers of the world, the governments of the world are not going to be able to stop it. It's going to be happening.
+It's definitely happening, and I'm seeing the business plans coming in that are reasonable and realistic. I'm seeing a different quality in the way the papers are being presented and the types of programs. I'm seeing a lunar conference where they're actually presenting viable plans to do business on the moon and in lunar orbit and on lunar missions back and forth. And these people aren't wasting their time. They're anticipating that all of this is going to happen and unfold in a reasonable amount of time, and the groundwork is being laid for it right now. And Dennis Tito broke these windows open, and it's just going to, I believe, keep growing and growing and growing. Maybe a little slow for a while, but it's there. And as I said earlier, the Dan Goldins of the world, the Lori Garvers of the world, the governments of the world are not going to be able to stop it. It's going to be happening.
 
 [03:11:38] Richard C. Hoagland:  
 One of the indicators that David is right is the shrillness coming out of Washington from people like Mikulski and Bond and Goldin, because if they didn't see the handwriting on the wall, if they didn't know how important Tito was symbolically in breaking the logjam, in making the financial community say, oh yeah, it's possible. They wouldn't be so scared.

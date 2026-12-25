@@ -109,7 +109,7 @@ All right. Let's see how it works here. In fact, put him on hold, and here we go
 I, well, I believe it's true. I really do.
 
 [00:24:46] Art Bell:  
-One for truth. Thank you very much. Wildcard line, you are on the air. Truth or trash. Hi. Hi. So. So, so truth or trash for the story?
+One for truth. Thank you very much. Wildcard line, you are on the air. Truth or trash. Hi. Hi. So. So truth or trash for the story?
 
 [00:24:57] Caller 3:  
 As far as I mean, it very well could be truth. I'm trying to get through though.
@@ -1810,7 +1810,7 @@ From Duluth, Minnesota.
 Yep, our ring story here.
 
 [01:22:14] Caller 35 (Matt):  
-I think that was-that was trash.
+I think that was trash.
 
 [01:22:19] Art Bell:  
 Trash. Really?
@@ -1837,7 +1837,7 @@ All right. What do you say, truth or trash?
 I think that's the truth.
 
 [01:22:42] Art Bell:  
-Use the ring of truth. Yep. Okay. Thank you very much. One, one more truth, and we're there. Hello there, on the wildcard line. You're on the air. Where are you, and what is your name?
+Use the ring of truth. Yep. Okay. Thank you very much. One more truth, and we're there. Hello there, on the wildcard line. You're on the air. Where are you, and what is your name?
 
 [01:22:53] Caller 37 (Steve):  
 Steve in Phoenix.
@@ -3754,7 +3754,7 @@ The dog went with the mother.
 Yeah, and it was the true story.
 
 [02:24:32] Art Bell:  
-It's it's true.
+It's true.
 
 [02:24:33] Caller 76 (Troy):  
 She got the dog.
@@ -4012,7 +4012,7 @@ That's
 so many stories here.
 
 [02:38:17] Art Bell:  
-We don't we don't screen calls, so you just boom, come on the air like that.
+We don't screen calls, so you just boom, come on the air like that.
 
 [02:38:20] Caller 84:  
 Amazing.

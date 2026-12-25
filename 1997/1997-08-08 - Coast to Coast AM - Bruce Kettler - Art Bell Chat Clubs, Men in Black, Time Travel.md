@@ -1817,7 +1817,7 @@ Hello.
 I heard something interesting today on Lifestyle Magazine about.
 
 [01:36:15] Art Bell:  
-What what magazine?
+What magazine?
 
 [01:36:16] Caller 13:  
 It's a new show. I've never heard of the program before in my life.
@@ -3485,7 +3485,7 @@ So you're right,
 Yeah.
 
 [02:44:25] Art Bell:  
-Sure, and so David might want to go go to work on the contents of this show tonight. And boy, I don't know what I'd be sitting here thinking if some of it came out as congruent.
+Sure, and so David might want to go to work on the contents of this show tonight. And boy, I don't know what I'd be sitting here thinking if some of it came out as congruent.
 
 [02:44:38] Caller 24 (Michael):  
 Oh yeah. And finally, my last question is: somebody going to be doing an audio book on your quickening at some point, either you or someone?

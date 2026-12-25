@@ -1202,7 +1202,7 @@ Sure, I think they were trying to say something to get on TV.
 Ah, you could have done it.
 
 [01:26:52] Bryce Zabel:  
-I think we did do it, and we could do it better if if we set out to do it. I
+I think we did do it, and we could do it better if we set out to do it. I
 
 [01:26:57] Art Bell:  
 No no wait a minute. You but you better be careful with that statement. You said, "I think we did do it."
@@ -1298,7 +1298,7 @@ Cranking. By the way, just as something that was very unusual in the world of se
 Yikes
 
 [01:31:28] Bryce Zabel:  
-So that's how much we to to start with, you know, the best material for the fans.
+So that's how much we to start with, you know, the best material for the fans.
 
 [01:31:36] Art Bell:  
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
@@ -1322,7 +1322,7 @@ Well that's a great example of of so is it is it any more outrageous that that t
 Clearly,
 
 [01:33:04] Bryce Zabel:  
-So I think that that trend is big. I also believe that one of the things that's happening is that people realize there is a core truth to the UFO phenomenon. Therefore, they are more open to hearing about it. And then finally, you take those two powerful mixtures of paranormal and paranoid, for I guess para squared or whatever. But you you take those and you shake a liberal dose of millennium fervor into it, and you have got a time where people want to hear about this.
+So I think that that trend is big. I also believe that one of the things that's happening is that people realize there is a core truth to the UFO phenomenon. Therefore, they are more open to hearing about it. And then finally, you take those two powerful mixtures of paranormal and paranoid, for I guess para squared or whatever. But you take those and you shake a liberal dose of millennium fervor into it, and you have got a time where people want to hear about this.
 
 [01:33:35] Art Bell:  
 That's right. All right, wildcard line. You're on the air with Bryce Zabel. Hi.
@@ -1343,7 +1343,7 @@ Okay.
 I was going to ask him if he is familiar with Billy Meier, and if so, if he's going to work Billy Meier into it, and also the Great Pyramids.
 
 [01:33:57] Bryce Zabel:  
-All right, let's take Billy Meier. I am familiar with Billy Meier, and and our intent, I think, would be to try to let's face it, in in the whole UFO literature, there's probably thirty or forty key player events that some of them hoaxes, some of them the real deal, some of them unknown, but all of them part of our literature. And Billy Meier happens to be one of them, and he will definitely be working when we get to that time. Of course, that also implies that we're going to broaden our or widen our net from the United States to the entire world, which is also part of our plan and success.
+All right, let's take Billy Meier. I am familiar with Billy Meier, and our intent, I think, would be to try to let's face it, in the whole UFO literature, there's probably thirty or forty key player events that some of them hoaxes, some of them the real deal, some of them unknown, but all of them part of our literature. And Billy Meier happens to be one of them, and he will definitely be working when we get to that time. Of course, that also implies that we're going to broaden our or widen our net from the United States to the entire world, which is also part of our plan and success.
 
 [01:34:35] Art Bell:  
 Will you continue to brush up against the crop circle thing?
@@ -1418,7 +1418,7 @@ All right.
 And I wanted to ask if you're going to be if Dark Skies will be tied in with the Pretender series because I noticed in their pilot episode the the main character figured out or pretended to be Oswald and he said that he couldn't do it there had to be another Gunner.
 
 [01:37:00] Bryce Zabel:  
-Sure, I saw that. Well, it's funny seeing that. We well we were joking the other day that about that. I it was just I I guess ideas are in the air and I guess they were going in the same area. Is your question as to whether we would have any formal tie-in with these people?
+Sure, I saw that. Well, it's funny seeing that. We well we were joking the other day that about that. I it was just I guess ideas are in the air and I guess they were going in the same area. Is your question as to whether we would have any formal tie-in with these people?
 
 [01:37:20] Caller 12:  
 Yeah, or have something where it crosses over? You see it in both episodes.
@@ -1430,7 +1430,7 @@ I'd rather have crossover with the X-Files, to be honest with you.
 Ah,
 
 [01:37:27] Bryce Zabel:  
-No, but I mean, I you know, NBC has actually brought that up as a concept, and I guess my feeling is let's let's get these shows established, and it would be a fine thing. Although there is the time frame difference. So, in other words, this this character that they have in the Pretender, Jarod, would need to be stumbled across by John Loengard as a young boy in in our show, and in their show, we'd have an old Eric Close playing John Loengard coming across their character.
+No, but I mean, I you know, NBC has actually brought that up as a concept, and I guess my feeling is let's get these shows established, and it would be a fine thing. Although there is the time frame difference. So, in other words, this character that they have in the Pretender, Jarod, would need to be stumbled across by John Loengard as a young boy in our show, and in their show, we'd have an old Eric Close playing John Loengard coming across their character.
 
 [01:37:59] Caller 12:  
 Yeah, I thought about that when I was a.
@@ -1487,7 +1487,7 @@ I think we have a kind of a fresher take.
 Well, it is
 
 [01:39:30] Bryce Zabel:  
-On the on the invasion.
+On the invasion.
 
 [01:39:32] Caller 13 (Jeff):  
 It is, and in a lot of respects, it kind of yeah, it is along the same lines. I have a couple of quick questions. Well, hopefully, quick questions for you here. One, I hope I know the next episode that we saw trailer for was regarding the space race,
@@ -1499,13 +1499,13 @@ And
 You've already talked a little bit about that. I hope you're going to go into the sightings that various astronauts have made, supposedly made. I mean, I believe them personally, but I'll just say supposedly regarding some UFOs, including what some of the space shuttle astronauts have taped while they were up.
 
 [01:40:06] Bryce Zabel:  
-Absolutely, we we will hopefully incorporate all of that. Although, again, you know, we're going boldly. I guess we're that we haven't gone before. We'll not only have astronauts commenting on lights that they're seeing off in the distance, but in this this next episode, our our astronauts are going to have a very close encounter.
+Absolutely, we will hopefully incorporate all of that. Although, again, you know, we're going boldly. I guess we're that we haven't gone before. We'll not only have astronauts commenting on lights that they're seeing off in the distance, but in this next episode, our astronauts are going to have a very close encounter.
 
 [01:40:29] Caller 13 (Jeff):  
 Great, I personally, I like J.T. Walsh as a character actor, and I'm glad to see him establishing something for at least a set period of time. I hope you're going to continue him as one of the main characters throughout the life of the show.
 
 [01:40:43] Bryce Zabel:  
-I think J.T. is terrific. I I know that I have him for a two year contract, and and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least fifty feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
+I think J.T. is terrific. I know that I have him for a two year contract, and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least fifty feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
 
 [01:41:07] Art Bell:  
 All right, Bryce, hang tight. We'll be right back. You're all listening to the CBC Radio Network. I'm Art Bell. Don't move.
@@ -1529,7 +1529,7 @@ This is very true.
 And they say you never see the one that gets you bullets and asteroids. Now that that might be attempting a plot line. Yeah. One of these days. That's
 
 [01:44:09] Bryce Zabel:  
-A good plot line. Another one that we were kicking around would be the the return of the twelfth planet kind of idea.
+A good plot line. Another one that we were kicking around would be the return of the twelfth planet kind of idea.
 
 [01:44:15] Art Bell:  
 Zecharia Sitchin interviewed him last week. Oh, you did. I did indeed. All right, back to the people who watch your show, East of the Rockies. You're on the air with Bryce Zabel. Hi, where are you, please?
@@ -1541,13 +1541,13 @@ Hello, Art. This is David near 550 St. Louis.
 Yes, sir.
 
 [01:44:32] Caller 14 (David):  
-And I just want to say I really enjoyed Dark Skies, and of course your show, Art. Thank you. My question to Bryce is: I was wondering if if he had heard or been familiar with remote viewing and was planning to incorporate that subject into his show.
+And I just want to say I really enjoyed Dark Skies, and of course your show, Art. Thank you. My question to Bryce is: I was wondering if he had heard or been familiar with remote viewing and was planning to incorporate that subject into his show.
 
 [01:44:46] Bryce Zabel:  
 Ah.
 
 [01:44:46] Caller 14 (David):  
-And and more specifically, if he'd heard of Courtney Brown's book Cosmic Voyage, which specifically deals with extraterrestrials and their culture.
+And more specifically, if he'd heard of Courtney Brown's book Cosmic Voyage, which specifically deals with extraterrestrials and their culture.
 
 [01:44:56] Art Bell:  
 Good point. All right.
@@ -1571,13 +1571,13 @@ We can definitely get into that.
 You could sure hit it in the seventies.
 
 [01:45:51] Bryce Zabel:  
-Well, I, you know, and and in fact, one of the things that we're saying is, okay, well, maybe you think it happened in the seventies, but it really happened in the sixties.
+Well, I, you know, and in fact, one of the things that we're saying is, okay, well, maybe you think it happened in the seventies, but it really happened in the sixties.
 
 [01:46:00] Art Bell:  
 That's exactly
 
 [01:46:01] Bryce Zabel:  
-Right. We can always fall back on that. So our our intent would be to get into it. I find it fascinating. The book that you refer to, I, you know, I don't know whether that's again the real deal or something that's been planted or suggested, but I mean, it's fascinating reading.
+Right. We can always fall back on that. So our intent would be to get into it. I find it fascinating. The book that you refer to, I, you know, I don't know whether that's again the real deal or something that's been planted or suggested, but I mean, it's fascinating reading.
 
 [01:46:18] Art Bell:  
 It is, and it suggests the idea that there is now life on Mars below the surface, and in fact, life here below a mountain in New Mexico. So there, there are a million directions that you can go, and if you were to listen to people like the people that are calling tonight, probably a million ideas. Where do you get your ideas, Bryce?
@@ -1622,7 +1622,7 @@ What did John find in the crop circle?
 Yeah, it was like a piece of gold.
 
 [01:48:17] Bryce Zabel:  
-Oh right, yes, he found he literally found a a gold plate in the crop circle that that had the the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
+Oh right, yes, he found he literally found a gold plate in the crop circle that had the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
 Oh okay, and the and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
@@ -1673,7 +1673,7 @@ And then Frank Bach says, "Ike," and the idea and and actually both answers are 
 And
 
 [01:50:15] Bryce Zabel:  
-So in that regard, Ike did appoint him God. Of course, in the first episode, Bach actually takes or gets given some kind of command authority over the Roswell situation by Harry Truman, and so it's clearly sounds like a discontinuity. But we were talking about two different things, and and frankly, the first episode was one of those things that happened because we had written the continuity, and then the network allowed us to go ahead and do the Roswell situation.
+So in that regard, Ike did appoint him God. Of course, in the first episode, Bach actually takes or gets given some kind of command authority over the Roswell situation by Harry Truman, and so it's clearly sounds like a discontinuity. But we were talking about two different things, and frankly, the first episode was one of those things that happened because we had written the continuity, and then the network allowed us to go ahead and do the Roswell situation.
 
 [01:50:44] Art Bell:  
 Bryce, if you were in charge of MJ12,
@@ -1703,7 +1703,7 @@ Now you're facing a cold war that, if it gets hot, could lead to nuclear Armaged
 That's an evasion.
 
 [01:51:45] Bryce Zabel:  
-It is an evasion. Here's the deal. I'm a I'm a former journalist. In the in the argument over the the two sides of the argument are the public can't handle the truth and the public has a right to know.
+It is an evasion. Here's the deal. I'm a former journalist. In the argument over the two sides of the argument are the public can't handle the truth and the public has a right to know.
 
 [01:51:57] Art Bell:  
 Huh.
@@ -1715,7 +1715,7 @@ I come down on the public has a right to know. I do understand that there's a lo
 Well, it's a good question then to ask: Is Dark Skies helping that process or hurting it?
 
 [01:52:22] Bryce Zabel:  
-I don't think it's hurting anything, and and I believe that the fact that I'm on your show now and I'm having a dialogue with people from all over the United States on this topic, and we're we are yes we're talking about a TV show, and I think that those of us who are talking about understand it's a TV show, and yet our dialogue is able to to advance beyond the TV show to a discussion of the
+I don't think it's hurting anything, and I believe that the fact that I'm on your show now and I'm having a dialogue with people from all over the United States on this topic, and we're we are yes we're talking about a TV show, and I think that those of us who are talking about understand it's a TV show, and yet our dialogue is able to advance beyond the TV show to a discussion of the
 
 [01:52:47] Art Bell:  
 Yes
@@ -1727,7 +1727,7 @@ Of the real situation. So I think we are dramatic proof that of the negation of 
 Well, in in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
 
 [01:53:19] Bryce Zabel:  
-Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the " quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
+Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the " quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
 
 [01:54:09] Art Bell:  
 I say the same thing. I'm not part of it. I'm just a guy doing a radio show.
@@ -1754,7 +1754,7 @@ This is Wayne. I'm in Salt Lake City.
 Yes, sir.
 
 [01:54:20] Caller 16 (Wayne):  
-I've got a few comments and a question for for both of you.
+I've got a few comments and a question for both of you.
 
 [01:54:23] Art Bell:  
 All right.
@@ -1847,7 +1847,7 @@ There's a lobbying effort going on here.
 I think that would be a great idea. I really would. You know, maybe not not for several you know episodes, but at least for one or maybe two episodes.
 
 [01:56:30] Bryce Zabel:  
-I think we have the most flexible concept around, and you know, I could see Art becoming the Wolfman Jack of our our series here.
+I think we have the most flexible concept around, and you know, I could see Art becoming the Wolfman Jack of our series here.
 
 [01:56:41] Art Bell:  
 All right, enough. Thank you for the call, sir.
@@ -1877,13 +1877,13 @@ Your friendly neighborhood ethnobotanist. By the way,
 Fresno is where John Loengard's from.
 
 [01:56:57] Caller 18 (Jim):  
-Yeah, no, that's really a trip. It really funny too that the the movie, the Puppet Masters, their main nest of all the aliens was in Fresno City Hall.
+Yeah, no, that's really a trip. It really funny too that the movie, the Puppet Masters, their main nest of all the aliens was in Fresno City Hall.
 
 [01:57:09] Bryce Zabel:  
 Was it really?
 
 [01:57:09] Caller 18 (Jim):  
-Yeah, it was called on the on the show. It was called Boulder, Colorado.
+Yeah, it was called on the show. It was called Boulder, Colorado.
 
 [01:57:15] Caller 18 (Jim):  
 Huh. But it was actually filmed at Fresno City Hall. So
@@ -1910,7 +1910,7 @@ Well, I think there's some information here that isn't anywhere else, and what t
 All right, sir, I appreciate it. It's going to get very sensitive for you, Bryce, when you get to the point where aliens meet God, and those kind of questions begin to manifest. How you
 
 [01:59:09] Bryce Zabel:  
-Handle that? I don't have a specific response. Anything the caller just said, except that It is going to be clear and become clear to people watching our show that the framework that we're tying our show into is not a limited one that that has to do only with our our current day, but is going to expand into the future and into the past.
+Handle that? I don't have a specific response. Anything the caller just said, except that It is going to be clear and become clear to people watching our show that the framework that we're tying our show into is not a limited one that has to do only with our current day, but is going to expand into the future and into the past.
 
 [01:59:33] Art Bell:  
 And into the past. All right. One more, if we can fit it in. First time caller line. You're on the air with Bryce Zabel. Hi. Hey,
@@ -1982,19 +1982,19 @@ Seen the deal.
 I will. Thank you very much for the call. All right, Bryce. It has been really a pleasure to have you on the air, and I guess at some point what we want to do as Dark Skies develops is have you back.
 
 [02:01:00] Bryce Zabel:  
-Well, I've enjoyed it immensely, and and I think one of the things that our show wants to do is is maintain our contact with the people who who watch the show because you know it's true that Brent and I got to create it, but now it's not our show. It belongs to the people who who are going to watch it.
+Well, I've enjoyed it immensely, and I think one of the things that our show wants to do is is maintain our contact with the people who watch the show because you know it's true that Brent and I got to create it, but now it's not our show. It belongs to the people who are going to watch it.
 
 [02:01:18] Art Bell:  
 Along those lines, Bryce, when the website gets up, will there be a place where people who are fans can come and give you ideas and feedback and whatever?
 
 [02:01:28] Bryce Zabel:  
-I'm big on feedback. The only thing I'm a little suspicious of is story ideas because it's a very litigious society out there, and we have to walk carefully there. But we we want the feedback, and we want to be responsive to it.
+I'm big on feedback. The only thing I'm a little suspicious of is story ideas because it's a very litigious society out there, and we have to walk carefully there. But we want the feedback, and we want to be responsive to it.
 
 [02:01:43] Art Bell:  
 Okay, so there will be something like that.
 
 [02:01:45] Bryce Zabel:  
-Well, I think you can already post. You can leave postings on the NBC website, and I check in on that one and read it. And I'll be checking in on all the things. And of course, you can even you can email us or or just plain write to us. So there's lots of ways. Feedback is not a problem in this day and age.
+Well, I think you can already post. You can leave postings on the NBC website, and I check in on that one and read it. And I'll be checking in on all the things. And of course, you can even email us or just plain write to us. So there's lots of ways. Feedback is not a problem in this day and age.
 
 [02:02:02] Art Bell:  
 Bryce, my friend, thank you very much. Thank you. You have a good night.
@@ -2126,7 +2126,7 @@ Yes, I called to talk to you for what you can talk about the your Art's Parts.
 Yes.
 
 [02:12:38] Caller 22 (Terry):  
-I followed the saga for gosh that Friday night that you originally read the the letter back in March.
+I followed the saga for gosh that Friday night that you originally read the letter back in March.
 
 [02:12:44] Art Bell:  
 Oh yes,
@@ -2189,13 +2189,13 @@ All right.
 All right, thank you,
 
 [02:14:09] Art Bell:  
-Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. first time caller line, you're on the air. Hi.
+Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. first time caller line, you're on the air. Hi.
 
 [02:15:04] Caller 23:  
 Yeah, hi, Art. I saw that flash last night.
 
 [02:15:07] Art Bell:  
-I, I'm sorry.
+I'm sorry.
 
 [02:15:07] Caller 23:  
 I saw that flash last night.

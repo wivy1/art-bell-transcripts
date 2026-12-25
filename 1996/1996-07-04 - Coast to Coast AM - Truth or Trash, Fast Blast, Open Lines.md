@@ -3376,7 +3376,7 @@ All right. Well, that's kind of a cool story, but not panel worthy. That's a the
 Okay, all right. I got one for you.
 
 [02:21:40] Art Bell:  
-Is it is it going to be panel worthy here?
+Is it going to be panel worthy here?
 
 [02:21:42] Caller 93 (Jake):  
 I think it might be.
@@ -3964,13 +3964,13 @@ Oh, really?
 Yeah, and he-I told him that's what I told the girl, and he turned totally white and just about fainted when, when you know, he talked to her, and she said, " Yeah, that's what I said."
 
 [02:44:16] Art Bell:  
-Well, it is an interesting story, but it's-it's not the kind of story that I would put to the panel. Nor do I now have time to put it to the panel. But if you have any other serious visions,
+Well, it is an interesting story, but it's not the kind of story that I would put to the panel. Nor do I now have time to put it to the panel. But if you have any other serious visions,
 
 [02:44:26] Caller 112 (Oliver):  
 no, it was absolutely true, though.
 
 [02:44:28] Art Bell:  
-No, I know. All right, I believe you. I-I just-I just say, if you have any other serious visions, you call us first.
+No, I know. All right, I believe you. I just say, if you have any other serious visions, you call us first.
 
 [02:44:35] Caller 112 (Oliver):  
 Yeah, well, there's another one I wanted to talk to—well, actually, I wanted to fax it to you.
