@@ -951,7 +951,7 @@ I'd have to wait till he wasn't hungry. Willie,
 The the
 
 [00:57:29] Art Bell:  
-Other people who who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
+Other people who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
 
 [00:57:42] Willie Nelson:  
 Oh yeah, yeah. It's a very gypsy you know, lifestyle, and you have to love that.
@@ -1131,7 +1131,7 @@ I'm fantastic. I'm from St. Paul, Minnesota.
 All right.
 
 [01:05:06] Caller 6 (Brian):  
-Art, I've got your book. I I haven't had a chance to finish it yet, but it's fantastic.
+Art, I've got your book. I haven't had a chance to finish it yet, but it's fantastic.
 
 [01:05:12] Art Bell:  
 Thank you.

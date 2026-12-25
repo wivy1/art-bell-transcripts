@@ -761,7 +761,7 @@ You know, that's a really good question. I don't have a really good answer.
 Yeah.
 
 [01:19:22] Art Bell:  
-Thank you very much. Where are - where are you, by the way?
+Thank you very much. Where are you, by the way?
 
 [01:19:24] Caller 4:  
 Oh, San Francisco,
