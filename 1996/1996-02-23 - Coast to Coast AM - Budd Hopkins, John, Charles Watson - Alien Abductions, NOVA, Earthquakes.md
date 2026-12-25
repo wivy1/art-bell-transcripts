@@ -1048,7 +1048,7 @@ Yeah. Listen, getting serious again, what Gordon is calling for is truly frighte
 I believe it. It can be possible, and I want to talk to you about that more. All right.
 
 [01:48:12] Art Bell:  
-Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, coast to coast AM.
+Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
 
 [01:48:35] Art Bell:  
 Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?

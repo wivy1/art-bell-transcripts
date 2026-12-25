@@ -1584,7 +1584,7 @@ All right, I'll tell you what. I'm at a break point. Would you do me a favor and
 I can do that.
 
 [01:48:13] Art Bell:  
-All right, good. Hold on. Yeah, baby. From the high desert, this is coast to coast AM. Don't you give up, baby?
+All right, good. Hold on. Yeah, baby. From the high desert, this is Coast to Coast AM. Don't you give up, baby?
 
 [01:48:28] Unknown Speaker 2:  
 Don't
