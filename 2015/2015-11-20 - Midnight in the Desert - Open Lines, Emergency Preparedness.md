@@ -1531,7 +1531,7 @@ Okay. Have you ever heard of Lionel Fanthorpe?
 No,
 
 [01:40:10] Caller 19 (Howard):  
-You haven't. He's been a an occasional guest on on the other program that you started.
+You haven't. He's been an occasional guest on the other program that you started.
 
 [01:40:16] Art Bell:  
 Oh.
