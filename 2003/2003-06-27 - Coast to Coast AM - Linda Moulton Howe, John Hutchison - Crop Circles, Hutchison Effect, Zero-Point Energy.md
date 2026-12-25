@@ -2790,7 +2790,7 @@ Yes, I've been listening to you, John. You're very believable. I don't get the s
 Give us an idea of what you mean.
 
 [02:40:30] Caller 8 (Michael):  
-Well, this is not the first time I've heard John on this program. The last time was more than two years ago, and basically, I'm a little disappointed in what you've done in in providing information to to Art Bell.
+Well, this is not the first time I've heard John on this program. The last time was more than two years ago, and basically, I'm a little disappointed in what you've done in providing information to Art Bell.
 
 [02:40:48] Art Bell:  
 In what area?

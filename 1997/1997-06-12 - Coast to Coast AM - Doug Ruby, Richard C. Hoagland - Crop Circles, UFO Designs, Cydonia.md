@@ -2088,7 +2088,7 @@ How you doing? That's Dave.
 Hi, Dave.
 
 [03:04:55] Caller 19 (David):  
-Yeah, I just wanted to let you know. Okay, that was a great show you had tonight, and I loved it. It was fantastic. The stuff that that I heard tonight was absolutely incredible.
+Yeah, I just wanted to let you know. Okay, that was a great show you had tonight, and I loved it. It was fantastic. The stuff that I heard tonight was absolutely incredible.
 
 [03:05:08] Art Bell:  
 I mean, it's like when you listen to it, you you went, "Of course."
@@ -2364,7 +2364,7 @@ Hi. How's it going, Art?
 It's going.
 
 [03:20:58] Caller 25:  
-There was a great picture of you just a few minutes ago of you like pulling this Johnny Carson act of just thinking it was it was perfect on the on the studio cam. It was great.
+There was a great picture of you just a few minutes ago of you like pulling this Johnny Carson act of just thinking it was perfect on the studio cam. It was great.
 
 [03:21:07] Art Bell:  
 Oh, what do you think of the studio cam?

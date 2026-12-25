@@ -61,7 +61,7 @@ Yeah.
 Doctor Pierce using his glossy hate.
 
 [00:24:45] Art Bell:  
-Yeah. Well, this this show, as I said, is all over the map,
+Yeah. Well, this show, as I said, is all over the map,
 
 [00:24:48] Caller 1 (Charles):  
 And I'm very excited about Art's Parts. I can't wait to hear what that's going to be.
@@ -4185,7 +4185,7 @@ Right.
 So all of a sudden, he said, " There it is!" And I looked, and I said, " You had said it was going to look like an orange ball, and then it would get brighter, and it didn't really look what I would say orange. It was bright and shiny, but it just-it was like it was coming right towards us, and it was so low, it was so incredible, and it wasn't really fast, but it wasn't really slow. It moved rapid, and what was so fascinating too, it left one of those trails, and after it got out of sight, you could just look up there in the sky and see this big white trail that it left, like somebody took a white marker.
 
 [03:27:36] Art Bell:  
-Listen, dear, I-I'm glad you saw it. It's incredible. I'm glad I got the word out to you. I have got to go. The show is over. You get the honor. Say
+Listen, dear, I'm glad you saw it. It's incredible. I'm glad I got the word out to you. I have got to go. The show is over. You get the honor. Say
 
 [03:27:45] Caller 67:  
 Good night, America.
