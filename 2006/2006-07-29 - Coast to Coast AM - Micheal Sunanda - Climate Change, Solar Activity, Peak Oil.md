@@ -1280,7 +1280,7 @@ You could cut down every tree on Earth, and it wouldn't matter because most of o
 The algae in the ocean is also in trouble, sir. I don't know if you've looked into that, but the algae.
 
 [02:30:08] Caller 25 (Garrett):  
-I have. I just - I'm sorry to interrupt you. That's quite right. I just, just, you know, I heard that. I mean, because I listen to you all the time. I love your talk show. I work late all the time, and I love it. And I look up everything you're saying. It's, you know, a lot of it's really great, but mostly it comes from the oceans. Our oxygen and the Earth comes from the oceans, not from the trees in the Amazon rainforest.
+I have. I just - I'm sorry to interrupt you. That's quite right. I just, you know, I heard that. I mean, because I listen to you all the time. I love your talk show. I work late all the time, and I love it. And I look up everything you're saying. It's, you know, a lot of it's really great, but mostly it comes from the oceans. Our oxygen and the Earth comes from the oceans, not from the trees in the Amazon rainforest.
 
 [02:30:33] Art Bell:  
 Okay, good enough. I appreciate your call, and you may well be correct about that. And I know that a lot of it does come from the algae, which also is in trouble. I don't know what the net effect of the Amazon rainforest going away would be? I doubt it would be good. In other words, it seems to me in nature, the Amazon does represent a great part of the balance, and if you take it away, it seems like there would be trouble. I have no way of knowing that for sure, and that's not a scientific statement. But it doesn't feel good if the Amazon goes away. How about the rest of you, east of the Rockies? You're on the air. Good morning.

@@ -1214,7 +1214,7 @@ Forty percent less less ice now at the Arctic. Can you imagine in two decades?
 Yep.
 
 [01:36:54] Art Bell:  
-Ice shelves in the Antarctic breaking off. The U.S. and the the British meteorological hierarchy has now said it's man's hand along with whatever is going on. But they have finally said, whatever it is, the climate is now undergoing rapid-that's a quote-rapid change. You can read the article on my news on my website.
+Ice shelves in the Antarctic breaking off. The U.S. and the British meteorological hierarchy has now said it's man's hand along with whatever is going on. But they have finally said, whatever it is, the climate is now undergoing rapid-that's a quote-rapid change. You can read the article on my news on my website.
 
 [01:37:16] Wayne Green:  
 Oh sure.
@@ -1274,7 +1274,7 @@ I've been going on six. I've got a six-meter beam up there, and I've been gettin
 right.
 
 [01:39:20] Art Bell:  
-It's the doggonest thing I ever heard, Wayne. I made I made my first six-meter contact about a month ago, and it just blew my mind. I sat there and I made a call, and somebody came back from the Midwest, and I almost jumped out of my seat.
+It's the doggonest thing I ever heard, Wayne. I made my first six-meter contact about a month ago, and it just blew my mind. I sat there and I made a call, and somebody came back from the Midwest, and I almost jumped out of my seat.
 
 [01:39:38] Wayne Green:  
 No, I used to have a lot of fun during the previous sunspot cycles, and sit there and talk to Cuba for an hour or so.
@@ -1475,10 +1475,10 @@ Yep.
 All right. Well, then.
 
 [01:50:42] Caller 7 (Jeff):  
-I'm a scout leader, and I, I, I, one of the obvious reasons for ham radio is that it's a form of communication that's totally independent of everything else. So that's one of the reasons that I, I had wanted to get into it, but I've enjoyed it. I, I, one question for you, Art, on a different subject. The day you left for Michigan on your somewhere in time journey, my wife and I drove through Vegas on our way to California. The smog there was worse than I've seen even in Los Angeles in a lot of years.
+I'm a scout leader, and I, I, I, one of the obvious reasons for ham radio is that it's a form of communication that's totally independent of everything else. So that's one of the reasons that I had wanted to get into it, but I've enjoyed it. I, I, one question for you, Art, on a different subject. The day you left for Michigan on your somewhere in time journey, my wife and I drove through Vegas on our way to California. The smog there was worse than I've seen even in Los Angeles in a lot of years.
 
 [01:51:14] Art Bell:  
-Oh, it can be that. Oh, it can be that way. It it it settles into that valley and it you can't see in front of your face.
+Oh, it can be that. Oh, it can be that way. It settles into that valley and it you can't see in front of your face.
 
 [01:51:22] Caller 7 (Jeff):  
 The day you did that, you were. My wife said you were going to be talking on two meters.
@@ -1652,7 +1652,7 @@ defies physics, and I'll tell you why it does. Because most of these people that
 Well, Wayne,
 
 [01:56:26] Wayne Green:  
-No, I, I would certainly like to see some rationale, some justification, and some substantiation of this.
+No, I would certainly like to see some rationale, some justification, and some substantiation of this.
 
 [01:56:32] Caller 8 (Robert):  
 Well, we've got the proof.

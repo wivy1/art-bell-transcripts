@@ -313,7 +313,7 @@ No,
 I think that it's obvious that these people in these UFOs, their technology is so far advanced from ours that you know they make us look foolish sometimes. And I think that their technology is advanced enough that they have learned how to do this more easily than using things like neutron stars. I think they have learned enough about physics to be able to do it much more easily than that.
 
 [00:28:23] Art Bell:  
-Let me back up with you a little bit. What is it? Is it any one thing, or is it many things? What convinces you that this whole UFO phenomenon is real-that we really are being visited? If, if I were to ask you for the best evidence that you have, or what convinced you, what would you say?
+Let me back up with you a little bit. What is it? Is it any one thing, or is it many things? What convinces you that this whole UFO phenomenon is real-that we really are being visited? If I were to ask you for the best evidence that you have, or what convinced you, what would you say?
 
 [00:28:41] Marc Davenport:  
 Well, I've gone far past that. The UFOs being real-I did a debate this year earlier in Kansas City where that's what we talked about, and we had a tremendous amount of evidence amassed here.
@@ -710,7 +710,7 @@ Well, precisely. What is is it Linda Cortile, is that is is or is it Linda Cort,
 It's not her real name. Budd Hopkins gave her that name to protect her true identity. Cortila, I think, is the way he pronounced.
 
 [01:05:28] Art Bell:  
-Cortila. What what is her case?
+Cortila. What is her case?
 
 [01:05:30] Marc Davenport:  
 That's a fascinating case. She was supposedly abducted from her 12th story Manhattan apartment by being taken through the closed window of her apartment and levitated to a hovering flying saucer outside. There were other witnesses to this. There was a woman on the Brooklyn Bridge who was her car was stopped and she saw this. There were two security men who were taking a some kind of government VIP to a heliport for transport, and their car stalled apparently, and they saw this happen.
@@ -967,13 +967,13 @@ And he has a brilliant mind, and so because of that, I know that he knows enough
 Yes.
 
 [01:32:40] Marc Davenport:  
-So I think he probably has an agenda. Why he did that? He has a reason for doing that. It could be that he is employed by the government. It could be that he thinks it's for the for the best for some personal reason. I don't know, but I totally disagree. I agree with his article and everything up to the point where he makes that conclusion, and of course that's that's utterly fallacious.
+So I think he probably has an agenda. Why he did that? He has a reason for doing that. It could be that he is employed by the government. It could be that he thinks it's for the for the best for some personal reason. I don't know, but I totally disagree. I agree with his article and everything up to the point where he makes that conclusion, and of course that's utterly fallacious.
 
 [01:33:07] Art Bell:  
 Or do you think that he might he might feel that it's getting close now, and the social impact of a revelation, or perhaps even support from somebody of his stature, would be very harmful?
 
 [01:33:23] Marc Davenport:  
-Well, if that if that were the case, then he probably should just not write an article.
+Well, if that were the case, then he probably should just not write an article.
 
 [01:33:28] Art Bell:  
 Trying to be kind here,

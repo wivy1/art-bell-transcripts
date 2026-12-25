@@ -634,7 +634,7 @@ Exactly. I guess I was trying, and I'll try one more time to delineate between s
 Right. That's what I think it is. I believe the power is within the person who holds the belief system. Now, for me, that's not for other people. That's just for me speaking.
 
 [00:48:23] Art Bell:  
-But see, that's taking away from the argument that there is a real and separate power within Max. Or, or is it?
+But see, that's taking away from the argument that there is a real and separate power within Max. Or is it?
 
 [00:48:31] JoAnn Parks:  
 There still might be. There certainly could be. But that, see, this is what we call differences of opinion.

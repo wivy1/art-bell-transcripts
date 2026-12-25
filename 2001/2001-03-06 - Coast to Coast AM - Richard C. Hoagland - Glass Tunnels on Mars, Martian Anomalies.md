@@ -694,7 +694,7 @@ So by the way, the picture just to the left of the main picture. It looks mildly
 Oh, that'll get 10 million hits.
 
 [00:37:15] Art Bell:  
-We got. We got a break right here. It does. Take a look. You tell me.
+We got a break right here. It does. Take a look. You tell me.
 
 [00:37:59] Art Bell:  
 What you're hearing this morning and seeing, if you're on the website, will take your breath away. Those things, those men said, senators, Sir Arthur C. Clarke, even going back to Carl Sagan, what those men said, and oh my, these photographs-they'll definitely take your breath away. It's apparently a glass tunnel. There's an awful lot of evidence for it, and Sir Arthur C. Clarke said, "Evidence for large life on Mars." Large life on Mars. What do you think he meant by that? I want to remind my audience that this Friday, I thought we were going to do open lines and have a special segment, and we will not because I've been summoned to California to a Radio and Records Talk Radio seminar, where I am told I will meet with Matt Drudge, and Matt and I apparently are going to have an interchange in front of this group of radio executives. Should be interesting. Anyway, so we'll reschedule the open lines. Not to worry. Next week we'll have plenty of open lines. But somebody just sent me a fast blast that I think relates. Drudge. Matt. Matt has a story, apparently on his website, according to this person, that says that President Bush has just called for a more Mars exploration. Isn't that interesting? I haven't seen it yet, but I'm sure it's there.

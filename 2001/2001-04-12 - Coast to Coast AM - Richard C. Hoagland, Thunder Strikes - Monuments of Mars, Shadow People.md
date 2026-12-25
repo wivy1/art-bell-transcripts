@@ -86,7 +86,7 @@ I know. By the end of the program last night, my mind was going a million miles 
 The key part was, see, the granite part. You don't have to build a spacecraft out of granite. That's obviously what they want us to think about in terms of these ancient monuments like Stonehenge and the Miami Circle and the other things to connect back to our own heritage, back when we knew this stuff before we were cut off from the rest of the family. So there's levels in this tale, and I really want to get the book and read carefully what this guy's written, and then I'd like to go with you up there and see this thing. Can we do that?
 
 [00:08:21] Art Bell:  
-Ah, yeah, we probably could, Richard. I, you know, I, I, I too, I really want to see it. So, you know, let's proceed quietly.
+Ah, yeah, we probably could, Richard. I, you know, I too, I really want to see it. So, you know, let's proceed quietly.
 
 [00:08:33] Richard C. Hoagland:  
 Okay.
@@ -2783,7 +2783,7 @@ Okay.
 And they can get it through `amazon.com` also. I think.
 
 [02:38:19] Art Bell:  
-Really? Yes. So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And you were- you were exactly what I needed.
+Really? Yes. So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And you were exactly what I needed.
 
 [02:38:29] Thunder Strikes:  
 Great honor to be on your show, Art. I really appreciate the invitation.

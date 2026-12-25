@@ -149,7 +149,7 @@ Except that, that isn't the way it works. In other words, a fat guy in the middl
 Well, this is a metaphor, but according to Einstein, the larger the mass or energy is, the greater the bending of the space around it.
 
 [00:20:46] Art Bell:  
-Oh. Now, so, so in other words, gravity is a function of mass.
+Oh. Now, so in other words, gravity is a function of mass.
 
 [00:20:52] Michio Kaku:  
 That's right.
@@ -509,7 +509,7 @@ Bubbles, aren't we?
 Our universe is nothing but one bubble.
 
 [00:39:26] Art Bell:  
-Professor, on the bubble note, hold on, we'll be right back. Wow, I've always wanted to ask this, and now I have, and I think, I think that I've got it. How about you? We'll be right back.
+Professor, on the bubble note, hold on, we'll be right back. Wow, I've always wanted to ask this, and now I have, and I think that I've got it. How about you? We'll be right back.
 
 [00:40:17] Art Bell:  
 Everything we know, out to about 15 or 20 billion years, originally began, it is thought, with something the size of a quark, and then slowly expanding, and then all of a sudden, kaboom! And we have planets and suns and quasars and galaxies spinning and spinning, and we have mass all the way out to oh, I don't know, fifteen billion years or something. That's the Big Bang. And just prior to the top of the hour, I was asking Dr. Kaku why there are not more Big Bangs. In other words, if a Big Bang occurred once, then why not more than once? And you began to suggest, well, then yes, it has occurred more than once. But if I got it correctly, not in this dimension.

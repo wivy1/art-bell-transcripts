@@ -2774,13 +2774,13 @@ Exactly, precisely. Take a wine glass. Take your finger, dip it in the wine, rub
 You get a resonance. That's a resonance.
 
 [02:52:44] Richard C. Hoagland:  
-What happened is that when the when the various objects were hitting the moon and the seismometers were transmitting the data back to Earth, the moon rang like a bell. And because the geologists are thinking of this as granite and basalt and rock, they had no model, no conceptual idea to incorporate into the data that would allow them to see what the truth really is.
+What happened is that when the various objects were hitting the moon and the seismometers were transmitting the data back to Earth, the moon rang like a bell. And because the geologists are thinking of this as granite and basalt and rock, they had no model, no conceptual idea to incorporate into the data that would allow them to see what the truth really is.
 
 [02:53:06] Art Bell:  
-So how did they explain the the returns?
+So how did they explain the returns?
 
 [02:53:09] Richard C. Hoagland:  
-Oh, they have been talking about you know regolith and and deep soil and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a rock pile, any geologist knows that a rock pile, when I when I hit it with something, all those little bits and pieces like rubble collapse together.
+Oh, they have been talking about you know regolith and deep soil and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a rock pile, any geologist knows that a rock pile, when I hit it with something, all those little bits and pieces like rubble collapse together.
 
 [02:53:30] Art Bell:  
 Sure.
@@ -2870,7 +2870,7 @@ That'd be good.
 Well, that's what science is, and that's what having more people on the website and all that, which is `www.enterprisemission.com`
 
 [02:58:43] Art Bell:  
-Or Art Bell's web page, and then jump and then jump to Richards if you have a hard time with that.
+Or Art Bell's web page, and then jump to Richards if you have a hard time with that.
 
 [02:58:48] Richard C. Hoagland:  
 Okay.
@@ -2879,7 +2879,7 @@ Okay.
 Yeah,
 
 [02:58:49] Caller 10 (Todd):  
-I I agree with Tom Van Flandern in the planetary breakup. But another thing I wanted to know is the people who believe that the comets originated from like what was it like the Oort cloud or something?
+I agree with Tom Van Flandern in the planetary breakup. But another thing I wanted to know is the people who believe that the comets originated from like what was it like the Oort cloud or something?
 
 [02:59:03] Richard C. Hoagland:  
 They're saying they are primordial. Yeah.
@@ -2951,10 +2951,10 @@ Leonardo of the Space Age doesn't begin to.
 That's right.
 
 [03:02:10] Caller 11 (Gary):  
-Like the key, the isotropic vector matrix sounds to me like the ether. He he was onto this.
+Like the key, the isotropic vector matrix sounds to me like the ether. He was onto this.
 
 [03:02:15] Richard C. Hoagland:  
-Of course. Of course, he was. And read read his Synergetics one and two if you want a really good encapsulation of hyperdimensional physics from its geometric perspectives.
+Of course. Of course, he was. And read his Synergetics one and two if you want a really good encapsulation of hyperdimensional physics from its geometric perspectives.
 
 [03:02:24] Caller 11 (Gary):  
 Oh, Lord, I absolutely thought so. He himself said that contradictions in quantum physics could be eliminated by casting the equations in his geometry. He thought the fact that you had to multiply equations by constants was real messy, considering there's no that when nature makes a bubble, you don't, you know, nature doesn't use pi. That was his metaphor for that.
@@ -2969,7 +2969,7 @@ And that nature knows just how many molecules are put in the bubble before it ta
 Okay.
 
 [03:03:03] Caller 11 (Gary):  
-Well, that's. Oh, and one more thing: that 19.5 point. Where if you put a tetrahedron inside a sphere, the 19.5. What relation is between that particular latitude and the great circles on the sphere that you can trace out by by connecting the the edges of the tetrahedron? What what connection is there between the the circles and that?
+Well, that's. Oh, and one more thing: that 19.5 point. Where if you put a tetrahedron inside a sphere, the 19.5. What relation is between that particular latitude and the great circles on the sphere that you can trace out by connecting the edges of the tetrahedron? What connection is there between the circles and that?
 
 [03:03:30] Richard C. Hoagland:  
 Well, the reference point is you have to put one point of the tetrahedron, which is a four corner pyramid, on on the point of the rotation of the sphere.
@@ -2978,7 +2978,7 @@ Well, the reference point is you have to put one point of the tetrahedron, which
 Uh huh.
 
 [03:03:39] Richard C. Hoagland:  
-The the rotation defines latitude. Uh huh. It gives you a polar axis. If you put one point on the polar axis, the other three points will lie either at nineteen and a half north or south, above or below the equator in this rotating sphere.
+The rotation defines latitude. Uh huh. It gives you a polar axis. If you put one point on the polar axis, the other three points will lie either at nineteen and a half north or south, above or below the equator in this rotating sphere.
 
 [03:03:55] Art Bell:  
 So it's that one reference point that
@@ -3041,7 +3041,7 @@ Super. Second of all, I have a book here by Sherrington. It's called Exploring t
 Yeah. In
 
 [03:05:56] Caller 12 (Steve):  
-The late afternoon light, and and I put an overhead transparency over it, just sort of curiosity. It looks to me like in the middle of that there's a equilateral type, triangular type rays in the middle of the crater, and on the edges of the crater there are three. I can't really know how to explain to me. It's a little curves in the crater rim.
+The late afternoon light, and I put an overhead transparency over it, just sort of curiosity. It looks to me like in the middle of that there's a equilateral type, triangular type rays in the middle of the crater, and on the edges of the crater there are three. I can't really know how to explain to me. It's a little curves in the crater rim.
 
 [03:06:21] Richard C. Hoagland:  
 Well, those I think correspond to that wondrous dome we see in the Zond 3 photograph, where it's on the limb.
@@ -3176,7 +3176,7 @@ Or to my website `www.artbell.com`, and then jump right over to his, or from his
 There will be a link.
 
 [03:13:14] Richard C. Hoagland:  
-You know, I'm sitting here holding a a copy of a speech by John Kennedy. I wanted to close tonight because I didn't realize this until very recently. People have asked me why we changed the name to the Enterprise Mission.
+You know, I'm sitting here holding a copy of a speech by John Kennedy. I wanted to close tonight because I didn't realize this until very recently. People have asked me why we changed the name to the Enterprise Mission.
 
 [03:13:25] Art Bell:  
 Less than a minute.

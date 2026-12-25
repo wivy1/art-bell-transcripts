@@ -23,7 +23,7 @@ Oh well, thank you. All right, Richard. I know that you saw the program on Fox t
 Yes, in detail, taped it.
 
 [00:02:50] Art Bell:  
-Good. So did I. I've got to say, as I said, it took the smile off my face, Richard. The crosshatch marks. There were just. I'd love to take things kind of point by point, but you know they-they made a fairly good case that we never went to the moon; that the whole damn thing was staged.
+Good. So did I. I've got to say, as I said, it took the smile off my face, Richard. The crosshatch marks. There were just. I'd love to take things kind of point by point, but you know they made a fairly good case that we never went to the moon; that the whole damn thing was staged.
 
 [00:03:08] Richard C. Hoagland:  
 Well, the thing that impressed me first of all was that Fox would actually put a program like this on the air, on the network, even going way out on a limb and virtually, almost accusing murder. I mean, well, yeah. When they got to the Grissom part, I must say that there were overtones of some of our own investigation. But let's look at the big picture. This is now 2001. It's the spring of 2001. We are coming up the you know Steve Bassett's disclosure curve. Something is coming down the road a few months from now. I absolutely can feel it in my bones that something big is going to break.

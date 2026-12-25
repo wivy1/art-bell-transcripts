@@ -1089,7 +1089,7 @@ Hi, Art. Hi, Will. This is Crazy Lou in Cleveland, Ohio.
 Yes, sir.
 
 [02:18:16] Caller 9 (Crazy Lou):  
-Just want Just want to ask a couple quick questions. This is related to the aluminum. Okay, are you familiar with studies, especially around the poles, where they're in dark for a certain time of the year, about sunlight and depression, that kind of thing?
+Just want to ask a couple quick questions. This is related to the aluminum. Okay, are you familiar with studies, especially around the poles, where they're in dark for a certain time of the year, about sunlight and depression, that kind of thing?
 
 [02:18:34] William Thomas:  
 The SAD syndrome.
@@ -1113,7 +1113,7 @@ However, I am extremely concerned
 that if underline if aluminum and or barium or other chemicals are being sprayed into the atmosphere in the quantities suggested by the international panel on climate change, which calls for 10 million tons of this stuff to be sprayed, these chemicals will enhance the conduction of electromagnetic radiation.
 
 [02:19:28] Caller 9 (Crazy Lou):  
-I was gonna I was gonna ask that next.
+I was gonna ask that next.
 
 [02:19:30] William Thomas:  
 And now you're into mood effects, disorientation, cognitive impairment, things like that. Not only from HAARP, which we're all concerned about, the big transmitter up in Alaska, which is infrequently turned on at very high levels for tests and then shut down again. I'm even more concerned about the electromagnetic smog emanating from cities all over North America and around the Northern Hemisphere.
@@ -1191,7 +1191,7 @@ I know. I know. I mean, people say, and I was one of them. The U.S. would never 
 They sure have.
 
 [02:24:25] Art Bell:  
-So it it makes what we're hearing right now not really so out of bounds and wild, does it?
+So it makes what we're hearing right now not really so out of bounds and wild, does it?
 
 [02:24:31] Caller 10:  
 No, it doesn't. This is. I was ridiculed for talking about things like this, so I'm like, okay, I'm really going to find out about this. I ordered the Senate subcommittee report. Yeah. On biological testing involving human subjects by the Department of Defense.

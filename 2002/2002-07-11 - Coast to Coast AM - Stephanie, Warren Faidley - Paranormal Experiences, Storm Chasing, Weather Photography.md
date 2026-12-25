@@ -17,7 +17,7 @@ Oh, you're very welcome, boy. Can I hear the New York in you?
 I know I have the Brooklyn accent. I was from Brooklyn and now I moved to Staten Island.
 
 [00:02:42] Art Bell:  
-So, Stephanie, what, what is going on there? I mean, I just read a little bit, but there's a, this has been going on how long?
+So, Stephanie, what is going on there? I mean, I just read a little bit, but there's a, this has been going on how long?
 
 [00:02:52] Stephanie:  
 Well, I don't know where you want me to begin. I could begin when I was 15 when things started. Strange things started happening to me. You know, I could tell you the whole story, or you want to hear what happened two nights ago?
@@ -269,7 +269,7 @@ You know, it sounds like something has a. There's only two possibilities I can t
 Yeah, I don't know what.
 
 [00:11:52] Art Bell:  
-Or, or, it's coming from you.
+Or, it's coming from you.
 
 [00:11:57] Stephanie:  
 I don't know. I don't know. I also had like a cat, another cat that was 17, and he had died. And when he died, he died up in our room here. So the night he died, I buried him out in the back. And when he died, you know, we were we were hearing all things up here like thumping and running around, and we were just like scared. My kids were like clinging to me, very scared to death.
@@ -605,7 +605,7 @@ Well then, that's the kind of thing you better follow.
 Don't you believe in that? Because it's the second time he's given me messages like that.
 
 [00:24:36] Art Bell:  
-No, I, I, ma'am, I'm not sure what I believe. I think I do believe that such things can occur, and if I received that, and I thought as you do, I would avoid malls.
+No, I, ma'am, I'm not sure what I believe. I think I do believe that such things can occur, and if I received that, and I thought as you do, I would avoid malls.
 
 [00:24:46] Caller 3:  
 Well, thank you very much and happy birthday, Mr. Bell.

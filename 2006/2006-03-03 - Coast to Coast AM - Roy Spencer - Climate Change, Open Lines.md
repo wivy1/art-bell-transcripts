@@ -83,13 +83,13 @@ Yeah. And in fact, I'm probably not phrasing this well enough. He would probably
 Okay, but you would agree that he does believe that there are, obviously there are natural cycles. It's all very well documented with ice cores and everything.
 
 [00:09:30] Roy Spencer:  
-Yes, yeah, he believes there's natural cycles. He just thinks that this current really warm period we're in right now, let's say the warming in the last 30 years, can all be explained by mankind. And I think, in my view, until we understand all the natural cycles, we really can't say how much is due to mankind. But I'm willing to admit that you know at least I would guess probably half at least half of it is is due to mankind.
+Yes, yeah, he believes there's natural cycles. He just thinks that this current really warm period we're in right now, let's say the warming in the last 30 years, can all be explained by mankind. And I think, in my view, until we understand all the natural cycles, we really can't say how much is due to mankind. But I'm willing to admit that you know at least I would guess probably half at least half of it is due to mankind.
 
 [00:09:56] Art Bell:  
 Oh, oh well, that's that's still very significant. I mean, if you take a natural cycle that might go to some point that we can't define right now, and then you enhance it by half with the addition of mankind, I mean that's 50% of the process. So you've got if that's what you believe.
 
 [00:10:14] Roy Spencer:  
-Oh yeah, yeah, I'm willing to admit that that there's a good chance that mankind is a significant part of the warmth that we're experiencing right right now. The big question is well, there's a number of big questions.
+Oh yeah, yeah, I'm willing to admit that there's a good chance that mankind is a significant part of the warmth that we're experiencing right right now. The big question is well, there's a number of big questions.
 
 [00:10:27] Art Bell:  
 Oh, there sure are.
@@ -98,7 +98,7 @@ Oh, there sure are.
 So what? How much is it going to warm in the future? What are we going to be using for fuels in thirty or forty years, with technological process? And even, or progress. But even if we don't have any technological progress that can get us past fossil fuels in the next fifty years, what can we do about it anyway? If you get into the policy and look at alternative fuels and the direction humanity is going, especially to developing parts of the world like India and China, I just don't see any way to keep from having this upward trend in increasing carbon dioxide concentration in the atmosphere.
 
 [00:11:09] Art Bell:  
-I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I I passed forty miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
+I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I passed forty miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
 
 [00:11:29] Roy Spencer:  
 Yeah, well, they're going through their industrial revolution that you know we went through a hundred years ago.
@@ -305,7 +305,7 @@ I think it's possible that when when you get down to the through the lower layer
 Right,
 
 [00:32:36] Roy Spencer:  
-Which would really reduce the timescale of of the events they find down there. So that's what has me skeptical.
+Which would really reduce the timescale of the events they find down there. So that's what has me skeptical.
 
 [00:32:43] Art Bell:  
 Well, if they look back, I guess in ice cores in certain places, they can see when something apparently hit the Earth an asteroid and probably wiped out the dinosaurs. Some scientists or most.
@@ -323,7 +323,7 @@ Well, of course, that's the area that I've worked in for the last fifteen years.
 Oh yes,
 
 [00:33:51] Roy Spencer:  
-It doesn't help too much. What satellites really help us do, and this is with a bunch of different satellite instruments, is to understand processes on a global basis because it's the only way we can get truly global measurements. And to understand the Earth, you really got to have global measurements. Satellites are really the only way to do it, so they provide some really unique measurements. They can't do what you can do from the ground, like you know, they can't provide the detail that you can get from a weather balloon. But at least you got the measurements everywhere on the Earth. So they really help us improve our understanding of how the climate system works. I don't think they're that good at telling us how much it's warmed or not, partly because it's only 26 years, and and as it is, you know that what the satellites are telling us now is is roughly consistent with the surface thermometers. That's a finding that's going to come out in the coming few months that you'll be hearing about in the news when it comes out.
+It doesn't help too much. What satellites really help us do, and this is with a bunch of different satellite instruments, is to understand processes on a global basis because it's the only way we can get truly global measurements. And to understand the Earth, you really got to have global measurements. Satellites are really the only way to do it, so they provide some really unique measurements. They can't do what you can do from the ground, like you know, they can't provide the detail that you can get from a weather balloon. But at least you got the measurements everywhere on the Earth. So they really help us improve our understanding of how the climate system works. I don't think they're that good at telling us how much it's warmed or not, partly because it's only 26 years, and as it is, you know that what the satellites are telling us now is is roughly consistent with the surface thermometers. That's a finding that's going to come out in the coming few months that you'll be hearing about in the news when it comes out.
 
 [00:34:50] Art Bell:  
 No kidding,

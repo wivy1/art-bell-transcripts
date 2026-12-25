@@ -1448,7 +1448,7 @@ Then that is the first little baby step toward eventually, possibly even elimina
 The anti-gravity, and what my thinking is, and what we're going to talk about at the Barwood dinner is that what the public NASA guys, the honest part of the system, are now beginning to duplicate, is what the black projects have been doing very successfully for probably the last ten or twenty years.
 
 [01:37:08] Art Bell:  
-I can buy into that one. I think I had one of those things fly over my head. All right, we're going to pause here at the top of the hour, and when we come back in those markets in which we come back, which are many, we are going to take calls. So if you have a question for Richard C. Hoagland, now is a good time to pick up the phone and begin to dial. You know the numbers. I'm Art Bell, and this, this is Coast to Coast AM.
+I can buy into that one. I think I had one of those things fly over my head. All right, we're going to pause here at the top of the hour, and when we come back in those markets in which we come back, which are many, we are going to take calls. So if you have a question for Richard C. Hoagland, now is a good time to pick up the phone and begin to dial. You know the numbers. I'm Art Bell, and this is Coast to Coast AM.
 
 All right, you ready for some calls?
 
