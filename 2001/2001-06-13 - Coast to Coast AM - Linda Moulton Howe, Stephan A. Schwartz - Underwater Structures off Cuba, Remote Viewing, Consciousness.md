@@ -1393,7 +1393,7 @@ Did you ever get a chance to do a show with Dan Aykroyd?
 Ah, no. We've got that contact out though, and I'll pursue it.
 
 [02:21:53] Caller 5 (Anthony):  
-Okay. And the other, the second question was some time ago when you first announced that you had the Mind Baffle Kit from Ed Ames.
+Okay. And the other, the second question was some time ago when you first announced that you had the Mindazzle Kit from Ed Dames.
 
 [02:22:01] Art Bell:  
 Yes.

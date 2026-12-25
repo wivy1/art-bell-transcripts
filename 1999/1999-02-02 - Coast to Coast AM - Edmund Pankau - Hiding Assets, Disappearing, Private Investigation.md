@@ -1452,7 +1452,7 @@ You might.
 Do you have agencies or something I could get in contact with you somehow, or how does that work?
 
 [01:24:16] Edmund Pankau:  
-Well, if you want to find me, one of the easiest ways is to go to my website, which is `www.pankau--P-A-N-K-A-U--dot` com.
+Well, if you want to find me, one of the easiest ways is to go to my website, which is `www.pankau`, P-A-N-K-A-U, dot com.
 
 [01:24:26] Art Bell:  
 Oh, you should have told me that one earlier. We'll get a link up right away.

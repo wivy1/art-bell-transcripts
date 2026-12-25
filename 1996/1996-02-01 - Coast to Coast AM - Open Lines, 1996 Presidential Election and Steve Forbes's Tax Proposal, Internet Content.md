@@ -882,7 +882,7 @@ Well, I can give you mine. I don't have Mr. Goddard's handy. I know
 He's from Oregon.
 
 [00:56:57] Art Bell:  
-Right. My fax number is area code seven o two, seven o two. Yes, seven o two, seven two seven, eight four, nine nine. Now, make a note: do not send including cover more than three pages. If you do, my fax machine automatically does not print it.
+Right. My fax number is area code seven o two, seven o two. Yes, 702-727-8499. Now, make a note: do not send including cover more than three pages. If you do, my fax machine automatically does not print it.
 
 [00:57:19] Caller 9 (Mike):  
 I'll probably just have one page.

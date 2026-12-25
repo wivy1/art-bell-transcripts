@@ -1649,7 +1649,7 @@ Yeah, I had some thoughts that I wrote down here on the 14th of September. I'm w
 I would prefer you don't read to us. Just give us a synopsis of what you feel.
 
 [02:30:54] Caller 19 (John):  
-Okay. Well, I wonder if anybody has given any thought to the coincidence of the war about to take place and the fact of the mounting evidence of extraterrestrial life due to people like Steven Greer, Richard C. Hoagland, Paul Kolbeck, and Whitley Strieber.
+Okay. Well, I wonder if anybody has given any thought to the coincidence of the war about to take place and the fact of the mounting evidence of extraterrestrial life due to people like Steven Greer, Richard C. Hoagland, Paul Coulbeck, and Whitley Strieber.
 
 [02:31:12] Art Bell:  
 Well, I doubt that one necessarily has to do with the other. Now, if you believe in extraterrestrial life, you might believe that there might be some sort of intervention. But my feeling about that has always remained the same, and that is, God tends to help those who help themselves, and if you're waiting for little green guys or anybody else to save our ass, you better not, because it'll probably get buried if that's what you're waiting for. So, I tend not to look at that as a possible solution. You know, it's something we've got to do for ourselves right now. We are at war. Wildcard line, you're on the air.

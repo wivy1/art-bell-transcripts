@@ -379,7 +379,7 @@ We must become aware. We must be able to handle it like in " At Peace in the Lig
 All right, Dannion, I've got several questions. Hold it right there, relax. We'll be back to you at the top of the hour. Dannion Brinkley is my guest. *At Peace and Light*, his latest book, and boy, do I have a lot of questions. I bet you do too. Stay right there. This is Dreamland.
 
 [00:40:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. Seven zero two seven one two two two, or the wild card line at area code seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:41:26] Art Bell:  
 Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. That thing is always a semi lie when it says we continue with your calls. We'll get to calls. I'm Art Bell. This is Dreamland. Dannion Brinkley back again. Dannion,

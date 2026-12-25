@@ -1670,19 +1670,19 @@ Have you reviewed the caves in Illinois at all?
 Ah,
 
 [03:21:21] Edward A. Dames:  
-Is this the Kimball? What is it, Glen Kimball?
+Is this the Kimball? What is it, Glenn Kimball?
 
 [03:21:26] Art Bell:  
 Yes, yes, yes, yes.
 
 [03:21:27] Edward A. Dames:  
-No, Glen asked me to do that for him, but we were just caught up in these unfortunately.
+No, Glenn asked me to do that for him, but we were just caught up in these unfortunately.
 
 [03:21:32] Art Bell:  
 Oh, he asked you?
 
 [03:21:34] Edward A. Dames:  
-Yes, he emailed me very nicely. I and I don't know Glen that well, but very a very nice request to do that, and unfortunately, that's the fun stuff about remote viewing. Now it's all the neat stuff, but we had other pressing problems at the time and weren't able to do it.
+Yes, he emailed me very nicely. I and I don't know Glenn that well, but very a very nice request to do that, and unfortunately, that's the fun stuff about remote viewing. Now it's all the neat stuff, but we had other pressing problems at the time and weren't able to do it.
 
 [03:21:53] Art Bell:  
 All right. So there's the caller's answer. No, not yet. How do you decide, Ed, the priority of your work?

@@ -1154,7 +1154,7 @@ They're talking about the most experts go twelve to eighteen months of intermitt
 Can beans. All right. Indeed. That coming up. I'm Art Bell. This is Coast to Coast AM. Here I am, indeed. This is a kind of a rough one to do in a lot of ways because I'm afraid it's quite likely, in fact, inevitable, is the word the doctor is using. My guest is Dr. Gary C. Ridenour, and he's talking about the bird flu, and that's it. Inevitable, and the way it will take us is pretty brutal, to say the least. We'll be right back. Reading from Doctor Ridenour's book, it says here the avian flu is now endemic in Southeast Asia. Now that means that every summer, which is our winter, the virus will appear again this year. The World Health Organization states the probability of a pandemic is 30%. There's no doubt it will mutate to a human-to-human form. The only question is when. The virus has mutated human-to-human in Sumatra and Turkey, so those are the countries, but was contained. Once a large country has documented a mutation, the world will quarantine it. No country is going to announce that they have the makings of a pandemic because it will be financial and political suicide. This is from the book Pandemic. By the way, Doctor, where is your book available?
 
 [01:39:36] Gary C. Ridenour:  
-Currently, it's on my website right now, called `PandemicDirect.com`, and I'd like to thank the first eight thousand people that hit the site in the last five to six days.
+Currently, it's on my website right now, called `pandemicdirect.com`, and I'd like to thank the first eight thousand people that hit the site in the last five to six days.
 
 [01:39:49] Art Bell:  
 Wow!
@@ -1370,7 +1370,7 @@ It sure is.
 All right, Dr. Gary C. Ridenour is my guest. When we get back, we're going to go to the phones and allow you all to ask whatever questions you wish. This certainly is a frightening scenario. The name of the book is " Pandemic" by Gary C. Ridenour, M.D. I'm Art Bell. Dr. Gary C. Ridenour is my guest. He's written a book called Pandemic, and if you want to know how to get it, there's only one way that I'm aware of right now. So get out a pencil and paper because you're going to want to write this down, and you're probably going to have to go to a website. So you get ready. We'll talk about that when we get back in a moment. Well, okay, Doctor. Welcome back. Let me ask you once again where people go to get a copy of the book.
 
 [01:58:12] Gary C. Ridenour:  
-It is called, in one word, `PandemicDirect.com`.
+It is called, in one word, `pandemicdirect.com`.
 
 [01:58:19] Art Bell:  
 Pandemic
@@ -1619,7 +1619,7 @@ I suppose once there was a pandemic underway, people, of course, would try every
 There's a possibility, sure. I mean, when Halley's comet came back in 1800s, they sold comet pills, so people would take pills to protect them from the comet dust. So you know, anything's possible, and if we try enough stuff, we you know, you may find something that actually will work for you.
 
 [02:16:12] Art Bell:  
-Comet pills? The first time I heard about that. All right, doctor, sit tight. Again, the book is Pandemic by Doctor Gary C. Ridenour, and you can get it on the web at `pandemicdirect.com`.`Pandemicdirect.com`. All right, we've got one more segment coming up, and indeed, this is scary stuff. I'm Art Bell. Doctor Gary Ridenour is my guest. He's talking about the bird flu, the avian flu, but he's not the only one. And if the Conservative Center for Disease Control has called it the greatest threat to mankind in the history of the world, then I guess you ought to pay attention too, eh? In a moment, we'll get back to the doctor and your questions. I'd like to add that it's been my pleasure to host for you four days this week. It's been just an absolute blast. This one a little scary. Doctor Gary Ridenour is my guest, and we're going to go back to phone lines right now to specifically Ray in Gainesville, Florida. You're on the air.
+Comet pills? The first time I heard about that. All right, doctor, sit tight. Again, the book is Pandemic by Doctor Gary C. Ridenour, and you can get it on the web at `pandemicdirect.com`. `pandemicdirect.com`. All right, we've got one more segment coming up, and indeed, this is scary stuff. I'm Art Bell. Doctor Gary Ridenour is my guest. He's talking about the bird flu, the avian flu, but he's not the only one. And if the Conservative Center for Disease Control has called it the greatest threat to mankind in the history of the world, then I guess you ought to pay attention too, eh? In a moment, we'll get back to the doctor and your questions. I'd like to add that it's been my pleasure to host for you four days this week. It's been just an absolute blast. This one a little scary. Doctor Gary Ridenour is my guest, and we're going to go back to phone lines right now to specifically Ray in Gainesville, Florida. You're on the air.
 
 [02:17:22] Caller 22 (Ray):  
 Yeah, on this high radio station. Good morning, Art and Gary. Hi. What is the difference between a pandemic and an epidemic? And two more questions. Well,

@@ -197,7 +197,7 @@ Right, and it has come up occasionally in the past. But getting tissue, which th
 And if they want to get a report to you, or get your books or any of your materials, you're now going to tell us how to do that.
 
 [00:14:27] Linda Moulton Howe:  
-Yes, and I just also wanted one other note that I'm interested in finding out if anybody has been seeing any unusual triangle shaped objects in the sky or rectangle shaped. We've had about a half a dozen here in the Pennsylvania and New Jersey area just in the last four weeks. What eyewitnesses are describing is very similar to the thousands of reports in Belgium about five years ago, and I wonder if whatever this is is showing up anywhere else in the United States. So the way to contact me by mail. Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, spelled H U N T I N G D as in dog O N Valley P A. Zip code 19006. My fax number is area code 215 491 9842. My email is l m h 333 at a o l dot. com, and for information about my books and documentaries, or to leave a brief message, please call my toll free eight hundred number, and that is 800-707-9993. Again, that's 800-707-9993. And art, I would say, nineteen ninety six is getting off to a hectic start.
+Yes, and I just also wanted one other note that I'm interested in finding out if anybody has been seeing any unusual triangle shaped objects in the sky or rectangle shaped. We've had about a half a dozen here in the Pennsylvania and New Jersey area just in the last four weeks. What eyewitnesses are describing is very similar to the thousands of reports in Belgium about five years ago, and I wonder if whatever this is is showing up anywhere else in the United States. So the way to contact me by mail. Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, spelled H U N T I N G D as in dog O N Valley P A. Zip code 19006. My fax number is area code 215-491-9842. My email is l m h 333 at a o l dot. com, and for information about my books and documentaries, or to leave a brief message, please call my toll free eight hundred number, and that is 800-707-9993. Again, that's 800-707-9993. And art, I would say, nineteen ninety six is getting off to a hectic start.
 
 [00:16:13] Art Bell:  
 Oh, it's going to be an interesting year.
@@ -335,7 +335,7 @@ All right, listen, Robert. We're at the top of the hour, so you can take a rest 
 Robert Morning
 
 [00:39:12] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. Seven two seven one two nine five. In the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. 727-1295. In the seven zero two area code. Now again, here's Art Bell.
 
 [00:39:41] Art Bell:  
 My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and I'll confirm that in a moment. And we're talking of many things, as I said we would. We were talking of the Blue Kachina Star. You said, "Yes, indeed, it might be Hale-Bopp," and you said it portends the arrival of another.
@@ -707,7 +707,7 @@ That that's what's going to happen in the next cycle.
 All right. Well said. We'll be right
 
 [01:15:44] Ross Mitchell (recording):  
-Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:39] Art Bell:  
 Once again. Here I am, Robert Morning Sky, Native American, native to the Hopi and Apache Indian nations. Back with us in a moment. A quick number fest for you. If you would like to order a copy of my book while they are still available, the number to call to order *The Art of Talk* is 1-800-864-7991 1-800-864-7991. We will be giving each of you who register for our big trip coming up to. up to Russia and to Scandinavia, a twelve-day excursion on Holland America's Pride and Joy, great big ship, beautiful vacation. Coming August third, call and get the brochure. I don't have time to tell you any more about all of it, but call and get the brochure. If you're in the Eastern time zones, you call 1-800-848-7120. That's 1-800-848-7120. They'll send you a whole brochure on this. Central Mountain times: call 1-800-633-2732, and Pacific time zones: call 1-800-624-7779. All of them at eight a.m. Pacific time. That's once again in the Pacific time zone. 1-800-624-7779. And the brochure is absolutely free. Show you where we're going. It's going to be an awful lot of fun. Another important number is if you would like to order a copy of this program or our newsletter, please make note of this number. Good twenty four hours a day. The number is 1-800-917-4278. That's 1-800-917-4278. All right, that was the number fest. Now let me give my guests an opportunity quickly to plug. What would you like to plug if you could plug something? You've got *The Terra Papers*. What would you like to plug, Robert?
@@ -719,7 +719,7 @@ Well, thank you very much, sir, for the opportunity. One, let me plug Art Bell a
 I I'm honored. I'm very, very honored.
 
 [01:19:17] Robert Morning Sky:  
-I will for again the the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli Glass, the decipherment. People who would be interested in in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code six zero two nine nine six six three two four, and our fax number is area code six zero two nine five three zero one two nine. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
+I will for again the the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli Glass, the decipherment. People who would be interested in in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code 602-996-6324, and our fax number is area code 602-953-0129. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
 
 [01:20:34] Art Bell:  
 Well, you are heard in all of the areas you just spoke of.
@@ -1002,7 +1002,7 @@ Well, there was a comet in eighteen eleven, and it was supposed to be recorded t
 I'm sorry, I'm ignorant of that, sir.
 
 [01:37:35] Art Bell:  
-Well, that I would be. I don't see how anybody could call that. Well, I guess it could be a comet. I suppose if something was in a rogue, returning orbit, it would be called a comet, no matter its size. But a million miles. Oh my. West, first time callers, call area seven o two seven two seven one two two two. Hold it, hold it.
+Well, that I would be. I don't see how anybody could call that. Well, I guess it could be a comet. I suppose if something was in a rogue, returning orbit, it would be called a comet, no matter its size. But a million miles. Oh my. West, first time callers, call area 702-727-1222. Hold it, hold it.
 
 [01:37:55] Caller 12 (Gregory):  
 Okay.
@@ -1137,7 +1137,7 @@ They're in in Los Angeles next weekend. We will be putting on a two-day intensiv
 Go ahead.
 
 [01:46:09] Robert Morning Sky:  
-It's area code eight one eight three five five nine three three nine. And then our final appearance with a very honored. I'm very honored to have both Busty Taylor and Dr. Arthur Horn with me in Seattle. If people would like to catch that one, and that will be our last intensive workshop. Will be area code two o six seven six three three zero one eight, and thank you so much to you, to your listeners, and to you, sir, for allowing me to be with you and to express the ramblings and ravings of a renegade.
+It's area code 818-355-9339. And then our final appearance with a very honored. I'm very honored to have both Busty Taylor and Dr. Arthur Horn with me in Seattle. If people would like to catch that one, and that will be our last intensive workshop. Will be area code 206-763-3018, and thank you so much to you, to your listeners, and to you, sir, for allowing me to be with you and to express the ramblings and ravings of a renegade.
 
 [01:46:43] Art Bell:  
 Renegade. Well, let's let's get just a couple of more calls. We've got that much time. East of the Rockies, you're on the air with Robert Morning Sky. Where are you, please?

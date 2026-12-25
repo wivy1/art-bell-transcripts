@@ -1991,7 +1991,13 @@ Oh, it can be
 As likely to be shot.
 
 [01:55:12] Candice DeLong:  
-Absolutely can be. I'm just talking about the percentage of time a woman is killed. Okay. Six percent of the time, it's someone that she knows.
+Absolutely can be. I'm just talking about the percentage of time a woman is killed.
+
+[01:55:17] Art Bell:  
+Okay.
+
+[01:55:17] Candice DeLong:  
+76% of the time, it's someone that she knows.
 
 [01:55:20] Art Bell:  
 Gotcha.

@@ -1387,7 +1387,7 @@ So, Doctor Klatz, when you have the seminars with other doctors like Doctor Howa
 Not quite sure how to answer that.
 
 [01:55:46] Art Bell:  
-Well, that's probably because the answer is yeah, yeah, yeah. It's inevitable. I know we're going to go plunging ahead. We're doing it on every front. The internet. We live in a . com world right now, and you just said the anti-aging revolution will make that look like kids' stuff. So
+Well, that's probably because the answer is yeah, yeah, yeah. It's inevitable. I know we're going to go plunging ahead. We're doing it on every front. The internet. We live in a .com world right now, and you just said the anti-aging revolution will make that look like kids' stuff. So
 
 [01:56:06] Ronald Klatz:  
 Oh, absolutely. Think about it, Art. I mean, you know, we're right on the cusp of being able to reprogram our own DNA. I mean, what can how can a computer compete with that? we're talking about being able to take a pill or a shot or an injection to rebuild our heart, to rebuild our brain, to expand our consciousness. We're talking about implants of silicone, you know, silicone integrated circuits that plug right into your brain that will allow you to have oh boy not just vision but X-ray vision, infrared vision. Will be able to allow you to connect instantly with the internet without a computer, just to think about it.

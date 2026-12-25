@@ -560,7 +560,7 @@ Hey Art, how you doing?
 Okay.
 
 [00:38:31] Caller 8:  
-Hey, listen. Two things. One, one first up. Actually, I'll just talk about the Hoagland thing. I found some other pictures of these quote-unquote tubes, the glass tubes, on the photojournal.jpl.`nasa.gov` site.
+Hey, listen. Two things. One, one first up. Actually, I'll just talk about the Hoagland thing. I found some other pictures of these quote-unquote tubes, the glass tubes, on the `photojournal.jpl.nasa.gov` site.
 
 [00:38:44] Art Bell:  
 I would imagine so.

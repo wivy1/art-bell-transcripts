@@ -467,10 +467,10 @@ UFO Research Cincinnati is the name of the website.
 Right, but what I'm saying is when you go to enter it into your web browser, you have listed it here as UFO capital letters, capital R, and then lowercase research?
 
 [00:30:47] Kenny Young:  
-Yeah. Well, actually, the URL address is home.`fuse.net/UFO`.
+Yeah. Well, actually, the URL address is `home.fuse.net/UFO`.
 
 [00:30:56] Art Bell:  
-That's home.`fuse.net/UFO`.
+That's `home.fuse.net/UFO`.
 
 [00:31:00] Kenny Young:  
 Exactly.
@@ -3977,7 +3977,7 @@ Yes.
 Dot net.
 
 [02:38:20] Kenny Young:  
-And the website address is home.`fuse.net/UFO`.
+And the website address is `home.fuse.net/UFO`.
 
 [02:38:29] Art Bell:  
 All right, and there is for those of you who didn't get that there's a link. Just go down to Kenny's name on my website, Kenny Young, and you'll see the link right there, and you can send him an email. Is that reasonable, caller?

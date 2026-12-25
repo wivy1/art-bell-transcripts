@@ -665,10 +665,7 @@ We have not been able to be in communication with MIR for four days.
 Okay.
 
 [00:30:13] Art Bell:  
-I don't know
-
-[00:30:14] Art Bell:  
-What that means. I'm just telling you it's true.
+I don't know what that means. I'm just telling you it's true.
 
 [00:30:16] Richard C. Hoagland:  
 Well, it means they're probably very busy. You know, they've had some internal housekeeping problems.

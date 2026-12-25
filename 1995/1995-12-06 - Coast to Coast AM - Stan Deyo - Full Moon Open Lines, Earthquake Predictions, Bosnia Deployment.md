@@ -874,7 +874,7 @@ No.
 Yeah.
 
 [01:16:23] Art Bell:  
-Ah, that's probably a good idea, sir. Thank you very much. And my fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine, and I am all for getting the French to stop that idiotic testing out in the Pacific. And that doesn't make me a tree hugger. Again, I'm very pragmatic about it, and I think nuclear detonations are a bad idea. We know by now they work. There should be some sort of universal test ban treaty. It should stop. I do agree with that, by the way. Wildcard line, you're on the air.
+Ah, that's probably a good idea, sir. Thank you very much. And my fax number is area code 702-727-8499, 702-727-8499, and I am all for getting the French to stop that idiotic testing out in the Pacific. And that doesn't make me a tree hugger. Again, I'm very pragmatic about it, and I think nuclear detonations are a bad idea. We know by now they work. There should be some sort of universal test ban treaty. It should stop. I do agree with that, by the way. Wildcard line, you're on the air.
 
 [01:17:11] Caller 16:  
 Hi, I heard something in the news a couple months ago that had to do with a military order about a fellow who refused to fly with women because it was against his religion, and for that reason they let him go. They didn't charge him or anything. Do you know anything about that?

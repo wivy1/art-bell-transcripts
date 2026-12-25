@@ -1234,7 +1234,7 @@ I don't. You know, I'm open to anything. Okay, I know. I get I get shot full of 
 Okay, what's the fax?
 
 [02:00:50] Art Bell:  
-Area code seven zero two seven two seven eight four nine nine. Now you've got to limit it three pages, otherwise my fax machine will not spit it out. It goes in. It goes into memory first. So limit it to three pages.
+Area code 702-727-8499. Now you've got to limit it three pages, otherwise my fax machine will not spit it out. It goes in. It goes into memory first. So limit it to three pages.
 
 [02:01:06] Caller 15 (Dave):  
 Okay, thank you.

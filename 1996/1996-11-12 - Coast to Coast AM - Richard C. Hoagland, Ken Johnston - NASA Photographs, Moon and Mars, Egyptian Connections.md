@@ -1196,13 +1196,7 @@ I've been here with you since you was in the double digits.
 Oh yes, that's a long time.
 
 [01:56:47] Caller 9 (Scott):  
-Oh yeah. Yeah, I was just
-
-[01:56:48] Caller 9 (Scott):  
-Going to say I agree with
-
-[01:56:51] Caller 9 (Scott):  
-Mr. Hoagland, Eric, and because I had an uncle who was a mason before he long before he died here a couple years ago,
+Oh yeah. Yeah, I was just going to say I agree with Mr. Hoagland, Eric, and because I had an uncle who was a mason before he long before he died here a couple years ago,
 
 [01:57:00] Caller 9 (Scott):  
 And he didn't go along with all the stuff they do did, and it's a lot of secrecy involved in it. And I agree with Mr. Hoagland on

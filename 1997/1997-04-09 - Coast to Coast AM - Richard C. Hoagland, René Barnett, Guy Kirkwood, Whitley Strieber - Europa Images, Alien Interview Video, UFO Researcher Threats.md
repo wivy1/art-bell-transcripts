@@ -196,7 +196,7 @@ That's correct. We gathered together four people who have had firsthand experien
 All right. Who else? You got Whitley.
 
 [00:14:57] René Barnett:  
-Whitley Strieber. We had Alice Levy, who is the co-director of the Ventura County, California, Mutual UFO Network, MUFON, also an experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neal, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
+Whitley Strieber. We had Alice Leavy, who is the co-director of the Ventura County, California, Mutual UFO Network, MUFON, also an experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neill, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
 
 [00:15:36] Art Bell:  
 Right.
@@ -262,7 +262,7 @@ Yes.
 Dr. Leir was apparently also invited to come and view the film along with the rest of the group.
 
 [00:17:25] René Barnett:  
-Actually, no. He just accompanied Alice Levy. We were not expecting Dr. Leir. Oh. To to be with the group.
+Actually, no. He just accompanied Alice Leavy. We were not expecting Dr. Leir. Oh. To to be with the group.
 
 [00:17:35] Art Bell:  
 I see.
@@ -292,7 +292,7 @@ Well, some to an extent, what had happened was there was a prior agreement as to
 I see. And
 
 [00:19:15] René Barnett:  
-Anyone else that Rocket Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
+Anyone else that Rocket Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Leir to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
 
 [00:19:41] Art Bell:  
 Gotcha. All right, René, what is your take? Before I get Whitley's, you've seen it probably more times than anybody else, I would imagine, since it's now in your hands or anybody else I can talk to. So I'd like to know just your impressions, René. What do you think of this video?
@@ -418,7 +418,7 @@ So, in other words, they went and shopped the networks and that sort of thing?
 Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it it gets special treatment. So goodness only knows why they didn't succeed.
 
 [00:26:56] Whitley Strieber:  
-In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Levy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
+In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
 What kind of physical evidence?
@@ -484,7 +484,7 @@ But I will say that that he has had experiences over about I believe a thirty ye
 Okay.
 
 [00:30:27] Whitley Strieber:  
-So Jess is a remarkable case. Alice Levy is also a remarkable case. Alice had an implant removed from her by Dr. Renan Bleier, who you talked to earlier today.
+So Jess is a remarkable case. Alice Leavy is also a remarkable case. Alice had an implant removed from her by Dr. Renan Bleier, who you talked to earlier today.
 
 [00:30:39] Art Bell:  
 Oh.
@@ -664,7 +664,7 @@ Oh no, no, no, it hadn't received any widespread exposure.
 In until my show. All right, Guy, it doesn't even stop there. There was another woman who worked with Doctor Greer who was also threatened. Can you tell us about that?
 
 [00:41:37] Guy Kirkwood:  
-I Monday morning attempted to contact Steven Greer to bring him up to date on on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Sherry Adamick, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
+I Monday morning attempted to contact Steven Greer to bring him up to date on on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Shari Adamiak, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
 
 [00:42:20] Art Bell:  
 My God, so she received the similar threats, and in fact they did do it. So based on that much information, you obviously decided not to go to Washington.
@@ -775,13 +775,13 @@ Yes,
 Please go right ahead.
 
 [00:50:54] Whitley Strieber:  
-Well, I have a couple of things to say. First, if we look at this carefully, we find in both cases, or rather, in all three cases. I refer to Sherry Damat, David Oates, and the caller, the gentleman we just talked to.
+Well, I have a couple of things to say. First, if we look at this carefully, we find in both cases, or rather, in all three cases. I refer to Shari Adamiak, David Oates, and the caller, the gentleman we just talked to.
 
 [00:51:11] Art Bell:  
 Yes. That would be Guy Kirkwood.
 
 [00:51:14] Whitley Strieber:  
-Guy Kirkwood. That's correct. In Sherry's case, they missed. They went to the wrong place.
+Guy Kirkwood. That's correct. In Shari's case, they missed. They went to the wrong place.
 
 [00:51:20] Art Bell:  
 Yeah, by one place.
@@ -1096,7 +1096,7 @@ That gets to the to the possibility that the film may be a hoax.
 All right, and what what points did you see that would lead you to believe it might be a hoax?
 
 [01:13:34] Whitley Strieber:  
-Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neal, who is the was the the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
+Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neill, who is the was the the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
 
 [01:14:40] Art Bell:  
 Was that supposed

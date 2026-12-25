@@ -2021,7 +2021,7 @@ May I throw out something here?
 Sure.
 
 [02:15:21] Hal Lindsey:  
-I know this is, we're saying a lot of things. I just imagine it's stirring up a lot of curiosity out there. I we have a website called iib.`report.com`. I should say `iib-report.com`. I-I-B as in Baker, dash report dot com, and you know it has news flashes and things, but it is a way of contacting us if people have questions.
+I know this is, we're saying a lot of things. I just imagine it's stirring up a lot of curiosity out there. I we have a website called `iib.report.com`. I should say `iib-report.com`. I-I-B as in Baker, dash report dot com, and you know it has news flashes and things, but it is a way of contacting us if people have questions.
 
 [02:15:51] Art Bell:  
 In other words, there's an email capability; they can send you an email and actually ask questions?

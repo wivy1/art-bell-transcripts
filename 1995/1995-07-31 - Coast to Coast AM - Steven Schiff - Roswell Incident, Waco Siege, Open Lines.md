@@ -1899,7 +1899,7 @@ Yes, this program, no matter what anybody says, kind of rocks and rolls all over
 I am convinced that we are undergoing a change. I realize that anything in any given year can occur, but it has been too hot. There have been too many deaths. The weather is showing us patterns that I believe are unusual and represent a change. I've got a lot of people faxing me about this. I'm going to pick out a couple of people who study the weather, and I think I'm going to have them on as guests. This is CBC.
 
 [02:26:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at seven zero two- 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:27:08] Art Bell:  
 Tally Ho from the High Desert, from Bryn Marie in San Francisco, a KSFO-er. "I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.

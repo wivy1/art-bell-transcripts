@@ -504,7 +504,7 @@ Cover for that?
 Anything that shows me a photograph of what I might have seen? Okay, I see your picture. Let's see. Read more, and perhaps we've got your a picture of your book on here. I don't know. Well, not yet. All right, I'll keep reading here and see. Okay, so I see. That has nothing to do with it. Okay, I'm not there yet. So, where should I go?
 
 [01:05:18] David Weatherly:  
-You can go to my blog, which is twocrowsparanormal.`blogspot.com`, and I'm pretty sure there's a link for that on your website. And if you go to that and look along the side column, there you'll see the covers of the books.
+You can go to my blog, which is `twocrowsparanormal.blogspot.com`, and I'm pretty sure there's a link for that on your website. And if you go to that and look along the side column, there you'll see the covers of the books.
 
 [01:05:32] Art Bell:  
 I am on the way. This is what I mean. I can't be objective about this. It freaked me out so badly that. Okay. Yeah, looking at Strange Intruders.

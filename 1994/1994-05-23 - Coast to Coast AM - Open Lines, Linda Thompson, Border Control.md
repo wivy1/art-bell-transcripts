@@ -415,7 +415,7 @@ And if it's going to have to come to this, Art, if you knew me, I'm not even the
 Ma'am, we had civil disobedience. We weren't lynching Congress people. I've got to run. I'm at the bottom of the hour. Thank you very much for the call. And you sound like a very nice lady, but you're wrong. I'm sorry, you're wrong. We could lose it all. Be careful what you wish for.
 
 [00:22:55] Art Bell:  
-For the next 30 minutes, we continue to hold that toll-free line open for Phoenix only. Repeat, Phoenix only at 1-800-618-255. Celebrating KFYI, picking up the. Actually, they're carrying the entire show.
+For the next 30 minutes, we continue to hold that toll-free line open for Phoenix only. Repeat, Phoenix only at 1-800-618-8255. Celebrating KFYI, picking up the. Actually, they're carrying the entire show.
 
 All right, here's a fax I just received. Should be of some interest. It's kind of crazy. This is what I call a full moon fax. All right, I have answers for you. We all know you have an inquiring mind with a load of unanswered questions. I sympathize with your dilemma. Unanswered questions are a hobby of mine. Try this on for all your answers.
 

@@ -1612,10 +1612,7 @@ Okay, I'm going to swap systems.
 All right, sit tight, and we'll be right back.
 
 [01:25:14] Art Bell:  
-Oh my! Isn't this something? Okay, we're going to break here and let stations stations do whatever they do at the bottom of the hour. I'm Art Bell. You're listening to David John Oates and the phenomenon, the
-
-[01:25:30] Art Bell:  
-Reality of reverse speech, don't move.
+Oh my! Isn't this something? Okay, we're going to break here and let stations stations do whatever they do at the bottom of the hour. I'm Art Bell. You're listening to David John Oates and the phenomenon, the reality of reverse speech, don't move.
 
 [01:25:41] David John Oates:  
 Kip, and the greater, yeah. When I'm training my new students, most students cannot hear metaphors for at least six months.

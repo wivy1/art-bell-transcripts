@@ -1180,10 +1180,7 @@ Hey, all right, this is Mike from Milwaukee.
 Hello, Mike.
 
 [01:46:38] Caller 16 (Mike):  
-Yeah, I got
-
-[01:46:39] Caller 16 (Mike):  
-A few questions for you, Scott.
+Yeah, I got a few questions for you, Scott.
 
 [01:46:40] Scott Portzline:  
 Okay.
@@ -1884,10 +1881,7 @@ Well, thank you, Art. Have a good night.
 You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air.
 
 [02:35:25] Caller 36 (Doc):  
-Hi, Art. this
-
-[02:35:26] Caller 36 (Doc):  
-Is Doc from Denton, Texas.
+Hi, Art. This is Doc from Denton, Texas.
 
 [02:35:27] Art Bell:  
 Yes, Sir.

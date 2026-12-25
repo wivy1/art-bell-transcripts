@@ -2754,7 +2754,7 @@ Yeah. Well, you're on the wrong line. You're east of the Rockies line.
 Oh, I'm sorry. I didn't know. I
 
 [03:15:26] Art Bell:  
-It's all right. The number you want to call is one eight hundred six one eight eight two five five. We'll now go there. You're on the air. Hi.
+It's all right. The number you want to call is 1-800-618-8255. We'll now go there. You're on the air. Hi.
 
 [03:15:35] Caller 32 (Gray):  
 Good morning, Art.
@@ -2808,7 +2808,7 @@ is, and maybe it's another sign of the times.
 Yeah, I'm looking forward to the show tomorrow night too. This this was just incredible. I'm glad you're not on Saturday nights, or I would not have a social life whatsoever.
 
 [03:17:20] Art Bell:  
-Thanks for the call. Thanks, Art. Take care. If you would like a copy of tonight's program, and I know a lot of you are going to. It is a three-hour program. Three hours. You can order it by calling one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. It did what Nightline did, but went oohs so much farther. Wildcard line, you're on the air. Hi.
+Thanks for the call. Thanks, Art. Take care. If you would like a copy of tonight's program, and I know a lot of you are going to. It is a three-hour program. Three hours. You can order it by calling 1-800-917-4278. That's 1-800-917-4278. It did what Nightline did, but went oohs so much farther. Wildcard line, you're on the air. Hi.
 
 [03:17:54] Caller 33:  
 Hello, Art. KABC, Los Angeles.
@@ -2904,7 +2904,7 @@ So why couldn't he be?
 Ask any of the shamans. As a matter of fact, the man who told me was a Navajo shaman named, uh—
 
 [03:21:21] Unknown Speaker 1 (recording):  
-Call toll free one eight hundred six one eight eight two five five.
+Call toll free 1-800-618-8255.
 
 [03:21:26] Art Bell:  
 That may be so, or may not be so. I appreciate the call, but that is not the word. That is not the word that I've had from everybody else. Wildcard line, you're on the air.

@@ -1415,4 +1415,4 @@ All right, Charles. On that note, I'm going to wish you very, very good luck wit
 Thank you, sir. Appreciate you having me on.
 
 [02:35:30] Art Bell:  
-Thank you very much. Good night. Just went like that. That's all there is tonight. I can't believe it. Listen, I'm going to remind everybody that coming up after this program is Richard C. Holcomb, and it'll be interesting to stick around and see what he's going to do. So, thank you very much for tuning in. And from the High Desert, I'm Art Bell. Good night all.
+Thank you very much. Good night. Just went like that. That's all there is tonight. I can't believe it. Listen, I'm going to remind everybody that coming up after this program is Richard C. Hoagland, and it'll be interesting to stick around and see what he's going to do. So, thank you very much for tuning in. And from the High Desert, I'm Art Bell. Good night all.

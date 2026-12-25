@@ -931,10 +931,7 @@ The East is full of people.
 You see though, I'm running the show.
 
 [01:19:24] Emmanuel McLittle:  
-You're
-
-[01:19:25] Emmanuel McLittle:  
-The one looking. I'm not looking.
+You're the one looking. I'm not looking.
 
 [01:19:26] Art Bell:  
 You're absolutely right. I'm running the show, and so I'm seeking people from Detroit, not for what you call contrast, but I thought rather to let you talk with the people from the exact same area that you came from, so that for what I presume to be the same reason that you publish Destiny Magazine,
@@ -2409,7 +2406,7 @@ Yes.
 People would call what number? Say it twice at least.
 
 [02:49:19] Emmanuel McLittle:  
-1-800-545-5842. Only after eight o'clock in the morning. That's one eight hundred five four five fifty eight forty two and stomach for all common sense is helpful.
+1-800-545-5842. Only after eight o'clock in the morning. That's 1-800-545-5842 and stomach for all common sense is helpful.
 
 [02:49:39] Art Bell:  
 All right, east of the Rockies, you're on the air with Emmanuel McLittle. Hi.

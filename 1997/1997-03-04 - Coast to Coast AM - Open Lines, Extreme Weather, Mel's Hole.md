@@ -4208,10 +4208,7 @@ Hi.
 West of the Rockies, you're on the air. Hi.
 
 [02:56:22] Caller 62 (Bill):  
-Oh
-
-[02:56:23] Caller 62 (Bill):  
-Yeah, this is Bill from Lake Arrowhead, California.
+Oh, yeah, this is Bill from Lake Arrowhead, California.
 
 [02:56:25] Art Bell:  
 Hello, Bill.

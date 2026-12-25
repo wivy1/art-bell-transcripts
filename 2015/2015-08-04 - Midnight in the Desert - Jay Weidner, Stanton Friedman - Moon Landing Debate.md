@@ -1462,7 +1462,7 @@ Okay. Do you have a question?
 Yeah, yeah, yeah. Where? How? How do we see your new film, Jay? The Last Avatar.
 
 [02:23:23] Jay Weidner:  
-Oh, The Last Avatar. Yeah, Last Avatar opened yesterday on Vimeo, and you just go to `thelastavatarmovie.com`, or if you want to watch it, you know, you just watch.`thelastavatarmovie.com`.
+Oh, The Last Avatar. Yeah, Last Avatar opened yesterday on Vimeo, and you just go to `thelastavatar.movie.com`, or if you want to watch it, you know, you just `watch.thelastavatarmovie.com`.
 
 [02:23:36] Art Bell:  
 Okay. It is a story of what?

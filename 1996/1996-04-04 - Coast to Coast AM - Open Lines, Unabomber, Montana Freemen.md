@@ -68,10 +68,10 @@ Ah, yes. Actually, that was from the internet.
 Okay.
 
 [00:27:04] Caller 1 (Dean):  
-I'd like to invite you to show up to the us.`undernet.org` chat room we have.
+I'd like to invite you to show up to the `us.undernet.org` chat room we have.
 
 [00:27:13] Art Bell:  
-Us.`undernet.org`. That's correct. Uh huh. What, what is there?
+`us.undernet.org`. That's correct. Uh huh. What, what is there?
 
 [00:27:19] Caller 1 (Dean):  
 We have two things. We have a UFO channel. That there's quite a few interested parties, as well as a Art Bell channel. Right now, we've got about thirty people in there listening to your show and chatting back and forth.

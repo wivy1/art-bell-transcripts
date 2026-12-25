@@ -471,7 +471,7 @@ All right, I have the specific language here. By the way, for people who want to
 Yes,
 
 [00:33:06] Richard C. Hoagland:  
-You go to the Thomas Register, which is http colon. I'm sorry, colon forward slash forward slash, thomas.`loc.gov`.
+You go to the Thomas Register, which is http colon. I'm sorry, colon forward slash forward slash, `thomas.loc.gov`.
 
 [00:33:17] Art Bell:  
 Okay.

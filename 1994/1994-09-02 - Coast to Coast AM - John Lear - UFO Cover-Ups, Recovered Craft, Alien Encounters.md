@@ -2646,7 +2646,7 @@ You can never destroy the soul. It goes on forever and ever and ever. And some p
 All right. On that note, vessels, all of you, containers. We are going to have to pause for mortal news at the top of the hour. We'll be back with John Lear and more from the CBC Radio Network.
 
 [02:46:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. Five. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:47:18] Art Bell:  
 It certainly is, and I thought a bit of the Dreamland theme might be appropriate. We do that shows Sunday evening seven to ten. Topics always just like this. One of these days we're going to snag John for Dreamland as well. John Lear is my guest, pilot, IFO investigator in sort of semi-retirement now. Back to him in a moment.
@@ -3143,7 +3143,7 @@ Certainly possible. A very good friend of mine, one morning, was-
 John. We'll we'll have to hold the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
 
 [03:07:33] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers seven zero two zero two seven two seven one two two two, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [03:08:29] Art Bell:  
 He's the granddaddy of ufology. I wonder if he minds that. John, do you mind that description? Your granddaddy of ufology.
