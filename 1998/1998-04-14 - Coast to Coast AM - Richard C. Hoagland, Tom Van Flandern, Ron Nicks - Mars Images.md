@@ -695,7 +695,7 @@ All right. I'm looking for that now, and maybe I've run into a cache problem her
 But the first post below the Enterprise Shuttle.
 
 [01:33:46] Art Bell:  
-Yeah, what I what I've got, let's see. I don't clear
+Yeah, what I've got, let's see. I don't clear
 
 [01:33:50] Richard C. Hoagland:  
 Your memory.

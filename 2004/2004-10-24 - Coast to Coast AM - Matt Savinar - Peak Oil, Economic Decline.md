@@ -164,7 +164,7 @@ Let me ask you a question, sir. If gasoline goes up into the $5-a-gallon range, 
 It would cause us to do what we've needed to do for 30 years. In fact, you ought to put all of the factories in the United States on a 24/7 schedule, which would save a lot of energy, and put every house on fiber optics and the equivalent of co-generating rules. When there's a problem, you dump things.
 
 [00:27:29] Art Bell:  
-Well, that's interesting. So, in other words, you'd be able to turn off everybody's power. Is what it comes down to. I'm not sure that I like that solution. Thank you very much. I understand that it's good to save energy, certainly, but rolling blackouts by computer design-no, there has got to be a better way. You know, oil determines our quality of life in this country. That-that's not an arguable point. It-it determines our econ-it's our economic livelihood. It oil greases the skids for everything that happens in America. So if the oil drop dries up, so do we. And if the price of gasoline goes to $5 or wherever it's headed from there, we also dry up, as in a immediate recession and a very quick depression, I would think. I mean, it's a very serious matter, and it's getting very serious right now. I'm looking forward to tonight's guest. West of the Rockies, you're on the air.
+Well, that's interesting. So, in other words, you'd be able to turn off everybody's power. Is what it comes down to. I'm not sure that I like that solution. Thank you very much. I understand that it's good to save energy, certainly, but rolling blackouts by computer design-no, there has got to be a better way. You know, oil determines our quality of life in this country. That's not an arguable point. It determines our econ-it's our economic livelihood. It oil greases the skids for everything that happens in America. So if the oil drop dries up, so do we. And if the price of gasoline goes to $5 or wherever it's headed from there, we also dry up, as in a immediate recession and a very quick depression, I would think. I mean, it's a very serious matter, and it's getting very serious right now. I'm looking forward to tonight's guest. West of the Rockies, you're on the air.
 
 [00:28:34] Caller 3 (Lily):  
 Hi, Art. My name is Lily, and I'm in Tacoma, Washington.
@@ -1646,7 +1646,7 @@ Sure.
 So we can't really do what we need to do without crashing the economy.
 
 [02:14:12] Art Bell:  
-So so there would be no there would be no decision you could make that that would be, that would affect anything really. I mean, not the coming calamity.
+So there would be no decision you could make that that would be, that would affect anything really. I mean, not the coming calamity.
 
 [02:14:22] Matt Savinar:  
 I mean, you could ask people to conserve, and that might buy us a couple years at best. But the problem with conservation is, as long as if let's say we were to issue, you know, engage in a massive conservation effort, and that somehow managed not to crash the economy, because to really conserve, we need to cut our consumption by right now fifty, sixty, seventy percent. You'd have auto companies going out of business, airlines going out of business, which is already happening. But let's say we could somehow conserve energy enough to bring the price of oil back down to say $40 a barrel.

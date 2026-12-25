@@ -74,7 +74,7 @@ That's right.
 Who has taken roughly, Doctor, how many images of Hale-Bopp and its companion?
 
 [00:11:34] Courtney Brown:  
-Well, he shared with us a number of rolls of film of these images, of which the we found we found five to be really spectacular and internet quality, that type of stuff.
+Well, he shared with us a number of rolls of film of these images, of which the we found five to be really spectacular and internet quality, that type of stuff.
 
 [00:11:49] Art Bell:  
 Okay, this is not a amateur.

@@ -1099,7 +1099,7 @@ Was the idea from the time travel from that book?
 Oh no, actually, Time and Again. Jack Finney and Richard Matheson always had a kind of a running, laughing thing about this. Time and Again, and Bid Time Return were published right around the same time, and actually, Time and Again was being developed by Robert Redford at Universal at the same time we were developing Somewhere in Time, and it was kind of a race one against the other because we kind of knew they weren't going to make two time travel movies at the same time. And fortunately for us, we got out of the gate first, and then they just kind of abandoned Time and Again. And I don't know if Time and Again was ever made. I have a vague memory that maybe a TV movie was made out of it, but I'm not 100% sure.
 
 [01:35:17] Caller 4 (Jeff):  
-Well, I have looked high and low for a movie on Time and Again. I think it, I think it's got potential for a great big-screen movie.
+Well, I have looked high and low for a movie on Time and Again. I think it's got potential for a great big-screen movie.
 
 [01:35:23] Stephen Simon:  
 It's a wonderful book.

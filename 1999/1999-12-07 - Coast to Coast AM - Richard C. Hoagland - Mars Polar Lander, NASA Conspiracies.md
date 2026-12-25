@@ -200,7 +200,7 @@ You know.
 So why not why not why not save the just plunge ahead with the best first?
 
 [00:14:59] Richard C. Hoagland:  
-Precisely. So that was one of the first telltales I had that something about this was not copacetic. Then, and I'm gonna I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
+Precisely. So that was one of the first telltales I had that something about this was not copacetic. Then, and I'm gonna I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
 
 [00:15:36] Art Bell:  
 Yeah.
@@ -980,7 +980,7 @@ I always regretted not being able to get the interview on the air. But I just wa
 Indeed.
 
 [01:32:57] Richard C. Hoagland:  
-Independent thought is the weakest quality of today's of today's journalists, the pack mentality of the fourth estate is deplorable, and too many reporters would rather recite official press releases than do their own digging, their own thinking.
+Independent thought is the weakest quality of today's journalists, the pack mentality of the fourth estate is deplorable, and too many reporters would rather recite official press releases than do their own digging, their own thinking.
 
 [01:33:10] Art Bell:  
 That's true.

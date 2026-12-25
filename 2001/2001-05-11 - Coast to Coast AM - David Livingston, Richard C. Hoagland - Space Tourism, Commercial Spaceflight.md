@@ -41,13 +41,13 @@ They're being smart. They're trying to set them off track, which is a good thing
 You could be right.
 
 [00:23:28] Caller 1:  
-That's what I think on that. And then on other subject, let's see the Stephen Greer thing. I've met him before, and at his conference there, I've also met Clifford Stone, and I think he is really on to something, but he's off track on some things. And there, as is with usual things of this matter, they will mislead people. And he admitted that he's not sure about everything, at Stephen Greer's conference,
+That's what I think on that. And then on other subject, let's see the Steven Greer thing. I've met him before, and at his conference there, I've also met Clifford Stone, and I think he is really on to something, but he's off track on some things. And there, as is with usual things of this matter, they will mislead people. And he admitted that he's not sure about everything, at Steven Greer's conference,
 
 [00:24:02] Art Bell:  
 How could you be sure of everything?
 
 [00:24:05] Caller 1:  
-And that's what I'm saying. And at Stephen Greer's conference, someone asked him about Hoagland's research, and Stephen Greer came right out and said, "Yes, we have evidence. There are artificial artifacts on Mars." And I've met Hoagland before. Yeah, you bet. In fact, I've met you before, Ramona.
+And that's what I'm saying. And at Steven Greer's conference, someone asked him about Hoagland's research, and Steven Greer came right out and said, "Yes, we have evidence. There are artificial artifacts on Mars." And I've met Hoagland before. Yeah, you bet. In fact, I've met you before, Ramona.
 
 [00:24:26] Art Bell:  
 Name dropper.

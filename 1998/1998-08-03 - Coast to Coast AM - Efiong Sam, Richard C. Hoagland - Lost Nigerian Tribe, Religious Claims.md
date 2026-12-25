@@ -3095,7 +3095,7 @@ Yes, ma'am.
 From Nashville.
 
 [03:13:27] Art Bell:  
-Oh, really? You know what? We just got the we just got the survey for Nashville today.
+Oh, really? You know what? We just got the survey for Nashville today.
 
 [03:13:31] Caller 30 (Pat):  
 Yes.

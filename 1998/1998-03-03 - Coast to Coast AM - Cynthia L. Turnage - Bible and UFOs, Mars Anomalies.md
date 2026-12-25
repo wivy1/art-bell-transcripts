@@ -2162,7 +2162,7 @@ That's probably it.
 Okay. I mean, I can't really say one way or another if it's hollow or not. But I was kind of questioning if it was going to ring.
 
 [01:49:00] Art Bell:  
-Well, if it if it's not hollow, how could it ring? For how long, Cynthia?
+Well, if it's not hollow, how could it ring? For how long, Cynthia?
 
 [01:49:06] Cynthia L. Turnage:  
 It rang for hours. I'm not sure. I'd have to look it up, but I know it rang for quite a while.

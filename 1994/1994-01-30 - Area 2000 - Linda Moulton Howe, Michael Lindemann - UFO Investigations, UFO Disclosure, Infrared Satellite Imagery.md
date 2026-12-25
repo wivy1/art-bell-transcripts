@@ -240,7 +240,7 @@ Now this book, I don't know if they'll come to the same conclusions, but they wi
 In this volume, everything in it is firsthand testimony, photographs, scientific investigations, lab reports, documents. But it builds up over, I think, the chapters to at least a point of view that maybe even our most ancient past is somehow very relevant to what's happening today.
 
 [00:20:09] Art Bell:  
-So it's $39.95. $39.95. It's a big book. I should tell you all. This is a big book, probably double the size of a normal book, or very nearly double. And it is a compilation of a great deal of evidence. A lot of it in pictures. And I, I think it's well worth your time. And your $39.95. You ought to get hold of it.
+So it's $39.95. $39.95. It's a big book. I should tell you all. This is a big book, probably double the size of a normal book, or very nearly double. And it is a compilation of a great deal of evidence. A lot of it in pictures. And I think it's well worth your time. And your $39.95. You ought to get hold of it.
 
 And now I've got a big surprise for all of you, for fifty lucky people out there. Thanks to the Bigelow Foundation. If you call the Bigelow Foundation at nine o'clock in the morning, not before everybody, everybody starts calling early. Nine o'clock. They won't give you a book before nine o'clock.
 

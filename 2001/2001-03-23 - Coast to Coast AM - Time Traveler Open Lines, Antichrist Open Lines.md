@@ -3466,7 +3466,7 @@ How are you tonight?
 Well, that's a work in progress.
 
 [02:35:57] Caller 26:  
-I called the other night and asked you about the Robert Rate, Jonathan. I can never remember Jonathan's last name.
+I called the other night and asked you about the Robert Raith, Jonathan. I can never remember Jonathan's last name.
 
 [02:36:04] Art Bell:  
 Jonathan Reed, Doctor Jonathan Reed.

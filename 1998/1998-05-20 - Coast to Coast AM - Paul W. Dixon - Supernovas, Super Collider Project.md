@@ -1892,7 +1892,7 @@ Well, I'm not sure that I would conclude that I was being haunted on the basis o
 Or even if you don't know if it's nightmares or if you think you're asleep but you're not really asleep, how do you know? Do you know what I'm saying?
 
 [02:32:48] Art Bell:  
-I think that if you if you're not sure, then the answer is no. If you're really sure that something is going on, then you're being haunted. That's a flippant answer, but it's the best I can do. In other words, you wouldn't be wondering about it.
+I think that if you're not sure, then the answer is no. If you're really sure that something is going on, then you're being haunted. That's a flippant answer, but it's the best I can do. In other words, you wouldn't be wondering about it.
 
 [02:33:06] Caller 23:  
 Would a ghost hang on because they're pissed off at you?

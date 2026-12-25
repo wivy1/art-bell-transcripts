@@ -1131,7 +1131,7 @@ When I saw what I saw, which was a giant triangle, and it came directly over my 
 Yes, it definitely has, and I've never really heard of anybody else seeing a UFO that shape.
 
 [02:18:57] Art Bell:  
-Well, we've had almost all shapes that you can imagine. That is fairly unusual, but they've come in just about all shapes and sizes. I I'm sorry, but I wish I could say I'm in doubt, but I'm not. I've seen it myself. It what I saw was impossible. That is to say, from an earthly point of view, it was not the Air Force. It was not our military, and it certainly could not have been from this planet. So that does change your life.
+Well, we've had almost all shapes that you can imagine. That is fairly unusual, but they've come in just about all shapes and sizes. I'm sorry, but I wish I could say I'm in doubt, but I'm not. I've seen it myself. It what I saw was impossible. That is to say, from an earthly point of view, it was not the Air Force. It was not our military, and it certainly could not have been from this planet. So that does change your life.
 
 [02:19:25] Caller 21:  
 Yes, yes, it definitely does, and I don't remember hearing anything about it on the news-that was the strange part.

@@ -928,7 +928,7 @@ I listen to you.
 Maybe Ed Dames is the fun. Maybe blowing up the sun is fun. But I am very serious, and my colleagues are serious, and this is a serious investigation.
 
 [00:54:11] Art Bell:  
-Well, I give the right- I give the right answer, didn't I? 19.5.
+Well, I give the right answer, didn't I? 19.5.
 
 [00:54:14] Richard C. Hoagland:  
 It is a pattern. All codes begin in patterns. All science begins in patterns. Before you know what you're dealing with, you look for a pattern. We have found a staggering pattern that is so overwhelmingly recursive. I would please recommend that in your copious spare time, you go to the web and you download the Call from Pegasus link that we have there.

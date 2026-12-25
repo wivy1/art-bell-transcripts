@@ -191,7 +191,7 @@ David is your fiance.
 Yes.
 
 [00:27:01] Art Bell:  
-And we'll talk to him in a in a moment. But he saw it as well.
+And we'll talk to him in a moment. But he saw it as well.
 
 [00:27:05] Amy:  
 Yes.
@@ -1090,7 +1090,7 @@ Okay. How are you?
 Hey, I'm in Seattle, and I partook in the protest yesterday.
 
 [02:10:52] Art Bell:  
-Do you do you agree with me with regard to the coverage?
+Do you agree with me with regard to the coverage?
 
 [02:10:57] Caller 5:  
 I can't convey to you the way that it felt to stand at Sixth and Pine with a cross section of the United States, and I mean old and young,
@@ -1291,7 +1291,7 @@ No, there was a flyby. Oh,
 Okay, all right. Well, anyway, I don't know. Was that supposed to be it?
 
 [02:22:23] Art Bell:  
-Well, I don't know. I can sit here and speculate along with you, and I would say that it could be. I would I would call what happened in Phoenix a flyby. Wouldn't you? At least a flyby. West of the Rockies, you're on the air. Hi. I think we lost him. Hello. Now we lost him. Too bad. East of the Rockies, you're on the air. Good morning.
+Well, I don't know. I can sit here and speculate along with you, and I would say that it could be. I would call what happened in Phoenix a flyby. Wouldn't you? At least a flyby. West of the Rockies, you're on the air. Hi. I think we lost him. Hello. Now we lost him. Too bad. East of the Rockies, you're on the air. Good morning.
 
 [02:22:51] Caller 7:  
 Art.

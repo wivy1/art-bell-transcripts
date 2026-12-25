@@ -2414,7 +2414,7 @@ And for instance, when you go to you again, you know, you being a world traveler
 That is true.
 
 [02:49:29] Gerald Celente:  
-You go into a convenience store here, or any of the other places. You know, you have you know people making minimum wage, and it's a whole different it's a whole different society. Here's something that people have to that I believe you have to understand about the United States. Number one, it's not a democracy; it's a plutocracy. By definition, a plutocracy is a government controlled by the wealthy. If you or I, Art, want to run for office, or most of the people out there, we can't unless we have deep pockets like Mayor Bloomberg over here in New York, or we're going to suck up to a special interest.
+You go into a convenience store here, or any of the other places. You know, you have you know people making minimum wage, and it's a whole different society. Here's something that people have to that I believe you have to understand about the United States. Number one, it's not a democracy; it's a plutocracy. By definition, a plutocracy is a government controlled by the wealthy. If you or I, Art, want to run for office, or most of the people out there, we can't unless we have deep pockets like Mayor Bloomberg over here in New York, or we're going to suck up to a special interest.
 
 [02:50:09] Art Bell:  
 Got to do one of the above, or one of the above.

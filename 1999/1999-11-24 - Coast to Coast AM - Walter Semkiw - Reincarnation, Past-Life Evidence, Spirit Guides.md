@@ -794,7 +794,7 @@ I see. Okay. Well. All right.
 Yeah.
 
 [01:02:06] Art Bell:  
-There are there are some who don't work out that way. They're not quite so amicable at the last moment.
+There are some who don't work out that way. They're not quite so amicable at the last moment.
 
 [01:02:11] Walter Semkiw:  
 Well, unfortunately, they're going to probably have to sooner or later become amicable because that's just how it works. When you have things to work out with people, you have to come back together again. And the thing is, actually, this is an interesting issue: the whole issue of why we don't remember past lives, or why we don't remember who we were.
@@ -871,7 +871,7 @@ I know, but where is the progression? That's what is missing for me in in the co
 Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
 
 [01:17:06] Art Bell:  
-In another life, is that is that what you mean?
+In another life, is that what you mean?
 
 [01:17:08] Walter Semkiw:  
 Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you you start off where you left off, and I I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
@@ -1277,7 +1277,7 @@ Nine percent,
 And we need the structure, and children need that structure, families need the structure. So I'm not I'm not anti-religion in any way, but I think the real reason why reincarnation was taken out of the doctrines of all the great, you know, these three great religions is exactly what you're saying: is the church loses its power.
 
 [01:54:30] Art Bell:  
-And if you don't go to church, you don't put coin in the plate either. Yep. I've got several faxes here and several questions for you from listeners already, and they're just piling in. One was a valid one. Art, your guest was about to talk about why we forget from lifetime to lifetime, this conversation took a different turn. Could you please return to the question? It's a it's a very important question. Why we consciously forget from lifetime to lifetime, seemingly not taking lessons forward. Why?
+And if you don't go to church, you don't put coin in the plate either. Yep. I've got several faxes here and several questions for you from listeners already, and they're just piling in. One was a valid one. Art, your guest was about to talk about why we forget from lifetime to lifetime, this conversation took a different turn. Could you please return to the question? It's a very important question. Why we consciously forget from lifetime to lifetime, seemingly not taking lessons forward. Why?
 
 [01:55:02] Walter Semkiw:  
 Well, I mean, the it was kind of the illustration of of that I had with my ex-wife, where if I had known what was going on, I would not have suffered.
@@ -1313,7 +1313,7 @@ So that is the answer.
 Yeah, it is.
 
 [01:56:07] Art Bell:  
-That is the answer. That's why we don't remember. If we remembered, then we would we would avoid our karmic lessons.
+That is the answer. That's why we don't remember. If we remembered, then we would avoid our karmic lessons.
 
 [01:56:15] Walter Semkiw:  
 Right.
