@@ -1378,7 +1378,7 @@ So I got the chance to call you finally.
 Well, did you have any trouble with our international line?
 
 [01:14:08] Caller 18 (Salim):  
-No, no, no. That's that's the first ring.
+No, no, no. That's the first ring.
 
 [01:14:10] Art Bell:  
 The first
