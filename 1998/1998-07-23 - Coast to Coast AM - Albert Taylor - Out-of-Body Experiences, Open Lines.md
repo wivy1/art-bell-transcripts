@@ -1616,7 +1616,7 @@ Okay, real quick. What he described is extremely rare, because if someone were t
 All right, listen, my friend, your well-deserved break is underway right now. Your book comes out August 25th. You're going to have about fifteen cities or something.
 
 [01:56:35] Albert Taylor:  
-Fifteen cities. New York. You name it: Cincinnati, Detroit.
+15 cities. New York. You name it: Cincinnati, Detroit.
 
 [01:56:39] Art Bell:  
 Oh boy!

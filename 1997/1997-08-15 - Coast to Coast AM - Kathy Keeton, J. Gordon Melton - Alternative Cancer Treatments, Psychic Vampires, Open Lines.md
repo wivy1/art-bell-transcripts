@@ -260,7 +260,7 @@ No, his name is Lee Ratman. He's at Mount Sinai. He's an oncologist.
 I see,
 
 [00:13:29] Kathy Keeton:  
-And he has twenty-five patients using hydrazine, all with good good results, excellent results. And one woman in particular is seeing significant tumor reduction.
+And he has 25 patients using hydrazine, all with good good results, excellent results. And one woman in particular is seeing significant tumor reduction.
 
 [00:13:42] Art Bell:  
 Is there any specific kind of cancer that it works well against, and are there any that it does not?

@@ -278,7 +278,7 @@ We bought seventeen of your books today.
 Why would you buy seventeen?
 
 [00:34:05] Caller 3:  
-Well, I'm in the military, and sometimes we go away for quite a bit on the on carriers, and I bought seventeen books for some of the guys in the squadron.
+Well, I'm in the military, and sometimes we go away for quite a bit on the on carriers, and I bought 17 books for some of the guys in the squadron.
 
 [00:34:13] Art Bell:  
 That's really nice of you.

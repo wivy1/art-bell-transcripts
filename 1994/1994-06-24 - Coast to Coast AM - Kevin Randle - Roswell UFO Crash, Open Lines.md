@@ -3106,7 +3106,7 @@ Yeah, it's a short paragraph that describes a black triangular aerial object see
 Right.
 
 [03:09:51] Caller 42 (Mike):  
-Over thirty witnesses. They said it had bright white lights on each of its corners, with red lights in between.
+Over 30 witnesses. They said it had bright white lights on each of its corners, with red lights in between.
 
 [03:10:00] Art Bell:  
 Really?

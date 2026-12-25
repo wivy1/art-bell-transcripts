@@ -4033,7 +4033,7 @@ I I don't mean to cast aspersions on your singing ability, but bomb, bomb, bomb 
 Well, it it's something you've used a lot.
 
 [03:05:38] Art Bell:  
-Well, I use a lot of things a lot, sir. I've got about fifty songs here, so you're going to have to give me more than bong, bong, bong.
+Well, I use a lot of things a lot, sir. I've got about 50 songs here, so you're going to have to give me more than bong, bong, bong.
 
 [03:05:46] Caller 34:  
 Well, it's I wish I could. Okay, the guy that called is talked about the transmission. I'm out of Phoenix.

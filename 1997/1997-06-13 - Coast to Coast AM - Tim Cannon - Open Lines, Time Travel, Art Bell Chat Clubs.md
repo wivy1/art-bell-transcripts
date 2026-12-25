@@ -3208,7 +3208,7 @@ Well, it's about the book, and the book is about the Antichrist and the Jesuit o
 No.
 
 [03:02:21] Caller 34:  
-Well, you can hit your you know first time caller line when I give it to you because I'd love for you to check it out. That way you don't have to read the whole three hundred and twenty five pages of the book.
+Well, you can hit your you know first time caller line when I give it to you because I'd love for you to check it out. That way you don't have to read the whole 325 pages of the book.
 
 [03:02:31] Art Bell:  
 Www dot satan dot com.

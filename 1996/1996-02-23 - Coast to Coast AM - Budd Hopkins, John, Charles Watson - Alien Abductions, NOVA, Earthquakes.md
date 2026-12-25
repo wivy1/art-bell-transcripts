@@ -1107,7 +1107,7 @@ How many How many Newspapers do you write for?
 Twenty seven.
 
 [01:54:30] Art Bell:  
-Twenty seven newspapers.
+27 newspapers.
 
 [01:54:31] Charles Watson:  
 Right. And that's we have the individual seismic watch graphic, which is a local epicenter map for that region showing the seismic activity. Now we can put notable events or historic stuff or terms and things like that.

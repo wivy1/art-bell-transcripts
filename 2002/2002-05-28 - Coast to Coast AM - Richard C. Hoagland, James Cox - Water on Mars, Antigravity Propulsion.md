@@ -734,7 +734,7 @@ If anybody wants the history of this going back 20, 30 years from when I got int
 Mm-hmm. Very quickly,
 
 [00:32:12] Richard C. Hoagland:  
-And we've got a tape set. If you buy the tape set from this eight hundred number, they throw in the book for free, almost a thousand pages of what we used to know. The number is 1-800-350-4639.
+And we've got a tape set. If you buy the tape set from this eight hundred number, they throw in the book for free, almost 1,000 pages of what we used to know. The number is 1-800-350-4639.
 
 [00:32:27] Art Bell:  
 One more time.

@@ -200,7 +200,7 @@ Just, just men.
 Just men. All right, so we talk about that.
 
 [00:31:55] Caller 1 (Jim):  
-That's five thousand men.
+That's 5,000 men.
 
 [00:31:56] Art Bell:  
 About 5,000 men. Yeah. How many of those 5,000 do you think saw this, whatever it is?

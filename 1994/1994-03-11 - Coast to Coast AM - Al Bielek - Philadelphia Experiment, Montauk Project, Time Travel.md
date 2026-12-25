@@ -2023,7 +2023,7 @@ Sure.
 [02:33:16] Art Bell:  
 All right. All right. Very good. Then, then hold on. I really shouldn't have gotten into that. Let me put you on hold, and we'll get back to you in a moment.
 
-Only time to tell you, if you want a copy of this program, and it's been going on now for three hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good twenty four hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
+Only time to tell you, if you want a copy of this program, and it's been going on now for 3 hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good twenty four hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
 
 [02:34:41] Ross Mitchell (recording):  
 To talk with Art Bell, first-time callers dial 702-727-1222 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
@@ -2031,7 +2031,7 @@ To talk with Art Bell, first-time callers dial 702-727-1222 702-727-1222. This i
 [02:34:56] Art Bell:  
 And I'm Art Bell. Good morning, everybody. My guest is Al Bielek, and we'll be back to him in just a moment. A couple of items. Boy, I'll tell you, the faxes are just pouring in. The questions we'll never get to all of them, but we'll try and get to as many as we can this hour.
 
-Everybody wants to know, including the people over at Safety First who are going to order one, how to order a tape of this program. The number to call again is area code. You can call now, 24 hours a day, and order a tape. Area code 503-664-7966. That will include the first two hours, not heard everywhere, with a lot of the technical explanation of how this occurred. Area code 503-664-7966. And first of all, I guess back to Al Bielek. Al, are you there?
+Everybody wants to know, including the people over at Safety First who are going to order one, how to order a tape of this program. The number to call again is area code. You can call now, 24 hours a day, and order a tape. Area code 503-664-7966. That will include the first 2 hours, not heard everywhere, with a lot of the technical explanation of how this occurred. Area code 503-664-7966. And first of all, I guess back to Al Bielek. Al, are you there?
 
 [02:35:48] Al Bielek:  
 Yes, I am.

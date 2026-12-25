@@ -1217,7 +1217,7 @@ Why I moved the Enterprise Mission to New Mexico.
 Why, why, why?
 
 [02:14:25] Richard C. Hoagland:  
-It turns out, courtesy of one of our colleagues, Gary Tomlinson, that New Mexico is one of only two states in the entire union of fifty states where I, if I request of 2% of the elected voters, can independently and privately convene a grand jury.
+It turns out, courtesy of one of our colleagues, Gary Tomlinson, that New Mexico is one of only two states in the entire union of 50 states where I, if I request of 2% of the elected voters, can independently and privately convene a grand jury.
 
 [02:14:47] Art Bell:  
 Mm-hmm.

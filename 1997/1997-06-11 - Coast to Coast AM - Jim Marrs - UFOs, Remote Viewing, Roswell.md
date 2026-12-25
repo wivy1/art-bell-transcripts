@@ -371,7 +371,7 @@ All right, back now to Jim Marrs. Jim, your book is available in bookstores. Gen
 That's true.
 
 [00:52:34] Art Bell:  
-It's a big book, bigger than mine. I think mine's around three hundred thirty nine. Yours is over four hundred pages.
+It's a big book, bigger than mine. I think mine's around three hundred thirty nine. Yours is over 400 pages.
 
 [00:52:42] Jim Marrs:  
 Yeah, and there's still left out some things.

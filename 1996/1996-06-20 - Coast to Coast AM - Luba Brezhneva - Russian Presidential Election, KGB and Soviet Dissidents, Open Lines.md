@@ -217,7 +217,7 @@ And twenty, probably twenty-six or something like that, are surviving in some in
 I know
 
 [00:29:04] Luba Brezhneva:  
-They are twenty deaths.
+They are 20 deaths.
 
 [00:29:06] Art Bell:  
 I know.
@@ -229,13 +229,13 @@ Old women are seen selling their last skirts on the street to be able to buy som
 Wow!
 
 [00:29:37] Luba Brezhneva:  
-It's and about ninety thousand children are disappeared.
+It's and about 90,000 children are disappeared.
 
 [00:29:43] Art Bell:  
-Ninety
+90,000 children?
 
-[00:29:43] Luba Brezhneva:  
-Thousand. Ninety thousand children are disappeared, and you know how was our reaction in America when it's it happened terrible story with this sweetheart, this little girl, Poliklaz.
+[00:29:44] Luba Brezhneva:  
+90,000 children are disappeared, and you know how was our reaction in America when it's it happened terrible story with this sweetheart, this little girl, Poliklaz.
 
 [00:29:58] Art Bell:  
 Yes, of course.

@@ -2058,7 +2058,7 @@ I haven't been down yet since I started this 10 years ago, so I wouldn't be surp
 There's just a lot of I'm coming to realize like-minded, decent, loving individuals scattered about this planet Earth.
 
 [03:08:04] Whitley Strieber:  
-Listen, if you read the letters we've gotten, hundreds of thousands now over two hundred thousand letters from around this planet,
+Listen, if you read the letters we've gotten, hundreds of thousands now over 200,000 letters from around this planet,
 
 [03:08:11] Caller 14 (Andy):  
 Yeah,

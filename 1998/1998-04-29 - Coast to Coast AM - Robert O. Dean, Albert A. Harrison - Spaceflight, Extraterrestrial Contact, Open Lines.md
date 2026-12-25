@@ -50,7 +50,7 @@ It was Fox Channel 30. I don't know their.
 I mean, was it a news program or a?
 
 [00:13:19] Caller 1 (Ken):  
-It was on the main news. You know, the nightly news, ten o'clock news.
+It was on the main news. You know, the nightly news, 10 o'clock news.
 
 [00:13:23] Art Bell:  
 No kidding.

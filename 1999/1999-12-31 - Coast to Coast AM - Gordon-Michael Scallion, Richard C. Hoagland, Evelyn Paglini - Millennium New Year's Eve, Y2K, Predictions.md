@@ -197,7 +197,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:22] Art Bell:  
-Doing an all-night marathon, actually, beginning now through 3 a.m. Pacific time. It'll be an eight-hour program. Three hours with Gordon Michael Scallion, who's here right now. We'll get back to the pyramids in just a moment.
+Doing an all-night marathon, actually, beginning now through 3 a.m. Pacific time. It'll be an eight-hour program. 3 hours with Gordon Michael Scallion, who's here right now. We'll get back to the pyramids in just a moment.
 
 [00:29:47] Art Bell:  
 Back to New Hampshire and Gordon Michael Scallion. Gordon, you said an observatory.

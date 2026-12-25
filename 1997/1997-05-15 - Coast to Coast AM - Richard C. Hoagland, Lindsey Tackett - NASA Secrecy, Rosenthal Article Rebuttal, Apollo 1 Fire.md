@@ -828,7 +828,7 @@ First name, but let let us say for a second that he told you the truth, which I 
 Yes, sir.
 
 [01:21:20] Art Bell:  
-Let's say for the sake of conversation, it was one hundred. He claims that he had twenty faxes, and he had requested of NASA the very worst of what people sent. Now, does journalistic integrity require that you print a representative sample of what was received?
+Let's say for the sake of conversation, it was one hundred. He claims that he had 20 faxes, and he had requested of NASA the very worst of what people sent. Now, does journalistic integrity require that you print a representative sample of what was received?
 
 [01:21:38] Lindsey Tackett:  
 No, sir.
@@ -1538,7 +1538,7 @@ Certainly, if you're not worth the air you breathe, I guess that was a statement
 Because I am inferring here there were a significant number of Americans faxing, asking questions, and someone has decided that that should be turned off at the spigot.
 
 [02:16:50] Art Bell:  
-Well, they sure as hell wouldn't do this over one hundred faxes, would they?
+Well, they sure as hell wouldn't do this over 100 faxes, would they?
 
 [02:16:54] Richard C. Hoagland:  
 I don't think so.

@@ -347,7 +347,7 @@ The Iraqi authorities took about a hundred soldiers to a hospital in Baghdad, wh
 How many documents do you have? In other words, how much of the possible lost, ha ha, in quotes, logs might you have?
 
 [00:50:34] Joyce Riley:  
-There are a hundred pages of them. I don't have all of them, but in different places there are approximately a hundred pages of those logs.
+There are 100 pages of them. I don't have all of them, but in different places there are approximately 100 pages of those logs.
 
 [00:50:40] Art Bell:  
 And I guess you're trying to put those together.

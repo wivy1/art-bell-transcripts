@@ -1985,7 +1985,7 @@ Five CD. It's five DVDs.
 Oh my God! So you did the whole thing.
 
 [02:16:17] Stephan A. Schwartz:  
-And it totals 11 hours of programming, and it is designed to work with the four CDs to produce collectively a total course. You have 11 hours of intellectual instruction, and then you have four hours of experiential sessions.
+And it totals 11 hours of programming, and it is designed to work with the four CDs to produce collectively a total course. You have 11 hours of intellectual instruction, and then you have 4 hours of experiential sessions.
 
 [02:16:35] Art Bell:  
 Are you telling me after going through these five DVDs and CDs that you could remote view?

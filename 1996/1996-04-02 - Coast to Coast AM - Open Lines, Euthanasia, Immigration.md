@@ -1683,7 +1683,7 @@ I think my statement reflects facts. And I think if you will look at the record 
 Well,
 
 [01:57:25] Caller 23 (John):  
-I tell you what. These are juries of twelve men and women, American citizens, who have looked at the facts, then presented all the information that the that the prosecutor could present, and the defense has in every case so far won.
+I tell you what. These are juries of 12 men and women, American citizens, who have looked at the facts, then presented all the information that the that the prosecutor could present, and the defense has in every case so far won.
 
 [01:57:44] Caller 22 (Dave):  
 Like you say, so far, but there's other cases.

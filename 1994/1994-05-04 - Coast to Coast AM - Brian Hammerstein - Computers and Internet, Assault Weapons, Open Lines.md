@@ -2627,7 +2627,7 @@ Howdy.
 KPNW.
 
 [02:18:08] Art Bell:  
-Yes, sir. KPNW now carrying us after two o'clock.
+Yes, sir. KPNW now carrying us after 2 o'clock.
 
 [02:18:12] Caller 34 (James):  
 After some heavy complaining, after we got you moved earlier, now we got you kept on all night.

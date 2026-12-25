@@ -1922,10 +1922,10 @@ You can start at Radio Shack, and if you get the ham magazines, and you can find
 Yeah, and I should add that Wayne has a list of how many books now that you're crazy if you don't read.
 
 [02:05:50] Wayne Green:  
-Oh, about a hundred books.
+Oh, about 100 books.
 
 [02:05:51] Art Bell:  
-About a hundred books.
+About 100 books.
 
 [02:05:52] Wayne Green:  
 Right.

@@ -544,10 +544,10 @@ Now this is a pretty wild story, folks. Let's go back to the beginning. How many
 Fourteen.
 
 [00:45:46] Peter Davenport:  
-Fourteen witnesses,
+14 witnesses,
 
 [00:45:47] Art Bell:  
-Fourteen witnesses.
+14 witnesses.
 
 [00:45:48] Peter Davenport:  
 And we were able to interview three of them. And of course, one, a good investigator is always skeptical,
@@ -1171,7 +1171,7 @@ And wouldn't you love to know? I mean, there's got to be a paperwork trail a mil
 Yeah, of course. I don't know much about Roswell. I find some of these cases that we talk about routinely to be even more gripping, more alarming than Roswell. Let's face it, Roswell was over half a century ago.
 
 [01:24:25] Art Bell:  
-The one you just brought us comes to mind. Fourteen witnesses.
+The one you just brought us comes to mind. 14 witnesses.
 
 [01:24:28] Peter Davenport:  
 Yeah,

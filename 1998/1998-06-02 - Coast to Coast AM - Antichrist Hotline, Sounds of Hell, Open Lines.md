@@ -178,7 +178,7 @@ Right. Yes, we had a we had our primaries in several of our states also.
 Yes, I know.
 
 [00:15:47] Caller 3 (Robert):  
-And the, well, the Native American Party, as you would call it here, is getting closer. They only fell off by two hundred forty three votes this time.
+And the, well, the Native American Party, as you would call it here, is getting closer. They only fell off by 243 votes this time.
 
 [00:15:59] Art Bell:  
 Yeah, but basically, yeah, but basically, it's still the person with the most money that wins.

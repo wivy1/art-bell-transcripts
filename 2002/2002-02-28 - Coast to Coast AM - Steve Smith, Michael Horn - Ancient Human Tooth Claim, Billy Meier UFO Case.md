@@ -369,7 +369,7 @@ Well, as I was going underneath, I had an experience with my son. Who was at the
 All right, look, we're at the end of this hour, so I've got to break it off. What you need to do is contact me by email, the way the earlier gentleman did. And we'll see what we can do.
 
 [00:38:03] Art Bell:  
-Good morning, everybody. The Billy Meier UFO case is perhaps one of best known in all of ufology. Coming up in a moment is Michael Horn, co-producer of the best-selling video on the Billy Meier UFO case, The Pleiadian Connection. He's also lectured on the Meier case for public and private groups and corporate executives. His ten-page article, "Feature on the Scientific Cooperation for the Meier Case Beyond Great UFO Photos," appeared in the March 1999 issue of UFO Magazine. Michael is also the associate producer of the technical remote viewing home study course video series, teaching formerly top-secret psychic intelligence gathering technology developed by the U.S. government. Michael Horn has been researching the Billy Meier case since 1979 when he first saw the book of Billy's photographs in UFO contact from the Pleiades, Volume One, eighty-six. Michael read the earliest available English translations of the contact notes, containing two thousand pages of transcripts of Meier's ongoing conversations with his Pleiadian extraterrestrial contactee. So, coming up in a moment is Michael Horn, and we've got one whale of a recording for you. Here is Michael Horn. Michael, where are you?
+Good morning, everybody. The Billy Meier UFO case is perhaps one of best known in all of ufology. Coming up in a moment is Michael Horn, co-producer of the best-selling video on the Billy Meier UFO case, The Pleiadian Connection. He's also lectured on the Meier case for public and private groups and corporate executives. His ten-page article, "Feature on the Scientific Cooperation for the Meier Case Beyond Great UFO Photos," appeared in the March 1999 issue of UFO Magazine. Michael is also the associate producer of the technical remote viewing home study course video series, teaching formerly top-secret psychic intelligence gathering technology developed by the U.S. government. Michael Horn has been researching the Billy Meier case since 1979 when he first saw the book of Billy's photographs in UFO contact from the Pleiades, Volume One, eighty-six. Michael read the earliest available English translations of the contact notes, containing 2,000 pages of transcripts of Meier's ongoing conversations with his Pleiadian extraterrestrial contactee. So, coming up in a moment is Michael Horn, and we've got one whale of a recording for you. Here is Michael Horn. Michael, where are you?
 
 [00:39:35] Michael Horn:  
 I'm in the lovely town of Playa del Rey in California, outside of the heart of Los Angeles.
@@ -905,7 +905,7 @@ Well, you can if you go to and yet they fly. There's links to the Billy Meier si
 That which has not been translated yet?
 
 [01:29:19] Michael Horn:  
-Oh, there's over twenty thousand pages in German that haven't been translated.
+Oh, there's over 20,000 pages in German that haven't been translated.
 
 [01:29:22] Art Bell:  
 How are we eventually going to get all this? Because who is working on it?

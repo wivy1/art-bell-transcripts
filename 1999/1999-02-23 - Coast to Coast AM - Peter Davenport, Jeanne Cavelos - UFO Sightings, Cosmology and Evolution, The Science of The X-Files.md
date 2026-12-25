@@ -1671,7 +1671,7 @@ I certainly think it's arrogant to say that it can't be done.
 All right. Somebody writes: Would you mind giving us a brief explanation with regard to Star Wars of what you believe the Force is?
 
 [03:47:00] Jeanne Cavelos:  
-Well, I spent about a hundred pages in my book about it, but let me try to give you the short version.
+Well, I spent about 100 pages in my book about it, but let me try to give you the short version.
 
 [03:47:09] Art Bell:  
 Sure.

@@ -1305,7 +1305,7 @@ It's proof that the aliens operated differently two million years ago. Instead o
 [01:38:39] Art Bell:  
 Uh-huh. All right, sir. I'm converted. Thanks for the call. God. I mean, how is that supposed to prove anything? I'm very interested, of course, as you know, in looking toward trying to get proof of something. But a call like that discourages me. I mean, first of all, I don't know about what has or hasn't plowed into the Earth, but I fail to see how aliens have anything to do with it.
 
-On the other hand, listen to this story from the Herald News. Area farmers who have been swathing and baling hay in the early morning hours have had their long and tedious tasks enlivened considerably in recent weeks. Farmers from Bonanza to Klamath Falls have reported seeing unidentified flying objects overhead as they work. One rancher reportedly sighted a cylindrical object. He said was the size of a football field. There have been ten reports in the area since the early morning hours of July 31. Now, that too proves nothing, but it is very interesting. West of the Rockies, you're on the air. Hi.
+On the other hand, listen to this story from the Herald News. Area farmers who have been swathing and baling hay in the early morning hours have had their long and tedious tasks enlivened considerably in recent weeks. Farmers from Bonanza to Klamath Falls have reported seeing unidentified flying objects overhead as they work. One rancher reportedly sighted a cylindrical object. He said was the size of a football field. There have been 10 reports in the area since the early morning hours of July 31. Now, that too proves nothing, but it is very interesting. West of the Rockies, you're on the air. Hi.
 
 [01:39:55] Caller 18 (Shiloh):  
 Hello.

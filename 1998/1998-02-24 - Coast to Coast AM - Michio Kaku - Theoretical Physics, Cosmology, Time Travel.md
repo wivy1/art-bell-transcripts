@@ -1217,7 +1217,7 @@ Yes, or directly at M-K-A-K-U at AOL dot com. I know I shouldn't give this out, 
 Ah, it is. The last time you gave this out, how did you do?
 
 [01:34:24] Michio Kaku:  
-I had two hundred emails the next day.
+I had 200 emails the next day.
 
 [01:34:27] Art Bell:  
 I see.

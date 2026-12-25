@@ -908,7 +908,7 @@ Many, many. I wouldn't even suggest that I and all of our Do What Jesus Did team
 You've written how many books?
 
 [01:26:24] Bob Larson:  
-Twenty-nine books. The latest is " Shock Talk," a novel about exorcism.
+29 books. The latest is " Shock Talk," a novel about exorcism.
 
 [01:26:32] Art Bell:  
 If you were to recommend a starter book, and we've got lots of links on my page to your books, what should people begin with?

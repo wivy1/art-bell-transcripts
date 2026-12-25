@@ -788,7 +788,7 @@ Ya, fear is a pretty good deterrent.
 Yes, it is. Listen, after the top of the hour we're going to open the phone lines and we're gonna let people ask you questions but I wanted to know if there was anything you wanted, specifically, to be sure to get on the air. I know one thing I want to do, Ed, right now, thanking you for coming on the air. I know that you have released, to the world, remote viewing. You have a series of, and I've seen them so I know, incredibly well produced tapes that will teach anybody, literally, how to remote view. I do want to give you a chance to plug them. There is the first tape, the introduction tape to remote viewing. Then, there is the second phase which really gets into the meat of how to do it. How do people get these tapes? What do you recommend that they do? Begin with the first one, even now? You've got them all out, now, finally. So, do they begin with tape number one, just order that one by itself?
 
 [02:54:28] Edward A. Dames:  
-I would recommend that although, it's eight hours of instruction and that's a lot for somebody to sit through unless they really want to learn this.
+I would recommend that although, it's 8 hours of instruction and that's a lot for somebody to sit through unless they really want to learn this.
 
 [02:54:44] Art Bell:  
 Somebody sitting out there saying to themselves, right now, "It sure does sound interesting. I might like to do this." Then the first tape would be the appropriate move for them, correct?

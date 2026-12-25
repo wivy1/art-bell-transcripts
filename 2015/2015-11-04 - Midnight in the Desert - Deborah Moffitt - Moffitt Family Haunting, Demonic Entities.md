@@ -1413,7 +1413,7 @@ Okay.
 You did take pictures.
 
 [01:24:58] Deborah Moffitt:  
-So we took- during this whole, like, six-year period, we must have taken a thousand pictures.
+So we took- during this whole, like, six-year period, we must have taken 1,000 pictures.
 
 [01:25:03] Art Bell:  
 Okay.
@@ -1452,7 +1452,7 @@ Okay, and those are in your book.
 Yeah, just a hundred of them. I have hundreds more.
 
 [01:26:44] Art Bell:  
-You have a hundred pictures in the book. That's pretty darn good, I'd say.
+You have 100 pictures in the book. That's pretty darn good, I'd say.
 
 [01:26:49] Deborah Moffitt:  
 Yeah, I wanted people to see it. I wanted people to realize that you know this happened. Look, look what it did. Look how it communicated.

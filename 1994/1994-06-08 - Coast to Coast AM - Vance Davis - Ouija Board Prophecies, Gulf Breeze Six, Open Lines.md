@@ -154,7 +154,7 @@ Yes, that we have abilities that can be tracked and probably even tracked better
 Of those things that you looked at, what percentage did you find that were charlatans?
 
 [00:07:53] Vance Davis:  
-Of ten cases we reviewed, we found probably about 70%.
+Of 10 cases we reviewed, we found probably about 70%.
 
 [00:07:57] Art Bell:  
 70%.

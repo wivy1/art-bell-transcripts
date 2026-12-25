@@ -88,7 +88,7 @@ He says, "Tune in to you know," and he got it wrong because he he said Tomo.
 Well, I'm on KOMO.
 
 [00:24:02] Caller 1 (Brian):  
-I know, but not now. You're on KVI for two hours.
+I know, but not now. You're on KVI for 2 hours.
 
 [00:24:05] Art Bell:  
 Well, I believe...

@@ -4233,7 +4233,7 @@ Because I do think there will be some substantial alteration. But my predisposit
 That knowledge is power, and here we have the most extraordinary possibility for empowerment and democratization of a physics and a technology that can not only save the planet but can empower individuals that we cannot allow it to be suppressed any longer,
 
 [03:21:46] Art Bell:  
-Richard. That has to be the final word. You have been a pleasure. You've been a trooper too. This is five hours. That's a long interview, Richard. But it was worth every minute of it. Thank you, and I'll see you on Dreamland.
+Richard. That has to be the final word. You have been a pleasure. You've been a trooper too. This is 5 hours. That's a long interview, Richard. But it was worth every minute of it. Thank you, and I'll see you on Dreamland.
 
 [03:21:57] Richard C. Hoagland:  
 Okay.

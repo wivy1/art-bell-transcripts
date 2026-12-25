@@ -62,7 +62,7 @@ Exactly right.
 And I, I, I, my fax to you. What I said was that that if on a worst case scenario that you and Mr. Shramek have made an error, and if it is an error, it was an honest error. But because of the announcement, because of what the two of you have done, I think that the world as a whole has taken a much closer look at the comet Hale-Bopp, and this is absolutely, I think, a very significant heavenly body. And so, Art, I thank you, and I thank Mr. Shramek. Whether it is an error or not, I do believe that you are owed a gratitude and thanks for drawing our attention to the Hale-Bopp. Now, having intellectually said that it is possible that you are both wrong,
 
 [00:09:37] Art Bell:  
-Well, now let me stop you before you go on. It's not just Chuck Shramek and Art Bell. It's about ten separate photographs, maybe more than that. Now, from other sources, including the Hubble telescope, there have got to be at least ten photographs up there, aside from Chuck Shramek's.
+Well, now let me stop you before you go on. It's not just Chuck Shramek and Art Bell. It's about ten separate photographs, maybe more than that. Now, from other sources, including the Hubble telescope, there have got to be at least 10 photographs up there, aside from Chuck Shramek's.
 
 [00:09:57] Robert Morning Sky:  
 And you're correct. My the the starting point, I believe, for the companion phenomena had to have been Chuck Shramek and Mr. Bell. Absolutely. And that's why I extend you the thanks because you started the ball rolling. As I was going to say, having intellectually said you might have made a mistake, I also now have to say to you that having seen not only your photographs but other photographic evidence from other websites and from other sources,

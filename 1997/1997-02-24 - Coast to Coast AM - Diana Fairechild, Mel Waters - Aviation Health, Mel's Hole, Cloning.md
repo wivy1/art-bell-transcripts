@@ -839,7 +839,7 @@ Those are you know mandated rests on duty days of over 14 hours.
 Ah.
 
 [00:58:27] Diana Fairechild:  
-You know when you're- but you report to the airport two hours before takeoff, of course, and you don't get off immediately. You've got customs and everything. And so when you're on duty, you know, forty double digits, you know, 12, 13, 14, 16, 18 hours. You're on duty. You have to have a break. No one could stand up that long.
+You know when you're- but you report to the airport 2 hours before takeoff, of course, and you don't get off immediately. You've got customs and everything. And so when you're on duty, you know, forty double digits, you know, 12, 13, 14, 16, 18 hours. You're on duty. You have to have a break. No one could stand up that long.
 
 [00:58:47] Art Bell:  
 What are the statistics regarding stewardesses? I won't ask about pilots because they have the rare air, apparently. But stewardesses getting sick. There must be somebody must keep statistics.

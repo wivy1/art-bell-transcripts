@@ -1402,7 +1402,7 @@ All right, here we are again.
 Okay, and I just downloaded a couple of emails with two people telling me that it says sell the babble.
 
 [01:53:32] Art Bell:  
-Babble. I've got ten faxes here saying exactly the same thing. So I think maybe we caught you on that one.
+Babble. I've got 10 faxes here saying exactly the same thing. So I think maybe we caught you on that one.
 
 [01:53:39] David John Oates:  
 Well, I'm the first one to admit if I make a mistake.

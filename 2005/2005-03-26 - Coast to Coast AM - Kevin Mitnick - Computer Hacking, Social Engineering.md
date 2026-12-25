@@ -779,7 +779,7 @@ No, don't listen.
 Yes.
 
 [01:12:06] Art Bell:  
-You've already scared the hell out of me. Every day, I get no less than about twenty messages that say, "You've been approved for a $60,000 mortgage."
+You've already scared the hell out of me. Every day, I get no less than about 20 messages that say, "You've been approved for a $60,000 mortgage."
 
 [01:12:16] Kevin Mitnick:  
 Yeah.

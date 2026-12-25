@@ -649,7 +649,7 @@ Yeah, there was a whole range.
 There were a range, and it was even in each spiral. They were the same size, sir.
 
 [01:08:21] Colm Kelleher:  
-That's right. And the smallest was less than a foot in diameter, and we think it was in the inches diameter, and the largest was over 70 feet. Now the interesting thing also in terms of timing of this is over in the United Kingdom, because of the latitude, that the hours of darkness are not that much. In other words, six to seven hours is the best you can hope for. So if that was done during a rainy night, 409 circles in six hours, which is 360 minutes. If you do the math, it means that one circle every 48 seconds would have needed to be done without mistakes in the rain and in the
+That's right. And the smallest was less than a foot in diameter, and we think it was in the inches diameter, and the largest was over 70 feet. Now the interesting thing also in terms of timing of this is over in the United Kingdom, because of the latitude, that the hours of darkness are not that much. In other words, six to seven hours is the best you can hope for. So if that was done during a rainy night, 409 circles in 6 hours, which is 360 minutes. If you do the math, it means that one circle every 48 seconds would have needed to be done without mistakes in the rain and in the
 
 [01:09:07] Art Bell:  
 Dark.

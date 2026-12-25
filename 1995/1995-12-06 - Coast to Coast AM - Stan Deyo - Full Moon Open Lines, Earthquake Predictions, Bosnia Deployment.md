@@ -2311,7 +2311,7 @@ I never realized the amount of damage it was done.
 It was unbelievable.
 
 [02:34:48] Caller 37:  
-Fifty-five thousand buildings destroyed.
+55,000 buildings destroyed.
 
 [02:34:51] Art Bell:  
 Yes. And the thing that people need to understand when we're talking about the impact of a eight point quake is that was I'm trying to recall it was seven point two or

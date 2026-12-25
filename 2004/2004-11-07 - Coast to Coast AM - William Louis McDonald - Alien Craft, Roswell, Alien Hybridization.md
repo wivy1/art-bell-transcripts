@@ -790,7 +790,7 @@ We are livestock, and you wouldn't believe the Bible verse emails that I get eve
 Is that they send you Bible verses?
 
 [01:15:23] William Louis McDonald:  
-Oh boy, I've probably got a hundred emails right now from different people with Bible quotes. They're coming through as I watch.
+Oh boy, I've probably got 100 emails right now from different people with Bible quotes. They're coming through as I watch.
 
 [01:15:32] Art Bell:  
 Oh really?

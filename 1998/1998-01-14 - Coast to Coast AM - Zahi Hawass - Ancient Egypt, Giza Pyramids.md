@@ -248,7 +248,7 @@ No, I can't. But I can explain to them my point of view. I can tell them why I d
 One vote. And if you.
 
 [00:18:51] Zahi Hawass:  
-With more than thirty votes.
+With more than 30 votes.
 
 [00:18:53] Art Bell:  
 And is it democratic? In other words, is it majority rules, or if you vote no, I have heard that usually the answer is going to be no.

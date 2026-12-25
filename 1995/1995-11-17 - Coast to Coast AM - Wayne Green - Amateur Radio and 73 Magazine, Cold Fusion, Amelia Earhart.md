@@ -1312,7 +1312,7 @@ Yes, you can order through 800-274-7373.
 Okay, and what is it they can order? Okay,
 
 [01:25:13] Wayne Green:  
-We have Wayne Green's recommended book list, which has forty nine books that you're crazy if you don't read, and that's 2 bucks just to cover the handling and shipping.
+We have Wayne Green's recommended book list, which has 49 books that you're crazy if you don't read, and that's 2 bucks just to cover the handling and shipping.
 
 [01:25:24] Art Bell:  
 Right.

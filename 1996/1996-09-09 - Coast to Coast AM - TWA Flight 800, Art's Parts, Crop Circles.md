@@ -2556,7 +2556,7 @@ Well, I wouldn't let you do that.
 I know you wouldn't because you don't want the truth out. You people are.
 
 [02:25:19] Art Bell:  
-But Harry Browne ought to be allowed into the debates if he's if he's in all fifty states, which he is. Then
+But Harry Browne ought to be allowed into the debates if he's if he's in all 50 states, which he is. Then
 
 [02:25:24] Caller 32 (Socialist from Kansas City):  
 I ought to be able to debate Harry Browne then.

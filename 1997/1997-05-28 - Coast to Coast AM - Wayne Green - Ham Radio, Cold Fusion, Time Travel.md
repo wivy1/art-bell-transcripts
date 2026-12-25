@@ -1803,7 +1803,7 @@ Well, okay. In that case, then let us go to great pains. Have you all got your p
 I want to help them to be healthy. I want to help them to make money, and I have the keys to it. And I just, golly, it's hard to get people to do things.
 
 [01:50:14] Art Bell:  
-I know, and they will get a list back of at least a hundred books. All right. Address, please.
+I know, and they will get a list back of at least 100 books. All right. Address, please.
 
 [01:50:17] Wayne Green:  
 Wayne Green, Peterborough, New Hampshire.

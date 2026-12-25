@@ -3102,7 +3102,7 @@ And I'd like to know if there's anything new going on. So if you could talk abou
 No, nothing I'm aware of.
 
 [02:10:42] Caller 40 (Don):  
-Okay, because you know we didn't get the first two hours out here, so I wasn't sure if something came up.
+Okay, because you know we didn't get the first 2 hours out here, so I wasn't sure if something came up.
 
 [02:10:46] Art Bell:  
 Oh, I see. No, nothing I know of.

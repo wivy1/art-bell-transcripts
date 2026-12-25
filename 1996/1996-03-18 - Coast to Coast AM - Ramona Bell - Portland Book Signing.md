@@ -61,7 +61,7 @@ In the reports, are we signed over 2,000 books?
 Over 2,000. It was more than
 
 [00:05:24] Art Bell:  
-2,100. Yeah, there were well 2,100. So yeah, actually signed. And then I'm once again apologize to anybody's out there after four o'clock because the convention authority said at four o'clock. Look, we're sorry. We've never had anything like this. We can't believe what's going on.
+2,100. Yeah, there were well 2,100. So yeah, actually signed. And then I'm once again apologize to anybody's out there after 4 o'clock because the convention authority said at 4 o'clock. Look, we're sorry. We've never had anything like this. We can't believe what's going on.
 
 [00:05:43] Ramona Bell:  
 And it's getting out of hand.

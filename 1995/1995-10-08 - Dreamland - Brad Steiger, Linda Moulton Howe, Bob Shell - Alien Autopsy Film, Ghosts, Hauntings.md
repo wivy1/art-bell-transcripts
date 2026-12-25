@@ -213,7 +213,7 @@ And the world famous Brad Steiger. Brad, welcome to the program.
 First, thank you, Art. Pleasure to be with you.
 
 [00:18:10] Art Bell:  
-Brad, have you really written over a hundred books?
+Brad, have you really written over 100 books?
 
 [00:18:13] Brad Steiger:  
 This book is number 134.

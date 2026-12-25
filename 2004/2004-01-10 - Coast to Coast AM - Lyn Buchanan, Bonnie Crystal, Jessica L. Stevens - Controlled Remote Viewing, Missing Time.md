@@ -1292,7 +1292,7 @@ Yes, I've been doing things like that most of my life.
 Why were you that angry?
 
 [01:30:25] Lyn Buchanan:  
-I had written a computer program, and this other guy had trashed it on the day that I was to show it to the generals of all of the twelve nations who had equipment and operations there where we worked.
+I had written a computer program, and this other guy had trashed it on the day that I was to show it to the generals of all of the 12 nations who had equipment and operations there where we worked.
 
 [01:30:48] Art Bell:  
 He destroyed the program.

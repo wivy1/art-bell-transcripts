@@ -1497,7 +1497,7 @@ Okay, let's try to address that.
 Let's try.
 
 [02:11:29] Carl Edward Baugh:  
-The closer to creation we get, the better is the genetic information of humankind and all living systems. In fact, the Jewish traditions say that Adam and Eve had fifty-six children. I don't know how many they had, but that's traditional.
+The closer to creation we get, the better is the genetic information of humankind and all living systems. In fact, the Jewish traditions say that Adam and Eve had 56 children. I don't know how many they had, but that's traditional.
 
 [02:11:48] Art Bell:  
 Okay.

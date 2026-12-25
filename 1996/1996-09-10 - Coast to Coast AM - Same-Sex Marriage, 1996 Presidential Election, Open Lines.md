@@ -91,7 +91,7 @@ Yeah. Well, you know, another thing I don't understand all this publicity about 
 I'll tell you. Probably Perot has a better case to be in the debates than does Harry Browne, both are in all 50 states. That's one measure. Another'd be federal matching funds.
 
 [00:27:52] Caller 1 (Stu):  
-Well, no, no, no. Ross Perot's not in all fifty states.
+Well, no, no, no. Ross Perot's not in all 50 states.
 
 [00:27:55] Art Bell:  
 I believe he is.

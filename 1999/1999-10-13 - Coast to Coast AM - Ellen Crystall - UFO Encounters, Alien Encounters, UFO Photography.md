@@ -678,7 +678,7 @@ Crystal. Good. All right. Well, she's
 European. Tend to say crystal.
 
 [01:01:30] Art Bell:  
-I see. Anyway, you've been photographing, it says, UFOs since 1971, and you have two thousand photographs. Two thousand photographs of UFOs. Is that right?
+I see. Anyway, you've been photographing, it says, UFOs since 1971, and you have 2,000 photographs. Two thousand photographs of UFOs. Is that right?
 
 [01:01:43] Ellen Crystall:  
 Right.
@@ -1879,7 +1879,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 [02:23:29] Art Bell:  
 Would you knock on a spacecraft? Well, Dr. Ellen Crystall was going to do that, but actually she had an even closer encounter with a being. And actually, we were talking about the possibility of this meeting thing. You know, you hear a lot of stories, abduction stories, and when we get back, that's where we're going to pick up.
 
-Well, Dr. Ellen Crystall is obviously a good sport, as well as an interesting person, and she has been investigating UFOs for years. Two thousand photographs, personal encounters with UFOs, a photograph of one of the aliens, not quite accurate but close. The book called Silent Invasion. You can get it on my website, through `Amazon.com`, or we'll talk about I guess how you can get it otherwise. But I was asking about the breeding thing. You know, I mean, it's long been known that they favor Earth women and that sort of thing, and that they may be coming after our genes or whatever. And you said, well, they're not doing a very good job of it or something. That made me think. Well, does this mean it was like an unsatisfactory encounter that you had, or none at all?
+Well, Dr. Ellen Crystall is obviously a good sport, as well as an interesting person, and she has been investigating UFOs for years. 2,000 photographs, personal encounters with UFOs, a photograph of one of the aliens, not quite accurate but close. The book called Silent Invasion. You can get it on my website, through `Amazon.com`, or we'll talk about I guess how you can get it otherwise. But I was asking about the breeding thing. You know, I mean, it's long been known that they favor Earth women and that sort of thing, and that they may be coming after our genes or whatever. And you said, well, they're not doing a very good job of it or something. That made me think. Well, does this mean it was like an unsatisfactory encounter that you had, or none at all?
 
 [02:27:32] Ellen Crystall:  
 As far as oh, let me just say that Silent Invasion is also it's in stores, but it might not be on the shelf. So you have to ask, and they'll order it.

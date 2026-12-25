@@ -56,7 +56,7 @@ Well, it's really, really quite simple. First, let's describe the statistical co
 Yes,
 
 [00:11:29] Stan Tenen:  
-And write down a letter, and then they count another ten letters and write down the letter that occurred there.
+And write down a letter, and then they count another 10 letters and write down the letter that occurred there.
 
 [00:11:35] Art Bell:  
 Right.

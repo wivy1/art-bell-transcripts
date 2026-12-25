@@ -337,7 +337,7 @@ The World Health Organization estimated somewhere between four thousand to nine 
 
 But what they also found out was that, and I can't remember the exact number, but it was in the thousands of people who were evacuated from the area have died as a result of substance abuse or depression, anxiety, suicide, and things like that. You know, basically, they felt that the mental stress from the accident was just as great, if not greater, than the actual the cancers caused by the radiation.
 
-And what I thought was the most appalling statistic from that was that significantly over a hundred thousand women had abortions unnecessarily because they were exposed to radiation from the accident, not enough to cause any reproductive problems, but their doctors yeah, but they were scared, and their doctors didn't know enough to say no, you don't have to worry about it. And I think from that perspective, we can say that misinformation and unwarranted fears were far more deadly than the accident itself.
+And what I thought was the most appalling statistic from that was that significantly over 100,000 women had abortions unnecessarily because they were exposed to radiation from the accident, not enough to cause any reproductive problems, but their doctors yeah, but they were scared, and their doctors didn't know enough to say no, you don't have to worry about it. And I think from that perspective, we can say that misinformation and unwarranted fears were far more deadly than the accident itself.
 
 [00:43:29] Art Bell:  
 All right, back to Japan. How far did radioactive contamination spread from the site itself?

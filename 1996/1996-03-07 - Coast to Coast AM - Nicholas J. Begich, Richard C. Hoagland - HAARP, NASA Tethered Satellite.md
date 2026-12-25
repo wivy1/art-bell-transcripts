@@ -190,7 +190,7 @@ Oh yes. it's in a pile of papers about a mile high. I'll see if I can dredge it 
 They're all they're all wanting it, Art.
 
 [00:45:40] Art Bell:  
-I know, I know, I know, I know. I'll see what I can do. I can't make any promises. I've got about a thousand faxes here that have come in, so I'll try and go through at the top of the hour and dredge it out.
+I know, I know, I know, I know. I'll see what I can do. I can't make any promises. I've got about 1,000 faxes here that have come in, so I'll try and go through at the top of the hour and dredge it out.
 
 [00:45:53] Caller 1 (Nighthawk):  
 Very good. All right, thank you.

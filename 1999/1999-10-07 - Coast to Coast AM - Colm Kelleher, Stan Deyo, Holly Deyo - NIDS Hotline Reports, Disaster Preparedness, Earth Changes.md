@@ -263,7 +263,7 @@ That's right.
 That can then be correlated by computer.
 
 [00:27:57] Colm Kelleher:  
-Right, and right now from the hotline data, which we just started a couple of weeks ago, we've already with you know we've returned phone calls and begun preliminary investigations on about fifty of the seventy cases that came in.
+Right, and right now from the hotline data, which we just started a couple of weeks ago, we've already with you know we've returned phone calls and begun preliminary investigations on about fifty of the 70 cases that came in.
 
 [00:28:12] Art Bell:  
 Wow!

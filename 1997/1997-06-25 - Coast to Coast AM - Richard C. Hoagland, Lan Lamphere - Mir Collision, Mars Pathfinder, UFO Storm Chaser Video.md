@@ -47,7 +47,7 @@ And Mike sends his kind regards. He keeps asking me. He says, "Don't you love me
 Uh huh. Well, I mean, you're awake during my show.
 
 [00:13:28] Richard C. Hoagland:  
-That's what I told what I told him. No, Mike and I have gone back about 10 years. Yes, you know I've known Mike and done probably oh maybe five hundred shows on the update of the investigation as we've gone forward.
+That's what I told what I told him. No, Mike and I have gone back about 10 years. Yes, you know I've known Mike and done probably oh maybe 500 shows on the update of the investigation as we've gone forward.
 
 [00:13:41] Art Bell:  
 Sure.

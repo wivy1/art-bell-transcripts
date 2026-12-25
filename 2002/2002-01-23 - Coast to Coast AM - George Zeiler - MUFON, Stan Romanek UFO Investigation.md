@@ -491,7 +491,7 @@ Right, so it's just something that's close.
 It's and you know, it's as close as you're going to get. I mean, it's one of the few out of thousands. Can you really give you that up close look?
 
 [00:54:22] Art Bell:  
-Exactly. All right. So, you've interviewed at least some portion of the fifty witnesses connected with this, right?
+Exactly. All right. So, you've interviewed at least some portion of the 50 witnesses connected with this, right?
 
 [00:54:30] George Zeiler:  
 That's correct.
@@ -1199,7 +1199,7 @@ Buckley.
 Either means that, or it means that you simply couldn't get the reports.
 
 [01:53:14] George Zeiler:  
-Well, I had eleven witnesses that said that they had called Buckley to report it,
+Well, I had 11 witnesses that said that they had called Buckley to report it,
 
 [01:53:19] Art Bell:  
 And Buckley said nobody reported it.

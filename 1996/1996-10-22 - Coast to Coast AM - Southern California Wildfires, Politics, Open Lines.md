@@ -3540,7 +3540,7 @@ Well, I don't know what station you're listening to.
 The one you're on now. I'm
 
 [02:34:26] Art Bell:  
-On three hundred stations, ma'am.
+On 300 stations, ma'am.
 
 [02:34:28] Caller 50:  
 Well, I know I mean. Oh, I'm in Las Vegas.

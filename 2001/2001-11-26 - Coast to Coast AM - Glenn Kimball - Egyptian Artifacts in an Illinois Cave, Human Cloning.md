@@ -2393,7 +2393,7 @@ Only two of which were actually entered the cave itself. The other two were mere
 So, the number of people who are aware of what happened then and who were part of it would be few indeed. So, calling for someone to come forward would be useless, eh?
 
 [02:11:35] Glenn Kimball:  
-And not necessarily because they left widows, and the widows have handed us three thousand pictures and told us the stories.
+And not necessarily because they left widows, and the widows have handed us 3,000 pictures and told us the stories.
 
 [02:11:47] Art Bell:  
 Really?

@@ -245,7 +245,7 @@ No,
 Even a guess, Frances.
 
 [00:31:12] Frances Barwood:  
-It's just been really strange. An awful lot of people, like I said, not only called me, but Channel Three had seventy calls in a half hour. KFYI, which is a station we get you on,
+It's just been really strange. An awful lot of people, like I said, not only called me, but Channel Three had 70 calls in a half hour. KFYI, which is a station we get you on,
 
 [00:31:27] Art Bell:  
 Right?
@@ -1589,7 +1589,7 @@ Okay, well, four days ago, I have these really incredible lucid dreams, and I wa
 Darn, because I would sure like to know. And yeah, and Whitley, that brings up a subject I want to cover with you.
 
 [02:50:11] Whitley Strieber:  
-Well, it's interesting that between my wife and I, we've read over two hundred thousand letters.
+Well, it's interesting that between my wife and I, we've read over 200,000 letters.
 
 [02:50:17] Art Bell:  
 Wow, a lot of letters! Wow, it's a lot of letters in 10 years.

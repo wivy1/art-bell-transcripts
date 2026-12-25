@@ -1034,7 +1034,7 @@ How many thousand faxes went?
 Twenty thousand.
 
 [02:12:27] Art Bell:  
-Twenty thousand faxes. Okay, John. If you could talk to, I don't know, maybe Dr. Greer for example, and you were to sit down with Dr. Greer and talk to him about what he's doing, what would you say to him?
+20,000 faxes. Okay, John. If you could talk to, I don't know, maybe Dr. Greer for example, and you were to sit down with Dr. Greer and talk to him about what he's doing, what would you say to him?
 
 [02:12:45] John Lear:  
 Now, Dr. Greer, is he the Disclosure Project?

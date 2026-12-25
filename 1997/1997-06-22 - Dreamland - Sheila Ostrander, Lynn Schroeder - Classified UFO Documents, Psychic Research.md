@@ -353,7 +353,7 @@ It's a pretty good-sized book, isn't it?
 Yeah, it is.
 
 [00:30:08] Art Bell:  
-Almost four what? Four hundred pages?
+Almost four what? 400 pages?
 
 [00:30:10] Lynn Schroeder:  
 Yeah, you're really getting two for the price of one.
