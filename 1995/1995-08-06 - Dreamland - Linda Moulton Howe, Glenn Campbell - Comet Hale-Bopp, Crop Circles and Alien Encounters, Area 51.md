@@ -1040,10 +1040,7 @@ Well, this is standard logic, is what it is.
 All right, east of the Rockies, you're on the air with Glenn Campbell. Hi.
 
 [01:20:30] Caller 5:  
-Hi, Art. Hi, Glenn. I'd like to
-
-[01:20:32] Caller 5:  
-Talk about the aliens because I'm pretty much convinced that the that the UFOs are either, you know, U.S. or maybe possibly Russian military planes. So in the Bible, in the Apocalypse of the Catholic Bible, Psalms, chapter, I mean, chapter 16.
+Hi, Art. Hi, Glenn. I'd like to talk about the aliens because I'm pretty much convinced that the that the UFOs are either, you know, U.S. or maybe possibly Russian military planes. So in the Bible, in the Apocalypse of the Catholic Bible, Psalms, chapter, I mean, chapter 16.
 
 [01:20:52] Art Bell:  
 No, no, no, no. We don't. No, no, no. Sorry, we don't allow that on this program. Thanks for the call. West of the Rockies, you're on the air with Glenn Campbell. Hi.

@@ -1228,12 +1228,9 @@ That wasn't an upset at all. Everybody expected the Republicans to do very well.
 West of the Rockies, you're on the air. Hi. Hello there.
 
 [01:18:14] Caller 13 (Marie):  
-Yes.
+Yes, hello.
 
 [01:18:15] Art Bell:  
-Hello.
-
-[01:18:15] Caller 13 (Marie):  
 Hello.
 
 [01:18:15] Caller 13 (Marie):  

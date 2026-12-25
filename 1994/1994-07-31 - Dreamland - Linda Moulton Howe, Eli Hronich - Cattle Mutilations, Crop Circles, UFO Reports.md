@@ -404,11 +404,11 @@ Yes, I remember, and I think you're going to try to get me some photos.
 [00:47:23] Caller 1 (Denise):  
 Yes, and they should be back Tuesday, and then they'll be out to you and to Mr. Bell.
 
-[00:47:30] Linda Moulton Howe:  
-Wonderful. That's
+[00:47:30] Art Bell:  
+Wonderful.
 
 [00:47:31] Linda Moulton Howe:  
-Great. And is this a story that, depending upon how everything looks in the further discussion, we might be able to report some excerpts from it on the air later on?
+That's great. And is this a story that, depending upon how everything looks in the further discussion, we might be able to report some excerpts from it on the air later on?
 
 [00:47:41] Caller 1 (Denise):  
 That will be fine.

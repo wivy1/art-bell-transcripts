@@ -1231,10 +1231,10 @@ Otherwise, do you do anything about that?
 Well, he's already said everything that you know that that that is true. I mean, that that yes, that's been been happening for a long time. Yeah, that's part of the process, just like the crop circles are. The crop circles, from my percept perception, are like musical instruments being played on the planet. They're like they're like activating the cellular structure of the planet and changing it.
 
 [01:08:47] Art Bell:  
-Do you know what they mean? I
+Do you know what they mean?
 
 [01:08:49] Joy Gilbert:  
-Know what they mean in terms of what they're doing, what their effect is in terms of yeah. I know what they mean in terms of their effect.
+I know what they mean in terms of what they're doing, what their effect is in terms of yeah. I know what they mean in terms of their effect.
 
 [01:08:57] Art Bell:  
 All right, all right.

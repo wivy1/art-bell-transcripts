@@ -610,10 +610,7 @@ Well, I will tell you this: that what my experience has led me to is the realiza
 Most of us feel it. It's yeah. It's hard to express. You just feel that relationship.
 
 [00:55:44] Whitley Strieber:  
-You sure do. And
-
-[00:55:45] Whitley Strieber:  
-I mean, I think that this that this being has is is creating companions. I mean, it's alone, and it wants companionship, and that's what we're all about.
+You sure do. And I mean, I think that this that this being has is is creating companions. I mean, it's alone, and it wants companionship, and that's what we're all about.
 
 [00:55:56] Art Bell:  
 Huh. That is. I wonder when we graduate to companionship status.

@@ -211,10 +211,10 @@ Working? Yes, it works. It doesn't mean that the little creatures don't get thro
 In a perfect world, I guess they would be searching every car, wouldn't they? Why? I don't know about that. I don't want to live in a police state. Well, right, but I meant scientifically pure. Sure, okay. I'm sorry. I didn't mean socially or politically pure. Yeah, scientifically, you'd have to have some sort of scientific
 
 [00:11:14] Ken Goddard:  
-Instrument that would detect all these things. Yeah, I guess we can't even make things that'll detect explosives reliably. I
+Instrument that would detect all these things. Yeah, I guess we can't even make things that'll detect explosives reliably.
 
 [00:11:22] Art Bell:  
-Know. West of the Rockies, you're on the air with Ken Goddard. Hello.
+I know. West of the Rockies, you're on the air with Ken Goddard. Hello.
 
 [00:11:25] Caller 3:  
 Hello. Are you coming to Portland all by yourself?
@@ -1121,10 +1121,10 @@ Maybe the ultraviolet.
 Sure.
 
 [01:05:51] Art Bell:  
-Whatever. Shouldn't we be reasonably concerned about something like this? I
+Whatever. Shouldn't we be reasonably concerned about something like this?
 
 [01:05:58] Ken Goddard:  
-Think there's a bunch of things we need to be concerned about. I don't want to live my life in paranoia. I may change my mind after being on the show this evening. I think we have to. We've got to go forward as humans. We've got to live our lives as best we can. I think it's good that we're cognizant of these things. There's a lot of things that we may not feel do much about, other than just social awareness. You know the what, chlorofluorocarbons, things of that sort. There's some things we can do if we recognize they're a problem.
+I think there's a bunch of things we need to be concerned about. I don't want to live my life in paranoia. I may change my mind after being on the show this evening. I think we have to. We've got to go forward as humans. We've got to live our lives as best we can. I think it's good that we're cognizant of these things. There's a lot of things that we may not feel do much about, other than just social awareness. You know the what, chlorofluorocarbons, things of that sort. There's some things we can do if we recognize they're a problem.
 
 [01:06:34] Art Bell:  
 All right, you're up in Oregon. One of the biggest battles we've ever had was over the spotted owl.

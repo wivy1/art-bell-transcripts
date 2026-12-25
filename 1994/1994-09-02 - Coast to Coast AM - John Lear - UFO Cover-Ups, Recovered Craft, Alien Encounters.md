@@ -573,10 +573,10 @@ Yeah, I understand. Then I think it was an incident that had a lot of influence 
 [00:53:56] John Lear:  
 Yeah, Bentwaters occurred during three days in the end of December, we have a United States Air Force base about 70 miles northeast of London called Bentwaters. At that time, I think it still is an A-10 base, the Warthog tank killer, and very strange things happened during those three days, culminating with the- It wasn't a landing; it was an appearance of a very weird aircraft, witnessed by General Gordon Williams, who was the base commander, Major Ted Conrad, Colonel Chuck Hall, Larry Warren, and a few others. But at any rate, the incident did occur, but it was just a story as far as I was concerned.
 
-Many pilots had heard it, and in 1985, I ran into a friend here in Las Vegas, an Air Force friend that I knew in Laos, and he was transferring from the regular Air Force to the Guard, and he came over to the house, and we started talking about stuff. And I mentioned, you know, I asked where he'd been based. He mentioned Bentwaters, and I said, "Oh, that's supposedly where that saucer landed in 1980." He said, "No, John, not supposedly. It did." He said, "I didn't see it because I was confined to quarters. But I know the guys who did," and he, and he said, "I'll give you their names." And I said, Wait a minute, you're telling me this stuff is real that there are flying saucers? Because at this time, I had no no real interest in this stuff. My interest was in spy planes, SR-71s, U-2s. I
+Many pilots had heard it, and in 1985, I ran into a friend here in Las Vegas, an Air Force friend that I knew in Laos, and he was transferring from the regular Air Force to the Guard, and he came over to the house, and we started talking about stuff. And I mentioned, you know, I asked where he'd been based. He mentioned Bentwaters, and I said, "Oh, that's supposedly where that saucer landed in 1980." He said, "No, John, not supposedly. It did." He said, "I didn't see it because I was confined to quarters. But I know the guys who did," and he, and he said, "I'll give you their names." And I said, Wait a minute, you're telling me this stuff is real that there are flying saucers? Because at this time, I had no no real interest in this stuff. My interest was in spy planes, SR-71s, U-2s.
 
 [00:55:28] Art Bell:  
-Understand. What about your dad, John? I know your dad had great abiding interest in all of this. Didn't any of that rub off on you, or did did was it self-ignited?
+I understand. What about your dad, John? I know your dad had great abiding interest in all of this. Didn't any of that rub off on you, or did did was it self-ignited?
 
 [00:55:37] John Lear:  
 No, because there was just there was no proof. He was certain that they existed, and now that I look back, it's because of who his friends were. He was friends with General Vandenberg, who was first head of the CIA and original member of MJ-12. He was very very close friends with Jimmy Doolittle, who was up to his eyeballs in this alien stuff.
@@ -697,10 +697,10 @@ Well, I first heard about it in 1987 when the Channel Four, I believe it was dow
 There was no doubt in my mind that that from the videotape that this thing occurred, but there was so so many people jumped on it as a hoax, and they just did backflips to try and prove it was a hoax. But in my opinion, it was not. It was it was a true thing, and Ed Walters just took a tremendous amount of flak over the years for showing this film and for saying the things he did. But I believe him a hundred percent.
 
 [01:06:01] Art Bell:  
-He's not easy to get as an interviewee. I've tried to get Ed Walters a few times, and he's somewhat cantankerous and not very interested in publicity. Is that your take? I
+He's not easy to get as an interviewee. I've tried to get Ed Walters a few times, and he's somewhat cantankerous and not very interested in publicity. Is that your take?
 
 [01:06:14] John Lear:  
-Would. I would be too if I had undergone what he did. I mean, he just took. It was merciless.
+I would. I would be too if I had undergone what he did. I mean, he just took. It was merciless.
 
 [01:06:22] Art Bell:  
 Wasn't there something about somebody who supposedly found a model in a in a house that Walters had rented or something or another? I, I can't-

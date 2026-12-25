@@ -3140,10 +3140,10 @@ Which they do routinely,
 Yes, for what they call flat field frame,
 
 [03:11:41] Art Bell:  
-They can sure point at the moon. They
+They can sure point at the moon.
 
 [03:11:42] Richard C. Hoagland:  
-Can sure point it, so they’re lying to us, and we've caught them in the lie. It's not that I haven't asked the question, sir. It's that NASA, your friendly local space agency, taking your money, is not telling you the truth.
+They can sure point it, so they’re lying to us, and we've caught them in the lie. It's not that I haven't asked the question, sir. It's that NASA, your friendly local space agency, taking your money, is not telling you the truth.
 
 [03:11:56] Art Bell:  
 Because they don't want to point at the moon.

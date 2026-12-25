@@ -454,10 +454,10 @@ These are the types of trades that you'll be able to take advantage of if you've
 You've got a number people can call.
 
 [00:36:10] Andrew Gause:  
-Oh sure. If you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation 2000, The Truth About Money, and Denominating Your Wealth. Now you can get these four booklets by calling me at 1-800-468-2646. There are operators standing by. That's 800-468-2646. And just mention that you heard it on Art Bell's show. All
+Oh sure. If you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation 2000, The Truth About Money, and Denominating Your Wealth. Now you can get these four booklets by calling me at 1-800-468-2646. There are operators standing by. That's 800-468-2646. And just mention that you heard it on Art Bell's show.
 
 [00:36:38] Art Bell:  
-Right, that's excellent. Well, see now there there goes your phone. They. I want to know about the new money, and this is an area of your expertise.
+All right, that's excellent. Well, see now there there goes your phone. They. I want to know about the new money, and this is an area of your expertise.
 
 [00:36:49] Andrew Gause:  
 Sure, wrote an article about it for the New England Times.

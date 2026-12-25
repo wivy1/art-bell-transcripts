@@ -313,7 +313,7 @@ All right, stay right there. Remain optimistic through the break, and we will co
 [00:23:44] Brian Kaplan:  
 Your forecast for this afternoon: a mix of sun and clouds, high of 59, and for Wednesday night, clear, low of 35. Right now, it's 65 degrees right here at the studios of Talk Radio 710 KCMO. I'm Brian Kaplan. Kansas City talks with Hickman and Doyle coming up this morning at five on Talk Radio 710 KCMO.
 
-[00:24:44] Ross Mitchell:  
+[00:24:44] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:25:21] Art Bell:  
@@ -1033,7 +1033,7 @@ Well, I know what it means to me.
 [01:33:35] Howard Bloom:  
 What do you think it means to them? Okay, I'll give you. I'll tell you. To them, unjust and tyrannical means
 
-[01:35:51] Ross Mitchell:  
+[01:35:51] Ross Mitchell (recording):  
 First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:36:21] Art Bell:  
@@ -1287,7 +1287,7 @@ Well, the evolution in this process comes from the fact, and this is an unfortun
 [01:58:07] Art Bell:  
 They absolutely did. Hold on, hold on, Howard. We're at the bottom of this hour. He's absolutely right. I mean, we are doing, and I am too. We are doing right what we've always done in all the world's histories, from the tribes to the cities, to the nation states, to the approaching the one worldness or whatever it is that's coming. It's still Howard
 
-[02:00:08] Ross Mitchell:  
+[02:00:08] Ross Mitchell (recording):  
 First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:38] Art Bell:  
@@ -1602,7 +1602,7 @@ That's always a pleasure.
 [02:21:55] Art Bell:  
 All right, good. Because I want to take some calls. So hold it right there. All right, Howard Bloom is my guest.
 
-[02:23:14] Ross Mitchell:  
+[02:23:14] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:24:18] Art Bell:  

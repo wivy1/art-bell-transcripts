@@ -1057,10 +1057,10 @@ And that their phone, all they're doing is answering the phones for the next wee
 It is a little bit of that, Chris.
 
 [01:13:46] Christopher Ruddy:  
-You know, I'm overstating it slightly here, but the point is that here you had a major news event that took place. A prestigious financial newsletter held a conference. A preeminent expert. They used more examples and exemplars than the government did. They demonstrated how the government did not handle it properly. They demonstrated why it was a forgery over ten separate different points, yet, and yet, and yet, it was not on the top of the news. It's not on the top of the newspapers. AP ran it in two or three paragraphs at the end of its story. I
+You know, I'm overstating it slightly here, but the point is that here you had a major news event that took place. A prestigious financial newsletter held a conference. A preeminent expert. They used more examples and exemplars than the government did. They demonstrated how the government did not handle it properly. They demonstrated why it was a forgery over ten separate different points, yet, and yet, and yet, it was not on the top of the news. It's not on the top of the newspapers. AP ran it in two or three paragraphs at the end of its story.
 
 [01:14:27] Art Bell:  
-Want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to to that level, I just don't see how they can ignore this.
+I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to to that level, I just don't see how they can ignore this.
 
 [01:15:01] Christopher Ruddy:  
 Well, let's get something straight. Truth is not Republican or Democrat. One of the reasons why I think we're not having progress as much progress as we should in getting to the bottom of the Foster case.

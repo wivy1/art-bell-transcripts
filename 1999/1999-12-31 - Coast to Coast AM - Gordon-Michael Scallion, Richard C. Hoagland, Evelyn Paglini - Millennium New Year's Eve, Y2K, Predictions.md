@@ -263,10 +263,10 @@ In other words, if we can't get a meter on it, we don't want it.
 Right.
 
 [00:38:41] Art Bell:  
-You
+You know what?
 
 [00:38:41] Gordon-Michael Scallion:  
-Know what? Technology has been. You know, my my sources tell me that technology is better he discovered and it's been in use now for thirty, forty years.
+Technology has been. You know, my my sources tell me that technology is better he discovered and it's been in use now for thirty, forty years.
 
 [00:38:51] Art Bell:  
 Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, " Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
@@ -275,16 +275,16 @@ Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, 
 He is a he is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna we're gonna we're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
 
 [00:40:01] Art Bell:  
-That's
+That's right.
 
 [00:40:02] Gordon-Michael Scallion:  
-Right. But there was nothing there.
+But there was nothing there.
 
 [00:40:04] Art Bell:  
-Everything else had already been taken. Everything
+Everything else had already been taken.
 
 [00:40:06] Gordon-Michael Scallion:  
-Had been taken out.
+Everything had been taken out.
 
 [00:40:07] Art Bell:  
 I believe that too. And
@@ -302,22 +302,16 @@ Below the ground, several hundred feet below the ground. And so, while the Great
 I know you do.
 
 [00:41:02] Gordon-Michael Scallion:  
-And and so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility. It is.
+And and so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
+
+[00:41:21] Art Bell:  
+It is.
+
+[00:41:22] Gordon-Michael Scallion:  
+And you know.
 
 [00:41:23] Art Bell:  
-And
-
-[00:41:23] Gordon-Michael Scallion:  
-You know. The
-
-[00:41:23] Art Bell:  
-Japanese tried
-
-[00:41:24] Gordon-Michael Scallion:  
-It.
-
-[00:41:24] Art Bell:  
-I mean, some of the best have tried it. They can't do it. Yeah. No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
+The Japanese tried it. I mean, some of the best have tried it. They can't do it. Yeah. No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
 
 [00:41:36] Gordon-Michael Scallion:  
 It was a time. It was a time of a spiritual high. Atlantis was was being destroyed. The last time it was destroyed, it was destroyed because the the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
@@ -415,10 +409,10 @@ All right, back now to Gordon Michael Scallion, one of our nation's greatest int
 They are. They are gone. They did have a millennium of use of that technology in that temple site that they had built there, and then there was a great cataclysm when the last remaining portions of Atlantis sank, and it created yet another flood for the world. So in that time period, their culture did reach high levels. They did populate the world and move people around the world, which then generated like sub-races of people, if you will. And it's not too much different if we look at what we know scientifically, archaeologically. We can look Greece, you know.
 
 [01:01:31] Art Bell:  
-So in a way, they
+So in a way, they survive.
 
 [01:01:32] Gordon-Michael Scallion:  
-Survive. Rome. Everybody goes through this this this point. I mean, our our nation is a relatively really young nation, and looking at television tonight, the satellite coverage around the world, you know, even with my technological background, I'm in awe of it.
+Rome. Everybody goes through this this this point. I mean, our our nation is a relatively really young nation, and looking at television tonight, the satellite coverage around the world, you know, even with my technological background, I'm in awe of it.
 
 [01:01:47] Art Bell:  
 It's amazing.
@@ -709,13 +703,13 @@ Eleven of the 12 happened, but the 12th one did not happen. It happened, but the
 Do you now think that scenario less likely or?
 
 [01:32:05] Gordon-Michael Scallion:  
-No, I think that scenario is still valid. I don't know when, but the pattern happened three times. I mean, you know, I saw it.
+No, I think that scenario is still valid. I don't know when, but the pattern happened three times. I mean, you know.
 
 [01:32:14] Art Bell:  
-Yes, I followed
+I saw it. Yes, I followed it around.
 
 [01:32:14] Gordon-Michael Scallion:  
-It around. Perception. I'll say you watch it go, Bing, Bing, Bing, and then and then the last last of it just just kind of fizzled out.
+Perception. I'll say you watch it go, Bing, Bing, Bing, and then and then the last last of it just just kind of fizzled out.
 
 [01:32:20] Art Bell:  
 Right.
@@ -966,10 +960,10 @@ Obviously so, and it looks like the one thing that I was concerned about, which 
 I see, I see some some major problems. There's a couple of things that are just, you know, really accelerating now. Manic depression, for example, is is is really raging.
 
 [02:01:36] Art Bell:  
-Did you
+Did you see-
 
 [02:01:36] Gordon-Michael Scallion:  
-See the internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of of things. That the family unit is in trouble has been in trouble. Socially, I see I see the the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
+The internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of of things. That the family unit is in trouble has been in trouble. Socially, I see I see the the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
 
 [02:02:38] Art Bell:  
 Everybody's on the internet. Ham radio is dying. As a matter of fact, by the way, they just restructured ham radio. The big announcement from the FCC, and they've reduced the code speed for any class of license down to five words per minute. Gordon, did you know that?
@@ -3174,7 +3168,13 @@ Yeah, I was commuting on that bridge that collapsed and left town right before t
 In the bigger earthquake. You were commuting. I'm hearing something. What's all that in the background?
 
 [04:12:32] Caller 24:  
-Oh, it's our little party. I see. I'm in the other room now. No, when that when that superstructure collapsed and all those people were trapped in the yes in the highway
+Oh, it's our little party.
+
+[04:12:34] Art Bell:  
+I see.
+
+[04:12:34] Caller 24:  
+I'm in the other room now. No, when that when that superstructure collapsed and all those people were trapped in the yes in the highway
 
 [04:12:42] Art Bell:  
 Yes.
@@ -5558,10 +5558,10 @@ All right. I feel that more people are going to go to more natural. How should I
 People.
 
 [05:45:16] Caller 48 (Sandra):  
-I am into. How about
+I am into-
 
 [05:45:17] Art Bell:  
-People will become more spiritual?
+How about people will become more spiritual?
 
 [05:45:20] Caller 48 (Sandra):  
 Oh well, yes, but see, I'm into natural herbs and I plant and I gather. Evelyn Paglini. When I heard her tonight, I was so excited. It
@@ -5943,13 +5943,13 @@ Know, that's true.
 Well, yeah, ripping its organs out on on need or request, you know, it's not going to go over real well with that person.
 
 [06:02:50] Caller 51 (Chris):  
-I think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But well, I
+I think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But-
 
 [06:03:05] Art Bell:  
-Know if it was me, I'd say I have a soul. Keep your hands off my liver. True,
+Well, I know if it was me, I'd say I have a soul. Keep your hands off my liver.
 
 [06:03:10] Caller 51 (Chris):  
-True.
+True, true.
 
 [06:03:12] Art Bell:  
 But but I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human. Oh, I hope so. I hope so. All right, sir. All right. Thank you. You and take care. Wildcard line, you're on the air. Hello. Hi. Hi. Turn your radio off. Very important.
@@ -6258,10 +6258,10 @@ Boy, now there's a name, Deadman Lake.
 Yeah, well, you know, I sent you a video a couple years ago. I don't know if you remember getting it. I fly a skull and crossbone flag out in
 
 [06:15:00] Art Bell:  
-Out in front. I do that too. I do it in the back, but I I occasionally fly it. I think we've got the French flag up there right now. You don't
+Out in front. I do that too. I do it in the back, but I I occasionally fly it. I think we've got the French flag up there right now.
 
 [06:15:06] Caller 59 (Ron):  
-Remember me sending you that video, then?
+You don't remember me sending you that video, then?
 
 [06:15:08] Art Bell:  
 I I vaguely do, but but
@@ -6282,10 +6282,10 @@ Where exactly are you?
 We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks.
 
 [06:15:28] Art Bell:  
-West of Fairbanks. Oh man, you are out in the middle of
+West of Fairbanks. Oh man, you are out in the middle of nowhere.
 
 [06:15:31] Caller 59 (Ron):  
-Nowhere. Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for ten miles away.
+Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for ten miles away.
 
 [06:15:40] Art Bell:  
 So you're using what?
@@ -6315,13 +6315,13 @@ Yeah, isn't it amazing?
 Yeah, absolutely amazing.
 
 [06:16:08] Caller 59 (Ron):  
-Yeah, well it is. Well, I'll tell you, Art. If you ever get up this way, you'll have to come out to the real bush. This is the way to live. You're in the real
+Yeah, well it is. Well, I'll tell you, Art. If you ever get up this way, you'll have to come out to the real bush. This is the way to live.
 
 [06:16:16] Art Bell:  
-Bush, all right. No
+You're in the real bush, all right.
 
 [06:16:17] Caller 59 (Ron):  
-Electricity, no running water. Chop a hole through three to five feet ice to get my water.
+No electricity, no running water. Chop a hole through three to five feet ice to get my water.
 
 [06:16:23] Art Bell:  
 And how the hell do you keep warm?

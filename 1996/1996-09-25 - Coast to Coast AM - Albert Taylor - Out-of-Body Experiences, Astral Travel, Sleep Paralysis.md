@@ -1872,8 +1872,11 @@ And in remembering it, in all my faculties about me, just remembered it, and I j
 [03:10:14] Albert Taylor:  
 Wonder.
 
-[03:10:14] Albert Taylor:  
-And I've done that. I've done that. I've done that. Too much enthusiasm, too much excitement, that brings you back real quick.
+[03:10:14] Caller 8:  
+And I've done that so many times.
+
+[03:10:15] Albert Taylor:  
+I've done that. I've done that. Too much enthusiasm, too much excitement, that brings you back real quick.
 
 [03:10:21] Caller 8:  
 It sure does. It sure does. And now this, like I said, this was about six months ago that I actually was to the point where I can control it, that I really could just calm myself down and go through. And one interesting thing, I've not had the paralysis since, and I don't know if that's that I just now maybe I just go through. And sometimes when I go to sleep, I try to concentrate and I actually feel myself going there, and I get really excited. And I go, "Calm down, calm down."

@@ -168,10 +168,10 @@ It's unbelievable who we are as the powerful and mighty spiritual beings that we
 Were you were you during this period of time conscious enough to be asking yourself? questions, or were you?
 
 [00:21:47] Dannion Brinkley:  
-I was too amazed by it. Just an amazed. Yeah, I mean, it was just the most awesome, wondrous, curious, loving kind of thing I'd ever seen. That you know, I'd ever been a part of. It was the most wondrous thing. And this is, and what I'm describing are happens to everybody. It's not just uniquely Dannion Brinkley or the other 14 million people out there who've had one of these. But in the United States, the estimate, but more than 14 million people have had a near death experience and talked about it. Right. Okay, so it's not just me. This happens to us all. But I wasn't thinking that this guy was working on me. Now I'm paying attention to a lot more things then than I've ever paid attention I was in an ambulance, and this is-I was in an ambulance, and I had never been in the new truck-type ambulances before. It was like the same car that was the hearse. Then all of a sudden, you had a truck that was a paramedic. This is how it happened in the South. All
+I was too amazed by it. Just an amazed. Yeah, I mean, it was just the most awesome, wondrous, curious, loving kind of thing I'd ever seen. That you know, I'd ever been a part of. It was the most wondrous thing. And this is, and what I'm describing are happens to everybody. It's not just uniquely Dannion Brinkley or the other 14 million people out there who've had one of these. But in the United States, the estimate, but more than 14 million people have had a near death experience and talked about it. Right. Okay, so it's not just me. This happens to us all. But I wasn't thinking that this guy was working on me. Now I'm paying attention to a lot more things then than I've ever paid attention I was in an ambulance, and this is-I was in an ambulance, and I had never been in the new truck-type ambulances before. It was like the same car that was the hearse. Then all of a sudden, you had a truck that was a paramedic. This is how it happened in the South.
 
 [00:22:44] Art Bell:  
-Right, Dannion, we've got to hold it there. We're at the bottom of the hour, so you're in the ambulance, and we'll pick it up right there as we come back. All right. Thank you, stay right where you are, Dannion Brinkley, Mike. Twenty-four hours a day, because frequently people forget things until the last minute. One eight hundred five
+All right, Dannion, we've got to hold it there. We're at the bottom of the hour, so you're in the ambulance, and we'll pick it up right there as we come back. All right. Thank you, stay right where you are, Dannion Brinkley, Mike. Twenty-four hours a day, because frequently people forget things until the last minute. One eight hundred five
 
 [00:23:04] Dannion Brinkley:  
 Six two six four three eight.
@@ -817,10 +817,7 @@ That's right. Okay, could it happen that you apparently heartbells suck someday?
 Oh, it's there now. Look at remote viewing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a as a therapeutic modality is into place, and and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true.
 
 [01:33:59] Art Bell:  
-I mean, a lot of people think that
-
-[01:34:01] Art Bell:  
-There are many people with this knowledge, Dannion, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.
+I mean, a lot of people think that there are many people with this knowledge, Dannion, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.
 
 [01:34:13] Dannion Brinkley:  
 Oh, absolutely, they're doing it. I don't have any doubt about it. I'm full support that, like UFOs, and I never believed any of this kind of stuff. I never, you know, you couldn't get me. And I've been dead a couple of times, and I still didn't believe it. You know, the stuff about UFOlogies and all the mysteriologies, because when I worked in intelligence, it was so compartmentalized. Art, it was so compartmentalized that it would be sometimes ten years before I knew what I was doing when I was doing it there. I had, you know, it was need to know. I had one job. I didn't know what everybody else was doing, and there might have been thirty people there.

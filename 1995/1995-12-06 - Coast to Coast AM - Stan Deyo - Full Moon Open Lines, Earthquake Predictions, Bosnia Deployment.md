@@ -622,11 +622,11 @@ Well, here you are.
 [01:04:24] Caller 11 (Roxanne):  
 I really appreciate your information on what's going on. We need to know. I think it's very informative, and the quickening is an excellent word for it because when I was younger, I thought it was going to be happening in five years. I didn't know what to name it, and here we are. Here we are, 1995, almost 96.
 
-[01:04:47] Caller 11 (Roxanne):  
-We're
+[01:04:47] Art Bell:  
+Mm-hmm.
 
-[01:04:48] Caller 11 (Roxanne):  
-Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
+[01:04:47] Caller 11 (Roxanne):  
+We're still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  
 I know, I know.
@@ -2068,10 +2068,7 @@ Hello, Art. This is 790
 Los Angeles. Yes, of course, KABC.
 
 [02:22:44] Caller 32:  
-They
-
-[02:22:45] Caller 32:  
-Got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on hill bopping there too for your.
+They got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on hill bopping there too for your.
 
 [02:22:55] Art Bell:  
 It is true that a lot of regular science is beginning to talk about earth movement.

@@ -1918,13 +1918,19 @@ He gets out of the truck and he goes towards the back, and he's waiting for him 
 And they what? They do they watch and disappeared.
 
 [03:03:33] Caller 18:  
-Oh, that's where I'm coming to. He gets back in his truck, he gets on his CB, and he says, "Hey, anybody see that couple walking over there on the side of the road?" And a guy on the CB goes, "I said, yeah, said, yeah, yeah, I see them. They're right over here. Well, where? I don't see them. They were right behind me. I stopped right in front. He says, they're over here. They're walking east. He says, what do you mean they're walking east? I just, they were just right behind me going west. He says, no, they're over here. They're walking east. And he's like, well, now how did they get across the road, across the interstate that fast? And why are they walking back and you know why are they going back east when they were coming west before? Right.
+Oh, that's where I'm coming to. He gets back in his truck, he gets on his CB, and he says, "Hey, anybody see that couple walking over there on the side of the road?" And a guy on the CB goes, "I said, yeah, said, yeah, yeah, I see them. They're right over here. Well, where? I don't see them. They were right behind me. I stopped right in front. He says, they're over here. They're walking east. He says, what do you mean they're walking east? I just, they were just right behind me going west. He says, no, they're over here. They're walking east. And he's like, well, now how did they get across the road, across the interstate that fast? And why are they walking back and you know why are they going back east when they were coming west before?
 
 [03:04:09] Art Bell:  
+Right.
+
+[03:04:09] Caller 18:  
 And your car was back there on the westbound side.
 
-[03:04:11] Caller 18:  
-Right. So he comes back about a week later. He's telling his other driver about it. He says, just wait a minute. He says, don't finish the story. Because I can tell you exactly what happened. He says, you were going that way. You stopped to help them. The next thing you know, five minutes later, another driver on the other side of the road going the other way. These are going that way. He says, yeah, that's exactly what happened. He says, "You know what?" He says, "I saw the exact same thing about a year ago." So another driver. They told him. They did a bit of investigating, and apparently, about 20 years before that, there was a big dance like a prom, and these this couple had pulled over on the side of the road, and they broke down, pulled over on the side of the road, and apparently somebody hit them or something to kill them, and they must have been going back and forth, seen like a two or three mile stretch, walking back and forth like they were lost in time or something.
+[03:04:11] Art Bell:  
+Right.
+
+[03:04:12] Caller 18:  
+So he comes back about a week later. He's telling his other driver about it. He says, just wait a minute. He says, don't finish the story. Because I can tell you exactly what happened. He says, you were going that way. You stopped to help them. The next thing you know, five minutes later, another driver on the other side of the road going the other way. These are going that way. He says, yeah, that's exactly what happened. He says, "You know what?" He says, "I saw the exact same thing about a year ago." So another driver. They told him. They did a bit of investigating, and apparently, about 20 years before that, there was a big dance like a prom, and these this couple had pulled over on the side of the road, and they broke down, pulled over on the side of the road, and apparently somebody hit them or something to kill them, and they must have been going back and forth, seen like a two or three mile stretch, walking back and forth like they were lost in time or something.
 
 [03:04:58] Art Bell:  
 Oh God! And you say a lot of truckers know about this?

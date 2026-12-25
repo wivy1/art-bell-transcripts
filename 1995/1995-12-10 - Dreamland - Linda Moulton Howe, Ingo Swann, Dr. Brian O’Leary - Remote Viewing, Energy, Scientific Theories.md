@@ -11,10 +11,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 It absolutely is. Good evening, everybody. Another Sunday evening, another Dreamland underway. I'm Art Bell. Got an interesting show planned for you this evening.
 
 [00:00:55] Art Bell:  
-Linda
-
-[00:00:56] Art Bell:  
-Howe, an investigative journalist, an Emmy award-winning investigative journalist, used to produce TV documentaries and sort of investigated her way into the world of crop circles and animal mutilations. I am, you know, it's kind of a, it's a funny thing. I I got a fax tonight regarding the very person that she's going to be interviewing, Ingo Swann, and I'll read the portion of that here in a moment. It is a small world. So Linda's coming up from Philadelphia. followed by scientist astronaut Brian O'Leary. He'll be here from Maui, Hawaii, and I have good, very fond memories of Maui, where I once lived for about six months. And so that's on tap for this evening. A couple of notes.
+Linda Howe, an investigative journalist, an Emmy award-winning investigative journalist, used to produce TV documentaries and sort of investigated her way into the world of crop circles and animal mutilations. I am, you know, it's kind of a, it's a funny thing. I I got a fax tonight regarding the very person that she's going to be interviewing, Ingo Swann, and I'll read the portion of that here in a moment. It is a small world. So Linda's coming up from Philadelphia. followed by scientist astronaut Brian O'Leary. He'll be here from Maui, Hawaii, and I have good, very fond memories of Maui, where I once lived for about six months. And so that's on tap for this evening. A couple of notes.
 
 [00:01:50] Linda Moulton Howe (recording):  
 Just that remote viewing is only 15% reliable. I see only plus media this past week.
@@ -145,10 +142,7 @@ Listeners,
 And viewers.
 
 [00:13:21] Art Bell:  
-Yeah, there
-
-[00:13:22] Art Bell:  
-You are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda.
+Yeah, there you are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda.
 
 [00:13:30] Linda Moulton Howe:  
 Thank you, Art.
@@ -213,10 +207,7 @@ No, it's, I see a lot of these federal agencies: NASA, the Department of Energy,
 What do you think happened to our vision, Doctor? We did have a vision. I mean, Kennedy inspired it. We're going to the moon, and then we were going to go to Mars. And now, you know, we barely even can get excited about putting up a shuttle.
 
 [00:16:55] Dr. Brian O'Leary:  
-I
-
-[00:16:56] Dr. Brian O'Leary:  
-Know it's very sad. It's very sad to see of the loss of vision, and I think it was because basically, well, Kennedy was murdered, and and it was his vision, and so it just kind of floundered. It it just kind of died. Other politicians like Johnson and Spiro Agnew and Richard Nixon tried to stimulate some interest, but
+I know. It's very sad. It's very sad to see of the loss of vision, and I think it was because basically, well, Kennedy was murdered, and and it was his vision, and so it just kind of floundered. It it just kind of died. Other politicians like Johnson and Spiro Agnew and Richard Nixon tried to stimulate some interest, but
 
 [00:17:17] Art Bell:  
 By then the peak interest had waned. There's so many things wrong with our country now, Doctor, that not having a goal, not having a vision, used to unify us as a country, and we just, you know, the biggest goal for most people now is to make it to Friday.
@@ -303,10 +294,7 @@ Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend 
 All right, now I'm going to get into a very sensitive area with regard to remote viewing. I had Major Dames on the other night and interviewed him. I'm sure you're familiar with the name. Oh yes, SciTech. Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
 
 [00:26:11] Dr. Brian O'Leary:  
-I
-
-[00:26:12] Dr. Brian O'Leary:  
-Don't know about the SciTech work. To be honest with you, I haven't researched that. And no, not
+I don't know about the SciTech work. To be honest with you, I haven't researched that. And no, not
 
 [00:26:18] Art Bell:  
 Specifically. I just meant as a general rule. Have you also heard this? Well,
@@ -875,10 +863,7 @@ All right, and the number to buy your book again is 1-800-
 Yes, 1-800-842-8338, and I'll say that again is 1-800-842-8338. Miracle in the Void is is the the latest of my New Science trilogy, and that's available for $25 postpaid if you call that number, and you'll get it by Christmas. Or the whole trilogy of books, my New Science trilogy, which includes my other books, Exploring Inner and Outer Space, The Second Coming of Science, and Miracle in the Void, which is really a compilation of ten years of personal odyssey and photojournalistic and scientific journeys in layman's language to all of these realms of UFOdom and face on Mars and crop circles and-
 
 [01:26:14] Art Bell:  
-I'm curious about
-
-[01:26:15] Art Bell:  
-Something, Doctor. If I were to go to NASA and I were to ask NASA about Doctor O'Leary, who's over on Maui, what do you think NASA would say? Oh,
+I'm curious about something, Doctor. If I were to go to NASA and I were to ask NASA about Doctor O'Leary, who's over on Maui, what do you think NASA would say? Oh,
 
 [01:26:22] Dr. Brian O'Leary:  
 I'm sure they'd make snide remarks, but it doesn't really matter anymore because I see NASA as kind of a decadent bureaucracy working on problems that are relatively trivial compared to what we need to do to save this planet.

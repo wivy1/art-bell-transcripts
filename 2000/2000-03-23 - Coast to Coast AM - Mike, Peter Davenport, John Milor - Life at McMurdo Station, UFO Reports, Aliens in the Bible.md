@@ -593,7 +593,13 @@ And the objects they reported, and this report, this written report will be on o
 They're probably concerned about the sad state of the elections. Uh, listen, if you have any cuts, let's do ’em.
 
 [00:52:04] Peter Davenport:  
-Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go. All right. On the evening of the ninth of March, and this is what he had to report to me just this morning.
+Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go.
+
+[00:52:17] Art Bell:  
+All right.
+
+[00:52:18] Peter Davenport:  
+On the evening of the ninth of March, and this is what he had to report to me just this morning.
 
 [00:52:24] Unknown Speaker 1 (recording):  
 5 p.m. I was going to work.
@@ -626,10 +632,16 @@ It was until it slowed down, and then the light got dim, and then when it picked
 Uh-huh. Okay.
 
 [00:54:04] Peter Davenport:  
-It accelerated, Art. Accelerated.
+It accelerated, Art.
+
+[00:54:05] Art Bell:  
+Accelerated.
 
 [00:54:06] Art Bell:  
-Not behavior of a meteor, not at all, not at all.
+Not behavior of a meteor.
+
+[00:54:08] Peter Davenport:  
+Not at all, not at all.
 
 [00:54:10] Peter Davenport:  
 And we're getting this report from a number of repeat, a number of people, number of witnesses.

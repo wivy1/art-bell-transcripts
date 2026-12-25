@@ -695,13 +695,10 @@ Two of them now.
 Oh really?
 
 [00:56:26] Brendan Cook:  
-And this one, the the one we were testing that night was actually a nice little. It was a Russian military scope. A
+And this one, the the one we were testing that night was actually a nice little. It was a Russian military scope.
 
 [00:56:32] Art Bell:  
-Mosamara.
-
-[00:56:32] Art Bell:  
-Yeah.
+A Mosamara, yeah.
 
 [00:56:33] Brendan Cook:  
 It was great. But in this clip, you'll hear Barbara say, "Come and see Brendan if it makes a difference with the infrared." And a couple of seconds after she says that, you'll hear a child say, and it sounds like the child says, "A perfect circle."

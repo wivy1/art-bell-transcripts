@@ -1267,11 +1267,8 @@ Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd like to give y
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just a moment. Stay right there.
 
-[02:01:47] Unknown Speaker 5:  
-Is a friend
-
-[02:01:48] Richard C. Hoagland:  
-Of.
+[02:01:47] Richard C. Hoagland:  
+This caller is a friend of-
 
 [02:01:48] Richard C. Hoagland:  
 I think she's in fact got a pretty good head on her shoulders, and she understands that there are connections between Christian tradition, as opposed to belief. All right, Christian tradition takes a lot of the trappings from the much more ancient systems, including the Egyptian, because Horus in fact is Christ in the tradition, and is Mary, and there are statues which, if you didn't know that it was Isis holding Horus, you would think it was Mary holding Jesus Christ. And yet they're separated. We believe by thousands of years. How do you explain that? The answer is that our traditions have been bought and borrowed and paid for and assembled like a like a patchwork quilt by political compromise and political fiat, among others, Constantine, who borrowed politically heavily from Eastern and West and put together a kind of a melange for a political purpose around the time of the Council of Nicaea. So when Christians start quoting scripture and telling me that what we're looking at is opposed to the Bible or opposed to this or whatever that. Those people have not done their homework and understand how deeply their own traditions are rooted in these much more ancient systems of belief. It's much more interesting and important than most people give credit to because they don't have time.

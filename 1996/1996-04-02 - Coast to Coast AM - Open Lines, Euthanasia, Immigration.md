@@ -2669,16 +2669,16 @@ East of the Rockies, you're on the air. Hello.
 [03:02:44] Caller 34 (Stephen):  
 Yeah, Art.
 
-[03:02:47] Caller 34 (Stephen):  
+[03:02:47] Art Bell:  
 Hello.
 
 [03:02:47] Caller 34 (Stephen):  
 Yeah, Art.
 
-[03:02:48] Art Bell:  
+[03:02:48] Caller 34 (Stephen):  
 Hello.
 
-[03:02:48] Unknown Speaker 4:  
+[03:02:48] Art Bell:  
 Hello.
 
 [03:02:50] Caller 34 (Stephen):  

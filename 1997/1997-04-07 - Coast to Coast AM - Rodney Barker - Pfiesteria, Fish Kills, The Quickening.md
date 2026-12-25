@@ -86,13 +86,13 @@ So anyway, how that leads to this book is is that there was a retired intelligen
 Forty million?
 
 [00:12:14] Rodney Barker:  
-Forty million over the course of that summer, and I didn't know much about this, and so instead I'm
+Forty million over the course of that summer, and I didn't know much about this, and so instead-
 
 [00:12:20] Art Bell:  
-Sorry to stop you,
+I'm sorry to stop you, Rodney.
 
 [00:12:20] Rodney Barker:  
-Rodney. Yeah, sure.
+Yeah, sure.
 
 [00:12:21] Art Bell:  
 Forty million. When was that, please?
@@ -545,10 +545,10 @@ Would you drink any of that water?
 No.
 
 [00:51:14] Art Bell:  
-Well, of course, it's salt water. You would drink. No, but you
+Well, of course, it's salt water. You would drink.
 
 [00:51:16] Rodney Barker:  
-Know, they're talking about because of the population expansion of a thing called the global transport. There of using waters from the noose that is heavily polluted and treating it and coming and turning into drinking water.
+No, but you know, they're talking about because of the population expansion of a thing called the global transport. There of using waters from the noose that is heavily polluted and treating it and coming and turning into drinking water.
 
 [00:51:29] Art Bell:  
 How does it get? How does? How do we know it's airborne?

@@ -607,10 +607,10 @@ Why don't you send something into the Dreamland show and we keep trying?
 Let me say the problem here. You know, I'm asked this a lot. You can imagine every time I do this, I get people calling me with, " I'm going to Santa Anita." You know, well, can I have a gold stock or something? Here's the problem. Number one is that when people report that, yes, I don't doubt the accuracy, but the problem here, and this is where we have to spend a few moments on this, there are some things called parallel universes. If you get, for example, the proverbial lottery number, and you're on frequency number one, and there are five major frequencies, but there is an infinite number mathematically, but to keep it simple, let's just consider them as five. And you get the lottery number on frequency number two, but you're on frequency number one. It ain't going to happen. Doesn't mean it's not right. It means that it's not right in the parallel universe in which you're in. The universal laws, the karmic laws, state that you can't cheat the system. If you're supposed to know something, you'll know it. If you're going to use it for strictly capitalistic or materialistic gain, and you're not supposed, you're looking for the easy way out, it's not going to happen because then you wouldn't grow karmically. Then why be on the earth plane?
 
 [01:06:21] Art Bell:  
-All right, then let's keep it out of the capitalistic, materialistic realm for a second and stay with Fritz's question. Okay. In other words, give us a good headline in the next six months, year, somewhere. I
+All right, then let's keep it out of the capitalistic, materialistic realm for a second and stay with Fritz's question. Okay. In other words, give us a good headline in the next six months, year, somewhere.
 
 [01:06:33] Bruce Goldberg:  
-Don't, I don't do that because I, I, I'm sort of like when you asked earlier, Linda, how about no private research with, with, out of, about remote viewing, as they call it. I don't do research. I do clinical things when a patient of mine tells me, doctor, and I'm really concerned about whether she's going to meet Mr. Right, or whether she's going to get fired from her job, or whether her kid's going to get tuberculosis. That's what I do in progressives. I don't say, oh, by the way, can we forget about your personal problems while you come home? No, I understand. Let's let's read off what's going to happen in the L.A.
+I don't, I don't do that because I, I, I'm sort of like when you asked earlier, Linda, how about no private research with, with, out of, about remote viewing, as they call it. I don't do research. I do clinical things when a patient of mine tells me, doctor, and I'm really concerned about whether she's going to meet Mr. Right, or whether she's going to get fired from her job, or whether her kid's going to get tuberculosis. That's what I do in progressives. I don't say, oh, by the way, can we forget about your personal problems while you come home? No, I understand. Let's let's read off what's going to happen in the L.A.
 
 [01:06:58] Bruce Goldberg:  
 Times next week. See, I don't do that.
@@ -1263,11 +1263,11 @@ All right, go ahead.
 [01:47:20] Caller 11:  
 Okay, now I do not dream.
 
-[01:47:23] Bruce Goldberg:  
-Yes, you do. Yes, you do. You dream for three
+[01:47:23] Art Bell:  
+Yes, you do.
 
 [01:47:24] Bruce Goldberg:  
-Hours a night, or you would be a corpse right now. You would be. Oh, yeah. Seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
+Yes, you do. You dream for three hours a night, or you would be a corpse right now. You would be. Oh, yeah. Seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
 
 [01:47:37] Art Bell:  
 What he means, what doctor, what he means is he doesn't remember dreams.

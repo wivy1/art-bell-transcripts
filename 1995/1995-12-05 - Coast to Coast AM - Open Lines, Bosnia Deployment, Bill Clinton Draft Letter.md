@@ -352,13 +352,13 @@ Well, it to me, you must. I mean, this child truly was dead. It was, you know, p
 Makes you speechless.
 
 [00:38:53] Art Bell:  
-Yeah, I don't know what that is. That's a miracle. That's reanimation. That's
+Yeah, I don't know what that is. That's a miracle. That's reanimation. That's-
+
+[00:38:57] Caller 5:  
+Mm-hmm.
 
 [00:38:58] Art Bell:  
-God's
-
-[00:38:59] Art Bell:  
-Hand, or that's, as you suggest, a walk-in. I mean, who can know what that is? But it's really something.
+God's hand, or that's, as you suggest, a walk-in. I mean, who can know what that is? But it's really something.
 
 [00:39:07] Caller 5:  
 It is, and the question I had for you is, going back to, the chamber that was found by the Sphinx, connected

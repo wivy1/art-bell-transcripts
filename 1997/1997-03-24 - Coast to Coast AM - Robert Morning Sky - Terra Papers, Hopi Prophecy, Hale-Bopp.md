@@ -704,13 +704,13 @@ Yes.
 The lady mentioned that our ex-president, Mr. George Bush, is going to be making a parachute jump in Arizona.
 
 [01:41:51] Art Bell:  
-That's
+That's right.
 
 [01:41:51] Caller 3 (Robert):  
-Right. First time in his 73 years since he was in the
+First time in his 73 years since he was in the military.
 
 [01:41:56] Art Bell:  
-Military. That's correct. Yes, I was aware of that.
+That's correct. Yes, I was aware of that.
 
 [01:41:57] Caller 3 (Robert):  
 And she also added that maybe he would land on Art Bell, giving Mr. Bell another program. Anyway, they got to kill that. I'd like to hear

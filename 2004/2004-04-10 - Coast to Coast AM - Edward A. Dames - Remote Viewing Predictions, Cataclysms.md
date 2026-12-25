@@ -701,10 +701,7 @@ I appreciate it, and I know it's not easy. Timelines are set, missed, and so for
 No, we narrowed it down. That was, in fact, I don't have to do too much more of this geophysical prediction stuff because we worked so hard to nail something. What we wanted to see was, instead of the event out on the horizon, which is so complex, it deals with the sun. And remember, I used to call this a discontinuity in human humankind's.
 
 [01:10:28] Art Bell:  
-Yes.
-
-[01:10:28] Art Bell:  
-All right, let me remind the audience. There was a time when Ed had been telling me that there was a time past which he really couldn't see or could not remote view, which he chose to call the discontinuity. I call it just a big old brick wall out there. It's kind of like you can't tell what's coming. Well, describe it. I mean, that's those are my words. Was it like a brick wall or what?
+Yes. All right, let me remind the audience. There was a time when Ed had been telling me that there was a time past which he really couldn't see or could not remote view, which he chose to call the discontinuity. I call it just a big old brick wall out there. It's kind of like you can't tell what's coming. Well, describe it. I mean, that's those are my words. Was it like a brick wall or what?
 
 [01:10:55] Edward A. Dames:  
 It was like the great nothing. So much stuff happening on Earth at once, a confluence of events, huge events, that you can think of it as just a big dark, thick black cloud. So much, so many things that one mind, the professional remote viewer turns one's mind towards that. It's you. You can't sort and sift through what's happening.

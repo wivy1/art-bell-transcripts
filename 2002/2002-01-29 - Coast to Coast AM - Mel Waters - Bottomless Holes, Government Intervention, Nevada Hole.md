@@ -3185,10 +3185,10 @@ Well, that's right. You did,
 And I smelled the ozone from it, and it just the look that it gave me. There was something going on. I didn't. I can't say. Look, I was communing with the seal, and I was, you know, had this conversation with this seal. No, I can't say that. But what I can say is that I had this feeling of such incredible compassion from this seal that ultimately went back into the hole. We just said, you know, that was it.
 
 [02:33:53] Art Bell:  
-And what was the conversation like after all this was over, Mel? Between the Basques and the Native Americans and yourself? Okay.
+And what was the conversation like after all this was over, Mel? Between the Basques and the Native Americans and yourself?
 
 [02:34:02] Mel Waters:  
-Well, well. First of all, the Basque that I were with, they were young guys. Okay. And you know, I think before this kind of your kind of shiftless sort of characters, you know, partiers and all that, and they were like just profoundly moved. I mean, they were just had stuff going on in their mind after that, you know they had been to another place, another time, another anything. The reality had been all changed. Now I had the opportunity before I left Nevada to speak right before I left. You know, I went back into civilization and spoke with a Basque elder.
+Okay. Well, well. First of all, the Basque that I were with, they were young guys. Okay. And you know, I think before this kind of your kind of shiftless sort of characters, you know, partiers and all that, and they were like just profoundly moved. I mean, they were just had stuff going on in their mind after that, you know they had been to another place, another time, another anything. The reality had been all changed. Now I had the opportunity before I left Nevada to speak right before I left. You know, I went back into civilization and spoke with a Basque elder.
 
 [02:34:49] Art Bell:  
 Yes,

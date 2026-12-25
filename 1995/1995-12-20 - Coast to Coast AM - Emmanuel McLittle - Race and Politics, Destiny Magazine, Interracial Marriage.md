@@ -380,10 +380,10 @@ So
 It was that bread, honey, and sweet milk that he should have brought home to his community. It was the departure of the time that men and women should transcend the first blush marriage, which is usually quite sexual, that transcends itself seven or eight or ten years, depending on the couple, and you get down to where the rubber meets the road in terms of trying to work out the things that divide men and women.
 
 [00:41:30] Art Bell:  
-I'll bite. I that's I agree with that. But why would a black-white relationship not mature after this initial sexual rush as any other relationship in the same race would, or hopefully? I
+I'll bite. I that's I agree with that. But why would a black-white relationship not mature after this initial sexual rush as any other relationship in the same race would, or hopefully?
 
 [00:41:45] Emmanuel McLittle:  
-Can only tell you what my experience is, having counseled many such couples. They're in denial about the real reasons that they marry.
+I can only tell you what my experience is, having counseled many such couples. They're in denial about the real reasons that they marry.
 
 [00:41:56] Art Bell:  
 When you counsel them, do you counsel them that they should not be together because they are of different race?

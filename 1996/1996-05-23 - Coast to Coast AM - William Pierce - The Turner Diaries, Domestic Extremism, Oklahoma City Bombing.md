@@ -117,10 +117,7 @@ As we were indeed.
 As we were indeed.
 
 [00:16:05] Art Bell:  
-Do
-
-[00:16:07] Art Bell:  
-Do we carry any genetic guilt for that, Doctor?
+Do, do we carry any genetic guilt for that, Doctor?
 
 [00:16:10] William Pierce:  
 Oh, I don't believe that we do. You know, the the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the
@@ -159,10 +156,7 @@ Well, depends upon defensible from whom. It's a nice location. It's beautiful an
 All right. I mentioned Louis Farrakhan. I've seen him in some good interviews, in which he has suggested that, in fact, in America, the blacks, the whites, should physically, actually, go their separate ways. In his case, he would like he has suggested, some strip of appropriate land to where America's blacks might go.
 
 [00:19:36] William Pierce:  
-Yes, you know
-
-[00:19:37] William Pierce:  
-It's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I I viewed that interview the the day before my own interview with the Wallace.
+Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I I viewed that interview the the day before my own interview with the Wallace.
 
 [00:20:09] Art Bell:  
 Yes,

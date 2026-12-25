@@ -2653,10 +2653,7 @@ Yeah, it was not talked about. Now you're quite correct. West of the Rockies, yo
 Am I on the phone?
 
 [02:44:18] Art Bell:  
-You're on.
-
-[02:44:18] Art Bell:  
-Yes, it's you, sir. Where are you?
+You're on. Yes, it's you, sir. Where are you?
 
 [02:44:20] Caller 12 (Tom):  
 Okay, I'm in Cherry Valley, California.

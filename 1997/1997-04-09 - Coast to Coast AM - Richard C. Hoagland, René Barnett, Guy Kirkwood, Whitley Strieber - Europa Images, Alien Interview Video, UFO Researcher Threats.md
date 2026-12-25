@@ -451,13 +451,13 @@ Who
 Looked at that, Whitley?
 
 [00:28:14] Whitley Strieber:  
-A scientific research organization here in Texas that I've been working with for about a year studying implants, and I can't say their name yet because they're not ready to go public. All
+A scientific research organization here in Texas that I've been working with for about a year studying implants, and I can't say their name yet because they're not ready to go public.
 
 [00:28:28] Art Bell:  
-Right. Well, glass, of course, is used as an insulator. I
+All right. Well, glass, of course, is used as an insulator.
 
 [00:28:31] Whitley Strieber:  
-Know. Yes,
+I know. Yes.
 
 [00:28:32] Art Bell:  
 It's anything but a conductor.
@@ -499,10 +499,10 @@ No, and no no point of entry visible. And the object showed up on X-ray and was 
 What was I presume you've had conversations with Doctor Leir? Doctor Leir is not somebody I know other than a phone conversation earlier tonight. Maybe you can tell me a little bit about Doctor Leir.
 
 [00:31:55] Whitley Strieber:  
-Sure, I can characterize Doctor Leir. Go
+Sure, I can characterize Doctor Leir.
 
 [00:31:58] Art Bell:  
-Right ahead.
+Go right ahead.
 
 [00:31:58] Whitley Strieber:  
 Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons in this because he's he's not authorized to do surgeries above the ankle and doesn't. He's very religious about that. He is a MuPhi member who, who as a scientist, a amateur became interested in the fact that these witnesses witnesses were often reporting that they had objects in their body. Leir is a very practical, down to earth guy, and his attitude was all right. If people say they have these things in them, let's look and see.
@@ -784,10 +784,10 @@ Guy Kirkwood. That's correct. In Shari's case, they missed. They went to the wro
 Yeah, by one place.
 
 [00:51:21] Whitley Strieber:  
-Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were were obtained illegally and are and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous. Well, I
+Right. In David's case, they had made an attempt to find his address. This means that they don't have access to official sources of information. Obviously, it means they don't even have access to the telephone company. It means that this that these people are what I have always suspected they were: people in possession of extraordinary information, who are outside of the loop, very essentially outside of the loop, and have got much more limited resources to do this kind of thing, I would guess, than they would like us to believe, and would like especially these these people to believe, because they realize how vulnerable they actually are when people who have signed security oaths real come to understand that those oaths were were obtained illegally and are and are not valid. So I think that in one sense, by bullying people, they are exposing a weakness. I think, however, that whoever's back there behind this is extremely dangerous. Extremely dangerous.
 
 [00:52:33] Art Bell:  
-Think they've just proven that.
+Well, I think they've just proven that.
 
 [00:52:34] Whitley Strieber:  
 Oh yeah, to everyone in this community, and anyone, any time somebody is willing to violate the law like this, it means that they are dangerous. And if they're as secretive as these people are, it also means that they are absolutely desperate. That should be remembered by every individual who engages in research in the UFO community. It's time to be careful.
@@ -1027,10 +1027,10 @@ Listen, my friend, we're coming to the top of the hour. As you know, I've got a 
 Well, if it if it if it's a real video, then it's of course it represents a great trinity because it means that that that our country has failed in it in a deeply fundamental way to address the presence of aliens in this world appropriately,
 
 [01:09:51] Art Bell:  
-There is one other thing it might mean, Whitley. It's something you and I have talked about several times, and I'd like to raise it again right now. Could it be possible, Whitley, that the treatment that you saw given to that being was because we have made a determination that these beings are no friends? In other words, they were treating it as they would a prisoner of war, or well, I
+There is one other thing it might mean, Whitley. It's something you and I have talked about several times, and I'd like to raise it again right now. Could it be possible, Whitley, that the treatment that you saw given to that being was because we have made a determination that these beings are no friends? In other words, they were treating it as they would a prisoner of war, or-
 
 [01:10:18] Whitley Strieber:  
-Think they were treating it worse than they would a prisoner of war.
+Well, I think they were treating it worse than they would a prisoner of war.
 
 [01:10:20] Art Bell:  
 Really?

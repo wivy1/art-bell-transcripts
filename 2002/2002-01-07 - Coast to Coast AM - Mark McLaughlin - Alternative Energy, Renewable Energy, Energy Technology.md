@@ -1703,10 +1703,10 @@ Well, I remember stories about power companies were going to go completely broke
 Oh, that's still on the table. Edison, Conrad Edison, and yeah, that's no, they're still in court. All that stuff is still happening now. They're saying, you know, who's going to pay the ratepayers?
 
 [01:43:09] Art Bell:  
-So it's only. I hate to bring it back to where it was, but in the end, it's going to be a matter of money, right? Yeah.
+So it's only. I hate to bring it back to where it was, but in the end, it's going to be a matter of money, right?
 
 [01:43:17] Mark McLaughlin:  
-Well, the one thing about California is it has, you know, it has the worst air pollution in the country in general. So less than one half of 1% of the electricity generated in the state comes from like oil or a gasoline product or something like that. The fact is, and you know how the mentality of Californians are, not going to build any of that dirty stuff here. So California imports more juice from than all the Western states. It doesn't produce its own; it has to import it. So it's susceptible in that respect. And in the deregulation process, it's very complicated. I don't really want to.
+Yeah. Well, the one thing about California is it has, you know, it has the worst air pollution in the country in general. So less than one half of 1% of the electricity generated in the state comes from like oil or a gasoline product or something like that. The fact is, and you know how the mentality of Californians are, not going to build any of that dirty stuff here. So California imports more juice from than all the Western states. It doesn't produce its own; it has to import it. So it's susceptible in that respect. And in the deregulation process, it's very complicated. I don't really want to.
 
 [01:43:52] Art Bell:  
 But what it boils down to, though, Mark, is that California then was punished severely for its good environmental ways.

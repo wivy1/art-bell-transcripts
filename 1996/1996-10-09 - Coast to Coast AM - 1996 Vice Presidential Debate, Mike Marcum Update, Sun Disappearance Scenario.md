@@ -3037,13 +3037,13 @@ And
 I taught for many years, and I saw this type of thing come into the teaching philosophy, that the professionals knew what was best for us. It even came across one time in a comment that, oh well, we know better than the parents do what's good for their children, and that really curled me because I was both sides of the desk, both a teacher and a parent, and the parents are the primary teachers, and the whole philosophy now is, we'll take care of you, we'll give you everything that you need, and you don't have to do a single thing.
 
 [03:05:52] Art Bell:  
-Well,
+Well, has it-
 
-[03:05:52] Art Bell:  
-Has it
+[03:05:52] Caller 44 (Peggy):  
+And I'm gonna vote.
 
 [03:05:53] Art Bell:  
-Occurred to you that we have become a nation of people who want to hear that?
+Has it occurred to you that we have become a nation of people who want to hear that?
 
 [03:05:57] Caller 44 (Peggy):  
 Oh yes, definitely. A nation, even the old biblical thing, a nation gets the leaders that they deserve. That's right. And that's why I'm so fearful. I'm going to vote straight Republican down the line, Just to try to hope and pray that we can turn this socialism around because it's not Democrat anymore. It's socialist Democrats.

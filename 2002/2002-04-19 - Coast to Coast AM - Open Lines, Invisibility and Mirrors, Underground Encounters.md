@@ -1129,10 +1129,10 @@ You see it all. You've got a good point. If the cameras were on that part of the
 That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with with crossing over, contacting people.
 
 [01:19:46] Art Bell:  
-Yeah, you heard the guy with the video camera angle, right? Yeah,
+Yeah, you heard the guy with the video camera angle, right?
 
 [01:19:49] Caller 11 (Tom):  
-And I have a degree in television production, and when he said about the seeing the images in there, if you do it and you look close, now I have all Super VHS equipment now with the HDTV equipment, it's even higher resolution.
+Yeah, and I have a degree in television production, and when he said about the seeing the images in there, if you do it and you look close, now I have all Super VHS equipment now with the HDTV equipment, it's even higher resolution.
 
 [01:20:05] Art Bell:  
 In fact, so high, so high that you would be looking so much further into infinity.

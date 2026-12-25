@@ -1945,10 +1945,10 @@ That maybe was in the software because I can access some stations but not others
 Yeah, I'm afraid I can't help you with that. I'm sorry. I wish I could, but I guess if you know enough to go, what what are you running? Windows 95?
 
 [02:24:58] Caller 23:  
-No, Windows 3.1. 3.1. Do
+No, Windows 3.1.
 
 [02:25:01] Art Bell:  
-You know enough to go into your config or bat file.
+3.1. Do you know enough to go into your config or bat file.
 
 [02:25:07] Caller 23:  
 I have gone into it.
@@ -1981,10 +1981,10 @@ Okay. I have a question for you. Several months ago, you had a guy on there, a w
 I think his first name was Chris.
 
 [02:26:13] Caller 24:  
-Was it Chris? I'm
+Was it Chris?
 
 [02:26:14] Art Bell:  
-Not. I I can't. I'm sorry, I don't remember.
+I'm not. I I can't. I'm sorry, I don't remember.
 
 [02:26:18] Caller 24:  
 He writes. Or he's writing presently, apparently, about a serial killer who kills police officers.
@@ -2305,13 +2305,19 @@ Oh, it's awesome, especially when they're dancing around, you know, in the sky. 
 I am glad to be alive in this time. Thank you very much for the call. Take care. Take care. And listen, I want to remind everybody that we're going on two cruises, and there are possibilities for you to still come along on both. One in we're going to Alaska, August 23rd. That's Alaska, August 23rd, and then October 1st we're going to Egypt, Israel, the Greek Isles, Rome, we'll just be all over the place. West of the Rockies, you're on the air. Hello,
 
 [02:42:27] Caller 31 (Talking Rock):  
-Art Bell. This is the Talking Rock from Abilmore Heights near San Diego. How
+Art Bell. This is the Talking Rock from Abilmore Heights near San Diego. How you doing?
 
 [02:42:30] Art Bell:  
-You doing? The Talking Rock.
+The Talking Rock.
 
 [02:42:33] Caller 31 (Talking Rock):  
-You remember that caller? Yeah, I do. Boy, I've only tried to call you a couple times. I'm lucky I got through. Hey, I wanted to know what happened with Hale-Bopp splitting into six pieces.
+You remember that caller?
+
+[02:42:36] Art Bell:  
+Yeah, I do.
+
+[02:42:38] Caller 31 (Talking Rock):  
+Boy, I've only tried to call you a couple times. I'm lucky I got through. Hey, I wanted to know what happened with Hale-Bopp splitting into six pieces.
 
 [02:42:44] Art Bell:  
 Well, there are still many people. As a matter of fact, if you listen tomorrow night, Richard Hoagland has an announcement about that.

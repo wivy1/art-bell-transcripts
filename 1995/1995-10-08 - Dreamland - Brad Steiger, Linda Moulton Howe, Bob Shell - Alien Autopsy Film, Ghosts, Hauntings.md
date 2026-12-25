@@ -548,10 +548,10 @@ Yes.
 [00:41:39] Brad Steiger:  
 And the basement, you know, the floor was unlevel, so it had to move uphill, and then it had to part of the cement kind of stopped it. So it normally, even if it did blow in the wind, it would be stopped by this little raising part segment of the floor. But this would move itself and try to close and lock me in to the room.
 
-Now I had a friend of mine, a husky former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here. Sure. When I finally, then when we finished, I said, okay, the darn door wants to be locked or closed. Close it and lock it. Well, that was the wrong thing to say, and I said it with a little too much of an attitude. I
+Now I had a friend of mine, a husky former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here. Sure. When I finally, then when we finished, I said, okay, the darn door wants to be locked or closed. Close it and lock it. Well, that was the wrong thing to say, and I said it with a little too much of an attitude.
 
 [00:42:29] Art Bell:  
-See.
+I see.
 
 [00:42:30] Brad Steiger:  
 We went upstairs. We were just starting to pick up impressions in other parts of the house, and all of a sudden, bam! We hear in the basement, and then it sounds like King Kong coming up from those basement stairs, one by one.

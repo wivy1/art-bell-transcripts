@@ -966,7 +966,7 @@ The operator of a local website and the student newspaper from the University of
 [01:58:11] Jim Chenevey:  
 What's the most thrilling film you've ever seen? Psycho, Alfred Hitchcock's 1960 horror classic, topped the list as compiled by the American Film Institute. Jaws was second, followed by The Exorcist, North by Northwest and Silence of the Lambs rounding out the top five. Jim Chenevey, CBS News.
 
-[02:00:31] Ross Mitchell:  
+[02:00:31] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to call us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:01:05] Art Bell:  

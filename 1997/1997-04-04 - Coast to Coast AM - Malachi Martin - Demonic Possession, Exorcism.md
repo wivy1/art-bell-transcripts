@@ -752,10 +752,7 @@ A. But get back to answer your question directly. It's the transformation in the
 So it is like this giant battle. It's looking for your weaknesses. You're looking for its weaknesses.
 
 [01:06:13] Malachi Martin:  
-That's right.
-
-[01:06:13] Malachi Martin:  
-That's right. Any weaknesses you have, they'll exploit it.
+That's right. That's right. Any weaknesses you have, they'll exploit it.
 
 [01:06:17] Art Bell:  
 And you're probing each other.

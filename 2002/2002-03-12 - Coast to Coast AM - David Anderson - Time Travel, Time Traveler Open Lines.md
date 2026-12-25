@@ -2152,10 +2152,16 @@ All right, what about transportation from one physical location to another, not 
 Well, what's interesting is, and people are surprised by this comment. The approach of our technology today, as we understand it, does not allow that. And many people that puts a contradiction in their mind. But but
 
 [02:11:33] Art Bell:  
-Well, a lot of people say here. Here is something a lot of people say. They say, look, the Earth moves in an orbit around the sun, and the Earth rotates, right? Yes. So if you move somebody in time, have they not moved in space? And in fact, the globe has turned while this has occurred. So wouldn't there be a physical displacement? Yeah.
+Well, a lot of people say here. Here is something a lot of people say. They say, look, the Earth moves in an orbit around the sun, and the Earth rotates, right?
+
+[02:11:45] David Anderson:  
+Yes.
+
+[02:11:45] Art Bell:  
+So if you move somebody in time, have they not moved in space? And in fact, the globe has turned while this has occurred. So wouldn't there be a physical displacement?
 
 [02:12:00] David Anderson:  
-Actually, the classical time machine from H. G. Wells' movie, The Time Machine, fails for that reason. Because if you did have an object that was stationary move through time, when you returned, the Earth would no longer be there.
+Yeah. Actually, the classical time machine from H. G. Wells' movie, The Time Machine, fails for that reason. Because if you did have an object that was stationary move through time, when you returned, the Earth would no longer be there.
 
 [02:12:13] Art Bell:  
 Yes, there you'd be in the vacuum of space.

@@ -1172,10 +1172,7 @@ I've heard rumors.
 I. Well, I can give you more than rumors. Okay. You know, there have been things in the Arizona skies. Unbelievable things seen by thousands, thousands of people. Well, you mentioned Bill Hamilton. He was one of the eyewitnesses to these things. Okay. Okay. Just for the record.
 
 [01:42:48] Richard C. Hoagland:  
-Okay.
-
-[01:42:48] Richard C. Hoagland:  
-Well, the reason that this is relevant is because whoever's controlling these vehicles, my premise is it's us. It's a small group.
+Okay. Well, the reason that this is relevant is because whoever's controlling these vehicles, my premise is it's us. It's a small group.
 
 [01:42:59] Art Bell:  
 Magic. Magic.

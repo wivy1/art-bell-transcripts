@@ -307,10 +307,7 @@ So time is a way of ensuring that everything doesn't occur at once.
 Yeah, I suppose that would be a good explanation.
 
 [00:30:36] Art Bell:  
-All
-
-[00:30:37] Art Bell:  
-Right, I was honored to interview Dr. Monroe Robert Monroe of the Monroe Institute before he passed on, on, and there are similarities between his research and what you talk of regarding the beginning soul, intermediate, advanced. How close do you think your work is to that of Dr. Monroe's?
+All right, I was honored to interview Dr. Monroe Robert Monroe of the Monroe Institute before he passed on, on, and there are similarities between his research and what you talk of regarding the beginning soul, intermediate, advanced. How close do you think your work is to that of Dr. Monroe's?
 
 [00:30:58] Michael Newton:  
 Well, I, I really, I'm not sure because I like to put it this way, Art. I have my truths based on my research, and I want to say that very oftentimes I'm asked about other people's work, and it goes far afield. I mean, you've asked a very specific question, but I'm also asked, you know, do I believe light forms from the Pleiades are among us? Do I believe in alien abductions and all these things? And I have to tell people, my audiences, when I talk to them about my work, that I I am so pragmatic that unless I've done the research, you know, I really don't want to comment on the work of others.

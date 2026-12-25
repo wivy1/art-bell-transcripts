@@ -242,11 +242,11 @@ Oh, you mean money for cars?
 [00:31:00] Caller 3 (Charlie):  
 Yeah, absolutely.
 
-[00:31:01] Caller 3 (Charlie):  
-Oh well, we've created a
+[00:31:01] Art Bell:  
+Oh well.
 
 [00:31:02] Caller 3 (Charlie):  
-false economic system which has some beneficiaries.
+We've created a false economic system which has some beneficiaries.
 
 [00:31:04] Art Bell:  
 Hey, listen, how much would you offer me if I were to endorse my $1 million Freeman check over to you?

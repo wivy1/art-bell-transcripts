@@ -413,10 +413,10 @@ Oh, but that guy, the one you just spoke of, tried to eat another guy's face. Ri
 He largely succeeded. Ah
 
 [00:41:28] Art Bell:  
-Yeah yeah yeah. Yeah. And so you would point to that perhaps as what you're talking about here, or is that a step even beyond? I mean, I can understand dementia, wandering into the woods, perhaps an autistic child away from home, a lot of things. But boy, when you're talking about somebody eating somebody else's face,
+Yeah yeah yeah. Yeah. And so you would point to that perhaps as what you're talking about here, or is that a step even beyond? I mean, I can understand dementia, wandering into the woods, perhaps an autistic child away from home, a lot of things. But boy, when you're talking about somebody eating somebody else's face-
 
-[00:41:54] Art Bell:  
-What could be more animalistic?
+[00:41:54] Jeffrey Scott Holland:  
+What could be more animalistic, right?
 
 [00:41:56] Art Bell:  
 Another category. Yeah, yeah, yeah, yeah, definitely.

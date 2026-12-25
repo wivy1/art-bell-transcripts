@@ -1361,7 +1361,13 @@ And so, what did he say?
 Said that this is NASA's new vision for the future. I'm quoting from his speech now, which is on the NASA website. "To improve life here," which is all the spinoffs and all the, you know, biological stuff the space station is going to do and all that, "to extend life to there," meaning manned missions to other places in the solar system, "and to find life beyond." And he said, "This is the roadmap our people will follow into this new millennium." These are exciting times. We are on the threshold of discovery, and we hope to take you on that journey into the future. We will pioneer the future, he said. And as Lincoln tasked us, we will quote disdain the beaten path and seek regions hitherto unexplored. Now,
 
 [01:40:33] Art Bell:  
-Sounds like the intro to Star Trek, doesn't it? Yeah.
+Sounds like the intro to Star Trek.
+
+[01:40:36] Richard C. Hoagland:  
+Doesn't it?
+
+[01:40:36] Art Bell:  
+Yeah.
 
 [01:40:37] Richard C. Hoagland:  
 Now, Sean O'Keefe is supposed to be a bean counter. You know, he's supposed to be an accountant. He was the Secretary of the Navy. He was.

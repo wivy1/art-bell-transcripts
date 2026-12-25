@@ -2877,7 +2877,7 @@ Maybe there's a new pesticide that came out, and all the different countries use
 [02:25:35] Art Bell:  
 All at once.
 
-[02:25:36] Art Bell:  
+[02:25:36] Caller 42 (Chris):  
 Yeah, all at once.
 
 [02:25:36] Art Bell:  
@@ -3381,10 +3381,7 @@ What's your gut feeling about this?
 Well, I'm. I don't really have one, but I would say it may even be a combination of things. It may be chemicals. It may be lowered ozone, higher radiation levels. I don't know. What's yours?
 
 [02:43:32] Caller 49:  
-I'm
-
-[02:43:33] Caller 49:  
-Exactly with you. I don't know. I'm not sure that it's knowable.
+I'm exactly with you. I don't know. I'm not sure that it's knowable.
 
 [02:43:40] Art Bell:  
 Oh, most things are knowable given enough time and good science.

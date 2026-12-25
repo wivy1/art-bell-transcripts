@@ -1353,10 +1353,10 @@ Yes.
 Okay. Good. That would indicate.
 
 [02:02:57] Jack Ashcraft:  
-I wanted to. I wanted to say something, Art.
+I wanted to. I wanted to say something, Art. Just...
 
 [02:02:58] Art Bell:  
-Just fire away.
+Fire away.
 
 [02:03:00] Jack Ashcraft:  
 Just to preface before we go any further, I know that my answers have been very measured, and you can probably see that I am carefully choosing my words and how I answer things. And there is a reason for that. I have been the target of death threats in the past that have been reported to local police. And when you when I consider that, and I consider what Father Martin went through as a result of his candor,

@@ -574,7 +574,7 @@ All right, Stephen, hold it right there. We're at the bottom of the hour. We'll 
 [01:01:48] Unknown Speaker 1 (recording):  
 Talk Radio 710 KCMO.
 
-[01:02:59] Ross Mitchell:  
+[01:02:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [01:03:19] Art Bell:  
@@ -919,7 +919,7 @@ Yeah, the average person has got to deal with basically sealing themselves and b
 [01:43:10] Art Bell:  
 All right, hold on, Steve. We'll get back into this. What the average person can do, I'm really hot on that one, since I'm basically an average person. This is Coast to Coast AM. I'm Art Bell, and we're talking about what's going on out there, and I suppose what might go on out there.
 
-[01:45:15] Ross Mitchell:  
+[01:45:15] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:45:49] Art Bell:  

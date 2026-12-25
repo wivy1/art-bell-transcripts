@@ -1297,10 +1297,7 @@ Look out, he's off his head.
 Look out, he's off his head.
 
 [01:12:14] David John Oates:  
-There we go.
-
-[01:12:14] David John Oates:  
-And if you want me to, I can reverse this track too.
+There we go. And if you want me to, I can reverse this track too.
 
 [01:12:17] Art Bell:  
 No, that's all right. I you know I bet that's exactly how he feels too.

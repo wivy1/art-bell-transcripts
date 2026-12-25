@@ -371,7 +371,7 @@ Who?
 [00:38:23] Art Bell:  
 They spin plastic.
 
-[00:38:24] Art Bell:  
+[00:38:24] Caller 8:  
 George?
 
 [00:38:24] Art Bell:  

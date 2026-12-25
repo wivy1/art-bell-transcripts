@@ -1123,7 +1123,7 @@ Oh, okay. That I cannot honestly say, but it appears to be somewhere about. No, 
 [01:19:19] Art Bell:  
 '45, and boy, so much happened around '45 and '47. Goodness. All right, everybody, hold tight. There's more Red Elk ahead. So, level five is the lizard world. I don't know why, but that doesn't surprise me. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:19:45] Ross Mitchell:  
+[01:19:45] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:20:48] Art Bell:  
@@ -1321,7 +1321,7 @@ There is everything there that is here. Everything.
 [01:38:26] Art Bell:  
 That's incredible. Hold on, Red Elk. We're at the bottom of the hour. My guest is Red Elk, and he's telling us about worlds within worlds within our world. I don't know. Do you believe? Could it really be all down there? I'm not sure.
 
-[01:39:04] Ross Mitchell:  
+[01:39:04] Ross Mitchell (recording):  
 Of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:39:39] Art Bell:  
@@ -1507,7 +1507,7 @@ Yes, sir.
 [01:59:15] Art Bell:  
 All right. Hold it right there. I'm Art Bell. This is Coast to Coast AM. Tell me something. If you could be led to the opening of a cave or a hole in the ground, into which you could descend, knowing that perhaps you would never be seen again, never come back, but you would enter another world. Would you go?
 
-[02:00:11] Ross Mitchell:  
+[02:00:11] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:44] Art Bell:  

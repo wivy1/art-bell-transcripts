@@ -152,13 +152,10 @@ Hi, John.
 And you? Okay, you started the show off today talking about that guy who deposited the non negotiable check.
 
 [00:37:48] Art Bell:  
-Patrick Combs. Yes. Right.
+Patrick Combs. Yes.
 
 [00:37:50] Caller 4 (John):  
-I
-
-[00:37:51] Caller 4 (John):  
-Just saw on our eleven o'clock news broadcast that story, and they said that it was 33 days after he drew the money out is when the bank tried to get the money back.
+Right. I just saw on our eleven o'clock news broadcast that story, and they said that it was 33 days after he drew the money out is when the bank tried to get the money back.
 
 [00:38:03] Art Bell:  
 I would say pretty pathetic on First Interstate's part, wouldn't you?
@@ -1179,11 +1176,11 @@ Yes,
 [01:32:52] Patrick Combs:  
 I got a metaphor that I'd like to throw out on you. Or, all right, I don't know. Listen to this. You're driving your car faster than you think the law allows, but since it's midnight and no one's around, you think it's safe.
 
-[01:33:05] Patrick Combs:  
-Police
+[01:33:05] Art Bell:  
+Hmm.
 
-[01:33:06] Patrick Combs:  
-Pulls you over, throws you on the hood of the car, and tells you that you've not just earned yourself a ticket, but also a prison sentence. You're shocked to learn about a prison sentence, so you go read the law for yourself. But what you find is that the law actually allows you to speed in that district. What do you do? Do you pay the ticket?
+[01:33:05] Patrick Combs:  
+Police pulls you over, throws you on the hood of the car, and tells you that you've not just earned yourself a ticket, but also a prison sentence. You're shocked to learn about a prison sentence, so you go read the law for yourself. But what you find is that the law actually allows you to speed in that district. What do you do? Do you pay the ticket?
 
 [01:33:27] Art Bell:  
 Oh no, you fight. Okay, I would fight. There, of course, is no such law.
@@ -2642,10 +2639,7 @@ Yes.
 Okay, I would like to encourage him to contribute as much as he can to the country of Iraq as a friend of Saddam Hussein. I would like to encourage him to contribute as much money as he can.
 
 [02:49:00] Art Bell:  
-Let
-
-[02:49:01] Art Bell:  
-Me stop you right there. Are you a friend of Saddam Hussein? Saddam,
+Let me stop you right there. Are you a friend of Saddam Hussein? Saddam,
 
 [02:49:04] Caller 30:  
 Israel.

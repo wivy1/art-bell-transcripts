@@ -905,13 +905,13 @@ Listen to you on WTMJ out of Milwaukee.
 Yes, sir. Yes, sir.
 
 [01:21:27] Caller 14 (Brett):  
-Yeah, I wanted to make a few comments about people that are so down on technology. Okay.
+Yeah, I wanted to make a few comments about people that are so down on technology.
+
+[01:21:31] Art Bell:  
+Okay.
 
 [01:21:31] Caller 14 (Brett):  
-Half
-
-[01:21:32] Caller 14 (Brett):  
-Of them call you on the phone.
+Half of them call you on the phone.
 
 [01:21:34] Art Bell:  
 No, almost all of them do.

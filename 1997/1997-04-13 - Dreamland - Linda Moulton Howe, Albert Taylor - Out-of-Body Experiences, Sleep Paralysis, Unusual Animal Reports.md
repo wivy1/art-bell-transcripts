@@ -56,10 +56,10 @@ Well, I have a question already, and it is, Linda, are we getting reports from c
 Well, it's an excellent question, Art, because right now we have an example that four different pilots and crews reported to traffic controllers on March seventeenth, but the story did not surface until April tenth because Northwestern pilots apparently talked to somebody in the media in St. Paul. Otherwise, we wouldn't know about this one. How much has happened, and is the East Coast specifically now getting more attention because of TWA eight hundred, and that the pilots are paying more attention? I think some of the FAA spokesmen think that's true, but there have been many people over a long period of time now that have been reporting on unusual things on the East Coast. We know that on the July 17th night of the terrible explosion, that many people reported seeing a bright object or streak of light moving toward the airliner, and one pilot in a military transport plane said that he saw a bright object descending down toward the airliner.
 
 [00:12:27] Art Bell:  
-All right, let me stop you there. We have-I bet you've seen it, or maybe you haven't. We've got a photograph on our website, Linda, that came from NBC, actually MSNBC, and it was taken at a party. Have you seen that? I
+All right, let me stop you there. We have-I bet you've seen it, or maybe you haven't. We've got a photograph on our website, Linda, that came from NBC, actually MSNBC, and it was taken at a party. Have you seen that picture?
 
 [00:12:43] Linda Moulton Howe:  
-Have, and art is exactly. I was going to bring that up, and I have a drawing that was submitted to me because of the reports that I had been doing about those strange objects in the New England area. And the man drew for me an object that he said stopped him in his tracks. He said my mouth literally fell open. He lives in the Connecticut area, and he drew and he said, " I know that you will think that this is something out of science fiction, but he said this is what I saw, and it looks exactly like the way I would draw a rocket, and it had glowing colors coming out the back of it. That that object in that photograph has a, I would say myself, it has a cylindrical look with a glow on it at one end. on that photograph you're talking about.
+I have, and Art is exactly. I was going to bring that up, and I have a drawing that was submitted to me because of the reports that I had been doing about those strange objects in the New England area. And the man drew for me an object that he said stopped him in his tracks. He said my mouth literally fell open. He lives in the Connecticut area, and he drew and he said, " I know that you will think that this is something out of science fiction, but he said this is what I saw, and it looks exactly like the way I would draw a rocket, and it had glowing colors coming out the back of it. That that object in that photograph has a, I would say myself, it has a cylindrical look with a glow on it at one end. on that photograph you're talking about.
 
 [00:13:31] Art Bell:  
 Yes. On in that photograph though, Linda, it appears to be going down, not up.
@@ -1495,13 +1495,19 @@ You know, you can go from shifting from that to actually projecting there astral
 Gotcha. All right, first time caller line, you're on the air with Albert Taylor. Hi.
 
 [02:15:18] Caller 9:  
-Hi. How
+Hi. How you doing, Art?
 
 [02:15:19] Art Bell:  
-You doing, Ernie? Okay. Where are you?
+Okay. Where are you?
 
 [02:15:20] Caller 9:  
-I'm calling from Grand Rapids, Michigan. Yes, sir. Yeah, Albert, I wanted to relate an experience that I had many years ago. It had to do with an experience that I had when I was taking LSD. Some people may think that I should discount the experience because of that, but I don't exactly agree with that. But you
+I'm calling from Grand Rapids, Michigan.
+
+[02:15:22] Art Bell:  
+Yes, sir.
+
+[02:15:23] Caller 9:  
+Yeah, Albert, I wanted to relate an experience that I had many years ago. It had to do with an experience that I had when I was taking LSD. Some people may think that I should discount the experience because of that, but I don't exactly agree with that. But you
 
 [02:15:45] Albert Taylor:  
 And Timothy Leary.
@@ -1711,10 +1717,10 @@ Your guides will pull on you. They will pull you out.
 Really?
 
 [02:31:18] Albert Taylor:  
-Yeah. Oh, definitely. That used to scare me to death when I I would just be about to rise up out of the body, and all of a sudden there would be a hand that would either reach for my hand or start pulling on me. Yeah. See, I
+Yeah. Oh, definitely. That used to scare me to death when I I would just be about to rise up out of the body, and all of a sudden there would be a hand that would either reach for my hand or start pulling on me.
 
 [02:31:29] Art Bell:  
-Don't don't know if I like that.
+Yeah. See, I don't don't know if I like that.
 
 [02:31:31] Albert Taylor:  
 Well, but but they're not going to harm you. First of all, they want you to come out, and if you really knew what was going to happen after you got out, you would look forward to it. So just think of it as a friend assisting you. That's all. It's nothing harmful. There's nothing negative about it.

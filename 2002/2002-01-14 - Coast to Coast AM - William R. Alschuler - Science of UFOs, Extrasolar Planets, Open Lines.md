@@ -843,10 +843,10 @@ Sure.
 And if there are two planets, then you see two periods in the shifts, and it's a little more complicated. And if there's three, it's even more complicated.
 
 [00:54:08] Art Bell:  
-All right. Based then on what they have already found, is it possible to mathematically make a fair guess? You know, if you extend it to all we see in terms of stars, and then can we make a fair guess on how likely planets are, and how likely it would be that there would be one that could be Earth-like? I mean, was that on the base of information? Right.
+All right. Based then on what they have already found, is it possible to mathematically make a fair guess? You know, if you extend it to all we see in terms of stars, and then can we make a fair guess on how likely planets are, and how likely it would be that there would be one that could be Earth-like? I mean, was that on the base of information?
 
 [00:54:40] William R. Alschuler:  
-The first one is easier than the second, and the first one is now in much better shape than it was a decade ago, before we knew any of this.
+Right. The first one is easier than the second, and the first one is now in much better shape than it was a decade ago, before we knew any of this.
 
 [00:54:48] Art Bell:  
 Okay.

@@ -1034,10 +1034,13 @@ Just kidding. Okay, the White House fax number is two o two four five six two fo
 Sure.
 
 [01:36:35] Richard C. Hoagland:  
-I've got Pat Buchanan's number. Pat Buchanan is not, I repeat, not a Nazi. That is the most remarkable piece of disinformation because the powers that be are absolutely terrified that he and Ventura together in that party, the Reform Party, are going to shake the political system to its foundations. And when you see what happened in Seattle and all the people that believe like Buchanan that there has been too much amorphous bureaucracy, you know, trading our sovereign a Nazi. That is the most remarkable piece of disinformation. Because the powers that be are absolutely terrified that he and Ventura together in that party, the Reform Party, are going to shake the political system to its foundations. And when you see what happened in Seattle and all the people that believe like Buchanan that there has been too much amorphous bureaucracy, you know, trading our sovereignty at home for amorphous deals abroad, you can see why they might be a little bit concerned. You
+I've got Pat Buchanan's number. Pat Buchanan is not, I repeat, not a Nazi. That is the most remarkable piece of disinformation because the powers that be are absolutely terrified that he and Ventura together in that party, the Reform Party, are going to shake the political system to its foundations. And when you see what happened in Seattle and all the people that believe like Buchanan that there has been too much amorphous bureaucracy, you know, trading our sovereign...
+
+[01:37:13] Richard C. Hoagland:  
+A Nazi. That is the most remarkable piece of disinformation. Because the powers that be are absolutely terrified that he and Ventura together in that party, the Reform Party, are going to shake the political system to its foundations. And when you see what happened in Seattle and all the people that believe like Buchanan that there has been too much amorphous bureaucracy, you know, trading our sovereignty at home for amorphous deals abroad, you can see why they might be a little bit concerned.
 
 [01:37:42] Art Bell:  
-Bet.
+You bet.
 
 [01:37:42] Richard C. Hoagland:  
 Now, if Pat were to add to his arsenal of weapons, taking back the Constitution and kind of giving us a space program we we deserve to find out what's really out there that we bought and paid for.

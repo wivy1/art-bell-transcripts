@@ -1165,8 +1165,8 @@ That's right.
 [01:17:42] Jerry Pournelle:  
 Let us say that I am more skeptical about some things than Dick Hoagland is.
 
-[01:17:49] Jerry Pournelle:  
-Well, you know, he talks
+[01:17:49] Art Bell:  
+Well, you know, he talks-
 
 [01:17:50] Jerry Pournelle:  
 Particularly the Cydonia stuff on Mars. I've seen the same photographs he does, and I don't get the same interpretations he does.

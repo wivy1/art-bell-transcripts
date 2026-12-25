@@ -784,7 +784,7 @@ Good night.
 [00:43:50] Art Bell:  
 All right, coming up, Sean David Morton. You've been waiting for him. Up next.
 
-[00:44:46] Ross Mitchell:  
+[00:44:46] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:51] Art Bell:  

@@ -1932,10 +1932,10 @@ It was. Started at 5 p.m. local time. That was October 1st, 1994. However,
 Right
 
 [03:00:40] Stanton Friedman:  
-It was rerun again for the second time just a couple of weeks ago, and a lot of people weren't aware that you know the show is two years old. And so I got asked about Lazar there, and after worrying about being sued, I did say he was a liar. And I, you know, if people want to know more about that, I can provide them information. But that's the only direct link. And often people want to shoot the messengers. I've found a number of other frauds in ufology, and I got to go where the facts go. That's what we scientists do. All
+It was rerun again for the second time just a couple of weeks ago, and a lot of people weren't aware that you know the show is two years old. And so I got asked about Lazar there, and after worrying about being sued, I did say he was a liar. And I, you know, if people want to know more about that, I can provide them information. But that's the only direct link. And often people want to shoot the messengers. I've found a number of other frauds in ufology, and I got to go where the facts go. That's what we scientists do.
 
 [03:01:12] Art Bell:  
-Right, the alien autopsy. Well, what's your take on it now? We're down line a little bit now, and everybody's had a chance to have a good look.
+All right, the alien autopsy. Well, what's your take on it now? We're down line a little bit now, and everybody's had a chance to have a good look.
 
 [03:01:22] Stanton Friedman:  
 Yeah, I've been made five trips to England this past year or so, and I met twice with Mr. Santilli, the exploiter of the film. Every time I've checked on what he has had to say, it turns out not to be true, which is sad. And again, I start from the position that yes, bodies were recovered, undoubtedly autopsies would have been done, and undoubtedly they would have been filmed. So I have no prejudice against the basic notion. However, I can find nothing in the footage, and I was a Fox brought me down to Washington. I spent a couple of days going over this darned thing, and I've been to England as I say, and I can't find anything in it that leads me to believe it has anything to do with Roswell, crash flying saucers, alien bodies. Mr. Santilli has just not proven to be trustworthy. He, just one example of that. He quietly told me that the name of the photographer was Jack Barnett.

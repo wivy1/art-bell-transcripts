@@ -1444,16 +1444,7 @@ Well, I've always thought I'd run the other way.
 You never know what you're going to do until it happens. I mean,
 
 [01:30:18] Michelle LaVigne:  
-People might be saying, "
-
-[01:30:19] Michelle LaVigne:  
-I line up,
-
-[01:30:19] Michelle LaVigne:  
-I'm here, I
-
-[01:30:20] Michelle LaVigne:  
-Line up," and then that ship lands in front of them and they're gone.
+People might be saying, "I line up, I'm here, I line up," and then that ship lands in front of them and they're gone.
 
 [01:30:23] Art Bell:  
 It's true. It's true. West of the Rockies, you're on the air with Michelle LaVigne. Hello.

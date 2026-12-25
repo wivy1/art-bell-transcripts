@@ -2577,13 +2577,13 @@ Right.
 So,
 
 [02:22:05] John A. Nolan:  
-Can they do it? Yeah, I think so. Is this part of a worldwide result of something that has gotten out of hand? Perhaps. Is it because somebody has mastered the technology? That is something well beyond my pay grade. I have no idea. But imaginable.
+Can they do it? Yeah, I think so. Is this part of a worldwide result of something that has gotten out of hand? Perhaps. Is it because somebody has mastered the technology? That is something well beyond my pay grade. I have no idea.
+
+[02:22:24] Art Bell:  
+But imaginable.
 
 [02:22:26] John A. Nolan:  
-But imaginable. Yes,
-
-[02:22:27] Art Bell:  
-Absolutely.
+But imaginable. Yes, absolutely.
 
 [02:22:27] Art Bell:  
 All right. East of the Rockies, you're on the air with John A. Nolan.

@@ -32,10 +32,10 @@ Oh, there's no question that's certainly one of the more probable motives. But a
 I think they were quoted on Twitter as saying, "Be patient." Now, that might indicate that they're going to take credit, but there's still something going on, or they don't want to expose operatives, or who knows.
 
 [00:05:32] Richard S. Hahn:  
-Well, exactly, and at this point, there could be outstanding orders for them to attack other cities, either in Europe or the United States or Australia, for that matter, or Canada, and they may be just waiting to see how opportune those situations are in those various countries. Again, as you stated, the city of New York is on alert, and I'm sure Chicago, Los Angeles, Washington D.C., San Francisco are all also on alert at this
+Well, exactly, and at this point, there could be outstanding orders for them to attack other cities, either in Europe or the United States or Australia, for that matter, or Canada, and they may be just waiting to see how opportune those situations are in those various countries. Again, as you stated, the city of New York is on alert, and I'm sure Chicago, Los Angeles, Washington D.C., San Francisco are all also on alert at this point.
 
 [00:06:05] Art Bell:  
-Point. If you had to hazard a guess as to who did this, who would it be?
+If you had to hazard a guess as to who did this, who would it be?
 
 [00:06:14] Richard S. Hahn:  
 Well, ISIS, of course, is is probably number one on the list, only because the motivation factor with jihadi John now, as you said, in pieces. But that doesn't eliminate Al Qaeda. It doesn't eliminate Lashkar-e-Taiba, which is the organization that pulled off the attacks in Mumbai. And I would point out that in Mumbai, we had ten attackers that also attacked six separate targets, very similar targets in that they're upscale restaurants, hotels, things like that.
@@ -140,10 +140,16 @@ Well, again, if they change clothes, they're not going to have that problem eith
 Well, gets on your hands and stuff. I yeah, I know. So if you had the power, I'm just curious, and it'll tell me kind of where you are about this. But Rick, if you had the power to order, what would happen with respect to the West versus the problems in Syria and Iraq right now? What would you do?
 
 [00:22:04] Richard S. Hahn:  
-Well, there's two things. I would take two two different prongs to this. Number one, I think that we need to sit down with someone like Assad or Assad himself. Really? And yes, oh, I think so. I think we need to sit down with Assad and with the his backers, which of course would be the Iranian government, and say, look, we you know we cannot let this continue to spread. We cannot let this continue to go on. Assad, of course, is at this point believed to have used chemical weapons. I mean, this is a violation of international accords. So, but we do need to go to him and say this has to stop. And then the other thing we need to do is again have a coalition that goes to these various organizations. And if they are unwilling to speak with us and have some sort of armistice, then we just have to go completely to war with
+Well, there's two things. I would take two two different prongs to this. Number one, I think that we need to sit down with someone like Assad or Assad himself.
+
+[00:22:15] Art Bell:  
+Really?
+
+[00:22:15] Richard S. Hahn:  
+And yes, oh, I think so. I think we need to sit down with Assad and with the his backers, which of course would be the Iranian government, and say, look, we you know we cannot let this continue to spread. We cannot let this continue to go on. Assad, of course, is at this point believed to have used chemical weapons. I mean, this is a violation of international accords. So, but we do need to go to him and say this has to stop. And then the other thing we need to do is again have a coalition that goes to these various organizations. And if they are unwilling to speak with us and have some sort of armistice, then we just have to go completely to war with them.
 
 [00:23:08] Art Bell:  
-Them. We sent over, I believe, fifty special forces guys here recently. Was that just the beginning of what's really to come?
+We sent over, I believe, fifty special forces guys here recently. Was that just the beginning of what's really to come?
 
 [00:23:18] Richard S. Hahn:  
 Oh, I think so. You know that if we want to resolve this problem, again, it has to be a coalition of various governments that have interest in this, including the Russians, and we have to send more than just advisors and trainers. I mean, the bottom line is we have to engage in more with those that are not willing to cooperate.
@@ -335,19 +341,19 @@ Right?
 And Russia is moving very effectively to coax, to invite the great powers of Europe into the Russian camp, as Beijing is moving effectively to intimidate the powers of Asia into its camp. So we have that contest, and then we have this other contest out of Mesopotamia. They're not savages; they're warrior class. They're a primitive warrior class. We come from. We started there, three thousand, two thousand years ago, and they're making war on civilization. And I don't, at this time, measure that we have the authority, the money, the power, or the unanimity, to go into Mesopotamia, and here's what has to happen-not has to happen. Here's what would work. What would work is what we did, and what the Russians did between 1942 and 1945: massacre. That's what works, and we're not ready to do that.
 
 [00:42:23] Art Bell:  
-Oh well, I wonder how much further down this road we have to go before we are ready. I saw something on the internet earlier that I thought was appropriate. It said some cancers have to be treated with radiation. I don't
+Oh well, I wonder how much further down this road we have to go before we are ready. I saw something on the internet earlier that I thought was appropriate. It said some cancers have to be treated with radiation.
 
 [00:42:41] John Batchelor:  
-Want to go. I don't. I don't. I don't want to use the metaphor of malady. I do not think the enemy is ill.
+I don't want to go. I don't. I don't. I don't want to use the metaphor of malady. I do not think the enemy is ill.
 
 [00:42:48] Art Bell:  
-Oh no, no, no, no! I wasn't suggesting the enemy
+Oh no, no, no, no! I wasn't suggesting-
 
 [00:42:50] John Batchelor:  
-Is sophisticated.
+The enemy is sophisticated. The enemy is-
 
-[00:42:51] Art Bell:  
-The enemy is- John. John, I wasn't suggesting they were ill. I was suggesting treatment with radiation, not medical radiation.
+[00:42:53] Art Bell:  
+John. John, I wasn't suggesting they were ill. I was suggesting treatment with radiation, not medical radiation.
 
 [00:43:01] John Batchelor:  
 All right. I hesitate. I'm taking this attack on Paris as a major landmark. This is as big a success as the attack on New York in 2001.
@@ -596,10 +602,10 @@ Hey, this is Ed from New Jersey. How are you this evening, sir?
 A little perplexed, but I'm okay.
 
 [01:04:32] Caller 2 (Ed):  
-Yeah, the same here. You know, prayers go out to people of Paris tonight. And my quick thought on it was, you know, unfortunately, I don't think this is going to be a one time deal. I think we might see a few more of these, whether it be here or in other European cities. And I just see history replaying itself here. I see them dragging us, Europe and Russia, into a war, being allies again, and then you know, I don't think it's going to be as long as the last war where we were all allies. However, it'll start a new Cold War between us and Russia, again, and you know I just see history repeating itself. Well, if it
+Yeah, the same here. You know, prayers go out to people of Paris tonight. And my quick thought on it was, you know, unfortunately, I don't think this is going to be a one time deal. I think we might see a few more of these, whether it be here or in other European cities. And I just see history replaying itself here. I see them dragging us, Europe and Russia, into a war, being allies again, and then you know, I don't think it's going to be as long as the last war where we were all allies. However, it'll start a new Cold War between us and Russia, again, and you know I just see history repeating itself.
 
-[01:05:20] Art Bell:  
-Starts, look if it starts a cold war between us and Russia, then we're not obviously going to be allies to extinguish this problem.
+[01:05:19] Art Bell:  
+Well, if it starts, look if it starts a cold war between us and Russia, then we're not obviously going to be allies to extinguish this problem.
 
 [01:05:28] Caller 2 (Ed):  
 No, I mean after the war, after we extinguish this problem, we'll end up getting into another cold war. Oh, as we did in World War Two.
@@ -683,13 +689,13 @@ I don't want to have to be fighting off ISIS in Trump. Thank you very much. But 
 Oh, I would bet. I bet they are. Yep.
 
 [01:12:48] Art Bell:  
-I
+Mm-hmm. So-
 
 [01:12:50] Caller 5 (Crypto Lord):  
-Was going to ask you real quick. I sent you an email concerning Windows Ten, and I don't know if you got it or not. Because I sent it to your KNYE. Yeah,
+I was going to ask you real quick. I sent you an email concerning Windows Ten, and I don't know if you got it or not. Because I sent it to your KNYE.
 
 [01:13:00] Art Bell:  
-Was that that was the thing about the privacy issues, right?
+Yeah, was that that was the thing about the privacy issues, right?
 
 [01:13:05] Caller 5 (Crypto Lord):  
 Yes.
@@ -758,13 +764,25 @@ I absolutely believe that not like a Hitler, but when we do hit bottom, we're go
 What do you think? What do you think would happen, Stephen, if we begin to get a lot of attacks like the Paris attack here in the U.S., or even worse, a dirty bomb,
 
 [01:21:07] Caller 6 (Stephen):  
-That actually kind of ties into the second thing I wanted to talk about, which was this Bulgarian psychic or whatever that my ex-girlfriend told me about Baba Vanga. Have you ever heard of her? No, sorry. Okay, she was this blind woman. She predicted a bunch of things. Again, like I only heard about this like a couple years ago, but it was way before ISIS, anything like that.
+That actually kind of ties into the second thing I wanted to talk about, which was this Bulgarian psychic or whatever that my ex-girlfriend told me about Baba Vanga. Have you ever heard of her?
+
+[01:21:17] Art Bell:  
+No, sorry.
+
+[01:21:18] Caller 6 (Stephen):  
+Okay, she was this blind woman. She predicted a bunch of things. Again, like I only heard about this like a couple years ago, but it was way before ISIS, anything like that.
 
 [01:21:29] Art Bell:  
-All right, what did she
+All right, what did she predict?
 
 [01:21:30] Caller 6 (Stephen):  
-Predict? She predicted she was a little off in her years, like in her like time frame, but something she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like eighty years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe. Okay. So I think that was a kind of interesting, especially since it was way before Syria or anything else like that.
+She predicted she was a little off in her years, like in her like time frame, but something she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like eighty years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe.
+
+[01:22:08] Art Bell:  
+Okay.
+
+[01:22:09] Caller 6 (Stephen):  
+So I think that was a kind of interesting, especially since it was way before Syria or anything else like that.
 
 [01:22:15] Art Bell:  
 Right. Okay. You've got one more big thing. Oh
@@ -845,10 +863,10 @@ Because that's how many there are.
 Where did we gain the 25th time zone?
 
 [01:28:08] Art Bell:  
-It's like there's
+It's like-
 
 [01:28:09] Caller 8 (Jay):  
-Only 24 hours in a day.
+There's only 24 hours in a day.
 
 [01:28:11] Art Bell:  
 Yeah, I know, but there's an area where things are on the half hour. It's really crazy. You have to look. There actually are 25 time zones.
@@ -1004,13 +1022,19 @@ How are you? Very all right.
 Just fine. Yes.
 
 [01:36:25] Caller 12 (Phantom):  
-All right. Well, my heart goes out to everybody affected, not just in Paris but around the world, because I'm pretty sure a lot of families are affected by this. Of course. And I had a few things I wanted to talk to you about. I didn't. I don't normally get Fridays off, so I always listen to the replay of Open Lines. And you had a really good show on last week, and I wanted to call and share one of my stories with you, real quick, if that's all right.
+All right. Well, my heart goes out to everybody affected, not just in Paris but around the world, because I'm pretty sure a lot of families are affected by this.
+
+[01:36:33] Art Bell:  
+Of course.
+
+[01:36:34] Caller 12 (Phantom):  
+And I had a few things I wanted to talk to you about. I didn't. I don't normally get Fridays off, so I always listen to the replay of Open Lines. And you had a really good show on last week, and I wanted to call and share one of my stories with you, real quick, if that's all right.
 
 [01:36:49] Art Bell:  
-It
+It is.
 
-[01:36:49] Caller 12 (Phantom):  
-Is. Well, I am convinced that I was a bird in one of my past lives.
+[01:36:51] Caller 12 (Phantom):  
+Well, I am convinced that I was a bird in one of my past lives.
 
 [01:36:56] Art Bell:  
 Really,
@@ -1046,10 +1070,10 @@ It's KTKK. They go by K Talk.
 That's the way to do it, brother. I really appreciate you're giving the affiliates a. You know, I keep forgetting to ask people to do that, but I think it's important.
 
 [01:38:09] Caller 12 (Phantom):  
-Yeah, I don't pick it up very well at my house, but when you know when it does fade out, I switch over to the internet. But you sound loud and clear on the AM dial. Well, we
+Yeah, I don't pick it up very well at my house, but when you know when it does fade out, I switch over to the internet. But you sound loud and clear on the AM dial.
 
 [01:38:20] Art Bell:  
-Try. We pride ourselves on audio, on very very clear audio, and I think we've achieved it.
+Well, we try. We pride ourselves on audio, on very very clear audio, and I think we've achieved it.
 
 [01:38:29] Caller 12 (Phantom):  
 Yeah, and the stuff going on in Paris, you know, I sleep during the day, so I got up. I'm you know I'm just finding out about what's going on. Right. Has any of the terrorist organizations taken credit? Yeah.
@@ -1190,16 +1214,16 @@ Well, I'm sorry about that. I'm a first-time caller and a long-time listener. I'
 So, but you may have noticed that when you get on the line, you automatically begin hearing, you know, the audio from the show. So at that point, you can turn your radio down.
 
 [01:46:44] Caller 15 (Spike):  
-Okay. Well, it was I could listen to you on the phone, and then it would come on the radio. That was cool. But anyway, I'm an ex-vet, right? I'm an ex-combat vet, right? And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E. I
+Okay. Well, it was I could listen to you on the phone, and then it would come on the radio. That was cool. But anyway, I'm an ex-vet, right? I'm an ex-combat vet, right? And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.
 
 [01:47:22] Art Bell:  
-Got it.
+I got it.
 
 [01:47:22] Caller 15 (Spike):  
-Security police intercepting and killing the enemy. That's exactly what we did every day. We trained. We critiqued. We trained. We could, and we did the
+Security police intercepting and killing the enemy. That's exactly what we did every day. We trained. We critiqued. We trained. We could, and we did the job.
 
 [01:47:34] Art Bell:  
-Job. Well, Spike, what is it that you think should be done with all this ISIS business?
+Well, Spike, what is it that you think should be done with all this ISIS business?
 
 [01:47:40] Caller 15 (Spike):  
 Well, the first thing we need to do is we need to fix our country. Along our southern and northern borders, we don't build a wall. We build two, and inside of it, we put it about a mile apart. And inside of it, we put prisons.
@@ -1316,13 +1340,19 @@ Hi. I'm. My name's Mark.
 Hey, Mark.
 
 [01:52:33] Caller 17 (Mark):  
-Been a listener to you actually for many years. I just found your show again. It's been very pleasant this evening. Other than the horrible news, of course, out of Paris. Yes. But I was listening to your first two guests earlier, and I think the one thing that our country is missing, and that they don't cover in the press, and it drives me nuts every time I watch it, is contact. This movement didn't appear out of nowhere overnight. These terrorists just didn't pop up in our generation.
+Been a listener to you actually for many years. I just found your show again. It's been very pleasant this evening. Other than the horrible news, of course, out of Paris.
+
+[01:52:41] Art Bell:  
+Yes.
+
+[01:52:42] Caller 17 (Mark):  
+But I was listening to your first two guests earlier, and I think the one thing that our country is missing, and that they don't cover in the press, and it drives me nuts every time I watch it, is contact. This movement didn't appear out of nowhere overnight. These terrorists just didn't pop up in our generation.
 
 [01:53:03] Art Bell:  
-Oh, indeed
+Oh, indeed not.
 
 [01:53:03] Caller 17 (Mark):  
-Not. I came of age in the 1970s, so I remember that it was going on back then. I remember the Intifada. You know, these things were happening back then.
+I came of age in the 1970s, so I remember that it was going on back then. I remember the Intifada. You know, these things were happening back then.
 
 [01:53:15] Art Bell:  
 Yes, sir. But what really lit the fuse on this was what happened in Iraq. What we did in Iraq. CNN is actually running a pretty good show right now called "Long Road to Hell," and it's about Iraq and what we did in Iraq.
@@ -1577,13 +1607,19 @@ Yeah, yeah. Again, even if America got boots on the ground in the Middle East, I
 Well, you know, until some political person gives instructions to the generals, nothing at all will happen.
 
 [02:17:15] Caller 24 (Jack):  
-Yeah, it'll take some pretty big moves from some major powers for much to change in that region of the world. Sadly, which I
+Yeah, it'll take some pretty big moves from some major powers for much to change in that region of the world. Sadly, which-
 
 [02:17:24] Art Bell:  
-Got. I've got to run. Somebody earlier said that history has a way of having the right guys step up at the right time. Actually, I think that it was a John Batchelor in the earlier interview, and he's right about that. But boy, it's going to be a close, very close call. Burlington, Vermont. Am I right? Yes. Hi. Hi,
+I got- I've got to run. Somebody earlier said that history has a way of having the right guys step up at the right time. Actually, I think that it was a John Batchelor in the earlier interview, and he's right about that. But boy, it's going to be a close, very close call. Burlington, Vermont. Am I right?
 
-[02:17:51] Caller 25 (Laura):  
-Art. It's Laura. I've been listening to you since 1985.
+[02:17:50] Caller 25 (Laura):  
+Yes.
+
+[02:17:51] Art Bell:  
+Hi.
+
+[02:17:52] Caller 25 (Laura):  
+Hi, Art. It's Laura. I've been listening to you since 1985.
 
 [02:17:56] Art Bell:  
 Long time.
@@ -1655,10 +1691,10 @@ Well, I don't like to say, but
 Yes. Well, California is indeed a difficult state in which to obtain a carry permit. It almost takes an act of the California legislature or the governor.
 
 [02:20:48] Caller 26:  
-Oh yeah, I mean there was a time in a couple of the cities where the police chief was denying them, even if you have a perfect record, have never been arrested, and you say, "Well, the sheriff has the right. The sheriff is the higher authority, and then I went and talked to a sheriff once, and he said, "Oh, I'm not going to give any permits
+Oh yeah, I mean there was a time in a couple of the cities where the police chief was denying them, even if you have a perfect record, have never been arrested, and you say, "Well, the sheriff has the right. The sheriff is the higher authority, and then I went and talked to a sheriff once, and he said, "Oh, I'm not going to give any permits out."
 
 [02:21:05] Art Bell:  
-Out." I know it's political. Look, the whole thing is idiotic. If you look around, indeed, in places where they restrict guns, they have a lot of gun violence. In places where a lot of people carry guns, well, not so much.
+I know it's political. Look, the whole thing is idiotic. If you look around, indeed, in places where they restrict guns, they have a lot of gun violence. In places where a lot of people carry guns, well, not so much.
 
 [02:21:21] Caller 26:  
 Well, getting back, and that's true. And getting back, but
@@ -1688,10 +1724,10 @@ I know, but Travis Walton doesn't say we've got free energy. Travis Walton got t
 Well, then what made the saucer fly is the point.
 
 [02:22:35] Art Bell:  
-Well, but Travis Walton doesn't know. He
+Well, but Travis Walton doesn't know.
 
 [02:22:38] Caller 26:  
-Doesn't know. But the point is, we all can surmise that if there are other civilizations visiting us, if we're being lied to and covered up by quote a breakaway society who keeps the technology, who keeps the knowledge of the fact that there are others visiting us secret, then that's the type of person that could create a group. Who funds these group? At least Al Qaeda, we had you know Ben Laden was rich and they were rich Arabs, you know, and it was oil. So it all ties together. So if ISIS is created by us, who's funding them? Are there that many rich guys in the 1% that want to spend money on this? No, I think it's a diversion.
+He doesn't know. But the point is, we all can surmise that if there are other civilizations visiting us, if we're being lied to and covered up by quote a breakaway society who keeps the technology, who keeps the knowledge of the fact that there are others visiting us secret, then that's the type of person that could create a group. Who funds these group? At least Al Qaeda, we had you know Ben Laden was rich and they were rich Arabs, you know, and it was oil. So it all ties together. So if ISIS is created by us, who's funding them? Are there that many rich guys in the 1% that want to spend money on this? No, I think it's a diversion.
 
 [02:23:17] Art Bell:  
 Well, they were funded to a large degree by an awful lot of the stuff we left in Iraq. I hate to say that, but they hit one bank, I believe, when they when the Iraqi soldiers took off and ran away. They hit one bank for what was it? Half billion dollars, something like that, just astronomical. All right, we don't have a lot of time left. It's too bad because we could go and go with just hours and hours. But it's about to end, so I'll take a few very fast calls if you can make a very fast comment, Coos Bay, Oregon, very quick.

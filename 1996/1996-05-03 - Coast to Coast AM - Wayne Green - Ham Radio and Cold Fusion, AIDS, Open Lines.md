@@ -881,13 +881,13 @@ One of the major funders, excuse me, in this field is Toyota, and indeed, doctor
 Well, they've got good taste. Now, how are they doing? I mean, are we getting any reports, or is it all now proprietary information?
 
 [00:56:35] Wayne Green:  
-We were getting reports up until just a little over a year ago, and then all of a sudden the lid went on, and there's been no more reports coming out. So I expect that we will be seeing a Toyota car within a year or two, maybe three, that is powered by a power source that just will keep on going. Indeed, the last time that we saw anything from them, Dr. Fleischmann was on British television
+We were getting reports up until just a little over a year ago, and then all of a sudden the lid went on, and there's been no more reports coming out. So I expect that we will be seeing a Toyota car within a year or two, maybe three, that is powered by a power source that just will keep on going. Indeed, the last time that we saw anything from them, Dr. Fleischmann was on British television-
+
+[00:57:01] Art Bell:  
+Mm-hmm.
 
 [00:57:01] Wayne Green:  
-In
-
-[00:57:02] Wayne Green:  
-An interview, and he held up a bottle about the size of a thermos bottle. And they said, "Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, "Oh, about ten thousand watts."
+In an interview, and he held up a bottle about the size of a thermos bottle. And they said, "Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, "Oh, about ten thousand watts."
 
 [00:57:13] Art Bell:  
 What?
@@ -1940,12 +1940,7 @@ Our our people have only been there during sunlight. They have not been there at
 All right. First time caller line. You're on the air with Wayne Green. Hi.
 
 [01:49:09] Caller 3:  
-Hi,
-
-Art. I
-
-[01:49:10] Caller 3:  
-Was I just kind of dozed off listening to your show. I was wondering.
+Hi, Art. I was, I just kind of dozed off listening to your show. I was wondering.
 
 [01:49:12] Art Bell:  
 Well, I don't blame you.

@@ -1054,10 +1054,7 @@ Just a thought that the first episode of Dead Like Me was found by accident, and
 God, it's an incredible program. I love it. I absolutely love it. So you've been watching since number one.
 
 [01:12:20] Caller 1 (Bob):  
-Yes.
-
-[01:12:20] Caller 1 (Bob):  
-Yeah.
+Yes. Yeah.
 
 [01:12:21] Caller 1 (Bob):  
 I'm hooked.
@@ -2636,11 +2633,14 @@ Yeah. Well, yeah.
 [02:33:44] Art Bell:  
 Yeah.
 
+[02:33:44] Caller 9:  
+Yep.
+
 [02:33:44] Art Bell:  
-Yep. Well, so no,
+Well, so-
 
 [02:33:46] Caller 9:  
-But you know the thing is, Art, is a lot of people have a misconception about Satanists.
+No, but you know the thing is, Art, is a lot of people have a misconception about Satanists.
 
 [02:33:51] Art Bell:  
 Do they?

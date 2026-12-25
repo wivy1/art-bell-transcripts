@@ -692,10 +692,7 @@ This trial. How could they ever find a jury at this time again? That could be im
 It really is a very good question, and one to which I don't have the answer. I would like to say there are people out there that have totally ignored O.J. Simpson, but I'm I don't think that's possible.
 
 [01:19:33] Caller 9:  
-I
-
-[01:19:34] Caller 9:  
-Don't think it's possible at all. I mean, every news hour, every you know, every place you go, there's something on or an update or late night or whatever. There's always something on.
+I don't think it's possible at all. I mean, every news hour, every you know, every place you go, there's something on or an update or late night or whatever. There's always something on.
 
 [01:19:44] Art Bell:  
 Well, is it not interesting that for a long time they were losing jurors right and left, but you notice that lately they have not not been losing jurors.

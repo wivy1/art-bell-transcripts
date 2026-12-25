@@ -2633,7 +2633,10 @@ It's a theory.
 It's a theory.
 
 [02:45:58] Caller 25:  
-Do you believe that we have been traveled by time travelers? That we have been visited by time travelers? I do.
+Do you believe that we have been traveled by time travelers? That we have been visited by time travelers?
+
+[02:46:07] Art Bell:  
+I do.
 
 [02:46:09] Michael C. Luckman:  
 Yeah, I don't know what I have an open mind on it.
