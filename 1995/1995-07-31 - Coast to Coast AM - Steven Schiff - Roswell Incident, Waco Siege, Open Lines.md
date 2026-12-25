@@ -1524,7 +1524,7 @@ In other words, I don't limit discussion to politics by a long shot, and there a
 Oh, how long is your program?
 
 [02:05:27] Art Bell:  
-Five hours.
+5 hours.
 
 [02:05:28] Caller 12:  
 Five hours.

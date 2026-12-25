@@ -823,7 +823,7 @@ Well, we have, but we
 Nearly half of the program.
 
 [01:16:09] Art Bell:  
-But Destiny, my program is not half over. It's five hours for your information.
+But Destiny, my program is not half over. It's 5 hours for your information.
 
 [01:16:15] Emmanuel McLittle:  
 Yeah.
@@ -2586,7 +2586,7 @@ Oh, absolutely.
 What she about her? What she sees about you?
 
 [02:53:54] Art Bell:  
-All right. Look, we're going to have to end this on a high note, Emanuel. We're out of time. Caller, thank you. All the callers, thank you, Emanuel. It has been a pleasure, despite what disagreements we've had. It has been a pleasure having you on the program. I don't keep a lot of guests for five hours, so there you are.
+All right. Look, we're going to have to end this on a high note, Emanuel. We're out of time. Caller, thank you. All the callers, thank you, Emanuel. It has been a pleasure, despite what disagreements we've had. It has been a pleasure having you on the program. I don't keep a lot of guests for 5 hours, so there you are.
 
 [02:54:09] Emmanuel McLittle:  
 I've enjoyed it immensely, and I look forward to the day that you and I sit at the same table and sip a cup of coffee together.

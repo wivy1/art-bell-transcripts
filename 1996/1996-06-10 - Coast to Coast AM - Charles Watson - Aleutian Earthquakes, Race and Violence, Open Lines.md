@@ -1648,7 +1648,7 @@ Very rare?
 Yeah, and it was funny how I started thinking about how it's. You just hear about it in the United States. I don't know, you know, if they really have them in other places, but you know, you just kind of hear about it here or whatever.
 
 [01:36:06] Art Bell:  
-Yeah, very very rare. Thank you. My friend Lyn sent me a tape with two hours of the most spectacular tornado footage, you know, ever captured on film or videotape or whatever. It is a tape I will treasure. It took him a long time to, actually, a lifetime to put together, and it is incredible, just incredible. A wildcard line. You're on the air. Hello,
+Yeah, very very rare. Thank you. My friend Lyn sent me a tape with 2 hours of the most spectacular tornado footage, you know, ever captured on film or videotape or whatever. It is a tape I will treasure. It took him a long time to, actually, a lifetime to put together, and it is incredible, just incredible. A wildcard line. You're on the air. Hello,
 
 [01:36:38] Caller 16 (the Reverend):  
 Art.

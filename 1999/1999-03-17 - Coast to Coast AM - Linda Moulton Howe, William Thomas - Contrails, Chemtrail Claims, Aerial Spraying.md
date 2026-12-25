@@ -1384,7 +1384,7 @@ You get swirls and colors.
 The exact same feeling and sight of this phenomena in the sky.
 
 [02:50:35] Art Bell:  
-William, hold on. We're at the top of the hour. I'm getting a million, million requests. Please, folks. I know that a lot of you are going to want copies of this program. So please make note. The number is 1-800-917-4278. You want the program with William Thomas, four hours in length. It's 1-800-917-4278. Here is an angel.
+William, hold on. We're at the top of the hour. I'm getting a million, million requests. Please, folks. I know that a lot of you are going to want copies of this program. So please make note. The number is 1-800-917-4278. You want the program with William Thomas, 4 hours in length. It's 1-800-917-4278. Here is an angel.
 
 [02:51:21] Art Bell:  
 Me too. We'll be back and do another hour of open line phones with William Thomas. Straight ahead, don't move.

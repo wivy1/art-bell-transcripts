@@ -1555,7 +1555,7 @@ That is how we make our money. Yes. Additionally, I am a teacher at the Technica
 How much information is contained on the tape? I mean, what's in there?
 
 [01:57:06] Edward A. Dames:  
-There's eight hours of instruction. It's a very intensive workshop. It's all of the meat of the eight-hour workshop on day one of our. It's a two-day workshop, and day one is the basic remote viewing skills, and that will allow you to get your feet wet in remote viewing. It's very well done.
+There's 8 hours of instruction. It's a very intensive workshop. It's all of the meat of the eight-hour workshop on day one of our. It's a two-day workshop, and day one is the basic remote viewing skills, and that will allow you to get your feet wet in remote viewing. It's very well done.
 
 [01:57:27] Art Bell:  
 All right. So that's a good deal. All right. The 800 number again, folks, is 800-441-8547. That's 1-800-441-8547. 24/7, I think, right?

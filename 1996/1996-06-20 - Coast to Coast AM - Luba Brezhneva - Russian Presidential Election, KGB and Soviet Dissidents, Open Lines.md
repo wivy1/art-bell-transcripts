@@ -1642,7 +1642,7 @@ Well, it is exactly the way they argue. So they must have been to the school. Ru
 I don't know. All right, can I talk a little bit about? I missed. I missed your first hour, so I missed your. And you must have interviewed Luba, right?
 
 [02:21:17] Art Bell:  
-Yes, I did for two hours. Yes.
+Yes, I did for 2 hours. Yes.
 
 [02:21:19] Caller 25:  
 Well, I missed her two hours. No, I woke up at midnight. She wasn't on at midnight.

@@ -2860,7 +2860,7 @@ And
 Jimbo really loves my butt, you know.
 
 [03:08:29] Caller 27 (Floyd):  
-I gather that from talking to you. I listen that much, so I haven't heard any of his remarks. But I wish we could get your entire program. Now you do broadcast five hours a night. Is that right?
+I gather that from talking to you. I listen that much, so I haven't heard any of his remarks. But I wish we could get your entire program. Now you do broadcast 5 hours a night. Is that right?
 
 [03:08:42] Art Bell:  
 That's correct. Yes.

@@ -553,7 +553,7 @@ And the doctor finally came to you after a year.
 After a year, the few people that knew about it are either dead, or they've vanished, or they were told to shut up. Period. And so he came to me. Now, when I sat down and talked to him about it, I wondered, at first, you know, well, first of course, is this guy sane? But as I talked to him, realized this man is sane.
 
 [00:41:54] Art Bell:  
-All right. The audience should know that we have arranged tomorrow night to have you and Dr. Jonathan Reed on the air for the first two hours of the program.
+All right. The audience should know that we have arranged tomorrow night to have you and Dr. Jonathan Reed on the air for the first 2 hours of the program.
 
 [00:42:06] Robert Raith:  
 Right.

@@ -1547,7 +1547,7 @@ All right, Richard, hold on. We're going to open up the phone lines next hour. S
 This is Coast to Coast AM on the CBC Radio Network.
 
 [01:23:58] Art Bell:  
-Startling is the nature of the program this morning. My guest is Richard C. Hoagland. He has been laying out now for two hours the evidence that he has with regard to the moon structures on the moon, miles high, glass structures, structures with windows. He's got pictures. He's got proof. He laid it out at Ohio State University last week, and this morning he's telling you about it. And we'll get back to Richard C. Hoagland and your calls, and we're going to begin taking calls in just a moment.
+Startling is the nature of the program this morning. My guest is Richard C. Hoagland. He has been laying out now for 2 hours the evidence that he has with regard to the moon structures on the moon, miles high, glass structures, structures with windows. He's got pictures. He's got proof. He laid it out at Ohio State University last week, and this morning he's telling you about it. And we'll get back to Richard C. Hoagland and your calls, and we're going to begin taking calls in just a moment.
 
 And now back to Richard C. Hoagland. Richard, are you there?
 

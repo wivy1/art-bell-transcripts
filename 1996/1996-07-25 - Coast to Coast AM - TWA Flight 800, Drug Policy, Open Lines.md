@@ -1240,7 +1240,7 @@ I heard it until five o'clock.
 [01:19:30] Art Bell:  
 Five o'clock. All right. That would be two o'clock here. All right. That answers the question. And I'm going to tell you right now why I did what I did and what happened after you stopped listening. Okay. Now stop.
 
-Yeah, I understand that. Now when I'm on vacation, they're going to replay the last part of the segment of the Dr. Brown interview, the two hours that you missed. Okay.
+Yeah, I understand that. Now when I'm on vacation, they're going to replay the last part of the segment of the Dr. Brown interview, the 2 hours that you missed. Okay.
 
 [01:19:58] Caller 17:  
 Mm-hmm.

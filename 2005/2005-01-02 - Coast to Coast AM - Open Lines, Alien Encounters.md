@@ -2858,7 +2858,7 @@ Good luck.
 I love your show, and I wish you were on every night.
 
 [02:44:37] Art Bell:  
-All right. Well, that's very kind. Thank you very much. But I did that for many a year. Oh, many a year. In fact, many of you wouldn't know, but going back into the '80s, I used to do this program five hours a night. Actually, sometimes six hours a night, six days a week. Can you imagine? West of the Rockies, you're on the air. Hello.
+All right. Well, that's very kind. Thank you very much. But I did that for many a year. Oh, many a year. In fact, many of you wouldn't know, but going back into the '80s, I used to do this program 5 hours a night. Actually, sometimes 6 hours a night, six days a week. Can you imagine? West of the Rockies, you're on the air. Hello.
 
 [02:44:58] Caller 28 (Monica):  
 Hello.

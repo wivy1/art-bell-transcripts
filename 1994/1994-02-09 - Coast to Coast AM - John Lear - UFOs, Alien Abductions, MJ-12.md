@@ -1186,7 +1186,7 @@ Okay. I just wondered if you would.
 [01:33:42] Art Bell:  
 All right. All right. I'd be glad to do it. Sure.
 
-If you want to tape this program, the first two hours we spent on a very careful chronicling of UFO history, John's involvement in it, and all the rest of it, you can get a tape by calling right now. Area code 503-664-7966. Let me give that again. Area code 503-664-7966.
+If you want to tape this program, the first 2 hours we spent on a very careful chronicling of UFO history, John's involvement in it, and all the rest of it, you can get a tape by calling right now. Area code 503-664-7966. Let me give that again. Area code 503-664-7966.
 
 And on the east of the Rockies line, you're on the air with John Lear. Hi.
 

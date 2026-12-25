@@ -2236,7 +2236,7 @@ We are taping it, and if you go to Mike's site, you'll see a videotape discount.
 Yeah, a lot of people are going to want to do that.
 
 [02:11:51] Richard C. Hoagland:  
-Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, nine hours total-is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
+Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, 9 hours total-is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
 
 [02:12:29] Art Bell:  
 All right, Richard, you mentioned Buddhists.

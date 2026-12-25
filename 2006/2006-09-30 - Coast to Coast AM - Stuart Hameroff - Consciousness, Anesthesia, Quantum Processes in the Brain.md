@@ -655,7 +655,7 @@ Yeah.
 What exactly did you do in it?
 
 [01:35:59] Stuart Hameroff:  
-They interviewed me for six hours in the desert with beautiful cactus, and then from that took excerpts. I'm in the film, maybe a total of five minutes here and there. And at the end, in the credits, I shoot a basketball, hit a jumper from the top of the key because we were filming up by a playground, and that's in my that's my claim to fame.
+They interviewed me for 6 hours in the desert with beautiful cactus, and then from that took excerpts. I'm in the film, maybe a total of five minutes here and there. And at the end, in the credits, I shoot a basketball, hit a jumper from the top of the key because we were filming up by a playground, and that's in my that's my claim to fame.
 
 [01:36:25] Art Bell:  
 I see. I imagine you've had a lot of feedback just as a result of that appearance, right?

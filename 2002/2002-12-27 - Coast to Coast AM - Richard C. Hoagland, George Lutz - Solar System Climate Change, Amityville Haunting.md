@@ -2075,7 +2075,7 @@ Kathy and I, when we took the polygraph tests years later with Chris Gugas, one 
 George, does Kathy still talk about this or not?
 
 [02:18:05] George Lutz:  
-She did for the History Channel 2 years ago. Right now, even getting up is a real problem for her physically. But there is eight hours of tape that MPH has that we did that interview side by side. So I would have to say yes, of course.
+She did for the History Channel 2 years ago. Right now, even getting up is a real problem for her physically. But there is 8 hours of tape that MPH has that we did that interview side by side. So I would have to say yes, of course.
 
 [02:18:25] Art Bell:  
 When the current owners of that house now say that nothing is going on, that they believe the house is clear and everything's just spiffy and okay, do you buy that?

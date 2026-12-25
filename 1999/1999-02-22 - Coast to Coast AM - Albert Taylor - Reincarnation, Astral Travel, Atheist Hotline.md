@@ -1633,7 +1633,7 @@ No. Oh no. No no no no no. See, you're anticipating what I was going to say.
 Okay.
 
 [01:19:53] Art Bell:  
-I interviewed a young lady named Sarah, Albert. She. It took two hours. She described the most detailed, compelling, real NDE to me that I have ever heard, short of Dannion Brinkley's. Now, Dannion was a miserable little bastard, who got struck by lightning.
+I interviewed a young lady named Sarah, Albert. She. It took 2 hours. She described the most detailed, compelling, real NDE to me that I have ever heard, short of Dannion Brinkley's. Now, Dannion was a miserable little bastard, who got struck by lightning.
 
 [01:20:14] Albert Taylor:  
 Right.

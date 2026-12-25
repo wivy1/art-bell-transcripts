@@ -83,7 +83,7 @@ Well, I think that is the question. They do not. Well, let me say. Let me back u
 Yeah, more experiments.
 
 [00:11:57] Richard C. Hoagland:  
-Get more experiments, but he's interested. I mean, when you look at the two analyses that he's done, one with a six-hour sliding window, which you have up on the site, and one that we haven't posted, which is with a one-hour sliding window, it all stays within the same time frame of your show. Now here's one of the confusions: your show is broadcast live, beginning a few minutes ago, and running for four hours, right?
+Get more experiments, but he's interested. I mean, when you look at the two analyses that he's done, one with a six-hour sliding window, which you have up on the site, and one that we haven't posted, which is with a one-hour sliding window, it all stays within the same time frame of your show. Now here's one of the confusions: your show is broadcast live, beginning a few minutes ago, and running for 4 hours, right?
 
 [00:12:21] Art Bell:  
 Correct.

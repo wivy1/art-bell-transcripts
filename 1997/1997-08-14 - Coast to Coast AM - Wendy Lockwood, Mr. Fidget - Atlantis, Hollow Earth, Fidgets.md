@@ -4254,7 +4254,7 @@ Hello. Hello. Am I on?
 Yes, you are.
 
 [03:22:08] Caller 33:  
-Well, I went to order tonight's program, but it was the first two hours. That's all they had on it. Now, damn it, Art, get this guy on tape, will you?
+Well, I went to order tonight's program, but it was the first 2 hours. That's all they had on it. Now, damn it, Art, get this guy on tape, will you?
 
 [03:22:17] Art Bell:  
 Well, we've got him on tape.

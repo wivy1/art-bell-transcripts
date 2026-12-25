@@ -317,7 +317,7 @@ That's really interesting.
 I think Corso is right on the money.
 
 [00:28:35] Art Bell:  
-Well, I was-that's where I was going. I mean, I interviewed Corso, as you may know. I don't know whether you heard him, but I interviewed him twice. Okay. Six hours of interview with Corso, which is more than anybody else on the planet. He's not doing any interviews right now.
+Well, I was-that's where I was going. I mean, I interviewed Corso, as you may know. I don't know whether you heard him, but I interviewed him twice. Okay. 6 hours of interview with Corso, which is more than anybody else on the planet. He's not doing any interviews right now.
 
 [00:28:48] David Adair:  
 Right.

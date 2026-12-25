@@ -2188,4 +2188,4 @@ All right, very good. I want you to stay on the line for a moment so I can get a
 Pleasure, Art. Thanks very much indeed.
 
 [04:00:47] Art Bell:  
-Thank you, my friend. Stay right there, and I'll be back directly. Well, all right. That's it. If you would like a copy of this program, the entire five hours, and it's all been equally compelling. The number is 1-800-917-4278. That's 1-800-917-4278. And if you want your hair to stand on end, stay tuned for what comes next. I'm Art Bell.
+Thank you, my friend. Stay right there, and I'll be back directly. Well, all right. That's it. If you would like a copy of this program, the entire 5 hours, and it's all been equally compelling. The number is 1-800-917-4278. That's 1-800-917-4278. And if you want your hair to stand on end, stay tuned for what comes next. I'm Art Bell.

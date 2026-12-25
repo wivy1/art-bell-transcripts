@@ -723,7 +723,10 @@ Wow.
 We use about 20 million barrels a day, and that means every five days we use 100 million barrels a day.
 
 [01:09:03] Art Bell:  
-Every five days.
+God.
+
+[01:09:03] James Howard Kunstler:  
+Every, every five days.
 
 [01:09:04] Art Bell:  
 And two-thirds or better imported.

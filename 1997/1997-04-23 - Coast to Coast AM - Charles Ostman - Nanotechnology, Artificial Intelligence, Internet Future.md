@@ -2458,7 +2458,7 @@ All right. It's going to take a pretty good answer, I suspect. How do you do tha
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network?
 
 [02:58:31] Art Bell:  
-That's what it is. I'm Art Bell, and my guest, the entire five hours, obviously, has been Charles Ostman. The subject, well, it's kind of varied, from the internet growing into what it's going to be shortly, to nanotechnology, which would seem to have no limit in terms of discussion about what we can do. Now the question is, what should we do? And there it will go, caller. Are you still there?
+That's what it is. I'm Art Bell, and my guest, the entire 5 hours, obviously, has been Charles Ostman. The subject, well, it's kind of varied, from the internet growing into what it's going to be shortly, to nanotechnology, which would seem to have no limit in terms of discussion about what we can do. Now the question is, what should we do? And there it will go, caller. Are you still there?
 
 [02:59:10] Caller 23 (Bob):  
 I'm still there.

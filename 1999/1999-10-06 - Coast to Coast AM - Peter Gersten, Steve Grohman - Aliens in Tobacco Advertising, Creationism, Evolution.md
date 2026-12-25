@@ -323,7 +323,7 @@ As a matter of fact, that was a what we thought was a major event.
 Yes.
 
 [00:30:26] Peter Gersten:  
-Whenever I'm on, you have an unbelievable program, but you always have an unbelievable program. You're not boring, that's for sure, Arthur. Well, but I was even interviewed in Arizona by Channel 3 TV. They were supposed to feature a segment on the lawsuit either that night or the night of September second, and they were interviewed me for two hours. And an hour before the program, I got a call from the reporter saying they killed it.
+Whenever I'm on, you have an unbelievable program, but you always have an unbelievable program. You're not boring, that's for sure, Arthur. Well, but I was even interviewed in Arizona by Channel 3 TV. They were supposed to feature a segment on the lawsuit either that night or the night of September second, and they were interviewed me for 2 hours. And an hour before the program, I got a call from the reporter saying they killed it.
 
 [00:30:54] Art Bell:  
 Ah, who killed it?
@@ -347,7 +347,7 @@ Yeah.
 I'd go strangle the guy.
 
 [00:31:05] Peter Gersten:  
-Yeah, well, that. But why would they now? Why would they cancel two hours of tape? Boy, they must have a lot of good stuff. And not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening, and no one is interested in speaking to that attorney. I don't. That's amazing, even in Arizona.
+Yeah, well, that. But why would they now? Why would they cancel 2 hours of tape? Boy, they must have a lot of good stuff. And not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening, and no one is interested in speaking to that attorney. I don't. That's amazing, even in Arizona.
 
 [00:31:37] Art Bell:  
 I don't believe that.

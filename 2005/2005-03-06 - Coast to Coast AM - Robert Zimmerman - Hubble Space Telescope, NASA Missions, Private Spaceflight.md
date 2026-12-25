@@ -173,7 +173,7 @@ The program. I know.
 He closed off by saying that this was an independent commission. Certainly, it was an independent commission. Everyone around a 9/11 Truth family, `911Truth.org` families, have completely protested the conflicts of interest of that handpicked panel by the Bush administration. The conflicts of interest of-
 
 [00:17:05] Art Bell:  
-Sir, Sir, hello? Hello? Pause. Take a breath. My guest last night hardly even referred to that report. He referred to the article in Popular Mechanics. That's why he was here, and that's what he was discussing for three hours.
+Sir, Sir, hello? Hello? Pause. Take a breath. My guest last night hardly even referred to that report. He referred to the article in Popular Mechanics. That's why he was here, and that's what he was discussing for 3 hours.
 
 [00:17:22] Caller 5:  
 Well, he really did. He made a lot of political comments about the motivations, the psychology of those supposedly hating.

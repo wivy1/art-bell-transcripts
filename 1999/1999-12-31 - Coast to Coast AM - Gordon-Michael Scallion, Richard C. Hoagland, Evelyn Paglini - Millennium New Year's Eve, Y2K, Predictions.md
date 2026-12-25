@@ -1616,7 +1616,7 @@ It really was one. And everybody's saying, " Oh, we're making such a big deal of
 You're right.
 
 [03:01:13] Richard C. Hoagland:  
-And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from eight to eleven Eastern Time is going to have three hours of the highlights, the best of the best of of of the transition today.
+And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from eight to eleven Eastern Time is going to have 3 hours of the highlights, the best of the best of of of the transition today.
 
 [03:01:38] Art Bell:  
 Did you see the Eiffel Tower?

@@ -3304,7 +3304,7 @@ But anyway, that's why people have to turn their radios off.
 You're right. I was looking for that headphones. Anyway, I'm a kidney pancreas transplant patient, and I just got home from having some corrective surgery done this week and was intending on turning you on about a half an hour ago and I missed it up until about the last 10 minutes.
 
 [03:23:05] Art Bell:  
-Oh my! We interviewed Claire Sylvia for two hours.
+Oh my! We interviewed Claire Sylvia for 2 hours.
 
 [03:23:10] Caller 44 (Carrie):  
 Yeah.

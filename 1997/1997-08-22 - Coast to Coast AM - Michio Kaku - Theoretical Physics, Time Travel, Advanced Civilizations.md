@@ -1611,7 +1611,7 @@ All right, that's `mkaku@aol.com`, right?
 Right.
 
 [02:53:33] Art Bell:  
-All right, hang tight, doctor. We are once again at the bottom of the hour with a 30-minute span of time to go, and we'll come back and do that in just a moment. That's going to be a week done for me, and then a day next week with a climatologist, and it's off to Alaska. This is Coast to Coast. My guest is Dr. Michio Kaku, and he not only has a great mind but a strong constitution to be able to hang out here for five hours. Congratulations, doctor. That's quite a siege.
+All right, hang tight, doctor. We are once again at the bottom of the hour with a 30-minute span of time to go, and we'll come back and do that in just a moment. That's going to be a week done for me, and then a day next week with a climatologist, and it's off to Alaska. This is Coast to Coast. My guest is Dr. Michio Kaku, and he not only has a great mind but a strong constitution to be able to hang out here for 5 hours. Congratulations, doctor. That's quite a siege.
 
 [02:54:42] Michio Kaku:  
 Oh, well, no problem. It's a lot of fun, in fact.

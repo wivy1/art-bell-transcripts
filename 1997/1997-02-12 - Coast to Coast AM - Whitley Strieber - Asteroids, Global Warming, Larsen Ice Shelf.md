@@ -1886,7 +1886,7 @@ Take care, my friend.
 You too.
 
 [02:45:07] Art Bell:  
-Bye-bye. That's Whitley Strieber, and probably ready to go to bed down there in South Texas. We're going to come back and do one hour of open lines. If you want a copy of this, it is a four-hour program. Four hours. And you can get it by calling beginning now, 1-800-917-4278. That's 1-800-917-4278. We will be right back.
+Bye-bye. That's Whitley Strieber, and probably ready to go to bed down there in South Texas. We're going to come back and do one hour of open lines. If you want a copy of this, it is a four-hour program. 4 hours. And you can get it by calling beginning now, 1-800-917-4278. That's 1-800-917-4278. We will be right back.
 
 [02:46:12] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

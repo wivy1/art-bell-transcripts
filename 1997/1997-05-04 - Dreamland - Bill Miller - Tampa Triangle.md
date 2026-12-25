@@ -1461,7 +1461,7 @@ Maybe it does. And if they want Tampa Triangle Dead Zone, they should call one e
 Nine two nine seven four four seven.
 
 [01:27:53] Art Bell:  
-All right, my friend. I thank you for being here. I'm sorry we have but three hours on this program. Probably could have done much more, Captain. We'll have you back sometime. Thank you.
+All right, my friend. I thank you for being here. I'm sorry we have but 3 hours on this program. Probably could have done much more, Captain. We'll have you back sometime. Thank you.
 
 [01:28:01] Bill Miller:  
 You're the best, Art Bell.

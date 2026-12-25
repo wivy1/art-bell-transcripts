@@ -2485,7 +2485,7 @@ Well, you know, people tend not to tell each other about this sort of thing. The
 Yeah.
 
 [02:32:22] Art Bell:  
-As we do when we do these kind of programs. Okay. Well, thank you very, very much, and take care. And we'll be right back with more Ghost to Ghost. Ah, we don't need no stinking phones. We'll do five hours anyway. Where there's a will, there's a way. We'll do it anyway. This is Ghost to Ghost, and we'll make it a special five-hour night. How about that? Huh? We'll continue to tell ghost stories. We want, of course, the very best, the very scariest stories that you can muster up. And with that in mind, you are on the air. Good morning. Hello.
+As we do when we do these kind of programs. Okay. Well, thank you very, very much, and take care. And we'll be right back with more Ghost to Ghost. Ah, we don't need no stinking phones. We'll do 5 hours anyway. Where there's a will, there's a way. We'll do it anyway. This is Ghost to Ghost, and we'll make it a special five-hour night. How about that? Huh? We'll continue to tell ghost stories. We want, of course, the very best, the very scariest stories that you can muster up. And with that in mind, you are on the air. Good morning. Hello.
 
 [02:33:07] Caller 26 (Dwayne):  
 Hello, Art.

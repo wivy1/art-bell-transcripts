@@ -347,7 +347,7 @@ What where you can't even really classify yourself, can you? In other words, you
 Yeah, singer songwriter. Adult contemporary usually is what the agency would refer to it as. Well, I think Willie Nelson is adult contemporary too. More than he is country.
 
 [00:28:09] Art Bell:  
-Yeah, I spent five hours interviewing Willie. He's really something else. That guy is something else. Do you know Willie?
+Yeah, I spent 5 hours interviewing Willie. He's really something else. That guy is something else. Do you know Willie?
 
 [00:28:17] Gordon Lightfoot:  
 I've never met him, but I know some of the we have some mutual friends. Like I know Kris quite well.

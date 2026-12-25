@@ -704,7 +704,7 @@ I do.
 Does that hit the spot, or what? I went out and I went and got that CD. That is one good song.
 
 [00:56:20] Art Bell:  
-Well, it's one of the reasons I interviewed Willie Nelson for five hours. What an incredible man! Yes, it hits the spot. Of course it does. Thank you. It's a song about reincarnation. I don't know if you gals have ever heard it.
+Well, it's one of the reasons I interviewed Willie Nelson for 5 hours. What an incredible man! Yes, it hits the spot. Of course it does. Thank you. It's a song about reincarnation. I don't know if you gals have ever heard it.
 
 [00:56:34] Lynn Schroeder:  
 Have heard it, yes.

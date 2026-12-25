@@ -682,7 +682,7 @@ I ordered that radio from your friend in Fortuna.
 C. Crane Company. What radio would that be?
 
 [00:56:59] Caller 9:  
-That was the one that advertises that you can tape for three hours.
+That was the one that advertises that you can tape for 3 hours.
 
 [00:57:05] Art Bell:  
 Oh, you mean Reel-Talk, yes?

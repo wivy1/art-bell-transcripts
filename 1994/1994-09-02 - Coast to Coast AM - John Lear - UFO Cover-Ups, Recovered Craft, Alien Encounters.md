@@ -1575,7 +1575,7 @@ Oklahoma City. Yes, indeed you will, and if you listen, I'll tell you how to do 
 Okay. I just wondered if you would.
 
 [01:56:23] Art Bell:  
-All right. All right. Yeah, I'd be glad to do it. Sure. If you want to tape this program, the first two hours we spent on a very careful chronicling of UFO history, John's involvement in it, and all the rest of it, you can get a tape by calling right now. Area code 503-664-7966. Let me give that again. Area code 503-664-7966. And on the east of the Rockies line, you're on the air with John Lear. Hi.
+All right. All right. Yeah, I'd be glad to do it. Sure. If you want to tape this program, the first 2 hours we spent on a very careful chronicling of UFO history, John's involvement in it, and all the rest of it, you can get a tape by calling right now. Area code 503-664-7966. Let me give that again. Area code 503-664-7966. And on the east of the Rockies line, you're on the air with John Lear. Hi.
 
 [01:56:57] Caller 13:  
 Hi. How you doing?
@@ -2145,7 +2145,7 @@ My guest is John Lear, pilot, airline captain, and believer in IFOs, identified 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [02:25:10] Art Bell:  
-Once again, here I am, and I want to repeat, we spent the first two hours of the program, if you didn't get it, doing a pretty thorough examination of the history of UFOs and the beginning of John's involvement. And if you want a copy of this program, the way to get it- get your pencil, please- is to call area code 503-664-7966, 503-664-7966. Now, once again, back to John Lear. John, are you there?
+Once again, here I am, and I want to repeat, we spent the first 2 hours of the program, if you didn't get it, doing a pretty thorough examination of the history of UFOs and the beginning of John's involvement. And if you want a copy of this program, the way to get it- get your pencil, please- is to call area code 503-664-7966, 503-664-7966. Now, once again, back to John Lear. John, are you there?
 
 [02:25:54] John Lear:  
 I'm here.

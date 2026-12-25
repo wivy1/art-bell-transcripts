@@ -1973,7 +1973,7 @@ Orlando. Okay.
 Yeah, I wish they'd play you for a full 5 hours. They cut you off at 5 o'clock.
 
 [02:21:39] Art Bell:  
-Do they? Well, you know what they can do. They can pick up some of our prefeeds, and that'll add up to five hours. We prefeed three hours of program now.
+Do they? Well, you know what they can do. They can pick up some of our prefeeds, and that'll add up to five hours. We prefeed 3 hours of program now.
 
 [02:21:47] Caller 12 (Bob):  
 Oh, great!

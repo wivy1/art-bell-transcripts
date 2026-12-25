@@ -2419,7 +2419,7 @@ Oh no.
 Yeah. So I'm probably going to get the the tape of the show.
 
 [02:24:47] Art Bell:  
-It's well worth getting, even if you did. I'll tell you something. Even if you did hear all three hours, it's worth getting because the network, when they make up a tape, will eliminate all the commercials, and you'll get the whole context of the interviews straight through without a break. And there's never really been anything quite like it. It it was very unexpected.
+It's well worth getting, even if you did. I'll tell you something. Even if you did hear all 3 hours, it's worth getting because the network, when they make up a tape, will eliminate all the commercials, and you'll get the whole context of the interviews straight through without a break. And there's never really been anything quite like it. It it was very unexpected.
 
 [02:25:10] Caller 39 (John):  
 Well, one of the things I was trying to call last night to ask a question, and I don't know if this was covered in the second hour I missed or not, but did y'all discuss the Clementine mission?

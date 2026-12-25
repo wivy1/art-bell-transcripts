@@ -1756,7 +1756,7 @@ Yes, I I interviewed him just a couple of weeks ago, as a matter of fact.
 Right. Well, he's going to be talking about some of these lunar photos in the Clementine mission, and it's going to be interesting to get his feedback. But he also believes that this has to have independent verification. You know, if we can prove something like this, this will go a long step in showing the American public that there have been tremendous amounts of anomalies. But
 
 [01:30:57] Art Bell:  
-all right, what I would urge you to do is listen to Hoagland tomorrow night. I was told by many people who also attended that what he gave on our program, five hours worth, was more detailed than what he laid out.
+all right, what I would urge you to do is listen to Hoagland tomorrow night. I was told by many people who also attended that what he gave on our program, 5 hours worth, was more detailed than what he laid out.
 
 [01:31:10] Don Ecker:  
 Right.

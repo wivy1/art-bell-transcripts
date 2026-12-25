@@ -2294,7 +2294,7 @@ Click on. Can you did you find it? Just click on it.
 Well, I'm sitting here on some questions from the audience.
 
 [01:57:58] James Cox:  
-Videos, video. I've had these three conferences are all videotaped. They're eight hours long.
+Videos, video. I've had these three conferences are all videotaped. They're 8 hours long.
 
 [01:58:04] Art Bell:  
 Okay.
