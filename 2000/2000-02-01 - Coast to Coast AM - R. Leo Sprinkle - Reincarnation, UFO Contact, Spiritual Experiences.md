@@ -1638,7 +1638,7 @@ Suburb.
 Suburb.
 
 [02:19:02] Caller 14:  
-Right. Right. Yeah. You, you're, you're greatly appreciated, and I don't know how much longer you yourself are going to be on the air.
+Right. Right. Yeah. You, you're greatly appreciated, and I don't know how much longer you yourself are going to be on the air.
 
 [02:19:11] Art Bell:  
 You never know.
@@ -1809,7 +1809,7 @@ Certainly possible.
 Okay, I'm calling from United States. I live in United States, actually. I'm calling from Canada.
 
 [02:27:22] Art Bell:  
-Yes. I guess I guess that on the international line.
+Yes. I guess that on the international line.
 
 [02:27:25] Caller 18:  
 That's right.
