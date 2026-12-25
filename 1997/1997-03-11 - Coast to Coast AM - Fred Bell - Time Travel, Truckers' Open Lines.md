@@ -2036,7 +2036,7 @@ They kind of point fingers in the direction that Steven Gibbs's claim How he cla
 I agree. I mean, they all seem to be moving in the same kind of direction. Definitely.
 
 [01:58:39] Caller 12 (J.J.):  
-I I really would love to hear more stuff on Steven Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
+I really would love to hear more stuff on Steven Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
 
 [01:58:51] Art Bell:  
 Well, I I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code seven o two seven two seven eight four nine nine, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
@@ -2122,7 +2122,7 @@ Oh yeah, well, likely tomorrow I'll come in, I'll find this giant heap of junk o
 Hey, well, I love your show. So I found out. Found out my aunt listens to you too. She's up all night.
 
 [02:02:16] Art Bell:  
-Your aunt? Yep. Where where is she?
+Your aunt? Yep. Where is she?
 
 [02:02:21] Caller 13 (David):  
 She's in Santa Ana.
@@ -2338,7 +2338,7 @@ And eventually, we will be there. I mean, we're beginning to sort of the show is
 Oh,
 
 [02:09:30] Art Bell:  
-Really? Yeah, it's hard. You know, you get two radio stations in the same town, and they both want it, and and you get into this war. It's pretty ugly.
+Really? Yeah, it's hard. You know, you get two radio stations in the same town, and they both want it, and you get into this war. It's pretty ugly.
 
 [02:09:40] Caller 16:  
 Well, stop me if I'm treading on dangerous ground here, but. the big broadcaster here in Cincinnati, Jacor,
@@ -2347,7 +2347,7 @@ Well, stop me if I'm treading on dangerous ground here, but. the big broadcaster
 Yes, is
 
 [02:09:50] Caller 16:  
-Taking over your your channel in Rochester.
+Taking over your channel in Rochester.
 
 [02:09:55] Art Bell:  
 Uh huh. Yeah, we're on a bunch of Jacor stations all over the country.
@@ -2362,7 +2362,7 @@ You mean an all night show?
 Yeah, a trucking show.
 
 [02:10:12] Art Bell:  
-Oh, a trucking show. Well, they they might. You never know. But I'll tell you this: we're number one.
+Oh, a trucking show. Well, they might. You never know. But I'll tell you this: we're number one.
 
 [02:10:18] Caller 16:  
 Well, that you know,
@@ -2377,7 +2377,7 @@ Yeah, with the stuff you do, I don't know what I would want to change up there.
 Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay? And that means they get to run their commercials, and we run ours, and everybody's happy, and they don't have to pay us. The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person. is not of interest to these radio stations, except for one thing. They pay up to up to a million dollars a year. So obviously, if a radio station gets offered a million dollars a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
 
 [02:11:47] Caller 16:  
-Well, the story on this one is that the the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty thousand waters, and they've got, they have, or it's pending. You know, beginning of WHAM in Rochester,
+Well, the story on this one is that the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty thousand waters, and they've got, they have, or it's pending. You know, beginning of WHAM in Rochester,
 
 [02:12:10] Art Bell:  
 Right?
@@ -2398,7 +2398,7 @@ Well, and that's why they would be doing it for money. So it's you know it's
 It's all money-driven.
 
 [02:12:47] Caller 16:  
-It's an interesting time with with radio and the the various you know companies gobbling up lots of radio stations.
+It's an interesting time with radio and the various you know companies gobbling up lots of radio stations.
 
 [02:12:55] Art Bell:  
 Oh yeah,
@@ -2410,7 +2410,7 @@ I'm not sure it's all bad or all good. There, it's a two edged sword.
 I will tell you this though, by survey, we've got gazillions more truckers that listen to this show than any of the truckers networks. Period.
 
 [02:13:17] Caller 16:  
-Well, who knows? Maybe we can talk the the local Jacor station into putting it on here. Could be. It sure would be better than say Rush Limbaugh reruns overnight.
+Well, who knows? Maybe we can talk the local Jacor station into putting it on here. Could be. It sure would be better than say Rush Limbaugh reruns overnight.
 
 [02:13:28] Art Bell:  
 Well, I like Rush, but you know he's Rush does one thing and we do another, and this one fits what is on at night,
