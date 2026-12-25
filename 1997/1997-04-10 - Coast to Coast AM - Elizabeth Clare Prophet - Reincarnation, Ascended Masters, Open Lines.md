@@ -2123,7 +2123,7 @@ That's a good place to do them from. Hey, you know what?
 What?
 
 [02:47:33] Art Bell:  
-I'm going to be doing an interview later this morning in Palm Desert. Might listen for it on your on your radio station. All right, do it.
+I'm going to be doing an interview later this morning in Palm Desert. Might listen for it on your radio station. All right, do it.
 
 [02:47:41] Caller 27:  
 Okay. Good night, America.

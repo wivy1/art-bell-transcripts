@@ -1266,7 +1266,7 @@ Hi. Hi, Art.
 Yes, sir.
 
 [02:36:45] Caller 12:  
-Yes, I I wanted to know. This is the first time I heard your program, and I just got a computer, and this the information on the on the net is just unbelievable.
+Yes, I I wanted to know. This is the first time I heard your program, and I just got a computer, and this the information on the net is just unbelievable.
 
 [02:36:54] Art Bell:  
 You mean on my website?
@@ -1281,7 +1281,7 @@ Uh huh.
 I found one on the website, and and when I went on to it, I wanted to see the ultimate UFO page, [unclear], something like that, [unclear]. And when I punched it up, it said you're unauthorized, forbidden.
 
 [02:37:13] Art Bell:  
-What's up with that? I I can't answer for somebody else's somebody else's website. it may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
+What's up with that? I can't answer for somebody else's website. it may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
 
 [02:37:31] Caller 12:  
 I'm calling from the Antelope Valley. We're not far from you.
@@ -1770,7 +1770,7 @@ And I'm wondering if they will be carrying Dreamtime. I mean Dreamland.
 Dreamland. I I don't know.
 
 [02:56:47] Caller 21 (Chris):  
-You know I have a pitiful little radio and I I strain strain on Sunday nights, trying to get you, and I can't ever do it.
+You know I have a pitiful little radio and I strain strain on Sunday nights, trying to get you, and I can't ever do it.
 
 [02:56:54] Art Bell:  
 Well, my advice is always the same. It is pick up the phone on Monday morning, call the program director, and very politely request that he carry Dreamland. and then you've got a pretty good chance, you know. And and now that you've said it on the air, why maybe more people in Monroe will call, and before you know it, you'll have Dreamland because they really do listen to their audience.

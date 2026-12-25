@@ -753,7 +753,7 @@ Hi. I wanted to ask your guest if he knows the air date of the Sightings program
 That's a good question.
 
 [01:03:31] Michael Cremo:  
-Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on, on the air.
+Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on the air.
 
 [01:03:44] Art Bell:  
 All right. It's already been on the air.
