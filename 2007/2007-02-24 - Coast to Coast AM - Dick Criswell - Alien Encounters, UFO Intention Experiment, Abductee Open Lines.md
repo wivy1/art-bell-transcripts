@@ -1457,10 +1457,16 @@ Literally, then I'm like, what? What is? I'm staring at it. The hair stands up i
 Well, I think people, thank you, would be very suspicious of a 900 line. That's a way to make money, of course, and so I think people would be naturally suspicious of that. In terms of your sighting, though, it's a good one. I had a similar one. Just walking up my driveway one day, again with Ramona, and as we walked up the driveway, there it was-a silver disc in a contrail, or very near a contrail of a jet that was probably on its way to San Francisco, and this thing finally shot to the south in the classic takeoff kind of way, and so those are the two I've had. You know, the triangle and then that silver disc. A wild card line. You're on the air. Hello.
 
 [01:48:53] Caller 22 (Fred):  
-Yes, so Art, this is Fred Upoff. From- I'm sorry, Fred.
+Yes, so Art, this is Fred. From- I'm sorry, Fred.
 
 [01:48:58] Art Bell:  
-Ah, yeah. I'm gonna take that out. I just erased that. So your first name only, please.
+Ah, yeah. I'm gonna take that out. I just erased that. So-
+
+[01:49:02] Caller 22 (Fred):  
+Oh, good. Thank-
+
+[01:49:02] Art Bell:  
+Your first name only, please.
 
 [01:49:04] Caller 22 (Fred):  
 Thank you. I wanted to go ahead and talk about four abduction sequences that I went through.

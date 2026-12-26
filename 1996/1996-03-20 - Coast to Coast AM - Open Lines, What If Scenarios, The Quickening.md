@@ -3306,10 +3306,10 @@ Hi, I can't believe it. I've been trying to get you forever.
 Everybody says that. I can't believe it.
 
 [03:10:45] Caller 46:  
-Yeah, but, Art, I'm one of these crazy people. I get up at 3:30 in the morning just so I can hear you. Oh
+Yeah, but, Art, I'm one of these crazy people. I get up at 3:30 in the morning just so I can hear you.
 
 [03:10:49] Art Bell:  
-My!
+Oh, my!
 
 [03:10:50] Caller 46:  
 My wife thinks I'm slightly deranged, but what else is new?

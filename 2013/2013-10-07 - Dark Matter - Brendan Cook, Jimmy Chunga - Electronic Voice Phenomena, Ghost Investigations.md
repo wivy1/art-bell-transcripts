@@ -2432,13 +2432,19 @@ She didn't. No, she didn't at all. And
 It was really me pushing them to try and get it on your show and on my show that she kind of begrudgingly agreed. But even Brendan was opposed to it.
 
 [02:41:52] Brendan Cook:  
-Yeah, it was kind of realizing, you know, we do this for a reason. I mean, we treat these ghosts as people. I mean, that's how we've done this. And then to hear something like that, you can only hope that's a radio station. And it goes back to my whole thing of rationalizing. Yeah,
+Yeah, it was kind of realizing, you know, we do this for a reason. I mean, we treat these ghosts as people. I mean, that's how we've done this. And then to hear something like that, you can only hope that's a radio station. And it goes back-
+
+[02:42:13] Art Bell:  
+Yes.
+
+[02:42:13] Brendan Cook:  
+To my whole thing of rationalizing this.
 
 [02:42:15] Jimmy Chunga:  
-And, Art, you know that's no radio station,
+Yeah, and, Art, you know that that's no radio station.
 
 [02:42:19] Art Bell:  
-Right? No, no, no, no, no, no. Number nineteen.
+Right. No, no, no, no, no, no. Number nineteen.
 
 [02:42:23] Jimmy Chunga:  
 Yeah. Okay.

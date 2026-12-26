@@ -294,13 +294,19 @@ Was it as was it a solid world? This place where you went, did you see things an
 We are light beings. The place that I was, I had a form, but it's like something crushed crystal, like thousands of crystals reflecting and reflect reflecting, just like prisms. And you, your energy, and how you, I saw other beings, but how they, how you communicate, and how all that goes on, is in waves of light. You you are you are more real over there than you are over here.
 
 [00:32:56] Art Bell:  
-Ha ha! Real more real. This this is the illusion.
+Ha ha! Real-
+
+[00:32:57] Dannion Brinkley:  
+More real.
+
+[00:32:58] Art Bell:  
+This this is the illusion.
 
 [00:33:00] Dannion Brinkley:  
 There is no question about it in the context of which we're discussing this.
 
 [00:33:04] Dannion Brinkley:  
-Let me get the panoramic life in art.
+Let me get the panoramic life in, Art, because-
 
 [00:33:06] Art Bell:  
 Yes, please.
