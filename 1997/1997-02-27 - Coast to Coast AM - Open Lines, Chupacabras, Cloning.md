@@ -1600,7 +1600,7 @@ Hey, Eric. How you doing?
 I'm all right.
 
 [01:46:52] Caller 31:  
-Now, if I were a dictator, yes, I would have ten-minute trials, more ten-minute trials, and fifteen minute hangings.
+Now, if I were a dictator, yes, I would have ten-minute trials, more ten-minute trials, and fifteen-minute hangings.
 
 [01:47:00] Art Bell:  
 Ten-minute trials and fifteen minute hangings.
@@ -1615,7 +1615,7 @@ You imagine the Simpson trial in 10 minutes? That would have been cool.
 Well, you know, that's the problem. You got these guys who get convicted or get arrested, and then they don't even go to trial for months or even years.
 
 [01:47:21] Art Bell:  
-Ten-minute trials. Well, that yeah, all right. Thank you. There is a practical idea: ten-minute trials and fifteen minute hangings. West of the Rockies, you're on the air.
+Ten-minute trials. Well, that yeah, all right. Thank you. There is a practical idea: ten-minute trials and fifteen-minute hangings. West of the Rockies, you're on the air.
 
 [01:47:32] Caller 32:  
 Hi. If I were a dictator, I would eliminate all of the criminals that are violent, and especially those that are waiting on death row.

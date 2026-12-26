@@ -514,7 +514,7 @@ It killed. It killed 30,000 people. The beginning of the twentieth century, ther
 Ted, I'm curious what can stand up to a tsunami wave of that magnitude. Is there anything at all that can stand up, or is the ground swept clean virtually?
 
 [00:56:15] Ted Bryant:  
-Depends upon the wave height. If you get above a wave height of about 10 feet, then no structure will stand up. None. And the best example of that is a lighthouse in Alaska in 1946, and the lighthouse was about 10 feet above sea level, and it was a solid concrete structure. It looked like the walls were several feet thick, and this wave came out of the ocean and just wiped the whole thing, wiped it clean. So once you get above that, probably 10 foot high wave, nothing can withstand it. It just gets swept clean.
+Depends upon the wave height. If you get above a wave height of about 10 feet, then no structure will stand up. None. And the best example of that is a lighthouse in Alaska in 1946, and the lighthouse was about 10 feet above sea level, and it was a solid concrete structure. It looked like the walls were several feet thick, and this wave came out of the ocean and just wiped the whole thing, wiped it clean. So once you get above that, probably 10-foot-high wave, nothing can withstand it. It just gets swept clean.
 
 [00:56:55] Art Bell:  
 That's very interesting, because when we move to even larger magnitude of effect. I mean, you've got volcanoes, you've got earthquakes. Then you also, of course, have the possibility of a great big rock, probably mostly iron, slamming in from space, coming in through the atmosphere, not burning up enough, and hitting the ocean.
@@ -703,7 +703,7 @@ That we don't tend to, and now I'm getting a little bit out of my depth, but fro
 Yeah.
 
 [01:24:18] Ted Bryant:  
-We do see lots of meteorite impact craters. The general theory would be a gradualist one that Mars just slowly lost its atmosphere, and the processes were such that the CO2 cooled and froze into the ice caps, and the water went with it. I think something with that explanation. Something's missing. It may be that the gradualist approach is what happened, but if you're talking about 1,500 foot depth of water over the whole planet being locked up under the
+We do see lots of meteorite impact craters. The general theory would be a gradualist one that Mars just slowly lost its atmosphere, and the processes were such that the CO2 cooled and froze into the ice caps, and the water went with it. I think something with that explanation. Something's missing. It may be that the gradualist approach is what happened, but if you're talking about 1,500-foot depth of water over the whole planet being locked up under the
 
 [01:24:53] Art Bell:  
 Yeah.
@@ -1267,7 +1267,7 @@ Yes, you've got a map in front of you, and I was going to say if you look at the
 Yeah, there was a story about some undersea slippage that could happen in the Atlantic. That would give very little warning to anybody, but they said it could happen.
 
 [02:25:42] Ted Bryant:  
-There are a number areas along the continental slope on the east coast of the United States, but three or four which are prime sites, which have been investigated and has had slippage, and could you know, if the slippage is big enough, then it could kick up a tsunami towards the coastline. It's after Papua New Guinea in July 1998, where the earthquake was too small that generated a tsunami wave, and there it was, almost a 15 meter, 45 foot high wall of water, and the earthquake wasn't big enough, and it was submarine landslide, and made a lot of people realize, hey, we better start looking at steep slopes in the ocean because submarine landslides may be underrated.
+There are a number areas along the continental slope on the east coast of the United States, but three or four which are prime sites, which have been investigated and has had slippage, and could you know, if the slippage is big enough, then it could kick up a tsunami towards the coastline. It's after Papua New Guinea in July 1998, where the earthquake was too small that generated a tsunami wave, and there it was, almost a 15 meter, 45-foot-high wall of water, and the earthquake wasn't big enough, and it was submarine landslide, and made a lot of people realize, hey, we better start looking at steep slopes in the ocean because submarine landslides may be underrated.
 
 [02:26:23] Art Bell:  
 Ah, here's one for you, and then we'll go back to the phones. I read this; it was from Space Daily, and I read this in the first hour of the program that you didn't hear there in Australia, but the headline is "Melting Ice on Mount Everest is Evidence of Global Warming." Now, they just had a UN group that went up, and you know what they noted? They said the following: that the ice fields that had helped Hillary and Sherpa Tenzing on the first ascent of Everest have shrunken, actually moving back about 6 kilometers. And it says back in 1953, when Hillary and Tenzing set off to climb Everest, they stepped out of their base camp and stepped right onto ice. Now today, if you were in that same tent they were in, out of base camp, you would have to walk more than two hours before you'd get to the ice that they stepped straight onto back in 1953. That's pretty amazing.
