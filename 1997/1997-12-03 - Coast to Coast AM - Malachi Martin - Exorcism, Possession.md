@@ -1243,16 +1243,16 @@ So he took that as a sign.
 Oh, he took as well the sign because the Virgin who told the children in Fatima in 1917 about this sign, she told them it would take place just before the Great World War. She said it will be just before they start killing millions.
 
 [01:20:47] Art Bell:  
-Can you tell us in a way that we can read between the lines with regard to the third prophecy? Is there a timetable that you are aware of that cannot speak, but cannot speak of that we can read between the lines.
+Can you tell us in a way that we can read between the lines with regard to the third prophecy? Is there a timetable that you are aware of that cannot speak, but cannot speak of that we can read between the lines on?
 
 [01:21:06] Malachi Martin:  
-On. Yes and no. There is a. It is not 200 years away. It is not 50 years away. It is not 20 years away. Number one.
+Yes and no. There is a. It is not 200 years away. It is not 50 years away. It is not 20 years away. Number one.
 
 [01:21:22] Art Bell:  
-Well,
+Well, that's-
 
 [01:21:22] Malachi Martin:  
-That's. And number two, it involves the entire world system. It's not merely one area. It's not merely one religion. It's not merely one race.
+And number two, it involves the entire world system. It's not merely one area. It's not merely one religion. It's not merely one race.
 
 [01:21:34] Art Bell:  
 Will be apparent to all.

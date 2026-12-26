@@ -653,7 +653,10 @@ So, an obvious question was: Does this did the creatures look anything like the 
 Exactly.
 
 [01:01:22] John Kirby:  
-So, here's a short answer from Frank about that. Have you had the opportunity to look at the old Alien autopsy film, which showed control panels with hand indentations.
+So, here's a short answer from Frank about that.
+
+[01:01:29] John Kirby (recording):  
+Have you had the opportunity to look at the old Alien autopsy film, which showed control panels with hand indentations?
 
 [01:01:35] Frank Kaufmann (recording):  
 Right, you mean the Santilli films?
@@ -665,19 +668,28 @@ Yes, that's correct.
 Yeah, that's a hoax.
 
 [01:01:39] John Kirby (recording):  
-Okay, so you did not see any control panels inside the craft that looked like the things. Nothing like that.
+Okay, so you did not see any control panels inside the craft that looked like the things in San-
 
 [01:01:46] Frank Kaufmann (recording):  
-No, nothing like that. But these were good-looking people, John. They, I would say, they're probably five three, five four in height, maybe five five. Ash-colored skin, eyes not as large or grotesque as you see today. And small ears, small nose. Really, good-looking people.
+Nothing like that, no. Nothing like that. But these were good-looking people, John. They, I would say, they're probably five three, five four in height, maybe five five. Ash-colored skin, eyes not as large or grotesque as you see today. And small ears, small nose. Really, good-looking people.
 
-[01:02:18] John Kirby:  
-Good-looking people. Yeah, you know, I've seen sketches that Frank has drawn, or drawn with the assistance of other people.
+[01:02:18] Art Bell:  
+Good-looking people.
+
+[01:02:19] John Kirby:  
+Yeah, you know, I've seen sketches that Frank has drawn, or drawn with the assistance of other people.
 
 [01:02:24] Art Bell:  
 Yes.
 
 [01:02:24] John Kirby:  
-You know, you've seen pictures of the Greys, yes, in popular magazines.
+You know, you've seen pictures of the Greys,
+
+[01:02:28] Art Bell:  
+Yes.
+
+[01:02:28] John Kirby:  
+in popular magazines.
 
 [01:02:29] Art Bell:  
 Sure.

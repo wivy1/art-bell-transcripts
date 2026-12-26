@@ -515,31 +515,67 @@ And they're from different periods of time.
 Mm-hmm.
 
 [00:27:09] Dannion Brinkley:  
-There's some stuff that is Greek. Literally, you can look at it. Then it's Ruskin. Then there's Celtic stuff. Has to be maybe 900 years old. Looking at the lettering, so someone gathered this from all over the world and put it in one place.
+There's some stuff that is Greek. Literally, you can look at it. Then Etruscan. Then there's Celtic stuff. Has to be maybe 900 years old. Looking at the lettering.
+
+[00:27:21] Robert Ghost Wolf:  
+So going-
+
+[00:27:21] Dannion Brinkley:  
+Someone gathered this from all over the world and put it in one place.
 
 [00:27:25] Robert Ghost Wolf:  
-Right, and the writings are in Celtic, they're in Greek, and Coptic.
+Right, and the writings are in Celtic, they're in Greek-
 
 [00:27:29] Dannion Brinkley:  
-And Coptic. So you know, has some religious context.
+Hebrew and Coptic.
+
+[00:27:30] Robert Ghost Wolf:  
+And Coptic.
+
+[00:27:32] Dannion Brinkley:  
+So, you know, it has some religious context.
 
 [00:27:34] Robert Ghost Wolf:  
 There's a lot of religious context.
 
 [00:27:35] Art Bell:  
-Does this mean? Let me see if I can get this straight. Are you saying that this is almost as good as a near-death experience. Yeah, it really is. I'm here to tell you that these things were indigenous to the area where you found them, or they were brought from other parts of the world at a time when they could not have been. That's what I said. I just I can't work this out in my mind, guys.
+Does this mean? Let me see if I can get this straight. Are you saying that-
+
+[00:27:45] Dannion Brinkley:  
+This is almost as good as a near-death experience, Art.
+
+[00:27:47] Art Bell:  
+Yeah, it really is.
+
+[00:27:48] Dannion Brinkley:  
+I mean to tell you.
+
+[00:27:49] Art Bell:  
+that these things were indigenous to the area where you found them, or they were brought from other parts of the world at a time when they could not have been. That's what I said. I just I can't work this out in my mind, guys.
 
 [00:28:03] Robert Ghost Wolf:  
 They weren't just loose pieces laying around. They were actually part of the structure.
 
 [00:28:07] Dannion Brinkley:  
-They were built and put into a sacred temple as a part of what it would be to uncover. The same way Cayce described the hall of knowledge. And he talks about those halls of knowledge being found at this time. What I like about Robert, or no matter what people are always saying, native tradition gave it to him because he learned the right to protect it. He came to me. He didn't go pushing it off to everybody to make a movie or make himself great. He kept it sacred. He came to me. I looked and I keep it quiet. I'm going to help. Try to verify it from my way. I went to Egypt, I came back, and I learned about the Britney Capstone on. And he's never done anything to try to glorify himself. That's it, almost broke. He's protecting a himself. Does it almost broke? It's protecting a sacred site.
+They were built and put into a sacred temple as a part of what it would be to uncover. The same way Cayce described the hall of knowledge.
+
+[00:28:19] Robert Ghost Wolf:  
+And he talks about those halls of knowledge being found at this time.
+
+[00:28:22] Dannion Brinkley:  
+And what I like about Robert, Art, no matter what people are always saying, native tradition gave it to him because he learned the right to protect it. He came to me. He didn't go pushing it off to everybody to make a movie or make himself great. He kept it sacred. He came to me. I looked and I keep it quiet. I'm going to help. Try to verify it from my way. I went to Egypt, I came back, and I learned about the- putting the capstone on. And he's never done anything to try to glorify himself. Does it almost broke. He's protecting a sacred site.
 
 [00:29:01] Art Bell:  
 This is not a sacred indigenous American native site, is it? Well, where is it, Robert? I don't know.
 
 [00:29:11] Robert Ghost Wolf:  
-No, this is not. This is much older. This is the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle. Yes. Was that this is the way they built their computers back then? This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity. Because a lot for Art Bell.
+No, this is not. This is much older.
+
+[00:29:16] Art Bell:  
+This is-
+
+[00:29:17] Robert Ghost Wolf:  
+You know, the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle. Yes. Was that this is the way they built their computers back then? This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity. Because a lot for Art Bell.
 
 [00:31:06] Art Bell:  
 Well, I'm just here as a conduit to let you guys tell the story, and this is some damn story.
