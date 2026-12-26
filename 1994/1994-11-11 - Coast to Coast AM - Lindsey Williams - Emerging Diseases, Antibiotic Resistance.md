@@ -268,11 +268,11 @@ Well, yes, the plague was pretty much out of control because unless they caught 
 
 Bob Lee from radio station KSL in Salt Lake City called me today, and he said, "Lindsey, I must give you this over the wire just today before you get on the Art Bell show tonight." CBS this week said that the plague has now spread to China.
 
-[00:23:12] Unknown Speaker 1:  
-Oh,
+[00:23:12] Art Bell:  
+Oh.
 
 [00:23:13] Lindsey Williams:  
-A pneumonic agency was the one that announced it, and since it spread into China, of course, naturally we'll never get any information out it out of it.
+A pneumonic plague. The Korean news agency was the one that announced it, and since it spread into China, of course, naturally we'll never get any information out it out of it.
 
 [00:23:23] Art Bell:  
 Yeah, that is news. I'd not heard that, Lindsey.
@@ -680,7 +680,13 @@ Very true.
 [01:05:52] Art Bell:  
 All right, look, we're going to open the telephone lines, Lindsey. Let me quickly give the numbers out. We're talking about new diseases. If you have questions, here's how to pose them: call.
 
-First-time callers are always welcome at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. If you are east of the Great Rocky Mountains, anywhere east of the Rockies, call us toll free at 1-800-618-8255, 1-800-618-8255 toll-free. All right. Well, that was a lot to get out, Lindsey. But if you're ready, let's go to the lines. You all set? All ready. All right. On the toll free line, you're on the air with Lindsey Williams. Hi.
+First-time callers are always welcome at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. If you are east of the Great Rocky Mountains, anywhere east of the Rockies, call us toll free at 1-800-618-8255, 1-800-618-8255 toll-free. All right. Well, that was a lot to get out, Lindsey. But if you're ready, let's go to the lines. You all set?
+
+[01:06:50] Lindsey Williams:  
+All ready.
+
+[01:06:51] Art Bell:  
+All right. On the toll free line, you're on the air with Lindsey Williams. Hi.
 
 [01:06:55] Caller 1 (Jerry):  
 Hello, Art.
@@ -862,13 +868,40 @@ The truth of the matter is, because of people like you and radio talk show hosts
 Well, it may be, but there is no guarantee of that, Lindsey. In other words, we are a forum, and I am glad that we are here, and I am glad that we can do this kind of thing in America, and it's what freedom and freedom of speech is all about, but listeners also have to be cautious that what they hear here from Lindsey Williams or a caller or me is not necessarily the gospel according to anybody at all. You know, it could be absolute baloney.
 
 [01:20:28] Lindsey Williams:  
-Well, you may have noticed that I very, very meticulously through this entire two-hour program have been extremely cautious.
+Well, you may have noticed that I very, very meticulously through this entire two-hour program have been extremely cautious to document.
 
 [01:20:36] Art Bell:  
-I agree. I agree. Your documentation has been flawless. On the toll-free line, call us toll-free at 1-800-618-8255. Pittsburgh, Pennsylvania. Now let's try it again, my friend. Oh, one of the things we don't allow on this program is for people to use their last name. So give us your first name and where you're calling from.
+I agree. I agree. Your documentation has been flawless. On the toll-free line-
+
+[01:20:41] Unknown Speaker 1 (recording):  
+Call us toll-free at 1-800-618-8255.
+
+[01:20:46] Caller 4 (Terry):  
+Pittsburgh, Pennsylvania.
+
+[01:20:47] Art Bell:  
+Now let's try it again, my friend.
+
+[01:20:49] Caller 4 (Terry):  
+Oh, okay.
+
+[01:20:49] Art Bell:  
+One of the things we don't allow on this program is for people to use their last name.
+
+[01:20:53] Caller 4 (Terry):  
+Sorry.
+
+[01:20:53] Art Bell:  
+So give us your first name and where you're calling from.
 
 [01:20:55] Caller 4 (Terry):  
-This is Terry. You know, call from Pittsburgh, Pennsylvania. Okay, I'm calling about my mother. She has been doctoring with Guillain-Barré and what's the other? And Sjögren. It's something to do with the immune system, and they have her on steroids. Did you ever hear of any one of these two diseases?
+This is Terry, and I'm calling from Pittsburgh, Pennsylvania.
+
+[01:20:59] Art Bell:  
+Very good.
+
+[01:21:00] Caller 4 (Terry):  
+Okay, I'm calling about my mother. She has been doctoring with Guillain-Barré and what's the other? And Sjögren. It's something to do with the immune system, and they have her on steroids. Did you ever hear of any one of these two diseases?
 
 [01:21:20] Lindsey Williams:  
 There again, I am going to have to beg out, mainly because I deal strictly with the new mutated microbial mutations, and to since I'm not an MD, to say that I know about a certain particular product.
@@ -1368,8 +1401,8 @@ All right. "Dear Art, please ask your guest to comment on the swine flu vaccinat
 [01:53:54] Lindsey Williams:  
 Well, swine flu vaccine, I think, could possibly be answered by the doctors. Talk on my video about vaccinations. I should maybe I should go to well. If I let me dig through something here, I have a statement that is to be signed by a company in Utah, and they were urging all of their employees to get the flu shot last year,
 
-[01:54:21] Unknown Speaker 2:  
-Right?
+[01:54:21] Art Bell:  
+Right.
 
 [01:54:21] Lindsey Williams:  
 But they would not give it to them unless they would sign a certain statement. And I'm digging through here trying to find that statement. And when a person reads it, they realize quickly that if they didn't think something was wrong with it, they would have never asked to do it. Right?
@@ -1555,7 +1588,4 @@ Yeah, real quick.
 "We're definitely experiencing more aggressive infections," says Dr. Dennis Stevens, a professor of medicine at the University of Washington. The worst part is because it is not mandatory to report the diseases to the Center for Disease Control.
 
 [02:02:54] Art Bell:  
-All right, I've got it. We've got to go, Lindsey. We'll be back right after the news. This is -
-
-[02:03:05] Unknown Speaker 3:  
-Oh, oh. Oh, oh, oh.
+All right, I've got it. We've got to go, Lindsey. We'll be back right after the news. This is CBC.

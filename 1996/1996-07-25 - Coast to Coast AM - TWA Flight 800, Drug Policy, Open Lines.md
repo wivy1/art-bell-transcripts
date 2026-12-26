@@ -481,10 +481,7 @@ I don't even know if I still have the first. I'd like to hear that one. I like t
 I'm just wondering.
 
 [00:43:06] Art Bell:  
-Well, you'll have to consult with someone else then, because I don't have it. The very first broadcast I did when I've done this show for a dozen years, other shows before it, up and down the dial, as they would say. I've got some very, very old broadcast tapes. I played those on occasion. They're very embarrassing. They really are very embarrassing. As a matter of fact, I can't listen to myself. For example, on on the weekend when some stations repeat the show, I can't listen. I can't do it. Gives me the heebie-jeebies to hear myself. I don't know why. It's always it's been that way all my life, and I know I can hear the echoes out there.
-
-[00:43:48] Unknown Speaker 1:  
-Well, we can't take it either.
+Well, you'll have to consult with someone else then, because I don't have it. The very first broadcast I did when I've done this show for a dozen years, other shows before it, up and down the dial, as they would say. I've got some very, very old broadcast tapes. I played those on occasion. They're very embarrassing. They really are very embarrassing. As a matter of fact, I can't listen to myself. For example, on on the weekend when some stations repeat the show, I can't listen. I can't do it. Gives me the heebie-jeebies to hear myself. I don't know why. It's always it's been that way all my life, and I know I can hear the echoes out there. "Well, we can't take it either."
 
 [00:43:52] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -1495,7 +1492,19 @@ Well, that's political, sir.
 Yeah.
 
 [01:33:48] Art Bell:  
-Have a good morning. That's political, and you wonder why I don't talk about politics that much. That's why. That's one of the reasons why. It's so pathetic, so utterly pathetic, that it's just-it's not even worth. Look, maybe I'll yet get excited, but right now, Bill Clinton is what Bill Clinton is, Bob Dole is what Bob Dole is, and they're both politicians, and they're both willing to compromise their principles to achieve their goals. And I could go down the list with Bob Dole with regard to gun control and abortion and a lot of other issues that Bob Dole has compromised on that he should not have. Y'all know that. And Bill Clinton is even more in that category. So I'm just I'm fed up with both of them and the entire process right now. And I consider it to be a bunch of hot air to sit here and argue back and forth about which of them is the larger of the politicians. In other words, call us toll free at 1-800-618-8255. No, no, no, no, no! You're not allowed to use your last name on the air, sir. Sorry about that, Art. One actual rule that we have that we really have got to follow: no last names. So, what is your first name?
+Have a good morning. That's political, and you wonder why I don't talk about politics that much. That's why. That's one of the reasons why. It's so pathetic, so utterly pathetic, that it's just-it's not even worth. Look, maybe I'll yet get excited, but right now, Bill Clinton is what Bill Clinton is, Bob Dole is what Bob Dole is, and they're both politicians, and they're both willing to compromise their principles to achieve their goals. And I could go down the list with Bob Dole with regard to gun control and abortion and a lot of other issues that Bob Dole has compromised on that he should not have. Y'all know that. And Bill Clinton is even more in that category. So I'm just I'm fed up with both of them and the entire process right now. And I consider it to be a bunch of hot air to sit here and argue back and forth about which of them is the larger of the politicians. In other words-
+
+[01:35:04] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[01:35:09] Art Bell:  
+No, no, no, no, no! You're not allowed to use your last name on the air, sir.
+
+[01:35:13] Caller 21 (Greg):  
+Sorry about that, Art.
+
+[01:35:14] Art Bell:  
+That is one actual rule that we have that we really have got to follow: no last names. So, what is your first name?
 
 [01:35:20] Caller 21 (Greg):  
 Greg, and I'm calling from Colchester, Illinois.
@@ -4148,7 +4157,13 @@ Yeah.
 All right, stay right there because I want to lay this on you all one last time. Did you get it that time? All right, sir, you get the honors.
 
 [03:13:29] Caller 55:  
-All right, from Tuscaloosa, Alabama. Yep. Roll Tide, and good morning or good night, America.
+All right, from Tuscaloosa, Alabama.
+
+[03:13:31] Art Bell:  
+Yep.
+
+[03:13:31] Caller 55:  
+Roll Tide, and good morning or good night, America.
 
 [03:13:35] Art Bell:  
 Yeah, that's a way to do it. All right, from the high desert. Good night, America.
