@@ -2279,7 +2279,7 @@ I could probably arrange that I have a copy of it.
 Well, I don't know how long he's going to be in town.
 
 [02:21:11] Art Bell:  
-Right,
+Right.
 
 [02:21:11] Dick Allgire:  
 He's been here for a while. I and I didn't know I was interviewing him until an hour before today. That's the way TV news works. But describe for me what that does if I get a chance to go to him. I'll. It's over a South American city, right?

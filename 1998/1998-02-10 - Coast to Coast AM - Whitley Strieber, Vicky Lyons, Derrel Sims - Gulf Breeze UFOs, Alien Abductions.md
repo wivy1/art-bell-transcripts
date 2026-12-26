@@ -983,7 +983,7 @@ What would that suggest to you, or does it suggest at this point anything yet?
 Well, it we can only guess, and of course, this is why we have Evelyn doing the testing so that we can find out.
 
 [01:31:14] Art Bell:  
-Right,
+Right.
 
 [01:31:14] Derrel Sims:  
 But it would seem to me, based on the evidence I have to date, that whenever these beings touch a person, that this liquefied or semi-liquid form material that penetrates our skin on contact seems to be exuded from them, like something like sweat or something. And what's amazing about this is I found a number of different colors, and the colors correspond to exact abductee reports and the different reports. And this is just absolutely, it was a thrilling find as far as I'm concerned.

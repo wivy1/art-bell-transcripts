@@ -608,7 +608,7 @@ You thought it was a calling.
 Sure, because I mean these are such other capital O experiences that they kind of rock your boat to such a degree.
 
 [00:56:45] Art Bell:  
-Sure,
+Sure.
 
 [00:56:45] Mark Smith:  
 That it wasn't until Ray Moody's book came out that literally you know he tagged it you know near that he's the father of the NDE. I mean he called them near death experiences. Yes, and when I read that I said oh my gosh this is what I've had. This is not a call to the priesthood. So, after spending five and a half years as a candidate to become a Jesuit priest, I realized that this was not what I was truly being called to do. That I'd had another and other capital O kind of experience, which we now call near death experience and out of body. But the last out of body that I had was actually witnessed by my roommate in college.

@@ -278,13 +278,13 @@ Good. All right. Let's approach it this way. Somebody just sent me a fax from a 
 Not science. I, to be honest with you, I don't know what that means. It seems to me that this isotopic dating or fingerprinting that we've done on this rock is very, very convincing to me.
 
 [00:24:49] Art Bell:  
-Okay,
+Okay.
 
 [00:24:49] Harold Levison:  
 I was, for a long time, very skeptical. The early work done on this subject, work 20 years ago, argued that you couldn't get the rocks off the planets in order to get them to move between the planets.
 
 [00:25:05] Art Bell:  
-Right,
+Right.
 
 [00:25:05] Harold Levison:  
 And that all the asteroids we or all the meteorites we'd be finding would all be from the asteroid belt, which is this rubble pile of rocks that exists between Mars and Jupiter.

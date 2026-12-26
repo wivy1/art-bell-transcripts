@@ -2078,7 +2078,7 @@ What is it?
 All right, it's something I proposed to actually my priest in town. He could not answer it for me.
 
 [02:24:17] Malachi Martin:  
-Yeah,
+Yeah.
 
 [02:24:18] Caller 11 (Keith):  
 We say that in heaven.
@@ -2675,7 +2675,7 @@ I see now.
 The there's one element which is certain. It is that the function of the original angels created like that. They were the first wave of creation. It was to serve and to govern the cosmos of man.
 
 [03:06:08] Caller 16 (Nick):  
-Right,
+Right.
 
 [03:06:09] Malachi Martin:  
 But that went awry.

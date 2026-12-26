@@ -747,7 +747,7 @@ Right,
 As well as other missile launches.
 
 [01:24:46] Art Bell:  
-Right,
+Right.
 
 [01:24:46] Edward A. Dames:  
 They can see the hot flame of a missile, and they can see other things that are classified.
@@ -927,7 +927,7 @@ We'll watch Mars. All right. I do have some really interesting questions for som
 Yes, that that field these days, the buzzword is continuity of consciousness.
 
 [01:39:58] Art Bell:  
-Yes,
+Yes.
 
 [01:39:58] Edward A. Dames:  
 That that's what the study is.

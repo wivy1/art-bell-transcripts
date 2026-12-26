@@ -2420,7 +2420,7 @@ Okay, I guess I missed that part of the show. What did you have to say about tha
 As you may be aware, I've been practicing the martial arts for about 30 years, and a Kundalini effect is a powerful way to raise energy up from the spine.
 
 [03:12:48] Caller 20 (Tim):  
-Yes,
+Yes.
 
 [03:12:48] John E. Haaland:  
 And I find that is one of the most powerful ways to throw these switches.

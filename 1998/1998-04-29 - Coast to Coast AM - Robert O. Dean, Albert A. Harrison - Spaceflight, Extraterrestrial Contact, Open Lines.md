@@ -476,7 +476,7 @@ Ah,
 But Robert, people read; they sort of half read things, you know. And so it's my understanding that after this went up, and heck, we put that up in February.
 
 [00:42:35] Robert O. Dean:  
-Yeah,
+Yeah.
 
 [00:42:35] Art Bell:  
 People concluded that you were dead as a doornail, huh?

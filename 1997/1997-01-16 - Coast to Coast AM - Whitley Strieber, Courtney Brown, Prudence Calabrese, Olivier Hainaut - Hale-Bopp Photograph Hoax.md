@@ -1747,7 +1747,7 @@ Okay, but where are you going to be in L.A.?
 I'm going to be at a bookstore in Torrance, and the way people can- I must tell you that I'm not sure exactly which one it is. People can find out by going to my website `www.strieber.com`.
 
 [01:50:57] Art Bell:  
-All right,
+All right.
 
 [01:50:57] Whitley Strieber:  
 And go to Whitley's Corner and to my schedule, and you can find out everywhere that I'm going to be.

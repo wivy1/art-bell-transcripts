@@ -3224,7 +3224,7 @@ Well, in today's world, it is simply politically totally incorrect to consider a
 It is, absolutely is, and there are lots of stories I've heard that people would be absolutely offended for me telling. You know, I wish I didn't know. I mean, there's there are just so many things. Like you'd had Father Malachi Martin on.
 
 [02:30:29] Art Bell:  
-Yes,
+Yes.
 
 [02:30:29] Caller 22 (Dave):  
 And he talked about some of the things that he'd seen in emergency rooms with, you know, the way some children were coming and abused by their parents and yes, like that.

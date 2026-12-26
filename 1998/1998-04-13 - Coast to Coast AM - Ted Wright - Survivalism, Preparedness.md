@@ -764,7 +764,7 @@ Well, let me ask you why you think it is. I mean, the weather-short term or long
 Well, Art, I can answer that this way. You know, life for all of us is a matter of choices, and at the moment we can either choose to follow the prophecy theory, that is by the Hopi and other psychics, etc. We can follow the cyclic theory that every 2,500 years a cycle repeats itself. This theory is supported by the astrologers and people who study the planets and the stars. We can follow the wait and see if it happens soon theory, which FEMA follows, or we can listen to the inner voice, our own inner voice that warns us something's wrong in the kitchen here. We better look around.
 
 [00:50:55] Art Bell:  
-Yes,
+Yes.
 
 [00:50:55] Ted Wright:  
 And that's the time when people of intelligence should be asking the question: What do I do? Am I just going to let the earth Chicken Little, you know they used to call me Chicken Little years ago, Art. And we can either say, well, am I going to follow Chicken Little? The sky is falling. There's nothing I can do about it. Or are we going to be sensible and say, for whatever reason, and we can all put our penny in the bucket and say, well, it's for this reason or that reason. But for whatever reason, the American public is completely vulnerable because they don't know how to handle the weather conditions that are happening to them.

@@ -343,7 +343,7 @@ That's right. You've got an immediate electromagnet.
 Precisely. And if you leave the wire and the iron bar just the way they are, and simply reverse the flow of the electricity.
 
 [00:26:18] Art Bell:  
-Yes,
+Yes.
 
 [00:26:18] Gregg Braden:  
 The north and the south pole will reverse.

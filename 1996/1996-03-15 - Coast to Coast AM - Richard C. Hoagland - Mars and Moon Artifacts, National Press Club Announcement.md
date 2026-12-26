@@ -1576,7 +1576,7 @@ Their own article, yeah,
 Found, then it would destroy civilization. They're going to definitely look like they're part of the problem. Now let me tell you where they fell down. What I think is going on here and has been going on for 30 years is we're not dealing with conspiracy. We're dealing with something even worse, dumbness. All right, dumbness will kill you as quickly as conspiracy will kill you.
 
 [01:58:18] Art Bell:  
-Yes,
+Yes.
 
 [01:58:19] Richard C. Hoagland:  
 This is how dumbness works. And now I have to tell a personal story, which I'm going to tell on Thursday. So I'm kind of previewing it, you know, for your audience as I'm going to do it, you know. I was tapped on the shoulder to become, at the age of 23, Walter Cronkite's science advisor. Can you imagine what it felt like? Barely. To be plucked out of obscurity at a museum in New England, and basically asked to sit at the right hand of Uncle Walter, to guide him through the extravaganza adventure of going to and from the moon.
@@ -2187,7 +2187,7 @@ All right, let me come back to his other question regarding your work in hyperdi
 Okay, I'm glad somebody brought up hyperdimensional physics. I have several faxes here from people who are begging us to define some terms. The first thing I want to respond to is a fax that came in a couple days ago asking why I don't equate hyperdimensional physics with Bearden scalar electromagnetics.
 
 [02:30:38] Art Bell:  
-Right,
+Right.
 
 [02:30:38] Richard C. Hoagland:  
 And the answer is because I'm not all together all the time, and I should have done that from the very beginning. They are one and the same. Hyperdimensional physics is the same as the scalar electromagnetics that Tom Bearden is talking about.

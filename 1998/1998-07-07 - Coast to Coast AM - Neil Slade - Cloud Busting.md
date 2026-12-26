@@ -2027,7 +2027,7 @@ Yeah,
 And how it may cause, in fact, the end result may cause more people to become spiritual in a way that will help.
 
 [02:18:09] Neil Slade:  
-Yeah,
+Yeah.
 
 [02:18:10] Art Bell:  
 And I think that is absolutely true, and it's kind of something I've never really said on the air before.

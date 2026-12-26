@@ -1472,7 +1472,7 @@ Oh, most of us did. Most of us are walking around with monkey virus genes in our
 And that's exactly what we have.
 
 [01:49:41] Leonard G. Horowitz:  
-Exactly,
+Exactly.
 
 [01:49:42] Art Bell:  
 It is epidemic, isn't it? They're not. They're not about to cure cancer, are they?

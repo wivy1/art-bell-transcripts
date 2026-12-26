@@ -2337,7 +2337,7 @@ Do you believe me when I tell you this wasn't a setup?
 Yeah, I really do. I believe in this kind of spontaneity. Yes, yes. Sometimes the world just clicks together.
 
 [02:11:36] Art Bell:  
-Yeah,
+Yeah.
 
 [02:11:36] Caller 15:  
 And it's a that's what makes life interesting.

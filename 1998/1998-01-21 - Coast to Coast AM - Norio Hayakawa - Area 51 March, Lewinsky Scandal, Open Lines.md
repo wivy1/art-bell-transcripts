@@ -182,7 +182,7 @@ No kidding. What are they going to project?
 Well, that's the big question. Did you know that we have technology in the military? I'm talking about technology to project, to be able to project three-dimensional images in the skies. You know, not only in over the local battlefield situations, but possibly you know a major way. And this is part of the new amazing array of so-called non-lethal weaponry.
 
 [00:17:56] Art Bell:  
-Yes,
+Yes.
 
 [00:17:56] Norio Hayakawa:  
 And I think I'm sure you've read about it, but Pentagon just recently announced its new information war and high-ups holographic technology and programs.

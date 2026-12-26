@@ -760,7 +760,7 @@ My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art.
 No. I'll bet sounds there's a the original researcher into the Philadelphia experiment was a gentleman by the name of M.K. Jessup, and Jessup was actually contacted by the Office of Naval Research, the two officers that worked for them that got the Office of Naval Research connection going in the first place, and they were asking him about this copy of his book that they received. They had these crazy annotations in it, and it was Jessup who realized it came from Carlos Allende, who was the same guy who was talking about you know the boat disappearance. So I don't know if your the fact that you got was in reference to that, but that's the only thing I know about a gentleman who ended up dying because he did die of an apparent suicide. M.K. Jessup did, although some people believe he was murdered.
 
 [01:03:20] Art Bell:  
-All right,
+All right.
 
 [01:03:20] Marshall Barnes:  
 But that's about all I know about that.
@@ -3184,7 +3184,7 @@ Yeah, I just thought of that, and I just thought I'd give you a call just to let
 Well, I know it is.
 
 [02:54:46] Caller 44 (Charles):  
-Yeah,
+Yeah.
 
 [02:54:47] Art Bell:  
 I know. No, I feel like today's news or much of the news that we get demands Gabriel's horn.

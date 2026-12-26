@@ -3985,7 +3985,7 @@ Can you imagine? Can you imagine what would be attached to that?
 Yeah, I could just imagine. But I was so scared that I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
 
 [02:55:58] Art Bell:  
-Yeah,
+Yeah.
 
 [02:55:58] Caller 30:  
 And I seen them in the snow.

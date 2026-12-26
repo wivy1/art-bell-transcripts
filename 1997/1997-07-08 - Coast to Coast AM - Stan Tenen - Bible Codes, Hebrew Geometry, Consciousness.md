@@ -1283,13 +1283,13 @@ Stan?
 Yeah, I'm here.
 
 [02:38:04] Art Bell:  
-Okay,
+Okay.
 
 [02:38:04] Stan Tenen:  
 I think we lost him.
 
 [02:38:05] Art Bell:  
-Yeah,
+Yeah.
 
 [02:38:07] Stan Tenen:  
 I would say, Jeff, that maybe you want to go to some local college and take it to some math professor and have them look over what you did, and maybe they can give you some clues as to whether it's a meaningful thing to do and what it might mean.

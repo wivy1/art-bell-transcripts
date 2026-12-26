@@ -704,7 +704,7 @@ Why did this case get taken away from you, and what did you feel when it did? I 
 Why? Well, you know, this case logistically, this had nothing to do with ability. Lange and Vannatter were simply on call in a rotation type basis. They were not handpicked by robbery homicide. But robbery homicide doesn't handle cases on a geographic type of assignment. In other words, in West L.A., if there's any murder, we handle it. No matter how many there are, we have to handle it. Robbery homicide can pick and choose. Not only that, they have about 25 homicide detectives that can work one case if need be. Logistics of this case, just on the onset, if this was Nicole Brown Simpson, even before O.J. Simpson was a suspect, would be astronomical, media-wise, just for that fact alone. Robbery homicide took the case on the recommendation of the West Bureau chief Frankel, had nothing to do with ability. As soon as far as feelings that I had, of course, I wanted to keep the case. You know, it would have been a very interesting case.
 
 [01:26:49] Art Bell:  
-Sure,
+Sure.
 
 [01:26:49] Mark Fuhrman:  
 But once they realized this is probably Nicole Brown Simpson, I knew it. This is going to be taken away. It's just a matter of when. So you do your job well up to a point. Ron Phillips, my supervisor, offered robbery homicide our services until they had all their detectives in place. And Brad Roberts and I made observations and found evidence up until, you know, late that day. I think it's unusual that that Roberts, Detective Roberts, myself found all the evidence. Lange and Vannatter found none.

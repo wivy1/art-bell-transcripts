@@ -2543,7 +2543,7 @@ Yes,
 And just qualify myself. I've done hunting all throughout North America and in Southern Africa, and done quite a bit of competitive shooting along with that.
 
 [02:25:09] Art Bell:  
-Okay,
+Okay.
 
 [02:25:09] Caller 38 (Mark):  
 The one thing he did say they were out there. The reason they were hunting in the '70s was fur trade. What he said, hides were worth so much money.

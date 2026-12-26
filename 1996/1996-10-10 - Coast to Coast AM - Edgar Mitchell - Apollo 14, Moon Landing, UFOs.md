@@ -677,7 +677,7 @@ Yep,
 Absolutely incredible crop circles. Stonehenge, for example, the double helix. Even recently, Southern California with crop circles-they're everywhere.
 
 [00:59:10] Edgar Mitchell:  
-Yep,
+Yep.
 
 [00:59:10] Art Bell:  
 And they sure aren't a couple of guys with boards and chains.

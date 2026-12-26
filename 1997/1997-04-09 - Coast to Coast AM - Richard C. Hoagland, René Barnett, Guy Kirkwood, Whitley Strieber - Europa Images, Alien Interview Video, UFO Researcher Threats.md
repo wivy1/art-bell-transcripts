@@ -901,7 +901,7 @@ Well, right. I told him earlier I thought it was his best. You know, being publi
 A very good defense against people people who are obviously vulnerable in this way.
 
 [01:00:44] Art Bell:  
-Yeah,
+Yeah.
 
 [01:00:44] Whitley Strieber:  
 But I do I do think there's a possibility that they will continue to act out of fear and desperation.

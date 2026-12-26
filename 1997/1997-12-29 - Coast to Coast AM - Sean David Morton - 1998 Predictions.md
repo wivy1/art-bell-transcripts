@@ -1574,7 +1574,7 @@ Exactly and getting a sample out of the lungs so that they can regrow it because
 Well, yeah, but if you look at the bird flu, there have been what 11 to 15 victims so far, something like that. People have caught it.
 
 [02:16:39] Sean David Morton:  
-Yes,
+Yes.
 
 [02:16:39] Art Bell:  
 And of that number, four have died.

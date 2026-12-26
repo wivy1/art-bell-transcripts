@@ -358,7 +358,7 @@ And
 This was before. No, it was right after he had won the director's award and best picture.
 
 [00:30:27] Art Bell:  
-Yes,
+Yes.
 
 [00:30:27] Richard C. Hoagland:  
 They are considering a project with us on this subject.
@@ -2501,7 +2501,7 @@ I'd give it not quite even money right now. I Tell you what,
 I think Bill will beat him in a debate.
 
 [02:42:24] Art Bell:  
-Yeah,
+Yeah.
 
 [02:42:25] Caller 22:  
 The guy can't win. It's impossible.

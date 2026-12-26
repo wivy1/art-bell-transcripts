@@ -934,7 +934,7 @@ I think that's right.
 Yeah, we've believed that they were simply vestiges of something maybe from our past and really not well understood. And what researchers are documenting now, I'll lay out the generalities. We'll go into specifics.
 
 [01:02:28] Art Bell:  
-Okay,
+Okay.
 
 [01:02:28] Gregg Braden:  
 Is that those codes that we believed were possibly vestiges of something we no longer need appear, at least in some documented cases, to be dormant codes that may be awakened by choices that we make in terms of our response to the challenges of life. Maybe the magnetics of Earth declining are a challenge, or the breakdown of the ozone and high frequency ultraviolet light, and this is-it's relatively recently we've really begun to embrace the possibility that maybe we have a variable genetic code rather than a fixed code, and that variable code is what assures that we beat those odds that you just gave a little while ago of whether or not we survive this time in history and we survive these great changes.

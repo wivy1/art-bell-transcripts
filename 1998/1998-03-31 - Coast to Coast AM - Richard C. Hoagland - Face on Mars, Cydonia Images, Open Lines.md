@@ -839,7 +839,7 @@ Yep.
 There is too much at stake. Too much has gone under the bridge and over the dam. There are too many lies waiting behind closed doors to fall out if there's one major and if those photographs, God help us, next week show real artifacts, the feeding frenzy around Monica Lewinsky will look like the proverbial Sunday school picnic. You will find every closet, every secret, every agency hounded and demanded of anything they contain. Not only in artifacts on the moon and Mars and other places, but the un you know the U word we're not supposed to utter UFOs.
 
 [01:36:31] Art Bell:  
-Yeah,
+Yeah.
 
 [01:36:31] Richard C. Hoagland:  
 And what the government has been hiding on that score.
@@ -851,7 +851,7 @@ But you know what? You just named one possible motivation for doing the unthinka
 The red. That's in other words, you're saying that Clinton may be in such deep trouble.
 
 [01:36:50] Art Bell:  
-Yes,
+Yes.
 
 [01:36:50] Richard C. Hoagland:  
 The only way he can climb out of this hole and assure his presidency in history is if, in fact, he does an about face and comes clean.
@@ -1481,7 +1481,7 @@ Right,
 That's point number one. Number two, at the human level, at the level of people suffering from strange diseases and very anomalous mental conditions. You were asking the question before tonight, why these two lovely little kids simply decided to blow away, you know, half a dozen of their classmates.
 
 [02:32:39] Art Bell:  
-Of course,
+Of course.
 
 [02:32:40] Richard C. Hoagland:  
 Marianne and the people she works with, a whole network, can offer possible answers to that critical question. And it gets back to the changing physics, which in fact affects consciousness, and that is one heck of a show that I hope you will seriously consider.

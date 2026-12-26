@@ -315,7 +315,7 @@ All right, Drosnin says it's a completely broken code of people, dates, places, 
 I've read reports of that, and in fact, I've seen some of that. And I'm saying there are better explanations that haven't been explored, and we can get into those. But I wanted to first establish what we're looking at. We're looking at counting so-called equal interval letter skip patterns and reading off the words that occur when you do this sort of a skip pattern.
 
 [00:42:52] Art Bell:  
-Yes,
+Yes.
 
 [00:42:52] Stan Tenen:  
 And the arguments and the patterns have been are really there. Everyone who's examined the statistical work says nobody's made a mistake. The odds are overwhelming in some cases, although not so strong in others. And we should talk about the difference there. But these patterns, at least the majority of these patterns, are definitely really there. So the question becomes: Are they prophetic? What do they mean? How do they get there? Why are they there? At that, what's the context for them? What are they telling us? Is it some sort of random thing? And the answer is no. It's not a random thing. There's real information there.

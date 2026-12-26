@@ -2355,7 +2355,7 @@ My company works on two cameras now for NASA and JPL for IR astronomy. In one ca
 Actually mentioned the numbers, and this is not a camera like he's describing, this is not an array with an x and y axis.
 
 [02:55:33] Art Bell:  
-Yes,
+Yes.
 
 [02:55:34] Richard C. Hoagland:  
 This is a line of pixels.

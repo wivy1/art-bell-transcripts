@@ -1225,7 +1225,7 @@ Right.
 And I could feel my body gasping for air.
 
 [02:06:03] Albert Taylor:  
-Right,
+Right.
 
 [02:06:03] Caller 1 (Kim):  
 And I didn't hear any noise. I didn't hear the buzzing that you're talking about. Alls I remember is just desperately struggling to try to come to and gather myself.

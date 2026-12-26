@@ -689,7 +689,7 @@ Exactly. Here's something he turned on her because she was being forthright, and
 Well, one of the bellwethers, I think, Stephen, for this idea of a changing atmosphere, a changing climate, is how you have been received on Capitol Hill. The idea that you can put on a three-piece suit and go from door to door, congressmen, senators, you know, and other people, you know, movers and shakers in Washington, and be written up as favorably as you were in a couple of those Capitol Hill pieces.
 
 [01:38:51] Stephen Bassett:  
-True,
+True.
 
 [01:38:52] Richard C. Hoagland:  
 I find rather remarkable.

@@ -2753,7 +2753,7 @@ No, go right ahead.
 1-800-636-6398, and that's a 24-hour toll-free line, and the other one is the business line during business hours.
 
 [03:03:52] Art Bell:  
-Right,
+Right.
 
 [03:03:52] Robert O. Dean:  
 And that's 520-882-9544. And I would like to ask your listeners to join with us and to become a part of Stargate. And if they give that number a call, there's a lot of complimentary information that we will send them. We will invite them to subscribe to the newsletter, which I'm rather pleased with.

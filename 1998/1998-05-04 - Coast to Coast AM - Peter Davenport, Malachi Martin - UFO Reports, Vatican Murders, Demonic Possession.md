@@ -611,7 +611,7 @@ There's a certain providence over things, and you and I originally were supposed
 Before we leave the subject of the Pope and what has occurred tonight, Dan in Chicago asks the following.
 
 [00:56:50] Malachi Martin:  
-Yes,
+Yes.
 
 [00:56:50] Art Bell:  
 Please, if you can, tell us who are the advisers that's in quotes that recommended the Pope was safe to mingle with the darkness that is voodoo. I know it sounds like I'm being suspicious, but I just don't think these actions would be entered into without counsel. This could easily be the result of being too trusting with those nearest to him.

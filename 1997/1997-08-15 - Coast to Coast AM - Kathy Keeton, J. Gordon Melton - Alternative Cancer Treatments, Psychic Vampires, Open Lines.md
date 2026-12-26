@@ -2083,7 +2083,7 @@ Ah,
 Dracula, as you may be aware, has become quite a cultural icon.
 
 [01:48:58] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:48:59] J. Gordon Melton:  
 And this is a book that's very, very important to Western culture. It's been translated into 25 languages. It's never been out of print since it was done. It's the single novel, a single piece of literature that has been made into a movie more than any others. Shakespeare, whoever.

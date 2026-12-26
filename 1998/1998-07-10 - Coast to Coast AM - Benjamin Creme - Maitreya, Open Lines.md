@@ -2177,7 +2177,7 @@ Well, what is McCaffrey over there saying? I mean, what is he saying it's a fail
 He said as of the top of the hour, the America Online is where I got it from.
 
 [02:30:44] Art Bell:  
-Yeah,
+Yeah.
 
 [02:30:44] Caller 22 (Eric):  
 That it's been an unmitigated disaster.

@@ -188,7 +188,7 @@ Yeah.
 And there is no place they can no longer adapt because we're encroaching everywhere, and that we can, which it and there is literally no place for them to go. So there's only one thing that's going to happen. They're going to come back on us, and this is what's going on now. Happening. It's a global thing. I mean, it's not just happening here. This is an incident that happened here, but it was quite the thing, you know. And what I'd like to talk to you about is based on the thousands of letters that I get from people who've heard us on the show.
 
 [00:28:41] Art Bell:  
-Sure,
+Sure.
 
 [00:28:41] Robert Ghost Wolf:  
 I think you have like a unique audience.

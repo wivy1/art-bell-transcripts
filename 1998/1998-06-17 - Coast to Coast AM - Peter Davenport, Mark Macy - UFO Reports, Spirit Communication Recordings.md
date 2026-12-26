@@ -1229,7 +1229,7 @@ Well, there is fear for a lot of reasons. One being the dogma of certain religio
 Have you ever recorded any what you would consider negative or evil type?
 
 [01:40:21] Mark Macy:  
-Yeah,
+Yeah.
 
 [01:40:21] Art Bell:  
 And oh, you have.

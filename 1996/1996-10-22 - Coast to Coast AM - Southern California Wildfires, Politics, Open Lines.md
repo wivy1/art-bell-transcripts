@@ -1581,7 +1581,7 @@ Well, they certainly do, and that that accounts for a lot of my disgust with bot
 A lot of the a lot of people I talk to don't even know the difference between the deficit and the debt.
 
 [01:08:53] Art Bell:  
-I know,
+I know.
 
 [01:08:53] Caller 22 (Bill):  
 And that's just a shame.

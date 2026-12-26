@@ -269,7 +269,7 @@ Yes.
 And right after the test, that was confidential. They didn't tell her parents. She's, you know, she's only sixteen.
 
 [00:45:19] Art Bell:  
-Yes,
+Yes.
 
 [00:45:19] Caller 4 (Nomad):  
 The nurse told her that they can actually offer her an abortion for $35 because she couldn't afford it.

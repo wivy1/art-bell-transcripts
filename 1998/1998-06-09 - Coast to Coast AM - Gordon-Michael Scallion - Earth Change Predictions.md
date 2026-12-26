@@ -963,7 +963,7 @@ Yeah,
 And so the gorgeous part is still there. But the fires, the floods, the mudslides is disrupting that beautiful memory you have, and so it's part of it wants to recapture that memory, and keep it with you. And yet, you know what you've said that it's time for you to rethink things. And I think what you have to do, what so many people have done, who've contacted us, is that they, you know, you mentioned Montana, and maybe that is a place, maybe that was just the first name that came to your state, came to your mind, but you just need to go to those places. You go up, and if you're like me, you go to the place, and you immediately will reject it. But if it's something that's part of your inner guidance, you'll have dreams and things. Things will kind of unfold when we take the first step towards following intuition. Then we get a lot of other confirmations and steps. If we fight it, deny it, or argue it because we say it's going to affect my job, it's going to affect my house, my you know all the things I all my materialistic, worldly things can affect. I can't really do that. Then you shut that part down. Wow, and you can't go with my counsel to is to continue to trust your intuition, and you may have to take a trip. But we are now in the danger time period.
 
 [02:10:31] Caller 4:  
-Yeah,
+Yeah.
 
 [02:10:32] Gordon-Michael Scallion:  
 It's not like this is a year away.
@@ -1347,7 +1347,7 @@ Yes.
 And basically, what it boiled down to is, the more I worked on the internet, I found more people with other dreams, and I was able to piece this thing together. And read a lot of scientific literature. And what it boiled down to is a lot of the things that Mister Scallion was talking about, and some of the dreams people have had.
 
 [02:27:47] Art Bell:  
-Right,
+Right.
 
 [02:27:47] Caller 13 (Ron):  
 It all sort of adds up to a meteor impact, a large meteor impact in the Pacific Ocean, to be specific. Well, to be specific, I've talked to a man from Germany over the internet who said he'd seen an object entering the atmosphere. Another person said specifically he'd seen it hit in the Gulf of Alaska, and that other people had had dreams about the Arctic Ocean coming through the Canadian Plains, which would put enough water through to open up the things that is seen on the Earth changes map, you know, especially coming through the Mississippi being expanded.

@@ -1037,7 +1037,7 @@ Probably planted a little flag. They might have.
 Who knows? And of course, they were the first to Venus, and we were the first to Mars. But we don't own any of those things with respect to terraforming, I suspect a modified general form of that definitely will occur. I was asked by NASA headquarters a few years ago to come in and work on the space plans for the United States off into the twenty first century, and I can tell you we have in the files detailed plans of how to build space colonies on the on Mars, on asteroids, on the Moon, and elsewhere, and how to use indigenous material. You know, the main cost is getting the material there, just the weight of lifting it and transporting it. And one of the things that you desperately need, of course, is water.
 
 [01:43:42] Art Bell:  
-Yes,
+Yes.
 
 [01:43:42] Richard Berendzen:  
 We consume huge amounts of water, and water weighs 64 pounds per cubic foot. So that's an awful lot of weight to lift there.

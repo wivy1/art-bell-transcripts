@@ -268,7 +268,7 @@ Oh yes, I am. Yes, I am.
 I worked for in Saudi Arabia for six years, from 1983 to 1990.
 
 [00:37:35] Art Bell:  
-Yes,
+Yes.
 
 [00:37:35] Caller 4 (Bob):  
 And I worked for a private concern, but I was at the Riyadh airport.

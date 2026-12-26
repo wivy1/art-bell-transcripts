@@ -4809,7 +4809,7 @@ You know, the other thing is, I wonder what as far as concealed firearms go. And
 That is correct, and I think my guest made the point best of all. He said the way to know that it is a success is that you're not hearing anything, because if it was a failure, and if the gun control nuts could point to failures and bodies in the streets and that sort of thing.
 
 [03:09:51] Caller 75 (Don):  
-Right,
+Right.
 
 [03:09:51] Art Bell:  
 You'd be hearing about it all over the place, and you're not.

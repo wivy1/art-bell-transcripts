@@ -59,7 +59,7 @@ No, no. Life has been good to me. God has been good to me. No, no. I would not. 
 All right. Well, I have a lot of new listeners in Chicago and sadly, in Chicago, Cardinal Joseph Bernardin has passed away.
 
 [00:07:35] Malachi Martin:  
-Yes,
+Yes.
 
 [00:07:35] Art Bell:  
 And I was wondering if you knew the cardinal, if you ever met him, and if you had anything to say to those folks in Chicago who surely are going to miss him.

@@ -1504,7 +1504,7 @@ And we don't have the name of the guy who might have seen it the last time it wa
 And we and the tradition, the tradition of naming comets for the discoverers goes back two centuries, not millennia.
 
 [01:45:42] Art Bell:  
-Yes,
+Yes.
 
 [01:45:42] Alan Hale:  
 The orbit we have tells us that Hale-Bopp was around 4,200 years ago. My understanding is that there has been one record of a comet from the year, I believe, 2192 BC, but that there's not enough information, at least at this point, to tell us whether or not that's a record of Hale-Bopp or whether it's a record of one of the other great comets that certainly must have been around at that time.

@@ -3781,7 +3781,7 @@ Well, the adult what they what the program does this particular software what it
 Ah, wait a minute, hold it, slow up right there.
 
 [02:57:34] Caller 37 (Mark):  
-Yeah,
+Yeah.
 
 [02:57:34] Art Bell:  
 The parent loads it into the system. So, in other words, it requires parental intervention.

@@ -2430,7 +2430,7 @@ Right.
 And I lived at that time in a place called Media, Pennsylvania. And my mom drove me to Chester, Pennsylvania, where we went to this warehouse, and she bought me my first pinball machine, which I proceeded to take apart and clean and refurbish. She claims that I bought it for $25, which now, as an adult, I know is total bull. It costs a lot more, and she subsidized the buy.
 
 [03:11:44] Caller 35:  
-Yeah,
+Yeah.
 
 [03:11:44] Art Bell:  
 But yes, I love pinball, sure.

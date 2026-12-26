@@ -656,7 +656,7 @@ All right, thank you very much. And there is a three-page limit on faxes. Anythi
 Hi, Art. I have a little weird thing that happened to me last night, and I was looking for it in the paper today because I went outside about ten thirty last night.
 
 [01:10:39] Art Bell:  
-Yes,
+Yes.
 
 [01:10:39] Caller 4:  
 The entire sky turned red.

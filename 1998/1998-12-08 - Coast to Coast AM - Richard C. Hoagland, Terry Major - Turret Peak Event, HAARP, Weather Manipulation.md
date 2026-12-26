@@ -253,7 +253,7 @@ Yes,
 This ring is half the width of the state of Arizona.
 
 [00:21:26] Art Bell:  
-Yeah,
+Yeah.
 
 [00:21:27] Richard C. Hoagland:  
 It's 100 miles across. Now, have you ever seen the close-ups of the Vietnam carpet bombing?
@@ -349,7 +349,7 @@ Okay, where is that photograph on your site, Richard?
 Just scroll down in the Smoking Gun and Evil Weather post, which is the first one under the banner for the Caesars Palace thing on Saturday.
 
 [00:25:17] Art Bell:  
-Right,
+Right.
 
 [00:25:17] Richard C. Hoagland:  
 And you click on that, and it takes you right to scroll down, read the thing, scroll down, and you'll find in a gray frame this beautiful picture of blue skies over Turret Peak, middle of a snowstorm.

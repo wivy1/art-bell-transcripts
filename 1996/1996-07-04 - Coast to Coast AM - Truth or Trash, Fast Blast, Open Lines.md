@@ -2905,7 +2905,7 @@ Right.
 So I kept it around. on top of the hut. It's beautiful. It grows the whole thing. Well, about six, seven days ago, it had come out, and we have smudge. We have two cats, and one's named Smudge. Smudge had gotten tangled up in the ivy plant, and we thought maybe he had a heart attack or died or was frustrated or whatever, and he was all wrapped up into the plant. Yeah, we took him to the vet, and he said that either he choked on it, something happened, and the cat died. We were really upset about it, the whole thing. Tonight, to celebrate the Fourth of July, we went out to dinner. When we went into the restaurant, we had to wait because the lines were so long and everything.
 
 [02:01:36] Art Bell:  
-Yes,
+Yes.
 
 [02:01:36] Caller 78 (Raven):  
 We had friends; they were there. The ones who had moved were there.

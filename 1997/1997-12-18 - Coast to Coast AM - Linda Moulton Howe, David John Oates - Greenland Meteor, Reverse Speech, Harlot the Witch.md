@@ -1877,7 +1877,7 @@ Right. That will be followed up by a two-day workshop in the middle of January. 
 Oh, very much so. It certainly changed mine. And I just sent a package down to your school, if that's the right word.
 
 [02:13:08] David John Oates:  
-Right,
+Right.
 
 [02:13:08] Caller 8:  
 And I don't know whether it means anything, but I have done hundreds and hundreds of hours, and so much energy has gone into it, and I thank you very much.

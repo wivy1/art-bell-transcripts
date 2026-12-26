@@ -2013,7 +2013,7 @@ Yes,
 And has been subject to all this pounding and pulverizing of micrometeorites, is why the astronauts found very few, if any, rocks with dust on top of the rocks. They found rocks on top of the dust of the soil, but I have a paper in my files where Tommy Gold writes in Nature. One of the amazing peculiarities is the absence of dust on the rocks or fillets of dust. You know that are draped in the shadows or around the edges.
 
 [02:09:18] Art Bell:  
-Yes,
+Yes.
 
 [02:09:19] Richard C. Hoagland:  
 As you'd expect if you had this fine sifting of a material being redistributed by meteor impact from other places on the Moon, you'd expect that at some point there'd be a mantling of dust on the tops of exposed surfaces.

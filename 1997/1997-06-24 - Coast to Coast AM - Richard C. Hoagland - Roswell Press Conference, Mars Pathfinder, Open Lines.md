@@ -3345,7 +3345,7 @@ Now, as I recall from all the witnesses and everything, whatever crashed there t
 Yes, keyword crash pieces all over the place.
 
 [03:18:35] Caller 50 (Doug):  
-Yeah,
+Yeah.
 
 [03:18:35] Art Bell:  
 I mean what they did yesterday was ludicrous. Now the one cool shot they did have was whatever they deployed from a plane and then began to circle. That you saw the jets firing that cost it was a saucer. It began to turn.

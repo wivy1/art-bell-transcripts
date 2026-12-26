@@ -659,7 +659,7 @@ Sure.
 Okay. It kind of looks like this reptilian guy.
 
 [01:04:26] Pamela Stonebrooke:  
-Yeah,
+Yeah.
 
 [01:04:26] Art Bell:  
 Is wearing a t-shirt.

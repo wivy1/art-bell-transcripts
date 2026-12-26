@@ -1110,7 +1110,7 @@ Or the pit bull,
 Or the pit bull.
 
 [02:01:42] Art Bell:  
-Sure,
+Sure.
 
 [02:01:43] Kevin FitzGerald:  
 German Shepherds more you know broadly applied through military, police, those kinds of things.

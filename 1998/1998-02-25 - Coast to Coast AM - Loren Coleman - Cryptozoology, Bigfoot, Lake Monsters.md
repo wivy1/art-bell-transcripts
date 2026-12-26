@@ -694,7 +694,7 @@ Oh Lake Champlain. Well, let's begin with Loch Ness and then work our way toward
 Well, almost all of the northern lakes, you know, a little belt around the world have reported a certain kind of lake monster that has a big hump on the back or two humps and a long neck.
 
 [00:50:01] Art Bell:  
-Yes,
+Yes.
 
 [00:50:01] Loren Coleman:  
 The surgeon's photo, the one that everybody looks at of the Loch Ness monster.
@@ -1456,7 +1456,7 @@ Well, I think if we take all of the abuse, which is kind of noise, you know, if 
 And I almost felt like I was listening to the old lady talk about the Titanic in the movie.
 
 [01:39:07] Loren Coleman:  
-Yeah,
+Yeah.
 
 [01:39:07] Art Bell:  
 Just that's a remarkable story, and I and she sounded very credible to me.

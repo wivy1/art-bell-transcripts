@@ -524,7 +524,7 @@ Oh yes,
 Some kind of rift in space time that can affect a channeling between dimensions, you know, beyond the normal space time route. That's fascinating material. I've traveled quite a bit in Mexico and Central America, you know, exploring the temples, and I've met up with many people that tell me stories of encounters with some kind of transdimensional beings.
 
 [00:58:46] Art Bell:  
-Yes,
+Yes.
 
 [00:58:47] John Major Jenkins:  
 People call them the alux. They're sort of like the Mayan fairy folk or something. I'm not particularly psychic myself, but it's hard to disregard these very honest stories of people having encounters with the temple site at the temple site.

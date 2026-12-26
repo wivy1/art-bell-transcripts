@@ -1100,7 +1100,7 @@ So there were actually those eye covers in the cabinet as well, and that's what 
 Yes, it was like the little the third eyelid. It's like something like a camel. You know, he has an eyelid which blocks the sand out.
 
 [02:21:39] Art Bell:  
-Yes,
+Yes.
 
 [02:21:39] Philip J. Corso:  
 It was similar. So we have something similar in this world. Well, this in here. Remember, these creatures walked around in the dark. How could they see in the dark if they didn't have something like that? My boys. And one of the requirements when I went to night vision lab is make a night vision device which can fit over a soldier's eye almost like goggles.

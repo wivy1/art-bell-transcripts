@@ -389,7 +389,7 @@ Indeed.
 And we happened to also believe that it's a factual event. So our take was, if that really happened, then all kinds of other things have happened that maybe you didn't exactly hear the truth about as they would have you believe it. We decided to start in the '60s, though, as opposed to right after Roswell, simply because we felt that. Well, we did that for two reasons. One, that we felt the '60s represented a time when UFOs kind of got a little more respect. We stopped talking about flying saucers and we started talking about unidentified flying objects.
 
 [00:35:17] Art Bell:  
-Sure,
+Sure.
 
 [00:35:17] Bryce Zabel:  
 We stopped talking about little green men, and we started talking about extraterrestrials.
@@ -3449,7 +3449,7 @@ Yeah, yeah, it's kind of what I thought. I thought they did a real good job on i
 Well, it is very entertaining. I mean, there's no question about it. Now, if you want to sit there and be a ufologist and a real stickler for every point, you're going to be angry.
 
 [02:55:08] Caller 41 (Dan):  
-Yeah,
+Yeah.
 
 [02:55:08] Art Bell:  
 I didn't approach it that way. I just sat down and thought it was going to be an entertainment show, and that's what it was.

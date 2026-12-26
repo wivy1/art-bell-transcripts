@@ -1352,7 +1352,7 @@ Yeah,
 And others. You know, the thing that I really called about it, I'll keep it real short. Is I am really, really concerned about what Clinton has done with our long-term debt, our nation's long-term debt.
 
 [01:24:27] Art Bell:  
-Yes,
+Yes.
 
 [01:24:27] Caller 15:  
 I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our national debt, and we're going to see higher interest rates.
@@ -4154,7 +4154,7 @@ Yes.
 It doesn't matter what all a gun is is a tube, to from which to launch something a projectile.
 
 [03:20:27] Art Bell:  
-That's right,
+That's right.
 
 [03:20:27] Caller 57 (Charles):  
 And it doesn't matter what type of action is behind the tube.

@@ -2495,7 +2495,7 @@ I can't understand the calls that we're hearing about those that don't like it.
 Well, I can because no matter how solid the proof or the evidence or whatever it is you put in front of the public, my friend, I have noticed out of a million people, a few are going to. For me, for example, they hate my guts.
 
 [02:31:11] Caller 32 (Chris):  
-Yeah,
+Yeah.
 
 [02:31:11] Art Bell:  
 Hate me. They think I'm the devil. And so I've learned to accept it.

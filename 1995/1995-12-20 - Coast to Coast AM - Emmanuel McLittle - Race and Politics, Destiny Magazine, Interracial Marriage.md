@@ -1450,7 +1450,7 @@ Yes,
 This is where it starts.
 
 [01:45:36] Emmanuel McLittle:  
-Yes,
+Yes.
 
 [01:45:37] Caller 6 (Bill):  
 This is the beginning. This is actually the beginning. If you don't have that, all the cultural differences doesn't make a dime.
@@ -2245,13 +2245,13 @@ Emmanuel McLittle, I think that you are you're right on the money with just abou
 No, not necessarily, my friend. There are many, many people who understand.
 
 [02:30:47] Caller 16 (LaFrance):  
-Yes,
+Yes.
 
 [02:30:47] Emmanuel McLittle:  
 It's a sort of a coded speech.
 
 [02:30:50] Caller 16 (LaFrance):  
-Yes,
+Yes.
 
 [02:30:50] Emmanuel McLittle:  
 Called understanding, common sense that has been ripped from the psyche of most Americans. Not by somebody who did it by accident.

@@ -1498,7 +1498,7 @@ I would ask you, can a non-Catholic, without the Pope's authorisation, do exorci
 I've never come across one yet.
 
 [02:40:17] Caller 4:  
-Okay,
+Okay.
 
 [02:40:17] Malachi Martin:  
 But it may be. But I've never come across it yet. They come to us, even though they remain Protestants, they remain Methodists, Lutherans, and Mormons, and whatever, or Jews, or Muslims, Buddhists, but they come to us for exorcism.

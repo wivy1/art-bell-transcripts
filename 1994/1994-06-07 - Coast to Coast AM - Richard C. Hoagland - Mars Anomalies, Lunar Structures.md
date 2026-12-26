@@ -2563,7 +2563,7 @@ Early, early PR investment.
 Early 1967, this came out.
 
 [02:11:57] Art Bell:  
-Yeah,
+Yeah.
 
 [02:11:57] Richard C. Hoagland:  
 Blue cover, gold embossed. I mean, the first cabin you got it from the U.S. Government Printing Office. You paid all of get this, 19 bucks for this priceless, priceless document.

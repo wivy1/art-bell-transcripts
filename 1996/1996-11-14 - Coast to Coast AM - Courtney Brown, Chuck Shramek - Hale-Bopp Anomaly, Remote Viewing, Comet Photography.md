@@ -1801,7 +1801,7 @@ Yes,
 And what I found was a connection between the scientific and the spiritual. The lines connect exactly.
 
 [03:01:50] Courtney Brown:  
-Yeah,
+Yeah.
 
 [03:01:51] Caller 3:  
 And this object was here 13,000 years ago. And through the crop circles, it explains the event that happened to Mars, the event that happened to Venus, and a small planet that orbited near Venus between Venus and Mercury.

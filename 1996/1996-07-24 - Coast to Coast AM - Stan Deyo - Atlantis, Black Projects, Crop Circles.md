@@ -1000,7 +1000,7 @@ Fine. Where are you?
 I'm calling from Bremerton, Washington.
 
 [01:16:12] Art Bell:  
-All right,
+All right.
 
 [01:16:13] Caller 13:  
 Up here in KOMO country.
@@ -1024,7 +1024,7 @@ Yes,
 I think it was Doctor Brown.
 
 [01:17:20] Art Bell:  
-Yes,
+Yes.
 
 [01:17:21] Caller 13:  
 Are you going to be having him on the show anytime soon?

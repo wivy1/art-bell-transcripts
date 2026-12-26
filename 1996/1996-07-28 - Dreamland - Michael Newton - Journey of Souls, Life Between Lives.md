@@ -295,7 +295,7 @@ And
 Walking around time is what is not real. So there are a lot of scientific theories, which new theories, which can help us understand this, and one of them, and you may have had guests on your show talk about quantum mechanics.
 
 [00:29:04] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:29:04] Michael Newton:  
 And quantum mechanics is very much now in the news as a way of describing an alternate, if you will, to the Big Bang, and that you could have an expanding and contracting universe, but that it is continuous, and that you know quantum mechanics. Really, we're talking about particles of energy in action, and this new field you know investigates subatomic movement. And they the idea here is, I think that the physicists that are involved with quantum mechanics want to eventually come up with a unified field theory. So, the way I describe it is this: if you were flying in a helicopter over a valley and you saw three cars down below you, and they were going over a hill, the cars could not see each other if they were rather far apart. The car that was in the lead, of course, would come down into the valley, and the first car would be starting up the hill, and the other car, the middle car, would be at the top. You and the helicopter could see all three cars, and they represent past, present, and future. But the cars couldn't see each other, so that's kind of like what we're talking about in terms of a spirit that's overhead. They can see it all, and everything really is laid out for them in a way in which they can see future time for them to make decisions on how they want to join with certain bodies.
@@ -856,7 +856,7 @@ Doctor, I'm far from a perfect person. There are people I've hurt in my life. Wh
 Of course, and we are our own greatest critics.
 
 [01:13:22] Art Bell:  
-Yes,
+Yes.
 
 [01:13:22] Michael Newton:  
 And I can tell you that when you are in the spirit world, working in your spirit groups on the kinds of lessons that you have gone through before, and those lessons which you will have in the future, you are your own most severe critic, and your desire to improve is paramount. And you're absolutely right, Art. And those of us that try in our lives while we're still alive to look back on our current lives and figure out where we went wrong and what we might do to redress this, and to try to improve ourselves when it comes to tolerance and working with other people and demonstrating kindness, we're the ones that are making progress. And I, you know, I think anyone who is a thinking, sensitive person realizes that they have hurt others in ways. Sometimes they were overt, and sometimes you didn't realize what you were doing, but those of us who see that and try to turn our lives around while we're still living, we're just going to have less work. That's all there is to it, because we've are you know we're going through our lessons while we're still incarnated in this body.

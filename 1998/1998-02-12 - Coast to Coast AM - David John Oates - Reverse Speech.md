@@ -1280,7 +1280,7 @@ I mean, we look at Clinton sex reversals. We've got reversals validating it. You
 Oh, I know one I want to hear. Since you mentioned NASA, the one I want to hear, which is impossibly congruent, is the one where they mention Cydonia.
 
 [01:14:24] David John Oates:  
-Oh yeah,
+Oh yeah.
 
 [01:14:24] Art Bell:  
 The word Cydonia. The word Cydonia in a million years, Cydonia would not come up. Cydonia, of course, is a region on Mars where the face and the other artifacts are, and there's no way in hell the word Cydonia would come up. A hundred monkeys, a million years, you're not going to get it. But here we got it. We had two NASA officials on the air with us, spokespeople from NASA, and we got the word Cydonia. Impossible.

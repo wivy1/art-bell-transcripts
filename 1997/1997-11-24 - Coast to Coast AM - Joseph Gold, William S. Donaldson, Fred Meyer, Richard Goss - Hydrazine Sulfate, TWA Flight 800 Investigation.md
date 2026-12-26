@@ -889,7 +889,7 @@ Go right ahead.
 But the nose section that you see, sort of, you know, tumbling off, falling down, looking like it's intact.
 
 [01:50:44] Art Bell:  
-Yes,
+Yes.
 
 [01:50:44] William S. Donaldson:  
 That's a total fabrication. That nose section was blown to kingdom come, it came down not in one big piece, but it came down in groups of five. There were five sections of multiple pieces that hit the water. One of those pieces, a group of pieces like six or eight pieces of fuselage, landed way, way off to the right, like 2,000. I know again, 2,000 feet to the right of the track of the aircraft. Now you know they're telling you that this nose just kind of tumbled off and you know it sort of broke off and fell on the water.

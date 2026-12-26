@@ -602,7 +602,7 @@ We know that because we have two witnesses who had been with and worked with the
 Our current president Clinton, is consumed by scandal presently.
 
 [00:54:07] Steven M. Greer:  
-Yeah,
+Yeah.
 
 [00:54:07] Art Bell:  
 Doesn't comment on it, but is consumed. How does that affect any chances of any sort of a paradigm shift anytime soon?
@@ -1067,7 +1067,7 @@ So, your comments on that article, your comments on the debate-it was remarkably
 Well, I will say I have not spoken publicly on this.
 
 [02:14:01] Art Bell:  
-I know,
+I know.
 
 [02:14:01] Stephen Bassett:  
 But I think I'm going to tonight. I have been doing a slow burn on all that for a couple of months now, and I think I'm even going to go further tonight and sort of break a rule that I have. I've generally been relatively consistent about my feeling that the contention, particular personal contentions that go on in the UFO reality and the people and whatever they're doing, is not helping. It never has helped.

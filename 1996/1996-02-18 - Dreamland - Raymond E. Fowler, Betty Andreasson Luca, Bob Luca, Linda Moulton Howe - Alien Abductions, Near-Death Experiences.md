@@ -689,7 +689,7 @@ Linda, what do the have there been postmortems on these chickens? Autopsies, loo
 Yes, I talked with Dr. Carlos Soto on Friday at great length. He has had several animals brought to his veterinarian clinic, and he said that two of the strangest were one was a guinea hen. That when he laid it on its back, it had this three pronged, triangular shaped puncture wound, just like what they found on the big male rabbit Thursday.
 
 [01:25:26] Art Bell:  
-Right,
+Right.
 
 [01:25:26] Linda Moulton Howe:  
 And it was on the breast of the guinea hen, and this was interesting. When he opened up the bird in necropsy, he said, in the chest, separate from the three triangular punches, there were four holes that did not seem to correspond with any surface trauma where the bird feathers or skin were. He couldn't find bruises or punctures, and he still doesn't know how these four holes were made. He also clarified that on the bird that he has examined, the puncture holes have gone right through the feathers, the skin, the muscle tissue, and in some cases even down deeper into bone. This was exactly the description. It is Canary Islands off the coast of Africa back in the '70s.

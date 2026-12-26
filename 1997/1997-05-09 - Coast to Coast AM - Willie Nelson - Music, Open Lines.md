@@ -2422,7 +2422,7 @@ Yeah, this is somebody who I think has Irwin been behind bars over the IRS thing
 Yes, yes, he has.
 
 [01:54:36] Art Bell:  
-Yeah,
+Yeah.
 
 [01:54:36] Caller 24:  
 And and and that was a mistake.

@@ -1455,7 +1455,7 @@ Somewhere. Well, of course, it would depend on what time, and so forth and so on
 Great. I have some kind of questions I could get your opinion on about the subject tonight. Concerning the face on Mars, I've read Richard C. Hoagland's book some four or five years ago.
 
 [02:47:14] Art Bell:  
-Right,
+Right.
 
 [02:47:14] Caller 8 (Dale):  
 And I want to know the truth. I am basically a conservative Christian, and from my point of view, I don't really think the existence of life elsewhere would preclude the existence of God. It doesn't really disturb me greatly.

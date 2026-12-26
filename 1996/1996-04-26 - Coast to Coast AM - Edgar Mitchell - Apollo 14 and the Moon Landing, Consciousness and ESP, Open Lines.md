@@ -1614,7 +1614,7 @@ Once again, here I am. Good morning, everybody. Back to Apollo fourteen astronau
 I can't answer that from definitive knowledge.
 
 [01:55:08] Art Bell:  
-I understand,
+I understand.
 
 [01:55:08] Edgar Mitchell:  
 But sooner sooner or later there's going to be. There may very well have been, but I don't know of any official experiment for that. There, there may be just an extension of what aviators always talked about: the mile high club. You're getting up there, hundred miles high.

@@ -1528,7 +1528,7 @@ Yes, sir. Way up north.
 Way up north, dry it out. I had a couple thoughts. One was a correlation to you'd mentioned some possibility of opening oneself through investigating these things to inviting these things to happen in your life subsequently.
 
 [02:10:32] Art Bell:  
-Yes,
+Yes.
 
 [02:10:32] Caller 4 (Dan):  
 And that reminded me of Malachi Martin's replay the other night.

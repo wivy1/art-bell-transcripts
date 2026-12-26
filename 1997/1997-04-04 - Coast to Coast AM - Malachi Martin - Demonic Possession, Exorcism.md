@@ -1055,7 +1055,7 @@ Yes,
 You spoke briefly about the signs to look for in the sky this spring.
 
 [01:30:16] Malachi Martin:  
-Yes,
+Yes.
 
 [01:30:17] Art Bell:  
 And everybody would like words from you on this. There have, as you know, been signs. We've got a incredible comet crossing.

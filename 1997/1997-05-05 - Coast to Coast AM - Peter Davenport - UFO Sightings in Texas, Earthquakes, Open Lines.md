@@ -3042,7 +3042,7 @@ And you may have already heard it, so stop me if you've heard it. But say that y
 Yeah, I hear where you're going.
 
 [02:40:16] Caller 51:  
-Yeah,
+Yeah.
 
 [02:40:16] Art Bell:  
 And you know the trouble is if we could, you know, they've got this thing down in Arizona, this miniature world that they've encapsulated to try and do environmental tests. It's insufficient; it doesn't work.

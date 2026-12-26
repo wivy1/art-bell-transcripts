@@ -1160,7 +1160,7 @@ Yes,
 And they help somebody. You have given evidence in support of the underlying hypothesis that we have in near-death experiences. So, in other words, for a shaman to go into that realm and to come back with some information that's helpful, for instance, as I did with this lady.
 
 [01:59:23] Art Bell:  
-Yes,
+Yes.
 
 [01:59:24] J. Timothy Green:  
 Believe me, these people walk away believing.

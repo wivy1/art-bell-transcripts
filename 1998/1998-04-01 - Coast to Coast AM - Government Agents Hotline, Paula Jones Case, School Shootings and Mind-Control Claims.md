@@ -1858,7 +1858,7 @@ Okay, that's better.
 My question is: a while back, you had Major Dames on.
 
 [01:55:29] Art Bell:  
-Yes,
+Yes.
 
 [01:55:29] Caller 17:  
 I understand. You got some of the training tapes that he has.

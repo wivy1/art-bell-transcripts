@@ -2021,7 +2021,7 @@ Still a lot of money. Give give give me another example.
 Okay, like rent for a one bed two bedroom house.
 
 [01:47:54] Art Bell:  
-Yeah,
+Yeah.
 
 [01:47:54] Caller 26:  
 Would be $750.

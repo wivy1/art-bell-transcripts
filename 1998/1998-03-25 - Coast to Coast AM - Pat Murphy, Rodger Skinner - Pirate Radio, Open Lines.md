@@ -1768,7 +1768,7 @@ That's right. I had one too,
 And it was in this little aqua green case. And I put together a little radio station when I was in high school in my basement, and we broadcast to the neighborhood until we really got interested in girls, and then it was a weekend thing.
 
 [01:23:30] Art Bell:  
-I see,
+I see.
 
 [01:23:32] Pat Murphy:  
 But and I think I've just had a fascination for it ever since. And it's remarkable how many people there are. You can't just say don't talk about it and it will go away. Just since October 24th of last year, there have been 15 bust by the FCC.

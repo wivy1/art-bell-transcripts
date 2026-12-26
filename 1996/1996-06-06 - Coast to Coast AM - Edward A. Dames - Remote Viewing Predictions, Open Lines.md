@@ -2549,7 +2549,7 @@ Yes,
 Whereas Ed Dames had just as far as I think he went was non human intelligence or something like that.
 
 [02:17:50] Art Bell:  
-That's right,
+That's right.
 
 [02:17:51] Caller 33 (Mitch):  
 And I have a feeling that they were talking about the same thing. Only Ed either has rounded out his philosophy in this regard or come to new knowledge, or I don't know exactly.
@@ -2759,7 +2759,7 @@ Well, it does. Except I don't have the evidence of that in the Philippines. I th
 Oh no, I'm not that. I'm just saying that it was kind of interesting.
 
 [02:30:02] Art Bell:  
-Sure,
+Sure.
 
 [02:30:03] Caller 38:  
 People do talk about it.

@@ -923,7 +923,7 @@ Right. And on UFOs and government knowledge of UFOs, how much? That's a pretty g
 There's a lot. It's just it's enigmatic and mysterious to the government. There's so many cases of flybys by bases and so much and a lot of interaction mysteriously at weapons depots, actual physical interaction at weapons depots in ways that people do not understand. But most commonly, it's an it's in the form of photography of satellite photography. I mentioned this before a number of times that the National Reconnaissance Office and a few other agencies who have their own reconnaissance efforts have enigmatic photos of objects sometimes glowing objects, sometimes other objects in the visible range, visible spectra on photographs that are unexplained. We receive many of those as a military team, and because those kinds of photographs, there's two reasons why the government, three reasons why the government doesn't talk about them. Number one is they're unexplained. The government doesn't know what they are. No analyst and any agency in the Department of Defense or another intelligence agency agencies connected with civilian organizations understand what that is. So you're not about as a responsible government official, one that's not going to say we don't know, that's first point. Second point is the look angle, and what we are looking at with those satellite cameras.
 
 [01:36:14] Art Bell:  
-Yes,
+Yes.
 
 [01:36:14] Ed Dames:  
 That gives away operational data. What we're interested in.

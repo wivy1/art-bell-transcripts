@@ -2302,7 +2302,7 @@ Yeah.
 And the- it's true that the people that were running the train weren't there. They were about 10 miles further east. What happened is they switched tracks to get another load of cars, and they're at the top of a hill.
 
 [02:00:07] Art Bell:  
-Yeah,
+Yeah.
 
 [02:00:07] Caller 24:  
 And evidently this is the first time it happens. But the train, the rest of the train, started rolling backwards, and they had to go catch up with it. And by the time they got 10 miles down the road, there was a crash.

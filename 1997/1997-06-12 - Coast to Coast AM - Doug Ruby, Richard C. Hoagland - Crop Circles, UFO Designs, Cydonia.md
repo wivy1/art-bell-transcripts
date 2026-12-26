@@ -2259,7 +2259,7 @@ I understand.
 And I was just wondering. The question that came to mind was there was one crop circle that seemed to resemble a DNA strand.
 
 [03:14:59] Art Bell:  
-Yes,
+Yes.
 
 [03:14:59] Caller 22 (Scotty):  
 And I was wondering if you would ask your guests next time you have in mind, which I'm sure you will.

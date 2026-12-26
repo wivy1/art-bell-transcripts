@@ -2499,7 +2499,7 @@ Well, if that is part of it, I, you know, I wasn't there, sir, so I don't know. 
 After. Right. Now you know what what I am reminded of, and like you, I found it remarkable when you look at what people in Montana, in particular, their neighbors, are saying.
 
 [02:41:13] Art Bell:  
-Yes,
+Yes.
 
 [02:41:14] Caller 38 (Andrew):  
 You get a good indication of whether they're willing to put their money where their mouth is.

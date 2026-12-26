@@ -158,7 +158,7 @@ Yes.
 And somebody, the the Iranians I knew, and I believe the Israelis, and we-I don't know-somehow we were all working together to slip in aid to the Kurds. Then Saddam to to stop this because it was draining draining the resources. Don't forget, this is a rough mountain country up in the north.
 
 [00:23:18] Art Bell:  
-Yes,
+Yes.
 
 [00:23:18] Andrew Killgore:  
 Good, good for guerrilla warfare.
@@ -1079,7 +1079,7 @@ Well, that will change. There are two things that will change with KFMB. One is 
 Very well. One comment on this Iraqi thing.
 
 [01:42:58] Art Bell:  
-Yes,
+Yes.
 
 [01:42:58] Caller 10 (Steve):  
 I think it is related to the logistics of the military.
@@ -2219,7 +2219,7 @@ I don't know how intelligent they were. They were intelligence.
 Well, anyhow, he knew about it.
 
 [02:35:35] Art Bell:  
-Yeah,
+Yeah.
 
 [02:35:35] Caller 25 (Ed):  
 He didn't do a thing about it. He still hasn't done anything about the tanks or the troops.

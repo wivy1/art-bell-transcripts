@@ -2834,7 +2834,7 @@ I actually hold I hold the same view, and it was particularly appropriate to con
 Well, the reason I was calling is that woman in Seattle had mentioned about the little bit of a illness that they picked up in November. Some people did.
 
 [03:35:43] Art Bell:  
-Yes,
+Yes.
 
 [03:35:43] Caller 54:  
 And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the poisons in the air. Well, they did that up here in Alaska, up here in Fairbanks.

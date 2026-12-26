@@ -980,7 +980,7 @@ Absolutely, it will. And the recent interest rate drop should show the fire bein
 All right, so we are like out here. We are like the lobsters in the slowly heating, soon to be boiling water.
 
 [01:37:13] Andrew Gause:  
-That's right,
+That's right.
 
 [01:37:13] Art Bell:  
 And we really don't know what's happening to us.
