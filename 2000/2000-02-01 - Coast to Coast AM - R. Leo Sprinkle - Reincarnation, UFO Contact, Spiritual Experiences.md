@@ -458,7 +458,25 @@ I interviewed probably for more hours than anybody else in the media, Colonel Co
 Interesting.
 
 [00:52:20] Art Bell:  
-And the guy was telling the truth. Yes. I mean, there's simply no question about it. He was telling the truth. Now. I put a period at the end of that. The guy was telling the truth, so so that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I generally believe, and everybody said, "Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
+And the guy was telling the truth.
+
+[00:52:25] R. Leo Sprinkle:  
+Yes.
+
+[00:52:26] Art Bell:  
+I mean, there's simply no question about it. He was telling
+
+[00:52:28] R. Leo Sprinkle:  
+Mm-hmm.
+
+[00:52:29] Art Bell:  
+The truth. Now. I put a period at the end of that. The guy was telling the truth, so-
+
+[00:52:35] R. Leo Sprinkle:  
+Right.
+
+[00:52:36] Art Bell:  
+So that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I generally believe, and everybody said, "Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
 
 [00:52:58] R. Leo Sprinkle:  
 And I respond in the way professors do: ye and nay. Yes, governments can keep secrets, but no, they can't keep a big secret. And so the way to deal with it is disinformation: to provide some information that's true and some information that isn't true.

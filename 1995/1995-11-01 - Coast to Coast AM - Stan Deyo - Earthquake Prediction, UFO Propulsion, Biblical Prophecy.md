@@ -2307,7 +2307,7 @@ You're not only keeping me awake at night; you keep me from sleeping in the dayt
 Well, do do me a favor. Even even though I'm doing this a little ahead of time, is that a pretty book or what?
 
 [01:58:47] Caller 27:  
-Beautiful.
+Beautiful. Yes.
 
 [01:58:49] Art Bell:  
 It is the construction of that book, and I'm not just talking about the content now, but I mean the people who did it really did a class one A job.

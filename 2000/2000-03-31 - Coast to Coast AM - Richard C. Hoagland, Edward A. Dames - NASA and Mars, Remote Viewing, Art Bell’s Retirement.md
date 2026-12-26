@@ -514,7 +514,13 @@ But I still don't quite get it.
 There wasn't a model, Art. There wasn't a way Ingo could describe how he was doing it, nor could exactly Hal Puthoff do that, and finally Hal turned to the guinea pig himself and said, "Can you explain how this is done?" And so it was actually Ingo Swann who laid out the steps, the cookbook, if you will, the recipe for how he was acquiring this data, and that was the brainstorm. This was a complete stroke of brilliance because not only was it correct, but in laying it out and assuming that this is an innate ability in man, what we had now was a model, and with a model for how Ingo himself, the great natural psychic of the 21st was able to do this. The models could be used to teach others who, like me, were about as psychic as a rock. And what this resulted in was a consistency, and this is the key term: a consistent performance over and over again, enough so that we could be used to support military operations, even in life or death circumstances. That was the breakthrough, and that is when I said thank you very much, Ingo, and I took this into the deep, dark, black world of intelligence, and it went from there.
 
 [01:00:35] Art Bell:  
-Well, I just heard all that, but I'm still, I guess, I crave details that probably can't be related, but how Ingo puts into words something that is should be indescribable because you don't know how the hell it happens. So so how do you translate that to an eventual manual with real tight protocols telling people like you who are psychic as a rock how to begin to train yourself to do any innately. You see where I'm going here?
+Well, I just heard all that, but I'm still, I guess, I crave details that probably can't be related, but how Ingo puts into words something that is should be indescribable because you don't know how the hell it happens. So-
+
+[01:00:57] Ed Dames:  
+No, no, that's not true.
+
+[01:00:58] Art Bell:  
+So how do you translate that to an eventual manual with real tight protocols telling people like you who are psychic as a rock how to begin to train yourself to do any innately. You see where I'm going here?
 
 [01:01:14] Ed Dames:  
 Yeah, it's a way. This, of course, is what my company has done for a living for 10 years. Is that we train people to do this in very evolved ways, but very strict, rigorous protocols. It's like language art-the way that I have ideas that I wish to express to you, for instance, right now. And although at the pre-conscious level I'm selecting words to use to speak with you,

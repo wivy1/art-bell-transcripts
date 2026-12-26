@@ -1394,7 +1394,19 @@ Well, you said a problem. That that implies danger.
 No, it doesn't. Even if a person, for example, remember his higher self is always with him. If, for example, there was a negative entity, let's call it a demonic, a demonic entity is equivalent to us. It would be like a guy going in with a tank to a country that lives in bamboo hut. Demonic entity could wipe you up and have you for breakfast in a New York minute. Okay, but the reason why it doesn't is because your higher self is always there with its white light brilliance protecting you. That's why I say it's never dangerous.
 
 [01:10:59] Art Bell:  
-All right. Maybe maybe it's a good time for me to ask this from George in Winnipeg, Canada.
+All right.
+
+[01:11:00] Bruce Goldberg:  
+The only time-
+
+[01:11:00] Art Bell:  
+Maybe- maybe it's a good time for me to ask this from
+
+[01:11:02] Bruce Goldberg:  
+Sure.
+
+[01:11:03] Art Bell:  
+George in Winnipeg, Canada.
 
 [01:11:04] Bruce Goldberg:  
 Okay,

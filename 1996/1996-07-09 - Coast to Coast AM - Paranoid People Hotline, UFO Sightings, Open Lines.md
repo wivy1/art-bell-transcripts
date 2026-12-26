@@ -811,16 +811,40 @@ Of the saucer to correct the polarity and the strength of the magnetic field.
 Well, that may be.
 
 [00:53:26] Caller 11:  
-After physicists about it. Okay. And they're put on in deposited in micron vacuum deposited in micron layers. They have a the bismuth acts as a generator on the base of the structure, and the zinc and magnesium are part of an HDP structure, which becomes.
+Ask your physicist about it.
+
+[00:53:30] Art Bell:  
+Okay.
+
+[00:53:30] Caller 11:  
+And they're put on in, deposited in a micron, vacuum deposited in micron layers. They have a the bismuth acts as a generator on the base of the structure, and the zinc and magnesium are part of an HCP structure, which becomes-
 
 [00:53:50] Art Bell:  
-Yeah, you're. Look, you're over everybody's head, mine anyway. So I have no idea what you're talking about. Well,
+Okay, you're-
+
+[00:53:50] Caller 11:  
+Normally-
+
+[00:53:50] Art Bell:  
+You're- Look, you're over everybody's head, mine anyway.
+
+[00:53:53] Caller 11:  
+Okay.
+
+[00:53:53] Art Bell:  
+So I have no idea what you're talking about.
 
 [00:53:55] Caller 11:  
-It's normally a hexagon structure, but in this case, I believe it's trigonic.
+Well, it's normally a hexagon structure, but in this case, I believe it's trigonic.
 
 [00:53:59] Art Bell:  
-All right, Trigonics. Have a have a good morning. West of the Rockies, you're on the air. Hello.
+All right, trigonic.
+
+[00:54:00] Caller 11:  
+Thank you.
+
+[00:54:01] Art Bell:  
+Have a have a good morning. West of the Rockies, you're on the air. Hello.
 
 [00:54:05] Caller 12 (Daryl):  
 Yes, Art Bell.

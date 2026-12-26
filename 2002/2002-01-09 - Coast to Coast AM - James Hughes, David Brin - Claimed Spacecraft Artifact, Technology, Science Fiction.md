@@ -616,7 +616,19 @@ And I thought, I mean, this is the country of freedom of speech and and all that
 Sure is.
 
 [00:30:29] James Hughes:  
-Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
+Yes, so I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so- so I put
+
+[00:30:43] Art Bell:  
+So-
+
+[00:30:43] James Hughes:  
+The ad in the paper.
+
+[00:30:44] Art Bell:  
+Uh-huh.
+
+[00:30:44] James Hughes:  
+Now I didn't expect this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
 
 [00:31:08] Art Bell:  
 So that's what you would do with the money.

@@ -1874,31 +1874,34 @@ A psychic vampire.
 I'd never heard of it before.
 
 [01:40:39] Art Bell:  
-This is the kind of thing that you get for working with so many women. Well, was
+This is the kind of thing that you get for working with so many women.
 
-[01:40:45] Caller 6 (Cat):  
-The first time I ever ran across.
+[01:40:43] Caller 6 (Cat):  
+Well, was the first time I ever ran across.
 
 [01:40:47] Art Bell:  
-John, you've got a psychic vampire. You've got a witch, and that's a pretty small crew to come up with. In the
+John, you've got a psychic vampire. You've got a witch, and that's a pretty small crew-
+
+[01:40:51] Caller 6 (Cat):  
+Hey.
+
+[01:40:52] Art Bell:  
+To come up with.
 
 [01:40:52] Caller 6 (Cat):  
-San Francisco area, you've got a lot of people.
+In the San Francisco area, you've got a lot of people who are-
 
 [01:40:54] Art Bell:  
-Well,
-
-[01:40:55] Art Bell:  
-You've got a point. All right, so so she was a psychic vampire, and the witch was helping you out by telling you this.
+Well, you've got a point. All right, so so she was a psychic vampire, and the witch was helping you out by telling you this.
 
 [01:41:04] Caller 6 (Cat):  
 Well, she was telling me what the story was.
 
 [01:41:06] Art Bell:  
-Gotcha. She
+Gotcha. All right.
 
 [01:41:07] Caller 6 (Cat):  
-Apparently was attempting to deal with it, and apparently, well, hey, the other one was messing with my particular flock, and they were doing good work up until she showed up. So I got angry.
+She apparently was attempting to deal with it, and apparently, well, hey, the other one was messing with my particular flock, and they were doing good work up until she showed up. So I got angry.
 
 [01:41:20] Art Bell:  
 You keep calling them your flock. Well, so she was virtually feeding on your flock.

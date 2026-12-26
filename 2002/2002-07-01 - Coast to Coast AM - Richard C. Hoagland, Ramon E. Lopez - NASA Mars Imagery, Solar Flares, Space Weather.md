@@ -1580,7 +1580,25 @@ Probably not. The internet was designed originally as a project for communicatin
 Right.
 
 [02:11:05] Ramon E. Lopez:  
-Now, more and more internet signals are being carried by spacecraft, so one could imagine a catastrophic event that knocks out a whole bunch of communication satellites. But you would still have landlines that would be functioning, and the way that the internet works is something called packet switching. As long as you've got a way, doesn't matter how secure it, circuitous from one place to get to another, right? You can still send messages because it really is like this squishy thing, because everybody just sort of squirting stuff out, and then then the messages being reassembled at the other end with this transfer control protocol.
+Now, more and more internet signals are being carried by spacecraft, so one could imagine a catastrophic event that knocks out a whole bunch of communication satellites. But you would still have landlines that would be functioning, and the way that the internet works is something called packet switching. As long as you've got a way, doesn't matter how secure it, circuitous from one place to get to another.
+
+[02:11:26] Art Bell:  
+Right.
+
+[02:11:26] Ramon E. Lopez:  
+You can still send messages because
+
+[02:11:28] Art Bell:  
+So you thi-
+
+[02:11:28] Ramon E. Lopez:  
+It really is like this squishy thing, with everybody just sort of squirting stuff out, and then-
+
+[02:11:33] Art Bell:  
+Yep.
+
+[02:11:33] Ramon E. Lopez:  
+Then the messages being reassembled at the other end with this transfer control protocol.
 
 [02:11:38] Art Bell:  
 So you think the fiber connections and so forth would hold us together?

@@ -2219,22 +2219,34 @@ Yes.
 Well, it was about six forty here in the morning, and my husband, son, and myself went out, and it took about 5 to 10 minutes out there, I guess.
 
 [02:27:17] Art Bell:  
-Oh, you mean did I? Oh, you mean did I go outside and see? No, no, I did not.
+Oh, you mean did I? Oh, you mean did I go outside and see it?
+
+[02:27:20] Caller 33:  
+Yeah, and here-
+
+[02:27:20] Art Bell:  
+No, no, I did not.
 
 [02:27:21] Caller 33:  
-Here came both of them. It
+And here came both of them. It was-
 
 [02:27:22] Art Bell:  
-Was no, but what I what I did see is the shuttle reentry, and it was absolutely awesome.
+No, but what I what I did see is the shuttle reentry, and it was absolutely awesome. It came-
 
 [02:27:27] Caller 33:  
 Well, I just was going to say it was the most awesome wonder you can imagine, and they were in view, plain view, for probably 45 seconds.
 
 [02:27:37] Art Bell:  
-Oh, no question about it. And following
+Oh, no question about it.
+
+[02:27:39] Caller 33:  
+And-
+
+[02:27:39] Art Bell:  
+They were-
 
 [02:27:40] Caller 33:  
-Each other, it was the most marvelous thing.
+And following each other, it was the most marvelous thing.
 
 [02:27:42] Art Bell:  
 I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.

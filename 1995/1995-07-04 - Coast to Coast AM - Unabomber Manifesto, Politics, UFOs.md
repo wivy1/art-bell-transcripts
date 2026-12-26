@@ -421,7 +421,19 @@ Washington. Spokane, KGA.
 Yep. And well, I was- I just heard what you were saying about the about how you caught the cat.
 
 [00:49:43] Art Bell:  
-Well, there's no question about it. He's in there. Yep. Going to going to the vet in the morning.
+Well, there's no question about it. He's in there.
+
+[00:49:46] Caller 6 (Shannon):  
+Yeah.
+
+[00:49:47] Art Bell:  
+Yep. Going to-
+
+[00:49:47] Caller 6 (Shannon):  
+Well, my-
+
+[00:49:48] Art Bell:  
+Going to the vet in the morning.
 
 [00:49:49] Caller 6 (Shannon):  
 Yeah. And my family has mice living around our house.

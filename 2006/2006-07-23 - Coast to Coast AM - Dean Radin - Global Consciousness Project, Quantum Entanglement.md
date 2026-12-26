@@ -856,7 +856,13 @@ Exactly.
 Yeah.
 
 [01:53:13] Art Bell:  
-Exactly. So so there is an association that's formed, much like with IBM, and then from that point forward, you would essentially be tuned. The receiver would be tuned to that particular brain.
+Exactly. So so there is an association that's formed,
+
+[01:53:18] Dean Radin:  
+Right.
+
+[01:53:18] Art Bell:  
+Much like with IBM, and then from that point forward, you would essentially be tuned. The receiver would be tuned to that particular brain.
 
 [01:53:29] Dean Radin:  
 Well, yes, yes to the brain, but more towards the intention itself. It's not the brain so much as the mind, the mind of the intender. Yeah.

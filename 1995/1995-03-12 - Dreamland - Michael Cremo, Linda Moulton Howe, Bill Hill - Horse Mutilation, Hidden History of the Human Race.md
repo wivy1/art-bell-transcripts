@@ -1146,7 +1146,13 @@ Michael. Any, any, any, any-
 I would say this is where the cosmic hierarchy comes into being.
 
 [01:28:36] Art Bell:  
-Right. Well, let me, let me add to it, Michael. Any species-threatening event. Let's say that Ebola Zaire became airborne and it threatened to end the species. Same question. Would there be intervention prior to a species-threatening event?
+Right. Well, let me, let me add to it, Michael.
+
+[01:28:38] Michael Cremo:  
+Right.
+
+[01:28:38] Art Bell:  
+Any species-threatening event. Let's say that Ebola Zaire became airborne and it threatened to end the species. Same question. Would there be intervention prior to a species-threatening event?
 
 [01:28:54] Michael Cremo:  
 In the case of any particular event, I couldn't say. But in general, in the ultimate sense, the forces in the cosmic hierarchy are, at the top, good. They're well-wishers to us, and in the end, in the final analysis, the powers of good that are watching over this whole hierarchy will prevail, and I think even now they are limiting the influence of elements in the hierarchy that may not be so benign. And I think this is something we can all take comfort in.

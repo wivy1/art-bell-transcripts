@@ -489,7 +489,13 @@ But who's sending these messages? What are the fruits? What happens to people wh
 Another thing I don't understand, and I've struggled to understand, and I've done shows on it for years: UFOs. I finally saw one myself, Michael. I had a serious, serious experience. Close in, something just floated above me - a big triangular craft of some kind. I won't go into all the details, but it scared the hell out of me. And it was either technology that we have developed and surely know nothing about, or it was from somewhere else, or I don't know. I don't know what it was. To this day, I don't know what I saw.
 
 [00:49:13] Michael H. Brown:  
-So many people, of course, you know. So as you know, millions of people have had these experiences, and I want to start out by saying that I, you know, as I hope I have an open mind in some regards, and I, and I, I don't, I don't discount the possibility that a small percentage of these are extraterrestrial, but I'll - but I'll say that I've seen tremendous indication that it's more of a spiritual phenomenon than a physical phenomenon. In other words, something something from another dimension as opposed to another planet.
+So many people, of course, you know. So as you know, millions of people have had these experiences, and I want to start out by saying that I, you know, as I hope I have an open mind in some regards, and I, and I, I don't, I don't discount the possibility that a small percentage of these are extraterrestrial, but I'll - but I'll say that I've seen tremendous indication that it's more of a spiritual phenomenon than a physical phenomenon. In other words,
+
+[00:49:40] Art Bell:  
+Maybe.
+
+[00:49:40] Michael H. Brown:  
+Something- something from another dimension as opposed to another planet.
 
 And we have to once again, we have to be careful of the dark side. We're told in the Bible that Satan will send lying wonders in the air. Wonders in the air, we're warned about biblically as well as through some of these Marian prophecies. And we look - I think that there was one study that indicates as many as 8 million Americans are claiming sometime in their lives to have been abducted by UFOs.
 

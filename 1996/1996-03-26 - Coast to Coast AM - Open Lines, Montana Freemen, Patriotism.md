@@ -2361,10 +2361,46 @@ Who's going to pay for Iraq, man?
 Oh no. Here's the key. Here's the key. These patriots go and do consummate research. They sit at the law libraries and they find laws. The same laws that lawyers use. We didn't write the book. We find these laws. We go in the court. We apply them, and they're denied every single time. And the judges know what they're doing. Now, where's the anarchy? Is the anarchy in obeying laws? And if I find a law that the law should work, or is anarchy judges taking a certain class of people that have found the law and denying it?
 
 [02:22:09] Caller 25 (Jim):  
-Well, everything you're saying is based upon whether, in fact, that law is, in fact, there. Okay, I don't know that it does. I got to think that 250 million or 300 million people. I don't know how many people are in here. So of the ones that vote, if if we are if that many people are fooled, hold on, you got something.
+Well, everything you're saying is based upon whether, in fact, that law is, in fact, there.
+
+[02:22:15] Caller 24 (Bob):  
+Okay-
+
+[02:22:15] Caller 25 (Jim):  
+Exists.
+
+[02:22:16] Caller 24 (Bob):  
+Let me, let me-
+
+[02:22:16] Caller 25 (Jim):  
+I don't know that it does. I got to think that 250 million or 300 million people. I don't know how many people are in here.
+
+[02:22:22] Caller 24 (Bob):  
+So-
+
+[02:22:23] Caller 25 (Jim):  
+Of the ones that vote, if-
+
+[02:22:24] Caller 24 (Bob):  
+Okay.
+
+[02:22:24] Caller 25 (Jim):  
+If we are if that many people are fooled,
+
+[02:22:28] Caller 24 (Bob):  
+Hold on.
+
+[02:22:28] Caller 25 (Jim):  
+You got something.
 
 [02:22:29] Caller 24 (Bob):  
-Let's say let's say you don't believe me, you don't believe the Patriots. Would you believe the Supreme Court?
+Let's say-
+
+[02:22:30] Caller 25 (Jim):  
+Yeah.
+
+[02:22:30] Caller 24 (Bob):  
+Let's say you don't believe me, you don't believe the Patriots. Would you believe the Supreme Court?
 
 [02:22:36] Caller 25 (Jim):  
 Well, I'd love them to say there is no income tax.

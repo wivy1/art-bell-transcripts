@@ -1603,8 +1603,12 @@ Okay, here's another good one. We've been talking about guns, but suppose you've
 Well, the question is, did you order the dog to kill him?
 
 [02:11:26] Art Bell:  
-No, he just did it.
+No.
 
+[02:11:26] Alexander Jason:  
+He just did it.
+
+[02:11:27] Art Bell:  
 Yeah.
 
 [02:11:27] Alexander Jason:  
