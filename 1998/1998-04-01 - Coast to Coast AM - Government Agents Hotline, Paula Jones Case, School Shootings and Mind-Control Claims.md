@@ -393,35 +393,35 @@ Yeah, yeah, that's too bad. Was there more than 19 episodes? You know.
 [00:15:40] Art Bell:  
 There, well, there may be some episodes the public has not yet seen. I can't really comment on that right now. Bryce Zabel would know. I don't know if he can tell either. We'll be right back. This is Coast to Coast AM.
 
-[00:15:59] Unknown Speaker 1:  
-The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura. KOMO News Time, 12:29. Good morning.
+[00:15:59] Unknown Speaker 1 (recording):  
+The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
-[00:16:14] Eric Kirschner:  
-I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are not considered safe. The computerized mapping program was supposed to be completed in a timely manner following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
+[00:16:12] Eric Kirschner:  
+KOMO News Time, 12:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are not considered safe. The computerized mapping program was supposed to be completed in a timely manner following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
 
-[00:16:43] James Sewell:  
+[00:16:43] James Sewell (recording):  
 Now, if there's more of them out there that they feel need to be done, we need to address those, and we will. But right now, in the first phase of this, is we're told that there's 1,052 buildings.
 
 [00:16:54] Eric Kirschner:  
 400 high risk buildings have been mapped since the Pang tragedy, but firefighters union president Paul Harvey says that's not enough.
 
-[00:17:01] Paul Harvey:  
+[00:17:01] Paul Harvey (recording):  
 But you know, some people can say, hey, these disasters are acts of fate, acts of God, just dumb luck. No, the reality is that for firefighters, we have to do something to make sure that what occurred there never happens again.
 
 [00:17:12] Eric Kirschner:  
-Federal investigators are trying to determine what led to an airplane crash that killed three people in our state. George Lynn reports. The
+Federal investigators are trying to determine what led to an airplane crash that killed three people in our state. George Lynn reports.
 
-[00:17:18] George Lynn:  
-Victims from British Columbia, Canada, were on their way to Boardman, Oregon, when the single-engine Cessna went down in a remote area near Royal City, Washington. Chuck Warren witnessed the crash.
+[00:17:18] George Lynn (recording):  
+The victims from British Columbia, Canada, were on their way to Boardman, Oregon, when the single-engine Cessna went down in a remote area near Royal City, Washington. Chuck Warren witnessed the crash.
 
-[00:17:28] Chuck Warren:  
+[00:17:28] Chuck Warren (recording):  
 Flying very low, fast, and it banked. When it came to the airport, it was going to turn and come in.
 
-[00:17:35] George Lynn:  
-Warren says the plane did not come in, and investigators believe it slammed into the side of a mountain. The crash was not discovered until hours later by an Army helicopter. Fog was reported to be in the area at the time of the disaster. George Lynn, yeah.
+[00:17:35] George Lynn (recording):  
+But Warren says the plane did not come in, and investigators believe it slammed into the side of a mountain. The crash was not discovered until hours later by an Army helicopter. Fog was reported to be in the area at the time of the disaster. George Lynn, Seattle.
 
 [00:17:48] Eric Kirschner:  
-In the KOMO 24-hour traffic network report, State Patrol says no accidents or injuries at this time. The commute should be wide open for you. In the exclusive KOMO Weather Center forecast, partly cloudy skies, lows 35 to 40 degrees. Later on, increasing clouds with a chance of an afternoon shower. Cloudy skies, forty-four in downtown Seattle at KOMO News Talk 1000. Who's on the hour, the half, and when it breaks? I'm Eric Kirschner on KOMO News Talk 1000.
+In the KOMO 24-hour traffic network report, State Patrol says no accidents or injuries at this time. The commute should be wide open for you. In the exclusive KOMO Weather Center forecast, partly cloudy skies, lows 35 to 40 degrees. Later on, increasing clouds with a chance of an afternoon shower. Cloudy skies, forty-four in downtown Seattle at KOMO News Talk 1000. News on the hour, the half, and when it breaks. I'm Eric Kirschner on KOMO News Talk 1000.
 
 [00:21:17] Art Bell:  
 We're coming back from Europe. It's you know how they have headphones that you can listen to and different channels of music. Well, my wife heard this song for the first time, and she determined that it would come off about every 30 minutes or something. And every 30 minutes, she listened to this all the way back from Europe, and then we went on a hunt trying to find it because she said, "Hey, that's me. That song is me all the way." Anyway, there you have it.                         Well, here's an interesting fact. You know the lady who claimed to be an FBI agent who said the president's going to make an announcement about UFOs tomorrow night on the Fox Network. I got a whole bunch of faxes saying April Fools. April Fools. Obviously, baloney announcement. And lo and behold, here's a caller from right here in Pahrump, Nevada. Who, right, sir?
@@ -780,34 +780,37 @@ The top stories now from KOMO News Talk 1000, KOMO Seattle's news, traffic, and 
 [00:46:26] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. There were smiles all around as President and Mrs. Clinton were serenaded by villagers in Senegal yesterday. Just after word reached the presidential party that a federal judge in Little Rock had thrown out Paula Jones' sexual harassment lawsuit, his hosts were hoping the president would remember where he was when he got the word and would continue to think well of the Senegalese. Are the president or his aides likely to have more to say when they return to Washington later today? ABC News legal analyst Jeffrey Toobin doesn't think so.
 
-[00:47:04] Jeffrey Toobin:  
+[00:47:04] Jeffrey Toobin (recording):  
 I think that their attitude will be we're going to focus on the problems of the country and let people investigate till the cows come home. I think silence will continue to be the watchword.
 
 [00:47:14] Joe Vaughn:  
 An independent counsel, Kenneth Starr, says the Paula Jones ruling will have no effect on his investigation, which he says will continue. A woman and her 13-week-old infant son were killed yesterday when a tornado ripped through their rural home near Coatesville, north of Richmond, in Virginia. A spokesman for the Hanover County Sheriff's Department says a number of homes were damaged.
 
-[00:47:34] Unknown Speaker 3:  
+[00:47:34] Unknown Speaker 3 (recording):  
 For the few families that were displaced, Red Cross was able to provide shelter and homes, or others stayed with neighbors next door.
 
 [00:47:40] Joe Vaughn:  
-The twister came from a line of severe thunderstorms that moved across Virginia and lashed states from the Carolinas northward into New England during the day. A jury in Dallas has sentenced convicted Catholic priest Rudy Kos to three life terms for sexually assaulting altar boys. Kos would be eligible for parole in 15 years, but one of his accusers, Nathan Nichols hopes the hill to be there to see that the parole board votes no.
+The twister came from a line of severe thunderstorms that moved across Virginia and lashed states from the Carolinas northward into New England during the day. A jury in Dallas has sentenced convicted Catholic priest Rudy Kos to three life terms for sexually assaulting altar boys. Kos would be eligible for parole in 15 years, but one of his accusers, Nathan Nichols, hopes he'll be there to see that the parole board votes no.
 
-[00:48:03] Nathan Nichols:  
+[00:48:03] Nathan Nichols (recording):  
 That man does not need to be on the streets if it's fifteen, thirty, a hundred years from now, and he's still alive. There's no doubt in my mind that he would do it again.
 
 [00:48:10] Joe Vaughn:  
-Kos is fifty-two. Four of his victims testified they were molested more than thirteen hundred times over a five-year period. The Dallas Diocese last month reached a $7.5 million settlement in a civil case filed by 11 former altar boys. You're listening to ABC News, KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+Kos is fifty-two. Four of his victims testified they were molested more than thirteen hundred times over a five-year period. The Dallas Diocese last month reached a $7.5 million settlement in a civil case filed by 11 former altar boys. You're listening to ABC News.
+
+[00:48:25] Unknown Speaker 2 (recording):  
+KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [00:48:35] Eric Kirschner:  
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Reaction coming in following a federal judge's decision in Little Rock, Arkansas, dismissing Paula Jones' sexual harassment case against the president. The judge said her decision was because Clinton's alleged behavior with Jones in a Little Rock motel room did not constitute harassment, but just boorish and offensive behavior. These passersby in downtown Seattle had this to say concerning the decision:
 
-[00:48:59] Unknown Speaker 4:  
-Even if it's true, I think that they should just leave it alone. So he's out, giving the whole country a bad name.
+[00:48:59] Unknown Speaker 4 (recording):  
+Even if it's true, I think that they should just leave him alone till he's out. Giving the whole country a bad name.
 
 [00:49:04] Eric Kirschner:  
 This woman wondered if Clinton is the only president who has made questionable decisions in their personal lives.
 
-[00:49:09] Unknown Speaker 5:  
+[00:49:09] Unknown Speaker 5 (recording):  
 I'm sure if we knew the truth about all the presidents, it would be quite a story.
 
 [00:49:14] Eric Kirschner:  
@@ -825,7 +828,7 @@ Well, I don't think we're being honest with ourselves.
 [00:49:59] Eric Kirschner:  
 Chief Sewell says the firefighters' union, which is leading the charge against him, is angry at negotiations concerning a new labor contract. The Washington State Ferry System says two new boats under construction should be in service by the summer tourist season, even though the vessels should have been delivered to the state by now. The 460-foot super jumbo ferry Wenatchee should have been undergoing sea trials by now, but won't be delivered from Todd Pacific Shipyards until the end of the month. Paul Green is the ferry systems director.
 
-[00:50:25] Paul Green:  
+[00:50:25] Paul Green (recording):  
 Well, we're very optimistic in talking to Todd that we'll have that vessel in service by the summer, which case we can put it into Bainbridge and then take another jumbo into Edmonds where we need the auto capacity.
 
 [00:50:37] Eric Kirschner:  
@@ -1314,14 +1317,20 @@ Now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather 
 [01:14:41] Eric Kirschner:  
 KOMO News Time 1:29. Good morning. I'm Eric Kirschner. An early opinion poll says Americans agree with the judge's decision to drop a sexual harassment suit against the president. A CNN/USA Today/Gallup poll shows the president's approval rating up 1% to 67%. Independent Counsel Kenneth Starr is still conducting his investigation into the president, Starr says, the judge's decision to throw out Paula Jones's sexual harassment suit has no effect on his authority. Tourist Richard Long of Scotland got a scare yesterday after a tire from a downtown Seattle monorail flew off the train and struck his rental car as he was driving on a street below the elevated track.
 
-[01:15:16] Richard Long:  
-I was driving. Yeah, yeah. I don't know. I looked up. Saw the monorail come over. Then massive bang. Came off. Just one flat tire. Scary.
+[01:15:16] Richard Long (recording):  
+I was driving. Yeah, yeah. I don't know. I just sort of looked up, saw the monorail come over, then thud, massive bang. That came off, and...
+
+[01:15:18] Unknown Speaker 7 (recording):  
+No fire... There's no fire. There's nothing else... Just one flat tire.
+
+[01:15:24] Richard Long (recording):  
+Scary.
 
 [01:15:25] Eric Kirschner:  
 Long's rental car and a parked vehicle was struck by the bouncing tire, but no one was injured. Seattle Center spokesman Michael Constantine says the trains, which each have a total of 64 tires, are routinely inspected.
 
-[01:15:36] Michael Constantine:  
-We do morning and evening checks on these trains on all the tires. We do periodic maintenance. We look at the tires all the time and to the best of our ability, nobody ever saw this. This one was in a state of failure.
+[01:15:36] Michael Constantine (recording):  
+We do morning and evening checks on these trains on all the tires. We do periodic maintenance. We look at the tires all the time and to the best of our ability, nobody ever saw this, that this one was in a state of failure.
 
 [01:15:50] Eric Kirschner:  
 Thousands of U.S. West customers throughout the state will no longer have to dial as many numbers when using directory assistance.
@@ -1332,7 +1341,7 @@ This is Kilani. What city?
 [01:15:58] George Lynn:  
 Washington and Oregon are the last two states in the country to use the three-digit system for directory assistance. The new number replaces an eleven-digit number consisting of 1, the area code, and 555-1212. And the change comes as a big inconvenience to some people in the Seattle area who are getting used to new area codes.
 
-[01:16:16] Unknown Speaker 7 (recording):  
+[01:16:16] Unknown Speaker 8 (recording):  
 It's like we have to have four two five two five three three six zero four one one. I mean, they have to give us a directory. We have to click on our phone for every little area that we have to call. Now 411. That's kind of hard.
 
 [01:16:27] George Lynn:  
@@ -1785,8 +1794,8 @@ Top stories now from KOMO, News Talk One Thousand KOMO, Seattle's news, traffic,
 [01:44:55] Joe Vaughn:  
 From ABC News, I'm Joe Vaughn. He got the good news on the road. President Clinton has reason to smile as he wraps up his 12 days in Africa today in Senegal. He learned there yesterday that a federal judge in Little Rock has thrown out Paula Jones' sexual harassment lawsuit, ruling she had no case. ABC's Ann Compton let us in on some of the reaction in Dakar.
 
-[01:45:18] Ann Compton:  
-Jesse Jackson, his envoy to Africa, was here in the press room and said that he predicts that this will make domestic issues much easier for the president at home. He pointed out it's a Republican judge, or at least a judge appointed by Republican George Bush, and politically some of the president's allies may find this a great boon, especially considering their congressional elections all across America this fall.
+[01:45:18] Ann Compton (recording):  
+Jesse Jackson, his envoy to Africa, was here in the press room and said that he predicts that this will make domestic issues much easier for the president at home. And he pointed out it's a Republican judge, or at least a judge appointed by Republican George Bush, and politically some of the president's allies may find this a great boon, especially considering their congressional elections all across America this fall.
 
 [01:45:41] Joe Vaughn:  
 When the president flies back to Washington late today, he'll still have to contend with the continuing investigation being carried out by Independent Counsel Kenneth Starr. Starr told reporters in Washington yesterday the Paula Jones ruling will have no effect on his investigation.
@@ -1797,29 +1806,29 @@ We've been given jurisdiction to investigate whether criminal offenses were comm
 [01:46:04] Joe Vaughn:  
 67% of the 500 Americans questioned in an ABC News poll last night said Starr should end his investigation now. That poll had a four and a half point margin of error. Two people were killed by a tornado that ripped apart a farm home near Coatesville, Virginia, 25 miles north of Richmond yesterday. The twister that killed a 13-week-old infant and his mother was part of a storm system that raked states along the Atlantic Coast northward from the Carolinas to New England. The Food and Drug Administration has approved a new artificial sweetener made from all natural ingredients.
 
-[01:46:33] John Bascom:  
-Sucralose is the first artificial sweetener to be made from sugar. While it is 600 times sweeter than the real thing, it is not absorbed by the body, so it's calorie free. It can go into baked goods and drinks and candies, even in the sugar bowl on the table. ABC's John Bascom,
+[01:46:33] John Bascom (recording):  
+Sucralose is the first artificial sweetener to be made from sugar. While it is 600 times sweeter than the real thing, it is not absorbed by the body, so it's calorie free. It can go into baked goods and drinks and candies, even in the sugar bowl on the table.
 
 [01:46:49] Joe Vaughn:  
-You're listening to ABC News. KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+ABC's John Bascom. You're listening to ABC News.
+
+[01:46:52] Unknown Speaker 2 (recording):  
+KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:47:00] Eric Kirschner:  
 KOMO News Time 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Puget Sound area residents have mixed feelings concerning a federal judge's decision yesterday to throw out that sexual harassment case brought on by Paula Jones. The judge said Clinton's alleged actions with Jones in an Arkansas hotel room did not constitute sexual harassment. On the streets of Seattle, we got this reaction:
 
-[01:47:22] Unknown Speaker 8 (recording):  
+[01:47:22] Unknown Speaker 9 (recording):  
 I don't think it's right because there's too many people that have allegations against him for it to be dropped.
 
 [01:47:27] Eric Kirschner:  
 But this man said, regardless of his party affiliation, he supports the president.
 
-[01:47:30] Unknown Speaker 9 (recording):  
+[01:47:30] Unknown Speaker 10 (recording):  
 I'm a Republican, but he's doing a good job, and you know, it says I believe in the Dow Jones rather than the Paula Jones.
 
 [01:47:40] Eric Kirschner:  
-The first reaction from the president, as was said, was he thought it was an April Fool's joke.
-
-[01:47:44] Eric Kirschner:  
-No injuries. Wednesday afternoon, a first small float plane had to make an emergency landing at Seattle's Boeing Field. The plane's wheels were in the up position when the pilot tried to bring the aircraft down, but he missed a grassy spot and landed on the runway with the plane's pontoons taking the brunt of the impact. The incident closed the runway, but airport officials say the plane was removed and the runway reopened early yesterday evening. The pilot was uninjured, but the plane did sustain some damage. Piper Jaffray in Seattle is suing a client after taking a $5.3 million loss involving stock transactions. Here's George Lynn.
+The first reaction from the president, as was said, was he thought it was an April Fool's joke. No injuries Wednesday afternoon after a small float plane had to make an emergency landing at Seattle's Boeing Field. The plane's wheels were in the up position when the pilot tried to bring the aircraft down, but he missed a grassy spot and landed on the runway with the plane's pontoons taking the brunt of the impact. The incident closed the runway, but airport officials say the plane was removed and the runway reopened early yesterday evening. The pilot was uninjured, but the plane did sustain some damage. Piper Jaffray in Seattle is suing a client after taking a $5.3 million loss involving stock transactions. Here's George Lynn.
 
 [01:48:15] George Lynn:  
 Piper Jaffray says Eric Brown told his broker to sell stock he owned in America Online and Dell Computer, but never delivered the shares. The company, lacking the shares from its client, was forced to buy two hundred thousand shares of AOL and twenty thousand shares of Dell Computer. Piper Jaffray's Maria Vernon says both stocks soared after the day of the sale, leaving the company with a huge loss.
@@ -2148,32 +2157,32 @@ Well, the technology is advancing rapidly. It's a very prestigious science magaz
 [02:12:05] Art Bell:  
 Well, I agree with them. Thank you very much for the call, and just imagine. And it's almost upon us. We'll be right back. Keep it right there.
 
-[02:12:55] Unknown Speaker 1:  
-Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+[02:12:55] Unknown Speaker 1 (recording):  
+KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [02:13:00] Eric Kirschner:  
-KOMO News at 2:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are considered not safe. The computerized mapping program was supposed to be completed in a timely fashion following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
+KOMO News Time 2:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are considered not safe. The computerized mapping program was supposed to be completed in a timely fashion following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
 
-[02:13:31] James Sewell:  
+[02:13:31] James Sewell (recording):  
 That they feel need to be done, we need to address those, and we will. But right now, in the first phase of this, is we're told that there's 1,052 buildings.
 
 [02:13:41] Eric Kirschner:  
 400 high risk buildings have been mapped since the Pang tragedy. But firefighters union president Paul Harvey says that's not enough.
 
-[02:13:48] Paul Harvey:  
+[02:13:48] Paul Harvey (recording):  
 But you know, some people could say, hey, these disasters are acts of fate, acts of God, just dumb luck. Now the reality is that for firefighters, we have to do something to make sure that what occurred there never happens again. Otherwise, we wouldn't go back to work. If I went back to work thinking that my job was just a big game of Russian roulette, I'd be crazy to be a firefighter.
 
 [02:14:07] Eric Kirschner:  
 Federal investigators are trying to determine what led to an airplane crash that killed three people in our state. Here's George Lynn.
 
-[02:14:13] George Lynn:  
+[02:14:13] George Lynn (recording):  
 The victims from British Columbia, Canada, were on their way to Boardman, Oregon, when a single-engine Cessna went down in a remote area near Royal City, Washington. Chuck Warren witnessed the crash,
 
-[02:14:23] Chuck Warren:  
+[02:14:23] Chuck Warren (recording):  
 Flying very low, fast, and it banked. When it came to the airport, it was going to turn and come in.
 
-[02:14:30] George Lynn:  
-But Warren says the plane did not come in, and investigators believe it slammed into the side of a mountain. The crash was not discovered until hours later by an Army helicopter. Fog was reported to be in the area at the time of the disaster. George Lynn, yeah.
+[02:14:30] George Lynn (recording):  
+But Warren says the plane did not come in, and investigators believe it slammed into the side of a mountain. The crash was not discovered until hours later by an Army helicopter. Fog was reported to be in the area at the time of the disaster. George Lynn, Seattle.
 
 [02:14:43] Eric Kirschner:  
-In the KOMO 24-hour traffic network report, State Patrol says you've got a wide-open commute this morning. In the exclusive KOMO Weather Center forecast, partly cloudy skies with a low about 38. Clouds and 43 in downtown Seattle. At KOMO News Talk 1000, who's on the hour, the half, and when it breaks, I'm Eric Kirschner on KOMO News Talk 1000.
+In the KOMO 24-hour traffic network report, State Patrol says you've got a wide-open commute this morning. In the exclusive KOMO Weather Center forecast, partly cloudy skies with a low about 38. Clouds and 43 in downtown Seattle. At KOMO News Talk 1000, news on the hour, the half, and when it breaks, I'm Eric Kirschner on KOMO News Talk 1000.
