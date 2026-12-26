@@ -1868,7 +1868,16 @@ It's really soon.
 I don't think it's nearly as fast as I would like it. Whether it's fast enough, I can't say. I think that we need to be able to think almost as if it were magically that we need to be able to think about the fact that the actions, the consequences of our actions, can have a nearly magical effect. That we could almost cast a spell with atoms and either wipe out the Earth or cure someone of cancer, and we have to understand that there's an individual responsibility there and a social responsibility.
 
 [02:12:00] Art Bell:  
-On a scale of ten, how are we doing in the area of individual responsibility right now? Well, is that your answer? Yeah, who wants to be a nanotech millionaire?
+Well, on a scale of ten, how are we doing in the area of individual responsibility right now?
+
+[02:12:09] Mark Pesce:  
+Well, I think-
+
+[02:12:09] Art Bell:  
+Is that your answer?
+
+[02:12:15] Mark Pesce:  
+Yeah, who wants to be a nanotech millionaire?
 
 [02:12:19] Mark Pesce:  
 We- I think that as a culture, we're coming to an understanding of the problem of violence. I think that's one reason why we find violence as abhorrent as we do. It's because there is a cultural understanding of the nature of violence, of the problem of violence, of what happens when you take an instrument of destruction, a gun, and put it in someone's hand. And I think that that's the first step to this broader understanding of what this complete violence of nanotechnology could release. So I'm optimistic.
@@ -2678,13 +2687,25 @@ You could take out sections, but I don't think you could take out the whole thin
 Yeah, right. Exactly. All right. Good. At least there's some limit there. West of the Rockies, you're on the air with Mark Pesce. Good morning.
 
 [03:20:32] Caller 13 (Lee):  
-Hello, gentlemen. This is Lee out of Seattle on KOMO. How you doing? Yeah, Art, I agree with you in 100,000 spades that this man is a cockeyed optimist. You know, let me say I'm not a Luddite. I read a tremendous amount of science fiction. I've read about this, but it just scares the hell out of me. The combination of this, especially with our breakthroughs in genetic technology, is just astoundingly scary. You know. But to me, it would be like, in our present form of society, I believe it'd be like giving a group of cannibal headhunters an armed atomic bomb, and just letting them play around with it. I'm going to address the military question in a minute, but let me make a couple other observations. I came across a very interesting thing that applies to this. It was a quote from someone that says, "Experience is a hard teacher. It gives the test first and the lesson afterwards." And when we start dealing with these super technologies like we're getting into now, we're only going to have, you know, one chance for a world-changing mistake. I think particularly the thing that scares me with this technology is its application to tyranny, you know. And as you said, Art, I mean, let's look at the examples we've got. Like Mr. Fuller pointed out 50 years ago, we could feed all the world and we could manage all our energy needs. We've got everything we need under our current technology, but we're not doing so.
+Hello, gentlemen. This is Lee out of Seattle on KOMO.
+
+[03:20:36] Art Bell:  
+How you doing?
+
+[03:20:37] Caller 13 (Lee):  
+Yeah, Art, I agree with you in 100,000 spades that this man is a cockeyed optimist. You know, let me say I'm not a Luddite. I read a tremendous amount of science fiction. I've read about this, but it just scares the hell out of me. The combination of this, especially with our breakthroughs in genetic technology, is just astoundingly scary. You know. But to me, it would be like, in our present form of society, I believe it'd be like giving a group of cannibal headhunters an armed atomic bomb, and just letting them play around with it. I'm going to address the military question in a minute, but let me make a couple other observations. I came across a very interesting thing that applies to this. It was a quote from someone that says, "Experience is a hard teacher. It gives the test first and the lesson afterwards." And when we start dealing with these super technologies like we're getting into now, we're only going to have, you know, one chance for a world-changing mistake. I think particularly the thing that scares me with this technology is its application to tyranny, you know. And as you said, Art, I mean, let's look at the examples we've got. Like Mr. Fuller pointed out 50 years ago, we could feed all the world and we could manage all our energy needs. We've got everything we need under our current technology, but we're not doing so.
 
 [03:21:53] Art Bell:  
 Right.
 
 [03:21:54] Caller 13 (Lee):  
-We're still killing the world with, you know, out-of-date petroleum pollution. That's right. And that's because people are making money and they're controlling power with it. This is just going to be that ramped up a hundred times. What if a dictator, for instance, wanted to you know secretly assassinate someone? He could key one of these things into their genome, have it so it only strike one person. It would hunt them out. It would go into their brain, pop a blood vessel, and they would destroy themselves. It looked like he had a stroke, and no one would ever know. Let me cite an example from The Outer Limits. I know some people you had on just recently.
+We're still killing the world with, you know, out-of-date petroleum pollution.
+
+[03:21:58] Art Bell:  
+That's right.
+
+[03:21:58] Caller 13 (Lee):  
+And that's because people are making money and they're controlling power with it. This is just going to be that ramped up a hundred times. What if a dictator, for instance, wanted to you know secretly assassinate someone? He could key one of these things into their genome, have it so it only strike one person. It would hunt them out. It would go into their brain, pop a blood vessel, and they would destroy themselves. It looked like he had a stroke, and no one would ever know. Let me cite an example from The Outer Limits. I know some people you had on just recently.
 
 [03:22:26] Art Bell:  
 Yes.

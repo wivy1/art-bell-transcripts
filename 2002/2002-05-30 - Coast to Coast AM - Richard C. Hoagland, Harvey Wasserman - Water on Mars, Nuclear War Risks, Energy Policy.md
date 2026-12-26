@@ -843,10 +843,10 @@ So I wondered if you had any comments. They're saying let's see, twelve between 
 Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
 
 [00:46:04] Art Bell:  
-All right, then let me ask you some hard questions. I'm getting a lot of different responses. I asked a number of people how many weapons they have, and I get I'm getting everything from 75 to 150 nuclear weapons. Of let's see, CNN reported according to Mark from Toronto, 125 to 150 nuclear warheads in Pakistan, 25 to 50 nuclear warheads. They would probably be ground bursts. bursts-they'd probably be dirty bombs.
+All right, then let me ask you some hard questions. I'm getting a lot of different responses. I asked a number of people how many weapons they have, and I get I'm getting everything from 75 to 150 nuclear weapons. Of let's see, CNN reported according to Mark from Toronto, 125 to 150 nuclear warheads in Pakistan, 25 to 50 nuclear warheads. They would probably be ground bursts. They'd probably be dirty bombs.
 
 [00:46:32] Harvey Wasserman:  
-Very dirty.
+Very dirty. Very dirty.
 
 [00:46:32] Art Bell:  
 So my question to you is, what do you think? Yeah, compared to what we have, we do have, believe it or not, folks, much cleaner bombs. These would not be clean bombs. How much radiation might be distributed in a situation like that, and how much of it would get here, and what would it do to us?
@@ -870,28 +870,34 @@ Do you? All of the above. All of the above. I mean, if these bombs hit the groun
 And how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
 
 [00:50:07] Harvey Wasserman:  
-Well,
+Well, yeah,
 
 [00:50:07] Art Bell:  
-Yeah, what do they have to look forward to? And could we really go in and clean all that up?
+What do they have to look forward to? And could we really go in and clean all that up?
 
 [00:50:11] Harvey Wasserman:  
-No, I mean, how
-
-[00:50:12] Art Bell:  
-Do
-
-[00:50:12] Harvey Wasserman:  
-You clean it up?
+No, I mean, how do you clean it up? Where do you move it to?
 
 [00:50:13] Art Bell:  
-Where do
+Well, that's what it says.
 
-[00:50:13] Harvey Wasserman:  
-You move it to? Yeah, I mean you move it from one place to another. I don't know. Yeah, what do you do with the bulldozers after they bulldoze up all the dirty stuff? No, it's and who's going to do it? I mean,
+[00:50:15] Harvey Wasserman:  
+Yeah, I mean you move it from one place to another.
+
+[00:50:17] Art Bell:  
+I don't know.
+
+[00:50:17] Harvey Wasserman:  
+Yeah, what do you do with the bulldozers after they bulldoze up all the dirty stuff? No, it's and who's going to do it? I mean, you know,
 
 [00:50:25] Art Bell:  
-You know, it says in here we are. Yeah, I have a problem with that.
+Well, it says in here we are.
+
+[00:50:26] Harvey Wasserman:  
+Yeah.
+
+[00:50:27] Art Bell:  
+I have a problem with that.
 
 [00:50:28] Harvey Wasserman:  
 I yeah, who is we? I mean, you know, it's like trying to get school bus drivers to go into to agree that they're going to go pick up children in an area where there's a meltdown at a nuclear plant. I mean, we've had that.

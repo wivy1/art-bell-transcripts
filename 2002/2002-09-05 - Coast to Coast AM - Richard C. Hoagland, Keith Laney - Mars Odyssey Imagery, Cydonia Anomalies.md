@@ -1445,7 +1445,13 @@ I think NASA wouldn't know a straight answer if they if it bit them. And I was l
 Go ahead, Keith.
 
 [00:57:48] Keith Laney:  
-Okay, let's see, where were we at now? Yeah, there were. We were being goaded by fans. Yeah, I was being goaded by you know, and I showed them an image.
+Okay, let's see, where were we at now? Yeah, they were having a-
+
+[00:57:51] Richard C. Hoagland:  
+You were being goaded by BAMF, a.k.a. Gorelick.
+
+[00:57:52] Keith Laney:  
+Yeah, I was being goaded by doing it, you know, and I showed them an image.
 
 [00:57:55] Art Bell:  
 Hold it, one at a time, Keith.
@@ -2843,7 +2849,13 @@ And the stakes are non-trivial. Look at that image number 2, Art. Look at that p
 Yeah.
 
 [02:00:45] Richard C. Hoagland:  
-All we did, and this comes from my astronomical background. All we did was to take the infrared that Keith had meticulously processed, lay it over the visible light image, and turn up the saturation. And there is a long-standing precedent in the astronomical world for doing this. It's called luminance layering. When you take a picture with a color film, color film is typically very noisy, right? Sure. Lots of grain.
+All we did, and this comes from my astronomical background. All we did was to take the infrared that Keith had meticulously processed, lay it over the visible light image, and turn up the saturation. And there is a long-standing precedent in the astronomical world for doing this. It's called luminance layering. When you take a picture with a color film, color film is typically very noisy, right?
+
+[02:01:11] Art Bell:  
+Sure.
+
+[02:01:11] Richard C. Hoagland:  
+Lots of grain.
 
 [02:01:12] Art Bell:  
 Sure.
@@ -3053,16 +3065,22 @@ Yeah. Well, the question is, is are we only recapitulating what we used to do a 
 So maybe they all lived at malls.
 
 [02:15:25] Richard C. Hoagland:  
-My point is that the data itself is internally consistent. Now, does this prove it 100%? No, because there's never 100% in life. But I would almost, at this point, invoke Occam's razor, which is more likely that we're looking at real, separate, disparate data sets that are converging on the same awesome truth.
+My point is that the data itself is internally consistent. Now, does this prove it 100%? No, because there's never 100% in life. But I would almost, at this point, invoke Occam's razor, which is more likely that we're looking at real, separate, disparate data sets that are converging on the same awesome truth,
 
 [02:15:45] Art Bell:  
-Richard, I'm giving you.
+Richard, I'm giving you-
 
-[02:15:46] Richard C. Hoagland:  
-Some group
+[02:15:45] Richard C. Hoagland:  
+Or that some group-
 
 [02:15:46] Art Bell:  
-Fifty fifty
+Fifty-
+
+[02:15:47] Richard C. Hoagland:  
+Let me finish.
+
+[02:15:47] Art Bell:  
+Fifty-fifty.
 
 [02:15:48] Richard C. Hoagland:  
 Has set us up for what reason? Because you know it's going to backfire.
@@ -3071,7 +3089,7 @@ Has set us up for what reason? Because you know it's going to backfire.
 Fifty-fifty.
 
 [02:15:53] Richard C. Hoagland:  
-You know we're going to figure it out. If people will help us, if they'll you know chipping a few bucks, so we can hire the kind of high tech people that we need. We're going to get to the truth. We'll get to it legally. We'll get to it technically.
+You know we're going to figure it out. If people will help us, if they'll, you know, chip in a few bucks, so we can hire the kind of high tech people that we need. We're going to get to the truth. We'll get to it legally. We'll get to it technically.
 
 [02:16:06] Art Bell:  
 I would like to know if it is a setup. I really would like to know who's setting you up.

@@ -1046,10 +1046,28 @@ Well, I am convinced that I was a bird in one of my past lives.
 Really,
 
 [01:36:57] Caller 12 (Phantom):  
-I'm darn convinced. All my life I've had dreams that I fly. I just jump off my feet and fly. I've flown all over the world, and I see everything from a top-down perspective. Are you tempted to flap your arms? I do. I recall flapping my arms, actually. Okay, all right. So you know, just like a bird would, and sure, it's just you know, I'm wondering if maybe I was a bird. I mean, I try to talk to people, and they don't understand what I'm saying. Oh,
+I'm darn convinced. All my life I've had dreams that I fly. I just jump off my feet and fly. I've flown all over the world, and I see everything from a top-down perspective. I still have dreams.
+
+[01:37:13] Art Bell:  
+Are you tempted to flap your arms?
+
+[01:37:16] Caller 12 (Phantom):  
+I do. I recall flapping my arms, actually.
+
+[01:37:19] Art Bell:  
+Okay, all right.
+
+[01:37:20] Caller 12 (Phantom):  
+So you know, just like a bird would, and-
+
+[01:37:22] Art Bell:  
+Sure.
+
+[01:37:24] Caller 12 (Phantom):  
+It's just you know, I'm wondering if maybe I was a bird. I mean, I try to talk to people, and they don't understand what I'm saying.
 
 [01:37:31] Art Bell:  
-I do. And what kind of bird do you think you might have been?
+Oh, I do. And what kind of bird do you think you might have been?
 
 [01:37:35] Caller 12 (Phantom):  
 I'm thinking I might have been a bluebird, or maybe a robin.
@@ -1769,7 +1787,7 @@ Well, then what made the saucer fly is the point.
 Well, but Travis Walton doesn't know.
 
 [02:22:38] Caller 26:  
-He doesn't know. But the point is, we all can surmise that if there are other civilizations visiting us, if we're being lied to and covered up by quote a breakaway society who keeps the technology, who keeps the knowledge of the fact that there are others visiting us secret, then that's the type of person that could create a group. Who funds these group? At least Al Qaeda, we had you know Ben Laden was rich and they were rich Arabs, you know, and it was oil. So it all ties together. So if ISIS is created by us, who's funding them? Are there that many rich guys in the 1% that want to spend money on this? No, I think it's a diversion.
+He doesn't know. But the point is, we all can surmise that if there are other civilizations visiting us, if we're being lied to and covered up by quote a breakaway society who keeps the technology, who keeps the knowledge of the fact that there are others visiting us secret, then that's the type of person that could create a group. Who funds these group? At least Al Qaeda, we had you know bin Laden was rich and they were rich Arabs, you know, and it was oil. So it all ties together. So if ISIS is created by us, who's funding them? Are there that many rich guys in the 1% that want to spend money on this? No, I think it's a diversion.
 
 [02:23:17] Art Bell:  
 Well, they were funded to a large degree by an awful lot of the stuff we left in Iraq. I hate to say that, but they hit one bank, I believe, when they when the Iraqi soldiers took off and ran away. They hit one bank for what was it? Half billion dollars, something like that, just astronomical. All right, we don't have a lot of time left. It's too bad because we could go and go with just hours and hours. But it's about to end, so I'll take a few very fast calls if you can make a very fast comment, Coos Bay, Oregon, very quick.

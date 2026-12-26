@@ -2191,19 +2191,37 @@ Yes.
 In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity." I looked up "posterity." It says, "Descendants, seed, breed, children, heirs, rising generation."
 
 [02:50:32] Art Bell:  
-Well, yeah, but the
+Well, yeah, but the argu-
 
 [02:50:33] Caller 32 (Don):  
-Young generation. I understand, but sir, but sir, it also says these family and offspring. But sir, if you're in a homosexual relationship, you
+Young generation, future time.
 
-[02:50:42] Art Bell:  
-Can't
+[02:50:34] Art Bell:  
+I understand, but sir, but sir.
+
+[02:50:36] Caller 32 (Don):  
+It also says these family and offspring.
+
+[02:50:38] Art Bell:  
+But sir.
+
+[02:50:39] Caller 32 (Don):  
+If you're in a homosexual relationship, you
+
+[02:50:41] Art Bell:  
+But sir, sir.
 
 [02:50:42] Caller 32 (Don):  
-Have offspring.
+Can't have offspring.
 
 [02:50:43] Art Bell:  
-Yeah, I know, sir. Can you stop for a second, please? Yes, sir. Okay. In that case, then we should disallow heterosexual marriages where there is a declared intent to have no children.
+Yeah, I know, sir. Can you stop for a second, please?
+
+[02:50:46] Caller 32 (Don):  
+Yes, sir.
+
+[02:50:46] Art Bell:  
+Okay. In that case, then we should disallow heterosexual marriages where there is a declared intent to have no children.
 
 [02:50:53] Caller 32 (Don):  
 No, that's not true.

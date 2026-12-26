@@ -622,16 +622,16 @@ You have to try to take control of your fear in the times when you're fearful, s
 You want to use the word beings. It doesn't matter.
 
 [00:43:09] Michelle LaVigne:  
-Okay,
+Okay, beings is great.
 
 [00:43:09] Art Bell:  
-Beings. So you've got to communicate with them. This is done. You obviously have done it. Is it done mentally, or I take it it is done with telepathy?
+So you've got to communicate with them. This is done. You obviously have done it. Is it done mentally, or I take it it is done with telepathy?
 
 [00:43:17] Michelle LaVigne:  
-It can be done either way. I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, "If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when you get when you when they when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, "Okay, let's talk," or open some use some sort of words to open a dialogue. Do they
+It can be done either way. I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, "If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, "Okay, let's talk," or open some use some sort of words to open a dialogue with them.
 
 [00:44:02] Art Bell:  
-Speak back to us in aloud?
+Do they speak back to us in aloud?
 
 [00:44:05] Michelle LaVigne:  
 Well, actually, it's not common, but it does happen. It that's one of the myths that they only talk with telepathy. They actually do also make sound.
@@ -1132,16 +1132,22 @@ Well, sometimes there aren't a lot of physical symptoms. Generally, I've skipped
 All right. So otherwise, a lot of women have these feelings every month. But you're telling us you actually experienced what what you believe to be a short term by our standards pregnancy, right?
 
 [01:14:45] Michelle LaVigne:  
-It would really appear to be that. Comparing it to my normal full term pregnancies with my three children, the movement was very much the same. It's a very different feeling between the movement of a separate body moving inside of you and say like a gas bubble in your intestines, or something. Oh, I
+It would really appear to be that. Comparing it to my normal full term pregnancies with my three children, the movement was very much the same. It's a very different feeling between the movement of a separate body moving inside of you and say like a gas bubble in your intestines, or something.
 
-[01:15:01] Caller 6 (Chris):  
-I understand. Caller? Yes, and also, was there anything in the vicinity of your belly button? No,
+[01:15:01] Art Bell:  
+Oh, I understand. Caller?
+
+[01:15:03] Caller 6 (Chris):  
+Yes, and also, was there anything in the vicinity of your belly button?
+
+[01:15:08] Art Bell:  
+All right.
 
 [01:15:08] Michelle LaVigne:  
-I actually I know that a lot of women do have the needle marks in and around their belly button. I don't seem to get
+No, I actually I know that a lot of women do have the needle marks in and around their belly button. I don't seem to get those.
 
 [01:15:17] Art Bell:  
-Those. good. I wouldn't want those, and that would make the experience very unpleasant. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please?
+Good. I wouldn't want those, and that would make the experience very unpleasant. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please?
 
 [01:15:25] Caller 7:  
 I'm calling from Madison, Wisconsin.

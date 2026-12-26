@@ -809,19 +809,28 @@ That's a thought.
 Was it listed as sounds in the Sierras or something by Bigfoot?
 
 [01:10:57] Caller 1 (Scott):  
-Well, I mean, I guess the guy who recorded them kind of compared them to maybe like an ancient Native American chatter. All right, you've heard of the samurai? Well, the Sierra sounds, haven't you? I have. Sierra chatter. Yeah. All
+Well, I mean, I guess the guy who recorded them kind of compared them to maybe like an ancient Native American chatter. Art, you've heard of the samurai- well, the Sierra sounds, haven't you?
+
+[01:11:11] Art Bell:  
+I have, yes.
+
+[01:11:11] Caller 1 (Scott):  
+Sierra chatter.
+
+[01:11:12] Art Bell:  
+Mm-hmm.
+
+[01:11:12] Caller 1 (Scott):  
+Yeah.
 
 [01:11:13] Elaine:  
-Right.
-
-[01:11:13] Unknown Speaker 7:  
-Well.
+Mm-hmm.
 
 [01:11:14] Art Bell:  
-Well,
+All right, well, well-
 
 [01:11:15] Elaine:  
-I'll try and pick it out.
+Yeah, well, I'll try and pick it out.
 
 [01:11:17] Art Bell:  
 Yeah, we'll do some comparison. I appreciate your call. Let's go to the phone and somewhere in Georgia, I think. Hello.
@@ -1441,19 +1450,19 @@ So more people than not appear to be believing you, Elaine, and I do too. Not fo
 [01:53:14] Elaine (recording):  
 Oh, Sierra, something's out here.
 
-[01:53:14] Unknown Speaker 8 (recording):  
+[01:53:14] Unknown Speaker 7 (recording):  
 I know.
 
-[01:53:29] Unknown Speaker 9 (recording):  
+[01:53:29] Unknown Speaker 8 (recording):  
 Oh
 
 [01:53:35] Unknown Speaker 6 (recording):  
 God. Get the camera. I got it. John, something's alive. Oh
 
-[01:53:37] Unknown Speaker 10 (recording):  
+[01:53:37] Unknown Speaker 9 (recording):  
 God. Listen. It's
 
-[01:53:37] Unknown Speaker 9 (recording):  
+[01:53:37] Unknown Speaker 8 (recording):  
 A bigfoot out in my front yard. Ah. Oh my God. Oh, oh my
 
 [01:54:03] Art Bell:  
@@ -1543,7 +1552,7 @@ I think since he has this new child that's come on and is growing, that he's cha
 [01:58:48] Art Bell:  
 Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID than that. And Sierra, her son. They're in East Texas.
 
-[01:59:59] Unknown Speaker 11:  
+[01:59:59] Unknown Speaker 10:  
 In
 
 [02:00:40] Ross Mitchell (recording):  
@@ -1718,7 +1727,13 @@ Hey, how's it going?
 It's going.
 
 [02:11:27] Caller 17:  
-I'm just fascinated. I'm just hanging on every word that she's saying here. Uh huh. Any questions? Yeah, it's going to come. It may come off as a bit odd, but anything sexual.
+I'm just fascinated. I'm just hanging on every word that she's saying here.
+
+[02:11:32] Art Bell:  
+Uh huh. Any questions?
+
+[02:11:36] Caller 17:  
+Yeah, it's going to come. It may come off as a bit odd, but anything sexual?
 
 [02:11:43] Art Bell:  
 No, it's not an odd question at all. Actually, it's a good question. Elaine.

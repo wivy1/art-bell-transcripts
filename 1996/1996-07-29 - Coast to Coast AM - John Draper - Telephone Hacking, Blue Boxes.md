@@ -2260,16 +2260,16 @@ Right.
 Where can you find a data jack to plug into a phone and check your email? Come on, you guys. The phone company provide us with our data jacks.
 
 [01:38:45] Art Bell:  
-Sure. You can use a data jack. Now, how about on a cellular phone? Now, there's more technology that's come along. Look, I don't want to keep anybody from an emergency call. Does he think he can get this done in five or six minutes?
+Sure. You can use a data jack. Now, how about on a cellular phone? Now, there's more technology that's come along. Look, I don't want to keep anybody from an emergency call. Does he think he can get this done about five or six minutes?
 
 [01:38:57] John Draper:  
-Do you think you can? Sure. Do you think you you can get this done in five or six minutes? Okay, yeah, he can.
+Do you think you can, sir? Do you think you can get this done in five or six minutes? Okay, yeah, he can.
 
 [01:39:04] Art Bell:  
-All right,
+All right, then I-
 
 [01:39:04] John Draper:  
-Then. Can you get ready to call me back?
+Can you get ready to call me back?
 
 [01:39:06] Art Bell:  
 Yeah, I'm going to release the phone right now so he can make his emergency call, or maybe you can even help him. Don't do it, John. And we'll call you back.
@@ -2374,22 +2374,46 @@ Well, you would think it would be a tight knit group, and the enemy would be eit
 Obviously, the hacker wars did draw quite a bit of attention to these people.
 
 [01:42:45] Art Bell:  
-See. All right, Western Rockies, you're on the air with Captain Crunch. Where are you, please?
+See. All right, West of the Rockies, you're on the air with Captain Crunch. Where are you, please?
 
-[01:42:50] Caller 5:  
-Hey there, this is [unclear: Through the Esquire] from Washington State, and I will say hello to pound twenty six hundred. Yes, twenty six pound twenty six hundred. You're talking about the IRC channel? Yes, RSC. Okay.
+[01:42:50] Caller 5 (Pseudo-Spy):  
+Hey there, this is Pseudo-Spy from Washington State, and I will say hello to pound twenty six hundred.
 
-[01:43:03] Caller 5:  
-First off, I had to ask you a question about the Esquire article.
+[01:42:57] John Draper:  
+Yes, twenty six- pound twenty six hundred. You're talking about the IRC channel?
+
+[01:43:01] Caller 5 (Pseudo-Spy):  
+Yes, IRC.
+
+[01:43:02] John Draper:  
+Okay.
+
+[01:43:03] Caller 5 (Pseudo-Spy):  
+First off, I had to ask you a question about the Esquire article. Now, I-
 
 [01:43:10] John Draper:  
-Now, I you know I refute the Esquire article with my web page. Yeah,
+You know I refute the Esquire article with my web page.
 
-[01:43:14] Caller 5:  
-I kind of I saw that a little bit in there. Didn't you come out and say that you know half of that he kind of misquoted from you?
+[01:43:14] Caller 5 (Pseudo-Spy):  
+Yeah, I kind of I saw that a little bit in there. Didn't you come out and say that you know half of that he kind of misquoted from you?
 
 [01:43:21] John Draper:  
-There was there were quite a few places there that he misquoted. Mostly was just due to just inaccurate information. I refute it all on my web page. All right. So link up to my webpage, and you'll see it in there. All right. I also have a link to the Esquire article as well. Mhm.
+There was there were quite a few places there that he misquoted. Mostly was just due to just inaccurate information. I refute it all on my web page.
+
+[01:43:30] Caller 5 (Pseudo-Spy):  
+All right.
+
+[01:43:31] John Draper:  
+So link up to my webpage, and you'll see it in there.
+
+[01:43:35] Caller 5 (Pseudo-Spy):  
+All right.
+
+[01:43:35] John Draper:  
+I also have a link to the Esquire article as well.
+
+[01:43:38] Caller 5 (Pseudo-Spy):  
+Mhm.
 
 [01:43:38] Art Bell:  
 Oh, you can read the Esquire article.
@@ -2406,13 +2430,13 @@ That was sort of like the depiction that Ron did when he wrote about it.
 [01:43:56] Art Bell:  
 I see. Now there you are, caller.
 
-[01:43:57] Caller 5:  
+[01:43:57] Caller 5 (Pseudo-Spy):  
 Art.
 
 [01:43:58] Art Bell:  
 Yes, sir.
 
-[01:43:59] Caller 5:  
+[01:43:59] Caller 5 (Pseudo-Spy):  
 I had a couple comments for you too. I don't know if you know this, but you can still do some pretty strange stuff with the phone company, and yes, Blue Boxes still do w-
 
 [01:44:07] Art Bell:  
@@ -2433,7 +2457,7 @@ Oh really?
 [01:44:29] John Draper:  
 Oh yeah.
 
-[01:44:30] Caller 5:  
+[01:44:30] Caller 5 (Pseudo-Spy):  
 Well, the old the old sidebar doesn't- crossbar doesn't work anymore, but there is a way to do it.
 
 [01:44:35] Art Bell:  
@@ -2494,10 +2518,16 @@ Yes, this is Dark Knight from 503 Oregon.
 What? Oh, area code 503.
 
 [01:45:54] John Draper:  
-Yeah, I know you, Dark Knight. Yeah, probably off DEF CON.
+Yeah, I know you, Dark Knight.
 
-[01:45:59] Caller 6 (Dark Knight):  
-Yeah. Don't you? Okay. Yeah. Well, Captain. How was your DEFCON
+[01:45:57] Caller 6 (Dark Knight):  
+Yeah, probably off DEF CON.
+
+[01:46:00] John Draper:  
+Yeah.
+
+[01:46:01] Caller 6 (Dark Knight):  
+Don't you? Okay. Yeah. Well, Captain. How was your DEFCON
 
 [01:46:05] Art Bell:  
 Conference? Wait a minute. How
@@ -2506,16 +2536,19 @@ Conference? Wait a minute. How
 Was my
 
 [01:46:06] Art Bell:  
-One at a time?
+One at a time.
 
-[01:46:07] Caller 6 (Dark Knight):  
-I was at DEF CON conference this last weekend. Right, Captain. So was my buddy Seven. Yeah. Yeah, you know Seven.
+[01:46:07] John Draper:  
+I was at DEF CON conference this last weekend.
+
+[01:46:11] Caller 6 (Dark Knight):  
+Right, Captain. So was my buddy Seven. Yeah. Yeah, you know Seven.
 
 [01:46:19] Art Bell:  
 Do I sense we have adversaries here?
 
 [01:46:23] Caller 6 (Dark Knight):  
-Yeah. Well, I guess you could say so. Hard. I'm a big listener of you, but Captain, my main thing is, why is your ego so big after 30 years? Seven and I both asked you that.
+Yeah. Well, I guess you could say so, Art. I'm a big listener of you, but Captain, my main thing is, why is your ego so big after 30 years? Seven and I both asked you that.
 
 [01:46:35] Art Bell:  
 Well, wait a minute. No, I've said more. I've said more grandiose things about him than he said about himself.
@@ -2526,19 +2559,22 @@ Yeah, but I mean, you're still coming off like you're the top chief guy, and you
 [01:47:06] Art Bell:  
 Well, how would you have him come across?
 
-[01:47:09] Caller 6 (Dark Knight):  
-Yeah, I'm open for suggestions. What should I say? The same thing that Seven said on Channel Four yesterday, or day before yesterday or whenever he was on TV last Saturday night. Oh, what was that? I
+[01:47:09] John Draper:  
+Yeah, I'm open for suggestions. What, should I say the same thing that Seven said on Channel Four yesterday, or day before yesterday or whenever he was on TV last Saturday night?
+
+[01:47:19] Caller 6 (Dark Knight):  
+Oh, what was that? I missed that.
 
 [01:47:22] Art Bell:  
-Missed it too. What did he basically say? Or maybe you better not tell me.
+All right, I missed it too. What did he basically say? Or maybe you better not tell me.
 
-[01:47:27] Caller 6 (Dark Knight):  
+[01:47:27] John Draper:  
 No, I don't exactly know word for word what he said, but I did. I do hear in Channel Four mention the mention some of his services that he performs.
 
 [01:47:39] Art Bell:  
 Services.
 
-[01:47:39] Caller 6 (Dark Knight):  
+[01:47:39] John Draper:  
 And was pretty eager to go if you ask me.
 
 [01:47:42] Art Bell:  
@@ -2902,10 +2938,10 @@ Right, Captain. Whoever it was who wrote earlier called you the Antichrist of th
 I would tend to the way things are going these days. I would almost tend to believe that.
 
 [01:58:40] Art Bell:  
-All right, listen. We're at the hour. Can you hold on? Sure,
+All right, listen. We're at the hour. Can you hold on?
 
 [01:58:43] John Draper:  
-I can hold on.
+Sure, I can hold on.
 
 [01:58:44] Art Bell:  
 All right, all right. We'll do one more then. My guest is Captain Crunch, John Draper, a legend certainly in his own time. I’m Art Bell. This is CBC.
@@ -2956,10 +2992,16 @@ Yeah, well, like they said, you know about loose lips. I remember an old World- 
 That's right. That's right. Or this, Captain. if do you know anything about a modem device called the modem jammer? He says I understand the principle, but I don't believe it really works. Is there such a thing as a modem jammer? I've never heard of it.
 
 [02:01:21] John Draper:  
-Modem jammer? Yeah.
+Modem jammer?
+
+[02:01:22] Art Bell:  
+Yeah.
+
+[02:01:23] John Draper:  
+Not to me.
 
 [02:01:23] Art Bell:  
-You don't mean?
+You don't-
 
 [02:01:24] Art Bell:  
 Okay. All right. Let us move ahead here. Wildcard line, you're on the air with Captain Crunch.
@@ -3127,16 +3169,31 @@ I'm an operator for the phone company.
 Oh my goodness.
 
 [02:04:48] Caller 16 (Linda):  
-I I was just wondering, you know, when he first started talking about, when the captain started talking about the blue box that began in 1972. Right. Did it? No, some other people were talking about the red box. Is that? Did the name change? Is the same thing, or is that different?
+I I was just wondering, you know, when he first started talking about, when the captain started talking about the blue box that began in 1972.
+
+[02:04:58] Art Bell:  
+Right.
+
+[02:04:58] John Draper:  
+Mm-hmm.
+
+[02:04:59] Caller 16 (Linda):  
+Did it- Now, some other people were talking about the red box. Is that? Did the name change? Is the same thing, or is that different?
 
 [02:05:05] John Draper:  
 Let me give you the difference. Okay. As an operator, you know that when you handle coin calls,
 
 [02:05:11] Caller 16 (Linda):  
-Right? And
+Right.
 
 [02:05:12] John Draper:  
-They put coins in the phone. You hear the little pp pp. right? Well, those little t t t t are constantly generated by the red box.
+And they put coins in the phone. You hear these little beep beep beep beeps.
+
+[02:05:15] Caller 16 (Linda):  
+Right.
+
+[02:05:15] John Draper:  
+Right? Well, those little beep beep beep beeps can often be generated by the red box.
 
 [02:05:21] Caller 16 (Linda):  
 That's called red box, okay? Because we do have that code that we put in if we think it's a red box.
@@ -5412,7 +5469,19 @@ Dealing with phone companies is a little like dealing with a government, isn't i
 Yeah, yeah, I know.
 
 [03:15:06] Art Bell:  
-I know better than anybody. One more, I guess. West of the Rockies, you're on the air with Captain Crunch. Hello. How you doing, Mister Bill? Okay, where are you? In Portland, Oregon. Yes, sir.
+I know better than anybody. One more, I guess. West of the Rockies, you're on the air with Captain Crunch. Hello.
+
+[03:15:13] Caller 45:  
+How you doing, Mister Bill?
+
+[03:15:15] Art Bell:  
+Okay, where are you?
+
+[03:15:16] Caller 45:  
+In Portland, Oregon.
+
+[03:15:17] Art Bell:  
+Yes, sir.
 
 [03:15:18] Caller 45:  
 KEX.
@@ -5421,7 +5490,13 @@ KEX.
 Of course.
 
 [03:15:20] Caller 45:  
-Mighty, mighty, mighty. Anyways, Captain Crunch, I have a question for you.
+Mighty, mighty, mighty.
+
+[03:15:21] Art Bell:  
+Yes.
+
+[03:15:21] Caller 45:  
+Anyways, Captain Crunch, I have a question for you.
 
 [03:15:25] John Draper:  
 Yeah. Yes.
