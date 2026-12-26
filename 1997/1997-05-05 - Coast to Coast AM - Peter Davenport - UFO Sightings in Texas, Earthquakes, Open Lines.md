@@ -1492,27 +1492,49 @@ I'm in North Carolina.
 All right, I'm trying to hold this line open for people listening to Philadelphia.
 
 [01:35:10] Caller 30:  
-Right. Well, that's what I'm getting you from. I'm getting you on 1210, a very strong signal here, about 10, 10 ten over S nine here in you
+Right. Well, that's what I'm getting you from. I'm getting you on 1210, a very strong-
+
+[01:35:13] Art Bell:  
+You are?
+
+[01:35:14] Caller 30:  
+Signal here, about 10, 10 over S9 here in-
 
 [01:35:16] Art Bell:  
-Are in North Carolina yes sir.
+You are?
 
-Good lord what a signal all right
+[01:35:17] Caller 30:  
+In North Carolina, yes, sir.
 
-[01:35:19] Caller 30:  
-Very clear all right HAARP, HAARP okay well what I've gathered from looking on the internet and reading and also listening to the comments of your listeners, everyone seems to be of the opinion that this is something relatively new, but it- while HAARP itself is new, these type of devices have been used-
+[01:35:18] Art Bell:  
+Good Lord, what a signal! All right.
+
+[01:35:20] Caller 30:  
+Very clear, very clear.
+
+[01:35:20] Art Bell:  
+All right. HAARP, HAARP.
+
+[01:35:22] Caller 30:  
+Okay, well, what I've gathered from looking on the internet and reading and also listening to the comments of your listeners, everyone seems to be of the opinion that this is something relatively new, but it- while HAARP itself is new, these type of devices have been used-
 
 [01:35:40] Art Bell:  
-That is correct there are located there are some in Europe Scandinavia
+That is correct. They are loca- There are some in Europe, Scandinavia.
 
 [01:35:44] Caller 30:  
-Right
+Right.
 
 [01:35:44] Art Bell:  
-However there has never been one that will approach the magnitude of HAARP when it's really fired up not even close
+However, there has never been one that will approach the magnitude of HAARP when it's really fired up.
+
+[01:35:52] Caller 30:  
+Uh-huh.
+
+[01:35:53] Art Bell:  
+Not even close.
 
 [01:35:54] Caller 30:  
-Well
+Well-
 
 [01:35:55] Art Bell:  
 They're talking about a hundred billion watts concentrated by an array designed to begin as a broad beam and end up when it hits the ionosphere as a very narrow spot, literally burning a hole in it.
