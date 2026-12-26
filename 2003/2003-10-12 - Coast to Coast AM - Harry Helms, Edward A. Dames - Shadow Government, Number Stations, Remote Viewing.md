@@ -187,7 +187,7 @@ Right?
 Those are two frequencies that I I think are worth monitoring.
 
 [00:14:51] Art Bell:  
-I should say so. Yes, indeed, and I will be monitoring. Oh, that's really slick stuff. Well, you know, you're in Las Vegas, and I'm out here in Pahrump. And out here in Pahrump, we're not very far away. In fact, from a VHF UHF point of view, we have a clear shot between here and Mercury and the test site, and Area 51, and all of that. And you ought to hear some of the traffic on on UHF and VHF out here.
+I should say so. Yes, indeed, and I will be monitoring. Oh, that's really slick stuff. Well, you know, you're in Las Vegas, and I'm out here in Pahrump. And out here in Pahrump, we're not very far away. In fact, from a VHF UHF point of view, we have a clear shot between here and Mercury and the test site, and Area 51, and all of that. And you ought to hear some of the traffic on UHF and VHF out here.
 
 [00:15:18] Harry Helms:  
 Yes, indeed, it's very fascinating. The whole Nellis Range here in central Nevada is
@@ -745,7 +745,7 @@ What I mentioned was that as part of a as training officer for the military team
 Well, occasionally when you get something that appears to be a hit because it has to do with the same topic, I at least like to call attention to that fact. There were over the years there have been quite a number of them. So, you know, what I tell people is, look, I I know remote viewing is real. And by the way, since we're at the beginning of the program, the obligatory, just real quick, I know there's some who don't know what is remote viewing.
 
 [00:51:16] Edward A. Dames:  
-It's systematic clairvoyance, essentially systematic clairvoyance. There's there's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Dazzle Kids Kit that we developed.
+It's systematic clairvoyance, essentially systematic clairvoyance. There's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Dazzle Kids Kit that we developed.
 
 [00:52:02] Art Bell:  
 Yeah, I'm sure a whole lot of parents are going to send them to a site says `readyourparentsmind.com`.
@@ -793,7 +793,7 @@ Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if y
 Right.
 
 [00:55:53] Edward A. Dames:  
-The the head of the vice squad for the Portland Police Department.
+The head of the vice squad for the Portland Police Department.
 
 [00:55:57] Art Bell:  
 Yes.
@@ -936,7 +936,7 @@ Correct. It's not, and it's some of those things are just not politically correc
 Well, I never cared about that. All right, so let's do it. Let's talk about some of this. An extraterrestrial agency, it says, has been collecting key material from Earth for at least thousands of years. A specialized team will attempt to interdict this logistic supply route at its primary collection point, and the goal to induce contact. You want to break this one down for us?
 
 [01:08:55] Edward A. Dames:  
-You know, you and I share one one interest. It's not broadcasting. It's-it's the UFO phenomena.
+You know, you and I share one one interest. It's not broadcasting. It's the UFO phenomena.
 
 [01:09:03] Art Bell:  
 Oh yes.
@@ -1002,7 +1002,7 @@ Getting there.
 Okay.
 
 [01:13:48] Edward A. Dames:  
-Plan C. The the statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if if you're operating in this neck of the woods, whether you're whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
+Plan C. The statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if if you're operating in this neck of the woods, whether you're whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
 
 [01:14:29] Art Bell:  
 Yes.
@@ -1164,7 +1164,7 @@ Remember a few years ago when Dean Kamen was coming out with this secret project
 You sure did. Yeah, you really did. That's right.
 
 [01:30:42] Edward A. Dames:  
-Okay. Well, I bring that up to show you how unlike the the children's sketches that you see in the Mind Dazzle Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled "Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
+Okay. Well, I bring that up to show you how unlike the children's sketches that you see in the Mind Dazzle Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled "Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
 
 [01:31:50] Art Bell:  
 Yes.
@@ -1206,7 +1206,7 @@ We do have other programs that are very secret, and you will live and die and an
 I.
 
 [01:33:15] Edward A. Dames:  
-That's that's the way it's supposed to be. But that's not to say we'll ever use them. For instance, we may not. So what I'm getting to here is, and I'll slow down a little bit because these kinds of these points are important. The American public is not educated in terms of what its military does at the office of Secretary of Defense levels.
+That's the way it's supposed to be. But that's not to say we'll ever use them. For instance, we may not. So what I'm getting to here is, and I'll slow down a little bit because these kinds of these points are important. The American public is not educated in terms of what its military does at the office of Secretary of Defense levels.
 
 [01:33:34] Art Bell:  
 Right.
@@ -1278,7 +1278,7 @@ All right. We won the Cold War because the the former Soviet Union ran out of mo
 Pretty much.
 
 [01:36:24] Edward A. Dames:  
-Yeah, and I will tell you right now, as a a former intelligence officer, the Soviets are brilliant. SS-18 missile was it's undefeatable at the time, and they had many, many more extremely exotic, brilliant weapon system. And it's not because of their technology that they lost the war and our superior technology is because they ran out of money and that's all.
+Yeah, and I will tell you right now, as a former intelligence officer, the Soviets are brilliant. SS-18 missile was it's undefeatable at the time, and they had many, many more extremely exotic, brilliant weapon system. And it's not because of their technology that they lost the war and our superior technology is because they ran out of money and that's all.
 
 [01:36:50] Art Bell:  
 Well, that's our superior economy.
@@ -1310,7 +1310,7 @@ Their intelligence is superb.
 Very good point. Very good point. They're an economic giant and getting bigger by the minute.
 
 [01:37:09] Edward A. Dames:  
-Mm-hmm. Their and their intelligence is superb. They stole our our our some of the most sophisticated nuclear the D five missile. They stole the the the technology the D five missile, one of our most sophisticated nuclear missiles.
+Mm-hmm. Their and their intelligence is superb. They stole our our our some of the most sophisticated nuclear the D five missile. They stole the technology the D five missile, one of our most sophisticated nuclear missiles.
 
 [01:37:25] Art Bell:  
 We all know that's been going on, sure.
@@ -1436,7 +1436,7 @@ Correct. Yeah.
 By letting loose something like that, but you do honestly believe you know they have such a weapon now.
 
 [01:44:07] Edward A. Dames:  
-I I know it via remote viewing, and I also know what's what's possible because of my own involvement in in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
+I I know it via remote viewing, and I also know what's possible because of my own involvement in in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
 
 [01:44:56] Art Bell:  
 Yeah, well, I can see, for example, that the Chinese as a state would certainly not directly do something like that, but would they put it in the hands of some terrorist who would just love to see the U.S. economy go up in flames and starving people and whatever it would produce?
@@ -1480,7 +1480,7 @@ It is indeed. In a moment, we'll talk with Major Ed Dames about the about an upd
 [01:49:49] Edward A. Dames:  
 Yeah, sure. When we search the global mind, or what we call the Matrix, and we use that term long before Hollywood did, as remote viewers, mind is outside of time, so you can look over the horizon and describe things that are big just as easily as you can describe something that's already happened or something that's happening now.
 
-So think of mind as perhaps the fifth dimension, as a good hypothetical example, and time is perhaps the fourth. If, in fact, you know we're doing that right now for Japanese TV. This month we are special, and we're going to describe the next catastrophic Japanese earthquake, something that is very close, very interesting to the Japanese people. We're going to describe the next catastrophic earthquake. It's what location, not city necessarily, but where the the most damage and loss of life will be. Where that will be in Japan, and then we have to backtrack and look at because because we don't we can't pull attach a calendar time to that. We have to look at the nearest recognizable preceding event.
+So think of mind as perhaps the fifth dimension, as a good hypothetical example, and time is perhaps the fourth. If, in fact, you know we're doing that right now for Japanese TV. This month we are special, and we're going to describe the next catastrophic Japanese earthquake, something that is very close, very interesting to the Japanese people. We're going to describe the next catastrophic earthquake. It's what location, not city necessarily, but where the most damage and loss of life will be. Where that will be in Japan, and then we have to backtrack and look at because because we don't we can't pull attach a calendar time to that. We have to look at the nearest recognizable preceding event.
 
 [01:51:08] Art Bell:  
 Event, yes, I understand.
@@ -1564,7 +1564,7 @@ And that response may be what what elicits the second event, which is to use one
 Yes, indeed.
 
 [01:56:28] Edward A. Dames:  
-So that doesn't the the test doesn't qualify for that, but the next one after does.
+So that doesn't the test doesn't qualify for that, but the next one after does.
 
 [01:56:34] Art Bell:  
 And any update on the timeline since it was not during or immediately following our invasion of Iraq? Then
@@ -1576,7 +1576,7 @@ We we can do it. We can do it. It's going to take. And by the time, if let's see
 Okay. All right. This is something that you and I have talked about for years now, and it's stuck in everybody's craw as well as should. The kill shot from the sun. You you suggest that our star, our sun, is going to go on a rampage and begin to affect, or your word, terminate, Earth's living system dynamics, and you, with a little dark humor, suggests please cancel any long-term plans for your future. Now, I've this is something that actually has worried me for some time, Ed. I've been looking at the dynamics of the sun, and I've been looking at some real hard science, which would indicate that every now and then a sun like ours, which is thought to be stable, like ours, relatively stable, suddenly does something very does a very unstable thing, and that could result in virtually a planet becoming sterilized or scorched or who knows. But I've been watching our sun very closely. You obviously still feel that this so-called kill shot or problem with our sun is ahead of us; that it's going to occur.
 
 [01:58:40] Edward A. Dames:  
-Yes, I absolutely do. More than ever, we've done more and more work on this because it's geophysically it's such it's an it's a precedent. We've never seen anything like this before on terra firma, so it was difficult to work out all of the geophysics and the physics involved in this particular thing. We didn't know what we were looking at. We're just observers as remote viewers. We had to take all the observations and fit them into some type of known science. We did that, and what's what's coming down in our lifetime, yours and mine, is a whole bunch of globes of protons from our sun, slamming into Earth, and I don't mean just one, I mean a few, a few shots, so the Earth will get it like a rotisserie as it spins, and with a whole bunch, a glob of protons, mass from the sun, slamming into the atmosphere, and that's going to happen in our lifetime, Earth.
+Yes, I absolutely do. More than ever, we've done more and more work on this because it's geophysically it's such it's an it's a precedent. We've never seen anything like this before on terra firma, so it was difficult to work out all of the geophysics and the physics involved in this particular thing. We didn't know what we were looking at. We're just observers as remote viewers. We had to take all the observations and fit them into some type of known science. We did that, and what's coming down in our lifetime, yours and mine, is a whole bunch of globes of protons from our sun, slamming into Earth, and I don't mean just one, I mean a few, a few shots, so the Earth will get it like a rotisserie as it spins, and with a whole bunch, a glob of protons, mass from the sun, slamming into the atmosphere, and that's going to happen in our lifetime, Earth.
 
 [01:59:33] Art Bell:  
 That's really interesting because there was just a science fiction movie out that I do recommend. By the way, I mean it's not one of the greatest ever made, but it was pretty good scientifically called The Core. And in the movie The Core, the Earth for a period of time loses its magnetic field. The magnetic field essentially protects us against blasts from the sun. That's what it's there for, at least. blasts that we've known in the past, ones that the magnetic field can handle, it shows a magnetic field that virtually halts, stops.
@@ -1602,7 +1602,7 @@ I don't know, Art. I know that two things happen that are catastrophic globally.
 You know, down on deck, there is a phrase that I can reach back. I can reach back quite a number of years, Ed. You know, and it always appears I'm on your side, or maybe it appears that way. But I remember you, you, you predicting that, not predicting, but saying that the jet stream would come down on deck, and by God, gosh, within I don't know, within a year of your saying that, I saw weathermen begin to actually say on television that the jet stream actually had come down on deck. They used those words, down on deck, and knocked down forests and stuff on the top of mountains in Colorado, I think it was, and other things. But that the jet stream had dipped right down to earth. You said that it did happen.
 
 [02:02:04] Edward A. Dames:  
-Well, there's another word that you'll see happen too. There's something else in terms of you know the the grand scheme of things here on terra firma. I don't think it's that big, but in terms of you and I and our day-to-day life, it is, and that's a global economic collapse. You'll see that term used too, because that's around the corner as well.
+Well, there's another word that you'll see happen too. There's something else in terms of you know the grand scheme of things here on terra firma. I don't think it's that big, but in terms of you and I and our day-to-day life, it is, and that's a global economic collapse. You'll see that term used too, because that's around the corner as well.
 
 [02:02:23] Art Bell:  
 Well, let's stick with the sun for a second. Is there any preceding event that we can look for? I mean, time-wise, I know it's tough, but when we're talking about something as serious as our sun going on a rampage against us, it'd be nice to have some idea of when.
@@ -1662,7 +1662,7 @@ It's not worldwide, though. I mean, you you can't have 300 mile an hour winds al
 Makes
 
 [02:06:44] Edward A. Dames:  
-When you when you have when you have water that inundates huge tracts of land, you have land that rises in other places too at the same time. You know the the globe changes.
+When you when you have when you have water that inundates huge tracts of land, you have land that rises in other places too at the same time. You know the globe changes.
 
 [02:06:57] Art Bell:  
 Well, wouldn't be any good to be underground if you're in the wrong place and it sinks?
@@ -1734,7 +1734,7 @@ Yes.
 While we're on the subject, many of the things we talked about tonight, if people want more information, they can go to to my website `remoteviewing2003.com` and and there's links to to a lot of the things we've been discussing.
 
 [02:11:31] Art Bell:  
-All right. One of the items that you had put down was a note on World War Three, and I assume you just gave that to us with the the the real start of what you consider to be World War Three, or is there a further note on World War Three?
+All right. One of the items that you had put down was a note on World War Three, and I assume you just gave that to us with the real start of what you consider to be World War Three, or is there a further note on World War Three?
 
 [02:11:45] Edward A. Dames:  
 There's ups and downs in terms of a timeline. There, for instance, obviously the use of a nuclear weapon on the part of the North Koreans on the Korean Peninsula is certainly part of World War Three, but it's not the start, nor is it the end. It's a high point.
@@ -1815,7 +1815,7 @@ Hello. Yeah. Hi. I'm from Great Falls, Montana.
 Yes, ma'am.
 
 [02:15:18] Caller 1:  
-Okay. I just want to know if he has seen anything about the Illuminati in the United States sending the ships to North Korea first to attack North Korea to take you know to take the the site or whatever off of Bush and and his people because of Iraq.
+Okay. I just want to know if he has seen anything about the Illuminati in the United States sending the ships to North Korea first to attack North Korea to take you know to take the site or whatever off of Bush and and his people because of Iraq.
 
 [02:15:42] Art Bell:  
 Okay, I'm going to extend your question a little bit. Her question was about the Illuminati perhaps orchestrating some sort of attack. A guest I had earlier tonight mentioned the shadow government. Ed, is there a giant agency of political power separate from those that we know as our elected officials driving U.S. policy? And might such a group do something like she just talked about?
@@ -1830,7 +1830,7 @@ Maybe you should.
 I hear it a lot.
 
 [02:16:35] Art Bell:  
-So do I. That's that's why I said perhaps you should. If you want to construct a list of things that would be good to look at, I'd love to know if there's anything to this whole Illuminati thing.
+So do I. That's why I said perhaps you should. If you want to construct a list of things that would be good to look at, I'd love to know if there's anything to this whole Illuminati thing.
 
 [02:16:46] Edward A. Dames:  
 Well, you know, sometimes I'm a smart guy, fairly smart. I'm smart enough to know not, for instance, to look at, let's say, the Cartel's major drug transshipment points in Latin America or something else like that, because my lifespan will be very limited, very short. So if you run up against something that is is going to hurt you real bad, you know, that's this might be one of those things. I've seen it before in other ways. For instance, the Soldaten's Blut, the one that the group of soldiers that escaped from Nazi Germany with a lot of gold and ended up in South America.
@@ -1884,7 +1884,7 @@ Well, Ed said that that he was afraid to look at Yellowstone.
 How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if what if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if if it came to fruition?
 
 [02:19:07] Art Bell:  
-Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a a figure? Ed,
+Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a figure? Ed,
 
 [02:19:20] Edward A. Dames:  
 You know, it's interesting. Geophysical events are just as easy as pie. For instance, if Yellowstone was going to pop, you could find out. It very easily, very easily. However, large events like nuclear weapons use, for instance, or something like that, very easy to look at ahead of time. But when you're dealing with individual people and individual decisions, where you have just a few people making decisions, it's then the over horizon radar. The screen becomes really gray. It's a fuzzy zone. It's not clear and cut. And we've seen this before, time and time again, by trying to track this loose Al Qaeda cell within the boundaries of the continental United States. Every time we look at what they want to hit, you know, it's just a plan. Yes. And you know they may. And we sometimes, in the case of San Diego, for instance, San Diego Harbor, where we told Navy security and Coast Guard security. What the plan was in order to mine, set mines there at the harbor to take out our boomers. Did we or did we prevent that from happening or not? So I don't know if we're dealing with a paradox or whatever.
@@ -1896,7 +1896,7 @@ Our own government has exactly the same difficulty. I mean, they they have calle
 Yeah, and we've had instances in the in in the past where we've looked ahead at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
 
 [02:21:20] Art Bell:  
-Well, let me let me extend the. Of course, Slee will like it. Then let me extend the the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.
+Well, let me let me extend the. Of course, Slee will like it. Then let me extend the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.
 
 [02:21:43] Edward A. Dames:  
 I don't know. I don't know. Obviously, it's come up always, time and time again, but I still don't know. I'm still not sure about that.
@@ -1911,7 +1911,7 @@ In terms of an individual, I am. If I tell you that you have, let's say, pancrea
 And there's no problem with the continuum, objecting strongly to your modifying events that are supposed to occur.
 
 [02:22:23] Edward A. Dames:  
-Well, well, well, well. That's a preconceived notion, because if the event itself, if I'm remote viewing you and telling you not to do something that could be part of that data ensemble, in other words, part of the the trajectory that says that this is this this is going to happen and therefore you're not going to die that kind of thing.
+Well, well, well, well. That's a preconceived notion, because if the event itself, if I'm remote viewing you and telling you not to do something that could be part of that data ensemble, in other words, part of the trajectory that says that this is this this is going to happen and therefore you're not going to die that kind of thing.
 
 [02:22:45] Art Bell:  
 And and so your intervention was part of the continuum.
@@ -1926,10 +1926,10 @@ I've got it. Okay. East of the Rockies, you're on the air with Major Ed Dames. H
 Hello. This is Michael in Norfolk, Virginia. Ed, I want to first say that I think the most underestimated aspect of your talent is what you bring to the to geopolitical analysis in radio. And
 
 [02:23:10] Edward A. Dames:  
-It's a skill. The remote viewing is a skill. The other the the gift of gab and the verbosity and loquaciousness is a talent.
+It's a skill. The remote viewing is a skill. The other the gift of gab and the verbosity and loquaciousness is a talent.
 
 [02:23:18] Caller 3 (Michael):  
-Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. the the drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a a way of solving the the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
+Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. the the drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a way of solving the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
 
 [02:25:44] Art Bell:  
 All right. Well, hold it there, caller. So you too, you also, Ed, said that you had some comment on last night's guest. Go ahead.
@@ -1953,7 +1953,7 @@ I totally agree. I got to hear a lot of that.
 Yeah, it wasn't some little made-up thing, much as it may have sounded that way. He, but, but, or even if it didn't happen, the man believed every word of it.
 
 [02:27:56] Edward A. Dames:  
-There's two types of abductions that I'm familiar with, and I'll be discussing in great length in the upcoming colloquium next month. One is the type that Robert Miles underwent, and the other is the the actual abduction that leaves evidence behind, like Travis Walton. That was a real physical, material abduction.
+There's two types of abductions that I'm familiar with, and I'll be discussing in great length in the upcoming colloquium next month. One is the type that Robert Miles underwent, and the other is the actual abduction that leaves evidence behind, like Travis Walton. That was a real physical, material abduction.
 
 [02:28:14] Art Bell:  
 I'll say I had the witnesses right here on the radio.
@@ -1986,7 +1986,7 @@ You're running in the night with Coast to Coast AM. Good morning, everybody. Sta
 All right, let's do this, shall we? Ed mentioned the coming economic collapse, and as you can imagine, Ed, I'm getting a lot of fast blasts with regard to that. They want more details. When you say economic collapse, how serious? How big? And what can people do to protect themselves?
 
 [02:32:13] Edward A. Dames:  
-It's global. ergo the term global economic collapse. And in terms of protection, I'm not a financial advisor, so I'm in a growth industry. I you know my business goes up, especially goes up in times of disaster, just like the the alcohol business or gambling. You know, it's just one of those things. People want more, they they need these tools. So, but I'm not a financial advisor.
+It's global. ergo the term global economic collapse. And in terms of protection, I'm not a financial advisor, so I'm in a growth industry. I you know my business goes up, especially goes up in times of disaster, just like the alcohol business or gambling. You know, it's just one of those things. People want more, they they need these tools. So, but I'm not a financial advisor.
 
 [02:32:42] Art Bell:  
 Nevertheless, though, if I assume that
@@ -2167,7 +2167,7 @@ Subduction, we're talking inches a year at the most.
 Yeah,
 
 [02:42:12] Edward A. Dames:  
-Inches a year. Here is a alleged city at 2,200 feet sitting on the ocean floor at 2,200 feet. That's not a. That's not subduction. That's that's the Earth tilting on its axis, and water not just inundating a city, but but the changing what the globe looks like, the landscape of the globe.
+Inches a year. Here is a alleged city at 2,200 feet sitting on the ocean floor at 2,200 feet. That's not a. That's not subduction. That's the Earth tilting on its axis, and water not just inundating a city, but but the changing what the globe looks like, the landscape of the globe.
 
 [02:42:37] Art Bell:  
 There is last time it happened. There's no scientist that I know of that's able to explain a movement of that magnitude, and I've spoken with quite a number of them.
@@ -2241,7 +2241,7 @@ They were spinning at different rates.
 That's right.
 
 [02:46:11] Edward A. Dames:  
-One, what they, it's the different ways we perceive time. Time accelerates as we get older. For young, for young, for the boy, time went slower. For it, for the, for the middle-aged man, time sped up. And for the older man, the the needle was spinning like crazy.
+One, what they, it's the different ways we perceive time. Time accelerates as we get older. For young, for young, for the boy, time went slower. For it, for the, for the middle-aged man, time sped up. And for the older man, the needle was spinning like crazy.
 
 [02:46:30] Art Bell:  
 You mentioned regrets, Ed. Do you regret having remote viewed Satan?

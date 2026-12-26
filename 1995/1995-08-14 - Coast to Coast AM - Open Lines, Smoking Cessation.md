@@ -2502,7 +2502,7 @@ Also, on the woman that's going into the
 Shannon. Shannon Faulkner.
 
 [02:18:48] Caller 36:  
-I- yeah. I think it's great that she's attempting it, but I think it's kind of odd that you know you see most of the gentlemen that go into the facility, they're quite well defined in their body, and then you see her, and you kind of wonder. You know, I- I'm glad that she is able to. You know, she was accepted, and they say she has all the requirements. But when I first saw her a couple days ago, I just seemed just kind of strange.
+I- yeah. I think it's great that she's attempting it, but I think it's kind of odd that you know you see most of the gentlemen that go into the facility, they're quite well defined in their body, and then you see her, and you kind of wonder. You know, I'm glad that she is able to. You know, she was accepted, and they say she has all the requirements. But when I first saw her a couple days ago, I just seemed just kind of strange.
 
 [02:19:20] Art Bell:  
 Well, let me put it to you this way: if she does make it through, which I think is questionable, she will look very different. They will work those pounds off, believe me. She didn't look in shape. I agree. Kind of chunky. Not at all ready for what they were going to put her through. And of course, if you carry a little extra poundage, you don't tolerate that kind of heat and humidity very well at all, at all. So, I don't know. I'm just sorry. I'm, I'm really sorry. Let me see. East of the Rockies, you're on the air.

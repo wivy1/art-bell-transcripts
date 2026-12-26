@@ -176,7 +176,7 @@ Yep. Okay, so we are talking the same thing now. According to sources I have, Go
 Right.
 
 [00:13:34] Richard C. Hoagland:  
-And put it up on on TV.
+And put it up on TV.
 
 [00:13:36] Art Bell:  
 Well, what, pray tell, are they going to do with it?
@@ -290,7 +290,7 @@ I shared it long before because as we looked at the Mars data from Cydonia, the 
 I agree.
 
 [00:21:51] Richard C. Hoagland:  
-As we went through our analysis, beginning in 1983, and brought experts on board at SRI and the University of California, and people like Mark Carlotto and Erol Torun, and people like Horace Crater came became involved, and many, many, many others that I'm obviously not going to be able to mention all of them tonight. This this perception, this intuitive kind of qualitative, it feels like Egypt, it looks like Egypt, face pyramids, Sphinx pyramids, became much more quantitative. I was able to stand at the UN in February of 1992, and this, of course, is part of the UN tape that we have available, and lay out for the audience in the Dag Hammarskjöld Auditorium, and for all those who have purchased the video subsequently, a most astonishing point by point connection between the ruins of Cydonia, the monuments of Mars, and this remarkable place on the Giza Plateau, southwest of the city of Cairo, here on Earth. Starting with the fact that in Arabic, El Cairo, the root word for Cairo, means Mars.
+As we went through our analysis, beginning in 1983, and brought experts on board at SRI and the University of California, and people like Mark Carlotto and Erol Torun, and people like Horace Crater came became involved, and many, many, many others that I'm obviously not going to be able to mention all of them tonight. This perception, this intuitive kind of qualitative, it feels like Egypt, it looks like Egypt, face pyramids, Sphinx pyramids, became much more quantitative. I was able to stand at the UN in February of 1992, and this, of course, is part of the UN tape that we have available, and lay out for the audience in the Dag Hammarskjöld Auditorium, and for all those who have purchased the video subsequently, a most astonishing point by point connection between the ruins of Cydonia, the monuments of Mars, and this remarkable place on the Giza Plateau, southwest of the city of Cairo, here on Earth. Starting with the fact that in Arabic, El Cairo, the root word for Cairo, means Mars.
 
 [00:23:01] Art Bell:  
 Does it?
@@ -560,7 +560,7 @@ So limestone is eroded by water. It's dissolved. It is water soluble, which is t
 Right.
 
 [00:42:07] Richard C. Hoagland:  
-Because they are dependent, critically dependent on on on water, and the Nile is not adequate now for the increasing populations.
+Because they are dependent, critically dependent on water, and the Nile is not adequate now for the increasing populations.
 
 [00:42:13] Art Bell:  
 You would think that would drop the level, not raise it.

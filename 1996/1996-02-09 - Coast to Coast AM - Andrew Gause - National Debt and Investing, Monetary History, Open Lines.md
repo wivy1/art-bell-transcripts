@@ -284,7 +284,7 @@ That is going to produce a very predictable result. We just talked about it.
 Very predictable.
 
 [00:19:35] Art Bell:  
-And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
+And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
 
 [00:21:19] Art Bell:  
 This is nice, soothing music for what's about to be a not very soothing topic: the possibility of the U.S. government actually going into default. They call it the unthinkable, and I suppose it is in a way. People began to think it was going to occur, then it'd all come down around our ears right now. We're going to talk about that with Andrew Gause in just a moment. Back now, all the way to the East Coast, and Andrew Gause. Andrew, suppose this is just a what if. I know that we've got a debt ceiling hike coming up, or we face default. Right now, I think both you and I agree that they're not crazy enough, or maybe smart enough. I don't know which would be. I want to think about it. To allow default to occur, There are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they are going to call the responsible thing.
@@ -631,7 +631,7 @@ Right.
 You saw the guy. You saw the standoff. He had a shotgun taped to the guy's back of some guy's head, shot one fellow, then himself was finally shot by the police. The brother of the perpetrator of that incident said, "You know, my brother didn't have a job, has a child, was down and out. What do you expect?" And I just, it blew me away. It's like you should expect that when people get down and out, lose their job, or come on hard times, they're going to take a high-powered rifle and they're going to start killing a bunch of people. And unfortunately, in this day and age, I am becoming starting to believe that that is what we should expect. And if we ever, I mean, what if we had something the size of the Great Depression on us? It'd be a slaughter out there.
 
 [00:47:53] Andrew Gause:  
-Yes, it would. It would be survival of the fittest, and that's all the more reason not to have to venture out of your house to to get a loaf of bread or milk or or a method or currency of exchange. You'd be better off to take these steps in advance, stockpile a little something away, a little tangible asset, a little food to feed your family, some emergency water store. I have a tape that I put out, *How to Survive the Coming Times*, and *A Call to Arms*. Both of them go delve right into that subject because that's something that we need to take responsibility for. This era of instant gratification, Art, where whatever your needs are, they can be filled instantly.
+Yes, it would. It would be survival of the fittest, and that's all the more reason not to have to venture out of your house to get a loaf of bread or milk or or a method or currency of exchange. You'd be better off to take these steps in advance, stockpile a little something away, a little tangible asset, a little food to feed your family, some emergency water store. I have a tape that I put out, *How to Survive the Coming Times*, and *A Call to Arms*. Both of them go delve right into that subject because that's something that we need to take responsibility for. This era of instant gratification, Art, where whatever your needs are, they can be filled instantly.
 
 [00:48:31] Art Bell:  
 Right.
@@ -829,7 +829,7 @@ All right, we're on the same channel. The Fed, New York.
 The Fed of New York. The Fed of New York executes the Open Market Committee's trades, and it does so in the derivatives market. They don't buy physical possession.
 
 [00:57:12] Caller 5:  
-You're telling me that they that they that they only use the derivatives market or the or the forward market to to control monetary policy for this country.
+You're telling me that they that they that they only use the derivatives market or the or the forward market to control monetary policy for this country.
 
 [00:57:24] Andrew Gause:  
 No, no, no. That's not the only tool that they use, but it certainly is a tool that is used.
@@ -2578,7 +2578,7 @@ Congratulations! You're doing very well.
 Thank you. I was wondering if you could tell me, or maybe some of your callers could help me out on how to invest some of my extra money.
 
 [02:43:00] Art Bell:  
-I would send it directly to me. No, I, I, we don't give out that kind of advice, frankly. The general advice dispensed by our guest was to buy tangibles, and I'm, you know, I'm, I'm, I'm fairly comfortable with that. I don't know. I'm very thoughtful about investments myself, and I think he is right. If you look at what's dead ahead, and I view it as dead ahead, tangibles do make the most sense. They won't necessarily earn you a lot of money, but they might keep you going if what he believes is coming comes. And I, I'm afraid that I also believe it. I've been saying it for a couple of years now, several years.
+I would send it directly to me. No, I, I, we don't give out that kind of advice, frankly. The general advice dispensed by our guest was to buy tangibles, and I'm, you know, I'm, I'm, I'm fairly comfortable with that. I don't know. I'm very thoughtful about investments myself, and I think he is right. If you look at what's dead ahead, and I view it as dead ahead, tangibles do make the most sense. They won't necessarily earn you a lot of money, but they might keep you going if what he believes is coming comes. And I'm afraid that I also believe it. I've been saying it for a couple of years now, several years.
 
 [02:43:49] Caller 31 (Tillman):  
 Yeah, I plan on calling his number to get his free information is for booklets that he has.

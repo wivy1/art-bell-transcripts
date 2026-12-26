@@ -85,7 +85,7 @@ Well, actually, they were not in the face. They should have been a lot more in t
 So in essence, she did set up a popularity contest by saying that one which she lost.
 
 [00:12:44] Vincent Bugliosi:  
-Mm-hmm. Yes. very a very good articulation. But they were not forceful at all. The prosecution has the burden of proof, and it's difficult to meet that burden if you're not forceful. They were not forceful. Here's Darden in a summation telling the jury, on this question of whether Mr. Simpson is guilty or not guilty, that's a tough question, and I'm glad I'm not in your shoes. Art, do you realize what that what that that is saying? That's almost telling the jury that this is a reasonable doubt case, and and the prosecutor should be conveyed to the jury. Of course, that that the evidence of guilt is so overwhelming that you folks didn't have any difficulty at all coming back with a guilty verdict. And here's Darden saying, "Boy, that's a tough question. I'm glad I'm not in your shoes." It's beyond incompetence, Art. The the book has many many instances where we're getting into the area of unprecedented, unheard of, bizarre, unique, and it's because of these revelations that the media did not see. The media was seeing what they expected to see, and what they expected to see was competent prosecutors taking care of business. They didn't see what was actually in front of them. Now that they're seeing, the American people are seeing what actually happened during this trial. This is why the word of mouth on Outrage is such that it shot to number one.
+Mm-hmm. Yes. very a very good articulation. But they were not forceful at all. The prosecution has the burden of proof, and it's difficult to meet that burden if you're not forceful. They were not forceful. Here's Darden in a summation telling the jury, on this question of whether Mr. Simpson is guilty or not guilty, that's a tough question, and I'm glad I'm not in your shoes. Art, do you realize what that what that that is saying? That's almost telling the jury that this is a reasonable doubt case, and and the prosecutor should be conveyed to the jury. Of course, that that the evidence of guilt is so overwhelming that you folks didn't have any difficulty at all coming back with a guilty verdict. And here's Darden saying, "Boy, that's a tough question. I'm glad I'm not in your shoes." It's beyond incompetence, Art. The book has many many instances where we're getting into the area of unprecedented, unheard of, bizarre, unique, and it's because of these revelations that the media did not see. The media was seeing what they expected to see, and what they expected to see was competent prosecutors taking care of business. They didn't see what was actually in front of them. Now that they're seeing, the American people are seeing what actually happened during this trial. This is why the word of mouth on Outrage is such that it shot to number one.
 
 [00:13:49] Art Bell:  
 Sure, Clark. Obviously, at the beginning of the case, thought she had a slam dunk case, right?
@@ -232,7 +232,7 @@ I thought he was guilty. I still think that he is guilty. I've always thought so
 Right
 
 [00:30:39] Art Bell:  
-At one time, at one point during the trial, when there was a motion to suppress because of the the little tiny spot of blood found on the bronco initially, and then jumping the fence, I thought that that motion should have succeeded. Do you have any comment on that?
+At one time, at one point during the trial, when there was a motion to suppress because of the little tiny spot of blood found on the bronco initially, and then jumping the fence, I thought that that motion should have succeeded. Do you have any comment on that?
 
 [00:30:57] Vincent Bugliosi:  
 Well, I don't think so. Both judges, Kathleen Kennedy-Powell at the preliminary hearing, and Ito at the trial, ruled that Simpson's Fourth Amendment rights were not violated. What you had here is Rockingham is only about two miles away from Bundy, and these the the the police, the detectives, felt that it almost looked like an extension of the of the crime scene. They go there and they find a dot of blood, a spot of blood above the door handle on the bronco. That that alone is not enough to go over that fence. But here here is the additional evidence and circumstances that the judges felt constituted sufficient cause to go over the fence without a search warrant. They had been told the detectives by Westec, that's the security agency that worked for Simpson,
@@ -241,7 +241,7 @@ Well, I don't think so. Both judges, Kathleen Kennedy-Powell at the preliminary 
 Right?
 
 [00:31:42] Vincent Bugliosi:  
-That there was a a live-in maid. They've been told that there's a live-in maid. Now they went to the phone. They called inside the residence. They also rang the intercom at the gate. No one answered inside, even though there was supposed to be a live-in maid. There were lights on inside the house. There were two cars in the driveway, and those circumstances are called exigent exigent circumstances, justifying going over the wall because there may be someone might be dead or hurt that needs immediate attention. Now once they got over the wall and saw blood on the driveway and in the foyer, etc., then of course Simpson became a suspect. Up to that point, he was a suspect only in a generic sense. That when a wife or former wife is murdered, the husband or former husband-they're immediately people that detectives routinely check out.
+That there was a live-in maid. They've been told that there's a live-in maid. Now they went to the phone. They called inside the residence. They also rang the intercom at the gate. No one answered inside, even though there was supposed to be a live-in maid. There were lights on inside the house. There were two cars in the driveway, and those circumstances are called exigent exigent circumstances, justifying going over the wall because there may be someone might be dead or hurt that needs immediate attention. Now once they got over the wall and saw blood on the driveway and in the foyer, etc., then of course Simpson became a suspect. Up to that point, he was a suspect only in a generic sense. That when a wife or former wife is murdered, the husband or former husband-they're immediately people that detectives routinely check out.
 
 [00:32:31] Art Bell:  
 But that was a close call, though.
@@ -370,7 +370,7 @@ Well, I had never heard of either one of them before, but that that really doesn
 Sure.
 
 [00:47:06] Vincent Bugliosi:  
-And then there was also the argument of whether he was a token black. But I can tell you a little bit about his background because I've checked into it at least the seven years prior to the trial. He told the jury, I'm talking about Darden. I've been prosecuting bad cops for seven years. Well, I happen to know that the DA doesn't prosecute bad cops here in LA. It's extremely rare. In the Rodney King situation, was no exception. I can just about guarantee you, Art, that if there hadn't been a tape there by that George Holliday, the 81-second tape, private citizen, no one would have ever heard the name Rodney King. In fact, Rodney King's brother went up to the foothill division of the LAPD the day after the the beating, and this was before the LAPD knew about the tape, and he he wanted to file a complaint against these officers. And the desk sergeant said, " Look, your brother is in a lot of trouble. There wasn't going to be any filing against these four officers. In any event, when Darden said, " I've been prosecuting bad cops for seven years," I started thinking, " Well, wait a while. Is this in the middle of the night with the goblins out? I mean, how come I haven't heard about this? So I called down the office and spoke to two fellow deputy DAs down there who worked alongside Darden in the Special Investigations Division of the DA's office, which is responsible for prosecuting police misconduct cases. And here's what they told me: that in the 7 years leading up to this trial, 1987 to 1994, Darden tried one case and one case only. It was a misdemeanor case, wasn't even a felony case, and he lost it. It's the 39th and Dalton Street case. 39th and Dalton. There was a duplex there that was believed to be a crack house, and the police went in there and trashed it looking for crack, and they were prosecuted for vandalism, and Darden handled it and lost that case. And if you look at his book, he mentions a lot of cases in SID, but the only case that he mentions taking to trial, if you read very closely, is the 39th and Dalton Street case. So he didn't really have a sufficient background for this.
+And then there was also the argument of whether he was a token black. But I can tell you a little bit about his background because I've checked into it at least the seven years prior to the trial. He told the jury, I'm talking about Darden. I've been prosecuting bad cops for seven years. Well, I happen to know that the DA doesn't prosecute bad cops here in LA. It's extremely rare. In the Rodney King situation, was no exception. I can just about guarantee you, Art, that if there hadn't been a tape there by that George Holliday, the 81-second tape, private citizen, no one would have ever heard the name Rodney King. In fact, Rodney King's brother went up to the foothill division of the LAPD the day after the beating, and this was before the LAPD knew about the tape, and he he wanted to file a complaint against these officers. And the desk sergeant said, " Look, your brother is in a lot of trouble. There wasn't going to be any filing against these four officers. In any event, when Darden said, " I've been prosecuting bad cops for seven years," I started thinking, " Well, wait a while. Is this in the middle of the night with the goblins out? I mean, how come I haven't heard about this? So I called down the office and spoke to two fellow deputy DAs down there who worked alongside Darden in the Special Investigations Division of the DA's office, which is responsible for prosecuting police misconduct cases. And here's what they told me: that in the 7 years leading up to this trial, 1987 to 1994, Darden tried one case and one case only. It was a misdemeanor case, wasn't even a felony case, and he lost it. It's the 39th and Dalton Street case. 39th and Dalton. There was a duplex there that was believed to be a crack house, and the police went in there and trashed it looking for crack, and they were prosecuted for vandalism, and Darden handled it and lost that case. And if you look at his book, he mentions a lot of cases in SID, but the only case that he mentions taking to trial, if you read very closely, is the 39th and Dalton Street case. So he didn't really have a sufficient background for this.
 
 [00:48:54] Art Bell:  
 So then, what do you say? Because of color?
@@ -394,7 +394,7 @@ That that that's pretty colorful the way you articulated it there. Art, let me g
 Yes.
 
 [00:49:57] Vincent Bugliosi:  
-Okay. Let Let me just briefly tell you why why he did it. Normally, you collect blood from a suspect in a homicide case. It's a couple days later, a week later, a month later, sometimes even a couple years later, because there's no statute limitations for the crime of murder. And so it's not within hours after the murders as was the case here. Now, the the the the defense argued that he should have booked that vial of blood immediately, and he could and he could have done that. However, normally you do not get a DR number which you need to book items of evidence until the the the evidence at the crime scene has been collected by the criminalist pursuant to the search warrant. Here, that hadn't been done yet. Fung was still at Rockingham. First, he had been at Bundy collecting the evidence, and evidence is booked sequentially by number. So, if he had booked that vial, it would have been item number one. But the reason he didn't do that is he had no way of knowing what number Fung was giving to the items of evidence that he was collecting at Bundy and Rockingham, it would have messed up the whole numbering system.
+Okay. Let Let me just briefly tell you why why he did it. Normally, you collect blood from a suspect in a homicide case. It's a couple days later, a week later, a month later, sometimes even a couple years later, because there's no statute limitations for the crime of murder. And so it's not within hours after the murders as was the case here. Now, the defense argued that he should have booked that vial of blood immediately, and he could and he could have done that. However, normally you do not get a DR number which you need to book items of evidence until the evidence at the crime scene has been collected by the criminalist pursuant to the search warrant. Here, that hadn't been done yet. Fung was still at Rockingham. First, he had been at Bundy collecting the evidence, and evidence is booked sequentially by number. So, if he had booked that vial, it would have been item number one. But the reason he didn't do that is he had no way of knowing what number Fung was giving to the items of evidence that he was collecting at Bundy and Rockingham, it would have messed up the whole numbering system.
 
 [00:51:05] Art Bell:  
 Yeah, but it would have made the argument that he had carried it around and had opportunity impossible.
@@ -568,7 +568,7 @@ That's right.
 And I think that someone who was trying to blow the plane up to make some sort of a statement would have had that happen either on the ground or in front of witnesses.
 
 [01:13:03] Art Bell:  
-I, you know what I think. I, I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? The only thing you can do to an airplane from a boat is fire a shoulder-fired missile. That's it.
+I, you know what I think. I'm beginning to think the FBI believes it was a missile. They're all over Long Island right now, checking with people, renting boats, and all the rest of it. Now, why would they be doing that? The only thing you can do to an airplane from a boat is fire a shoulder-fired missile. That's it.
 
 [01:13:19] Caller 1 (Wayne):  
 Well, I see your point. Certainly, I hope that that black box winds up surfacing and can give some some information.
@@ -592,7 +592,7 @@ Well, we should. Thank you very much. The testimony that I find most credible of
 I think the government knows what happened.
 
 [01:14:51] Art Bell:  
-I don't want to believe that. I know a lot of people. There's even people out there right now who're saying the government did it. I'm not one of those people, and I don't want to believe that. And I don't believe it, really, that they did it. Now, do they know what really happened? Yes, I think it's entirely possible that they know what happened. Now I understand they're not going to release to the public information until they're reasonably sure, until they've got good evidence in hand. But thus far, the way the the public statements, even at the highest level, even up at Panetta's level, they're all mixed up, and it's not exactly inspiring confidence in people like like me. I don't know about you, Wildcard Line. You're on the air. Hello.
+I don't want to believe that. I know a lot of people. There's even people out there right now who're saying the government did it. I'm not one of those people, and I don't want to believe that. And I don't believe it, really, that they did it. Now, do they know what really happened? Yes, I think it's entirely possible that they know what happened. Now I understand they're not going to release to the public information until they're reasonably sure, until they've got good evidence in hand. But thus far, the way the public statements, even at the highest level, even up at Panetta's level, they're all mixed up, and it's not exactly inspiring confidence in people like like me. I don't know about you, Wildcard Line. You're on the air. Hello.
 
 [01:15:39] Caller 3:  
 Hello.
@@ -702,7 +702,7 @@ Yeah. Well, you know, the man usually looks pretty good when he's on TV.
 Mm-hmm.
 
 [01:23:00] Caller 4 (Anne):  
-He looked awful. He looked devastated. He looked horrified. And I've been thinking about it ever since. And I, I, I'm speculating now. Could they have received some kind of threat afterwards. Could the White House have received a threat like this? Is what we can do to you if you don't do as we say?
+He looked awful. He looked devastated. He looked horrified. And I've been thinking about it ever since. And I'm speculating now. Could they have received some kind of threat afterwards. Could the White House have received a threat like this? Is what we can do to you if you don't do as we say?
 
 [01:23:32] Art Bell:  
 Or maybe something like this could have been Air Force One.
@@ -990,7 +990,7 @@ I guess I won't be taking my dog out.
 All right. Thank you very much for the call, Parkland. All right, Parkland, Florida. Well, let's see. It's sixty to seventy. How long would it take to get from Fort Lauderdale to Parkland? Be long. East of the Rockies, you're on the air. Hello.
 
 [01:43:20] Caller 11:  
-Yes, I'd like to make comment on the the downing.
+Yes, I'd like to make comment on the downing.
 
 [01:43:24] Art Bell:  
 Yes, sir. Where are you?
@@ -1488,7 +1488,7 @@ This is Ron. I'm in Jacksonville, North Carolina.
 Yes, hi, Ron. How are you doing?
 
 [02:04:38] Caller 18 (Ron):  
-Pretty good. Okay, two things on on this downing of the plane.
+Pretty good. Okay, two things on this downing of the plane.
 
 [02:04:43] Art Bell:  
 Yes.
@@ -2732,7 +2732,7 @@ Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that ju
 All right. Try to soundtrack here.
 
 [03:04:22] Caller 32 (Steve):  
-Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the the missile. I honestly thought of Independence Day.
+Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the missile. I honestly thought of Independence Day.
 
 [03:04:38] Art Bell:  
 All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. but I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
@@ -2816,7 +2816,7 @@ Now, I'm not real good at calculating stuff, but what do you suppose the odds ar
 Certainly not one that kind of comes from the ground, but certainly one coming from above that might be true.
 
 [03:15:20] Art Bell:  
-You know, but sir, but sir, the testimony is from 100 people. It came from the ground. I mean, I, I'm sorry. Your theory is sounds cool, but it came from the ground.
+You know, but sir, but sir, the testimony is from 100 people. It came from the ground. I mean, I'm sorry. Your theory is sounds cool, but it came from the ground.
 
 [03:15:32] Caller 35 (Gary):  
 Well, if it came from the ground, I don't think it could be a meteor. But certainly, I think it's worth considering that
@@ -2858,7 +2858,7 @@ Okay. All right.
 I've been living in Pulaski all my life, and I just found out something in the newspaper today. They had a Klan march down here. They have them all the time, and I just found out that Pulaski was the, I guess the place where it all started at, and I didn't even know that. And I just wonder if you knew anything about it.
 
 [03:17:22] Art Bell:  
-No, sir. You're saying Pulaski is the the birthplace of it. The birthplace of the Klan. Of the Klan.
+No, sir. You're saying Pulaski is the birthplace of it. The birthplace of the Klan. Of the Klan.
 
 [03:17:28] Caller 36 (Kevin):  
 I didn't know nothing about it.
@@ -3068,7 +3068,7 @@ It's a great phone anyway.
 Oh, I love it. Look,
 
 [03:23:49] Caller 39:  
-There's nothing like it. There isn't. And the the the way I got through was by the redial. It has the greatest redial in the world.
+There's nothing like it. There isn't. And the way I got through was by the redial. It has the greatest redial in the world.
 
 [03:23:58] Art Bell:  
 It does indeed. You push it does. Thank you, sir.

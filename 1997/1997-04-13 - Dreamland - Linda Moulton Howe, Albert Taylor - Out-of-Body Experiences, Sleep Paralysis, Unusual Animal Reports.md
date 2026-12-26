@@ -310,7 +310,7 @@ Oh yes, definitely,
 Definitely. So, are you meeting other soul travelers, or are you meeting spirits that are sharing the astral plane with anybody who's traveling?
 
 [00:44:45] Albert Taylor:  
-Well, I haven't run into too many soul travelers. I'd say maybe I can count them on on one hand and on two fingers.
+Well, I haven't run into too many soul travelers. I'd say maybe I can count them on one hand and on two fingers.
 
 [00:44:50] Art Bell:  
 Really?
@@ -325,7 +325,7 @@ These entities.
 Well, in in the beginning, it was very difficult. I'll have to talk about this one. That is the one that I've been having most of my experiences with. This entity presents himself as a male, even though I don't think that gender has anything to do with the spirit body.
 
 [00:45:14] Albert Taylor:  
-In the beginning, it was very very difficult for me to look at this this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it it doesn't have strong features like we do, like eyebrows. The the thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped.
+In the beginning, it was very very difficult for me to look at this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it it doesn't have strong features like we do, like eyebrows. The the thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped.
 
 [00:45:48] Art Bell:  
 Do you see it as a full physical entity?
@@ -661,7 +661,7 @@ Okay, you mean the physical traveling?
 No, no, I mean traveling to the realm where spirits reside. Okay, you call it heaven. I don't know.
 
 [01:14:41] Albert Taylor:  
-Okay, that's you know, you don't go anywhere. It's not like you go out to heaven or go out to a different neighborhood because everything that exists, all the different realities, exist right here and now. It's like water and water and mud. It pumps the water permeates the dirt, creating mud. The astral plane or the higher planes permeates the physical plane completely. So what it is is you're turning your thoughts and you're focusing your thoughts toward another, a higher reality. When you do that, you cease to be able to perceive the physical plane, and then all of a sudden, a new physical or new spiritual environment becomes more evident. So it it's here in the now. It's right here, everywhere around us. Don't go
+Okay, that's you know, you don't go anywhere. It's not like you go out to heaven or go out to a different neighborhood because everything that exists, all the different realities, exist right here and now. It's like water and water and mud. It pumps the water permeates the dirt, creating mud. The astral plane or the higher planes permeates the physical plane completely. So what it is is you're turning your thoughts and you're focusing your thoughts toward another, a higher reality. When you do that, you cease to be able to perceive the physical plane, and then all of a sudden, a new physical or new spiritual environment becomes more evident. So it's here in the now. It's right here, everywhere around us. Don't go
 
 [01:15:26] Art Bell:  
 Somewhere. It's all here. Yeah, all these different planes
@@ -909,7 +909,7 @@ Hello. How are you?
 I'm fine.
 
 [01:35:25] Caller 1:  
-The comment I had was it wasn't necessarily toward Albert or toward you. I just thought I would throw this out. I've been intrigued by this this subject for years, and for most of my life had never had an experience. I've had friends that have done it, and I've kind of looked at it tongue in cheek and thought, yeah, right. About three oh, probably four years ago, I was laying in my bed in that state you two have been talking about, kind of asleep, kind of awake. My wife was in the front room nursing a baby, our baby. Anyway, I suddenly noticed that I was I was I was floating out of my body, and my first thought was, wow, this is cool. I finally done it. At that instant, some force hit me. It was like a linebacker or a train or something, and just slammed me. I flew through two walls into another room and landed on the floor, sitting against the wall. Wow! And as I was sitting there, I kind of looked up and I noticed two very malevolent feeling beings descending from the ceiling.
+The comment I had was it wasn't necessarily toward Albert or toward you. I just thought I would throw this out. I've been intrigued by this subject for years, and for most of my life had never had an experience. I've had friends that have done it, and I've kind of looked at it tongue in cheek and thought, yeah, right. About three oh, probably four years ago, I was laying in my bed in that state you two have been talking about, kind of asleep, kind of awake. My wife was in the front room nursing a baby, our baby. Anyway, I suddenly noticed that I was I was I was floating out of my body, and my first thought was, wow, this is cool. I finally done it. At that instant, some force hit me. It was like a linebacker or a train or something, and just slammed me. I flew through two walls into another room and landed on the floor, sitting against the wall. Wow! And as I was sitting there, I kind of looked up and I noticed two very malevolent feeling beings descending from the ceiling.
 
 [01:36:20] Albert Taylor:  
 Wow!
@@ -1097,7 +1097,7 @@ Right.
 In that vivid state.
 
 [01:45:59] Art Bell:  
-That's that's right. West of the Rockies, you're on the air with Albert Taylor. Hi.
+That's right. West of the Rockies, you're on the air with Albert Taylor. Hi.
 
 [01:46:03] Caller 4 (John):  
 Hi. This is John from Seattle.
@@ -1282,7 +1282,7 @@ Yes,
 You would have to know her personally, and she would have to have left some kind of major imprint on you, or impression on you, because when you're out of body, you don't think like you're thinking right now. The only things that matter are the things that really touch your heart.
 
 [02:05:19] Art Bell:  
-All right, that's a good answer. That's a good answer. I just had to ask. And there's there's one other question. This comes from Daryl in Los Angeles.
+All right, that's a good answer. That's a good answer. I just had to ask. And there's one other question. This comes from Daryl in Los Angeles.
 
 [02:05:27] Art Bell:  
 Huh. Has has Albert ever been tempted not to come back?
@@ -1492,7 +1492,7 @@ Mm-hmm.
 They can see objects and see things remotely. Now, maybe there's something different in the discipline, but it seems like all of you are using the same higher plane. Is that fair? Well,
 
 [02:14:22] Albert Taylor:  
-Yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It it may be different stages of the same thing.
+Yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It it may be different stages of the same thing.
 
 [02:14:51] Albert Taylor:  
 You know, you can go from shifting from that to actually projecting there astrally, or or depending on how you how much you're capable of concentrating, you may be able to to actually leave the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
@@ -1786,7 +1786,7 @@ Regarding Area 51, I got a secret clearance for the last 20 years, so there's a 
 So
 
 [02:33:30] Albert Taylor:  
-There's there's a lot more than that going on that I haven't told.
+There's a lot more than that going on that I haven't told.
 
 [02:33:33] Art Bell:  
 And I suspect if you did talk about that stuff, you would be in violation of your security. I have yes,

@@ -73,7 +73,7 @@ Mm-hmm.
 And it's been scientifically proven, as far as what I can see, quite a few times. I know that Madeleine Albright in the War Department know about it.
 
 [00:15:36] Art Bell:  
-Well, I look, I'm hey, listen, thank you very much. I'd be the last person to say it couldn't be done, but I have not decided to do it with regard to the Yugoslavian disaster. What the hell's wrong with us anyway? We we didn't have an entrance strategy. We don't have an exit strategy, and near as I can tell, we barely have a strategy. And what was this thing in the Senate? What the hell? In the Senate, they're trying to vote to give the president power that he now doesn't have to introduce ground troops, and they voted it down. And it was the president's enemies that were trying to give him the power. Now, maybe I'm beginning to lose touch a little bit with American politics. God knows I've tried, but I, you know, that doesn't quite add up to me. Why? Why would why would the Congress and the Senate try and vote a power to the president that he really did didn't want? In other words, ground troops, in ground troops, not in who knows the president whether he ultimately lies, which you know he does a lot of and puts ground troops in or not. Let's think about this a little bit. The last thing you would think you would want would be ground troops in this conflict. Then you can really turn it into a Vietnam, huh? Which, in the air, it damn near is now. So they're trying to. They were actually trying to, and got close too. They almost had their two thirds. And if they had made their two thirds, the president would have had authorization to do something he says he doesn't want to do. Put ground troops in. So I'm I'm completely lost. The process of politics. What's going on with this?
+Well, I look, I'm hey, listen, thank you very much. I'd be the last person to say it couldn't be done, but I have not decided to do it with regard to the Yugoslavian disaster. What the hell's wrong with us anyway? We we didn't have an entrance strategy. We don't have an exit strategy, and near as I can tell, we barely have a strategy. And what was this thing in the Senate? What the hell? In the Senate, they're trying to vote to give the president power that he now doesn't have to introduce ground troops, and they voted it down. And it was the president's enemies that were trying to give him the power. Now, maybe I'm beginning to lose touch a little bit with American politics. God knows I've tried, but I, you know, that doesn't quite add up to me. Why? Why would why would the Congress and the Senate try and vote a power to the president that he really did didn't want? In other words, ground troops, in ground troops, not in who knows the president whether he ultimately lies, which you know he does a lot of and puts ground troops in or not. Let's think about this a little bit. The last thing you would think you would want would be ground troops in this conflict. Then you can really turn it into a Vietnam, huh? Which, in the air, it damn near is now. So they're trying to. They were actually trying to, and got close too. They almost had their two thirds. And if they had made their two thirds, the president would have had authorization to do something he says he doesn't want to do. Put ground troops in. So I'm completely lost. The process of politics. What's going on with this?
 
 G.D. War, and that's what it is—a war. I wonder how many we've killed with our bombs. I mean, there have been people dying on all sides when you drop bombs. People inevitably get killed. I'm Art Bell, and I'm back.
 
@@ -126,7 +126,7 @@ No, I can't. I can't. I cannot let you give it out.
 Well, it's USGS.
 
 [00:26:15] Art Bell:  
-Well, even so, I'm. I'm sorry. I thank you. Thank you very much for the call. But I don't let. Let me tell you why. The bottomless pit, huh? Now, it's not that I doubt your word, sir. That something horrid is coming up from down below. It may well be, but unfortunately, if you were to give out an address, it might well be something X-rated or whatever, I've had that unfortunate experience before. I'd be glad to talk to you more about this, but you're going to have to privately, you know, email me or, or fax me or something or another, and I'll take a look. If it's kosher, I'll put it on. But it does remind me that tomorrow night Bonnie Crystal's going to be here. She's a ham operator, and she's a spelunker who goes down 10,000 feet under the ground. 10,000 feet, and I'm I'm kind of looking forward to that one, frankly. These things, these these surgery things. Everybody, stand back! I lost my contact lens. East of the Rockies, you're on the air.
+Well, even so, I'm. I'm sorry. I thank you. Thank you very much for the call. But I don't let. Let me tell you why. The bottomless pit, huh? Now, it's not that I doubt your word, sir. That something horrid is coming up from down below. It may well be, but unfortunately, if you were to give out an address, it might well be something X-rated or whatever, I've had that unfortunate experience before. I'd be glad to talk to you more about this, but you're going to have to privately, you know, email me or, or fax me or something or another, and I'll take a look. If it's kosher, I'll put it on. But it does remind me that tomorrow night Bonnie Crystal's going to be here. She's a ham operator, and she's a spelunker who goes down 10,000 feet under the ground. 10,000 feet, and I'm kind of looking forward to that one, frankly. These things, these these surgery things. Everybody, stand back! I lost my contact lens. East of the Rockies, you're on the air.
 
 [00:27:34] Caller 3:  
 Yes, hey, Art.
@@ -198,7 +198,7 @@ Yep.
 Well, I just say, you know, I said it's good to have you back, and I really enjoyed Hilly.
 
 [00:28:30] Art Bell:  
-I'm, I'm glad, and I want to again, I want to thank Hilly for doing that. There'll be some more of Hilly as I sort of take a day off here and there.
+I'm glad, and I want to again, I want to thank Hilly for doing that. There'll be some more of Hilly as I sort of take a day off here and there.
 
 [00:28:37] Caller 3:  
 Yeah, well, you're doing a good job.
@@ -252,7 +252,7 @@ I know. I know.
 I'm on the knoll.
 
 [00:30:09] Art Bell:  
-You're you're on the grassy knoll.
+You're on the grassy knoll.
 
 [00:30:11] Caller 5:  
 Yeah, I am.

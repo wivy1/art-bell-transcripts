@@ -68,7 +68,7 @@ Well, we travel all the time, and most of our travels are after the show at nigh
 Thank you, Gator.
 
 [00:05:39] Willie Nelson:  
-He's he's got you on, you know, and he's even got all your schedules, and he looks up where you are. I mean, on what frequency in this town, in that town?
+He's got you on, you know, and he's even got all your schedules, and he looks up where you are. I mean, on what frequency in this town, in that town?
 
 [00:05:48] Art Bell:  
 Sure.
@@ -194,7 +194,7 @@ Okay.
 And went on. You know, he never thought it, but anyway, we went over there to do this Christmas show with John and June, and we had a lot of fun. And we decided maybe when John came back, he was going to do an album, so he wanted me to go in and sing some songs with him. So then we got in there, and Waylon and Kris showed up, Johnny Rodriguez, and we started recording.
 
 [00:16:29] Art Bell:  
-The Highwayman, the lead song. That's that's about reincarnation.
+The Highwayman, the lead song. That's about reincarnation.
 
 [00:16:33] Willie Nelson:  
 Yeah.
@@ -313,7 +313,7 @@ Well, so then why are we so far out of our minds that we're allowing these indus
 Of course we are, and I think that there's a few positive things that have been happening. California and Arizona, you know, came with some initiatives that passed, and the people there are are beginning to really snap to what's going on and the big conspiracy over the last 50 years, the wool that they pulled over everyone's eyes, just to protect the petrochemical industry. Everything that was made out of hemp is now being made out of plastic.
 
 [00:26:07] Art Bell:  
-Yeah, that's right. I guess that's that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I, I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, twelve, thirteen years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and and then he's in trouble.
+Yeah, that's right. I guess that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I, I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, twelve, thirteen years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and and then he's in trouble.
 
 [00:26:50] Willie Nelson:  
 That I'm sure that's happened. Just because he was lied to and he couldn't believe what he'd been told anymore.
@@ -355,7 +355,7 @@ Yeah, that's right.
 And it's being really dishonest. But so what's new?
 
 [00:29:43] Art Bell:  
-Yeah, that is in fact that's that's almost worth asking about too. I used to talk about politics, you know, a lot, and I was very involved and very much an activist. And it seems like in the last several years, maybe two or three years. All of a sudden, everything they're talking about in Washington, or most of what they're talking about in Washington, isn't or arguing about in Washington isn't even relevant to our lives. I mean, they're academic, I'm right, you're right, left, right arguments that just aren't relevant to our immediate lives anymore. And so, I kind of stopped talking about politics as much as I used to. It just is not important. I mean, it is important if they ever really did anything important.
+Yeah, that is in fact that's almost worth asking about too. I used to talk about politics, you know, a lot, and I was very involved and very much an activist. And it seems like in the last several years, maybe two or three years. All of a sudden, everything they're talking about in Washington, or most of what they're talking about in Washington, isn't or arguing about in Washington isn't even relevant to our lives. I mean, they're academic, I'm right, you're right, left, right arguments that just aren't relevant to our immediate lives anymore. And so, I kind of stopped talking about politics as much as I used to. It just is not important. I mean, it is important if they ever really did anything important.
 
 [00:30:34] Willie Nelson:  
 Yeah, if if the government acted and worked the way that we all thought it was was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
@@ -469,7 +469,7 @@ Them. Yeah, indeed, God bless them. Listen, country music in general. What's hap
 Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one 50 years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
 
 [00:35:11] Art Bell:  
-So that means there's a lot of new blood coming in. In other words, there's there's another Willie Nelson out out there somewhere.
+So that means there's a lot of new blood coming in. In other words, there's another Willie Nelson out out there somewhere.
 
 [00:35:18] Willie Nelson:  
 I hope not. Well, there's the you know somewhere out there. There's you know a whole lot of guys headed toward Nashville. You know, with a pickup truck full of songs. Some of them will be great.
@@ -493,7 +493,7 @@ That's weird, huh?
 Yeah, absolutely. Basically, the same thing happened to my career when I left Nashville and sort of gave up and decided that maybe you know, singing career of traveling around the world wasn't for me. So I moved back to Texas and well, you know, I'm just going to play where I want to play and do what I want to do and not really care what happens. And all of a sudden, everything started happening.
 
 [00:37:20] Art Bell:  
-Yeah, I don't, I don't understand that. It's, it's like when you relax and you don't give a damn, then then it all just flows and it all happens. Yeah,
+Yeah, I don't, I don't understand that. It's like when you relax and you don't give a damn, then then it all just flows and it all happens. Yeah,
 
 [00:37:29] Willie Nelson:  
 You play golf?
@@ -601,7 +601,7 @@ I paid them, yeah.
 Yeah. So there's your answer, wherever you are out there. Now, ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
 
 [00:45:15] Willie Nelson:  
-That guitar is a Martin classical guitar, and I've had it for about 35 years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
+That guitar is a Martin classical guitar, and I've had it for about 35 years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
 
 [00:45:56] Art Bell:  
 No, is it is it one of those things that I mean, like if all of a sudden you didn't have it, would that be real bad?
@@ -1362,7 +1362,7 @@ Yeah.
 All right.
 
 [01:12:45] Art Bell:  
-See there, you are, Willie. That's that's what I mean. When I said it's like you're an institution, that's what I meant. People like that. People who are going to play your music at their funeral, that kind of thing. That's If you stop and think about it, which I think it's better not to do, because it'll get to you after a while. But that's you know, it's like a lot of responsibility, huh?
+See there, you are, Willie. That's what I mean. When I said it's like you're an institution, that's what I meant. People like that. People who are going to play your music at their funeral, that kind of thing. That's If you stop and think about it, which I think it's better not to do, because it'll get to you after a while. But that's you know, it's like a lot of responsibility, huh?
 
 [01:13:10] Willie Nelson:  
 Well,
@@ -1527,7 +1527,7 @@ Well, here's what I think. I we agree the change is going on, but I don't know i
 Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't we haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's eight million people gone.
 
 [01:18:06] Art Bell:  
-Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.
+Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.
 
 [01:18:46] Willie Nelson:  
 So
@@ -1779,7 +1779,7 @@ Well, record this and play it back in your log house.
 Oh, I'm going to. I am recording it. But I wanted to ask you one little question. How come is it that all of your, what I think is your very best music, never became big hits?
 
 [01:26:55] Art Bell:  
-Well, that's that's subjective question, but it's a fair question. Like.
+Well, that's subjective question, but it's a fair question. Like.
 
 [01:27:00] Caller 13:  
 The sound in your mind is my favorite one.
@@ -2287,7 +2287,7 @@ Willie, he thinks I am the Antichrist.
 Well, you've murdered your body count's piling up. You can't say that you this decency, morality.
 
 [01:52:40] Art Bell:  
-He's he's talking about the Heaven's Gate suicides, and you are trying
+He's talking about the Heaven's Gate suicides, and you are trying
 
 [01:52:43] Caller 23 (J.C.):  
 To

@@ -221,7 +221,7 @@ Yeah, that's a very odd time. The birds shouldn't do that until the sun begins c
 Yeah, it was at least three o'clock or so. But later on that that morning, I just so happened to fall asleep in the same chair and was watching television, and a bird actually flew into the window and kind of it made a you know a thud sound and started flapping around just kind of right outside. I just thought that was kind of odd.
 
 [00:17:57] Art Bell:  
-Oh man, yeah, it is. It is a little odd, and I'll I'll tell you a story that I don't really know if I want to tell, but I'll tell. I I don't know if I believe in these things or not, but I believe that birds are harbingers. Now, I may have told this story on the air when my father died. A little bat came and landed on our porch, and I took the little guy and Ramona and I put him in the causeway between our house and the garage, and he recovered. And when dark came, he just flew away. It was very hot out there. That was one that happened just when my dad died, and then before we left on our trip that the last trip for Ramona, when we were on vacation, when it happened, the day before I left, a bird. I was out on the porch, and a bird. How odd is this at night? Came onto the porch, you know, hovering basically, and came up to my face, right up to my face, and I could feel its little wings beating on my face as it hovered there. This is a wild, you know, who who knows what, finch or what you know what some bird, and it just flapped right in my face. I could actually feel its wings up against my cheek, and I've kind of come to view these sorts of encounters since that gentleman mentioned that as as being harbingers. I don't know of good, bad, but certainly of change. Listening to that commercial with regard to shopping, that that was exactly right. I'd rather wait in the car, and I always did wait in the car. Now I'm doing all my own shopping, and I have become convinced that for whatever devious reason it might be, many stores intentionally hide certain products, making it impossible for the normal person to find in the array of possible products. I mean, if you're looking for toothpaste, there will be every kind of toothpaste. Anyway, long story. First time caller line, you're on the air. Hi.
+Oh man, yeah, it is. It is a little odd, and I'll tell you a story that I don't really know if I want to tell, but I'll tell. I I don't know if I believe in these things or not, but I believe that birds are harbingers. Now, I may have told this story on the air when my father died. A little bat came and landed on our porch, and I took the little guy and Ramona and I put him in the causeway between our house and the garage, and he recovered. And when dark came, he just flew away. It was very hot out there. That was one that happened just when my dad died, and then before we left on our trip that the last trip for Ramona, when we were on vacation, when it happened, the day before I left, a bird. I was out on the porch, and a bird. How odd is this at night? Came onto the porch, you know, hovering basically, and came up to my face, right up to my face, and I could feel its little wings beating on my face as it hovered there. This is a wild, you know, who who knows what, finch or what you know what some bird, and it just flapped right in my face. I could actually feel its wings up against my cheek, and I've kind of come to view these sorts of encounters since that gentleman mentioned that as as being harbingers. I don't know of good, bad, but certainly of change. Listening to that commercial with regard to shopping, that that was exactly right. I'd rather wait in the car, and I always did wait in the car. Now I'm doing all my own shopping, and I have become convinced that for whatever devious reason it might be, many stores intentionally hide certain products, making it impossible for the normal person to find in the array of possible products. I mean, if you're looking for toothpaste, there will be every kind of toothpaste. Anyway, long story. First time caller line, you're on the air. Hi.
 
 [00:20:24] Caller 4 (Nick):  
 Hey, Art. How are you?
@@ -296,10 +296,10 @@ Yeah, cats don't like closed doors.
 I'm going to send you a video of all the things he can do, he does so many things. I've rolled a ball to him, and he rolls it back to me sometimes. And he's fickle, you know. It depends on if he's in the mood. If he's in the mood, if he's in the mood, he'll come up to me and he wants me to open all the drawers and all the doors so he can show me he can close them. If he's
 
 [00:23:29] Art Bell:  
-In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
+In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 6:  
-Hello, Art. What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The the first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
+Hello, Art. What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
 
 [00:25:21] Art Bell:  
 I think an invasion?
@@ -323,7 +323,7 @@ I.
 Five hundred years ago.
 
 [00:25:28] Caller 6:  
-Well, you know, I I it certainly it came from across the seas. I mean, the the people who were living here 500 years ago, and for much time before that, were people who recognized that the earth was here, that that we were interconnected with it, and to that they were not all perfect people either, but they recognized that there was that that we had to take care of everything, that take care of it for the next seven generations.
+Well, you know, I I it certainly it came from across the seas. I mean, the people who were living here 500 years ago, and for much time before that, were people who recognized that the earth was here, that that we were interconnected with it, and to that they were not all perfect people either, but they recognized that there was that that we had to take care of everything, that take care of it for the next seven generations.
 
 [00:25:59] Art Bell:  
 Well, we're not doing a real good job at the moment.
@@ -431,7 +431,7 @@ Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with
 I would imagine.
 
 [00:32:07] Caller 8 (Jeff):  
-Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
+Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
 All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
@@ -1052,7 +1052,7 @@ Between what's good and what's bad.
 I agree.
 
 [01:08:24] Rama P. Coomaraswamy:  
-And you know, we can't measure that. We can't put our finger on it. We can't look and see what the DNA has. So there is something, as it were, that deals with the the mystery of life. Science cannot produce life. It can certainly work with life and change things.
+And you know, we can't measure that. We can't put our finger on it. We can't look and see what the DNA has. So there is something, as it were, that deals with the mystery of life. Science cannot produce life. It can certainly work with life and change things.
 
 [01:08:52] Art Bell:  
 Good point.
@@ -1079,7 +1079,7 @@ Aha.
 I don't know how you go about measuring love.
 
 [01:09:49] Art Bell:  
-Oh, I don't either. I don't either. There was a a movie which gave me a great line, and I will usually line somebody up for the the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
+Oh, I don't either. I don't either. There was a movie which gave me a great line, and I will usually line somebody up for the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
 
 [01:10:17] Rama P. Coomaraswamy:  
 Well, I agree with you. So the problem that's the problem of dealing with someone who says that they love love something. I think Augustine speaks about the fact that some people love cockfights, and you know that that you can love something that's not good. Now, of course, someone will immediately say, "Oh, cockfights are wonderful."
@@ -1727,7 +1727,7 @@ Well, I didn't quite get the question.
 Oh, oh! The question was simple. It was, do you feel that there are a few select men on earth that know when the last days will be?
 
 [01:53:31] Rama P. Coomaraswamy:  
-Well, I can tell you that the the old church forbids anyone to give a date to that, because I think simply on practical grounds they got tired of people saying the world's going to end on such and such a time, and the world went on existing after that time.
+Well, I can tell you that the old church forbids anyone to give a date to that, because I think simply on practical grounds they got tired of people saying the world's going to end on such and such a time, and the world went on existing after that time.
 
 [01:53:50] Art Bell:  
 Yes, but his question, I believe, went to whether there is, in fact, any man on earth, within the church or out, that would have actually know that information.
@@ -2195,7 +2195,7 @@ What was the first part again?
 What is the Society of Saint Pius the Tenth Mass? Is that licit?
 
 [02:14:12] Rama P. Coomaraswamy:  
-It's not licit, but it's in most in many cases it's valid. The the problem is that not all the priests in the society have been conditionally reordained, and so if a non-conditionally reordained priest says the Mass of John XXIII, which is the Mass that they use, it would not be either valid or licit. Do I think that John Paul II's excommunication of the bishops is valid?
+It's not licit, but it's in most in many cases it's valid. The problem is that not all the priests in the society have been conditionally reordained, and so if a non-conditionally reordained priest says the Mass of John XXIII, which is the Mass that they use, it would not be either valid or licit. Do I think that John Paul II's excommunication of the bishops is valid?
 
 What
 
@@ -2407,7 +2407,7 @@ Can you hear me?
 Oh yeah.
 
 [02:27:46] Caller 30 (Jeff):  
-Oh yeah. Yeah. Well, that's that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the churches being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
+Oh yeah. Yeah. Well, that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the churches being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
 
 [02:28:04] Art Bell:  
 All right, caller, I've got to cut you off because we're out of time anyway. Father, your book is available. I take it on Amazon, probably in all the usual places.

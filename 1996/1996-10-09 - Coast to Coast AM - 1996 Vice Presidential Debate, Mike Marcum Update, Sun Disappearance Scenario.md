@@ -757,7 +757,7 @@ Well, I disagree
 With him because when he called, I don't. Well, he's always on one candidate, and then he's so anti-Clinton, and I don't think he has an open mind about Clinton. Which, unfortunately, I voted for Clinton, but I just didn't like him and Bush.
 
 [01:09:20] Art Bell:  
-Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on on Clinton blinded him to what was going on in his in his own beloved party, and I'll just leave it at that.
+Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on Clinton blinded him to what was going on in his in his own beloved party, and I'll just leave it at that.
 
 [01:09:36] Caller 11 (Pablo):  
 Well, thing about Pat Buchanan and like Jesse Jackson and guys like that, Jerry Brown. Those guys, I mean, they're smart as anything, but they just don't know. Like Clinton, and with the debate other day, he was cool, he was calm. You know, he just knows when to say, when to shut up, and not when they when to talk. You know, crazy. The other day, with the other night in the debate, when Dole said, "Well, I'm not going to mention anything about Whitewater," I thought that was kind of a cheap shot. Well, if you're going to bring that up, you might as well go go after him because you know it just. And then the next day, a couple days yesterday, calls him a bozo, and he said he wasn't going to do his name calling. I just don't, you know, get the guy is just I don't know. Dole is, you know, he's two weeks to the election, and you should watch every single word he says.

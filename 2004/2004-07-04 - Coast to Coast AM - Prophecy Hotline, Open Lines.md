@@ -2473,7 +2473,7 @@ Yes,
 And we must affect our future in the present. And you know how we think and feel and believe is our greatest means to do that. And to me, you know, I see things positive happen. I think I see that we're going to go through a lot of turmoil, a lot of change, a lot of challenge.
 
 [02:23:49] Art Bell:  
-Well, one of the things he said, sir, was that he we should put ourselves. Essentially, he said we should put ourselves in the shoes of the terrorists and see things as they see them and understand them, perhaps as we understand them, and that goes a little far for me. I, I'm still very reptilian-like, and as I'm sure you could gather from listening, and I see these people as single-minded, wanting to not deal with us nor change our policies, but kill us, just kill us.
+Well, one of the things he said, sir, was that he we should put ourselves. Essentially, he said we should put ourselves in the shoes of the terrorists and see things as they see them and understand them, perhaps as we understand them, and that goes a little far for me. I'm still very reptilian-like, and as I'm sure you could gather from listening, and I see these people as single-minded, wanting to not deal with us nor change our policies, but kill us, just kill us.
 
 [02:24:21] Caller 35:  
 Art, you know the old saying that sunlight is the greatest disinfectant, right?

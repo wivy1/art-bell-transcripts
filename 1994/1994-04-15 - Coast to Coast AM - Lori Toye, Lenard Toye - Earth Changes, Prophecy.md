@@ -1762,7 +1762,7 @@ When do you expect these events to take place?
 [01:47:44] Lori Toye:  
 Well, interesting enough, and I'm glad you brought you asked that question because I think we're living in that time right now. Art and I were discussing about a meteorite that almost hit the planet in 1992, and I've often wondered was that the meteorite that they were speaking about?
 
-and when you look at the prophecies on the map, we've had many of the earthquakes that they've spoken about in California. We've had this this horrifically cold winter this year in the Northeast, which is part of the prophecies, and then on top of it, the tremendous flooding of the Midwest, which are indicated in the prophecies.
+and when you look at the prophecies on the map, we've had many of the earthquakes that they've spoken about in California. We've had this horrifically cold winter this year in the Northeast, which is part of the prophecies, and then on top of it, the tremendous flooding of the Midwest, which are indicated in the prophecies.
 
 Now, the next event that we'd look for, if there's a timing and delivery of these prophecies, literally as they happen, would be some sort of earthquake activity in the Pacific Northwest.
 

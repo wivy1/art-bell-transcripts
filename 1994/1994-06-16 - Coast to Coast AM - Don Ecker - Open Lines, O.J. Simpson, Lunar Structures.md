@@ -1831,7 +1831,7 @@ A little more distressing news here in Reno. We're in the middle of a massive ch
 Oh, out of her out of out of her home.
 
 [01:33:28] Caller 21 (Mark):  
-Her mother went to take a shower and she was gone. When she got back, they decided to to look around for about 24 hours before calling police. Now it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
+Her mother went to take a shower and she was gone. When she got back, they decided to look around for about 24 hours before calling police. Now it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
 
 [01:33:53] Art Bell:  
 Good good luck. Good luck.

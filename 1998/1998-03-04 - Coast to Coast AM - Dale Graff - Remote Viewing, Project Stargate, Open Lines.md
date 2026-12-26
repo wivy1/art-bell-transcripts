@@ -215,7 +215,7 @@ Vince in Chicago with what must be a demon dialer. You sure managed to get on, V
 Oh yeah, me and Fritz in Phoenix. We know our way around.
 
 [00:28:35] Art Bell:  
-You have the secrets. Yes. What's what's on your mind?
+You have the secrets. Yes. What's on your mind?
 
 [00:28:38] Caller 3 (Vince):  
 I really enjoyed Cynthia Turnage last night. She was really very interesting.
@@ -1562,7 +1562,7 @@ Well, again, you're using the term remote viewing. I like to be broader here and
 All right.
 
 [02:18:06] Dale Graff:  
-Maybe it's not connected to that. So it's it's somehow feelings or accessing perceptions from within. Yes, I think it is, but we need to be very careful on the interpretation. And from what I've seen over the looking at the historical nature of mankind, people think they have a good interpretation, and it's not exactly, or it can be bent by the culture you're living in. I think fundamentally, we can sense aspects of truth. How specific we can get that, how well we can understand that, and put it into contemporary language-that's a challenge. And I think we have problems there, but at least we can try.
+Maybe it's not connected to that. So it's somehow feelings or accessing perceptions from within. Yes, I think it is, but we need to be very careful on the interpretation. And from what I've seen over the looking at the historical nature of mankind, people think they have a good interpretation, and it's not exactly, or it can be bent by the culture you're living in. I think fundamentally, we can sense aspects of truth. How specific we can get that, how well we can understand that, and put it into contemporary language-that's a challenge. And I think we have problems there, but at least we can try.
 
 [02:18:48] Art Bell:  
 Well, his question was a good one, and basically, though we play with words, your answer is broadly yes.
@@ -1811,7 +1811,7 @@ Yeah, right. I'm not saying it didn't happen. It probably did. I just don't know
 Four. Good enough. All right, Dale. Hold on. We are at the bottom of the hour. Time is definitely flying. My guest is Dale Graff. He is the man who coined the term Operation Stargate. He's got a book, and we'll tell you about it again. It's called Tracks in the Psychic Wilderness. It is available nationwide. You're going to see it at your bookstore. If not, we are going to get a phone number for you. So just hang in there.
 
 [02:34:00] Art Bell:  
-This is Crystal, of course. Great to be with you. Dale Graff is my guest, and I'm on his website. And I, you know, it says Dale Graff, Dale E. Graff, facilitator and author, is a physicist. Now, I didn't know that until now, and a former director of Project Stargate, the government program that investigated remote viewing phenomena, and I must tell you that at the top of his website, he has one of the most beautiful photographs I've ever seen in my whole life. It's it's just a photograph of the clouds with the sun streaming through. You've got to see it. It's on his website. If you go to mine, he's going to take a lot of hits. I hope I hope it holds up. But if you go up to my website, www.artbel—www.artbell.com. Just scroll down to the guest area. Click on Dale's name. Boy, what a ride you're in for! Visually, it's worth the ride. Go take a look. Hey, Dale, who put your website together? It's beautiful.
+This is Crystal, of course. Great to be with you. Dale Graff is my guest, and I'm on his website. And I, you know, it says Dale Graff, Dale E. Graff, facilitator and author, is a physicist. Now, I didn't know that until now, and a former director of Project Stargate, the government program that investigated remote viewing phenomena, and I must tell you that at the top of his website, he has one of the most beautiful photographs I've ever seen in my whole life. It's just a photograph of the clouds with the sun streaming through. You've got to see it. It's on his website. If you go to mine, he's going to take a lot of hits. I hope I hope it holds up. But if you go up to my website, www.artbel—www.artbell.com. Just scroll down to the guest area. Click on Dale's name. Boy, what a ride you're in for! Visually, it's worth the ride. Go take a look. Hey, Dale, who put your website together? It's beautiful.
 
 [02:35:05] Dale Graff:  
 Okay, that was put together by Diana Faust.
@@ -2105,7 +2105,7 @@ I do not. One of the things I have really striven very, very, very diligently on
 Told you. Anything else, caller?
 
 [02:50:09] Caller 14:  
-Well, well, my whole thing was I've I've read Psychic Warrior, yes, which is a fantastic book, and I've yet to read Mr. Graff's book, which is I'm sure. Listening to the show and Art, you have always had fantastic callers and guests, and I was just wondering as to where his the where the where Mr. Graff's credibility comes in, where you know.
+Well, well, my whole thing was I've read Psychic Warrior, yes, which is a fantastic book, and I've yet to read Mr. Graff's book, which is I'm sure. Listening to the show and Art, you have always had fantastic callers and guests, and I was just wondering as to where his the where the where Mr. Graff's credibility comes in, where you know.
 
 [02:50:34] Art Bell:  
 Well, Mr. Graff was the director of Operation Stargate. How's that? I mean,

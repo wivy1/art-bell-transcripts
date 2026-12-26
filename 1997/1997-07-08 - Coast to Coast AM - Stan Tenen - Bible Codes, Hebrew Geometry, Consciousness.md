@@ -512,7 +512,7 @@ Me too.
 But I'm not so much a coward. I don't want to look.
 
 [01:19:48] Art Bell:  
-I try to be a good person, but I understand my own limitations. I have, Stan, a lot of. For example, I believe strongly in revenge. I, I'm a very ambitious person. I'm not. I don't think that. In fact, I know that doesn't translate my case to greedy. I'm not greedy, but I am very ambitious. I want to be the very best at what I'm doing, and these are egotistical markers, I'm sure. And if I were to have that kind of experience, I'm not sure I'd come out on the other end at all whole. And so I would. I don't think I'd do it, Stan.
+I try to be a good person, but I understand my own limitations. I have, Stan, a lot of. For example, I believe strongly in revenge. I'm a very ambitious person. I'm not. I don't think that. In fact, I know that doesn't translate my case to greedy. I'm not greedy, but I am very ambitious. I want to be the very best at what I'm doing, and these are egotistical markers, I'm sure. And if I were to have that kind of experience, I'm not sure I'd come out on the other end at all whole. And so I would. I don't think I'd do it, Stan.
 
 [01:20:26] Stan Tenen:  
 Well, you may be under or overrating yourself just because you want to be the best tree you can be doesn't make you a bad tree. That's not well.
@@ -1682,7 +1682,7 @@ Yes.
 And it was like I was wondering and like I know in the book *The Late Great Planet Earth*, they're talking about how they thought that the Tower of Babel was really an astrology and stuff like that, and they didn't like the idea that they weren't-not that the tower was that high-but they were looking up at the heavens and that they were figuring all these things out, and they didn't like that. And I was just curious to your thoughts on just this kind of this teaching that knowledge is almost wrong.
 
 [02:59:56] Art Bell:  
-Well, I don't know. I'm thank you. I'm constantly at battle with myself about this. It's it's kind of like listening to Stan Tenen this morning. Knowledge wrong? I don't really feel that. I don't feel knowledge is wrong. However, I am a little bit afraid of what Stan has discovered. Does that make any sense to you? Intrigued by but afraid of, and I think it is a fear with ground. It is not a groundless fear. If you begin to understand the profound nature of what Stan has apparently discovered, having fear of it, I think, is healthy. Wildcard line, you're on the air. Good morning.
+Well, I don't know. I'm thank you. I'm constantly at battle with myself about this. It's kind of like listening to Stan Tenen this morning. Knowledge wrong? I don't really feel that. I don't feel knowledge is wrong. However, I am a little bit afraid of what Stan has discovered. Does that make any sense to you? Intrigued by but afraid of, and I think it is a fear with ground. It is not a groundless fear. If you begin to understand the profound nature of what Stan has apparently discovered, having fear of it, I think, is healthy. Wildcard line, you're on the air. Good morning.
 
 [03:00:46] Caller 14:  
 Hi, Art. How are you this morning?
@@ -1994,7 +1994,7 @@ Yeah, his exact words were, "I'm I'm peeved about that," and that really surpris
 Oh, he's always been there. Listen, I've got to run. I'm going to give you the honors because we're out of time. Show is ending, all that sort of stuff. So. You know what to do.
 
 [03:22:17] Caller 19 (Ray):  
-Uh, well, I—I'm never able to stay up this long.
+Uh, well, I'm never able to stay up this long.
 
 [03:22:20] Art Bell:  
 Really?

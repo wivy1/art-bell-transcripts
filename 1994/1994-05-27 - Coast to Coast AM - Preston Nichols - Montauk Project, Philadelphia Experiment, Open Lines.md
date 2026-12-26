@@ -1401,7 +1401,7 @@ Well, what's the question?
 Yeah, what is the question. How does this relate to my guest, sir?
 
 [01:08:46] Caller 8:  
-Well, what I'm saying is, well, you, you, you, you're talking about mind control. As as fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
+Well, what I'm saying is, well, you're talking about mind control. As as fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
 
 [01:09:00] Preston Nichols:  
 This is what a lot of people say because they're completely blind. Completely blind. What's happening? There's a lot going on. Uh huh. In fact,
@@ -2028,7 +2028,7 @@ Here's an article somebody sent me that I thought you ought to hear. It was faxe
 
 and while I'm on the subject of plugs, I've got a gun store in Las Vegas that was a sponsor for me on the, or is a sponsor for me, I should say, on the local program in Las Vegas, and it is Swift out on Blue Diamond Road. So if you're in the local area, you might take a ride down there.
 
-And the reason I say this is because I'm beginning to get upset, very upset again, about the level of gun control going on, and it is my view that purchasing a gun is a damned good way to to object to gun control. And I'll tell you right now, I went out yesterday and bought myself a couple of SKSs, and I'm glad I did. I did. I wrote. I'll tell you when I heard about this latest gun ban. I didn't swallow it. I didn't even believe it at first, and I got angry, red faced, angry. And so my reaction was, as it has been in the past, to go out and buy a gun. In this case, a couple AKS's. I couldn't resist. And it's a good way to protest.
+And the reason I say this is because I'm beginning to get upset, very upset again, about the level of gun control going on, and it is my view that purchasing a gun is a damned good way to object to gun control. And I'll tell you right now, I went out yesterday and bought myself a couple of SKSs, and I'm glad I did. I did. I wrote. I'll tell you when I heard about this latest gun ban. I didn't swallow it. I didn't even believe it at first, and I got angry, red faced, angry. And so my reaction was, as it has been in the past, to go out and buy a gun. In this case, a couple AKS's. I couldn't resist. And it's a good way to protest.
 
 Anyway, listen to this. Clinton has man arrested for unfriendly question. Bill Kelly, a Chicago conservative activist, attended Bill Clinton's town hall meeting on 7/26 of 93. He asked Clinton from the floor during the question and answer session, why he insisted upon blaming Republicans for gridlock and his proposed tax hikes, when he clearly had a Democratic majority in both houses of Congress, while Clinton didn't like the unfriendly question, and had the Secret Service agents arrest Kelly at his home later that evening, and charge Kelly with quote willfully and knowingly entering and remaining in a cordoned off and restricted area of a building where the President of the U.S. was temporarily visiting end quote.
 

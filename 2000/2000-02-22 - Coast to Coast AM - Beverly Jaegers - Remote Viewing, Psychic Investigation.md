@@ -589,7 +589,7 @@ Yes. To be accurate, I mean we've been testing this for years, both ways. We sta
 It usually is.
 
 [00:28:50] Art Bell:  
-Okay, here's here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like
+Okay, here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like
 
 [00:29:26] Art Bell:  
 That-
@@ -955,7 +955,7 @@ It was a dummy. It was a piece of pipe in a satchel.
 You know, that's the that's the story I read. All right, that you're absolutely right. I wondered about that at the time.
 
 [00:53:55] Beverly Jaegers:  
-Well, like I say, his his neck was on the line there, but this happened happened just-it went down just exactly the way I'm telling you because he could see that there was no bomb in that bag.
+Well, like I say, his neck was on the line there, but this happened happened just-it went down just exactly the way I'm telling you because he could see that there was no bomb in that bag.
 
 [00:54:07] Art Bell:  
 Yeah, but boy, talk about-I guess if you know, you know. But you're right-he had his neck out on the line there.
@@ -1336,7 +1336,7 @@ No, sir. There's quite a few cases like that. We have the I-70 killer in our are
 Unfortunately, there are just too many of those about. But no, we haven't. I'm sorry. Okay.
 
 [01:20:55] Art Bell:  
-All right. But that would be the kind of thing that you you'd be consulted about.
+All right. But that would be the kind of thing that you'd be consulted about.
 
 [01:21:00] Beverly Jaegers:  
 Normally, yes. More the single homicide more frequently than your serial killer.
@@ -1843,7 +1843,7 @@ I do want to I want to make sure. Look, people are listening tonight. They're go
 Oh, you know, I suppose you have a point. I mean, really, if if I had known and been experienced with what came washing over me, you're right. I'd have gone out and moved my car, and it wouldn't have been hit. I never thought about that, actually.
 
 [01:43:57] Beverly Jaegers:  
-Well, that's that's what happens to most people, and then they start after they've had a couple like that. They start looking for it to happen, and then of course it does because they just opened a door. You understand that?
+Well, that's what happens to most people, and then they start after they've had a couple like that. They start looking for it to happen, and then of course it does because they just opened a door. You understand that?
 
 [01:44:11] Art Bell:  
 Yes, vividly. I understand that.

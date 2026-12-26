@@ -287,7 +287,7 @@ As a matter of fact, the beginning of your book really addresses that. The UFO c
 [00:36:22] Richard Sauder:  
 Well, I address it in the only way I know, which is to say that I don't know, and I can't prove the question one way or the other. What I can demonstrate and what I have demonstrated at length and in great detail is that there are many underground installations, including from what my research has been able to divulge, a good number of them secret or classified. Their locations unknown. The agencies that operate them are unknown. How how they were built, and to what purpose exactly they're put also remain unknown.
 
-So I'm willing to entertain the possibility that some of these more unusual stories that you will hear when you read the UFO literature, and God knows I've read my my own fair amount of it. Some of these stories may have a kernel of truth in them. On the other hand, not knowing more about what goes on underground, it's hard to say one way or the other.
+So I'm willing to entertain the possibility that some of these more unusual stories that you will hear when you read the UFO literature, and God knows I've read my own fair amount of it. Some of these stories may have a kernel of truth in them. On the other hand, not knowing more about what goes on underground, it's hard to say one way or the other.
 
 Now, I have talked with a number of people now, who have alleged to have been abducted and taken to underground facilities, and they may be telling the truth about being abducted and being taken to underground facilities. Now, whether or not they were abducted by these alleged extraterrestrials or aliens, be they of the reptilian, human, or little gray persuasion, is another story.
 
@@ -660,7 +660,7 @@ From Florida.
 Florida. All right.
 
 [01:08:29] Caller 2:  
-I'm there this weekend, and I'm almost afraid to to say any more, except that I have three close relatives who were rather high officials with American Telephone Telegraph. Worked in a thing called the Filter Center in the Long Lines Division of AT&T. One was in construction, one was in personnel, and one was in technology.
+I'm there this weekend, and I'm almost afraid to say any more, except that I have three close relatives who were rather high officials with American Telephone Telegraph. Worked in a thing called the Filter Center in the Long Lines Division of AT&T. One was in construction, one was in personnel, and one was in technology.
 
 [01:08:54] Caller 2:  
 Two of them individually have explained to me in the past that there was a lot of underground construction. That all military communications during World War II went through the filter center. Nebraska, Iowa, and Illinois mostly was where the centers were, and that after World War II, other exotic things went through this filter center until the FTS of the Federal Telephone Service was built up more.
@@ -976,7 +976,7 @@ Sure, I think you have to use what works, and looking for geophysical anomalies 
 By training and by inclination, that's what we do, and that's what I did. And I dug up quite a lot of, as it turned out. I, by no means, wish to say that this is the only way to approach the issue. There's more than one way to skin a cat.
 
 [01:33:25] Art Bell:  
-Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you you've obtained a lot of information from the government. They must send it out by accident because it
+Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you've obtained a lot of information from the government. They must send it out by accident because it
 
 [01:33:40] Richard Sauder:  
 It it is. I I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
@@ -1182,7 +1182,7 @@ Earlier you mentioned gravitational anomalies, and that brought to mind the stor
 What? Really?
 
 [01:56:52] Caller 8:  
-Yes. And I, I'd never heard about that before. Perhaps it seemed pretty common to them, and it was kind of a hot spot for the kids to go.
+Yes. And I'd never heard about that before. Perhaps it seemed pretty common to them, and it was kind of a hot spot for the kids to go.
 
 [01:57:02] Art Bell:  
 Wow, what story!

@@ -197,7 +197,7 @@ You could get insurance.
 Yes. You know, we'd get something out of it. Like we we don't know what we're gonna do. Like we're gonna maybe, are we gonna sell the cow herd? Are we gonna have to move on? Something else because I mean the crop is there's no crop up here this year, so we're pretty well financially strapped right now.
 
 [00:14:21] Linda Moulton Howe:  
-And Art, this this farmer he doesn't want to have his name known.
+And Art, this farmer he doesn't want to have his name known.
 
 [00:14:25] Art Bell:  
 I don't blame him a bit.
@@ -419,7 +419,7 @@ Well, Gary, you might very well be correct. We might indeed do that a thousand y
 True.
 
 [00:32:21] Elton Elliott:  
-Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside inside the human body, going through the human body. I don't know if these are things that are permanently in there, or or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria to to motor through the body. That they're very small, so the smallest capillary that you have in your body these machines is like a 128-lane freeway.
+Nanotechnology is going to change our culture. It will be a culture based on life. And yes, indeed, one of the things they are talking about are very, very small machines inside inside the human body, going through the human body. I don't know if these are things that are permanently in there, or or if you take an occasional drink, say for instance, and put them in. But you can imagine very, very, very small, tiny machines, molecular machines with an onboard computer that, say, use the glucose in the bloodstream for an energy supply that use a flagellum like a bacteria to motor through the body. That they're very small, so the smallest capillary that you have in your body these machines is like a 128-lane freeway.
 
 [00:33:03] Art Bell:  
 All right,
@@ -545,7 +545,7 @@ Operations per second. What it is actually is using the new the new Pentium Pro 
 Elton, at some point there or in the future, do you consider it possible that we will, in effect, in effect, create a being, life?
 
 [00:44:14] Elton Elliott:  
-May be. It may be possible. It may be possible to create something like that. The reason why I hesitate is because I listened to to Mr. Osmond talking last week.
+May be. It may be possible. It may be possible to create something like that. The reason why I hesitate is because I listened to Mr. Osmond talking last week.
 
 [00:44:31] Art Bell:  
 That's right.
@@ -689,7 +689,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 Nanotechnology makes one wonder if there's going to come a day when mankind will no longer work or toil. It really does.
 
 [00:51:44] Elton Elliott:  
-That's going to be very, that's going to be very, very interesting. And one of the problems is the impact it's going to have on, on money, on what the basis for money is. And I, I simply wouldn't, I simply wouldn't know how to answer that question. I would.
+That's going to be very, that's going to be very, very interesting. And one of the problems is the impact it's going to have on money, on what the basis for money is. And I, I simply wouldn't, I simply wouldn't know how to answer that question. I would.
 
 [00:52:00] Art Bell:  
 Our entire existence will be modified. In other words, yeah. With nanotechnology comes essentially replication, and that's what I was saying when I launched into that commercial. Elton, wouldn't it? Isn't it possible that this would produce a world of people at the extreme, who would have nothing to do physically or work to do physically? They would simply, you know, it's the horn of plenty.
@@ -925,7 +925,7 @@ A scanning tunneling microscope.
 Thank you.
 
 [01:08:13] Elton Elliott:  
-Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this this computer technology, in terms of a in terms of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
+Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this computer technology, in terms of a in terms of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
 
 [01:08:55] Art Bell:  
 On the wildcard line, you're on the air with Elton Elliott. Hi.
@@ -1114,7 +1114,7 @@ All right, hold it right there. We'll be right back to you. You don't have to pu
 Elton, a little while ago, I said bummer, and maybe I ought to be saying thank God. I wonder which it really is that I may just miss this. I wonder if it is going to turn into a nano dream or a nano nightmare. I mean, those are good.
 
 [01:21:47] Elton Elliott:  
-It is. It is up to. It is up to us to to make the difference. It is up to us by by making by making the public aware of this by insisting that research be done openly, by insisting that that secrecy be a thing of the past. Anything that is going to change our behavior. I mean, anything that's going to change. Excuse me. Anything that's going to change ourselves as much as nanotechnology will. We're going to have to change our behavior to adapt to it.
+It is. It is up to. It is up to us to make the difference. It is up to us by by making by making the public aware of this by insisting that research be done openly, by insisting that that secrecy be a thing of the past. Anything that is going to change our behavior. I mean, anything that's going to change. Excuse me. Anything that's going to change ourselves as much as nanotechnology will. We're going to have to change our behavior to adapt to it.
 
 [01:22:19] Art Bell:  
 Elton, there's about as much chance of that as there is of the authorities inviting Art Bell to go visit Area 51 and S4.
@@ -1318,7 +1318,7 @@ Start saving up on water and food, and rely on yourselves. Thank you.
 You're welcome. I
 
 [01:35:54] Elton Elliott:  
-I would second that emotion. I would be I would be concerned. I would be concerned about about the government, I would be concerned about scientists, and I would be concerned in both cases because they're all too human. But as for water, problem with this technology is if you've got small machines that are on the molecular level, you can't hide from them. I mean, they can go through walls; they can get you anywhere, any place. The only solution to this is to develop active shields. The only solution to to being overwhelmed by this technology is to be actively involved in it.
+I would second that emotion. I would be I would be concerned. I would be concerned about about the government, I would be concerned about scientists, and I would be concerned in both cases because they're all too human. But as for water, problem with this technology is if you've got small machines that are on the molecular level, you can't hide from them. I mean, they can go through walls; they can get you anywhere, any place. The only solution to this is to develop active shields. The only solution to being overwhelmed by this technology is to be actively involved in it.
 
 [01:36:30] Art Bell:  
 I'm already overwhelmed, and I can't figure out whether it means that we're living in the last great days or the last of the bad days. I don't know which it is.

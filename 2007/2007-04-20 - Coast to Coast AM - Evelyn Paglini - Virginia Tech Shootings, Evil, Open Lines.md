@@ -272,7 +272,7 @@ Well, that sure sounds like the hand of man, doesn't it?
 Yeah, it does. And another evil act, wouldn't you call that?
 
 [00:38:01] Art Bell:  
-I would call that horribly evil. Yes, horribly evil. And I, I'm sad for us because I just can't figure out what's happened to us. We were once such a good nation, such a nation full of people who appreciated the unique freedoms and everything that America has given to its people, and I just don't know that we're that anymore.
+I would call that horribly evil. Yes, horribly evil. And I'm sad for us because I just can't figure out what's happened to us. We were once such a good nation, such a nation full of people who appreciated the unique freedoms and everything that America has given to its people, and I just don't know that we're that anymore.
 
 [00:38:26] Evelyn Paglini:  
 No, we're not. And you know this pet food that has been recalled and has been spreading and continued to spread.

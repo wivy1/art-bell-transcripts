@@ -365,7 +365,7 @@ It's - I think what's happened is that a lot of the population now, the baby boo
 That's right. That's right.
 
 [00:23:48] James R. Lewis:  
-And and as a consequence, there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on on the afterlife.
+And and as a consequence, there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on the afterlife.
 
 [00:24:02] Art Bell:  
 Okay, well we'll come back to the details. But as a man who has collated all you know this great body of evidence and sounds very articulate and intelligent, I'm asking you honestly, are you convinced there is one?
@@ -398,7 +398,7 @@ But the way I'm troubled by the my understanding of reincarnation, that souls ar
 Yeah.
 
 [00:25:16] Art Bell:  
-But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to to get to it. So where is the continuation of consciousness?
+But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to get to it. So where is the continuation of consciousness?
 
 [00:25:43] James R. Lewis:  
 Well, certainly not in memory. But I mean, I think that if if I were to argue the the reincarnation point of view, I would say-
@@ -661,7 +661,7 @@ Yeah, correct. Yeah,
 And I would assume that communication at that moment, if it is possible, would be ever so more possible.
 
 [00:45:05] James R. Lewis:  
-Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
+Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
 
 And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we we can always be skeptics, but they're very convincing to me.
 
@@ -697,7 +697,7 @@ There were so many hoaxes involving mediums that it kind of as clouded it all up
 Yes.
 
 [00:48:00] James R. Lewis:  
-That it made the general public look skeptically on on all mediums, mediums, even the ones who were at least attempting to be serious.
+That it made the general public look skeptically on all mediums, mediums, even the ones who were at least attempting to be serious.
 
 [00:48:12] Art Bell:  
 I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And and I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
@@ -711,7 +711,7 @@ But how in your studies, what do you conclude?
 [00:48:46] James R. Lewis:  
 Well, I've gone and listened to quite a few New Age channels, and whenever I do, I think of this very amusing thing that I heard the Swami say. The Swami said, "If all of these the channel entities are so such highly evolved beings, how come they never seem to be able to speak English right?" And which is which is not to ridicule the whole phenomenon, but but a lot of it is strikes me as very carnival-like, and I and and that's not to say that people can't be mediums or can't be channels for people on the other side because a part of me is inclined to think that that they can.
 
-But when I look at the New Age channeling business, I'm just-I mean, underlying business. I mean, I went and saw this this gentleman who claimed to channel. No kidding, dolphins.
+But when I look at the New Age channeling business, I'm just-I mean, underlying business. I mean, I went and saw this gentleman who claimed to channel. No kidding, dolphins.
 
 [00:49:52] Art Bell:  
 Channel dolphins?
@@ -773,13 +773,13 @@ Back briefly to the subject of UFOs. Don't forget, we have the five most incredi
 Back now to Doctor Lewis. Doctor Lewis, let me ask you. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
 
 [00:55:38] James R. Lewis:  
-Well, to to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in in every major religious tradition in the world. And
+Well, to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in in every major religious tradition in the world. And
 
 [00:56:00] Art Bell:  
 Well, look together, your comments are very important. You're saying of all these things that they are a commonality.
 
 [00:56:06] James R. Lewis:  
-Yeah, yes, that this is a universal human belief, and it's only been since the the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to to believe that one's consciousness would continue after death for for example.
+Yeah, yes, that this is a universal human belief, and it's only been since the the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to believe that one's consciousness would continue after death for for example.
 
 [00:56:42] Art Bell:  
 Do you believe it is possible for one person to put a curse on another, in effect? And even more important question, I guess people can put curses on voodoo and so forth, but in your opinion, does it require the belief of the victim for that curse to be effective?
@@ -1281,7 +1281,7 @@ That- it's, it's, it's not what I would call universal, but it's something that 
 That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.
 
 [01:31:19] James R. Lewis:  
-And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on on other planets.
+And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on other planets.
 
 [01:31:58] Art Bell:  
 Is that something embraced by the Native American belief system?

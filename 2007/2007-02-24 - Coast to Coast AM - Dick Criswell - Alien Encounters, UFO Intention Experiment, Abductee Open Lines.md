@@ -246,7 +246,7 @@ And the answers are?
 The answers are. There's nothing that happens at random. Things happen because certain formulas cause that action. And if you ask what all the world religions, what does it take to go to God, Allah, Buddha, or heaven, or that higher level of consciousness, it's the same formula: three things, knowledge, wisdom, and faith. Knowledge is truth. Wisdom is to know that truth from deception, and faith is the most powerful force known to life on all levels of its existence.
 
 [00:27:27] Art Bell:  
-Well, I, I'm envious of you that you have that faith. I wish I had that kind of concrete faith. Faith is an absolute belief in something that you cannot prove, and I can't say that I have that. I lean very heavily toward believing that there is a creator, a God. I believe there is a God, or there is a universal intelligence, or something. I really do lean that way. But in terms of being able to say I have absolute faith, no. And so I envy you that it's very comforting. I'm sure. East of the Rockies, you're on the air.
+Well, I'm envious of you that you have that faith. I wish I had that kind of concrete faith. Faith is an absolute belief in something that you cannot prove, and I can't say that I have that. I lean very heavily toward believing that there is a creator, a God. I believe there is a God, or there is a universal intelligence, or something. I really do lean that way. But in terms of being able to say I have absolute faith, no. And so I envy you that it's very comforting. I'm sure. East of the Rockies, you're on the air.
 
 [00:28:12] Caller 7 (Dwayne):  
 Yeah, my Dwayne from Texas.

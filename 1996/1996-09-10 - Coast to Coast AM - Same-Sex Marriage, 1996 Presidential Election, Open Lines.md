@@ -1273,7 +1273,7 @@ Marriage is the very basis of the society. I mean, faith that's the foundation. 
 But what about? And I'll just say, my speaking as a gay person, my individual rights to also experience a loving quote unquote marriage with someone of my same sex and experience and experience the benefits of that, such as like if if my partner is in the hospital, and you know, and and I want access to him, and then they're going to tell me no. Only his, you know, his married. And if the government defines marriage as a man and a woman, then only his wife and family are going to be allowed, and so I'm not going to be allowed access to that person who I could have loved and cared for for many years, but just because it doesn't fit into what you say or what society says is marriage, and what has the right to be called marriage, then I'm losing that benefit of a relationship and of Experiencing the same things that that you experience,
 
 [01:51:03] Caller 19 (Cheryl):  
-Right? And well, I agree with you that you should have every right to be that part. You know, if you're that chosen person to be there, that number one person in someone's life, I think that those changes could be affected in other ways than just embracing the concept of gay marriage. I mean, it's almost like you can, you know, there can be those kind of legalities can be changed without just accepting the fact that this this minority, very small minority of you know, of marriage is going to be accepted.
+Right? And well, I agree with you that you should have every right to be that part. You know, if you're that chosen person to be there, that number one person in someone's life, I think that those changes could be affected in other ways than just embracing the concept of gay marriage. I mean, it's almost like you can, you know, there can be those kind of legalities can be changed without just accepting the fact that this minority, very small minority of you know, of marriage is going to be accepted.
 
 [01:51:40] Art Bell:  
 But Cheryl, I I want to jump in and say how legally, you know, I'm thinking about this too. He brought up a good point-the hospital thing. You go into the hospital, your partner's there, and you cannot go in because only " quote immediate family," I think is the phrase they usually use, is allowed in. So that person wouldn't be allowed in. How do you change that without changing the definition of family?
@@ -1723,7 +1723,7 @@ Yeah.
 So for me, it's kind of a tolerance, kind of an issue, and and acceptance, not not an understanding thing; it's a feeling thing.
 
 [02:26:17] Art Bell:  
-Well, people of the conservative political persuasion have a great deal of difficulty with this because, on on the one hand, they would agree with you regarding love, but on the other, and and and at the same time, they are all the time screaming for smaller government, less intrusive government.
+Well, people of the conservative political persuasion have a great deal of difficulty with this because, on the one hand, they would agree with you regarding love, but on the other, and and and at the same time, they are all the time screaming for smaller government, less intrusive government.
 
 [02:26:34] Caller 25 (Lou):  
 True.
@@ -2479,7 +2479,7 @@ Thus
 Be cured.
 
 [03:08:25] Art Bell:  
-Well, that it depends on on how you define it. In other words, wait a minute, sir. In other words, is homosexuality because of the that genetic difference an illness? described is would it be defined as an illness or simply as a natural?
+Well, that it depends on how you define it. In other words, wait a minute, sir. In other words, is homosexuality because of the that genetic difference an illness? described is would it be defined as an illness or simply as a natural?
 
 [03:08:42] Caller 36:  
 Well,

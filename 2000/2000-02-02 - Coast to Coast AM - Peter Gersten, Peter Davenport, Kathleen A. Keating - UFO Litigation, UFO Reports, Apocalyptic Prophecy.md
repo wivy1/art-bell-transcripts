@@ -262,7 +262,7 @@ So we're going to get the article on, and we're going to get the photographs as 
 God only knows, but I presume that this may be, and I emphasize may be, the ice equivalent of a crop circle or crop formation.
 
 [00:17:16] Art Bell:  
-Yeah, that's that's where I was going with that. In other words,
+Yeah, that's where I was going with that. In other words,
 
 [00:17:19] Peter Davenport:  
 Exactly.
@@ -1084,7 +1084,7 @@ Well, his name anyway.
 Thank you.
 
 [01:05:22] Kathleen A. Keating:  
-Yeah, and and then I ran it by. He said, you know, we talked to another colleague, a mutual friend, and she told me. She said, you know who that is, don't you? And I said, well, I'm afraid I do. And she said, that's the Antichrist. And she said, you're not the only one that that's happened to. There's there's a writer in England.
+Yeah, and and then I ran it by. He said, you know, we talked to another colleague, a mutual friend, and she told me. She said, you know who that is, don't you? And I said, well, I'm afraid I do. And she said, that's the Antichrist. And she said, you're not the only one that that's happened to. There's a writer in England.
 
 [01:05:40] Art Bell:  
 What did Father say?
@@ -1452,7 +1452,7 @@ Definitely, definitely. I don't know whether you've read the book AA-1025. It's 
 Really?
 
 [01:28:52] Kathleen A. Keating:  
-Yeah, really. This this guy was sent to seminary so that he would become a priest and work at the destruction of the church within. And obviously, there were 1,024 people ahead of him doing the same thing. He was given a number, and I'm sure that there were dozens of more priests put in after him. But he was. had worked years and years and years at reforming the mass, the language of the mass. He wrote many encyclicals. He was instrumental in Vatican II, and he was in a car accident, a serious car accident, with when he was on the verge of forming Vatican III, which is going to be the final total change of dogma in the Catholic Church, and I still expect to see it. But this man was in an automobile accident, and his manuscript of everything that he had done to undermine the Catholic Church and the Catholic people was in that car. And a nurse got a hold of it, who took care of him before he died, and she published it. And her name's Marie Carré. A R R E, and it is just an eye opener. 
+Yeah, really. This guy was sent to seminary so that he would become a priest and work at the destruction of the church within. And obviously, there were 1,024 people ahead of him doing the same thing. He was given a number, and I'm sure that there were dozens of more priests put in after him. But he was. had worked years and years and years at reforming the mass, the language of the mass. He wrote many encyclicals. He was instrumental in Vatican II, and he was in a car accident, a serious car accident, with when he was on the verge of forming Vatican III, which is going to be the final total change of dogma in the Catholic Church, and I still expect to see it. But this man was in an automobile accident, and his manuscript of everything that he had done to undermine the Catholic Church and the Catholic people was in that car. And a nurse got a hold of it, who took care of him before he died, and she published it. And her name's Marie Carré. A R R E, and it is just an eye opener. 
 
 The man talked about the changes in the church, taking the tabernacles out of the sacristy and moving them to a less known place, the destruction of the altar, is moving another altar in that looks more like a table, telling people they don't need to go to confession, they don't need the sacraments. That you know, God understands. And what they were doing, he and the communists that were involved in this, was to take the holiness and the reverence for God out, so that it was more like, do what you want to do. If you don't want to go to mass on Sunday, pick another day of the week. It's good to be out in the country on Sunday doing other things.
 
@@ -1642,7 +1642,7 @@ It would, and we're going to feel a sense at that time, art, in that week before
 About dawn.
 
 [01:39:41] Kathleen A. Keating:  
-About dawn. It will happen. It's been said that there will be like a white mist that will come over the earth, and that as the mist goes clear around the globe, the warning will start in each country, and we will be held in this warning time for eight days. Until everybody accepts God as the Creator, until everybody sees what they have done to God through their sins, that we will be held in this this horrible time. 
+About dawn. It will happen. It's been said that there will be like a white mist that will come over the earth, and that as the mist goes clear around the globe, the warning will start in each country, and we will be held in this warning time for eight days. Until everybody accepts God as the Creator, until everybody sees what they have done to God through their sins, that we will be held in this horrible time. 
 
 There'll be terrible thunder and lightning and earthquakes. Some have said that the earthquakes will last 20 minutes. If you can imagine that, I mean, 20 seconds is bad enough, but 20 minutes. We're expecting, according to prophecy, several prophets, that there's going to be a major earthquake in the center of the United States.
 
@@ -2473,7 +2473,7 @@ Yes, unfortunately, that's true. I do not think that Pope John Paul II is evil. 
 Right.
 
 [02:28:24] Kathleen A. Keating:  
-And I totally respect him. I think there are people around him that are absolutely evil, and those are the people that are going to take over, and I think that's that's going to be a terrible thing because most Catholics are going to be just.
+And I totally respect him. I think there are people around him that are absolutely evil, and those are the people that are going to take over, and I think that's going to be a terrible thing because most Catholics are going to be just.
 
 [02:28:36] Art Bell:  
 And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."

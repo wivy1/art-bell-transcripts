@@ -168,7 +168,7 @@ Well, Carl Sagan, who in a former life was a friend of mine. I mean, we did a lo
 I can't see that.
 
 [00:14:32] Richard C. Hoagland:  
-They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, or Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called "The Demon-Haunted World: Science as a Candle in the Dark."
+They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, or Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called "The Demon-Haunted World: Science as a Candle in the Dark."
 
 [00:17:08] Art Bell:  
 Yes,
@@ -180,7 +180,7 @@ That's a perspective on how Carl views planet Earth, you know, right now. Saying
 Specifically of Cydonia, of
 
 [00:17:57] Richard C. Hoagland:  
-Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
+Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
 
 [00:18:50] Art Bell:  
 All right, Dick Hoagland, hold it right there for just a moment. We'll be right back to you. So that's what happened on KABC some days ago. I would ask what has changed in the last half year or so. The dominoes are beginning to clearly fall. I wonder what direction they're headed in. We'll be back.
@@ -233,7 +233,7 @@ You're going to have an interesting.
 What do you expect he will say? Just a little prediction. What do you expect?
 
 [00:26:38] Richard C. Hoagland:  
-Well, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid seventies, and he developed this this teacher, Carol Rosin, who when when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
+Well, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid seventies, and he developed this teacher, Carol Rosin, who when when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
 
 [00:28:04] Art Bell:  
 All right. Let's talk again about the photograph that you've got of Ed Mitchell.
@@ -451,7 +451,7 @@ That's right, we should.
 So where are they?
 
 [00:46:55] Richard C. Hoagland:  
-That's a good question, and you should direct that question to the DOD, not to to me, because I don't know. I have seen a handful of leaked images, which we have procured from sources, and they show stunning things on the moon.
+That's a good question, and you should direct that question to the DOD, not to me, because I don't know. I have seen a handful of leaked images, which we have procured from sources, and they show stunning things on the moon.
 
 [00:47:11] Art Bell:  
 Who paid for Clementine?
@@ -561,7 +561,7 @@ There's one film series, film sequence that he has with the Earth rising over th
 Undeniable. You agree with that, Richard?
 
 [00:50:33] Richard C. Hoagland:  
-Well, I'm slightly prejudiced, but yes, of course, I agree. This this film is from Apollo 10.
+Well, I'm slightly prejudiced, but yes, of course, I agree. This film is from Apollo 10.
 
 [00:50:40] Richard C. Hoagland:  
 Apollo 10. This is from the from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
@@ -671,7 +671,7 @@ Yes.
 But not all of this. That, as my grandmother used to say, when that pancake stands on end.
 
 [00:55:26] Richard C. Hoagland:  
-All right. I'm. I'm intrigued to see how they think they can get away with this, because once you open the door, it it's like Carl. The fact that he claims that the probability is low that I could be right is irrelevant. For most people, all they hear is, and it's been going around on the web for the last week: Sagan says he might be wrong; Hoagland might be right. That's all they wrote. Carl is sophisticated enough politically to know that if you want to stamp out burning ducks, you cannot allow one duck to survive. So you, by opening this door, something has been set in motion. My question again is: Where are we going, and why, and who is at the helm?
+All right. I'm. I'm intrigued to see how they think they can get away with this, because once you open the door, it's like Carl. The fact that he claims that the probability is low that I could be right is irrelevant. For most people, all they hear is, and it's been going around on the web for the last week: Sagan says he might be wrong; Hoagland might be right. That's all they wrote. Carl is sophisticated enough politically to know that if you want to stamp out burning ducks, you cannot allow one duck to survive. So you, by opening this door, something has been set in motion. My question again is: Where are we going, and why, and who is at the helm?
 
 [00:56:03] Art Bell:  
 What new photographs will you have on the website, and when will you have them there?
@@ -843,13 +843,13 @@ Yeah, and it's not. It's Gordon Cooper.
 Gordon Cooper. Yes.
 
 [01:05:59] Richard C. Hoagland:  
-Armstrong has said other things that can be interpreted as, you know, giving assent to both Mitchell and to to Cooper. And one of the things he said in the East Room of the White House during the Apollo, you know, 25th anniversary ceremonies two summers ago was: first, he compared himself to a parrot, which I have found is elegant, an elegant way of basically saying, "Don't believe anything I say. I'm telling you what somebody else wants you to say, wants me to say." Then at the end of his presentation, he said that there are places to go beyond belief. Well, there are, and we've been there, and they're called the Moon and Mars.
+Armstrong has said other things that can be interpreted as, you know, giving assent to both Mitchell and to Cooper. And one of the things he said in the East Room of the White House during the Apollo, you know, 25th anniversary ceremonies two summers ago was: first, he compared himself to a parrot, which I have found is elegant, an elegant way of basically saying, "Don't believe anything I say. I'm telling you what somebody else wants you to say, wants me to say." Then at the end of his presentation, he said that there are places to go beyond belief. Well, there are, and we've been there, and they're called the Moon and Mars.
 
 [01:06:39] Art Bell:  
 Yeah, I said that in the White House.
 
 [01:06:40] Richard C. Hoagland:  
-And the reason they're beyond belief is because they totally threw into a cocktail everything we ever thought we knew, and they make people who are into power feel about three microns high. I mean, can you imagine orbiting a world where, when you look down, an awful lot of what you see is manufactured stuff, and it is so ancient that the very solar system itself has changed since somebody put it there. That must have been such an ego problem for these supermen and the people who sent them there that, for their own sanity, they could not very easily tell us. Which, of course, now when you look at the history of some of the astronauts, particularly people like Aldrin, Buzz Aldrin, who got into a knockdown, dragout fight with one of my friends the other night over our press conference? And when my friend, in the middle of this pre-Apollo thirteen, you know, Academy Awards party, spent about an hour defending the science and the integrity of this investigation, Aldrin got increasingly obstreperous, and then basically told my friend to turn to people like Gordon Cooper and Ed Mitchell to set him right. At which point he was able, my friend, to to bring out Gordon Cooper's testimony at that luncheon I referenced a while ago, which is now going to be seen by everybody on UPN. In what? It's one week from tonight. No, it's two weeks. No, it's a weekend. One day on on May seventh.
+And the reason they're beyond belief is because they totally threw into a cocktail everything we ever thought we knew, and they make people who are into power feel about three microns high. I mean, can you imagine orbiting a world where, when you look down, an awful lot of what you see is manufactured stuff, and it is so ancient that the very solar system itself has changed since somebody put it there. That must have been such an ego problem for these supermen and the people who sent them there that, for their own sanity, they could not very easily tell us. Which, of course, now when you look at the history of some of the astronauts, particularly people like Aldrin, Buzz Aldrin, who got into a knockdown, dragout fight with one of my friends the other night over our press conference? And when my friend, in the middle of this pre-Apollo thirteen, you know, Academy Awards party, spent about an hour defending the science and the integrity of this investigation, Aldrin got increasingly obstreperous, and then basically told my friend to turn to people like Gordon Cooper and Ed Mitchell to set him right. At which point he was able, my friend, to bring out Gordon Cooper's testimony at that luncheon I referenced a while ago, which is now going to be seen by everybody on UPN. In what? It's one week from tonight. No, it's two weeks. No, it's a weekend. One day on May seventh.
 
 [01:08:19] Art Bell:  
 Right.
@@ -1442,7 +1442,7 @@ Yeah, what's changed?
 Yeah, what did? Well, okay. So how did he answer it? What has changed?
 
 [01:38:28] Caller 3 (Aaron):  
-That's that's yeah, that's an interesting question. You know, if if NASA wanted to cover this up, butch as say for example, maybe they did some kind of pressuring with his publicity or something on that line. Some pressured him in a way to kind of get him to to take a back door to this.
+That's that's yeah, that's an interesting question. You know, if if NASA wanted to cover this up, butch as say for example, maybe they did some kind of pressuring with his publicity or something on that line. Some pressured him in a way to kind of get him to take a back door to this.
 
 [01:38:45] Art Bell:  
 Mm-hmm.
@@ -1642,7 +1642,7 @@ Is a jet. It's like a rocket. So for every action, there's an equal and opposite
 So is there argument that it was this venting that was causing the challenge?
 
 [01:47:55] Richard C. Hoagland:  
-That's what the conventional NASA explanation was that there was venting, but here's the problem. the spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
+That's what the conventional NASA explanation was that there was venting, but here's the problem. the spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
 
 [01:49:03] Art Bell:  
 Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
@@ -2528,7 +2528,7 @@ From the surface, yeah. I mean, it's like a fly in amber. It's not hanging.
 Okay, that's what I was confused about.
 
 [02:42:23] Richard C. Hoagland:  
-And if you look at the enhancements, particularly at the two versions that are on the website, you'll see this panel of material, this this shattered material, all around it, structurally holding it in place. It is a fragment of something that was once much bigger and obviously a lot more splendiforous than the thing we're seeing now.
+And if you look at the enhancements, particularly at the two versions that are on the website, you'll see this panel of material, this shattered material, all around it, structurally holding it in place. It is a fragment of something that was once much bigger and obviously a lot more splendiforous than the thing we're seeing now.
 
 [02:42:42] Caller 8 (Paul):  
 Ah,
@@ -2747,7 +2747,7 @@ There was an intense political hatchet job carried out on these two gentlemen, w
 Exactly what I heard. Yes.
 
 [02:51:02] Richard C. Hoagland:  
-Okay. And are are going to make money for somebody else, but not for us here in the United States. No, Gene Mallove, who has impeccable credentials and more important, and impeccable curiosity, would be a very valued guest for you to have. And this is why, because Gene will cite you chapter and verse of all kinds of stunningly credible institutions, ranging from Los Alamos to to North American Rockwell, the folks that built the Apollo Command Service Module.
+Okay. And are are going to make money for somebody else, but not for us here in the United States. No, Gene Mallove, who has impeccable credentials and more important, and impeccable curiosity, would be a very valued guest for you to have. And this is why, because Gene will cite you chapter and verse of all kinds of stunningly credible institutions, ranging from Los Alamos to North American Rockwell, the folks that built the Apollo Command Service Module.
 
 [02:51:30] Art Bell:  
 Yes.
@@ -2855,7 +2855,7 @@ Absolutely.
 Okay, and another thing I wanted to the gyros themselves? Do they like? Were they just for like? Did they did they affect the system? Like if one if a gyro if one of the gyros went off balance, did it have a automatic like restabilizing effect? Like with a thruster? I'm not sure.
 
 [02:57:19] Richard C. Hoagland:  
-You know, I don't know. No, no. What what? See, what you have is in an IMU, an inertial measuring unit. Is you have three gyros? Actually, they have six. You know, three and backups, orthogonally oriented, meaning they're on on three different axes: X, Y, and Z, length, width, and height. They're at right angles to each other in the three dimensions.
+You know, I don't know. No, no. What what? See, what you have is in an IMU, an inertial measuring unit. Is you have three gyros? Actually, they have six. You know, three and backups, orthogonally oriented, meaning they're on three different axes: X, Y, and Z, length, width, and height. They're at right angles to each other in the three dimensions.
 
 [02:57:38] Caller 10 (Todd):  
 Are those were those dual rate or like? Were or what I'm thinking of were those like each gyro has two axis, or are they only like single axis?
@@ -2933,7 +2933,7 @@ But the question I had was now, Buckminster Fuller built an entire geometry arou
 He certainly did,
 
 [03:01:54] Caller 11 (Gary):  
-And he based that geometry on nothing but what he information he could harvest through his own eyes and reliable information based on on science.
+And he based that geometry on nothing but what he information he could harvest through his own eyes and reliable information based on science.
 
 [03:02:04] Richard C. Hoagland:  
 Well, he was a Renaissance man.
@@ -2972,7 +2972,7 @@ Okay.
 Well, that's. Oh, and one more thing: that 19.5 point. Where if you put a tetrahedron inside a sphere, the 19.5. What relation is between that particular latitude and the great circles on the sphere that you can trace out by connecting the edges of the tetrahedron? What connection is there between the circles and that?
 
 [03:03:30] Richard C. Hoagland:  
-Well, the reference point is you have to put one point of the tetrahedron, which is a four corner pyramid, on on the point of the rotation of the sphere.
+Well, the reference point is you have to put one point of the tetrahedron, which is a four corner pyramid, on the point of the rotation of the sphere.
 
 [03:03:38] Caller 11 (Gary):  
 Uh huh.

@@ -122,7 +122,7 @@ And the engineer standing at the blackboard, turned and looked at me. He says, "
 The Great
 
 [00:12:55] Richard C. Hoagland:  
-Galactic Ghoul. The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it it's not much of a joke.
+Galactic Ghoul. The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it's not much of a joke.
 
 [00:13:39] Art Bell:  
 No.

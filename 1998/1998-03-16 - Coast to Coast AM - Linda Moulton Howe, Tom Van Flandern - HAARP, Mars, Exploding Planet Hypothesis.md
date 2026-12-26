@@ -1425,7 +1425,7 @@ Yes.
 Have you - have there been any accurate studies done on the number of listeners you presently have?
 
 [02:46:33] Art Bell:  
-Well, we go by estimates that are given to papers like the New York Times, the Post, and so forth, from the big survey companies, based on the markets, the reach, blah blah blah. It's it's all somewhat scientific.
+Well, we go by estimates that are given to papers like the New York Times, the Post, and so forth, from the big survey companies, based on the markets, the reach, blah blah blah. It's all somewhat scientific.
 
 [02:46:49] Caller 8 (Dale):  
 Which would come to about how many millions of people this actively listening?
@@ -1449,7 +1449,7 @@ I would agree with you, and for me, it certainly would not. It would not preclud
 Just because you're after the truth wherever it leads.
 
 [02:48:04] Art Bell:  
-Well, if the truth leads into an area where it would disturb somebody's serious paradigm or belief, I'm-I'm telling you, 20% of the people out there would go crackers.
+Well, if the truth leads into an area where it would disturb somebody's serious paradigm or belief, I'm telling you, 20% of the people out there would go crackers.
 
 [02:48:22] Caller 8 (Dale):  
 Well, I also want to ask you. My name is Dale, and I sent you a package-a video about Oklahoma. Did you receive that?
@@ -1470,7 +1470,7 @@ You should have gotten it by Saturday. They told me it would take three days. I 
 All right, then there is a good chance I do not yet have it. We are backed up so far in mail. You wouldn't believe it.
 
 [02:48:59] Caller 8 (Dale):  
-Well, in the first part of it, I put the copy of a video, like a video documentary, not extreme. It it's fairly professionally done. The quality of the video was somewhat not not as best as you could expect because it came from just different people, I believe, that recorded it off their TV. It had the some of the early footage, early reports out of Oklahoma City news about the about the bombing. The second half of the video is about an hour and a half interview with the federal grand juror Hoppy Heidelberg, who was you know the grand jury that was charged with the investigation of the whole affair. And he claims that he was dubiously thrown off the jury, taken off the jury because of his asking too many independent questions. And I really think he would he would be a good guest for your show. So if you watch that video, just give it some consideration, and I put my number in there. You can call me back, and I can tell you how to get get hold of him.
+Well, in the first part of it, I put the copy of a video, like a video documentary, not extreme. It's fairly professionally done. The quality of the video was somewhat not not as best as you could expect because it came from just different people, I believe, that recorded it off their TV. It had the some of the early footage, early reports out of Oklahoma City news about the about the bombing. The second half of the video is about an hour and a half interview with the federal grand juror Hoppy Heidelberg, who was you know the grand jury that was charged with the investigation of the whole affair. And he claims that he was dubiously thrown off the jury, taken off the jury because of his asking too many independent questions. And I really think he would he would be a good guest for your show. So if you watch that video, just give it some consideration, and I put my number in there. You can call me back, and I can tell you how to get get hold of him.
 
 [02:49:57] Art Bell:  
 All right, I certainly will.
@@ -1479,7 +1479,7 @@ All right, I certainly will.
 Okay, God bless.
 
 [02:49:59] Art Bell:  
-Take care, and thank you very much. You know, I just. I've I've done a lot of deep thinking about this, and I look I have looked at the reaction that people have to things that doesn't stop me from doing it, and I guess I ought to say that it wouldn't stop me from releasing it if I was the guy holding on to the big a bang the big bang of information or new thought or paradigm shattering information. It doesn't mean I wouldn't release it, but I have done a lot of thinking about it because I know the rough makeup out there. But in the end, I would choose to pursue the truth at whatever the cost would be, and all I'm saying is there would be a cost, and I realize that for many of you it's preaching to the choir because you are inquisitive, you are open-minded, you would not be challenged by the truth. I only ask that you understand what I understand, and that is there would be a price for the truth. I suppose there always is. On my international line, you're on the air.
+Take care, and thank you very much. You know, I just. I've done a lot of deep thinking about this, and I look I have looked at the reaction that people have to things that doesn't stop me from doing it, and I guess I ought to say that it wouldn't stop me from releasing it if I was the guy holding on to the big a bang the big bang of information or new thought or paradigm shattering information. It doesn't mean I wouldn't release it, but I have done a lot of thinking about it because I know the rough makeup out there. But in the end, I would choose to pursue the truth at whatever the cost would be, and all I'm saying is there would be a cost, and I realize that for many of you it's preaching to the choir because you are inquisitive, you are open-minded, you would not be challenged by the truth. I only ask that you understand what I understand, and that is there would be a price for the truth. I suppose there always is. On my international line, you're on the air.
 
 [02:51:16] Caller 9:  
 Yes. Good morning, Art.
@@ -1554,7 +1554,7 @@ And how to identify them.
 Okay. So how did you identify that one?
 
 [02:52:35] Caller 9:  
-Okay. It it's quite an ugly one to start with. It's it's got the black crust on it.
+Okay. It's quite an ugly one to start with. It's it's got the black crust on it.
 
 [02:52:41] Art Bell:  
 Black crust.
@@ -1608,7 +1608,7 @@ Right, one of those little organisms.
 Not not not so little, maybe. I mean, you said it was the size of a basketball.
 
 [02:53:52] Caller 9:  
-right, and that's that's fairly large, but I'll give you some interesting numbers. In every square mile on the whole Earth,
+right, and that's fairly large, but I'll give you some interesting numbers. In every square mile on the whole Earth,
 
 [02:54:02] Art Bell:  
 yes,
@@ -1695,7 +1695,7 @@ Yeah, you're right. He'd have to be here for that one. I'm interested in what's 
 That's for sure.
 
 [02:57:35] Art Bell:  
-And they're they're very close to being at exactly that point. All right. Well, listen. I appreciate the call.
+And they're very close to being at exactly that point. All right. Well, listen. I appreciate the call.
 
 [02:57:41] Caller 10 (Chris):  
 All right. Thanks a lot.
@@ -2367,7 +2367,7 @@ well, we are we are descendants, so there might not have been any artifacts. In 
 Yeah, that's very true.
 
 [03:20:14] Art Bell:  
-That's that's what he's saying.
+That's what he's saying.
 
 [03:20:15] Caller 19 (Steve):  
 Yeah. Hey, Art, I just wanted to tell you I'm a truck driver. You keep me up at nights, and I really do appreciate it.

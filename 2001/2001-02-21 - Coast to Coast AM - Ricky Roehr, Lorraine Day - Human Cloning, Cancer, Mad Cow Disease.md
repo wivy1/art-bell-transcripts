@@ -191,7 +191,7 @@ That it is a possibility. But you see, they don't have to even worry about that 
 Okay, here's something I would like to understand. Let's see, how can I put this so it makes sense? Is it the process of feeding rendered animals to other animals that actually caused this, or is that simply the main method of communication? Do you follow me?
 
 [00:16:19] Lorraine Day:  
-Yeah. Well, it's part of both. The way it had to start at the beginning was animals. First of all, sheep and cows are vegetarians. That's what they-they're supposed to graze.
+Yeah. Well, it's part of both. The way it had to start at the beginning was animals. First of all, sheep and cows are vegetarians. That's what they're supposed to graze.
 
 [00:16:34] Art Bell:  
 Right.

@@ -704,7 +704,7 @@ East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-7
 Well, this is pretty interesting stuff. Whitley Strieber is my guest. He has written a book, a very unusual book called The Key. This is the book you're going to want to get. Everybody I've talked to has said, "Hot stuff, Art, really hot stuff." You can't get it in stores. Only at 1-800-898-0284, and it's a good reasonable price. Now, Benny from Houston says, "You know, sounds like the story Satan told Eve, and Whitley bit the apple." And that wasn't me. That's him, Whitley. Anyway, welcome back. In a moment, we'll get to your calls with Whitley Strieber. Stay right there. All right, to the phones here in a moment. Mark in Stony Point, New York, asks on the net: Is this a Conversation with God-type book? And no, it really isn't at all. Is it, Whitley?
 
 [01:24:17] Whitley Strieber:  
-Well, no, it's not in the sense that it it's about a lot of new ideas. I would say, in some ways, it gets you closer to God.
+Well, no, it's not in the sense that it's about a lot of new ideas. I would say, in some ways, it gets you closer to God.
 
 [01:24:29] Art Bell:  
 Oh, yes, perhaps, but it's not. You know, I've read Conversations with God, and yeah, it's not the same thing at all. In fact, I think part of the mystery is the reader has got to decide who the conversation is with.

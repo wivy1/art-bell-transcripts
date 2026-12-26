@@ -1117,12 +1117,12 @@ I am listening.
 Yes, I have a question about specific anything coming up for the New Madrid Fault.
 
 [01:05:55] Art Bell:  
-Okay, now he, he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
+Okay, now he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
 
 [01:06:21] Louis Turi:  
 That's correct. Now we are beginning to understand here that we are talking about energy that may manifest itself in anything drastic. For example, on the Earth Tribulation Report that goes out to about five thousand people or so, I gave the date of March the twentieth, and I said on that specific day that there will be some negative energy.
 
-So what we had, we have the Japanese gas attack, we had the flood in California, the building collapse in New York, the Tokyo earthquake on on that specific day. That is a maximum type of energy which is transforming into a disaster. Now, if you're living on a fault, obviously you're going to jump. That's just common sense.
+So what we had, we have the Japanese gas attack, we had the flood in California, the building collapse in New York, the Tokyo earthquake on that specific day. That is a maximum type of energy which is transforming into a disaster. Now, if you're living on a fault, obviously you're going to jump. That's just common sense.
 
 [01:07:05] Art Bell:  
 Yes, sir. East of the Rockies, you're on the air with Dr. Louis Turi. Where are you calling from, please?
@@ -1143,7 +1143,7 @@ Fine.
 I have a question for your guest, Dr. Turi. I'm concerned about actually a Reuters press release that Art mentioned yesterday on his show about the splitting up of the ice cap and Antarctic ice.
 
 [01:07:30] Louis Turi:  
-Okay, we are going back again into this New Age frantic stuff here, and I am seriously upset about this idea of people generating news that- or eventually selling products because they are feeding on your fears and you're gullible enough to to swallow it.
+Okay, we are going back again into this New Age frantic stuff here, and I am seriously upset about this idea of people generating news that- or eventually selling products because they are feeding on your fears and you're gullible enough to swallow it.
 
 [01:07:47] Art Bell:  
 No, wait, Doctor, wait.
@@ -1316,7 +1316,7 @@ Yeah. How you doing, Art?
 Where are you, sir?
 
 [01:16:38] Caller 18:  
-I- I'm in Montana.
+I'm in Montana.
 
 [01:16:40] Art Bell:  
 All right.

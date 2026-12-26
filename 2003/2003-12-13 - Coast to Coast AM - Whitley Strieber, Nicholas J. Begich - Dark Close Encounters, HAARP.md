@@ -1475,7 +1475,7 @@ No problem.
 That's the way to do it. All right. So what's up?
 
 [02:37:21] Caller 6:  
-Well, your previous call brings up all types of questions in my mind, but I'll stick to the main question I had for you guys, you, Mister Begich. Good evening, gentlemen. And I, I've heard about this kind of thing in the past, where people have seen like strobes in atmosphere on clear nights or light blasts.
+Well, your previous call brings up all types of questions in my mind, but I'll stick to the main question I had for you guys, you, Mister Begich. Good evening, gentlemen. And I've heard about this kind of thing in the past, where people have seen like strobes in atmosphere on clear nights or light blasts.
 
 [02:37:45] Art Bell:  
 Yes.

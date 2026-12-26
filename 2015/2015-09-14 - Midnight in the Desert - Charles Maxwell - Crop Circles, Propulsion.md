@@ -134,7 +134,7 @@ Yeah, and the phenomenon's in slight decline. I have to be honest there as well,
 Okay, based on your accent, I have another question. I mean, obviously you'd be in a position to answer this. Why Great Britain?
 
 [00:15:40] Charles Maxwell:  
-Ah, another good question, right? Well, we have to look at the, the environment, the landscape, and in particular that very small area between Avebury, Silbury Hill, and Stonehenge in Wiltshire, what's different about that? Why is it crop circle central? And what it turns out this gives to the work of John Burke is that most of the crop circles in the world come down in this very small area, which happens to be over the largest chalk aquifer in the world. So that's very interesting. So then John Burke looked at that and said, "What's going on here? Why is this the case?" And what he discovered is that over the summer months, as the water, the enormous amount of rain that we get in England over the rest of the year moves through that water table, that chalk aquifer, it creates a ground charge, and that perhaps this ground charge is how the real circles are being created.
+Ah, another good question, right? Well, we have to look at the environment, the landscape, and in particular that very small area between Avebury, Silbury Hill, and Stonehenge in Wiltshire, what's different about that? Why is it crop circle central? And what it turns out this gives to the work of John Burke is that most of the crop circles in the world come down in this very small area, which happens to be over the largest chalk aquifer in the world. So that's very interesting. So then John Burke looked at that and said, "What's going on here? Why is this the case?" And what he discovered is that over the summer months, as the water, the enormous amount of rain that we get in England over the rest of the year moves through that water table, that chalk aquifer, it creates a ground charge, and that perhaps this ground charge is how the real circles are being created.
 
 [00:16:34] Art Bell:  
 Well, how about this, Charles? If I were the government, thank God I'm not. But if I were and highly placed in the government, somewhere in as a science advisor, perhaps I don't know to the prime minister. You know what I'd do if I found that crop circles, some of them were real and they had real messages in them for humanity, and they really did come from out there somewhere. I would start making fake crop circles, and I'd try to debunk the whole damn thing.
@@ -275,7 +275,7 @@ So you think it's fertility related?
 Yes, I do. I do. I think it has to do with you know germinating the seeds. If you have a technology, Art, that guarantees you a greater yield and a successful harvest, you have an immediate advantage over your neighbours. And especially back in the day when things when you couldn't guarantee a crop necessarily, an advantage like this was hard to ignore.
 
 [00:38:04] Art Bell:  
-So you think this this fertility thing just applies to crops?
+So you think this fertility thing just applies to crops?
 
 [00:38:08] Charles Maxwell:  
 It applies to the crop, yes. But you could, I mean, theoretically, you could, you know, these energy fields can be beneficial for you too.
@@ -920,7 +920,7 @@ And then I guess I'm not sure. Years later, if we received the message back, and
 Well, are you in the crop circle? Okay. What about that?
 
 [01:26:06] Charles Maxwell:  
-Well, you're referring to. Let me see. That's the data strip response, is what you're referring to, where where actually the the little grey fellow was supposed to be silicon based.
+Well, you're referring to. Let me see. That's the data strip response, is what you're referring to, where where actually the little grey fellow was supposed to be silicon based.
 
 [01:26:14] Art Bell:  
 That's right.
@@ -992,7 +992,7 @@ Yeah, yeah. Well, you struck on a very good point, my friend, and I'm not going 
 Well, to spend one hundred and fifty grand of your own money, you must have thought pretty hard about it before you took the bite of the apple.
 
 [01:30:23] Charles Maxwell:  
-Absolutely, of course, yeah. And the other thing, you know, is that we have to decide, and this is another point that the your question raised is who's actually making them, who is actually behind the real ones? You know, are we assuming that it's aliens? Because I think that's a false assumption. We just have to assume they're real because, and this is the distinction. There's there's ones that are boarded, where it's the weight of a human being has crushed and killed those plants. They're never coming back up again. They're not going to be thirty percent stronger the next year. Do you know what I mean?
+Absolutely, of course, yeah. And the other thing, you know, is that we have to decide, and this is another point that the your question raised is who's actually making them, who is actually behind the real ones? You know, are we assuming that it's aliens? Because I think that's a false assumption. We just have to assume they're real because, and this is the distinction. There's ones that are boarded, where it's the weight of a human being has crushed and killed those plants. They're never coming back up again. They're not going to be thirty percent stronger the next year. Do you know what I mean?
 
 [01:30:56] Art Bell:  
 Yes.
@@ -1132,7 +1132,7 @@ Chelsea, did you watch a recent program called Proof?
 No, I didn't.
 
 [01:37:30] Art Bell:  
-Well, I recommend you go back and watch it. It it's about a doctor seeking answers and doing NDEs. And as I was watching that show, you know, I commented to my wife, you know, that my age, I would be willing to give it a try. I would, given the opportunity, assuming that I was healthy, giant leap. I would be willing to try a flat line myself, to try and find out. At my age, not a great risk, right? Or always a great risk. Nevertheless, I would be willing to try it, and that is what she did in that program. And I was constantly complaining about the program until the final episode, where what would be considered proof was actually reached. Because prior to that, there was always the hint or the taunt of possible proof, and never any real proof. Anyway, interesting stuff, and we are going to examine on this program NDEs in great detail. We're going to try to get as close as we can get to the truth without actually flatlining, unless I got the right equipment and good doctor and so forth and so on.
+Well, I recommend you go back and watch it. It's about a doctor seeking answers and doing NDEs. And as I was watching that show, you know, I commented to my wife, you know, that my age, I would be willing to give it a try. I would, given the opportunity, assuming that I was healthy, giant leap. I would be willing to try a flat line myself, to try and find out. At my age, not a great risk, right? Or always a great risk. Nevertheless, I would be willing to try it, and that is what she did in that program. And I was constantly complaining about the program until the final episode, where what would be considered proof was actually reached. Because prior to that, there was always the hint or the taunt of possible proof, and never any real proof. Anyway, interesting stuff, and we are going to examine on this program NDEs in great detail. We're going to try to get as close as we can get to the truth without actually flatlining, unless I got the right equipment and good doctor and so forth and so on.
 
 [01:38:46] Art Bell:  
 Let's go to the phone. You're on the air. Hello.
@@ -1321,7 +1321,7 @@ Oh, great! I've got a story about, possibly alternate timelines that happened to
 Are you telling me that was an identical watch?
 
 [01:47:44] Caller 13 (Peter):  
-It was an identical watch. At the time, I decided I'd get the kids why their memories were fresh, and we'd we'd write down exactly what happened, and so that we wouldn't get the mistakes mixed up later on. And so anyway, he said he couldn't really remember where he got his watch from, and he thought he might have got it from my room. And I did have a watch that was on the floor of my room, but it wasn't the same watch, and it wasn't working. And that watch was still there anyway. So, and he still remembers it. He's not here at the moment, but he still remembers it. And you know, like I said, it's been about seven years since that happened. And the only thing, and the only thing I can think of that that would explain it would be is if that he somehow somehow we moved into a different timeline, and I remembered the old timeline, and the old timeline came back.
+It was an identical watch. At the time, I decided I'd get the kids why their memories were fresh, and we'd write down exactly what happened, and so that we wouldn't get the mistakes mixed up later on. And so anyway, he said he couldn't really remember where he got his watch from, and he thought he might have got it from my room. And I did have a watch that was on the floor of my room, but it wasn't the same watch, and it wasn't working. And that watch was still there anyway. So, and he still remembers it. He's not here at the moment, but he still remembers it. And you know, like I said, it's been about seven years since that happened. And the only thing, and the only thing I can think of that that would explain it would be is if that he somehow somehow we moved into a different timeline, and I remembered the old timeline, and the old timeline came back.
 
 [01:48:44] Art Bell:  
 That is,
@@ -1663,7 +1663,7 @@ And that'll get the job done.
 Alrighty.
 
 [02:07:23] Art Bell:  
-Okay. Thank you very much. Anybody with ideas, by all means, go to my producer, and you know that's that's the way to get it actually on the way. In the meantime, let's I guess go to Skype and say hello to Ryan.
+Okay. Thank you very much. Anybody with ideas, by all means, go to my producer, and you know that's the way to get it actually on the way. In the meantime, let's I guess go to Skype and say hello to Ryan.
 
 [02:07:41] Caller 19 (Ryan):  
 Hey, how's it going?

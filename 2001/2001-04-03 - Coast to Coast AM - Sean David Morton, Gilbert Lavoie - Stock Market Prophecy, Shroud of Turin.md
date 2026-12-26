@@ -1037,7 +1037,7 @@ They can through my website.
 You don't have to know what the number is, do you? Because not everybody-
 
 [02:31:15] Gilbert Lavoie:  
-Yes, I- I'll give you the telephone number.
+Yes, I'll give you the telephone number.
 
 [02:31:18] Art Bell:  
 Please, please.

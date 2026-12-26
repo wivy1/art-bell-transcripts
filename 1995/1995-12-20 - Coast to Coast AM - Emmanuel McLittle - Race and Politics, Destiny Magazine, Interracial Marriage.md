@@ -152,7 +152,7 @@ I remember
 Nothing really there that held me back.
 
 [00:17:56] Art Bell:  
-Yeah, I remember Emanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
+Yeah, I remember Emanuel when I was young and lived in the Northeast, and we would ride through on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
 
 [00:18:28] Emmanuel McLittle:  
 Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create a psychological prison around those areas that we designate ourselves to live in. You see?
@@ -167,7 +167,7 @@ Yes, they are.
 Why?
 
 [00:19:14] Emmanuel McLittle:  
-I think they're getting worse because we we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
+I think they're getting worse because we we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
 
 [00:20:59] Art Bell:  
 All right, this
@@ -320,7 +320,7 @@ Wonderful. There ought not to be any difference.
 I don't know. I don't disagree with you. It is a wonderful thing. But again, I say, so what? I mean, if a man and a woman fall in love regardless of anything, and they provide a nurturing home. I don't. I just. I don't see where the problem with that is, and and you need to explain it to me.
 
 [00:36:55] Emmanuel McLittle:  
-I think that if you, I think that on, on an individual level, that people are able to come together, and have that coming together, not be reflected in the fact that they are different colors. There is nothing wrong with it, but you name me a. You name me a couple
+I think that if you, I think that on an individual level, that people are able to come together, and have that coming together, not be reflected in the fact that they are different colors. There is nothing wrong with it, but you name me a. You name me a couple
 
 [00:37:15] Art Bell:  
 In the unit.
@@ -1231,7 +1231,7 @@ Yes.
 So why are race relations getting worse?
 
 [01:36:11] Emmanuel McLittle:  
-Well, I think race relations are getting worse because this might be a little a little cajunst, but in the '60s we didn't do what many other groups who've come to this country and who were in any instance discriminated against. There are some people that simply pulled their belts tight, ignored, walked around the discrimination, built their economies, built hospitals, built factories, became very independent, give a damn about who don't like them. And instead of doing that, blacks were encouraged by a liberal elite who can't couldn't stand us then, hate us even worse now, to to go into a very different direction and beat against the infrastructure of government as a way of addressing our problems. It didn't work. It was the wrong direction, and now we still aren't there. And we have $300 billion that sprinkle through our fingers every year, and we still aren't there. It was the wrong direction, and if we had simply looked at racism for what it was, and I said it facts to or I think I sent something to you. That racism doesn't have the power that we're all trying to pretend it does. It doesn't have the power because if it does, there could be no Emmanuel McLittle's, or Wilt Chamberlains, or O.J. Simpkins, or Clarence Thomas. There could be none of us, you see. So, and we're not extraordinary people. We're just normal, ordinary. One of the many people who made it around what must have been some degree of racism. I don't know how much racism I incurred because I never looked. I was busy.
+Well, I think race relations are getting worse because this might be a little a little cajunst, but in the '60s we didn't do what many other groups who've come to this country and who were in any instance discriminated against. There are some people that simply pulled their belts tight, ignored, walked around the discrimination, built their economies, built hospitals, built factories, became very independent, give a damn about who don't like them. And instead of doing that, blacks were encouraged by a liberal elite who can't couldn't stand us then, hate us even worse now, to go into a very different direction and beat against the infrastructure of government as a way of addressing our problems. It didn't work. It was the wrong direction, and now we still aren't there. And we have $300 billion that sprinkle through our fingers every year, and we still aren't there. It was the wrong direction, and if we had simply looked at racism for what it was, and I said it facts to or I think I sent something to you. That racism doesn't have the power that we're all trying to pretend it does. It doesn't have the power because if it does, there could be no Emmanuel McLittle's, or Wilt Chamberlains, or O.J. Simpkins, or Clarence Thomas. There could be none of us, you see. So, and we're not extraordinary people. We're just normal, ordinary. One of the many people who made it around what must have been some degree of racism. I don't know how much racism I incurred because I never looked. I was busy.
 
 [01:38:09] Art Bell:  
 All right, East of the Rockies. You're on the air with Emmanuel McLittle. Where are you calling from, please?
@@ -1974,7 +1974,7 @@ Yeah.
 You may be a bit angry, and if you become,
 
 [02:23:56] Emmanuel McLittle:  
-Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is this is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
+Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is this is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
 
 [02:25:06] Caller 14:  
 Yeah, I knew something about it.
@@ -2211,7 +2211,7 @@ I think there's a way to look at the conflict and understanding. I think Emanuel
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what I'd do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
+And a number of the callers have tried to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what I'd do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.
@@ -2508,7 +2508,7 @@ Because you're I I I'm interpreting you. Do you hear him coming from Emanuel?
 Let let let him finish.
 
 [02:52:28] Caller 22:  
-I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we we are all connected in some way in in life. And
+I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we we are all connected in some way in in life. And
 
 [02:53:03] Emmanuel McLittle:  
 One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the pain.

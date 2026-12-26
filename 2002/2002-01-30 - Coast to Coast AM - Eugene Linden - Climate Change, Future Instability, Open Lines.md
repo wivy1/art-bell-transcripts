@@ -1720,7 +1720,7 @@ I had a comment and a question. I am a dog breeder, amateur dog breeder, and I h
 All right, that's a very
 
 [02:28:48] Eugene Linden:  
-That's a very good question. And there's, I mean, there's certainly an enormous amount of anecdotal information on it, and I, I'm not going to say there haven't been studies. I'm just not aware of them. I mean, it's an open question, for instance, in studies about whether dogs are more intelligent than cats or cats are more intelligent than dogs. And if you have debate at that level, it's very hard to have scientific debate within a particular species. There, you know, let's. I'll use an analogy.
+That's a very good question. And there's, I mean, there's certainly an enormous amount of anecdotal information on it, and I'm not going to say there haven't been studies. I'm just not aware of them. I mean, it's an open question, for instance, in studies about whether dogs are more intelligent than cats or cats are more intelligent than dogs. And if you have debate at that level, it's very hard to have scientific debate within a particular species. There, you know, let's. I'll use an analogy.
 
 [02:29:24] Art Bell:  
 I think cats are more refined than dogs.

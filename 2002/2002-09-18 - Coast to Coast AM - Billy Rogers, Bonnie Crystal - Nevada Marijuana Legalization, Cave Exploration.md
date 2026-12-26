@@ -2142,7 +2142,7 @@ Yeah.
 It's where they get serious people like Bonnie, and get them on and ask them insane questions, and they actually have comedians as part of the panel, right?
 
 [02:38:48] Bonnie Crystal:  
-Oh, it's hilarious. You know, a lot of good things come out about it, but you know, it it's got so much, so many jokes associated with it that you know you got to take it with a grain of salt. But cavers tend to be humorous people. I mean, where else would you find people who call some underground place the Chandelier Ballroom? You know.
+Oh, it's hilarious. You know, a lot of good things come out about it, but you know, it's got so much, so many jokes associated with it that you know you got to take it with a grain of salt. But cavers tend to be humorous people. I mean, where else would you find people who call some underground place the Chandelier Ballroom? You know.
 
 [02:39:11] Art Bell:  
 Chandelier Ballroom. All right. Let's. Oh, there was somebody on the line that was going to ask you how to get in contact with you. Do you have like a public email address or an address or a way to be contacted?

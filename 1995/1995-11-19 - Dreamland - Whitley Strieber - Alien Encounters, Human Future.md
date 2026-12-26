@@ -249,7 +249,7 @@ Yeah, I've been feeling that very strongly since I first had my encounters in in
 Can you describe? Would you describe that?
 
 [00:24:48] Whitley Strieber:  
-Well, I can, sure. What it was was a was it the encounter was directly related to the end of the book and forms the last chapter of the book. Which I mean, in other words, it was a direct communication that was placed where it was placed in my life to to provide me with the last chapter of the book. And the chapter was literally written the next a couple of days. It happened about I guess two weeks ago. It's about a week and a half ago. It was a week ago last Wednesday. That it that it I mean excuse me a week ago last Sunday that it took place.
+Well, I can, sure. What it was was a was it the encounter was directly related to the end of the book and forms the last chapter of the book. Which I mean, in other words, it was a direct communication that was placed where it was placed in my life to provide me with the last chapter of the book. And the chapter was literally written the next a couple of days. It happened about I guess two weeks ago. It's about a week and a half ago. It was a week ago last Wednesday. That it that it I mean excuse me a week ago last Sunday that it took place.
 
 [00:25:26] Art Bell:  
 Are you are you a messenger?
@@ -332,7 +332,7 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
+But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
 
 [00:34:29] Art Bell:  
 I was going to say evolutionary leap.

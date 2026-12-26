@@ -1004,7 +1004,7 @@ Yeah,
 Did the cows come back and look at you after all this?
 
 [01:09:40] David Adair:  
-Actually, they did. They, they're a forgiving animal, and they get used to routines, and they just that was a little bit much for him. But everything settled down, and my dad showed up while I was just finished the cow, and they told him what happened. And my dad was going to pay for the cow, and they said no. And matter of fact, they gave us half the cow for the winter. Really, they had such a great time watching me turn colors. So I was really blessed with having some really supportive people in the area at that time.
+Actually, they did. They're a forgiving animal, and they get used to routines, and they just that was a little bit much for him. But everything settled down, and my dad showed up while I was just finished the cow, and they told him what happened. And my dad was going to pay for the cow, and they said no. And matter of fact, they gave us half the cow for the winter. Really, they had such a great time watching me turn colors. So I was really blessed with having some really supportive people in the area at that time.
 
 [01:10:07] Art Bell:  
 Well, I guess you were nurtured properly.
@@ -2150,7 +2150,7 @@ Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he
 I don't know about the gravity part, but you're absolutely right about a polar reverse. The Earth's core has showed us through archaeological meteorology that the Earth has reversed its poles several times already. But being the fact that the last time it did it, there wasn't any modern man or anybody around. We don't know about the gravity part, so we'll have to wait and see. But it's just an absolute science fact that the poles have reversed themselves at least half dozen times.
 
 [02:20:35] Art Bell:  
-David, if everything you've said is true tonight, then we- it's the biggest lie that man has ever told and kept. How do we break all of this open? How do we- how do we say enough is enough? I've had a million guests, very much like you, people who have seen the things that you say you've seen. It's- it's such a giant lie. How do we break it all open? Any thoughts?
+David, if everything you've said is true tonight, then we- it's the biggest lie that man has ever told and kept. How do we break all of this open? How do we- how do we say enough is enough? I've had a million guests, very much like you, people who have seen the things that you say you've seen. It's such a giant lie. How do we break it all open? Any thoughts?
 
 [02:21:02] David Adair:  
 Yeah, if you could, if you can get across to the public, or get the if the public can get across to the government, a feeling of I know this is a word not used very much. Words called forgiveness. But if the government would do a full disclosure, which at the time they made those decisions, they thought they were making the best decisions at that time.

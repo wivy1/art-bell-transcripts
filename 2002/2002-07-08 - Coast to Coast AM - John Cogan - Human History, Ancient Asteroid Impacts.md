@@ -68,7 +68,7 @@ But we're not consuming. We're not consuming. You know, gigantic trees from the 
 No, they're down there burning it up and using it as one time farmland, then moving on. I mean, it's insanity, but it is. You know, it's going on. I mean, it's going on.
 
 [00:26:29] Caller 1 (Chris):  
-I'm all in favor of good conservation, but I think that in this case, they've they've just gone way too far, and to me, they've they've gone
+I'm all in favor of good conservation, but I think that in this case, they've just gone way too far, and to me, they've they've gone
 
 [00:26:38] Art Bell:  
 Way too far in conservation. Well, actually, though, that's not really true because we have hardly done anything. Really, we've shunned the world in Japan, right? And we're not doing it, so we haven't gone overboard on conservation.
@@ -860,7 +860,7 @@ But now if it's put into a bullet and shot, now the speed is so great that's wha
 And so it is with asteroids.
 
 [01:23:19] John Cogan:  
-That's right, and that's why they do-they're so deadly because they're going so fast. I have to laugh at the academians that talk about an asteroid impact, and especially this one that from 1980 that said the dinosaurs got it. It says what? What happened? Well, it hit. It threw a bunch of dust up in the air that circled the world, stayed there for about 60 days. The dinosaurs all died because they couldn't find food. Well, that's ridiculous. That's you know they-they're displaying a total lack of understanding of geophysics.
+That's right, and that's why they do-they're so deadly because they're going so fast. I have to laugh at the academians that talk about an asteroid impact, and especially this one that from 1980 that said the dinosaurs got it. It says what? What happened? Well, it hit. It threw a bunch of dust up in the air that circled the world, stayed there for about 60 days. The dinosaurs all died because they couldn't find food. Well, that's ridiculous. That's you know they're displaying a total lack of understanding of geophysics.
 
 [01:23:54] Art Bell:  
 Okay, what do you think happened?

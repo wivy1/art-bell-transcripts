@@ -2897,7 +2897,7 @@ What do you mean?
 This world that we live in is an illusion. It doesn't really exist in a permanent sense.
 
 [03:04:32] Art Bell:  
-All right, it's- it's like we're a dream of a monster on some other planet, right?
+All right, it's like we're a dream of a monster on some other planet, right?
 
 [03:04:38] Caller 23 (David):  
 No, we're our own dream.

@@ -356,7 +356,7 @@ Well, well, we didn't really panic. We we went ahead and followed our procedures
 Wait a minute. This was at another launch site?
 
 [00:19:30] Robert Salas:  
-Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
+Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
 The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
 
@@ -451,7 +451,7 @@ Now, you've had a lot of time, obviously, since this occurred, to reflect on thi
 Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They they shut these missiles down, and and that was about it.
 
 [00:25:16] Art Bell:  
-All right. Well, I'm going to raise there on the back of your neck right now because in a in a similar time frame, about two years ago, 20/20 ran a story on a Russian ICBM missile silo, an incident in which a UFO hovered over that facility and put some of their missiles into launch mode. It actually began to go into launch mode all by itself. And after the incident, it did not. It ended up not launching. The Russians had the whole, you know, all the consoles torn apart. They tore apart the entire facility and never found anything that was wrong. But this this thing went into launch sequence. Now, the time frame, if not exactly the same, was very similar. And it's blood curdling enough to think about our missiles shutting down, but it's even a little more worrisome to worry about our shutting down while theirs go into launch sequence.
+All right. Well, I'm going to raise there on the back of your neck right now because in a in a similar time frame, about two years ago, 20/20 ran a story on a Russian ICBM missile silo, an incident in which a UFO hovered over that facility and put some of their missiles into launch mode. It actually began to go into launch mode all by itself. And after the incident, it did not. It ended up not launching. The Russians had the whole, you know, all the consoles torn apart. They tore apart the entire facility and never found anything that was wrong. But this thing went into launch sequence. Now, the time frame, if not exactly the same, was very similar. And it's blood curdling enough to think about our missiles shutting down, but it's even a little more worrisome to worry about our shutting down while theirs go into launch sequence.
 
 [00:26:22] Robert Salas:  
 Yes, that is that is pretty frightening. In addition, I believe there were sightings in South Dakota.
@@ -472,7 +472,7 @@ Right, right, right. But there's also a missile base in South Dakota, and and my
 Have you corresponded with your commander at the time or anybody else?
 
 [00:27:32] Robert Salas:  
-Yes, I've corresponded with my my commander at the time, and also the commander and the deputy commander of the Echo flight.
+Yes, I've corresponded with my commander at the time, and also the commander and the deputy commander of the Echo flight.
 
 [00:27:43] Art Bell:  
 So, what are their reflections about it? I mean, do they feel about the way you do?
@@ -505,7 +505,7 @@ Right. So I can understand why they would not make it public.
 Right. Right.
 
 [00:30:22] Art Bell:  
-Now a lot of years have gone by, but you you've got to wonder if that sort of thing is still going on today.
+Now a lot of years have gone by, but you've got to wonder if that sort of thing is still going on today.
 
 [00:30:35] Robert Salas:  
 Right. Well, the point is, if the point is, the public needs to be involved in the debate as to what we ought to do about this. In other words, if we have been visited by these objects from not from this planet, the public ought to be able to enter into the debate as to exactly what we ought to do about it. It should not be in the hands of a small group of military intelligentsia or whoever has this information, and and they can do pretty much what they want about it, whatever it is. If if this is a threat to our, you know, to all of us, so we ought to know about it and be able to debate it and talk about

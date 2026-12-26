@@ -245,7 +245,7 @@ So that would be the norm.
 That's the norm. But in the animal mutilations, not every one. That's another strange thing about this phenomenon. As soon as you say, well, "Every one does this or does that," there will be a next mutilation that predators will eat. But many, many cases have been written about, and people have noticed that there was no predation, that the bones and the hide would lie there for months. Nothing would touch it, and that has been one of the mysteries.
 
 [00:29:32] Art Bell:  
-Isn't that something? I guess animals have senses and so forth that we, we're not sure about. But wouldn't there be some way of identifying what it is that is keeping those other animals away? It must be some scent. It must be something that science could identify.
+Isn't that something? I guess animals have senses and so forth that we're not sure about. But wouldn't there be some way of identifying what it is that is keeping those other animals away? It must be some scent. It must be something that science could identify.
 
 [00:29:50] Linda Moulton Howe:  
 Well, maybe. I- and

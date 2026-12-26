@@ -185,7 +185,7 @@ So as far as I'm concerned, you know, they've been very good, good friends to me
 That's right.
 
 [00:17:30] Roger Leir:  
-So that's that's the way science works. And if you would stick with the science, I think we'd all be better off.
+So that's the way science works. And if you would stick with the science, I think we'd all be better off.
 
 [00:17:37] Art Bell:  
 And so, what what happened?
@@ -281,7 +281,7 @@ You'd look like slugs.
 You'd look like slugs.
 
 [00:24:37] Art Bell:  
-So there you have it, ladies and gentlemen. There's the story of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that there really are abductions and that things really are being implanted in people? That's that's a straight out question.
+So there you have it, ladies and gentlemen. There's the story of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that there really are abductions and that things really are being implanted in people? That's a straight out question.
 
 [00:25:29] Roger Leir:  
 Well, let's take part one. Am I convinced personally there is such a thing as an abduction? Yes, I am. I've been all over the world, and I've talked to people in many, many countries, and the things that they talk about here in the U.S. are the same as what they talk about in South America, or in Israel, or Czechoslovakia. And by the way,
@@ -308,7 +308,7 @@ That I have, along with many other things, have no answer for. And that's what I
 And lose a claw?
 
 [00:27:00] Roger Leir:  
-Yeah, how how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This this slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a 97% match to a slug from New Zealand.
+Yeah, how how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a 97% match to a slug from New Zealand.
 
 [00:27:32] Art Bell:  
 New Zealand
@@ -869,7 +869,7 @@ The camera we're looking through, the images we're getting,
 Yes,
 
 [00:59:13] Richard C. Hoagland:  
-Are visible light or near infrared. The problem has been on on the web. If you go on and look at any of the conversations on some of the boards that are devoted to Cydonia.
+Are visible light or near infrared. The problem has been on the web. If you go on and look at any of the conversations on some of the boards that are devoted to Cydonia.
 
 [00:59:22] Art Bell:  
 Well, infrared.
@@ -1631,7 +1631,7 @@ It says, big letters, Hollywood sign size, intervention by someone, some alien p
 There you are, Mike.
 
 [01:37:18] Michael Heiser:  
-Right. Well, there's there's there's a large difference between human and humanoid. Richard, you used both terms
+Right. Well, there's a large difference between human and humanoid. Richard, you used both terms
 
 [01:37:24] Richard C. Hoagland:  
 Because if you actually look at the numbers and the biology people and their independent evolutionary statistics, even humanoid is impossible, unless it's related.
@@ -1919,7 +1919,7 @@ It's real simple.
 Either man and the no,
 
 [01:54:35] Michael Heiser:  
-There's there's a prior creation in Genesis one one. I can justify that grammatically. After which there was a recreation in literal twenty four hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
+There's a prior creation in Genesis one one. I can justify that grammatically. After which there was a recreation in literal twenty four hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
 
 [01:54:50] Art Bell:  
 Boy, talk about having your cake and eating it too.
@@ -1937,7 +1937,7 @@ No.
 Six thousand years ago.
 
 [01:55:03] Michael Heiser:  
-On on Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.
+On Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.
 
 [01:55:14] Unknown Speaker 4:  
 Right.
@@ -2296,7 +2296,7 @@ Well, they were most concerned not about domestic American fundamental political
 Yes, yes.
 
 [02:16:14] Richard C. Hoagland:  
-We now live in the internet, satellite television era. So the fears that they had that the fundamentalist anti-science doctrine, as they saw it, would have a monopoly on on their followers, on their parishioners, no longer obtains. There's a wide spectrum of communications now to these people, the same people we want to talk to, and what Mike and I are trying to do with this first conference is to get a groundswell going so people will engage in the conversation. And frankly, I think there's going to be an extraordinary conversation to engage in.
+We now live in the internet, satellite television era. So the fears that they had that the fundamentalist anti-science doctrine, as they saw it, would have a monopoly on their followers, on their parishioners, no longer obtains. There's a wide spectrum of communications now to these people, the same people we want to talk to, and what Mike and I are trying to do with this first conference is to get a groundswell going so people will engage in the conversation. And frankly, I think there's going to be an extraordinary conversation to engage in.
 
 [02:16:48] Art Bell:  
 Lou in Phoenix, Arizona says, "Hey, Art, you know you missed the biggest fundamentalist threat. What will the Muslims do? This would drive them insane. They'd want to start a jihad against the rest of the galaxy."
@@ -2341,7 +2341,7 @@ We're not marginalizing; we're talking to them.
 Well, but but but by your very statements about how small their numbers are, and I'm not even sure you're right about that.
 
 [02:18:15] Michael Heiser:  
-Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
+Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
 [02:19:45] Art Bell:  
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, " Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
@@ -2803,7 +2803,7 @@ That's why we're devoting three hours to an interchange, questions and answers, 
 From this open-minded audience,
 
 [02:46:35] Richard C. Hoagland:  
-Is is from the perspective of frustration. There's there's a conversation they have not been even invited to join. What we're trying to do is invite people to join a crucial conversation, which I think is the imperative of the entire species. It's got to be thrashed out. It has to be thrashed out before we know, before officialdom deigns to tell us. And the upside could be that if we get a groundswell going here of people who are thinking on their feet about these cosmological and theological issues, and we can create a political visibility for that, it could help advance the day when they'll finally get around to telling us,
+Is is from the perspective of frustration. There's a conversation they have not been even invited to join. What we're trying to do is invite people to join a crucial conversation, which I think is the imperative of the entire species. It's got to be thrashed out. It has to be thrashed out before we know, before officialdom deigns to tell us. And the upside could be that if we get a groundswell going here of people who are thinking on their feet about these cosmological and theological issues, and we can create a political visibility for that, it could help advance the day when they'll finally get around to telling us,
 
 [02:47:16] Art Bell:  
 These people would say to you, though, I don't go anywhere to negotiate my faith.

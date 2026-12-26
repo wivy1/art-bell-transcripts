@@ -69,7 +69,7 @@ I felt her.
 You felt her.
 
 [00:15:41] Caller 1 (Orisha):  
-And the room that she died in, which I am sitting in right now, was very, very cold always, except that one day my husband went down the hall and he- he's not a believer- and she touched him And he came back to me, and he says, "Somebody touched me." And I said, "It was Nellie. Don't get excited."
+And the room that she died in, which I am sitting in right now, was very, very cold always, except that one day my husband went down the hall and he's not a believer- and she touched him And he came back to me, and he says, "Somebody touched me." And I said, "It was Nellie. Don't get excited."
 
 And we used to get her mail at this house for about three years and every time that the mail came for her, we would lay it on the table, and I would say, "Nellie, here's your mail." And I- it was for about five years she was in this house, and then she left. At- I just don't know how to explain it to anyone.
 

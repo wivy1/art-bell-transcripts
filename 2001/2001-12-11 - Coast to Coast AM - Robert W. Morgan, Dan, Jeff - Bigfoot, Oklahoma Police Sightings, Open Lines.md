@@ -350,7 +350,7 @@ Yeah. But that's only that's one conclusion. Another might be that you are someh
 Oh yeah, that's definitely also a possibility.
 
 [00:40:01] Art Bell:  
-Well, cell phones had to be good for something. Thank you very much for the call, sir, and take care. I don't like them. I mean, and again, begging your indulgence, not this last caller, but the caller previous was on a cell phone. Now I ask you, is the way that sounded, in your opinion, a step forward for technology and civilization, or is it a step backward? I maintain it is a step backward, and I wish the cell phone companies would get their act together and make it sound like real communication instead of something coming through, you know, Rod Serling's chest. I just, I, I'm so down on cell phones. But on the other hand, if they'll shoo away an attacking entity, then perhaps they have some good. East of the Rockies, you're on the air. Hello.
+Well, cell phones had to be good for something. Thank you very much for the call, sir, and take care. I don't like them. I mean, and again, begging your indulgence, not this last caller, but the caller previous was on a cell phone. Now I ask you, is the way that sounded, in your opinion, a step forward for technology and civilization, or is it a step backward? I maintain it is a step backward, and I wish the cell phone companies would get their act together and make it sound like real communication instead of something coming through, you know, Rod Serling's chest. I just, I'm so down on cell phones. But on the other hand, if they'll shoo away an attacking entity, then perhaps they have some good. East of the Rockies, you're on the air. Hello.
 
 [00:41:01] Caller 8 (Tony):  
 Oh yeah, Art. This Tony. I'm in West Virginia.

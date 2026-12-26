@@ -77,7 +77,7 @@ Which gets us into this is a very nice segue. And guys, we did not really plan t
 
 What we're doing on the website is we have now expanded our site, and we have the ship Enterprise divided into a series of sections, ranging from the conference area to the bridge to the communication section to the ship's library to the physics laboratory to the planetary laboratory, and we're going to be opening up in the next couple three days three two-way interactive communications divisions of Enterprise, namely the conference area which will be for general discussion, the bridge which will be for political and email and a way to affect this government to go back, for instance, to Mars this year, and to verify what is there with the three missions that are leaving for Mars this fall, and then the physics lab will be the area where we will be posting the mathematics, the geometry, the papers, and the contributions from researchers and experimenters who are at this very moment verifying this changing physics I keep talking about,
 
-and of course this this latest in the series of new circles or new elegant glyphs is only testimony that somebody is attempting very gently and elegantly to let us know what's going on. And the fact that it's specifically aimed at the Mandelbrot set,
+and of course this latest in the series of new circles or new elegant glyphs is only testimony that somebody is attempting very gently and elegantly to let us know what's going on. And the fact that it's specifically aimed at the Mandelbrot set,
 
 [00:05:34] Art Bell:  
 Yes,

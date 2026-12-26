@@ -2220,7 +2220,7 @@ Yes, but does it supply with it the evidence that these people were innocent?
 Yeah, it gives full case histories.
 
 [02:54:04] Art Bell:  
-Well, look, I, I'm, I'll even back away a little bit, and I'll suggest that certainly it's possible that it has happened, but I, I'd be willing to bet you, in modern times, I say now modern times, and I don't know what the dates are on these, uh-huh, with our justice system, which is not perfect, that about 99-point-something percent of the people that are executed in modern day, are guilty of the crime.
+Well, look, I, I'm, I'll even back away a little bit, and I'll suggest that certainly it's possible that it has happened, but I'd be willing to bet you, in modern times, I say now modern times, and I don't know what the dates are on these, uh-huh, with our justice system, which is not perfect, that about 99-point-something percent of the people that are executed in modern day, are guilty of the crime.
 
 [02:54:33] Caller 22 (Craig):  
 Well, I think that I think that's probably true, but I'm not sure if it's worth the
@@ -2460,7 +2460,7 @@ How are you?
 I love the video on the internet. That's fantastic.
 
 [03:05:40] Art Bell:  
-Oh, you're-you're able to see it, are you?
+Oh, you're able to see it, are you?
 
 [03:05:42] Caller 26:  
 Yeah, and I-I lose your radio signal about halfway home, so I get home and I bring you up on RealAudio, and I got them both running now, and it's really, really neat.

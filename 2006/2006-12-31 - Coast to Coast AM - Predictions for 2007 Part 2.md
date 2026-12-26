@@ -28,7 +28,7 @@ No, but the thought is the thought has run across my mind that it could flood he
 Snow followed snow followed by flooding.
 
 [00:08:05] Caller 1 (Nancy):  
-Yeah, and then and then it's going to flood, and the satellites will come down. I mean, the satellites will be able to pick it up, and then it'll be shown around the world. It looks like the the whole mid mid part of the United States looks like one big lake.
+Yeah, and then and then it's going to flood, and the satellites will come down. I mean, the satellites will be able to pick it up, and then it'll be shown around the world. It looks like the whole mid mid part of the United States looks like one big lake.
 
 [00:08:17] Art Bell:  
 How did this come to you?
@@ -334,7 +334,7 @@ Hi, how are you doing, Art?
 I'm just fine.
 
 [00:30:15] Caller 8 (Charlie):  
-Good, good. Glad to have you home. My prediction is that you're going to see more gun control because the Democrats have taken both sides of the House. That's that's what I'm putting in.
+Good, good. Glad to have you home. My prediction is that you're going to see more gun control because the Democrats have taken both sides of the House. That's what I'm putting in.
 
 [00:30:30] Art Bell:  
 More gun control.
@@ -358,7 +358,7 @@ Okay, I'll agree with that. I'll agree.
 Oh, you will. Okay. Well, I don't want to I don't want to make your prediction for you, but you're. I mean, that's correct. That's what'll happen.
 
 [00:31:03] Caller 8 (Charlie):  
-Well, what what it is that I saw what happened when Clinton was in, and I saw the sunset clause of the weapons ban and whatnot, and so what I'm thinking is going to happen is that that's going to be reinstated without a sunset clause this time. That's that's my opinion.
+Well, what what it is that I saw what happened when Clinton was in, and I saw the sunset clause of the weapons ban and whatnot, and so what I'm thinking is going to happen is that that's going to be reinstated without a sunset clause this time. That's my opinion.
 
 [00:31:21] Art Bell:  
 All right, a good prediction. It is number sixty.
@@ -415,7 +415,7 @@ Okay. What could possibly happen that would do that?
 I don't know if it would be the capture of Bin Laden or something in that area will occur that will be a positive that will either show that he was taking a good course for much of the time. I mean, mistakes were making, of course, but something will happen along that line.
 
 [00:34:16] Art Bell:  
-I would certainly agree that some better outcome, some good outcome in Iraq, could cause the president's ratings to significantly go up. After all, if Iraq did become some form of democracy, or at least was settled in some way, and the U.S. was then able to maintain bases in Iraq and stabilize the Middle East, I do think that the president would do well. But that's that's quite a feat the way things are looking right now. So I don't know. First time caller line, Anthony in Alpine, California. You're on the air, Anthony. Going once, going twice, gone. I hate to see somebody wait and then not get on the air. A wild card line, Mel, Flint, Michigan. You're on the air.
+I would certainly agree that some better outcome, some good outcome in Iraq, could cause the president's ratings to significantly go up. After all, if Iraq did become some form of democracy, or at least was settled in some way, and the U.S. was then able to maintain bases in Iraq and stabilize the Middle East, I do think that the president would do well. But that's quite a feat the way things are looking right now. So I don't know. First time caller line, Anthony in Alpine, California. You're on the air, Anthony. Going once, going twice, gone. I hate to see somebody wait and then not get on the air. A wild card line, Mel, Flint, Michigan. You're on the air.
 
 [00:35:10] Caller 11 (Mel):  
 Yeah, Art. Glad to have you back.
@@ -912,7 +912,7 @@ Okay, well I now have it officially recorded, Matthew, and I thank you for the c
 Thank you.
 
 [00:59:04] Art Bell:  
-All right, take care. We are doing recorded, numbered predictions, public predictions. So if you get it right, millions of people know it. Thirty minutes or so to the new year here on the West Coast. I'm Art Bell. Here I am. Let me review a few more of the majorly bonked predictions for 2006. Before the break, Randall from Alberta. This would be 77. Said Benjamin Netanyahu becomes new Israeli leader, launches preemptive strike against nuclear facilities in Iran. Logical, but nevertheless a bonk. Janice from Illinois. Two of our four living former presidents will die due to natural causes. A third will lapse into dementia. Well, close but a bonk. 79. George from California. Al Zakari will not be caught. Well, bonk. Linda, battle will be fought on American soil. A big one, no bonk. Eighty-one, something cataclysmic happens in two thousand and six. Has to do with Turkey. The event culminates in the assassination of some someone high in our government. Well, see, I wouldn't let her say who it was, so that's a bonk. Anyway, there were no big assassinations. Eighty-two, Paul in Ohio, Atlanta, Georgia will rise to new prominence. I guess that's a bonk. I don't know that Atlanta has come into some giant new prominence. Eighty-three, Patty from Nevada, Mexico will go to war with us over the border fence. Bonk. Eighty-four caller from Toronto. Human race will discover their power within, and become more ethical. The cause, none other than the caller's new book. Bonk. Ah, eighty-five asteroid impact. Bonk. Eighty-six. Bill from California said earthquakes in California. Solar flares cause auroras in South America. Bonk. We did have them, but not down that far. Eighty-seven. A caller from Ohio. AMD will release a six gigahertz chip. I, I'm going to tentatively ding that. I think we are up to six gigahertz, but I'm not sure. I think we're there. So ding, eighty-eight. Joseph in Alabama. Fire at Smithsonian Institution. Something strange will be discovered in the aftermath. I believe that's bonk. Eighty-nine. Elizabeth from Washington. The younger British prince will be king. I think that's a ding, right? The younger British prince will be king. I think that's a ding. Tell me if I'm wrong. You know, I have to. Let's see. Ivan from New Zealand. Ninety. A major figure in the British royal family will pass away. I think. I think. I'm. I don't. I'm putting a question mark there. Was there a major figure in the British royal family that passed away. I'll hold judgment on that. Ninety-one cat from New Jersey. Widespread disease in America, Atlanta. Very important because of the headquarters of the CDC and the infected masses believe that the cure lies there. Well, it certainly would, but it didn't. Bonk. I'll go here and just do one more. Anthony from Florida. The east coast of the U.S. will be hit by a tidal wave. Thank goodness. That's a bonk. All right. In a moment, we will continue with predictions for two thousand and seven. Well, all right. Here we go. Prediction number seventy-three is going to be next, and it's going to be made by Chris in Denver, Colorado. Hi, Chris.
+All right, take care. We are doing recorded, numbered predictions, public predictions. So if you get it right, millions of people know it. Thirty minutes or so to the new year here on the West Coast. I'm Art Bell. Here I am. Let me review a few more of the majorly bonked predictions for 2006. Before the break, Randall from Alberta. This would be 77. Said Benjamin Netanyahu becomes new Israeli leader, launches preemptive strike against nuclear facilities in Iran. Logical, but nevertheless a bonk. Janice from Illinois. Two of our four living former presidents will die due to natural causes. A third will lapse into dementia. Well, close but a bonk. 79. George from California. Al Zakari will not be caught. Well, bonk. Linda, battle will be fought on American soil. A big one, no bonk. Eighty-one, something cataclysmic happens in two thousand and six. Has to do with Turkey. The event culminates in the assassination of some someone high in our government. Well, see, I wouldn't let her say who it was, so that's a bonk. Anyway, there were no big assassinations. Eighty-two, Paul in Ohio, Atlanta, Georgia will rise to new prominence. I guess that's a bonk. I don't know that Atlanta has come into some giant new prominence. Eighty-three, Patty from Nevada, Mexico will go to war with us over the border fence. Bonk. Eighty-four caller from Toronto. Human race will discover their power within, and become more ethical. The cause, none other than the caller's new book. Bonk. Ah, eighty-five asteroid impact. Bonk. Eighty-six. Bill from California said earthquakes in California. Solar flares cause auroras in South America. Bonk. We did have them, but not down that far. Eighty-seven. A caller from Ohio. AMD will release a six gigahertz chip. I'm going to tentatively ding that. I think we are up to six gigahertz, but I'm not sure. I think we're there. So ding, eighty-eight. Joseph in Alabama. Fire at Smithsonian Institution. Something strange will be discovered in the aftermath. I believe that's bonk. Eighty-nine. Elizabeth from Washington. The younger British prince will be king. I think that's a ding, right? The younger British prince will be king. I think that's a ding. Tell me if I'm wrong. You know, I have to. Let's see. Ivan from New Zealand. Ninety. A major figure in the British royal family will pass away. I think. I think. I'm. I don't. I'm putting a question mark there. Was there a major figure in the British royal family that passed away. I'll hold judgment on that. Ninety-one cat from New Jersey. Widespread disease in America, Atlanta. Very important because of the headquarters of the CDC and the infected masses believe that the cure lies there. Well, it certainly would, but it didn't. Bonk. I'll go here and just do one more. Anthony from Florida. The east coast of the U.S. will be hit by a tidal wave. Thank goodness. That's a bonk. All right. In a moment, we will continue with predictions for two thousand and seven. Well, all right. Here we go. Prediction number seventy-three is going to be next, and it's going to be made by Chris in Denver, Colorado. Hi, Chris.
 
 [01:03:03] Caller 21 (Chris):  
 Yes, sir. Hi, Art. I have a prediction about a new kind of music coming out in 2007. I think it's on the frequency of the whales.
@@ -1359,7 +1359,7 @@ Fire away.
 Okay, I predict that you are going to have completely quit smoking by the time the baby gets here.
 
 [01:34:49] Art Bell:  
-Oh, that's going to be a safe bet. I'm really struggling. I'm going to look into this new drug they have. The heck is it called? I actually downloaded a a page on it. It's Chantix or something like that. C H A N T I X is a a new drug that apparently, or claims, to affect the brain's receptors, not allowing nicotine to attach to the receptors, which, which I guess really does do the job. I'm told by many people, so I'm going to go get some from my doctor, and we'll see if we can complete the task here. I'm close.
+Oh, that's going to be a safe bet. I'm really struggling. I'm going to look into this new drug they have. The heck is it called? I actually downloaded a page on it. It's Chantix or something like that. C H A N T I X is a new drug that apparently, or claims, to affect the brain's receptors, not allowing nicotine to attach to the receptors, which, which I guess really does do the job. I'm told by many people, so I'm going to go get some from my doctor, and we'll see if we can complete the task here. I'm close.
 
 [01:35:34] Caller 33 (Lewis):  
 Well, you're going to be inspired by your surroundings, and this is going to be the real cause for you to quit.
@@ -1458,7 +1458,7 @@ I I absolutely do.
 Well, see
 
 [01:40:47] Art Bell:  
-That that is one of the four. Here's here's the way it works. I wake up and with my first cup of coffee, I have a cigarette. After that, I begin chewing gum, and I usually do not have another cigarette until oh, say after the afternoon meal. And it's after meals. It's really, really, really hard. And lately, I've been able to cure myself. For example, when the phone rings, I've always picked up a cigarette. And what I've been able to do lately is pick it up, and then realize I'm just, you know, I'm just reacting to a, an impulse and a habit. And so I put it back down again and have my phone call.
+That that is one of the four. Here's the way it works. I wake up and with my first cup of coffee, I have a cigarette. After that, I begin chewing gum, and I usually do not have another cigarette until oh, say after the afternoon meal. And it's after meals. It's really, really, really hard. And lately, I've been able to cure myself. For example, when the phone rings, I've always picked up a cigarette. And what I've been able to do lately is pick it up, and then realize I'm just, you know, I'm just reacting to a, an impulse and a habit. And so I put it back down again and have my phone call.
 
 [01:41:34] Caller 35 (Bud):  
 Well, I quit when I was 43, and I'm 57 now. And the way I did it is I got up one day, went to go do my laundry, and got sick. You know, I get that cough in the morning from smoking. The first when I got out behind the car and I'm puking up my guts, and I said, "That's it," you know. So I smoked the rest of the day. Well, that night I slept all night. And the next morning I didn't take that first cigarette, and that's the way to start. You've got already that eight hours that it's out of your system, you know, and and it's gone. Just keep right on going, and don't take these pills and them because all you all you're doing is just going from cigarettes to these pills, and that that's
@@ -1726,13 +1726,13 @@ The sun is alive.
 Yes.
 
 [01:59:46] Art Bell:  
-That's that's so unusual. The sun is alive. God, that's interesting. You know, you actually you can't rule out such a possibility. American American natives believe the Earth is alive, and it may well be. I don't rule it out. And if you know, maybe the sun is alive.
+That's so unusual. The sun is alive. God, that's interesting. You know, you actually you can't rule out such a possibility. American American natives believe the Earth is alive, and it may well be. I don't rule it out. And if you know, maybe the sun is alive.
 
 [02:00:09] Caller 43 (Chris):  
 Yeah, that's my prediction.
 
 [02:00:12] Art Bell:  
-Number ninety-five. Thank you, my friend. That's that's right in line with what we've been getting. The sun is alive. The sun is a an entity of some sort. It could be so. I mean, who are we to say that it is not so? Simply because we don't recognize life doesn't mean there is not life. Yes, I know it's very hot. All right, let's go west of the Rockies to Nightwing from Coastriders.
+Number ninety-five. Thank you, my friend. That's right in line with what we've been getting. The sun is alive. The sun is a an entity of some sort. It could be so. I mean, who are we to say that it is not so? Simply because we don't recognize life doesn't mean there is not life. Yes, I know it's very hot. All right, let's go west of the Rockies to Nightwing from Coastriders.
 
 [02:00:45] Caller 44 (Nightwing):  
 Oh, hi, Art, and the Streamlink Coast Riders, and others.

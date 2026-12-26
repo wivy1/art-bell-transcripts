@@ -943,7 +943,7 @@ A telescope - just an ordinary optical telescope, Art, in Hawaii, at Palomar, wh
 Right.
 
 [00:55:00] Richard C. Hoagland:  
-This laser blinking like a flashlight - you know, when when a plane is down, one of the survival instructions is they say take a mirror and try to bounce, you know, light to to planes orbiting overhead so that they will see you.
+This laser blinking like a flashlight - you know, when when a plane is down, one of the survival instructions is they say take a mirror and try to bounce, you know, light to planes orbiting overhead so that they will see you.
 
 [00:55:12] Art Bell:  
 Sure.
@@ -1193,7 +1193,7 @@ New knowledge is much more dangerous, Art, than cannons or lasers or beam weapon
 And I suppose the destruction or possible destruction of religious institutions, that sort of thing.
 
 [01:12:32] Richard C. Hoagland:  
-Which is the best control of all. If you if you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
+Which is the best control of all. If you if you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
 
 [01:13:14] Art Bell:  
 All right. Well, look, Mars is-

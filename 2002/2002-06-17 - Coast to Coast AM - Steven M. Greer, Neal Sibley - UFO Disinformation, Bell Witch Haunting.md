@@ -13,16 +13,16 @@ Now, I want to first say today is my birthday, and I'm 57 years old. Young, what
 
 Ah, so yes, my birthday, and then of course the Australian teleportation story. Oh my God, folks, guess what? The Australians have teleported a laser beam. Now, while it's a long way from teleporting a human being or even a solid object, it is incredible what they've done. They've sent a laser beam, deconstructed it, and reconstructed it across a lab. Now, they say they could do this over a great distance, and eventually, one day, just like Star Trek, this may be the first, or is it the second step? A big step toward that direction. 
 
-In a moment, Dr. Steven Greer, he used to be, was an emergency room physician, chairman of the department of emergency medicine at Caldwell Memorial Hospital. He is founder and the director for the Center for the Study of Extraterrestrial Intelligence, the Disclosure Project, and most recently Space Energy Access Systems. You've heard Dr. Greer here, I think many times before. I hope so. If not, then you're you're going to have to listen very closely to what's coming up. Dr. Greer has written Cosmic Deception, Let the the Citizen Beware, and so without taking any more time, we'll take care of biz and come right back to Dr. Greer. And if you didn't get a chance to read it, or you just want to know what he means, then don't touch that dial. Well, I guess you'd call this I don't know like a white paper, maybe Dr. Greer, cosmic deception. Let the citizen beware. It's why called white paper. What do you call it?
+In a moment, Dr. Steven Greer, he used to be, was an emergency room physician, chairman of the department of emergency medicine at Caldwell Memorial Hospital. He is founder and the director for the Center for the Study of Extraterrestrial Intelligence, the Disclosure Project, and most recently Space Energy Access Systems. You've heard Dr. Greer here, I think many times before. I hope so. If not, then you're going to have to listen very closely to what's coming up. Dr. Greer has written Cosmic Deception, Let the the Citizen Beware, and so without taking any more time, we'll take care of biz and come right back to Dr. Greer. And if you didn't get a chance to read it, or you just want to know what he means, then don't touch that dial. Well, I guess you'd call this I don't know like a white paper, maybe Dr. Greer, cosmic deception. Let the citizen beware. It's why called white paper. What do you call it?
 
 [00:04:36] Steven M. Greer:  
-Yeah, that's that. It's a it's a it's a briefing paper and a white paper. And of course, you know, we've been doing these for many years for people in in the in the Pentagon and and other places. I felt this one I needed to to put out right away to the public because of the the level of threat that I feel that this kind of disinformation that's mentioned in the paper involved. And I think it's very important for people to understand the degree to which there has been for many decades an attempt to manipulate the UFO information in a certain direction, and that direction being decidedly sort of a military response to the UFO problem.
+Yeah, that's that. It's a it's a it's a briefing paper and a white paper. And of course, you know, we've been doing these for many years for people in in the in the Pentagon and and other places. I felt this one I needed to to put out right away to the public because of the level of threat that I feel that this kind of disinformation that's mentioned in the paper involved. And I think it's very important for people to understand the degree to which there has been for many decades an attempt to manipulate the UFO information in a certain direction, and that direction being decidedly sort of a military response to the UFO problem.
 
 [00:05:17] Art Bell:  
 Well, if you're in the defense industry, if you're building bombs and missiles and stuff like that, then you you probably what is it a billion dollars a day? I think we spend on our defense at a billion dollars with a B a day, and that's a whole lot of money. President Eisenhower told us to beware military industrial complex, and now we have enemies at the moment. But unless you have enemies, then you can't justify spending a billion dollars a day, can you?
 
 [00:05:52] Steven M. Greer:  
-Well, I think it's even more than that. I think it's an entire question of a paradigm. You know what we have found is that, and the reason I wrote this paper, cosmic deception, is that while of course we we know that there are UFOs that exist, we know that some of them are extraterrestrial. However, we also know that there are a number of them that are made by humans, and that they have been used in countermeasures or disinformation events that include the the attempts to hoax extraterrestrial events that would appear frightening to people. And I think that one of the problems with this is that there is a trillion dollar a year, a global military and industrial laboratory complex that, for many decades, and and some of the classified information that that I have seen, have spoken of needing to create eventually an enemy out in space to justify the continued expansion of those resources, but also to control the way people react to the phenomenon. So it's a centralized and and fear and control sort of response to the problem. And I think this is a very very dangerous thing. And it's come to my attention that there will be an increasing effort to put that kind of information out into the public.
+Well, I think it's even more than that. I think it's an entire question of a paradigm. You know what we have found is that, and the reason I wrote this paper, cosmic deception, is that while of course we we know that there are UFOs that exist, we know that some of them are extraterrestrial. However, we also know that there are a number of them that are made by humans, and that they have been used in countermeasures or disinformation events that include the attempts to hoax extraterrestrial events that would appear frightening to people. And I think that one of the problems with this is that there is a trillion dollar a year, a global military and industrial laboratory complex that, for many decades, and and some of the classified information that that I have seen, have spoken of needing to create eventually an enemy out in space to justify the continued expansion of those resources, but also to control the way people react to the phenomenon. So it's a centralized and and fear and control sort of response to the problem. And I think this is a very very dangerous thing. And it's come to my attention that there will be an increasing effort to put that kind of information out into the public.
 
 [00:07:06] Art Bell:  
 All right, but you know the bottom line of what you seem to be saying is you believe it's possible. And just straight out question: Do you believe it's possible the the military or some cabal or group within the government or above the government, whatever the case might be, actually would stage an event to scare the hell out of us and justify lots of money for space type weapons and fighting aliens and that kind of thing. Is that really the bottom line?
@@ -142,7 +142,7 @@ Well, I don't know that that's necessarily the case. I think there are a lot of 
 So maybe maybe I'm sure. Yeah, but yeah, still,
 
 [00:31:50] Steven M. Greer:  
-In other words, there's an umbrella of a protection that extends around some of this at this point that didn't exist 5 or 10 years ago, when quite frankly, three people I know working on this issue with me were murdered, and I think that you know it's a very serious issue to begin to entertain what has to be put in place, and I think we've got a lot of that in place, but I think where the world is vulnerable and where our leadership, both military and civilian leadership, are vulnerable, is is the contagion of hysteria that could attend certain events. And and what my my sole purpose in discussing this at this point, as far out as it may seem, is because I've seen too much evidence. I've talked to too many independent corroborating insiders who've seen parts of this quote plan, and including this gentleman that we brought to to Washington in '97, who had literally sat in on planning sessions where this deceptive plan had been been in great detail discussed. That I think that it's very important that people understand that knowledge is very powerful. That the the value of a surprise deception is is reduced by being able to discuss it, and I think that's why we're doing it. Okay, and quite frankly, I think that's why we're being allowed to do it because there are a lot of folks. You know, remember after I met with CIA Director Woolsey, I was two separate people told me that a third of this so-called MJ12 group or secret group were supportive of what we were wanting to do.
+In other words, there's an umbrella of a protection that extends around some of this at this point that didn't exist 5 or 10 years ago, when quite frankly, three people I know working on this issue with me were murdered, and I think that you know it's a very serious issue to begin to entertain what has to be put in place, and I think we've got a lot of that in place, but I think where the world is vulnerable and where our leadership, both military and civilian leadership, are vulnerable, is is the contagion of hysteria that could attend certain events. And and what my my sole purpose in discussing this at this point, as far out as it may seem, is because I've seen too much evidence. I've talked to too many independent corroborating insiders who've seen parts of this quote plan, and including this gentleman that we brought to to Washington in '97, who had literally sat in on planning sessions where this deceptive plan had been been in great detail discussed. That I think that it's very important that people understand that knowledge is very powerful. That the value of a surprise deception is is reduced by being able to discuss it, and I think that's why we're doing it. Okay, and quite frankly, I think that's why we're being allowed to do it because there are a lot of folks. You know, remember after I met with CIA Director Woolsey, I was two separate people told me that a third of this so-called MJ12 group or secret group were supportive of what we were wanting to do.
 
 [00:33:18] Art Bell:  
 Then could it be that I serve? I serve a useful purpose.
@@ -175,7 +175,7 @@ And this was a man who stuck his neck way back there. I mean, you know, I was a 
 So then, if you read between those lines, what do you read? The secrecy surrounding the UFO, being kept secret, or that whole thing is a threat to national security. Not the UFOs, but the secrecy is a threat. Right. Was so read between the lines. What does he mean?
 
 [00:36:14] Steven M. Greer:  
-What he's saying is that the the people, such as President Eisenhower, who we now know through the testimony of Brigadier General Lovekin, who's a disclosure project witness, and others, were being kept in the dark. That the people in the national military command authority, the people who are in senior levels of the Pentagon that I have personally briefed, who have been appalled at what they have been denied access to, I personally briefed to one of the heads of intelligence for the Joint Chiefs of Staff, who was told he didn't have a need to know after he located a compartmented MJ12 operation, and I mean these things are a threat to the national security because of the element of deception that can take place, but also because they don't know what they're dealing with when they inadvertently come across these things, and they aren't adequately briefed. And often, very dangerous actions are taken. So, the the the extreme secrecy surrounding this and the sort of extreme compartmentalization, way beyond a normal black project.
+What he's saying is that the people, such as President Eisenhower, who we now know through the testimony of Brigadier General Lovekin, who's a disclosure project witness, and others, were being kept in the dark. That the people in the national military command authority, the people who are in senior levels of the Pentagon that I have personally briefed, who have been appalled at what they have been denied access to, I personally briefed to one of the heads of intelligence for the Joint Chiefs of Staff, who was told he didn't have a need to know after he located a compartmented MJ12 operation, and I mean these things are a threat to the national security because of the element of deception that can take place, but also because they don't know what they're dealing with when they inadvertently come across these things, and they aren't adequately briefed. And often, very dangerous actions are taken. So, the extreme secrecy surrounding this and the sort of extreme compartmentalization, way beyond a normal black project.
 
 [00:37:11] Art Bell:  
 But, but, Doctor,
@@ -259,7 +259,7 @@ This has been quite of an experience. I really didn't know what I was getting in
 You may get what you wish for, huh? All right. All right. Give me a sort of a 101. I don't know why, with a name like mine, I wouldn't know the history of the Bell Witch, but fill us all in a little bit on the history of the Bell Witch.
 
 [00:48:38] Neal Sibley:  
-Okay, this this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
+Okay, this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
 
 [00:49:20] Art Bell:  
 Of course.
@@ -325,7 +325,7 @@ Well, in this case,
 It didn't.
 
 [00:52:05] Neal Sibley:  
-In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. It eventually developed. Well, what what happened before it actually spoke? The the house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing.
+In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. It eventually developed. Well, what what happened before it actually spoke? The house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing.
 
 [00:52:39] Art Bell:  
 Yeah, I was about to ask you how much, oh, witchcraft. How much of a family he had? So he had a big family.
@@ -1130,7 +1130,7 @@ All right. Now you began to you you wrote a screenplay, right, called called *Ou
 That's correct.
 
 [01:32:10] Art Bell:  
-All right. I'm now going to direct everybody's attention to my website and under program and tonight's guest info. That's what you click on. You will see first Steven Greer's name, then Neal Sibley, and he is graciously. He wasn't sure he wanted to do it, but he brought a photograph. He sent me a photograph in a frame, in a glass frame. By the way, the the glass was shattered when it arrived here, but the photograph made it through, and we're going to tell you about this photograph. Now I've got it on the website right now. So under his name, you'll see a little link. If you click on that, you're going to see the photograph we're about to talk about. Just click on Our Family Trouble, and. this, please now tell us. I mean, here you are working on a screenplay. Tell me about this photograph, please.
+All right. I'm now going to direct everybody's attention to my website and under program and tonight's guest info. That's what you click on. You will see first Steven Greer's name, then Neal Sibley, and he is graciously. He wasn't sure he wanted to do it, but he brought a photograph. He sent me a photograph in a frame, in a glass frame. By the way, the glass was shattered when it arrived here, but the photograph made it through, and we're going to tell you about this photograph. Now I've got it on the website right now. So under his name, you'll see a little link. If you click on that, you're going to see the photograph we're about to talk about. Just click on Our Family Trouble, and. this, please now tell us. I mean, here you are working on a screenplay. Tell me about this photograph, please.
 
 [01:33:08] Neal Sibley:  
 Okay, now let me clarify something first. My screenplay is a fictitious version of it coming back today. However, it did vow to come back. You know, in other words, it's really not. The premise is actually true.
@@ -1205,7 +1205,7 @@ Yeah, that
 Is a highway.
 
 [01:37:41] Neal Sibley:  
-Well, you know, there's there's a small highway. I mean, it's a little two lane road, but but truckers at night
+Well, you know, there's a small highway. I mean, it's a little two lane road, but but truckers at night
 
 [01:37:46] Art Bell:  
 See these lights.
@@ -1247,7 +1247,7 @@ If you're right with the Lord, you don't have anything to worry about. Well, and
 Well, Neal, I'm concerned. You understand?
 
 [01:40:10] Neal Sibley:  
-Yeah, I've I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. But it's all going to make biblical sense.
+Yeah, I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. But it's all going to make biblical sense.
 
 [01:40:25] Art Bell:  
 Oh, I'm just- I'm trying to- I'm saying don't fool with it.
@@ -1301,7 +1301,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 There's nothing at all imaginary about the Bell Witch, which killed eventually John Bell in December of 1821. And there's nothing imaginary about what's going on right now because I've got some cautionary news for you. The Bell Witch, the Bell Witch isn't gone. My guest is Neal Sibley, and we're discussing the Bell Witch. Now, something happened when Neal began writing about the Bell Witch, when he began to write the screenplay about the Bell Witch, I believe he opened a door and things began to happen to him. Neal, you want to pick it up there?
 
 [01:46:01] Neal Sibley:  
-Yes. What happened? I'm going to backtrack here a little bit. But when I when this was first revealed to me, and again, I had never heard of it, and it was, you know, a history book was just essentially left on my desk, and I came in and after sort of getting a feel for this story, and and when I read the the history of the Bell Witch, I knew right away that was what I was looking for.
+Yes. What happened? I'm going to backtrack here a little bit. But when I when this was first revealed to me, and again, I had never heard of it, and it was, you know, a history book was just essentially left on my desk, and I came in and after sort of getting a feel for this story, and and when I read the history of the Bell Witch, I knew right away that was what I was looking for.
 
 [01:46:22] Art Bell:  
 Yeah.
@@ -1691,7 +1691,7 @@ Hold it right there, Neal. We're about to get Neal's story. Actually, we're alre
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:24] Art Bell:  
-It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on it. And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment.
+It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on it. And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment.
 
 [02:09:01] Art Bell:  
 Well, all right, Neal. Let us continue with your story.
@@ -1820,7 +1820,7 @@ But it wasn't. I turn slowly, turn around, and there it is. And what's so incred
 When there, what was describe what you saw?
 
 [02:19:15] Neal Sibley:  
-Well, it was just this light sort of dancing around the room. It was flickering. It would go off and then on. And it was sort of a a bluish white color.
+Well, it was just this light sort of dancing around the room. It was flickering. It would go off and then on. And it was sort of a bluish white color.
 
 [02:19:28] Art Bell:  
 Right.
@@ -1868,7 +1868,7 @@ It could morph itself into anything. It's a demon, okay? So, anyhow, I went thro
 Okay.
 
 [02:21:05] Neal Sibley:  
-But the the room came alive as if a bird had gotten into the room and was just bouncing off the walls. You know what I'm saying? Like you heard a bird get in the house and it was just panic and.
+But the room came alive as if a bird had gotten into the room and was just bouncing off the walls. You know what I'm saying? Like you heard a bird get in the house and it was just panic and.
 
 [02:21:16] Art Bell:  
 Yes, and boom, boom, boom, boom off all the walls. Yeah, right.
@@ -1922,7 +1922,7 @@ I will sum this up. We'll get back to this spirit, the Bell Witch, and how that 
 Okay, but but to you, finish up with what happened to you.
 
 [02:26:35] Neal Sibley:  
-Oh, okay. On the with the the events as far as personal.
+Oh, okay. On the with the events as far as personal.
 
 [02:26:41] Art Bell:  
 That stopped as as of.
@@ -2150,7 +2150,7 @@ I you know you see a lot of things going on today. That one guy, he's got a prog
 John.
 
 [02:38:19] Caller 2:  
-I've seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're they're demons that this guy's talking to.
+I've seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're demons that this guy's talking to.
 
 [02:38:28] Neal Sibley:  
 Yeah, and it’s strictly forbidden in the Bible.

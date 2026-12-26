@@ -53,7 +53,7 @@ Yes, sir.
 KSTP. Yeah. I guess part of the reason why I think people become disenchanted with politics, is they both Republicans and Democrats have become one and the same, and people just envision them as both crooks.
 
 [00:25:42] Art Bell:  
-And there is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there. Right. So I think we're going to end up with a status quo, and I think jeer's voice. Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just just-I'm not engaged. I-I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Good evening,
+And there is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there. Right. So I think we're going to end up with a status quo, and I think jeer's voice. Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just just-I'm not engaged. I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Good evening,
 
 [00:26:45] Caller 3:  
 Art.
@@ -1307,7 +1307,7 @@ I think Richard Hoagland can and will hold his own.
 Well, I, as a debater, Richard will always hold his own. That's my view. I mean, he is-he's very articulate. There's no question about it. So,
 
 [01:45:06] Caller 29 (Steve):  
-I think that the debate won't really be settled till we go back to the moon. I-I've been a skeptic all my life until I bought his Ohio State, you know, presentation.
+I think that the debate won't really be settled till we go back to the moon. I've been a skeptic all my life until I bought his Ohio State, you know, presentation.
 
 [01:45:17] Art Bell:  
 Yes.
@@ -2065,7 +2065,7 @@ Well, I... The thing about the contract with America, I'd kind of like your inpu
 Well, if that's the standard, then Bill Clinton should not be paid attention to because I believe he won with 43%, didn't he?
 
 [02:21:15] Caller 44 (Andy):  
-Right. Right, right. But I'm just saying in regards to this contract with America and this this idea of having a what do you call it? Starts with an M, a mandate. I don't really know that that the Republicans really had the mandate that they thought they had.
+Right. Right, right. But I'm just saying in regards to this contract with America and this idea of having a what do you call it? Starts with an M, a mandate. I don't really know that that the Republicans really had the mandate that they thought they had.
 
 [02:21:31] Art Bell:  
 Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of ninety four can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.

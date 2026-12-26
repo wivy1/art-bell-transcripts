@@ -157,7 +157,7 @@ Yes.
 That sounded qualified.
 
 [00:14:29] Douglas Palaschak:  
-Well, I'm, I'm, I am not going to sit here and, and be in a pie-throwing contest. But I'm interested in, you know, discussing this matter. And I, I've never heard your show degenerate to a pie-throwing contest. So I'll trust your moderation will be-
+Well, I'm, I'm, I am not going to sit here and, and be in a pie-throwing contest. But I'm interested in, you know, discussing this matter. And I've never heard your show degenerate to a pie-throwing contest. So I'll trust your moderation will be-
 
 [00:14:45] Art Bell:  
 I, I can't guarantee what they're going to throw, but we'll try to keep under-
@@ -774,7 +774,7 @@ Well, that's what I said. You would explore that as a defense.
 Absolutely, yes.
 
 [00:47:46] Art Bell:  
-I- there's been one thing that has bothered me about attorneys, Douglas, all my life, and I, I've not been able to come to terms with it. If you're an attorney, let's, let's just forget for McVeigh, for just one second here, if you're an attorney and you're defending an a client, and the client sits in your office and says, "Yep, I did it," you know, "Get me off now. I'm paying you. You're my attorney. Get me off."
+I- there's been one thing that has bothered me about attorneys, Douglas, all my life, and I've not been able to come to terms with it. If you're an attorney, let's, let's just forget for McVeigh, for just one second here, if you're an attorney and you're defending an a client, and the client sits in your office and says, "Yep, I did it," you know, "Get me off now. I'm paying you. You're my attorney. Get me off."
 
 Then you've got to walk into that courtroom knowing that you're defending a murderer, Douglas. And if you succeed in getting him off, you have perverted justice. You have set a murderer who may well murder again free. How can you live with that? How can you? How can you do that? How can anybody do that?
 
@@ -1173,7 +1173,7 @@ Yeah, I have a comment. I understand that you'd be defending McVeigh as a soldie
 The, the thing that the question that I have to ask is, after they had the, the trial at Waco, they- the judge pretty much decided which- who was going to be on the jury when they made their decision? He reversed what they decided on. I was wondering how you would handle that. Thank you.
 
 [01:08:26] Douglas Palaschak:  
-Well, tell me again specifically what happened. I'm sorry, I don't know enough about that jury trial to, to know without you telling me a few more details. You're saying there were, there were some jurors and the judge took them off. Hello?
+Well, tell me again specifically what happened. I'm sorry, I don't know enough about that jury trial to know without you telling me a few more details. You're saying there were, there were some jurors and the judge took them off. Hello?
 
 [01:08:40] Art Bell:  
 I don't think the caller is still, still there. Well,
@@ -1197,7 +1197,7 @@ Hey, good morning, Art. What's going on? Yeah, I just wanted to ask Doug a quick
 No, I stated earlier, had McVeigh come in to ask me, should I bomb the building? I would say no. You should work within the system.
 
 [01:09:30] Caller 19:  
-Yeah, because I was just saying, you know, there's lots of ways you could go about this. And aside from that, in a point of view of taking this type of action, personally, from my limited knowledge of the military, I think he could have done it in a more precise way to to cause less pain, heartache, death, all that other stuff.
+Yeah, because I was just saying, you know, there's lots of ways you could go about this. And aside from that, in a point of view of taking this type of action, personally, from my limited knowledge of the military, I think he could have done it in a more precise way to cause less pain, heartache, death, all that other stuff.
 
 [01:09:47] Douglas Palaschak:  
 I think several people have expressed that. I think that's probably true. Yes.
@@ -1751,7 +1751,7 @@ Yes, I think he should be. I think this case should be seen as a de facto war, a
 How can you justify one killing for another?
 
 [01:36:44] Douglas Palaschak:  
-Oh, I- I'm not at all. In fact, my reason for trying to do something here is I want to stop the killing, further killing. I- I wasn't in favor of either killing incident.
+Oh, I'm not at all. In fact, my reason for trying to do something here is I want to stop the killing, further killing. I- I wasn't in favor of either killing incident.
 
 [01:36:57] Caller 28:  
 The impression I got from what you were saying earlier was that because of what happened in Waco, that he was forced to do what he did in Oklahoma, and that he should be acquitted for that. Yeah,
@@ -2645,7 +2645,7 @@ And I, I, my daughter went to school with. I'm sure most people remember the dog
 No, ma'am. And if we have enough more wrongs like these, we're not going to have a country.
 
 [02:46:48] Caller 46:  
-I, I'm afraid of that. I've been afraid of that for some time. Ah, you just can't excuse what happened in Waco. So that's I mean, making an excuse for the government saying they made a blunder or they made misjudgment. They planned every step, and the orders came from Clinton to Reno to Bob Reckson on down to the ones that executed it, and to make an excuse for him, it's like a husband beats his wife to death, and then says, "Well, she called me a dirty name."
+I'm afraid of that. I've been afraid of that for some time. Ah, you just can't excuse what happened in Waco. So that's I mean, making an excuse for the government saying they made a blunder or they made misjudgment. They planned every step, and the orders came from Clinton to Reno to Bob Reckson on down to the ones that executed it, and to make an excuse for him, it's like a husband beats his wife to death, and then says, "Well, she called me a dirty name."
 
 [02:47:20] Art Bell:  
 Yeah,
@@ -2751,7 +2751,7 @@ Right. Exactly.
 Okay. It was classic, and yes, we will repeat it.
 
 [02:53:30] Caller 48 (Dave):  
-Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and and kind of felt helpless at what what the way you've described it.
+Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and and kind of felt helpless at what what the way you've described it.
 
 [02:53:55] Art Bell:  
 I just said to myself, I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need. Exactly. And and and the war is on. If it hasn't already begun, then it's about to.
@@ -2901,7 +2901,7 @@ I like your show very much. I happen to be a liberal, or so-called, and I think 
 No, that isn't why I think that I'm popular. I have never said- you've never heard me say that. I, if, if there's popularity to this program, sir, I think it's because it's an open forum for ideas. And and under underline the open part, I let anybody within you know certain legal bounds. I let anybody on the air.
 
 [03:00:21] Caller 50:  
-Yeah, well, I I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
+Yeah, well, I I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
 
 [03:00:52] Art Bell:  
 I voted for Perot.
@@ -3021,7 +3021,7 @@ You were talking earlier about, what are we going to do, and, and saying that it
 I think so.
 
 [03:06:58] Caller 52 (Brian):  
-I- I'm not going to disagree with that, but I believe that the vast majority of the people in this country are not fringe. I think the vast majority of the people in this country-
+I'm not going to disagree with that, but I believe that the vast majority of the people in this country are not fringe. I think the vast majority of the people in this country-
 
 [03:07:12] Art Bell:  
 I agree. I agree.

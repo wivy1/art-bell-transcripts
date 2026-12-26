@@ -2239,7 +2239,7 @@ Wait a minute, I wouldn't even have to know him well enough, Art. I'm really fam
 Yeah.
 
 [04:47:07] Dannion Brinkley:  
-And he's-he's-he's an Egyptian, you know. And when you take all that cultural nature and perspective and put it into place, you find a really great man. I like being around him. I like talking to him, and I like being able to go. If I need to know something, I'm really wondering about it. I'm not a researcher. It's just that I want to keep a very level head about what's going on. I've had a guy take me there, and him give me a little path and let me go and look.
+And he's an Egyptian, you know. And when you take all that cultural nature and perspective and put it into place, you find a really great man. I like being around him. I like talking to him, and I like being able to go. If I need to know something, I'm really wondering about it. I'm not a researcher. It's just that I want to keep a very level head about what's going on. I've had a guy take me there, and him give me a little path and let me go and look.
 
 [04:47:35] Art Bell:  
 Well, either way, whether it is as has been described by others and they're digging down, or as you're telling me now that they find new chambers above, it's a gigantic story either way.

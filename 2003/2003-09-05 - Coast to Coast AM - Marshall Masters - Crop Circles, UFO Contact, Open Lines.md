@@ -215,7 +215,7 @@ I have no idea. I believe it would have been a benign message. It would have bee
 Well, why go to a lot of trouble, no matter who you are, to erase a benign message?
 
 [00:15:50] Marshall Masters:  
-Well, it's something where this this particular message. What was curious about it is that the circumstances of everything happening at the same time.
+Well, it's something where this particular message. What was curious about it is that the circumstances of everything happening at the same time.
 
 [00:16:05] Art Bell:  
 I mean, you you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you you think it's going to be significant, not benign, or I guess it could be benign and significant, huh?
@@ -248,7 +248,7 @@ Right?
 But crop circles and ufology have been gaining momentum, and this time there's a lot of documented research. A lot of people out there researching these things, and the phenomena is real. When you start getting into crop circle technology, and you start looking at blown nodes and expanded nodes, and how the
 
 [00:19:06] Art Bell:  
-Oh, I know, I'm ever so well aware, as I think most of our audience is, of the the technical work that's been done, and the fact that you know a couple guys with boards and chains haven't done this. It really is a genuine phenomena, whether it's of and from this earth or of and by someone beyond it. It's a genuine phenomena. It's not just guys with boards and chains. It's a serious mystery, and there probably is a message there. The important thing we need to know is whether it's a warning or. I once had someone say it's they're they're markers for time travelers. I mean, they could be a million different things, and we never quite nail it down.
+Oh, I know, I'm ever so well aware, as I think most of our audience is, of the technical work that's been done, and the fact that you know a couple guys with boards and chains haven't done this. It really is a genuine phenomena, whether it's of and from this earth or of and by someone beyond it. It's a genuine phenomena. It's not just guys with boards and chains. It's a serious mystery, and there probably is a message there. The important thing we need to know is whether it's a warning or. I once had someone say it's they're they're markers for time travelers. I mean, they could be a million different things, and we never quite nail it down.
 
 [00:19:47] Marshall Masters:  
 Well, it's whatever you want. You know, people read a lot into it. I look at these things from a standpoint of you know a WYSIWYG kind of outlook. What you see is what you get. I'm not interested in trying to relate this to some old mythology. I'm saying, look, if you're going to send a message across a galaxy,
@@ -287,7 +287,7 @@ Well, sure. Otherwise, people don't believe.
 That's right. And in this case, what we have is much pain, but still time. Believe there is good out there. So the key to this message is that they're trying to tell us that, in a sense, have faith. There's good out there. You're not alone. You never have been alone. You never will be alone.
 
 [00:26:18] Art Bell:  
-You know the only part of that that has ever bothered me is it implies that someone's going to come save our ass from something terrible, and I don't know if I want wish to believe that because if something catastrophic does occur, I think that if we're relying or hoping that somebody will come swooping down out of the sky to save our butts, I you know then we're liable to sit on our butts, and I've I've always been concerned about that.
+You know the only part of that that has ever bothered me is it implies that someone's going to come save our ass from something terrible, and I don't know if I want wish to believe that because if something catastrophic does occur, I think that if we're relying or hoping that somebody will come swooping down out of the sky to save our butts, I you know then we're liable to sit on our butts, and I've always been concerned about that.
 
 [00:26:46] Marshall Masters:  
 Well, I think it's the same here. If they're going to help, then if you're going to help us, help us to help ourselves. You know, we have to be autonomous. We've got to take care of our own shop. I think that that is the thing that really frightens government the most when they look at this whole phenomena. If you have an extraterrestrial race making contact or going through problems, people are going to say, " Hey, these guys got better technology. We'll listen to them. We stop listening to our government. We stop listening to our government.
@@ -371,7 +371,7 @@ Well, all right. Maybe in a way we just said no. I mean, if some government, Bri
 Or I would come back with this: the first contact has been by exploiters, the ones that say, "Take me to your leader," because I want to exploit you through your leadership. And so, really, what's happening is that the parenting or the mentoring race is trying to contact us in a benevolent manner outside of the government, because there's already been contact by the exploiters within the government. That's another equal. You know, it's another way to look at it.
 
 [00:35:09] Art Bell:  
-Yeah, it's a possibility, but I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I-I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
+Yeah, it's a possibility, but I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
 
 [00:35:36] Marshall Masters:  
 Well,
@@ -422,7 +422,7 @@ Is the Kodak.
 It's the Kodak.
 
 [00:38:32] Art Bell:  
-So you're you're pretty much of an optimist then about all of this, really, aren't you?
+So you're pretty much of an optimist then about all of this, really, aren't you?
 
 [00:38:37] Marshall Masters:  
 Yes, I feel that altogether we're going through an evolutionary event. I think we're moving forward. Not that evolution is not a particularly a messy thing from time to time. It is. Birth is a lot of yelling, a lot of screaming, and it gets messy. Yeah,
@@ -959,7 +959,7 @@ In other words, you don't think you're going to make it through the change, what
 Like I said, it all depends on where I'm at on planet Earth or whatever. But you know, I tend to be. I'm coming from the other side of the fence, from the metaphysical New Age, over to the Christian bent, except with a retro twist. You know, I'm. I'm. You know, I.
 
 [01:09:37] Art Bell:  
-You're you're a Christian with a retro twist.
+You're a Christian with a retro twist.
 
 [01:09:40] Caller 7:  
 Well, I look at the UFO enigma phenomenon and all that, with a little bit of a different, you know, a different point of view than the other JCs. Yeah.
@@ -986,7 +986,7 @@ It must be difficult to be. We're kind of stuck in a certain crooks place where 
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?
 
 [01:11:08] Caller 7:  
-Yeah, there's no telling what the what the end result could be about that. You know. well, I don't want to go. I recently, though, the the last guy that called, or actually the guy that called three three back, he he was talking about his contact experience and everything.
+Yeah, there's no telling what the what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he he was talking about his contact experience and everything.
 
 [01:11:28] Art Bell:  
 Yes.
@@ -1028,10 +1028,10 @@ Yes. After it swooped down over College Square, just right in the heart of town,
 Well, whatever it was you saw, is there any doubt in your mind at all that this was a craft from elsewhere?
 
 [01:13:38] Caller 8:  
-It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and and they weren't on. So I thought I'd let you know.
+It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and and they weren't on. So I thought I'd let you know.
 
 [01:14:11] Art Bell:  
-Well, that's that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And and once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.
+Well, that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And and once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.
 
 [01:14:44] Caller 9 (Olin):  
 This is Olin in Culver City, California.
@@ -1564,7 +1564,7 @@ Hello.
 Yes, this is Mary, KVI Seattle, and I just wanted to respond to one of the comments that Mr. Green made last night regarding He said that in the suicide note of the terrorist, they indicated they had a hangup about the way Western women dressed.
 
 [01:39:09] Art Bell:  
-Oh yes, that's that's correct. Yes.
+Oh yes, that's correct. Yes.
 
 [01:39:12] Caller 17 (Mary):  
 Well, I think it should be important for people to know that in the early part of this century, there was a directive sent out by what I would call a secret organization, indicating that if we wanted to ruin the family in this country, we had to attack women's modesty because that's the barrier for morality. The way women treat, in other words, a country is. How do I say this? It's important for a country for the women to be womanly and the men to be manly.
@@ -1795,7 +1795,7 @@ But for some reason, I couldn't do it. I mean, I literally tried to scream to ge
 Right.
 
 [01:51:22] Caller 20 (Gary):  
-Now, I wasn't for some reason I wasn't as scared as my buddy, and just for the heck of it, I played games with this thing. I just basically looked up at it and said, "If you can hear us, we're going to move so many feet in this direction, and when we get there, I want you to come over to us." And I'm thinking, "Oh, that I'm just blowing wind." Well, we started walking in a. particular direction, the craft just remained there, wobbling and hovering. And then finally, when we got to a specific point, the object came over to us. I mean, so fast! I mean, you couldn't even-you didn't even have time to blink your eye. It was there that quick, and then that's when I freaked out. Well, it finally bypassed over our heads far enough and sat down in the field. The outer perimeter lights went off, and then I noticed on the lower carriage of the object a rippling effect, a wavy rippling effect, like some of the the metallic structure of the object was turning to liquid.
+Now, I wasn't for some reason I wasn't as scared as my buddy, and just for the heck of it, I played games with this thing. I just basically looked up at it and said, "If you can hear us, we're going to move so many feet in this direction, and when we get there, I want you to come over to us." And I'm thinking, "Oh, that I'm just blowing wind." Well, we started walking in a. particular direction, the craft just remained there, wobbling and hovering. And then finally, when we got to a specific point, the object came over to us. I mean, so fast! I mean, you couldn't even-you didn't even have time to blink your eye. It was there that quick, and then that's when I freaked out. Well, it finally bypassed over our heads far enough and sat down in the field. The outer perimeter lights went off, and then I noticed on the lower carriage of the object a rippling effect, a wavy rippling effect, like some of the metallic structure of the object was turning to liquid.
 
 [01:52:32] Art Bell:  
 Where did this happen?
@@ -1897,7 +1897,7 @@ Okay.
 Yes, sir. As I told you when you pick up the phone, I had part of an exorcism about two minutes.
 
 [01:57:34] Art Bell:  
-Oh, oh, oh! That's right. You're the the gentleman who once played an exorcism for me on the air, aren't you?
+Oh, oh, oh! That's right. You're the gentleman who once played an exorcism for me on the air, aren't you?
 
 [01:57:41] Caller 21:  
 Yes, sir.
@@ -2355,7 +2355,7 @@ You know, we need a ringer.
 A ringer.
 
 [02:21:43] Caller 27 (Mark):  
-A ringer. This is why we need SETI. We're we're calling out for help. We need some help from some unto, here for heard of party, that is going to come in and help us. We need a ringer.
+A ringer. This is why we need SETI. We're calling out for help. We need some help from some unto, here for heard of party, that is going to come in and help us. We need a ringer.
 
 [02:22:00] Art Bell:  
 Well, I don't know. I as I said, a lot of people wish and hope and pray for this that somebody will come zooming in in their chrome saucers and save our butts. But I'm not so sure. And I think hoping and praying for that is fine. But you better help yourself.
@@ -2440,7 +2440,7 @@ This is Tony, North Hollywood.
 Hey, Tony.
 
 [02:24:50] Caller 29 (Tony):  
-Kind of with the last caller, I have a theory on on what the message might be.
+Kind of with the last caller, I have a theory on what the message might be.
 
 [02:24:55] Art Bell:  
 Sure.
@@ -2500,7 +2500,7 @@ Well, maybe. I don't know though how it can be preceded by signs in the heavens 
 Well, I think that they they really didn't want us to know that maybe to prepare ourselves, because like they say, it's either going to be a mass evacuation or like a tribulation. If people will be caught up, one will be left behind, and the other will will be taken.
 
 [02:26:58] Art Bell:  
-Ah, the great sucking sound, the the lifting of what about half or better?
+Ah, the great sucking sound, the lifting of what about half or better?
 
 [02:27:06] Caller 29 (Tony):  
 Right.
@@ -2559,7 +2559,7 @@ I'm sorry.
 What historical artwork?
 
 [02:31:00] Caller 30 (Ryan):  
-Gosh, well, there's there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
+Gosh, well, there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
 
 [02:31:16] Art Bell:  
 So you're referring to all of this old artwork that you believe depicts alien presence.

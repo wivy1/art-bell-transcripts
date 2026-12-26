@@ -161,7 +161,7 @@ Huh? Oh, what a very good question. What sparked my interest in the supernatural
 Okay. Oh, sorry about that.
 
 [00:18:36] Art Bell:  
-Yeah. Okay. Again, the answer is that it's real. I've experienced it myself, and when you experience something that you totally, so totally cannot explain, you know, it. If you're not interested, then you're you're brain dead.
+Yeah. Okay. Again, the answer is that it's real. I've experienced it myself, and when you experience something that you totally, so totally cannot explain, you know, it. If you're not interested, then you're brain dead.
 
 [00:18:52] Caller 2 (Richard):  
 Oh, I've also experienced it myself.
@@ -281,7 +281,7 @@ All right. Fine,
 Something all new to me.
 
 [00:24:02] Art Bell:  
-Yeah, I'm going to I'm going to tell you what I think. Last night I had a a very heavy duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
+Yeah, I'm going to I'm going to tell you what I think. Last night I had a very heavy duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
 
 [00:24:54] Caller 4:  
 Well, they've been here since the night of the storm. Before the storm, we had
@@ -335,7 +335,7 @@ I see lots and lots of methane.
 Yeah, and if we include well, there were high civilizations in Asia, which took a toll on the elephant population there. We'll say 50 million.
 
 [00:26:43] Art Bell:  
-Even so, sir, I don't think it compares to the commercial farming that we're doing now in the world. The the mass commercial farming that we're doing, and I I have heard that the amount of methane from cows is not talked about, not estimated, not put into these global warming equations, and that indeed what he had to say last night was really quite quite on the mark. Now I'm not a scientist, so I don't know that for sure, but I've heard it from many sources, and I also believe that what I suggested last night to my guest might be true. My second guest, that, or was that my first guest, or both? That there is a substantial amount of methane trapped in the ocean, and that there are certain conditions that could release such material into the atmosphere, and that would be catastrophic. West of the Rockies, you're on the air. Hello.
+Even so, sir, I don't think it compares to the commercial farming that we're doing now in the world. The mass commercial farming that we're doing, and I I have heard that the amount of methane from cows is not talked about, not estimated, not put into these global warming equations, and that indeed what he had to say last night was really quite quite on the mark. Now I'm not a scientist, so I don't know that for sure, but I've heard it from many sources, and I also believe that what I suggested last night to my guest might be true. My second guest, that, or was that my first guest, or both? That there is a substantial amount of methane trapped in the ocean, and that there are certain conditions that could release such material into the atmosphere, and that would be catastrophic. West of the Rockies, you're on the air. Hello.
 
 [00:27:43] Caller 6 (Daniel):  
 Hi, Art. Daniel in Los Angeles.
@@ -434,7 +434,7 @@ That night, middle of the night, I was alone with my dog, and it happened three 
 Well, then you probably were abducted.
 
 [00:36:29] Caller 8:  
-I wonder because I can't remember anything after that. But then the following week, I I saw this this huge orange ball coming down out of the sky and just sitting sort of in the faraway trees, and I watched that for hours and finally called the police. And the cop came and he looked at. I'm rushing because there's so much to say.
+I wonder because I can't remember anything after that. But then the following week, I I saw this huge orange ball coming down out of the sky and just sitting sort of in the faraway trees, and I watched that for hours and finally called the police. And the cop came and he looked at. I'm rushing because there's so much to say.
 
 [00:36:54] Art Bell:  
 That's all right. The officer saw it.
@@ -479,7 +479,7 @@ I wish people would stop calling me a legend.
 You are. You're the best. You're a total hero.
 
 [00:39:29] Art Bell:  
-Well, that's that's kind of you to say, but it makes me feel really old. And in fact, I just got nominated, not nominated. I'm going to be inducted into the Nevada Broadcasters Hall of Fame in August. I just got that word, you know, like a couple of days ago. And that's like being called legend. Lately, when people have been writing newspaper articles about me, they've been using that word, and it gives me the heebie-jeebies.
+Well, that's kind of you to say, but it makes me feel really old. And in fact, I just got nominated, not nominated. I'm going to be inducted into the Nevada Broadcasters Hall of Fame in August. I just got that word, you know, like a couple of days ago. And that's like being called legend. Lately, when people have been writing newspaper articles about me, they've been using that word, and it gives me the heebie-jeebies.
 
 [00:39:53] Aaron C. Donahue:  
 Well, you have certainly reached the dark side here, and you are deeply respected from the dark side, by the way.
@@ -614,10 +614,10 @@ And not good art.
 That's all right.
 
 [00:52:23] Aaron C. Donahue:  
-I released. I released the the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
+I released. I released the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
 
 [00:52:40] Art Bell:  
-So you hit. You're you're claiming you hit a lottery or lotteries 11 days in a row.
+So you hit. You're claiming you hit a lottery or lotteries 11 days in a row.
 
 [00:52:46] Aaron C. Donahue:  
 That's correct. And recently, I did it in Japan for 10 days in a row.
@@ -653,7 +653,7 @@ I'll tell you, always. Oh, you were. That's a good. That's a good place. I got a
 It never fails. I get into a topic I really want to talk about, and I blow off my breaks. And so we only have time before the next one to to ask you about. You said you were a Satanist.
 
 [00:54:07] Aaron C. Donahue:  
-Yes, I. Yes, in fact, I was really into it. And by the way, I didn't leave this this type of belief system simply because, if you can call it that, my dear Satanist friends, please don't become upset with me. I'm using the language that most Christians. This is a Christian nation. I'm talking to Christians.
+Yes, I. Yes, in fact, I was really into it. And by the way, I didn't leave this type of belief system simply because, if you can call it that, my dear Satanist friends, please don't become upset with me. I'm using the language that most Christians. This is a Christian nation. I'm talking to Christians.
 
 [00:54:29] Art Bell:  
 Yes,
@@ -665,7 +665,7 @@ Largely. So I'm using their vernacular, the language to to communicate this. But
 And that was
 
 [00:55:25] Aaron C. Donahue:  
-I was in the process of being initiated. My mentor, who came all the way from he's Scottish. Right, this is somebody from England. Now, the England side of Freemasonry is the occult side of Freemasonry. The American side, the United States here in the West, we're we're sort of a country club for business people making connections and so on, which is okay. But on the other side, you see, I was in the process of being initiated. I had to make a choice between love or the world. You see,
+I was in the process of being initiated. My mentor, who came all the way from he's Scottish. Right, this is somebody from England. Now, the England side of Freemasonry is the occult side of Freemasonry. The American side, the United States here in the West, we're sort of a country club for business people making connections and so on, which is okay. But on the other side, you see, I was in the process of being initiated. I had to make a choice between love or the world. You see,
 
 [00:55:56] Art Bell:  
 Love or the world.
@@ -689,7 +689,7 @@ I gave up. I was I was interested in psychological, neuroimmune, endocrinology i
 Silly me thought love was always connected with you know, the big one, God, Jesus.
 
 [00:56:26] Aaron C. Donahue:  
-Of course, I wouldn't. All Luciferians choose love over the world. You couldn't be a Luciferian if that wasn't your choice in life. Period. Now, the the difference between a Satanist and a Luciferian is fundamental in that respect.
+Of course, I wouldn't. All Luciferians choose love over the world. You couldn't be a Luciferian if that wasn't your choice in life. Period. Now, the difference between a Satanist and a Luciferian is fundamental in that respect.
 
 [00:56:55] Art Bell:  
 Once again, the man who chose love. Here is Aaron. Aaron, I want to go back to this just for a second because it's very, very important for your credibility. You're telling me that you chose. I think it was ten lotteries, and prior to the lottery, a very important point, you encoded the winning numbers, and then after the lotteries were done, you put the formula up to decode the numbers, and people can go to your website and confirm that in fact you hit these lotteries.
@@ -713,7 +713,7 @@ Yes, and that's what Fatima was-the vision of that. Because if that man is kille
 All right, you've lost me a little bit. Where did the plans? The plans actually came from an individual who claimed, oh, from an entity.
 
 [01:01:33] Aaron C. Donahue:  
-That is correct. Now, I'm very-I'm very careful here. I'm telling this before millions of people on on your show, here is the thing: it's not something you just want to say lightly or just sort of willing. Oh, by the way, an alien talked to me and told me this.
+That is correct. Now, I'm very-I'm very careful here. I'm telling this before millions of people on your show, here is the thing: it's not something you just want to say lightly or just sort of willing. Oh, by the way, an alien talked to me and told me this.
 
 [01:01:46] Art Bell:  
 Yeah,
@@ -791,7 +791,7 @@ I call it mockery. But this, it's just an inside thing.
 So you're claiming, though, you can do the real thing.
 
 [01:04:05] Aaron C. Donahue:  
-Absolutely, and we're we're going to do it one better. We're going to make contact, and it's not in America. It's in South America, and it has to do with the secret of Fatima. Do you anyone who's ever remote viewed Fatima? They'll tell you the same thing.
+Absolutely, and we're going to do it one better. We're going to make contact, and it's not in America. It's in South America, and it has to do with the secret of Fatima. Do you anyone who's ever remote viewed Fatima? They'll tell you the same thing.
 
 [01:04:18] Art Bell:  
 Do you know what the third secret was?
@@ -815,7 +815,7 @@ Yeah, this goes back to the time of. And forgive me for not saying the name corr
 Okay,
 
 [01:04:37] Aaron C. Donahue:  
-Goes back to the legend of Quetzalcoatl, the story, the mythology surrounding this whole idea, the plumed serpent. Now, the story of these people were told to wait in the four corners where they're waiting now to wait for the return of the Bahana. If you know Bahana means, you know something not good, whereas a Bahana means a lost white brother. It's a similar, similar to that. The Hopi language in Third Mesa, very few people know it. I was trained by a two-horned priest who took me to Third Mesa. I was I observed a a kachina dance, a blue kachina dance, where the elder dropped his mask. All all of the the prophetic aspects of this story were fulfilled. I kicked an old shoe. All great. I broke a pot. The whole thing.
+Goes back to the legend of Quetzalcoatl, the story, the mythology surrounding this whole idea, the plumed serpent. Now, the story of these people were told to wait in the four corners where they're waiting now to wait for the return of the Bahana. If you know Bahana means, you know something not good, whereas a Bahana means a lost white brother. It's a similar, similar to that. The Hopi language in Third Mesa, very few people know it. I was trained by a two-horned priest who took me to Third Mesa. I was I observed a kachina dance, a blue kachina dance, where the elder dropped his mask. All all of the prophetic aspects of this story were fulfilled. I kicked an old shoe. All great. I broke a pot. The whole thing.
 
 [01:05:26] Art Bell:  
 What is the third secret of Fatima? That that there's going to be contact.
@@ -863,7 +863,7 @@ Right. This the reason why I chose that particular demon because of its morpholo
 Maybe.
 
 [01:08:58] Aaron C. Donahue:  
-That's why I have that particular demon there because for the Christians in this country they can relate to that because that shows that's that's a road sign. We're at the end. It's one of these locust beings. Now I know what that demon is. I know what it signifies. I know everything about that entity because years ago I brought it forth in a temple to prepare for not only this day but for the days to come. We are literally living in the Book of Revelations. We're living at the end.
+That's why I have that particular demon there because for the Christians in this country they can relate to that because that shows that's a road sign. We're at the end. It's one of these locust beings. Now I know what that demon is. I know what it signifies. I know everything about that entity because years ago I brought it forth in a temple to prepare for not only this day but for the days to come. We are literally living in the Book of Revelations. We're living at the end.
 
 [01:09:27] Art Bell:  
 All right. And so the third secret.
@@ -938,7 +938,7 @@ All right. Are you saying this is going to allow for actual physical transportat
 Okay. We are designed to look at only historical systems of information. So in order to see a past, we have to create probabilities. There we there we're into an area called psychokinesis, and I understand how psychokinesis works now. I've recently discovered it. Proof: Look for 10 days in a row. I manipulated the numbers in the Japanese lottery. Now everyone knows there's no way I could be there and doing this. This is remote.
 
 [01:14:32] Art Bell:  
-You're just not saying you perceived the numbers. You're saying you manipulated them. That's that's remote influence.
+You're just not saying you perceived the numbers. You're saying you manipulated them. That's remote influence.
 
 [01:14:38] Aaron C. Donahue:  
 We create the reality by understanding these probabilities and by exercising a specific region of the brain, which I have mapped out by years ago remote viewing it, and I know the brain's anatomy and been interested in it all my life.
@@ -1034,7 +1034,7 @@ Only in another universe. There are multiple universes that occur simultaneously
 They are indeed getting close, and I had a world-class physicist on last night, and she indicated that it may be true that gravity waves penetrate as though they were not there, the various universes, and so that our final detection or our first detection of another universe may come from detection of gravity waves.
 
 [01:22:44] Aaron C. Donahue:  
-Yes, I think that's correct. And you know, over 70% of the universe is this this dark energy. Most people don't know that.
+Yes, I think that's correct. And you know, over 70% of the universe is this dark energy. Most people don't know that.
 
 [01:22:52] Art Bell:  
 That's true.
@@ -1130,7 +1130,7 @@ You bet.
 And you're saying you want Christianity to just go away.
 
 [01:27:56] Aaron C. Donahue:  
-Yeah, these four great religions. If we don't get rid of them, they're going to get rid of us. And there's a new religion coming. There's a new spirituality that's going to slam us all. And there's nothing we can do about it. It will be accepted or be rejected. Those who reject it will starve. Those who accept it will be fulfilled. They will understand. They'll be part of this very time machine that I'm talking about. The very part part of contact of Lucifer. Lucifer is returning. People think that there's going to be a Planet X, and they're all feeling this this great change coming.
+Yeah, these four great religions. If we don't get rid of them, they're going to get rid of us. And there's a new religion coming. There's a new spirituality that's going to slam us all. And there's nothing we can do about it. It will be accepted or be rejected. Those who reject it will starve. Those who accept it will be fulfilled. They will understand. They'll be part of this very time machine that I'm talking about. The very part part of contact of Lucifer. Lucifer is returning. People think that there's going to be a Planet X, and they're all feeling this great change coming.
 
 [01:28:28] Art Bell:  
 Yes.
@@ -1235,7 +1235,7 @@ Two confirmed priests are ready to leave.
 Really?
 
 [01:35:47] Aaron C. Donahue:  
-Yes, because they're they're that distraught over the child molestation issue, and it's the church's prior position, not the position today. I think the Catholic Church can be remedied. I think that this place has there's some hope. It's a vast power source, and a lot of people look to the Pope. I know I made fun of the Pope Ratzinger as looking like this this character from *Revenge of the Sith*. But I can tell you that he really does know a few secrets, and the secret of Fatima is one that you're not going to hear completely.
+Yes, because they're that distraught over the child molestation issue, and it's the church's prior position, not the position today. I think the Catholic Church can be remedied. I think that this place has there's some hope. It's a vast power source, and a lot of people look to the Pope. I know I made fun of the Pope Ratzinger as looking like this this character from *Revenge of the Sith*. But I can tell you that he really does know a few secrets, and the secret of Fatima is one that you're not going to hear completely.
 
 [01:36:22] Art Bell:  
 Well, one does wonder why the Church has kept it so close.
@@ -1271,7 +1271,7 @@ If your spiritual eye is open, such as Malachi. Malachi is a traitor. If your sp
 You do,
 
 [01:38:47] Aaron C. Donahue:  
-Horror. I live for it. Yes, and this thing will turn the head of that person outside of awareness and give me that special glance. I know that entity. Now that's that's what Malachi could see. Only they looked at him, not with reverence. I'm the father. They. I don't mean to say I'm the father. The way Maryland or the the way Manson claimed he was a father. Charlie says, "Kill," you know that sort of thing. No, not anything like that. This is a whole different aspect. The Adam Kadmon is what I'm referred to. Whereas these, the demon turns and looks upon me with reverence, but upon the traitor, not.
+Horror. I live for it. Yes, and this thing will turn the head of that person outside of awareness and give me that special glance. I know that entity. Now that's what Malachi could see. Only they looked at him, not with reverence. I'm the father. They. I don't mean to say I'm the father. The way Maryland or the way Manson claimed he was a father. Charlie says, "Kill," you know that sort of thing. No, not anything like that. This is a whole different aspect. The Adam Kadmon is what I'm referred to. Whereas these, the demon turns and looks upon me with reverence, but upon the traitor, not.
 
 [01:39:28] Art Bell:  
 So the truth of demonic possession is that one third of us are possessed.
@@ -1337,7 +1337,7 @@ You bet, Wall Street and numbers. You always get this dollar. If you're a basic 
 Fascinating.
 
 [01:43:35] Aaron C. Donahue:  
-Every time, cross culturally, you get it. You know, all all people get that. That's in level one truth. That's that's a powerful, powerful symbol, a powerful message.
+Every time, cross culturally, you get it. You know, all all people get that. That's in level one truth. That's a powerful, powerful symbol, a powerful message.
 
 [01:43:44] Art Bell:  
 A level one truth. Yeah. That that money or that six six six is money. How will it finally manifest itself? Do you know?
@@ -1445,10 +1445,10 @@ When you start seeing poultry in America affected because of migrating birds.
 Yes.
 
 [01:50:48] Aaron C. Donahue:  
-There's there's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States. Right. When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
+There's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States. Right. When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
 
 [01:51:37] Art Bell:  
-All right. So you're you're saying the the mutation is is going to occur in 2008.
+All right. So you're saying the the mutation is is going to occur in 2008.
 
 [01:51:41] Aaron C. Donahue:  
 In 2008, yes, it will occur then. That's when your highest probability is that the mutation will occur because I see people dying in large numbers after 2008.
@@ -1583,7 +1583,7 @@ She'll remind me.
 Psychic ability, and by the way, on this soul-selling stuff or trading, is there anything really to that, Aaron? Is there a is there a magic little moment where, well, I mean, we did talk about the perfectly possessed, where they make a decision within themselves. It doesn't have to be spoken, or the devil doesn't have to appear, and you don't have to sign a paper. It just is a done deal.
 
 [01:59:41] Aaron C. Donahue:  
-Aren't these are fractured, fractured people? It doesn't mean they're they're defective. It means something went wrong, usually in third trimester when the soul begins to be expressed. There's only one soul, and we all share it. What happens is some of these people are fractured. If they're if they're molested as children, you can damage their psyche to the extent that you can fracture. You can fracture them, and they are no longer a soul person. They are shells of being, and those are the people that are chosen. That those are the people. It's not a choice we make. It's a matter of, of well, ultimately it is a choice we make. You're right, Art. You're right about that. But what when it comes to possession, if you don't have the light of the soul in you, you're vulnerable. One third of the human race right now, these are people who are shells of beings. They were either molested or something happened to their psyche that does not allow them to express the soul completely.
+Aren't these are fractured, fractured people? It doesn't mean they're defective. It means something went wrong, usually in third trimester when the soul begins to be expressed. There's only one soul, and we all share it. What happens is some of these people are fractured. If they're if they're molested as children, you can damage their psyche to the extent that you can fracture. You can fracture them, and they are no longer a soul person. They are shells of being, and those are the people that are chosen. That those are the people. It's not a choice we make. It's a matter of, of well, ultimately it is a choice we make. You're right, Art. You're right about that. But what when it comes to possession, if you don't have the light of the soul in you, you're vulnerable. One third of the human race right now, these are people who are shells of beings. They were either molested or something happened to their psyche that does not allow them to express the soul completely.
 
 [02:00:37] Art Bell:  
 All right, East of the Rockies, you're on the air with Aaron Donahue.
@@ -1598,7 +1598,7 @@ Dragon, speak up, good and loud.
 Okay, yeah, Aaron, I'm a huge fan of yours. In fact, I listen to you every Sunday on your internet radio show, which is fantastic, by the way. And since I've started listening, I've become a Luciferian, and the change in my life has just been phenomenal. Great things have happened to me, and I feel very positive. I noticed that your movement is more about nature and saving the earth, and saving humanity, and saving the soul. And so, I really must thank you for that. It's a wonderful movement.
 
 [02:01:17] Aaron C. Donahue:  
-Well, thank you, Dragon. That's wow, it's quite an honor. Thank you for the the compliment, and wow, that's that's uplifting to think that we get That's thank you very much. That's very nice.
+Well, thank you, Dragon. That's wow, it's quite an honor. Thank you for the compliment, and wow, that's that's uplifting to think that we get That's thank you very much. That's very nice.
 
 [02:01:28] Caller 11 (Dragon):  
 Really, yes. Well, thank you. And and
@@ -1640,7 +1640,7 @@ All right.
 I'm so happy that you've gotten over your animosity towards people called Steve. My question for Aaron. Aaron, I I feel that you have a lot better ideas than the people who are involved with any other religion with which I'm familiar I myself have no belief system I simply seek the truth and always have sir
 
 [02:03:39] Aaron C. Donahue:  
-We're we're on the same page there. I'm also a seeker.
+We're on the same page there. I'm also a seeker.
 
 [02:03:42] Caller 12 (Steve):  
 One question I want to ask you though is, if you can predict predict the darn lottery 11 times in a row, why aren't you a billionaire?
@@ -2072,7 +2072,7 @@ Yeah. Forgive me if this is too personal, but is it true that you were found by 
 That's for Aaron.
 
 [02:22:41] Aaron C. Donahue:  
-Well, if you look at what has happened, is there's the idea that I've been left for dead, and there's there's a personal story here. I'd rather not go into because I love my parents.
+Well, if you look at what has happened, is there's the idea that I've been left for dead, and there's a personal story here. I'd rather not go into because I love my parents.
 
 [02:22:52] Caller 20:  
 I'm really not into
@@ -2150,7 +2150,7 @@ It's a wonderful question. And by the way, when you die, it's there are many man
 All right, we're toward the end of the program, and I want to be sure there's not something that you really wanted to get in tonight. That you haven't.
 
 [02:26:45] Aaron C. Donahue:  
-There is, and that has to do the fact that when you go back in time and you look at these grassy fields during the time when mankind was early there, the the children, as we see that were born with a third eye open, the large children. It was said that the daughters of men mated with the angels. Right. When actually it wasn't the angels. It was Lucifer. What happened is a technology used to reintroduce us here now in this timeline in the past where we were into young women, early humans, and you see it's this this path that we learn everything here that's reintroduced as part of a vast information system, we are all systems of information. We're the eyes and ears of the universe to record this and to learn and to grow.
+There is, and that has to do the fact that when you go back in time and you look at these grassy fields during the time when mankind was early there, the children, as we see that were born with a third eye open, the large children. It was said that the daughters of men mated with the angels. Right. When actually it wasn't the angels. It was Lucifer. What happened is a technology used to reintroduce us here now in this timeline in the past where we were into young women, early humans, and you see it's this path that we learn everything here that's reintroduced as part of a vast information system, we are all systems of information. We're the eyes and ears of the universe to record this and to learn and to grow.
 
 [02:27:37] Art Bell:  
 All right.

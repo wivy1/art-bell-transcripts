@@ -171,7 +171,7 @@ No, that's not the way it works. And why I answered with this is you were asking
 Right.
 
 [00:14:54] Linda Moulton Howe:  
-Well, the mind, as far as we know, seems to operate outside of time and space. It may be that this this field that is both enigmatic and yet the remote viewers who do it say that it's really quite cut and dried to them. It is something that they have a focus, and their mind somehow goes to. They get impulses, and then they see or they begin to draw things.
+Well, the mind, as far as we know, seems to operate outside of time and space. It may be that this field that is both enigmatic and yet the remote viewers who do it say that it's really quite cut and dried to them. It is something that they have a focus, and their mind somehow goes to. They get impulses, and then they see or they begin to draw things.
 
 [00:15:21] Art Bell:  
 So it's not consciously directed. In other words, it's just something some ability the mind has.
@@ -1285,7 +1285,7 @@ Yes, that is just possible. If there were any one case that could do it, Roswell
 Oh, by the way, I don't want to let this one get away. There were connections and stories about Bobby Ray Inman, who was appointed nominee to be the defense secretary, and comments he had made about flying saucers. And I'm curious how you view his very strange, very strange press conference dropping out.
 
 [01:43:12] Michael Lindemann:  
-You know, it it's a mystery. What can I say? I thought his appointment was strange.
+You know, it's a mystery. What can I say? I thought his appointment was strange.
 
 I was most interested to see what would come out in hearings because Inman does have a reputation as something of a loose cannon. Actually, he's a quirky kind character, although he's very well connected.
 

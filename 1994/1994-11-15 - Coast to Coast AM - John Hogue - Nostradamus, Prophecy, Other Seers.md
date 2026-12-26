@@ -606,7 +606,7 @@ All I can explain is a golden void. It was vast, like the sky. It was everything
 I have never had such an accident. So I've got to stop you and ask you. Go back to that moment of metal crushing. Was it fast in time, John, or did it play out slowly as you think of it now? Did it play out as it was occurring slowly to you?
 
 [01:04:01] John Hogue:  
-Well, that- that's the funny thing about these events. Time really gets warped, and it did play slowly. It- it's almost like it stood still, and yet at the same, it was even- It was paradoxical, too. It's- it's where- it's where in- in not only in the accident, but even in that golden space.
+Well, that- that's the funny thing about these events. Time really gets warped, and it did play slowly. It's almost like it stood still, and yet at the same, it was even- It was paradoxical, too. It's- it's where- it's where in- in not only in the accident, but even in that golden space.
 
 [01:04:21] Art Bell:  
 Did- did you have time?
@@ -1077,7 +1077,7 @@ The answer is, he needs to read your book.
 [01:43:44] John Hogue:  
 Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the kind of the blinders that every group have.
 
-I mean, I've talked to the Hal Lindseys of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
+I mean, I've talked to the Hal Lindseys of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
 
 [01:44:31] Art Bell:  
 You could hear the edge of almost anger in his voice.

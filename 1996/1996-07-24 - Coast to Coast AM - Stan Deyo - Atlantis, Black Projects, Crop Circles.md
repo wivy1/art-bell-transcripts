@@ -32,7 +32,7 @@ Yes, oh, He would be. I mean, you know, God would never lie to you.
 Well, He could say, "No, I don't want to answer." I mean,
 
 [00:15:56] Art Bell:  
-No, no, no, no. The the presumption of the question, sir, is that He would answer you no matter what you asked.
+No, no, no, no. The presumption of the question, sir, is that He would answer you no matter what you asked.
 
 [00:16:03] Caller 1:  
 Okay, my question then would be: Would you allow me to live for the length of time it would take you to tell me everything that has happened and everything that will happen in the universe? No. Oh, I thought he had to answer it, there. Yep, you got your answer. Oh, okay. The answer was no.
@@ -143,7 +143,7 @@ A balloon train. Yeah. It wasn't a balloon. It was a different kind of balloon. 
 Thanks.
 
 [00:23:17] Art Bell:  
-Yeah. I mean that's it. Fine. Take after Roswell, you little twit. Come on, NBC. You know better than that. So what if they've got a museum there? So what if they're capitalizing it on it? So what? What's the sin in that? Is that a way of debunking the the original story? I think not. It's a cheap, easy shot kind of way to do it, I suppose. But then again, NBC's reporting has always been totally spotless, hasn't it? On our international line, you are upon the air. Good morning. Where are you, please?
+Yeah. I mean that's it. Fine. Take after Roswell, you little twit. Come on, NBC. You know better than that. So what if they've got a museum there? So what if they're capitalizing it on it? So what? What's the sin in that? Is that a way of debunking the original story? I think not. It's a cheap, easy shot kind of way to do it, I suppose. But then again, NBC's reporting has always been totally spotless, hasn't it? On our international line, you are upon the air. Good morning. Where are you, please?
 
 [00:24:00] Stan Deyo:  
 Well, it's good day, good afternoon, two thirty eight Thursday afternoon, Australia, Artichoke.
@@ -164,7 +164,7 @@ Well, somebody emailed me and said you were talking. I guess, earlier this week 
 Ah, well, to some degree, that is correct. As you know or may not know, we had Graham Hancock on a couple of times, and I've got Richard C. Hoagland coming back on this Friday night, Saturday morning.
 
 [00:25:02] Stan Deyo:  
-Is he going to be speaking on that or on the the lunar things?
+Is he going to be speaking on that or on the lunar things?
 
 [00:25:05] Art Bell:  
 Well, he's going to speak on a number of things. One of them relating to a moon of Jupiter. There's some big news going on there.
@@ -185,7 +185,7 @@ Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surpr
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.
 
 [00:25:50] Stan Deyo:  
-And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the the Bahrainis to let a group come back in and show them where their national treasure is all of Atlantis there, the whole Saudi Peninsula.
+And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the the Bahrainis to let a group come back in and show them where their national treasure is all of Atlantis there, the whole Saudi Peninsula.
 
 [00:26:22] Art Bell:  
 That would certainly be a national treasure, all right. Well, although I imagine were it to suddenly rise, Stan, there'd probably be a war over people trying to plant flags on it.
@@ -359,7 +359,7 @@ Yeah. Well, I was indirectly associated with some of those programs years ago my
 Oh, you were.
 
 [00:34:56] Stan Deyo:  
-And oh yeah, well that's how. Yeah, yeah. We were we were kind of like brainwashed is what it amounts to. But the the program did have failures, and a number of the people, according to my trainers, said that they said that certain of the people died because of the way they rearrange your mind, you can almost tune your thoughts like a radio, by getting into a-I forget what it's called-an alpha state or what. But anyway, just before you wake up in the morning, when you're just semi-conscious, you can project out and start to eavesdrop. But what they showed or what they did to us never enabled me to know who I was eavesdropping on. I was just able to draw the information of the data from various research.
+And oh yeah, well that's how. Yeah, yeah. We were we were kind of like brainwashed is what it amounts to. But the program did have failures, and a number of the people, according to my trainers, said that they said that certain of the people died because of the way they rearrange your mind, you can almost tune your thoughts like a radio, by getting into a-I forget what it's called-an alpha state or what. But anyway, just before you wake up in the morning, when you're just semi-conscious, you can project out and start to eavesdrop. But what they showed or what they did to us never enabled me to know who I was eavesdropping on. I was just able to draw the information of the data from various research.
 
 [00:35:37] Art Bell:  
 So I had no idea that you had done remote viewing.
@@ -404,7 +404,7 @@ Well, look, we have heard that the certainly the aborigines have a the tribes in
 Really?
 
 [00:37:26] Stan Deyo:  
-Oh yeah, it's quite spooky. I have a friend actually just down the street here who did his PhD on a lot of the tribal mechanisms, and he lived with them and walked with them for three years. They have they do some incredible things, but they have science or pharmacy that is absolutely astounding. And I remember one time he was telling me about going off with him up to the northwest, up up into the the oh toward the equator, you know, on the top side of Australia near Queensland, and they were walking along, and they were about a day and a half walk from the the coast from the sea, and they were going up there to eat some sea worms, which are quite tart and you know several feet long, and they're gelatinous, kind of a treat.
+Oh yeah, it's quite spooky. I have a friend actually just down the street here who did his PhD on a lot of the tribal mechanisms, and he lived with them and walked with them for three years. They have they do some incredible things, but they have science or pharmacy that is absolutely astounding. And I remember one time he was telling me about going off with him up to the northwest, up up into the the oh toward the equator, you know, on the top side of Australia near Queensland, and they were walking along, and they were about a day and a half walk from the coast from the sea, and they were going up there to eat some sea worms, which are quite tart and you know several feet long, and they're gelatinous, kind of a treat.
 
 [00:38:14] Art Bell:  
 Yummy,
@@ -416,7 +416,7 @@ But a day and a half from getting there, the Aborigines stopped with him in this
 Yeah.
 
 [00:38:35] Stan Deyo:  
-And he says, you know what? If you don't eat this clay, dolomite, you know, calcium magnesium oxide. If you don't eat it, you get the most incredible case of runs from eating these worms. But they knew that they had to eat this stuff to stop the the runs before they ate these worms. And you know, they've got all kinds of pharmacy they use that just just astounds us.
+And he says, you know what? If you don't eat this clay, dolomite, you know, calcium magnesium oxide. If you don't eat it, you get the most incredible case of runs from eating these worms. But they knew that they had to eat this stuff to stop the runs before they ate these worms. And you know, they've got all kinds of pharmacy they use that just just astounds us.
 
 [00:38:53] Art Bell:  
 All right, listen, Stan. We're up here at the top of the hour, so I'm going to put you on hold. You can go relax for about eight minutes or something, and we'll come back and do another hour. Stan Deyo, surprise from Perth, Australia. By the way, with respect to the question that that I had asked earlier, if you could ask God one question, I've got a response from Whittier, California. From Veda, Veda in Whittier says, " Dear Art, if I had a chance to ask God one question, I'd ask why He made celery low calorie and hot fudge sundaes high calorie. Seems it would have been just as easy to reverse them. She makes a good point, and it would have made life so much easier for those of us on Earth. But then again, maybe God, in His wisdom, decided that why should it be easy for them? You know they had it that way in the garden, and now they're out. So we'll reverse it. Maybe it was that way in the garden. We'll be back.
@@ -458,7 +458,7 @@ And he used to work with Dr. Teller openly at the Lawrence Livermore Radiation L
 Right.
 
 [00:44:12] Stan Deyo:  
-Now, there are two kinds of flying saucers, if you wish. As far as I know, man-made ones, anyway, and that is a plasma craft, which is a saucer-shaped craft which has a hole in the middle of it, going through it, and it allows the air to be accelerated and charged and heated, so that it squirts out in front of the aircraft on the top of it and bends around to form like a donut or smoke ring type encasing flow of air around and through the craft to give it kind of a breaststroke through the environment. That was the kind that I had started designing when they they got me and brought me in. They had already had some fifty-two, I think it was, projects by that time that had done it a number of other ways, and eventually I was shown photographs, color Polaroid photographs, of an assembly area where the new electromagnetic or electrogravitic craft were being assembled, and I could see how they wound the huge flat bar, flat wire coil that was the main drive coil, like a like a Pharaohs had around the the primary cockpit for where the crew was.
+Now, there are two kinds of flying saucers, if you wish. As far as I know, man-made ones, anyway, and that is a plasma craft, which is a saucer-shaped craft which has a hole in the middle of it, going through it, and it allows the air to be accelerated and charged and heated, so that it squirts out in front of the aircraft on the top of it and bends around to form like a donut or smoke ring type encasing flow of air around and through the craft to give it kind of a breaststroke through the environment. That was the kind that I had started designing when they they got me and brought me in. They had already had some fifty-two, I think it was, projects by that time that had done it a number of other ways, and eventually I was shown photographs, color Polaroid photographs, of an assembly area where the new electromagnetic or electrogravitic craft were being assembled, and I could see how they wound the huge flat bar, flat wire coil that was the main drive coil, like a like a Pharaohs had around the primary cockpit for where the crew was.
 
 [00:45:22] Art Bell:  
 Right.
@@ -509,7 +509,7 @@ Ah, yes.
 Yeah, and I was just wondering, what do you see on your thermal deal that you was talking about earlier about how much pressure is building up here?
 
 [00:47:16] Stan Deyo:  
-Well, unfortunately, all I can see is in the the water temperature changes around the coast of any country. I do feel, from what I've seen west and north of the Great Lakes and the water up there in offshore of Canada, that and and from what I've seen down around Florida and Texas, Louisiana, that area in the southern part of New Madrid, that there is a lot of thermal change present there. It is growing, and at this point, I can't tell you more than that. I mean, I've seen worse, but there are earthquakes occurring up that area now, and some over in Washington. So I would say that whole area may be active.
+Well, unfortunately, all I can see is in the water temperature changes around the coast of any country. I do feel, from what I've seen west and north of the Great Lakes and the water up there in offshore of Canada, that and and from what I've seen down around Florida and Texas, Louisiana, that area in the southern part of New Madrid, that there is a lot of thermal change present there. It is growing, and at this point, I can't tell you more than that. I mean, I've seen worse, but there are earthquakes occurring up that area now, and some over in Washington. So I would say that whole area may be active.
 
 [00:48:00] Art Bell:  
 All right, so hold on to your hat as the answer. What's your other question?
@@ -553,7 +553,7 @@ And the question is, when the comet Hyakutake was coming overhead. I was looking
 Wow, Stan!
 
 [00:49:07] Stan Deyo:  
-Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
+Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
 
 [00:49:56] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please?
@@ -574,7 +574,7 @@ All right.
 The guest. Okay, I was wondering, is the government using these? space-like aircraft up in New Mexico, due to the fact that there is a lot of reports up there.
 
 [00:50:23] Stan Deyo:  
-Well, that's a good question because the people that I was recruited by, even though they are in corporations and do have government clearances, seem to be acting independently of the civilian U.S. government and more in line with the army or the navy, that with the military aspects of it. I'm not sure how much our politicians really know about what's going on. So when you say government, I will qualify that and say U.S. industry or industrial complexes and or military. Yes, they probably have been doing something there in the the region you speak of, Area 51. But I think the majority of it has been done safely down under the South Pole or at the South Pole for a number of years. Just much less likelihood of detection while it was being developed.
+Well, that's a good question because the people that I was recruited by, even though they are in corporations and do have government clearances, seem to be acting independently of the civilian U.S. government and more in line with the army or the navy, that with the military aspects of it. I'm not sure how much our politicians really know about what's going on. So when you say government, I will qualify that and say U.S. industry or industrial complexes and or military. Yes, they probably have been doing something there in the region you speak of, Area 51. But I think the majority of it has been done safely down under the South Pole or at the South Pole for a number of years. Just much less likelihood of detection while it was being developed.
 
 [00:51:17] Art Bell:  
 I'm sure. All right, caller.
@@ -820,7 +820,7 @@ Okay, well that's fine. Either way, this is this is absolutely beautiful. This i
 Yes, sir.
 
 [01:07:42] Caller 11 (Bob):  
-Okay, Stan, is it possible to develop as an individual or as a young child through hypnosis, the remote viewing, and if so, which it appears what I've been able to do? Now I'm 48, and since I've been five years old, I've been using hypnosis to go to sleep by focusing in on on unsolved problems.
+Okay, Stan, is it possible to develop as an individual or as a young child through hypnosis, the remote viewing, and if so, which it appears what I've been able to do? Now I'm 48, and since I've been five years old, I've been using hypnosis to go to sleep by focusing in on unsolved problems.
 
 [01:08:11] Stan Deyo:  
 Yeah.
@@ -850,7 +850,7 @@ All right, there have been some quakes in the area in the South Forties. I'll ju
 Well, today is the today, Stan. Actually, is the 25th now, and it was the 24th yesterday. So.
 
 [01:12:30] Stan Deyo:  
-Yes, sorry, all right, sorry, all right. It's old age. I'm reading my my charts here. Yes, there was there was something there. I can't quite tell the latitude from here. I'm just trying to measure by count. One, two, three, four, five, six. I think. Yeah, yeah, yeah. It would be on a line if you took to South America to the little crook where Chile is, the top of Chile, where there's a little bend in the the west coast of South America. Draw a line straight across from there, over and underneath the the bottom portion of the Aleutian Islands. Where those two cross, there was a probably looks like about a Richter six or so earthquake. I haven't quite got the hard charts in front of me. It's just the colored charts.
+Yes, sorry, all right, sorry, all right. It's old age. I'm reading my charts here. Yes, there was there was something there. I can't quite tell the latitude from here. I'm just trying to measure by count. One, two, three, four, five, six. I think. Yeah, yeah, yeah. It would be on a line if you took to South America to the little crook where Chile is, the top of Chile, where there's a little bend in the west coast of South America. Draw a line straight across from there, over and underneath the bottom portion of the Aleutian Islands. Where those two cross, there was a probably looks like about a Richter six or so earthquake. I haven't quite got the hard charts in front of me. It's just the colored charts.
 
 [01:13:14] Art Bell:  
 So in other words, that might account for four to six meter waves.
@@ -877,7 +877,7 @@ Fort Lauderdale, Florida. All right.
 Yeah, Stan. Back to your the issue of temperature variances. Yeah. I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And something I've noticed over the last two weeks to a month, something I can't explain is really heated water. Is this something I could feel?
 
 [01:13:55] Stan Deyo:  
-Is that possible? Yes. What you're talking about is probably hotter than the than the the norm.
+Is that possible? Yes. What you're talking about is probably hotter than the than the norm.
 
 [01:14:01] Caller 12:  
 Yeah,
@@ -913,7 +913,7 @@ Well, the Everglades, you know, that's overland, really, sort of, and I can only
 Right?
 
 [01:14:55] Stan Deyo:  
-There is a thermal temperature increase there of 3 degrees centigrade up, and it's over an area about oh gosh, what to compare it to? Anyway, it it's on the southern tip there, right? Equal to about the area of the southern tip. But if you go up toward close to where you're going to join the mainland,
+There is a thermal temperature increase there of 3 degrees centigrade up, and it's over an area about oh gosh, what to compare it to? Anyway, it's on the southern tip there, right? Equal to about the area of the southern tip. But if you go up toward close to where you're going to join the mainland,
 
 [01:15:20] Caller 12:  
 Huh.
@@ -994,7 +994,7 @@ Are you going to be having him on the show anytime soon?
 The answer is yes. Keep listening. Here's one for you, Stan. Art, please ask Stan Deyo. And I don't know what I'm talking about here, but I'm going to read this. If an aerodynamic craft employing fast moving paired electrons, super conductive, in other words, over the top of a craft triangular or whatever, could produce less air pressure above the craft, in effect producing lift from the greater air pressure below. If indeed bismuth is a medium used for paired electrons, allowing movement in the holes created by four f and three d overlapping, would not this allow for paired electrons to be used in this system?
 
 [01:18:04] Stan Deyo:  
-Wow, boy, that's a whoever that is has done his homework. Yes, he's talking about the valence shell overlap, and yes, I suppose they could. They could. It's it would it's a natural extension to use this this entrainment or breast stroking vectoring from moving from plasma gases into paired electrons and into what produces magnetic fields. These things between atoms. So yeah, I in fact I think probably that's what we're looking at something similar to that. Yes,
+Wow, boy, that's a whoever that is has done his homework. Yes, he's talking about the valence shell overlap, and yes, I suppose they could. They could. It's it would it's a natural extension to use this entrainment or breast stroking vectoring from moving from plasma gases into paired electrons and into what produces magnetic fields. These things between atoms. So yeah, I in fact I think probably that's what we're looking at something similar to that. Yes,
 
 [01:18:37] Art Bell:  
 Stan, I've had this material for some time now. Unfortunately, I've managed before it got too public to get it scattered geographically and in various scientific hands, the question I've got for you is: What do you think they in quotes? How do you think they in quotes are going to react to this breaking story as it continues?
@@ -1027,7 +1027,7 @@ And as a matter of fact, an officer. Yes,
 Yeah, and he tells you, "I don't want to go public with this. I don't want any trouble." so I'm going to use a pseudonym, et cetera, et cetera, et cetera. And then he tells you enough information in almost the first letter about we're on maneuvers and the East Coast here, and I'm in this, and and my grandfather was assigned to that unit. Yeah,
 
 [01:20:27] Art Bell:  
-But Stan, but Stan, I know, but the the guy intentionally distorted some of the information about himself. Stan, we're at the top of the hour. You got more time?
+But Stan, but Stan, I know, but the guy intentionally distorted some of the information about himself. Stan, we're at the top of the hour. You got more time?
 
 [01:20:37] Stan Deyo:  
 Sure.
@@ -1075,7 +1075,7 @@ Yes, they came from the south, from the Roaring Forties, down at the fortieth pa
 Agreed.
 
 [01:23:19] Caller 14 (Jan):  
-Yes, the the waves hit the south end of Tahiti, and a little five a little girl was killed. Five year old girl was killed when a wall fell on her, in one of the southern coast of Tahiti, and a 20-year-old French fellow who was here on vacation visiting his father. He was a student from Nancy, France. He was swept away. He took off to go explore the big waves on his boogie board, and was never seen again. And a lot of with several people, about 100 homes were damaged in Tahiti, on the island of Moorea, where I live. The we have 100 homes on the southern coast that were destroyed.
+Yes, the waves hit the south end of Tahiti, and a little five a little girl was killed. Five year old girl was killed when a wall fell on her, in one of the southern coast of Tahiti, and a 20-year-old French fellow who was here on vacation visiting his father. He was a student from Nancy, France. He was swept away. He took off to go explore the big waves on his boogie board, and was never seen again. And a lot of with several people, about 100 homes were damaged in Tahiti, on the island of Moorea, where I live. The we have 100 homes on the southern coast that were destroyed.
 
 [01:24:02] Art Bell:  
 Wow!
@@ -1093,7 +1093,7 @@ Tuamotus as well.
 Yeah, it's very serious news, Jan, and none of that news made it back to the states. Stan, were you aware of that in Australia?
 
 [01:25:15] Stan Deyo:  
-Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be something on the on the the newsnet somewhere, but I certainly hadn't heard any major news broadcasts about it at all.
+Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be something on the on the newsnet somewhere, but I certainly hadn't heard any major news broadcasts about it at all.
 
 [01:25:26] Caller 14 (Jan):  
 In fact,
@@ -1177,7 +1177,7 @@ There have been in the last 24 hours about eight major ones, anywhere at least t
 So those are running on the Big Island and south.
 
 [01:29:56] Stan Deyo:  
-It's south of the island in the sea. That you know the the island that or the the submerged volcano about three thousand. What's the name of that one? Oh, I could have told you two seconds ago.
+It's south of the island in the sea. That you know the island that or the submerged volcano about three thousand. What's the name of that one? Oh, I could have told you two seconds ago.
 
 [01:30:11] Caller 16 (Michael):  
 Well,
@@ -1210,7 +1210,7 @@ Is this unusual?
 No, it's coming off of a big storm off of south of New Zealand. So I'm wondering what what connection you're making between the seismic activity and the waves in Tahiti.
 
 [01:30:37] Stan Deyo:  
-Sorry, you you're saying that a storm in New Zealand is causing waves where you are?
+Sorry, you're saying that a storm in New Zealand is causing waves where you are?
 
 [01:30:41] Caller 16 (Michael):  
 Uh huh. This happens every summer.
@@ -1734,7 +1734,7 @@ And other than that, the only way I can actually get a hold of you is over the i
 But well, Stan has to rely on the internet down there in Australia, don't you, Stan?
 
 [01:52:49] Stan Deyo:  
-I certainly do. I listen to it on headphones while we're on the air. But it's yeah, it's unbelievable the the way the internet's going.
+I certainly do. I listen to it on headphones while we're on the air. But it's yeah, it's unbelievable the way the internet's going.
 
 [01:52:58] Caller 25 (Shane):  
 But actually, why I'm calling is I'm looking for a good radio, and I was kind of frustrated because you had advertised one over over your show many times, and it had a one eight hundred number that would not work here in Canada.
@@ -1776,7 +1776,7 @@ I'm looking at it now from the satellite imagery of that area and the earthquake
 Yeah, that's the area. It's
 
 [01:54:58] Stan Deyo:  
-I can see it looks like a like a volcano under the ocean there on the the internet photo coming up here.
+I can see it looks like a like a volcano under the ocean there on the internet photo coming up here.
 
 [01:55:04] Caller 26:  
 Yeah, that's exactly what it is.
@@ -1809,7 +1809,7 @@ Wow.
 Stan, what is what what could occur with that volcano? I mean, this man obviously wants to know.
 
 [01:55:55] Stan Deyo:  
-Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the the magma moves up and starts to push on the plug to release. you can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
+Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. you can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
 
 [01:56:41] Art Bell:  
 All right, caller. Well, the best thing to hope for is a new Hawaiian island. Yeah. Thank you very much for the call, and good luck. East of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -2127,13 +2127,13 @@ Hello. I'm reaching for my radio as I speak. This is good. I tried to call you l
 Yes.
 
 [02:13:23] Caller 32:  
-And I can't remember the author's name. I'm very sorry, but it was named Stinger, and the exact same scenario that has happened was the the subject of the book in which a threat was made to the government that if they didn't pay so much money to somehow you know it was one of those big international plots.
+And I can't remember the author's name. I'm very sorry, but it was named Stinger, and the exact same scenario that has happened was the subject of the book in which a threat was made to the government that if they didn't pay so much money to somehow you know it was one of those big international plots.
 
 [02:13:41] Art Bell:  
 Well, now let's be clear here. We still, even though I'm leaning toward the stinger theory and have been, there's no proof, absolute proof yet, that it was a stinger.
 
 [02:13:52] Caller 32:  
-Well, the similarity is what struck me, and and I didn't you know I think I heard stinger on your show first. Yes. But it's that the book was called stinger, and it was a a blackmail plot, and we you know the government in the in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
+Well, the similarity is what struck me, and and I didn't you know I think I heard stinger on your show first. Yes. But it's that the book was called stinger, and it was a blackmail plot, and we you know the government in the in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
 
 [02:14:21] Art Bell:  
 Air Force One. Well, you know, I'm not past believing that one at all. I thank you for the call and echoes of the lady who called last night. Well, you see, the first day that all of this occurred, I thought about a Stinger before we even had the reports. Oh, I think at that point we had a flare report. Somebody was talking about a flare, so I called my network and I thought, you know, somebody on a boat off the shore of Long Island could fire a Stinger and bring down an aircraft. And so I called my network and they did a bit of quick research for me, and determined that, as a matter of fact, a Stinger has between a one and eight mile range, depending on the type, and that would be well within the range of somebody out on a boat just waiting for an aircraft. And all they would have to do, according to our sources, is acquire visual, have visual acquisition of the aircraft, get a signal from the Stinger that it was locked, and fire. Unfortunately, it would be that simple if they had the right model of Stinger. So that's why. Then you'll recall the military ruled it out, said no, couldn't be a Stinger. Now they're coming back again, re-interviewing people. Two military pilots, according to ABC, saw the whole thing. Said it was a missile that hit that aircraft. Yeah, we're in the middle of a deep one here. East of the Rockies, you're on the air. Hi.
@@ -2223,7 +2223,7 @@ And well, I mean, I install sound equipment in cars and stuff, and what what tha
 Yeah,
 
 [02:17:29] Caller 34 (Wayne):  
-Yeah, and has the the magnetic force of the magnet around the speaker, and when you change the polarity on the voice coil, that'll propel the cone forward or backward.
+Yeah, and has the magnetic force of the magnet around the speaker, and when you change the polarity on the voice coil, that'll propel the cone forward or backward.
 
 [02:17:39] Art Bell:  
 That is true.
@@ -2244,7 +2244,7 @@ All right. Thanks. He's onto it, really. It is a simple reverse of polarity. Not
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:35] Art Bell:  
-Item one: Just talked to John Purdy, my board op at KOMO K O M O one thousand on the dial fifty thousand on the watts in Seattle, and heard more or less everywhere. And they've been getting calls, taking at least a dozen calls on what I've been saying about. And Stan Deyo's been saying about the earthquakes in Hawaii, and he printed out earthquake info for me, confirming there have been about fifteen hundred earthquakes actually off the coast of the Big Island in Hawaii. And I read you an article also confirming scientists are saying this could lead to volcanic activity, possibly tsunamis for the for the Hawaiian Islands. So scientists are watching it very carefully. John says we've got a lot of Hawaiian natives living here in Seattle, and so they're concerned. That's the information as we have it. It doesn't mean it's going to happen, but certainly it's swarming. That's what it's called, swarming. Also, so thank you, John from KOMO in Seattle. Also, this from Parkland, Florida. Nobody is quite sure what it is that's been lurking during the night in this quiet rural community, leaving its teeth marks in a Lexus bumper and possibly in a dead rabbit, cat, and raccoon. And then there's the missing guinea pigs and birds and clawed up truck wires. Wow! But an answer could be coming as soon as Friday. That's when tests on hair samples from the damaged Lexus could return from the University of Florida in Gainesville. Aha! According to Lieutenant John West of the Florida Game and Freshwater Fish Commission, we don't have any idea what it is. This hair will definitely tell us a lot. Residents are eager to know. And the article goes on. It shows a photograph of the scratches in the Lexus. Holy mackerel! Ah, it says up here, Pine Tree Estates resident, Belinda Kaiser wonders what kind of creature might have made a meal out of a plastic underpan on her Lexus. Her neighbors have also reported signs of a hungry beast. Oh boy! So there you have it. Something's going on in Florida, and we should have word, I guess, as early as tomorrow. Today being Thursday, on on the hair samples west of the Rockies. You're on the air. Hi.
+Item one: Just talked to John Purdy, my board op at KOMO K O M O one thousand on the dial fifty thousand on the watts in Seattle, and heard more or less everywhere. And they've been getting calls, taking at least a dozen calls on what I've been saying about. And Stan Deyo's been saying about the earthquakes in Hawaii, and he printed out earthquake info for me, confirming there have been about fifteen hundred earthquakes actually off the coast of the Big Island in Hawaii. And I read you an article also confirming scientists are saying this could lead to volcanic activity, possibly tsunamis for the for the Hawaiian Islands. So scientists are watching it very carefully. John says we've got a lot of Hawaiian natives living here in Seattle, and so they're concerned. That's the information as we have it. It doesn't mean it's going to happen, but certainly it's swarming. That's what it's called, swarming. Also, so thank you, John from KOMO in Seattle. Also, this from Parkland, Florida. Nobody is quite sure what it is that's been lurking during the night in this quiet rural community, leaving its teeth marks in a Lexus bumper and possibly in a dead rabbit, cat, and raccoon. And then there's the missing guinea pigs and birds and clawed up truck wires. Wow! But an answer could be coming as soon as Friday. That's when tests on hair samples from the damaged Lexus could return from the University of Florida in Gainesville. Aha! According to Lieutenant John West of the Florida Game and Freshwater Fish Commission, we don't have any idea what it is. This hair will definitely tell us a lot. Residents are eager to know. And the article goes on. It shows a photograph of the scratches in the Lexus. Holy mackerel! Ah, it says up here, Pine Tree Estates resident, Belinda Kaiser wonders what kind of creature might have made a meal out of a plastic underpan on her Lexus. Her neighbors have also reported signs of a hungry beast. Oh boy! So there you have it. Something's going on in Florida, and we should have word, I guess, as early as tomorrow. Today being Thursday, on the hair samples west of the Rockies. You're on the air. Hi.
 
 [02:22:14] Caller 35 (Ed):  
 Hi, Art. This is Ed in Southern California, and kilo kilos of cooper chopper cooper chopper. That's how I get them at the CIA.
@@ -2778,7 +2778,7 @@ Just say it, sir.
 Okay. illegal narcotics. That biological and chemical warfare. That's being. That's a war that's been declared on the United States every day. By the drug lords.
 
 [02:38:52] Art Bell:  
-Well, that's true. so I guess, I I guess you you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
+Well, that's true. so I guess, I I guess you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
 
 [02:39:36] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -2955,7 +2955,7 @@ Okay, but the spirit of my statement, sir, was that there have not been major wa
 No.
 
 [02:44:36] Art Bell:  
-The the major wars have been fought elsewhere, and there's a reason for that. And it's because we're strong.
+The major wars have been fought elsewhere, and there's a reason for that. And it's because we're strong.
 
 [02:44:43] Caller 44 (Dennis):  
 Correct.
@@ -2973,7 +2973,7 @@ Did you get my meaning?
 Yes, I understand what you're saying.
 
 [02:44:55] Art Bell:  
-So so yes, I'm sure there may have been some small invasions of the Aleutians, and then I guess we could take the statement about the the drug war, but more or less the spirit of my statement is that major wars have been fought on other people's land. It's kind of like Patton's famous statement about the whole idea is to make the other poor bastard die for his country, not for you to go and die for yours, but to make the other poor bastard die for his. And it's a little like that. And when you're anyway, I've said enough about that. It's almost like a law of nature. West of the Rockies, you're on the air. Hi. Hello. Going, going, gone. East of the Rockies, you're on the air. Good morning.
+So so yes, I'm sure there may have been some small invasions of the Aleutians, and then I guess we could take the statement about the drug war, but more or less the spirit of my statement is that major wars have been fought on other people's land. It's kind of like Patton's famous statement about the whole idea is to make the other poor bastard die for his country, not for you to go and die for yours, but to make the other poor bastard die for his. And it's a little like that. And when you're anyway, I've said enough about that. It's almost like a law of nature. West of the Rockies, you're on the air. Hi. Hello. Going, going, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:45:41] Caller 45 (Bob):  
 Ah, good morning, Art. This is Bob in Minneapolis.
@@ -3036,7 +3036,7 @@ There's too many. There's a lot of inconsistencies, and I really, I really feel 
 Course, now they've got the black boxes, so I, I would hope for everybody's sake that if there is information, and there should be important information to glean from them, that we get it quickly.
 
 [02:47:47] Caller 45 (Bob):  
-Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a a point where they can't even.
+Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a point where they can't even.
 
 [02:48:01] Art Bell:  
 It's always, yeah, it's always possible. But I, you know, I think. Thank you. They. I'm again. I don't know a lot about black box technology. Actually, I think they're orange. But I believe they are built to withstand the very worst kind of impact on land or into a mountain or something like that. And certainly to withstand water. The ravages of water, seawater, because planes are likely to come down in in the water. Two thirds of the earth is water, isn't it? So, I would hope that information can be gleaned. For the sake of everybody concerned, the families, the American people. We've got to learn what's happened here pretty soon. We really do. So, if they get if they glean information quickly, I hope they release it. I'm sure there will be a lot of pressure to do so. First time caller line, you're on the air. Hi.
@@ -3318,7 +3318,7 @@ Well, I guess that that is true in certain certain cases.
 Well, I would say that her perception is not quite rational.
 
 [02:55:44] Art Bell:  
-Well, look, she is attached to a a dying philosophy.
+Well, look, she is attached to a dying philosophy.
 
 [02:55:50] Caller 50 (Mr. White):  
 Yeah.
@@ -3408,7 +3408,7 @@ Yes.
 Yes, of course. Central California.
 
 [03:01:25] Caller 52 (D Man):  
-Yes. Uh huh. Yes. All right. I guess you don't get too many phone calls here. I, I've been listening to you guys probably about a year and a half, and really enjoy your show.
+Yes. Uh huh. Yes. All right. I guess you don't get too many phone calls here. I've been listening to you guys probably about a year and a half, and really enjoy your show.
 
 [03:01:36] Art Bell:  
 Thank you. Well, it's a matter of odds. You know, we're on approaching 280 radio stations across the country, so you're talking about millions of people, and it's a matter of odds. It's
@@ -3447,7 +3447,7 @@ Yes, or or several of them in one area because of the atmosphere. There could be
 Look! Your explanation is as good as anybody, sir.
 
 [03:03:17] Caller 52 (D Man):  
-Yeah, I I mean I don't. I'm just trying to think of it as a a natural way of it happening. I'm not saying that little guys from outer space there is not out of the question, too.
+Yeah, I I mean I don't. I'm just trying to think of it as a natural way of it happening. I'm not saying that little guys from outer space there is not out of the question, too.
 
 [03:03:30] Art Bell:  
 Yeah, I'm with you. I it could be any of the above. One thing, only thing I'm sure of: it's not Doug and Dave. Yeah, I guarantee you that.
@@ -3549,7 +3549,7 @@ Okay, three D wise. Okay, because the plane is traveling at maximum stress on it
 Right. She's climbing up.
 
 [03:05:46] Caller 54 (Bob):  
-That that's right. But anyway, the the fuel explosion just a little bit behind the aircraft, but the aircraft is also getting sprayed with engine veins, and of course, under maximum stress, and your thing starts to break up, and of course the slipstream would would continue to tear it to pieces real quick.
+That that's right. But anyway, the fuel explosion just a little bit behind the aircraft, but the aircraft is also getting sprayed with engine veins, and of course, under maximum stress, and your thing starts to break up, and of course the slipstream would would continue to tear it to pieces real quick.
 
 [03:06:05] Art Bell:  
 Yes.
@@ -3618,7 +3618,7 @@ Well, it is true that the rich are getting richer and the poor are getting poore
 But still, as a general circumstance, if you make a comparison, standard of living, what whatever else, what other standard you want to use, America is far, far ahead of most of the rest of the world.
 
 [03:08:07] Caller 55:  
-Yes. Yes, but the the the people in America, the way it breaks down, with wealth belonging to the few, and what's left belonging to the the greater mass, it's really out of balance.
+Yes. Yes, but the people in America, the way it breaks down, with wealth belonging to the few, and what's left belonging to the greater mass, it's really out of balance.
 
 [03:08:20] Art Bell:  
 It's out of balance a little bit, but well, all free all free societies are always going to be out of balance.
@@ -3960,7 +3960,7 @@ I think your terminology is probably what's what's getting art off base.
 Well, no, art only got upset.
 
 [03:16:22] Caller 56 (Annie):  
-It's not so much distribution, but it's just you know all these politicians and and when she says rich, I don't think she just means like somebody who's got a lot of money, but we're talking about the the corporate world here, the huge corporations, and they just they just amass these huge fortunes at the expense of every person on on the planet.
+It's not so much distribution, but it's just you know all these politicians and and when she says rich, I don't think she just means like somebody who's got a lot of money, but we're talking about the corporate world here, the huge corporations, and they just they just amass these huge fortunes at the expense of every person on the planet.
 
 [03:16:43] Art Bell:  
 All right, listen, ladies, I've got to end it there. I'm sorry. Thank you both. Time is gone. I'm sorry. The clock says I gotta go. So from the high desert, I'm Art Bell. Good night, America.

@@ -194,10 +194,10 @@ Like
 Don't believe all the rumors. Vote for Connor.
 
 [00:09:26] Art Bell:  
-Hey, that's good. That's that's good. The pictures weren't of me. Vote for Connor.
+Hey, that's good. That's good. The pictures weren't of me. Vote for Connor.
 
 [00:09:31] Caller 1 (Connor):  
-That's that's a pretty good one.
+That's a pretty good one.
 
 [00:09:34] Art Bell:  
 All right. Well, thank you very much, and be sure and see the movie Election. You are on the air. Hello.
@@ -329,7 +329,7 @@ Basically, we've explored right now about fifty different offshoots of the plane
 Holy smokes! You mean different dimensional renderings of Earth?
 
 [00:14:04] Caller 2 (Robert):  
-Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's there's several where we lost the Civil War. There's one where basically Nazi Germany won.
+Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's several where we lost the Civil War. There's one where basically Nazi Germany won.
 
 [00:14:29] Art Bell:  
 Nazi Germany won?
@@ -389,7 +389,7 @@ Okay.
 But Arizona would be a good state. I was. It's a very nice state. Anyway, this is a no kidding on this dangerous dimension stuff. I mean, I'm reading, you know, I'm reading this environmental news, and the ozone layer is getting gigantic to the point where they say it's going to be affecting us up north here the way Australia is affected. The ocean is warming. The storms are getting worse. Things are going to hell in a handbasket, really.
 
 [00:16:27] Caller 2 (Robert):  
-Well, we're we're concerned about that. We're also concerned about, I guess, how conspiratorial the the United States government is.
+Well, we're concerned about that. We're also concerned about, I guess, how conspiratorial the the United States government is.
 
 [00:16:34] Art Bell:  
 Oh, we are so conspiratorial.
@@ -814,7 +814,7 @@ Basically, yeah.
 Any difference at all?
 
 [00:30:38] Caller 5:  
-Well, there'd be differences like okay, like that one guy. You know, you'd you'd be like the senator, or you know, different senators, different congressmen, at different times. You know, little things, but basically, even even if we lost lost the First World War, in some dimensions, it ended up almost the same. There's different points of history that just absolutely have to happen.
+Well, there'd be differences like okay, like that one guy. You know, you'd be like the senator, or you know, different senators, different congressmen, at different times. You know, little things, but basically, even even if we lost lost the First World War, in some dimensions, it ended up almost the same. There's different points of history that just absolutely have to happen.
 
 [00:31:00] Art Bell:  
 Well, what about Canada and Mexico? And you know, I take it there is a Canada, there is a Mexico.
@@ -1003,7 +1003,7 @@ Well, we're getting there. I mean, this is nearly enough to convict you if it wa
 Well, it didn't really dawn on me until this mole sort of started growing on my cheek, and then I sort of thought back to that memory, and as my face kind of, you know, Think of yourself when you were eight. If you were to meet yourself today, would you recognize yourself?
 
 [00:36:06] Art Bell:  
-What an interesting question. I was an annoying little sob. I'd I'd probably recognize myself. So, I guess, but I'm not. Now that I think about it, I'm not really sure. So, but but you obviously did, and what a weird thing it must have been.
+What an interesting question. I was an annoying little sob. I'd probably recognize myself. So, I guess, but I'm not. Now that I think about it, I'm not really sure. So, but but you obviously did, and what a weird thing it must have been.
 
 [00:36:28] Caller 6 (Bob):  
 I thought I just should share it with you, and maybe you can ask.
@@ -1174,7 +1174,7 @@ Yeah, there's there's actually there's a lot of information about technical info
 That's right.
 
 [00:53:20] David Anderson:  
-There's there's there's foundation in these stories absolutely, and and one thing I've learned is that it's worthwhile to listen and to study and for everybody to make their own assessment, but don't close your mind to it because there is scientific plausibility in a lot of these.
+There's foundation in these stories absolutely, and and one thing I've learned is that it's worthwhile to listen and to study and for everybody to make their own assessment, but don't close your mind to it because there is scientific plausibility in a lot of these.
 
 [00:53:35] Art Bell:  
 All right. So a time warp field generator. You have these. You've built them. You're using them, right?
@@ -1243,7 +1243,7 @@ No, you're right.
 It wasn't even a structure of their language.
 
 [01:00:14] Art Bell:  
-No, but you're absolutely right. I mean, now we even have this atomic clock in Boulder that helps all our other clocks stay dead on time. But what are we measuring? What are we really measuring? We've we've successfully invented this this method, this clock. We look at it; it ticks. It's right or wrong, accurate or not, measured against something. But it is it not really all our own invention?
+No, but you're absolutely right. I mean, now we even have this atomic clock in Boulder that helps all our other clocks stay dead on time. But what are we measuring? What are we really measuring? We've successfully invented this method, this clock. We look at it; it ticks. It's right or wrong, accurate or not, measured against something. But it is it not really all our own invention?
 
 [01:00:39] David Anderson:  
 You're absolutely right. It's probably you know in that case there there is a mechanical aspect to time. We like to be able to measure things, but what really is it that clocks are measuring? You know, in some ways, time is a label we put on something we don't understand, much like gravity. You know, we could sit here and we could talk for hours about all the equations of gravity and in the forces and all the formulas we have, but what they are representations of something we observe. It's not a definition of why is why is there gravity? Why did two objects? Why are two objects attracted and pull towards each other? We don't know the answer why. And time, in the way, is the same thing. It's a label we put on something to help make our lives a little bit easier.
@@ -1273,10 +1273,10 @@ Not enough. Not enough.
 Yeah, it's amazing. Maybe some ways we shrink all the magic in our world and our universe to the size of our daily routines and material possessions. I don't know, but it amazes me mostly that more people are not fascinated or asking the question, you know, what is time? What really is it?
 
 [01:04:17] Art Bell:  
-All right, that's probably as close as we're going to get. I mean, that's that's kind of a quick tour of a discussion of time. It doesn't mean that we understand it.
+All right, that's probably as close as we're going to get. I mean, that's kind of a quick tour of a discussion of time. It doesn't mean that we understand it.
 
 [01:04:26] David Anderson:  
-You know exactly. I've I've asked the question everywhere, and I still am amazed. I think my favorite answer is somebody told me time is a sphere with wings. Sometimes the wings fly together and it moves forward. Sometimes they fly backwards and it flies backwards. And sometimes they just fly around in circles on itself and it doesn't move. So perhaps that's the best.
+You know exactly. I've asked the question everywhere, and I still am amazed. I think my favorite answer is somebody told me time is a sphere with wings. Sometimes the wings fly together and it moves forward. Sometimes they fly backwards and it flies backwards. And sometimes they just fly around in circles on itself and it doesn't move. So perhaps that's the best.
 
 [01:04:47] Art Bell:  
 All right. You have constructed a. Where did you come up with the idea, or the design concept for a time warp field generator?
@@ -1444,7 +1444,7 @@ I don't think so. Sometimes people ask us that about our facility. They're afrai
 Okay, all right. I want to go right back to where we were. We were talking about the field that was created, and then you're able, of course, once the field is created, to back off on power levels, and there is some aspect of this that you don't fully understand.
 
 [01:18:06] David Anderson:  
-Yeah, that's correct. One of the things that I would, I would, you know, first say to ask your listen listeners is not to challenge these ideas, but to challenge themselves a little bit. When you ask about the technical description, what we have is a, it's like a plasma field generator. This, this is a plasma field generator. Is nothing new. It's been around for a long time. What we found away is that in the boundary area, the outside of this plasma field generator, the boundary area has a unique characteristic that that it can actually isolate time rates. So time can move at a faster rate on one side, but move at an independent rate on the inside, and that's what we've done. There's there's many times a lot of mystique about this, and a lot of doubt about the technology. One one of my favorite objections is the objection that to dilate time or to change time rates, it'll take an infinite amount of energy. Well, let's go back for a second. Our research research has shown clearly that time rates can be changed at a much lower energy level than than what's been said in the classical physics. Look at the other law that just fell only about seven months ago, that nothing can travel faster than the speed of light. Well, guess what? That has fall has been validated in labs all over the world. That yes, a light wave can a wave can travel faster than the speed of light, and when it does, it will move in a negative time direction. Before the theory was, for anything to move faster than the speed of light, it would be impossible because it would take infinite energy. Now, light wave has no mass, so there's not that type of energy. But the concept that that nothing can travel faster than speed of light is a dead one. Now, all the textbooks will tell you differently, but
+Yeah, that's correct. One of the things that I would, I would, you know, first say to ask your listen listeners is not to challenge these ideas, but to challenge themselves a little bit. When you ask about the technical description, what we have is a, it's like a plasma field generator. This, this is a plasma field generator. Is nothing new. It's been around for a long time. What we found away is that in the boundary area, the outside of this plasma field generator, the boundary area has a unique characteristic that that it can actually isolate time rates. So time can move at a faster rate on one side, but move at an independent rate on the inside, and that's what we've done. There's many times a lot of mystique about this, and a lot of doubt about the technology. One one of my favorite objections is the objection that to dilate time or to change time rates, it'll take an infinite amount of energy. Well, let's go back for a second. Our research research has shown clearly that time rates can be changed at a much lower energy level than than what's been said in the classical physics. Look at the other law that just fell only about seven months ago, that nothing can travel faster than the speed of light. Well, guess what? That has fall has been validated in labs all over the world. That yes, a light wave can a wave can travel faster than the speed of light, and when it does, it will move in a negative time direction. Before the theory was, for anything to move faster than the speed of light, it would be impossible because it would take infinite energy. Now, light wave has no mass, so there's not that type of energy. But the concept that that nothing can travel faster than speed of light is a dead one. Now, all the textbooks will tell you differently, but
 
 [01:19:50] Art Bell:  
 Well, I kind of like. I thought your other analogy was very clear. The one that talked about, for example, a spark transmitter that's a blunderbuss making just noise all over all kinds of bandwidth, throwing it out all over the place. And yeah, you can get from here to there, but you've got to use enormous amounts of power to achieve it. And you pointed out you can take a little nine volt powered transmitter on the right frequency and hear it on the other side of the globe. So I mean you're exactly right. I understand the theory of what you have done here. I don't understand, and I guess you don't fully either, what keeps that field going when you back away on that would seem to defy laws of physics.
@@ -1513,7 +1513,7 @@ Holy smokes!
 Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
 
 [01:25:09] Art Bell:  
-Well, that's that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
+Well, that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
 
 [01:25:27] David Anderson:  
 Yes, absolutely, absolutely.
@@ -1540,13 +1540,13 @@ That's correct. That's correct. Matter of fact, a lot of people. We we we starte
 And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this one. Oh my God! Look at that! And then the next thing would have been you would want it immediately to know is the object still physically there. Your answer is yes. How did you find that out?
 
 [01:27:23] David Anderson:  
-Well, well, I think we know it's physically there. The answer is yes. We're virtually certain. Okay, 99% certain that the object is still physically there. One of the most interesting examples we do we use a mechanical clock that involves a series of rolling and dropping metallic balls, and when we create that slowed time rate in the field just before the object becomes not visible, you can see the clock mechanical clock functioning at a lower speed. You can see objects falling; these metal balls falling in the clock, actually slower, and noticeably slower than they would if you were holding them outside of the field. And again, it's due to the time rate, to the time rate divergence. And that's a real powerful. That's that's probably from a from an experimental standpoint, it's the most worthless experiment. But from an emotional impact, when people see that experiment, they freak out, amazed.
+Well, well, I think we know it's physically there. The answer is yes. We're virtually certain. Okay, 99% certain that the object is still physically there. One of the most interesting examples we do we use a mechanical clock that involves a series of rolling and dropping metallic balls, and when we create that slowed time rate in the field just before the object becomes not visible, you can see the clock mechanical clock functioning at a lower speed. You can see objects falling; these metal balls falling in the clock, actually slower, and noticeably slower than they would if you were holding them outside of the field. And again, it's due to the time rate, to the time rate divergence. And that's a real powerful. That's probably from a from an experimental standpoint, it's the most worthless experiment. But from an emotional impact, when people see that experiment, they freak out, amazed.
 
 [01:28:18] Art Bell:  
 Yeah, freak out, yeah, freak out. I would. God, I'd love to see that. And then then it virtually to the eye disappears. Would it disappear to a camera as well?
 
 [01:28:27] David Anderson:  
-Absolutely, because all it is is visible light, and actually this Doppler effect is is a a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this this field generator. Right. Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field. Yes. It's Dopplered up, which means very quickly it can get to ultravi ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
+Absolutely, because all it is is visible light, and actually this Doppler effect is is a a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this field generator. Right. Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field. Yes. It's Dopplered up, which means very quickly it can get to ultravi ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
 
 [01:29:16] Art Bell:  
 All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again I'm blown away. I had this character, Doctor Anderson, near out in KCMO territory, about 25 miles from KCMO, our affiliate, and I've got to tell you, I called a "Mad Man" Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right. Okay. For which he went to jail. I mean, I talked to his parole officer. the guy actually stole these transformers, hooked them up backwards to create this gigantic voltage, put together an electromag, an electromagnet affair, and modulated it with lasers, and claimed that he was going to be able to time travel. He had actually thrown I forget a screw or a nut through it or something that the first model he made, and the damn thing disappeared and then reappeared. Now this is a you know a wild ass story. I admit that, but it starts to sound an awful lot like or at least close to some of what you're doing.
@@ -1570,7 +1570,7 @@ Maybe he'll show up one day when you least expect it.
 He said that. He said, and I thought that when he walked through this thing, he would either turn into so much ash, or maybe he achieved what he was trying to achieve. The guy had cojones.
 
 [01:32:02] David Anderson:  
-Do you know? Do you know that that's our biggest problem too? Is that when you when you say when somebody when somebody steps into something like this turning into ash? When we did our testing on on living plant organisms and bacteria, One of the problems that we've had is was that number two. Yeah, that was that was actually plants for number two, and the bacteria was number three. But the biggest problem is is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and which is very harmful to a living organism. Yeah.
+Do you know? Do you know that that's our biggest problem too? Is that when you when you say when somebody when somebody steps into something like this turning into ash? When we did our testing on living plant organisms and bacteria, One of the problems that we've had is was that number two. Yeah, that was that was actually plants for number two, and the bacteria was number three. But the biggest problem is is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and which is very harmful to a living organism. Yeah.
 
 [01:32:33] Art Bell:  
 Well, when you tried it with plants, and then you said an organism, what what happened?
@@ -1663,7 +1663,7 @@ But there's no, in other words, you don't have a motion between the receiver and
 All right. Have you heard of that work at all, doctor?
 
 [01:38:34] David Anderson:  
-You know, no. I have. Well, have I heard of similar work? Yes. Have I heard of Doctor DePalma? No. The similar work I've heard of in the former Soviet Union, they did a lot of work with small metallic rotating cylinders, half immersed in water, and trying to. I mean, there's there's many attempted documented papers out available on the internet and other sources about some of that work, but I'm not familiar with Doctor DePalma now.
+You know, no. I have. Well, have I heard of similar work? Yes. Have I heard of Doctor DePalma? No. The similar work I've heard of in the former Soviet Union, they did a lot of work with small metallic rotating cylinders, half immersed in water, and trying to. I mean, there's many attempted documented papers out available on the internet and other sources about some of that work, but I'm not familiar with Doctor DePalma now.
 
 [01:39:00] Art Bell:  
 Now, okay.
@@ -1720,7 +1720,7 @@ All right. Again, your first experiment involved clocks, and that was very drama
 The third, we've been we've been working with different strains of bacteria, trying to. We've demonstrated on a living plant organism that our field, other than the 90% kill rate, can actually accelerate a living a process in a living plant organism. Now we're moving on into a single single-celled organisms and different types of bacteria, we have not made a very controversial point. Without surrounding us, we have not made, nor do we intend very soon to make a step to vertebrate animal testing, which is is a is a big move. That's something that's not on the horizon probably for at least a year or two.
 
 [01:42:19] Art Bell:  
-You know that's that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you.
+You know that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you.
 
 [01:42:46] David Anderson:  
 Well, it is. What's interesting? It is very, very tempting to us. First off, we know that we can produce performance, repeatable performance and results inside our field. We know we can do that, but we don't understand all the reasons why. Like I said, sometimes we don't understand why it requires less power than than we expected to. We also have that the risk to living organisms. We would like to understand more about why the field does what it does. Why does it? When we slow down the time rate, why does the field collapse and and kill these living living these plant seedlings? You know, why does the reason why they the reason why the plant seedlings are damaged is is because the field the the boundary of the field actually collapses. so the core of the field becomes much smaller, and any plant seedling outside of that smaller core gets cooked, or or is damaged, whichever way you want to look at it.
@@ -1891,7 +1891,7 @@ And they can look up some of the early work prior to 1988.
 All right, doctor. Hold on, we're at the top of the hour, and we'll be right back. But remember, folks, when you do hear that big press conference, just remember, you heard it here first. This is Coast to Coast AM.
 
 [01:55:30] Art Bell:  
-Good morning, everybody. My guest is Dr. David Anderson, and we're talking about time travel-practical, real time travel. Has that occurred to you? It's absolutely fascinating. And you may recall several years ago, a man who makes time machines sent me a time machine. I have one, and I have one component of it that I want you to see. Now, this component consists of a thing that weighs about 5 pounds. I mean, this sucker is really, really heavy. It's an electromagnet, and it plugs directly into the wall. 110 volts is a big electromagnet. His premise was: you take this magnet in conjunction with the rest of his machine, and you place the electromagnet on your chest and plug the damn thing in. Well, it's an electromagnet, all right. It's gigantic, and if it were sitting on your chest, I'm holding it on the webcam. If you'll go to my webcam photo right now, I'm going to leave it up there tonight. You'll see me holding this electromagnet. You can see the cord on it. I have never plugged it in, nor have I used the rest of the machine yet. I've always been afraid to because this would create and even admitted it gets very hot, creates a gigantic electromagnetic field directly on your chest. And I've always wondered whether that was really a good idea or not. You know, So I've never really had the guts to plug it in and put it on my chest, or put it on my chest and plug it in. I guess in that order. But I wanted you to see the electromagnet. I'm holding it in my hand. If you'll check, if you go to my website and you click on the left on program, you'll see Art Bell Studio Cam. Take a look at that photograph. Take a look at that electromagnet. Would you put that on your chest and plug it in? I don't think so, as Ross Mitchell would say. But you might. All right, we'll be right back with Doctor Anderson. Once again, here is Doctor David Anderson, and Doctor Anderson, by the way, has got to I don't know fly somewhere in the morning, and so we'll have him only here for this next hour. I fear you're you're taking off for someplace, right?
+Good morning, everybody. My guest is Dr. David Anderson, and we're talking about time travel-practical, real time travel. Has that occurred to you? It's absolutely fascinating. And you may recall several years ago, a man who makes time machines sent me a time machine. I have one, and I have one component of it that I want you to see. Now, this component consists of a thing that weighs about 5 pounds. I mean, this sucker is really, really heavy. It's an electromagnet, and it plugs directly into the wall. 110 volts is a big electromagnet. His premise was: you take this magnet in conjunction with the rest of his machine, and you place the electromagnet on your chest and plug the damn thing in. Well, it's an electromagnet, all right. It's gigantic, and if it were sitting on your chest, I'm holding it on the webcam. If you'll go to my webcam photo right now, I'm going to leave it up there tonight. You'll see me holding this electromagnet. You can see the cord on it. I have never plugged it in, nor have I used the rest of the machine yet. I've always been afraid to because this would create and even admitted it gets very hot, creates a gigantic electromagnetic field directly on your chest. And I've always wondered whether that was really a good idea or not. You know, So I've never really had the guts to plug it in and put it on my chest, or put it on my chest and plug it in. I guess in that order. But I wanted you to see the electromagnet. I'm holding it in my hand. If you'll check, if you go to my website and you click on the left on program, you'll see Art Bell Studio Cam. Take a look at that photograph. Take a look at that electromagnet. Would you put that on your chest and plug it in? I don't think so, as Ross Mitchell would say. But you might. All right, we'll be right back with Doctor Anderson. Once again, here is Doctor David Anderson, and Doctor Anderson, by the way, has got to I don't know fly somewhere in the morning, and so we'll have him only here for this next hour. I fear you're taking off for someplace, right?
 
 [01:58:10] David Anderson:  
 Yes, I have to I have to leave here about six thirty, so to head for the airport.
@@ -2140,7 +2140,7 @@ Okay.
 I was wondering within the parameters of the device where you are finding trouble on the low end of regression. Have y'all tried any pulse? alternative to try to stabilize, and I'm wondering if within the usage of the device at some point in future, would it be? I mean, maybe this is theoretical. I don't know, but would it be any type of a device being able to put at one location and one of the other to use it for transportation?
 
 [02:10:51] Art Bell:  
-Okay, well that's that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?
+Okay, well that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?
 
 [02:10:57] David Anderson:  
 Yeah, actually, actually we do that today. When I talk about modulating the field with our with with our laser array, we do have a pulse configuration employed today. All right, we're still experiencing many problems with stability when we retard or slow down the time rate.

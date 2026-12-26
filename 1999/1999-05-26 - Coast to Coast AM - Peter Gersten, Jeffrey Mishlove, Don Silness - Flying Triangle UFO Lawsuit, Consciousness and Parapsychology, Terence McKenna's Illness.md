@@ -1989,7 +1989,7 @@ Well, I surely agree with that as well. It's good to hear it from her and from o
 Maybe it's mass compassion that we want rather than concentration.
 
 [02:43:35] Art Bell:  
-Well, uh, I guess they're, they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing. Yes.
+Well, uh, I guess they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing. Yes.
 
 [02:43:48] Jeffrey Mishlove:  
 Yeah.
@@ -2058,7 +2058,7 @@ I in favor of cloning?
 Is just the whole idea of cloning. I'm asking.
 
 [02:48:24] Jeffrey Mishlove:  
-Well, I think for sure it's it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will we will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are are very very hard to even imagine right now.
+Well, I think for sure it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will we will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are are very very hard to even imagine right now.
 
 [02:49:06] Art Bell:  
 You want to hear an interesting story that's just clearing?
@@ -2082,7 +2082,7 @@ That's fascinating.
 Just thought I'd drop that in.
 
 [02:49:34] Jeffrey Mishlove:  
-No, there's there's a reason to go slowly with cloning.
+No, there's a reason to go slowly with cloning.
 
 [02:49:38] Art Bell:  
 Indeed,
@@ -2118,7 +2118,7 @@ we'll talk about that another time because right now you've been in the long. I'
 how, sir. How do you know that?
 
 [02:51:12] Caller 8:  
-Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called " Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late 30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
+Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called " Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late 30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
 
 [02:53:05] Art Bell:  
 You're talking about Ed Dames.
@@ -2160,7 +2160,7 @@ Oh.
 On my website, it looked like something from out of Alien. I mean, even she said that her skin was about to burst, and she went on a specific diet, and she got rid of this tumor. I mean, she cured herself. There is absolutely no question about it. She can be done. It can be done, and she did that. Let me read this from the Associated Press science writer: " Genetic warning signs that Dolly the cloned sheep is aging prematurely raise questions not only about the safety of cloning entire animals, but about using cloned cells to help fight diseases." A new study suggests that animals copied from the DNA of adults show signs of wear on a molecular level equal to that of their older parents. In other words, in Dolly's case, she is three, but her genetic material is aging at the rate of the six-year-old sheep from which she was cloned. She may be susceptible to premature aging and disease. actually, her creators have now determined that the caps on Dolly's DNA that regulate a cell's lifespan, called telomeres, are shorter than average. Isn't that interesting? That's almost like before the digital age arrived and we were able to copy music without loss that we can detect. It's kind of like, you know, copying from tape to tape, and you get a a second generation or a second generation of video. And what this would appear to be saying is, well, what what what do you think it's saying?
 
 [02:56:02] Jeffrey Mishlove:  
-Well, it it suggests to me that as as we move forward in terms of our technological scientific development, particularly in the biological sciences, we're going to be making many mistakes along the way. It's it's a trial and error process, and probably there will be hundreds of false starts and mistakes made for every real gain that that has useful value.
+Well, it it suggests to me that as as we move forward in terms of our technological scientific development, particularly in the biological sciences, we're going to be making many mistakes along the way. It's a trial and error process, and probably there will be hundreds of false starts and mistakes made for every real gain that that has useful value.
 
 [02:56:32] Art Bell:  
 Or could it just possibly be that we are now moving into an area that we really are not meant to be in? I mean, is that that's got to be one of the possibilities on the horizon?
@@ -2211,7 +2211,7 @@ Yes, five.
 That's right. You were on for an hour before I joined you.
 
 [02:59:05] Art Bell:  
-That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way. Well, it's it's a good role model, Art. Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
+That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way. Well, it's a good role model, Art. Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
 
 [02:59:25] Caller 10 (Claudia):  
 Hi, my name's Claudia, and I'm calling from South Lake Tahoe.
@@ -2250,7 +2250,7 @@ Good night.
 Bye.
 
 [03:02:02] Art Bell:  
-That was excellent. Well, delight. yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
+That was excellent. Well, delight. yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
 
 [03:04:27] Art Bell:  
 That's what it is. Doctor Jeffrey Mishlove is my guest. Again, I want to remind you tomorrow night a very important program. If you are interested in what's been occurring in my life that has caused the recent disruptions, tomorrow night should be enlightening. This program that I should have done a long time ago- wish I could have done a long time ago. And though all of the information is not going to be apparent tomorrow night, sufficient enough of it will. A sufficiently large amount of it will that you'll be enlightened. Well, all right. Back now to my guest, Dr. Jeffrey Mishlove. Doctor, how are you doing?
@@ -2292,7 +2292,7 @@ I think the media plays a role in focusing our consciousness. We all, each indiv
 Well, that's what I was thinking because it seems to me the more people that think of doomsday and the world coming to an end, the faster that that's going to happen.
 
 [03:06:53] Art Bell:  
-That is, that's that's one side of the coin. In other words, that we are creating our own future.
+That is, that's one side of the coin. In other words, that we are creating our own future.
 
 [03:07:00] Caller 11 (Joseph):  
 Yes,
@@ -2364,7 +2364,7 @@ Mm-hmm.
 And that's a theory that I've had for quite some time. There's a discrepancy between people's descriptions. Some of them look like us. Some of them look like grays. Some of them people describe all these different types of beings, and I think it's quite possible that in the future we join the universe and the universal community, and I want to know why they're concentrating on coming back at this particular time.
 
 [03:09:43] Art Bell:  
-Well, here's here's a thought for both of you to chew on, and then I'll let the doctor answer your question directly. If mankind has a nearly unlimited future, as suggested by the last caller, in other words, if we're going to be here for millions or even billions of years, then surely by a thousand years, ten thousand years, fifty, a hundred, a million years, somewhere down there, if it's possible, we will have invented time travel. Correct?
+Well, here's a thought for both of you to chew on, and then I'll let the doctor answer your question directly. If mankind has a nearly unlimited future, as suggested by the last caller, in other words, if we're going to be here for millions or even billions of years, then surely by a thousand years, ten thousand years, fifty, a hundred, a million years, somewhere down there, if it's possible, we will have invented time travel. Correct?
 
 [03:10:17] Caller 12 (Dave):  
 I believe that.
@@ -2508,7 +2508,7 @@ and I hear you every day quite clearly. I want to make a quick point about the c
 Boy, it sure sure how. Okay,
 
 [03:17:59] Caller 15:  
-I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a 3-year-old cell when the mother was three years old. So now the offspring of that
+I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a 3-year-old cell when the mother was three years old. So now the offspring of that
 
 [03:18:20] Art Bell:  
 is catching up.

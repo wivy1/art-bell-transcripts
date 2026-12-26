@@ -245,7 +245,7 @@ Even though that's there, that's not the reason to become a ham. The reason to b
 Oh, absolutely.
 
 [00:12:30] Art Bell:  
-And I just, I, I'm still not over it, Wayne. I got my first license when I was twelve. I'm still, I've been constantly licensed since then. I'm fifty now, commercially and as a ham. And I, the magic has never ended. To me, still, to this moment, the fact that you can talk to somebody on the other side of the world is absolutely magical. Radio is magical.
+And I just, I'm still not over it, Wayne. I got my first license when I was twelve. I'm still, I've been constantly licensed since then. I'm fifty now, commercially and as a ham. And I, the magic has never ended. To me, still, to this moment, the fact that you can talk to somebody on the other side of the world is absolutely magical. Radio is magical.
 
 [00:12:56] Wayne Green:  
 Well, it's also a lot of fun to go to the other side of the world and talk back.

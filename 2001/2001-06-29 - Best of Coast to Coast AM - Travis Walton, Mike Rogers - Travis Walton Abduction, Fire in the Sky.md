@@ -180,7 +180,7 @@ Oh, I don't know, 20 feet.
 Yeah.
 
 [00:08:33] Art Bell:  
-Whew. So that's close. That's that's a close encounter. All right. Then the movie, Travis, shows you getting out of the truck. Is that right?
+Whew. So that's close. That's a close encounter. All right. Then the movie, Travis, shows you getting out of the truck. Is that right?
 
 [00:08:45] Travis Walton:  
 Yeah. I was thinking that this thing was just going to zip off and be gone. You know, the way it is when you catch sight of a yeah of a wild animal in the woods. You know, you're just going to glimpse it and it's going to be gone. And so I was in a hurry to get up to it before it left.
@@ -225,7 +225,7 @@ Oh yeah.
 Did you? Are you? Is your recollection of it, Mike, like his regarding the craft itself and the noise?
 
 [00:11:00] Mike Rogers:  
-Oh yeah, yeah. In fact, there's there's little difference, if any, between all the guys that were there and the descriptions of everything concerning it, from its distance to its size to its look and the sound that it was giving off.
+Oh yeah, yeah. In fact, there's little difference, if any, between all the guys that were there and the descriptions of everything concerning it, from its distance to its size to its look and the sound that it was giving off.
 
 [00:11:16] Art Bell:  
 Okay, at this point, there's what six of you in the truck?
@@ -391,7 +391,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:20:16] Mike Rogers:  
-Right. It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can see through the foliage. You can see this this light a quarter of a mile away raise up and streak away.
+Right. It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can see through the foliage. You can see this light a quarter of a mile away raise up and streak away.
 
 [00:20:36] Art Bell:  
 Wow.
@@ -760,7 +760,7 @@ Yeah.
 That about right?
 
 [00:46:32] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, "You're not lying, are you?" And pop me on the shoulder. You know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, "You're not lying, are you?" And pop me on the shoulder. You know,
 
 [00:47:13] Art Bell:  
 Boy, boy. you know, I'd be thinking he's trying to get the graph to spike.
@@ -1271,7 +1271,7 @@ Even even though you know I'm still there to a certain extent, I do you know fee
 All right. right at the end of the movie, Mike, this is for you. They they rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:15:16] Mike Rogers:  
-Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:18:05] Art Bell:  
 Wow!
@@ -1598,7 +1598,7 @@ Well, you know, suddenly seeing them and their eyes-the way their eyes just seem
 Does that haunt you still?
 
 [01:35:42] Travis Walton:  
-Yeah, it does, and that's been you know something that's been in the center of every feeling. You know, well, not exactly flashback, but when I think back, you know, that's that's the part of it that just is the most intense.
+Yeah, it does, and that's been you know something that's been in the center of every feeling. You know, well, not exactly flashback, but when I think back, you know, that's the part of it that just is the most intense.
 
 [01:35:57] Art Bell:  
 Other than when some crazy person from the media, like me, comes along and talks to you. Is it getting now to the point where you think about it less and less, or does it still come to you regularly?
@@ -1864,7 +1864,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [01:51:42] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it when it moved like that, I I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I when I raised up, I just felt this this shock go through my body, just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it when it moved like that, I I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
 
 [01:52:49] Art Bell:  
 Well, everybody's had electrical shocks, yeah. It was kind of like that, was it?
@@ -1936,7 +1936,7 @@ I I knew that he was unconscious. I didn't know that he was dead, but it certain
 All right. So you apply pedal to metal. You take off out of there. Meanwhile, people are probably looking back. Do you have any idea what that object was doing?
 
 [01:56:47] Mike Rogers:  
-I kept trying to look at it in in my rearview mirrors. I had these great big rearview mirrors, but I was driving the truck so fast, and the road was so rocky and stuff. All I was just getting this this blur blurry image, and I kept trying to look back, but you know the guys and everything's in my way, and the thing's up still, you know, up high enough before you kind of have to look down through the windows behind and like that sits.
+I kept trying to look at it in in my rearview mirrors. I had these great big rearview mirrors, but I was driving the truck so fast, and the road was so rocky and stuff. All I was just getting this blur blurry image, and I kept trying to look back, but you know the guys and everything's in my way, and the thing's up still, you know, up high enough before you kind of have to look down through the windows behind and like that sits.
 
 [01:57:09] Art Bell:  
 Sure.
@@ -2106,7 +2106,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [02:12:25] Mike Rogers:  
-Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was he was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. but you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
+Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was he was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. but you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
 
 [02:14:22] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
@@ -2124,7 +2124,7 @@ But you know the official thing was inconclusive just because he got upset and w
 All right, there were a total of seven of you, of the others who took the lie detector test. How did it come out?
 
 [02:14:59] Mike Rogers:  
-All except Allen Dalis passed with flying colors. That's that's the real truth of it. There was no problem with them at all.
+All except Allen Dalis passed with flying colors. That's the real truth of it. There was no problem with them at all.
 
 [02:15:06] Art Bell:  
 How many days into all this was that? Three or four days?
@@ -2265,7 +2265,7 @@ Away from them.
 Sure.
 
 [02:21:11] Travis Walton:  
-I was trying to stay facing to them, and they started towards me. And when I bumped up against this this bench behind me, there were a bunch of utensils and things there, and I just grabbed for something to fight to defend myself with.
+I was trying to stay facing to them, and they started towards me. And when I bumped up against this bench behind me, there were a bunch of utensils and things there, and I just grabbed for something to fight to defend myself with.
 
 [02:21:29] Art Bell:  
 Sure.
@@ -2551,7 +2551,7 @@ Yeah, there's some of the guys you know would rather just forget about it. I gue
 Well, I can understand that reaction, and they're probably tired of being bugged by the media and all the rest of it. All right, look, there is new information to be told, and I guess it is. Was it Mr. Black? Who was Mr. Black?
 
 [02:42:23] Mike Rogers:  
-Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
+Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
 
 [02:42:58] Art Bell:  
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
@@ -2569,7 +2569,7 @@ That's right. He did talk us into it. He talked. He talked me into getting Allen
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [02:44:28] Mike Rogers:  
-Right, and that's that's one of the main reasons why Jerry Black wanted us to do this. Besides the fact that we were taken in the polygraph examination, sponsored by a skeptic himself, and he had picked out Sy Gillson, who had tested us 17 years earlier. And by this time, Sy Gillson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He's best one of the best in the world three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
+Right, and that's one of the main reasons why Jerry Black wanted us to do this. Besides the fact that we were taken in the polygraph examination, sponsored by a skeptic himself, and he had picked out Sy Gillson, who had tested us 17 years earlier. And by this time, Sy Gillson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He's best one of the best in the world three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
 
 [02:45:22] Art Bell:  
 Right.
@@ -2802,7 +2802,7 @@ Yeah, in in '93, right before the movie came out, the the Paramount sent a bunch
 Wow.
 
 [02:59:04] Mike Rogers:  
-I didn't know what to make of it at the time, and and of course we had this this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
+I didn't know what to make of it at the time, and and of course we had this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
 
 [02:59:14] Art Bell:  
 Let me ask you the timber that was in the area that was unaffected by the by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
@@ -2870,7 +2870,7 @@ They did.
 They did. Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
 
 [03:03:57] Mike Rogers:  
-Yeah, there's there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.
+Yeah, there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.
 
 [03:04:11] Travis Walton:  
 Yeah, well, they just they just went, you know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
@@ -2948,7 +2948,7 @@ Well, I guess it was just time. Time, you know, we finally, you know, got togeth
 All right, you both will enjoy this, I think. From Steve in Santa Barbara, Art, you know, with all the misquotes, false representations, and outright fabrications, I think it's time Philip Klass took a lie detector test. What do you two think about that?
 
 [03:10:55] Travis Walton:  
-Well, no one's ever going to get him to agree to something like that. No way. He's got too much to hide. He'll never take a lie detector test, no matter how hard he's pushed for it. I just don't believe he ever would. Not, not from anyone that was in a skeptical, you know, serious position of trying to get to what's what's behind his activities.
+Well, no one's ever going to get him to agree to something like that. No way. He's got too much to hide. He'll never take a lie detector test, no matter how hard he's pushed for it. I just don't believe he ever would. Not, not from anyone that was in a skeptical, you know, serious position of trying to get to what's behind his activities.
 
 [03:11:14] Art Bell:  
 Well, I mean, after the second lie detector test, even his own guy took off and and left the class camp. Now, what does class say about all of this?
@@ -2972,7 +2972,7 @@ Yeah, at least not in this book, right?
 No, no. This is this is all I've got to say on this subject. You know what? There's going to come a time in the not too distant future where I'm not going to speak about this subject at all.
 
 [03:12:59] Art Bell:  
-I don't blame you. Here's here's one for you from Fairbanks, Alaska. Please ask Travis if he has any recollection of receiving food or drink during the abduction. If not, was he hungry, thirsty when he was brought back?
+I don't blame you. Here's one for you from Fairbanks, Alaska. Please ask Travis if he has any recollection of receiving food or drink during the abduction. If not, was he hungry, thirsty when he was brought back?
 
 [03:13:14] Travis Walton:  
 Yeah, all of the above. I have no memory of being fed or given fluid, but I was very hungry and quite dehydrated. I drank a lot of water. I was so thirsty in the hours right after I was returned, and was able to regain what looked to be about a 10-pound weight loss.
@@ -3140,7 +3140,7 @@ Sure
 You know in and around us a
 
 [03:23:36] Travis Walton:  
-Willingness to to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's that's the number one thing I ask for with this book.
+Willingness to to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's the number one thing I ask for with this book.
 
 [03:23:48] Art Bell:  
 How close are you to you mentioned it earlier to just saying that's it? We've told as much of the story as we know or are going to tell. We're not talking about this anymore.

@@ -1773,7 +1773,7 @@ I hope I'm explaining this well. It looked like it needed to be balanced out.
 Huh.
 
 [02:56:23] Caller 14 (Mary):  
-So I took, I took each line on it as if it were a piece of a puzzle and moved them around until they were even and balanced on, on, right through it. And it looked like the face of an elf. I know that sounds nutty, but that's, that's what it looked like.
+So I took, I took each line on it as if it were a piece of a puzzle and moved them around until they were even and balanced on, on, right through it. And it looked like the face of an elf. I know that sounds nutty, but that's what it looked like.
 
 [02:56:38] Art Bell:  
 Well, I can imagine that it would have been interesting to find the center and put it into rotation. Appreciate the call. East of the Rockies, you're on the air. Hi.
@@ -2130,7 +2130,7 @@ Portland, Oregon.
 And what was it? What was it that you were saying before I cut you off?
 
 [03:07:41] Caller 19 (David):  
-Well, I said it was really great to hear this gentleman talk tonight about the subjects that he was talking about because it was like it was like having a big weight lifted off a person's shoulder because I've myself and my partner have built generators like this and showed them before, like the U.S. Senate and Congress and so forth in 1989, and we became pretty famous for it and also gotten tremendous trouble for it, showing 50 kW working generators and so forth, putting out, you know, 220, 60 cycle power, and it's neat to see that you're getting so many callers that are actually talking about this type of technology and people figuring out what's what's really going on out there. To me, it's just fantastic, and I just wanted to let you know that.
+Well, I said it was really great to hear this gentleman talk tonight about the subjects that he was talking about because it was like it was like having a big weight lifted off a person's shoulder because I've myself and my partner have built generators like this and showed them before, like the U.S. Senate and Congress and so forth in 1989, and we became pretty famous for it and also gotten tremendous trouble for it, showing 50 kW working generators and so forth, putting out, you know, 220, 60 cycle power, and it's neat to see that you're getting so many callers that are actually talking about this type of technology and people figuring out what's really going on out there. To me, it's just fantastic, and I just wanted to let you know that.
 
 [03:08:39] Art Bell:  
 Well, thank you, thank you very much, and thank you for the call. Yeah, you know, there was no question about what we heard tonight. I mean, there was simply no question. Now, if you joined the show late, you were probably lost. If you get the first hour repeated, glue yourself to the radio.
@@ -2355,7 +2355,7 @@ Is that I don't I am not certain that he understands the intensity of the fire t
 Well, he seems pretty isolated in his own world, like writers tend to be, which is good as far as I'm concerned.
 
 [03:19:39] Art Bell:  
-Yeah, but see, he's he's a pilot. Thank you. He's a pilot for a major airline. You know, he flies the big planes. To use his words, seven thirty sevens and bigger. Okay, we'll leave it at that. That's a very serious career, and I'm not sure that he understands the intensity of the light he has lit. There are a lot of people out there, strange universe, and all the rest of them that are going to now beat a path to his door. And there's going to be video requested and taken, and his publicity profile is going to go through the roof. And when it does, I fear his career might be at risk. So I hope he's okay. However, you know what? I agree with him. The information that he imparted was so important that really everything else pales by comparison, and he says he's working for a good company that will understand. I I hope that is so. West of the Rockies, you're on the air. Hi.
+Yeah, but see, he's a pilot. Thank you. He's a pilot for a major airline. You know, he flies the big planes. To use his words, seven thirty sevens and bigger. Okay, we'll leave it at that. That's a very serious career, and I'm not sure that he understands the intensity of the light he has lit. There are a lot of people out there, strange universe, and all the rest of them that are going to now beat a path to his door. And there's going to be video requested and taken, and his publicity profile is going to go through the roof. And when it does, I fear his career might be at risk. So I hope he's okay. However, you know what? I agree with him. The information that he imparted was so important that really everything else pales by comparison, and he says he's working for a good company that will understand. I I hope that is so. West of the Rockies, you're on the air. Hi.
 
 [03:20:56] Caller 25:  
 Hi. How's it going, Art?
@@ -2415,7 +2415,7 @@ All right.
 Thanks a lot, Art.
 
 [03:22:09] Art Bell:  
-Thank you. That's David John Oates, and I would think that Richard Hoagland would be extremely congruent. Whether you agree with his philosophy or not, it's it's absolutely obvious that he believes intensely in what he's saying. But be fun to do. Wildcard line, you're on the air. Hi.
+Thank you. That's David John Oates, and I would think that Richard Hoagland would be extremely congruent. Whether you agree with his philosophy or not, it's absolutely obvious that he believes intensely in what he's saying. But be fun to do. Wildcard line, you're on the air. Hi.
 
 [03:22:31] Caller 26 (Bill):  
 Yeah, this is one of your many trucker buddies, Bill, in Oregon here.

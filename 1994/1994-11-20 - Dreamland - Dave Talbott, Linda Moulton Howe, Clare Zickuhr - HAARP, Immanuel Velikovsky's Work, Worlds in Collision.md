@@ -284,7 +284,7 @@ Well, the the great Venus catastrophe he argued in Worlds in Collision occurred 
 Well, I don't know how you would go from a very stable planetary system to the type of unstable planetary motions that are indicated several thousand years ago.
 
 [00:33:24] Art Bell:  
-Well, to to what does Velikovsky attribute the instability that he talks about not that long ago?
+Well, to what does Velikovsky attribute the instability that he talks about not that long ago?
 
 [00:33:33] Dave Talbott:  
 Okay, well here now here's the problem when you're approaching something from a historical vantage point like this. It's one thing to say now, look everybody, we have a great deal of evidence available to us. This is evidence in the ground. It's ancient sources and texts. It's a consistent message from many diverse cultures. In no way were the the claims of one culture being prompted by another culture on the other side of the world. But they're giving us the same message about planetary catastrophe.
@@ -458,7 +458,7 @@ Yes, the physicists who have expressed an interest in this subject, and there ar
 I've often wondered if there could be a series of planets on the opposite side of the sun that rotate possibly in the same gravitational plane or maybe in another gravitational plane of the sun and maybe as you know different planes of the sun rotate in opposite directions and and at different speeds I believe or maybe not at different speeds but they they rotate in opposite directions and they rotate separately.
 
 [00:58:31] Dave Talbott:  
-Okay, this is, this is, I'm sorry to say, outside completely my own area of expertise. All those subjects are very fascinating to me, but I just have to defer to to people who are really expert in that area.
+Okay, this is, this is, I'm sorry to say, outside completely my own area of expertise. All those subjects are very fascinating to me, but I just have to defer to people who are really expert in that area.
 
 [00:58:46] Art Bell:  
 All right, all right, very good. On the first time caller line, you're on the air with Dave Talbott. Hello.
@@ -1214,7 +1214,7 @@ I was wanting to ask him what- well, what was the significance of the sun then? 
 [01:49:47] Dave Talbott:  
 Well, I don't have any doubt that the sun was present, but it wasn't the subject of the myths. What the myths were focused on was an evolving, spectacular configuration in the sky. It was immense. It was extremely close to the Earth. It was catastrophic. The fate of man hung in the the balance.
 
-The the reason why I say the body we call sun was there is that that configuration of planets involved a spectacular crescent on on Saturn. Now, as the Earth was, as the axis of the Earth was turning, that crescent revolved visually around the polar center, and that gave the ancient daily cycle, the relationship of that crescent to the archaic cycle of day and night, is very clearly established.
+The the reason why I say the body we call sun was there is that that configuration of planets involved a spectacular crescent on Saturn. Now, as the Earth was, as the axis of the Earth was turning, that crescent revolved visually around the polar center, and that gave the ancient daily cycle, the relationship of that crescent to the archaic cycle of day and night, is very clearly established.
 
 That crescent pointed west, so to speak, and was descending as the sky darkened and that configuration grew bright. It was directly below, as the configuration was most spectacular and bright. Then, as the crescent rose to the right, the sky was surrounding it was brightening, and so the configuration faded. And as the crescent was above, that was the period of diminished light of that spectacular configuration, and I throw this out as a test for anyone.
 

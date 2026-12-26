@@ -934,7 +934,7 @@ Yeah, it's puzzling to me. I just- I guess I don't get the psychology of it yet.
 Well, I guess one analogy would be if, say, you didn't like the way your neighbors kept their yard, and you just said, okay, well, I'm going to keep my yard nice and tidy and everything, and hope that they'll see it, be embarrassed, and follow suit, and you know, leaving it up to your neighbors to decide whether or not to do that.
 
 [01:34:05] Art Bell:  
-So you're, you're suggesting the U.S. is a nice tidy yard?
+So you're suggesting the U.S. is a nice tidy yard?
 
 [01:34:09] Andrew Karam:  
 Well, that's what we thought. The problem is that I guess to extend that analogy further, is that we never took the yard clippings out to the curb, so they're just piling up in the backyard, and so we might have a nice tidy yard, but we've also got a huge compost pile that we got to do something with.

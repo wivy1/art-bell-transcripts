@@ -2129,7 +2129,7 @@ Because because events or people intervene and change what was to be.
 Yeah, I understand what you're saying, but also, I kind of experiment with my conscious and my dream, and I figure once you understand the mechanics of nature, best way I can describe it, you're able to see and do things well, pretty much in your dream, and you actually can do things you never thought you'd be able to do.
 
 [03:06:36] Art Bell:  
-Well, that's that's what he was talking about tonight-the whole lucid dream arena. I don't think I've ever had one of those. But he indicated you'd be very likely to have one of those before you would have an OBE. Very interesting. I'm going to have to look more into this whole lucid dream thing. Wildcard line, you're on the air. Hi.
+Well, that's what he was talking about tonight-the whole lucid dream arena. I don't think I've ever had one of those. But he indicated you'd be very likely to have one of those before you would have an OBE. Very interesting. I'm going to have to look more into this whole lucid dream thing. Wildcard line, you're on the air. Hi.
 
 [03:06:59] Caller 14:  
 Hey, Art. How you doing?
@@ -2555,7 +2555,7 @@ Yeah, yeah, it's kind of feels like feels every bit of it too when you get on at
 That's right. That's when I begin is two in the morning.
 
 [03:26:17] Caller 20 (Steve):  
-That's right. Yeah. So it's it's a slug to stay up for it, but we love it.
+That's right. Yeah. So it's a slug to stay up for it, but we love it.
 
 [03:26:21] Art Bell:  
 Yeah. So the it seems like

@@ -1928,7 +1928,7 @@ Hundreds, hundreds, but I've only accepted into professional programs less than,
 I don't-I don't get a lot of emails saying, "Gee, you know, Ed ought to get some self-assurance, a little ego." You know, I don't get a lot of those.
 
 [02:37:00] Edward A. Dames:  
-Right. It's-it's both arrogance and confidence, but all of that is still ego, and it has to be out the door when you do a session.
+Right. It's both arrogance and confidence, but all of that is still ego, and it has to be out the door when you do a session.
 
 [02:37:08] Art Bell:  
 All right. First-time caller line, you're on the air with Ed Dames.

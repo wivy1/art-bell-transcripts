@@ -1367,7 +1367,7 @@ One sixth. Okay. Well, you know, the astronauts, even with that equipment on, yo
 No, wait a minute. I did see some of that.
 
 [02:17:54] Don Ecker:  
-Yeah, I was going to mention I I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
+Yeah, I was going to mention I I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
 
 [02:18:49] Caller 2:  
 Okay. Well, what about the video footage when they when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
@@ -1403,7 +1403,7 @@ NASA put a put a site up. I guess the title of the program was " Did we go to th
 Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
 
 [02:21:22] Art Bell:  
-Or maybe they looked at the photographs, even the ones they released, the lower res, and they they look at a photograph and they say, " Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
+Or maybe they looked at the photographs, even the ones they released, the lower res, and they they look at a photograph and they say, " Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
 
 [02:21:47] Caller 3 (Julia):  
 Ah, good morning, gentlemen. This is Julia. I'm calling from Jamestown, PA.
@@ -1472,7 +1472,7 @@ Didn't you say it was a black wedge-shaped thing?
 It was a black triangle. It had white lights on each corner of the triangle. It it was it floated above us, Don. Not very high. I would say a few hundred feet up at most. Blanked out the stars and the moon, and you know it was a really serious sighting, Don. Either we have anti-gravity technology, or it's from elsewhere.
 
 [02:26:47] Don Ecker:  
-Well, you know, it's it's very possible that today, today, when an anomaly like that is cited, one cannot be sure whether this might be a type of back engineered project, something that is in the experimental stage, something extraordinarily advanced, or something else. But you know, it's it's funny, Art, when you go back and you look at the history of this subject, and when I first became involved, I did a very in depth historical analysis of the overall UFO subject, and we didn't have anything like that 60 years ago, but yet these same type of objects were being reported then by very qualified observers. So something has been flying around in the skies above this planet with impunity for a very long time.
+Well, you know, it's very possible that today, today, when an anomaly like that is cited, one cannot be sure whether this might be a type of back engineered project, something that is in the experimental stage, something extraordinarily advanced, or something else. But you know, it's funny, Art, when you go back and you look at the history of this subject, and when I first became involved, I did a very in depth historical analysis of the overall UFO subject, and we didn't have anything like that 60 years ago, but yet these same type of objects were being reported then by very qualified observers. So something has been flying around in the skies above this planet with impunity for a very long time.
 
 [02:27:41] Art Bell:  
 Something that, according to Blue Book, is not a threat to national security, right?
@@ -1568,7 +1568,7 @@ Lunar domes?
 Yeah,
 
 [02:30:03] Don Ecker:  
-yeah, sure. As a matter of fact, in some of the photographs that I that I gave Art to put up on his website, show lunar domes, although they're they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
+yeah, sure. As a matter of fact, in some of the photographs that I that I gave Art to put up on his website, show lunar domes, although they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
 
 [02:30:18] Caller 5:  
 I yeah, it is. Yeah,
@@ -1616,7 +1616,7 @@ Well, the point of the matter is, as far as the rolling object, I don't believe 
 What do you think it is?
 
 [02:33:39] Don Ecker:  
-I think it's machinery or equipment of some type, but I can't prove that. That's my speculation at this point. You know, it's it's much like I guess the entire UFO research arena. How tough is it to finally come up with the irrefutable smoking gun? Well, the problem is, as we stated earlier on the show, I think that we're butting our heads against something called national security. It's something that NASA or representatives in the government will not acknowledge. Well,
+I think it's machinery or equipment of some type, but I can't prove that. That's my speculation at this point. You know, it's much like I guess the entire UFO research arena. How tough is it to finally come up with the irrefutable smoking gun? Well, the problem is, as we stated earlier on the show, I think that we're butting our heads against something called national security. It's something that NASA or representatives in the government will not acknowledge. Well,
 
 [02:34:16] Art Bell:  
 if we assume that it has something to do, you covered the Brookings report.
@@ -1724,7 +1724,7 @@ I don't know, quite frankly, if it's possible, what I am trying to do is to, alo
 I know.
 
 [02:41:22] Don Ecker:  
-I have some things that are truly astounding. It's kind of like that letter you got from the guy that is is working at Area 51. You couldn't release everything publicly on the air, just like I can't release everything publicly before the book comes out. I mean, I'm I'm sure you understand.
+I have some things that are truly astounding. It's kind of like that letter you got from the guy that is is working at Area 51. You couldn't release everything publicly on the air, just like I can't release everything publicly before the book comes out. I mean, I'm sure you understand.
 
 [02:41:40] Art Bell:  
 Right, of course, you're not going to give the book away.

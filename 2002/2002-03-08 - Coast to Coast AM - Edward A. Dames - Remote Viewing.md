@@ -798,7 +798,7 @@ Something that looks like a flying saucer, an aircraft, or a black helicopter, b
 So this craft is literally created in the space that it appears for the purpose that we just talked about.
 
 [01:06:44] Edward A. Dames:  
-In this particular case, yes. In other cases, the the the the beam, the projector beam, or the directed energy beam, or the the space, is programmed to do other things, different things. But in this case, the calf, it it's designed to to slice it up, butcher it, and drop it back down.
+In this particular case, yes. In other cases, the the the the beam, the projector beam, or the directed energy beam, or the the space, is programmed to do other things, different things. But in this case, the calf, it's designed to to slice it up, butcher it, and drop it back down.
 
 [01:07:02] Art Bell:  
 Okay. a million obvious questions.
@@ -846,7 +846,7 @@ That's not the message, though.
 What do you?
 
 [01:07:58] Edward A. Dames:  
-That's that's a given.
+That's a given.
 
 [01:08:00] Art Bell:  
 Well, so okay, okay. What do you think the message is?

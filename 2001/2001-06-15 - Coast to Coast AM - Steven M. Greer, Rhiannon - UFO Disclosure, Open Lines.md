@@ -266,7 +266,7 @@ Yes, sir. We've already passed it. You see, it's like most things. It's like the
 Oh, I agree.
 
 [00:40:27] Steven M. Greer:  
-Okay, and we're-we're in a situation now, both in terms of oil supply and in terms of the environment, where our goose is about cooked, and I think or and I think that we have to wake up, make some changes, and you know most of the people who know this from the inside out that I've met with at the Pentagon, Department of Energy, say, yeah, you're right, but no one wants to preside over that much change, and they're afraid of change. You see, so I think that the people are going to have to say and demand a change, and if they do, just like in any other political or social issue, change will happen. If they remain passive, we're going to get pretty much the cooked frog here.
+Okay, and we're in a situation now, both in terms of oil supply and in terms of the environment, where our goose is about cooked, and I think or and I think that we have to wake up, make some changes, and you know most of the people who know this from the inside out that I've met with at the Pentagon, Department of Energy, say, yeah, you're right, but no one wants to preside over that much change, and they're afraid of change. You see, so I think that the people are going to have to say and demand a change, and if they do, just like in any other political or social issue, change will happen. If they remain passive, we're going to get pretty much the cooked frog here.
 
 [00:41:05] Art Bell:  
 But we are not going to be appealing. If we appeal to our congressmen and our senators, are we appealing to the guys in charge?
@@ -1682,7 +1682,7 @@ Yes, exactly.
 And then forget it.
 
 [02:24:01] Caller 16:  
-I myself believe that everything should be open. I, I'm tired of being lied to.
+I myself believe that everything should be open. I'm tired of being lied to.
 
 [02:24:07] Art Bell:  
 But government, like any large bureaucracy, and more than most, thrives and lives. Its lifeblood is secrecy.

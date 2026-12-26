@@ -33,7 +33,7 @@ All right, reviewing the world very quickly. So much I want to get on. A water t
 
 The mayor of New York City, nation's largest, says that same-sex couples deserve the same rights in civil unions that straight ones do. But he's going to continue, he says, to enforce New York State's ban on gay marriage. That one continues to be a big one. On CNN at this hour, there is a story about Howard Stern. Howard predicts his broadcast demise, and it says, actually AP, but on CNN. Shock jock, self-proclaimed king of all media, Howard Stern believes his reign on the radio is coming to an end. "The show is over," he announced Friday morning on his nationally syndicated radio program. "It's over." It's not, well, at least not yet. But Stern predicted the FCC crackdown on indecency on the airwaves will force his salacious show off the dial. "I'm guessing that sometime next week will be my last show on this station," said Stern, adding that he expected the FCC to hit him with a whopping indecency fine. "There's a cultural war going on," he said. "The religious right is winning; we're losing." Telephone call to Infinity Broadcasting, which syndicates that show, was not returned Saturday. On Friday, Stern devoted the first two and a half hours of his show to his anticipated demise-a change of pace from the usual fare of naked women, toilet humor. Clear Channel Communications-that's my company-yanked Stern from stations in San Diego, Pittsburgh, Rochester, New York, Louisville, Kentucky, Fort Lauderdale, and Orlando, Florida, February 25th. Company said the suspension would last until the Stern show met its programming guidelines. Stern said, "This time they're going to have to fire me. I'm through. I'm a dead man walking." On Thursday, Clear Channel, that would be my company, paid a record fine of $755,000, levied last month by the FCC for indecent material aired on several of its stations. And so, they've taken him off until he meets what Clear Channel says are their guidelines. I I have kind of liked Howard over the years. I I said over the years that I thought that Howard. How can I put this? Howard is a very talented, funny guy, and he doesn't need to use the bad words, and the you know quoting that story toilet humor or whatever that he does he just doesn't need it. He's funny without it. Maybe he doesn't believe that but he is. And if he, if he just eliminated that stuff from his show I'm sure you know the Howard Stern fans would say "sellout," but he doesn't need that stuff. He doesn't need it. He's very talented and very funny and without it he'd still be very talented and very funny and maybe he ought to take a look at that as a possibility. I know his as I said his fans would probably think it was the big sellout but I think he would survive because he is really a funny person. So that's my take on all of this. You don't need those words to make a point. In fact, the point can be driven home ever so much more dramatically with a more carefully chosen phrase. Let me just leave it at that.
 
-Well, the reports on our weather are staggering, and finally, here's one from NASA. As I pointed out to you a little while ago, if you want to read it on the website, you can do it. It's called "A Chilling Possibility." This from NASA: Global warming could plunge North America and Western Europe into a deep freeze, possibly within just a few decades. That's the paradoxical scenario gaining credibility among many climate scientists. The thawing of sea ice covering the Arctic (and by the way, they've got an actual photograph there) could disturb or even halt large currents in the Atlantic Ocean. Now, if this happens, breaking out into what I'm, I'm just going to tell you, if that current should halt, Europe is going to freeze, and and we're going to be very, very much affected. That's going to be, as a matter of fact, the topic tonight when we have our guest in the next hour. And you can read this entire article if you wish from NASA, but this is about the fifth, I would think, or sixth major article to come out recently about the possibility of rapid climate change. In fact, here's a story, Geneva, Reuters, the world's second second-largest insurer, Swiss Re, warned on Wednesday that the costs of natural disasters, aggravated by global warming, threatened to spiral out of control, forcing the human race into a catastrophe of its own making. In a report revealing how climate change is rising on the corporate agenda, Swiss Re said that the economic cost of such disasters threatened to double to $150 billion a year in 10 years, hitting insurers with 30 to 40 billion in claims, or the equivalent of one World Trade Center attack annually. Now, this is from the second-largest insurance company in the world, and and the article goes on. So you see, if you can bet on this, and that's what insurance companies really do, right? They make bets. They're betting that it goes on. Sea levels will continue to rise. Glaciers retreat. Snow cover decline. This is all from the insurance company now, and so you can you can bet that when you see this kind of article from an insurance company, it's beginning to get taken very seriously.
+Well, the reports on our weather are staggering, and finally, here's one from NASA. As I pointed out to you a little while ago, if you want to read it on the website, you can do it. It's called "A Chilling Possibility." This from NASA: Global warming could plunge North America and Western Europe into a deep freeze, possibly within just a few decades. That's the paradoxical scenario gaining credibility among many climate scientists. The thawing of sea ice covering the Arctic (and by the way, they've got an actual photograph there) could disturb or even halt large currents in the Atlantic Ocean. Now, if this happens, breaking out into what I'm just going to tell you, if that current should halt, Europe is going to freeze, and and we're going to be very, very much affected. That's going to be, as a matter of fact, the topic tonight when we have our guest in the next hour. And you can read this entire article if you wish from NASA, but this is about the fifth, I would think, or sixth major article to come out recently about the possibility of rapid climate change. In fact, here's a story, Geneva, Reuters, the world's second second-largest insurer, Swiss Re, warned on Wednesday that the costs of natural disasters, aggravated by global warming, threatened to spiral out of control, forcing the human race into a catastrophe of its own making. In a report revealing how climate change is rising on the corporate agenda, Swiss Re said that the economic cost of such disasters threatened to double to $150 billion a year in 10 years, hitting insurers with 30 to 40 billion in claims, or the equivalent of one World Trade Center attack annually. Now, this is from the second-largest insurance company in the world, and and the article goes on. So you see, if you can bet on this, and that's what insurance companies really do, right? They make bets. They're betting that it goes on. Sea levels will continue to rise. Glaciers retreat. Snow cover decline. This is all from the insurance company now, and so you can you can bet that when you see this kind of article from an insurance company, it's beginning to get taken very seriously.
 
 And then, of course, prior to this, the Pentagon report saying, in part, there is a substantial reason to believe or indicate that significant global warming will occur during the 21st century because changes have been gradual so far, and may be projected to be so in the future, but then they go on to suggest that it could get really bad. That the climate change could be rather immediate, and that in the past, as recently as 8,200 years ago, it was. It changed just like that. With the ocean conveyor collapsing, horrendous things would occur around the world. And that's not to say it's the end of the world because it's not. But we could be looking at winter winds intensifying tremendously, food shortages, decreased availability and quality of fresh water. That would be very important in key regions. Disruption of energy supplies, even possible nuclear war between major nations that are defending themselves, and they're going to have to defend themselves. I mean, it's going to be a matter of eating and drinking and doing all the things you need to do, right? So we're going to be talking a whole lot about that in the next hour. I've got so much material I'm going to read, but we'll leave it to our guest in the next hour. Should be a very interesting program. I just, I, you know, I had this feeling several years ago, and I'm not. I hope I'm not psychic. I don't think I am. I interview psychics. I don't do it, but I did have a very strong feeling, as listeners of many years to this program can attest, because I said it so frequently that the climate was about to do well stand on its head. And I said that years ago, and that feeling has been intensifying. And certainly the news stories we're getting now, now the most recent from NASA, would confirm all of that, at least as a significant and real possibility. All right, there you have it. The first half hour I managed to blow away very easily, didn't I? I've got one more item, and then we'll begin to take calls. So if you want to pick up the telephone right now, dial the appropriate number. We'll get you on from the high desert in the middle of the night, which is exactly where we belong. This is Coast to Coast AM.
 
@@ -136,7 +136,7 @@ I have a friend that lives out in the woods, out here in Smithfield. You know, i
 Right.
 
 [00:28:56] Caller 2:  
-And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the the building on some nails, and when he touched it, he got a shock from it. Yep. So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and all kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
+And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the building on some nails, and when he touched it, he got a shock from it. Yep. So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and all kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
 
 [00:29:29] Art Bell:  
 Really?
@@ -175,7 +175,7 @@ No, there's two. There's two over 2,000-foot wires, one seven feet below the oth
 Sounds pretty awesome. I was thinking that maybe the metal in the ground might be acting like, I don't know, when you have a transformer, whenever you take the metal inside out of the transformer, you increase it.
 
 [00:30:55] Art Bell:  
-Oh, that's exactly right. I mean that's that's what this fellow up at the lab in Washington was telling me that it it is forming some kind of earth transformer. Now this is exactly the kind of thing that Tesla was working on. Now as you know, when he died, they took all his materials and they're all classified and secret right now. And for some reason, on very large loops, as I was saying earlier in the program, there's no real history. You can't read about them. They they wrote about other different type antennas, but not loops. And maybe there's a reason for that.
+Oh, that's exactly right. I mean that's what this fellow up at the lab in Washington was telling me that it it is forming some kind of earth transformer. Now this is exactly the kind of thing that Tesla was working on. Now as you know, when he died, they took all his materials and they're all classified and secret right now. And for some reason, on very large loops, as I was saying earlier in the program, there's no real history. You can't read about them. They they wrote about other different type antennas, but not loops. And maybe there's a reason for that.
 
 [00:31:32] Caller 3 (Dave):  
 Well, loops seem to have a pretty high gain on them, so
@@ -193,7 +193,7 @@ Yeah, you would think so, wouldn't you?
 Now you're picking up about you say 300 volts coming in off the antenna.
 
 [00:31:45] Art Bell:  
-Actually, let me correct that. Now, in excess of 300. Now that it's just something that happened. I wasn't looking for that. I was just looking to make a good antenna, you know, shortwave for ham radio. This this side effect is inexplicable, completely inexplicable. And and all I can tell you is we're going to look really hard into it. Now that the loop is larger, we've had a large increase in the voltage. I'll I'll do a careful measurement and let you know.
+Actually, let me correct that. Now, in excess of 300. Now that it's just something that happened. I wasn't looking for that. I was just looking to make a good antenna, you know, shortwave for ham radio. This side effect is inexplicable, completely inexplicable. And and all I can tell you is we're going to look really hard into it. Now that the loop is larger, we've had a large increase in the voltage. I'll do a careful measurement and let you know.
 
 [00:32:11] Caller 3 (Dave):  
 That'd be great. Now, basically, you can. I think I heard you say here in the past that you can disconnect it and basically run to ground and see an arc.
@@ -541,10 +541,10 @@ Yeah, and if you've been looking at our book, you see that we have a photographi
 Yeah, I've got them right here. I mean, they're talking about a new ocean at the Arctic. No more ice. Learn how to navigate and protect the new sea that we're going to have because the ice is going to be gone.
 
 [00:51:54] Jim Motavalli:  
-And of course, that is one of the drivers that is affecting what we're talking about, is the possible abrupt cooling of Europe. The fresh water that is entering the North Atlantic from polar melting is what is affecting the the flow of warm water from the Pacific. There.
+And of course, that is one of the drivers that is affecting what we're talking about, is the possible abrupt cooling of Europe. The fresh water that is entering the North Atlantic from polar melting is what is affecting the flow of warm water from the Pacific. There.
 
 [00:52:13] Art Bell:  
-How quickly is it really happening? And is it? I mean, when you look at the Arctic, that's that's really frightening. I mean, you look at like half the Arctic gone, and you go, "Half the Arctic gone? Yikes!"
+How quickly is it really happening? And is it? I mean, when you look at the Arctic, that's really frightening. I mean, you look at like half the Arctic gone, and you go, "Half the Arctic gone? Yikes!"
 
 [00:52:27] Jim Motavalli:  
 Well, we've we're seeing icebergs the size of Rhode Island floating free, and I think people should realize that we're no longer talking about a long-term effect. It's not comfortably 300, 400 years ahead. It's right here now. We're already in the early stages of global warming.
@@ -559,7 +559,7 @@ Well, let me just comment on that idea that what we're experiencing is a natural
 Right.
 
 [00:53:43] Jim Motavalli:  
-Goes up and down, and it's very evenly up and down. But if you if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the in the Antarctic. They they are able to look at these ice cores to measure the quality or the the quantity of carbon dioxide in the air.
+Goes up and down, and it's very evenly up and down. But if you if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the in the Antarctic. They they are able to look at these ice cores to measure the quality or the quantity of carbon dioxide in the air.
 
 [00:54:25] Art Bell:  
 Sure.
@@ -619,7 +619,7 @@ And Art, it's interesting to point out that their air is that bad without privat
 Really?
 
 [00:58:41] Jim Motavalli:  
-And they're switching to more and more private cars. They're they're building them themselves, and I think the air there could get dramatically worse. But they're also making some changes. Some of their coal-fired plants are switching to natural gas, and that'll make a difference.
+And they're switching to more and more private cars. They're building them themselves, and I think the air there could get dramatically worse. But they're also making some changes. Some of their coal-fired plants are switching to natural gas, and that'll make a difference.
 
 [00:58:55] Art Bell:  
 Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a lungful of it. Really. And in Bangkok, for example, when I was there, 40% of the traffic control policemen had lung disease. So, you know, it's the rest of the world is now going where we have been, and they want the luxuries, they want the cars, they want the, you know, the goods that they can get, and all of this is going to have the world burning oil at about the same rate we have been burning oil, and so, yikes.
@@ -670,7 +670,7 @@ Right. So if the world, the United States, and the world continues to move the w
 Well, I'm not sure if there's really a point where it's like flicking a switch. Right now, we're at the point where I think that small island nations in the Pacific or in the Caribbean face total annihilation. I mean, for their world, it's like already a switch, right? It's catastrophic for them.
 
 [01:02:43] Art Bell:  
-Yeah, already happening. But the the people in this country don't pay a lot of attention. I mean, if if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on them.
+Yeah, already happening. But the people in this country don't pay a lot of attention. I mean, if if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on them.
 
 [01:02:56] Jim Motavalli:  
 Yeah, what's on TV, right?
@@ -867,7 +867,7 @@ And we're facing, I think, globally, we've seen the population increase dramatic
 Okay, there's another big argument, and you know, for the sake of being the devil here, I'll take the other side of it. People say there are vast unused areas. This whole talk of population increase being a danger is absolute bunk. This planet can support three or four times as many people as here right now, or twenty times, no problem. Don't even talk about it. Don't even worry about it.
 
 [01:17:03] Jim Motavalli:  
-Well, depends on what you mean by support. I mean, one way we could support people is if everyone switched to a vegetarian diet, since we use something like six or seven pounds of grain to create one pound of meat. Another way of looking at that is, if you just took the the grain we feed to animals right now, you'd have enough food to feed about 8.3 billion people. So if we were all vegetarians, we'd be doing great.
+Well, depends on what you mean by support. I mean, one way we could support people is if everyone switched to a vegetarian diet, since we use something like six or seven pounds of grain to create one pound of meat. Another way of looking at that is, if you just took the grain we feed to animals right now, you'd have enough food to feed about 8.3 billion people. So if we were all vegetarians, we'd be doing great.
 
 [01:17:31] Art Bell:  
 But we're not.
@@ -879,7 +879,7 @@ We're not.
 Nor do many of us wish to be. So what do you think the world really can support in terms of population before it becomes overstressing on the on the earth's resources?
 
 [01:17:46] Jim Motavalli:  
-I think we've we've passed that carrying capacity now. That's why we're facing what they call the fifth extinction.
+I think we've passed that carrying capacity now. That's why we're facing what they call the fifth extinction.
 
 [01:17:53] Art Bell:  
 Where was it? The five billion point? The four billion point? Where did we pass it?
@@ -1002,7 +1002,7 @@ Because for one thing, the car makers are not publicizing them at all. For anoth
 Wow!
 
 [01:24:29] Jim Motavalli:  
-So people should be aware these cars are having a big effect on on the environment. Probably.
+So people should be aware these cars are having a big effect on the environment. Probably.
 
 [01:24:36] Art Bell:  
 What what is the actual principle behind what is such a drastic dramatic reduction?
@@ -1041,7 +1041,7 @@ Yes.
 It's emitting fumes. It's emitting gas vapor because the fuel system is not all that tight. It's not leak proof.
 
 [01:26:10] Art Bell:  
-Okay, we're we're right up against the break here.
+Okay, we're right up against the break here.
 
 [01:26:13] Jim Motavalli:  
 Okay.
@@ -1205,7 +1205,7 @@ And it doesn't that doesn't necessarily mean the coral is dead. It can recover f
 But but they are finding dead areas of ocean, and I don't just mean coral. I mean fish or anything else, plankton, all dead.
 
 [01:40:40] Jim Motavalli:  
-Right, right. And again, the the balance in the sea is very delicate, and when you lose coral, you lose whole whole undersea systems.
+Right, right. And again, the balance in the sea is very delicate, and when you lose coral, you lose whole whole undersea systems.
 
 [01:40:51] Art Bell:  
 So you're saying the rest the rest of the things like fish and all the rest are that dependent on the coral?
@@ -1274,7 +1274,7 @@ Yes,
 It means that we're having a profound effect on our environment in a way that we, we, the human race has always affected its environment from the time we first appeared. I mean, we we had deforested the United States within a couple hundred years of arriving here. We change our environment the way no other species does, but I think these effects on our our effect on the environment is accelerating dramatically because of climate change.
 
 [01:45:40] Art Bell:  
-And the the ultimate effect on somebody in New York City, Chicago, Los Angeles, San Francisco, you know, major cities. What?
+And the ultimate effect on somebody in New York City, Chicago, Los Angeles, San Francisco, you know, major cities. What?
 
 [01:45:50] Jim Motavalli:  
 Well, are they going to be hungry?
@@ -1307,7 +1307,7 @@ Break
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:01] Art Bell:  
-I wonder if that's what we've done, you know, break the chain. Cynthia in Newburgh, Indiana says, "Hey, Art, top news story during the break was a hundred mile an hour winds in Denver, Colorado." She heard that she says on ABC. I don't know if it's true, but if it is, it wouldn't surprise me. You know, inevitably, I'm sure this will sound like an anti-Bush segment. It's not really. I'm a libertarian. You know, President Bush is all right, even with regard to the Iraq War. If he did that for oil, I said that shockingly on a previous show. You know, he did it in our best interests, which is what you would expect a U.S. president to do: act in the best interests of the people that he he governs. I mean, that's that's what a president does, right? So I think he's doing that. However, you know, you just can't talk about this topic ultimately without talking about politics and the Bush administration. Of course, is thought to be an oil administration. There's lots in the family, and you know, it's just one of those things. And I guess they are to some degree. Well, they have not been real warm with regard to the Kyoto Treaty or anything else that would have an impact on oil consumption, have an impact on our economy, and rightfully so. Presidents are elected and tossed out of office based on economic performance. So obviously, things that would degrade economic performance are not good. So that tells you, I guess, why they're acting in the way they're acting. You want to give me your take on this, Jim?
+I wonder if that's what we've done, you know, break the chain. Cynthia in Newburgh, Indiana says, "Hey, Art, top news story during the break was a hundred mile an hour winds in Denver, Colorado." She heard that she says on ABC. I don't know if it's true, but if it is, it wouldn't surprise me. You know, inevitably, I'm sure this will sound like an anti-Bush segment. It's not really. I'm a libertarian. You know, President Bush is all right, even with regard to the Iraq War. If he did that for oil, I said that shockingly on a previous show. You know, he did it in our best interests, which is what you would expect a U.S. president to do: act in the best interests of the people that he he governs. I mean, that's what a president does, right? So I think he's doing that. However, you know, you just can't talk about this topic ultimately without talking about politics and the Bush administration. Of course, is thought to be an oil administration. There's lots in the family, and you know, it's just one of those things. And I guess they are to some degree. Well, they have not been real warm with regard to the Kyoto Treaty or anything else that would have an impact on oil consumption, have an impact on our economy, and rightfully so. Presidents are elected and tossed out of office based on economic performance. So obviously, things that would degrade economic performance are not good. So that tells you, I guess, why they're acting in the way they're acting. You want to give me your take on this, Jim?
 
 [01:51:56] Jim Motavalli:  
 Well, I can understand why presidents are worried about the economic effect of global warming.
@@ -1484,7 +1484,7 @@ Yeah, that's a pretty big undertaking.
 Yeah, it was. So we did that, and it produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
 
 [02:04:04] Art Bell:  
-All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it is it laziness on the part of the the media which doesn't understand enough of the problem to be connecting these or what?
+All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
 
 [02:04:49] Jim Motavalli:  
 Well, the media doesn't always look at the big picture of things. For instance, they might report that fifteen thousand people died last summer in France, but they won't really speculate on the cause for that.
@@ -1627,13 +1627,13 @@ Yeah, that's right.
 Okay, so what's the question?
 
 [02:15:04] Caller 10:  
-There's a great story coming out, and it is you guys are presenting it, and you're telling it. We are in the midst of climate change. The scientific research is absolutely infallible at this point. I don't think that that you or anybody else can say this wrong. Where, but the the cause of it, whether it's fossil fuels, we've seen that curve go up ourselves. Everybody has seen it go up. But if you look back 10,000 years, it started going up before fossil fuels were burned, and that started with agriculture. And when we started stirring the earth, we started releasing CO2. We've lost about 50% of our CO2, our carbon in our soils, and we're reducing the ability to sustain the planet by the reduction of the soil fertility. And we've got a great opportunity, and that opportunity is to extract energy from biomass and return the carbon back to the soil along with the micronutrients that we're depleting from it. And that's a great story that comes out of climate change. It may not be usable to stop us, but it certainly is a technology that we can utilize afterwards.
+There's a great story coming out, and it is you guys are presenting it, and you're telling it. We are in the midst of climate change. The scientific research is absolutely infallible at this point. I don't think that that you or anybody else can say this wrong. Where, but the cause of it, whether it's fossil fuels, we've seen that curve go up ourselves. Everybody has seen it go up. But if you look back 10,000 years, it started going up before fossil fuels were burned, and that started with agriculture. And when we started stirring the earth, we started releasing CO2. We've lost about 50% of our CO2, our carbon in our soils, and we're reducing the ability to sustain the planet by the reduction of the soil fertility. And we've got a great opportunity, and that opportunity is to extract energy from biomass and return the carbon back to the soil along with the micronutrients that we're depleting from it. And that's a great story that comes out of climate change. It may not be usable to stop us, but it certainly is a technology that we can utilize afterwards.
 
 [02:16:16] Art Bell:  
 Okay, and then there are are there not, Jim, some positive aspects of the climate change? I mean, not all of it is a bad story. There are going to be some areas that may not be particularly habitable or friendly right now that will become so, right?
 
 [02:16:33] Jim Motavalli:  
-Yes, that's certainly true. In fact, that's why some people look at climate change as a positive thing. To the average person, global warming doesn't sound too bad. If you're freezing on some cold winter night, it doesn't sound all that bad. That it's going to be a few temperature, a few degrees warmer. The problem comes in when we see how very small changes in temperature affect ecosystems and affect animals and plants. Like a number of scientists, naysayers have said global warming will be good for the environment because it'll make plants grow faster. And in fact, carbon dioxide does have that effect on on a sort of crude level.
+Yes, that's certainly true. In fact, that's why some people look at climate change as a positive thing. To the average person, global warming doesn't sound too bad. If you're freezing on some cold winter night, it doesn't sound all that bad. That it's going to be a few temperature, a few degrees warmer. The problem comes in when we see how very small changes in temperature affect ecosystems and affect animals and plants. Like a number of scientists, naysayers have said global warming will be good for the environment because it'll make plants grow faster. And in fact, carbon dioxide does have that effect on a sort of crude level.
 
 [02:17:18] Art Bell:  
 Plus, I can see some of the promotional headlines like "Come to Tropical Canada."
@@ -1672,7 +1672,7 @@ Ionosphere,
 D layer, and that's been forecasted as as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
-Well, let me just give you another example. I saw a book recently that predicted the the price structure for Barbie dolls fifty years in in the future. We don't know what the the price structure of that will be in fifty years. We don't. We couldn't begin to know that.
+Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in in the future. We don't know what the price structure of that will be in fifty years. We don't. We couldn't begin to know that.
 
 [02:19:28] Caller 11:  
 Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.
@@ -1770,7 +1770,7 @@ Yes, the caller is exactly right. Methane is a serious global warming gas, and i
 Then she went on to talk about the plans for the coal-fired plants that we get.
 
 [02:27:39] Jim Motavalli:  
-Yes, well, the Bush administration's energy plan calls for massive construction of power plants to meet energy demand. Some of us have probably already forgotten about the California energy crisis, and one of the responses of the Bush administration to that, to the brownouts and the big northeastern blackout, also was to call for a massive construction of power plants-not just coal-fired power plants, but also nuclear power plants. And we all know that the nuclear industry has been moribund for about 30 years, largely because of the waste problem. And we have not solved the nuclear waste problem. Nobody wants to take nuclear waste; it remains radioactive for centuries and has the potential of escaping from whatever containers we put it in, and the liability of that, the the necessity of providing storage for nuclear waste, has largely prevented any new nuclear power plants from being built in about the last 30 years.
+Yes, well, the Bush administration's energy plan calls for massive construction of power plants to meet energy demand. Some of us have probably already forgotten about the California energy crisis, and one of the responses of the Bush administration to that, to the brownouts and the big northeastern blackout, also was to call for a massive construction of power plants-not just coal-fired power plants, but also nuclear power plants. And we all know that the nuclear industry has been moribund for about 30 years, largely because of the waste problem. And we have not solved the nuclear waste problem. Nobody wants to take nuclear waste; it remains radioactive for centuries and has the potential of escaping from whatever containers we put it in, and the liability of that, the necessity of providing storage for nuclear waste, has largely prevented any new nuclear power plants from being built in about the last 30 years.
 
 [02:28:48] Art Bell:  
 Yeah, tell me about it. They're going to be storing it very near where I am, right here.

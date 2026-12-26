@@ -2877,7 +2877,7 @@ Well, she actually calls herself a goddess.
 She is a goddess, and she should be a princess.
 
 [03:01:13] Art Bell:  
-Well, I think she's she's the goddess of temptation. Now we call her Ten for a good reason, and you know what that is?
+Well, I think she's the goddess of temptation. Now we call her Ten for a good reason, and you know what that is?
 
 [03:01:20] Caller 44:  
 Yes, I know what that is. But she should be. She should be a princess. My daughter. I have a six-year-old daughter, and my six-year-old daughter would absolutely love to hear Danielle's voice as a princess. And she should. She should be a princess on Disney.
@@ -2958,7 +2958,7 @@ All right. Well, you win. Well, I know those folks, and I remember years ago whe
 Well, I did, and you know, and the day may come. The day may come when I may come back to it. Now, if there is ever meaningful politics going on again. I may jump back into it, but right now, what they're doing back there is just not relevant.
 
 [03:03:41] Caller 45:  
-Well, absolutely, and we need you. And I think this this action that we've heard of lately, of the Roswell thing, it goes along with your book, doesn't it? Doesn't it fit right in?
+Well, absolutely, and we need you. And I think this action that we've heard of lately, of the Roswell thing, it goes along with your book, doesn't it? Doesn't it fit right in?
 
 [03:03:56] Art Bell:  
 I don't know if I would call the that news conference part of the quickening. It seemed to slow things down, but maybe you know, in a strange way. Who believes it? Maybe in a strange way, it is part of the quickening. The fact that the American people. Well, thank you. The fact the we'll see what happens over the next you know period of time, and we'll see how well the American people buy into what was dished out. Out yesterday in this news conference. Only time will tell. But if the American people buy it, by and large, then I will declare it to be part of the quickening. In fact, we will then have quickened almost completely.
@@ -3222,7 +3222,7 @@ In other words, you've tried saying the same phrases and come up with the same r
 Exactly.
 
 [03:14:25] Art Bell:  
-I see. Well, that's that's why they have it out there so you can prove that kind of thing to yourself. You know, here's a really good idea. It's from Jim, wherever Jim is. Art, I operate a small security business in Central Oregon. Quite often, I advise my clients to leave a radio tuned to a distant talk radio station when they're away from home overnight. The fluctuating signal of a voice is quite alarming to unwanted visitors. So, if you were to say the phrase, " Where's my shotgun, honey? I hear something," at random times, crime would vanish. Hey, it's better than any President Clinton's ideas. Signed, Jim. So from now on, I'll try and do that every now and then. You know, I'll just in the middle of the night, I'll utter something like, " Where's my shotgun, honey? I I hear something." West of the Rockies, you're on the air. Hi.
+I see. Well, that's why they have it out there so you can prove that kind of thing to yourself. You know, here's a really good idea. It's from Jim, wherever Jim is. Art, I operate a small security business in Central Oregon. Quite often, I advise my clients to leave a radio tuned to a distant talk radio station when they're away from home overnight. The fluctuating signal of a voice is quite alarming to unwanted visitors. So, if you were to say the phrase, " Where's my shotgun, honey? I hear something," at random times, crime would vanish. Hey, it's better than any President Clinton's ideas. Signed, Jim. So from now on, I'll try and do that every now and then. You know, I'll just in the middle of the night, I'll utter something like, " Where's my shotgun, honey? I I hear something." West of the Rockies, you're on the air. Hi.
 
 [03:15:30] Caller 49 (Keith):  
 Good morning, Art.

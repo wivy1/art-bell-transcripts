@@ -1016,7 +1016,7 @@ I don't know anybody that could be a disaster lover. That's crazy. That's sick.
 My question is, with these problems going on, Mr. Deyo, do you believe to be a significant danger to Northern and Central California in the Valley areas?
 
 [01:56:33] Stan Deyo:  
-Yeah, yeah. Look, I, I've kind of danced around this issue for a number of reasons, but if you were to ask me where would I move if I had to move back to the United States, it would definitely be east of the Rockies and west of the Appalachians. It would not be on the California side of the coast anywhere.
+Yeah, yeah. Look, I've kind of danced around this issue for a number of reasons, but if you were to ask me where would I move if I had to move back to the United States, it would definitely be east of the Rockies and west of the Appalachians. It would not be on the California side of the coast anywhere.
 
 [01:56:54] Art Bell:  
 All right. I, as you know, I guess you heard part of the show with the climatologist. He seemed to think, Stan, that the El Niño was going to freight train its way in around Southern California, but he wasn't sure.

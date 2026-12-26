@@ -701,7 +701,7 @@ Right?
 And within the somewhat limited framework of even a major Hollywood production, it's a realistic, practical telling of Sunstroke to the film medium.
 
 [00:57:40] Art Bell:  
-Sunstroke envisions an accident where the satellite begins to to go wild And begins to cut across the land, but wouldn't wouldn't another scenario be the military use of the of the technology?
+Sunstroke envisions an accident where the satellite begins to go wild And begins to cut across the land, but wouldn't wouldn't another scenario be the military use of the of the technology?
 
 [00:57:56] David Kagan:  
 Yes,
@@ -815,7 +815,7 @@ Right. So the solar-powered satellite, being exposed perpetually to 24 hours a d
 Same here
 
 [01:08:02] David Kagan:  
-To cool winter weather. So these are the reasons why it's far more productive, as you you've said, in space to locate a solar collector.
+To cool winter weather. So these are the reasons why it's far more productive, as you've said, in space to locate a solar collector.
 
 [01:08:14] Art Bell:  
 Okay,
@@ -932,7 +932,7 @@ Yes, that's an established fact. Many experiments have been done to substantiate
 So if it's clear, you could go outside right now, look at the moon and imagine it would be that bright.
 
 [01:14:19] David Kagan:  
-Precisely, it will cast a shadow. It will interfere with optical astronomy. Professor Fred Hoyle, he is the Plumian Professor, Cambridge University in England. He has written about this subject. He is against the satellite project because it will interfere with optical astronomy, and this is a bugaboo. As Professor Hoyle explained it, the there's only about sixty three days, sixty three nights during the year that astronomers are able to to make decent observations of the skies because of the atmospheric disturbances going on, because of clouds, because of the moon itself. Now the satellite is going to cut down on those days. It's going to be bad for optical astronomy. Sure, we've got the solar, the Hubble Space Telescope up there, but even it may be impacted by a solar power satellite in orbit.
+Precisely, it will cast a shadow. It will interfere with optical astronomy. Professor Fred Hoyle, he is the Plumian Professor, Cambridge University in England. He has written about this subject. He is against the satellite project because it will interfere with optical astronomy, and this is a bugaboo. As Professor Hoyle explained it, the there's only about sixty three days, sixty three nights during the year that astronomers are able to make decent observations of the skies because of the atmospheric disturbances going on, because of clouds, because of the moon itself. Now the satellite is going to cut down on those days. It's going to be bad for optical astronomy. Sure, we've got the solar, the Hubble Space Telescope up there, but even it may be impacted by a solar power satellite in orbit.
 
 [01:15:24] Art Bell:  
 Indeed. just an idle curiosity question.
@@ -968,7 +968,7 @@ Yes, and produce far more heat.
 But what what blows me away, David, is that we are proceeding with these projects, whether it's this or whether it's somebody's immune system, and we do it without asking. I mean, the people don't debate these things; they just, you know, on high decide to do them.
 
 [01:17:09] David Kagan:  
-That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In in these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
+That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In in these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
 
 [01:18:11] Art Bell:  
 All right, let's talk for a second about your second book, your next book, actually, Doom Watch. It's called, right?
@@ -1457,7 +1457,7 @@ And when they did that, when they turned on the power there, what happened?
 The ionosphere was heated up to a great extent. It did not plasmafy. It did not turn into hot ionized gas. The power levels were a little too low for that. However, they did determine that it did impact terrestrial communications. testing. It can be done. HAARP is probably a another version of that aerostable test, only more magnified, more
 
 [01:55:36] Art Bell:  
-Powerful. Do you happen to know what the specific effect on on the radio spectrum was?
+Powerful. Do you happen to know what the specific effect on the radio spectrum was?
 
 [01:55:43] David Kagan:  
 As far as I know, it caused a great damping of the signals, loss of signal.

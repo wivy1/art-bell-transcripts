@@ -802,7 +802,7 @@ That part one of my theory is that this whatever whoever built the megastructure
 I would say.
 
 [00:55:22] Caller 14 (Mikhail):  
-And even where we are, we can see now as we are advancing in our abilities to Increase technologically, that it it's not too far flung to believe that it's possible that the computers will eventually become self-aware.
+And even where we are, we can see now as we are advancing in our abilities to Increase technologically, that it's not too far flung to believe that it's possible that the computers will eventually become self-aware.
 
 [00:55:42] Art Bell:  
 I so agree with you, sir.

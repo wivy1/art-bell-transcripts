@@ -154,7 +154,7 @@ That would be. Everybody except NASA is looking at this, and I'm going to give y
 Well, everybody knows that. I can't avoid those. Everybody knows that water probably, water and and underground tectonic or volcanic action will make life. Yeah, probably.
 
 [00:13:11] Richard C. Hoagland:  
-Well, we have life living in the Antarctic. In fact, there's there's a brilliant story in I think it was last month's Discover, where they found little guys living in ice crystals in the frozen Arctic seas off Alaska.
+Well, we have life living in the Antarctic. In fact, there's a brilliant story in I think it was last month's Discover, where they found little guys living in ice crystals in the frozen Arctic seas off Alaska.
 
 [00:13:26] Art Bell:  
 Yeah. Well, they need to get a fresh piece of Mars back, and they need to analyze it.
@@ -439,7 +439,7 @@ Well, they probably have to do what they're told.
 That's what I'm strongly suspecting. Now, the good news is, all right, is that you and I and this audience have far more power than some people would give us credit for. Because what we were able to do by putting out all of the various scenarios the night before is to basically get them to run for cover.
 
 [00:26:20] Art Bell:  
-Yeah, based on on the probable questions they would get asked.
+Yeah, based on the probable questions they would get asked.
 
 [00:26:22] Richard C. Hoagland:  
 Imagine if you and I were to decide at some point to focus our attention, you know, on the attention of this audience on Mr. O'Keefe. Once we have kind of gone through this data and read the papers and had considered time to consider what we want to do, what if we were to express the wishes of the American people through this audience to actually end the you know what and get some answers by sending men and women to Mars? The Russians, this is what I find so fascinating about Pravda. By the way, Pravda means truth, you know.
@@ -658,7 +658,7 @@ Yeah, and then there's the there's the Russians.
 Yes, the Russians. I still say that this thing in Pravda, which appeared by the way on the 27th of May, right, was a telling little jab at NASA and George Bush about what this really means, and what the Russians know it really means, and what they're going to be lobbying for in terms of what it really means. Remember, there are Russians on the GRS team. There are Russians on the Odyssey team that found the water.
 
 [00:35:32] Art Bell:  
-Well, there's there's the Russian space team, and then there's the Russian political hierarchy. Now, anything
+Well, there's the Russian space team, and then there's the Russian political hierarchy. Now, anything
 
 [00:35:40] Richard C. Hoagland:  
 That's going to really happen is going to
@@ -915,7 +915,7 @@ Long how long is it going to remain a dead zone?
 Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, ten years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
 
 [00:52:13] Art Bell:  
-Oh right, airburst. I know. So then, so then, if you look at what could potentially happen between India and Pakistan on on a scale of looking at Nagasaki, Hiroshima, and or Chernobyl, where is this on the scale?
+Oh right, airburst. I know. So then, so then, if you look at what could potentially happen between India and Pakistan on a scale of looking at Nagasaki, Hiroshima, and or Chernobyl, where is this on the scale?
 
 [00:52:30] Harvey Wasserman:  
 It's worse than both. Chernobyl was, in terms of fallout, Chernobyl was much worse than Hiroshima and Nagasaki.
@@ -936,7 +936,7 @@ Oh.
 Worst case scenario.
 
 [00:52:50] Harvey Wasserman:  
-Oh, it's many orders of magnitude worse. A couple of orders. I mean, you know, it's going to be, God forbid, it should happen. It would be much worse than Chernobyl. Much worse than anything that's happened. I mean, you can't begin to calculate the impact that this radioactive material would have on on the global population. And that's why, by the way, people are so freaked out about nuclear plants now after September 11th.
+Oh, it's many orders of magnitude worse. A couple of orders. I mean, you know, it's going to be, God forbid, it should happen. It would be much worse than Chernobyl. Much worse than anything that's happened. I mean, you can't begin to calculate the impact that this radioactive material would have on the global population. And that's why, by the way, people are so freaked out about nuclear plants now after September 11th.
 
 [00:53:14] Art Bell:  
 Well, I was in. I was talking to Richard C. Hoagland privately before the last hour's program started, and he said maybe Rumsfeld's going over there to tell him, "Don't do it, or we'll blow you both up." I mean, you don't. If I
@@ -1263,7 +1263,7 @@ More than one. For example, had the jet that hit the Trade Center dive down one 
 Cause as much death and destruction as they could, as you just pointed out, they flew right over it. So wise as they were said to be in this sneaked attack, why didn't they do that instead of what they did?
 
 [01:16:40] Harvey Wasserman:  
-I have no idea. I couldn't even begin to put myself in the head of these people and why they would do what they did to begin with, and why they didn't do what they didn't do. But the reality is that the maximum. Well, and what's what's so perverse about this, and what makes me so upset, is that these reactors are still operating. I mean, why is it here we are on high alert? We're taking away our civil liberties. We've got the FER, the CIA. We've torn up the Constitution. The Bill of Rights is out the window. You know, we've put another hundred billion dollars into our defense budget, and yet we're continuing to operate commercial nuclear power plants that are essentially ticking time bombs for any terrorist group. Not even necessary to hijack a jetliner. I'm not going to discuss details, but there are hundreds of ways that these people could go after and could subvert a nuclear power plant. They are incredibly vulnerable, and we do not need that power. We get 18% of our electricity from commercial reactors, less than 8%.
+I have no idea. I couldn't even begin to put myself in the head of these people and why they would do what they did to begin with, and why they didn't do what they didn't do. But the reality is that the maximum. Well, and what's so perverse about this, and what makes me so upset, is that these reactors are still operating. I mean, why is it here we are on high alert? We're taking away our civil liberties. We've got the FER, the CIA. We've torn up the Constitution. The Bill of Rights is out the window. You know, we've put another hundred billion dollars into our defense budget, and yet we're continuing to operate commercial nuclear power plants that are essentially ticking time bombs for any terrorist group. Not even necessary to hijack a jetliner. I'm not going to discuss details, but there are hundreds of ways that these people could go after and could subvert a nuclear power plant. They are incredibly vulnerable, and we do not need that power. We get 18% of our electricity from commercial reactors, less than 8%.
 
 [01:17:36] Art Bell:  
 We're not giving anything away to terrorists here. But would a handheld, a shoulder-fired, armor-piercing round get through the containments?
@@ -1404,7 +1404,7 @@ Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Ne
 Yeah right. Well, we've already had. First of all, there was a spill already in Ontario a few months ago. There have been plenty of that. There was one in Springfield, Mass. You know, you got thousands of shipments. Sooner or later, something's going to go wrong.
 
 [01:28:44] Art Bell:  
-All right. All right. Having said all that, and I understand that the problems associated with it, what would you do instead? I mean, here we've got this this stuff right now stored.
+All right. All right. Having said all that, and I understand that the problems associated with it, what would you do instead? I mean, here we've got this stuff right now stored.
 
 [01:28:54] Harvey Wasserman:  
 At around seventy sites.
@@ -1455,7 +1455,7 @@ No, I didn't see it. You're
 Going to
 
 [01:30:46] Harvey Wasserman:  
-Get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this this nuclear stuff. I know there's some of them are doing it, but well,
+Get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
 
 [01:31:11] Art Bell:  
 We used to have a lot of mafia here. They could have taken care of it, but yeah,
@@ -1575,7 +1575,7 @@ No, you you you. Really, we're in a huge transition here.
 Even if it's quadrupling every year, still it's got. When you talk about economies, the oil economy, it's got a long way to go, Harvey.
 
 [01:38:47] Harvey Wasserman:  
-It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into into World Trade Centers. I mean, we're not going to have the political. Well, we're
+It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into into World Trade Centers. I mean, we're not going to have the political. Well, we're
 
 [01:39:10] Art Bell:  
 We're kissing the butts of the Saudis who hate our guts right now.
@@ -1740,7 +1740,7 @@ Well, look look at what happened in Sacramento there, where where the public own
 Oh yes. In
 
 [01:52:48] Harvey Wasserman:  
-Sacramento, you know, they they and in Los Angeles where they have a public owned utility, they would they did not have these huge price hikes, and they had plenty of supply, and you know things went along swimmingly. So, and as a result of deregulation, also the crisis in California, the city of San Francisco just voted in by a three to one margin a bond issue that will put solar panels on on the government buildings there. They lost. They they would they had a referendum to take over Pacific Gas and Electric and make it a public utility, and it lost by less than 600 votes, and many of those votes turned up on the bottom of the San Francisco Bay. So they're going to try and do that one again, and I think that'll pass. And we're seeing progress here. But I'm telling you, and you heard it here first, that this is going to be a gigantic financial boon. You know, listen to your ads about gold, and they're right on target. And you will soon be having ads there to invest in photovoltaics and in wind power and in fuel cells, and that is where big money is
+Sacramento, you know, they they and in Los Angeles where they have a public owned utility, they would they did not have these huge price hikes, and they had plenty of supply, and you know things went along swimmingly. So, and as a result of deregulation, also the crisis in California, the city of San Francisco just voted in by a three to one margin a bond issue that will put solar panels on the government buildings there. They lost. They they would they had a referendum to take over Pacific Gas and Electric and make it a public utility, and it lost by less than 600 votes, and many of those votes turned up on the bottom of the San Francisco Bay. So they're going to try and do that one again, and I think that'll pass. And we're seeing progress here. But I'm telling you, and you heard it here first, that this is going to be a gigantic financial boon. You know, listen to your ads about gold, and they're right on target. And you will soon be having ads there to invest in photovoltaics and in wind power and in fuel cells, and that is where big money is
 
 [01:53:49] Art Bell:  
 Going to go. You think so?
@@ -2411,10 +2411,10 @@ Eighty nine and ninety two, we said shut six reactors in this
 Country. Well, you keep holding your breath, and you hope that those rogue elements out there don't come after us, because they will. People just better get ready for it. That's all I can say.
 
 [02:35:08] Harvey Wasserman:  
-All right. My way of getting my way of getting ready for it is to shut the nuclear power plants. That's that's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.
+All right. My way of getting my way of getting ready for it is to shut the nuclear power plants. That's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.
 
 [02:35:21] Art Bell:  
-But it could also be true, Harvey, that the sane, rational response to a mass attack on on this country would be a mass attack on whoever attacks us.
+But it could also be true, Harvey, that the sane, rational response to a mass attack on this country would be a mass attack on whoever attacks us.
 
 [02:35:35] Harvey Wasserman:  
 Well, but I don't think it's going to work that way, Art. I mean, that's a twentieth century model. The attacks that are going to come on us, and I don't think, are going to come from nations that we can easily re-attack or counter-attack. I mean, they're coming from these small groups, and God knows what to do with them. I don't have an answer. All I all I can say is remove some of the targets and shut the reactors and get rid of some of the other places that can.

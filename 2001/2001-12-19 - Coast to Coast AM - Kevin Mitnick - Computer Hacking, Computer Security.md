@@ -1124,7 +1124,7 @@ Exactly.
 That's true. All right, Eric in near Boston wants ask a question. You might not be able to answer. Art, please ask Kevin what resources he would suggest for those interested in learning how to hack. You might want to consider whether you want to answer that.
 
 [01:53:01] Kevin Mitnick:  
-Well, it it's not a negative thing to learn how to hack. It depends what you know what if you're going to do you know if you're labeling hacking as doing something illegal. If you're interested in you know computer security to you know protect, to protect yourself or to protect others, then you have to learn you know basically the you know the skill of hacking, and you know there's several books out there that are you know there's I believe it's Maximum Security. There's Hacking Exposed. There's you know several different books out there, and there's also websites you know that are out there like
+Well, it's not a negative thing to learn how to hack. It depends what you know what if you're going to do you know if you're labeling hacking as doing something illegal. If you're interested in you know computer security to you know protect, to protect yourself or to protect others, then you have to learn you know basically the you know the skill of hacking, and you know there's several books out there that are you know there's I believe it's Maximum Security. There's Hacking Exposed. There's you know several different books out there, and there's also websites you know that are out there like
 
 [01:53:40] Art Bell:  
 Oh, sure.

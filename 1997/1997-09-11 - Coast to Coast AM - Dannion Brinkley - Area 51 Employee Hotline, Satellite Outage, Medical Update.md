@@ -86,7 +86,7 @@ Art, watch out! Try this one, Art. This is September. It was a thunderstorm this
 Wow.
 
 [00:12:23] Dannion Brinkley:  
-Now I've been through struck by lightning in 1975 and struck by lightning in 1978. I've been through dealing with being paralyzed and getting up over that, and struggling through two years of learning to walk and feed myself, and so much madness and struggling, and then trying to fulfill a vision and staying so driven, it's-it's amazing what you see when you sit here, and so driven, and then to-to look at how much I've been gone through, and then here I come, September, and I'm almost right there again. It's like they never let me get over the fact that sometimes I might try to forget that this is what's really happening to me in my life.
+Now I've been through struck by lightning in 1975 and struck by lightning in 1978. I've been through dealing with being paralyzed and getting up over that, and struggling through two years of learning to walk and feed myself, and so much madness and struggling, and then trying to fulfill a vision and staying so driven, it's amazing what you see when you sit here, and so driven, and then to-to look at how much I've been gone through, and then here I come, September, and I'm almost right there again. It's like they never let me get over the fact that sometimes I might try to forget that this is what's really happening to me in my life.
 
 [00:13:08] Art Bell:  
 Did you think that you were going to live through this one, or were there moments?
@@ -98,7 +98,7 @@ They had moments. I didn't have them.
 No, I'm not talking about them. I'm talking about you.
 
 [00:13:18] Dannion Brinkley:  
-No, the doctors had them, and I was hurting so bad. Sometimes I didn't really care, but I-I'm staying. We are living in the greatest times ever.
+No, the doctors had them, and I was hurting so bad. Sometimes I didn't really care, but I'm staying. We are living in the greatest times ever.
 
 [00:13:33] Art Bell:  
 So, Dannion, the late news on you is all three of the aneurysms stopped bleeding. There are clots, but they're beginning to dissolve now, right?

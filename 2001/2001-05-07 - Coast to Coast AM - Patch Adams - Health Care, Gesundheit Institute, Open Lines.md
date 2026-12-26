@@ -1637,13 +1637,13 @@ Yep.
 I mean, this was one of my patients. So.
 
 [02:04:06] Art Bell:  
-Yeah, he's-he's a real guy.
+Yeah, he's a real guy.
 
 [02:04:08] Caller 9:  
 Yeah.
 
 [02:04:09] Art Bell:  
-Yeah. He's really what he says he is. Thank you very much. He's not a pretender. He's exactly what he represented himself to be here. He's very irreverent. He's very direct, and very opinionated, and that's exactly what he is. And he-he's also very real. In-in, you know, he is what he says he is, he doesn't charge anybody to treat him. So he's a rare person. That's why I wanted to interview him. Very rare person. By the way, if you want to donate to his tax-free organization, it's Gesundheit. Spell it any way you want. Post Office Box 98072, Washington, D.C. 90090. Let me give that to you again. All right, Gesundheit doesn't matter how you spell it. Have fun with that, I guess. P.O. Box 98072. Washington, D.C. 90090. I wrote that down, and I certainly hope I got it right. That's what this forum is for, in my opinion, is forwarding radical, stimulating ideas like his. Very different and very similar to the movie at the same time about Patch Adams, wouldn't you think? Wouldn't you say? Very, very similar. In a real life kind of way, and very different from the Hollywood way. I'm Art Bell. Good morning.
+Yeah. He's really what he says he is. Thank you very much. He's not a pretender. He's exactly what he represented himself to be here. He's very irreverent. He's very direct, and very opinionated, and that's exactly what he is. And he's also very real. In-in, you know, he is what he says he is, he doesn't charge anybody to treat him. So he's a rare person. That's why I wanted to interview him. Very rare person. By the way, if you want to donate to his tax-free organization, it's Gesundheit. Spell it any way you want. Post Office Box 98072, Washington, D.C. 90090. Let me give that to you again. All right, Gesundheit doesn't matter how you spell it. Have fun with that, I guess. P.O. Box 98072. Washington, D.C. 90090. I wrote that down, and I certainly hope I got it right. That's what this forum is for, in my opinion, is forwarding radical, stimulating ideas like his. Very different and very similar to the movie at the same time about Patch Adams, wouldn't you think? Wouldn't you say? Very, very similar. In a real life kind of way, and very different from the Hollywood way. I'm Art Bell. Good morning.
 
 [02:07:33] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
@@ -2315,7 +2315,7 @@ That's you.
 Yes. Boy, you know it took me long enough to get through. I, wanted to know I get through on the first full bladder, and I've been sitting here. But I said all right. Anyway, I-
 
 [02:39:27] Art Bell:  
-You mean you you've made it through to me, but now you have a totally full bladder.
+You mean you've made it through to me, but now you have a totally full bladder.
 
 [02:39:31] Caller 20 (Barbara Carroll):  
 Yeah, but I can manage about three times, you know. You know how it works. Anyway, yeah, we're comfortable now.

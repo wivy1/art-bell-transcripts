@@ -1572,7 +1572,7 @@ Pretty rare. Most people are going to go running.
 They well, I think actually they're very deft. They don't actually have to run anywhere. They just use the mental aikido, like a Jedi master, and they just disappear.
 
 [01:43:25] Art Bell:  
-Uh huh. Well, I would think. I mean, you've got to put yourself in such person's shoes, and if you do that, I think very quickly you'd probably not volunteer to go be a lab rat because of the consequences. I mean, if you're for real, then I don't know. You're, you're a lab rat, and I don't know who you could trust not to cut you open ultimately.
+Uh huh. Well, I would think. I mean, you've got to put yourself in such person's shoes, and if you do that, I think very quickly you'd probably not volunteer to go be a lab rat because of the consequences. I mean, if you're for real, then I don't know. You're a lab rat, and I don't know who you could trust not to cut you open ultimately.
 
 [01:43:54] Dean Radin:  
 Well, I don't think we would learn anything if we actually tried to dissect people. But I know what you mean. On the other hand, there are some people who, like in the early days at SRI, doing the government work, Pat Price was a former police commissioner. He was exceptionally well talented, and the reason why he volunteered is because he was patriotic, you know, he wanted to use his skill for some good.

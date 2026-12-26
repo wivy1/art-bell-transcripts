@@ -776,7 +776,7 @@ That's right. Then you have to dig in. There's no more time left. There's no mor
 All right. Let's talk for a second about the kill shot itself. Does the kill shot? Can you tell? Can you give me the dimensions of it? I mean, there will be some who will live through this, Ed, or will no one live through it?
 
 [01:17:53] Edward A. Dames:  
-No, the you know we're looking at a couple of billion people. They're going to get crisped and not crisp necessarily, but die of dehydration. What's going to happen is there is this passing space body. It does look like the idea of Planet X or Nibiru. I don't know. I don't understand the, the geophysics, but it passes by at the same time the sun erupts. So I'm assuming there's some type of a link, of a linkage or a flux there.
+No, the you know we're looking at a couple of billion people. They're going to get crisped and not crisp necessarily, but die of dehydration. What's going to happen is there is this passing space body. It does look like the idea of Planet X or Nibiru. I don't know. I don't understand the geophysics, but it passes by at the same time the sun erupts. So I'm assuming there's some type of a link, of a linkage or a flux there.
 
 [01:18:24] Art Bell:  
 Could be.

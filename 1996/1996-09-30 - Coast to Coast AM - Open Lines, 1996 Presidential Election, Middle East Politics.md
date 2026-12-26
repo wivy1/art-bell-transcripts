@@ -646,7 +646,7 @@ I see.
 Unfortunately, some of us have to do this kind of thing.
 
 [00:58:50] Art Bell:  
-Oh, not that bad. Look, I-I'll tell you. Truck driving is one of the things I think I would have done.
+Oh, not that bad. Look, I'll tell you. Truck driving is one of the things I think I would have done.
 
 [00:58:55] Caller 11:  
 Oh, I think you're better off where you are, man.

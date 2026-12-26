@@ -551,7 +551,7 @@ How convinced is he that this is not ambiguous?
 He is very convinced. He's completely convinced. When we first started talking with him, he thought that there was the possibility that this was some type of artificial object, but he wasn't committing himself at that point. And then apparently, he received some confirmation from other people in his field that have seen the same things, and one particular colleague of his who has detected radio signals from this object.
 
 [00:59:14] Art Bell:  
-And this this colleague has a radio telescope.
+And this colleague has a radio telescope.
 
 [00:59:18] Prudence Calabrese:  
 That's correct.
@@ -838,7 +838,7 @@ No one has been able to answer that satisfactorily. Most astronomers on the reco
 Prudence, is it possible that Hale-Bopp's companion is emitting some sort of energy that back before the sun affected this comet? In other words, could the companion account for the energy?
 
 [01:17:56] Prudence Calabrese:  
-Absolutely. This this companion is uniformly bright, so it is. It looks like a star in the in the photographs. It's very similar to a star in that it's emitting light. It it it's very bright all the way around, and anything that is that that bright obviously has some type of major energy source that that could heat up the comet.
+Absolutely. This companion is uniformly bright, so it is. It looks like a star in the in the photographs. It's very similar to a star in that it's emitting light. It's very bright all the way around, and anything that is that that bright obviously has some type of major energy source that that could heat up the comet.
 
 [01:18:19] Art Bell:  
 Precisely.
@@ -928,7 +928,7 @@ Oh well, we've been interested in remote viewing and and on all sorts of things 
 And for Professor Brown.
 
 [01:26:26] Prudence Calabrese:  
-And for Professor Brown, I I admire him very much for coming forward with this information, really with the entire remote viewing, and then with Cosmic Voyage that that he has, because that that put his career on the line, and and so far it it's been okay. Emory University, thankfully has has a a reputation for allowing all sorts of academic inquiry, so he's so far he's been doing okay. Although there's been a lot a lot of we've received a lot of flack for some of the information we've put out, but we're standing by our remote viewing results, and just expecting that in the in the end, in the future, that those results will speak for themselves.
+And for Professor Brown, I I admire him very much for coming forward with this information, really with the entire remote viewing, and then with Cosmic Voyage that that he has, because that that put his career on the line, and and so far it's been okay. Emory University, thankfully has has a a reputation for allowing all sorts of academic inquiry, so he's so far he's been doing okay. Although there's been a lot a lot of we've received a lot of flack for some of the information we've put out, but we're standing by our remote viewing results, and just expecting that in the in the end, in the future, that those results will speak for themselves.
 
 [01:27:10] Art Bell:  
 All right. I want my audience to understand. I do not have the name of this professor. I want to level with my audience. I I know the university,
@@ -1012,7 +1012,7 @@ All right. And Jeff, one thing that I'd like to to bring up is that there have b
 Yeah, well, if this information is all correct, I think it's a it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
 
 [01:31:04] Art Bell:  
-I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this this thing is larger than Earth. Pretty much, it's going to do what it wants to do.
+I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this thing is larger than Earth. Pretty much, it's going to do what it wants to do.
 
 [01:31:36] Prudence Calabrese:  
 Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is is far beyond what our capabilities or even understanding is at this point.
@@ -1045,7 +1045,7 @@ Yeah. Okay. And I'm with them all the way. If there's something up there, I want
 Radio waves on printer paper. All right, Prudence. That's a kind of an interesting question. At some point or at what point will we be able to get, for example, recordings, the frequency of the radio signal that's coming in, that sort of thing. When do you think that might be available?
 
 [01:33:04] Prudence Calabrese:  
-I'm hoping that that that's available very soon. Now, if this object continues to emit these signals, then other people will certainly be picking this up. And as the object approaches closer, there's the possibility that this amount of signal will increase. In which case, there'll be no ambiguity. Anyone with a radio telescope will be able to record this this data.
+I'm hoping that that that's available very soon. Now, if this object continues to emit these signals, then other people will certainly be picking this up. And as the object approaches closer, there's the possibility that this amount of signal will increase. In which case, there'll be no ambiguity. Anyone with a radio telescope will be able to record this data.
 
 [01:33:29] Art Bell:  
 Once they know where to look and once they know what frequency to listen on, there's no question about it.
@@ -1225,7 +1225,7 @@ God, I've got so many questions. I've been listening to Art Bell for about six m
 Yes.
 
 [01:44:30] Caller 5:  
-Also, the comet is supposed to be coming close to Earth in the beginning of April. Will we be able to see the comet number one with our naked eye, and number two, if this object stays with the comet, will we be able to see this this object also?
+Also, the comet is supposed to be coming close to Earth in the beginning of April. Will we be able to see the comet number one with our naked eye, and number two, if this object stays with the comet, will we be able to see this object also?
 
 [01:44:45] Art Bell:  
 Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
@@ -1524,7 +1524,7 @@ Right.
 And soon enough, Courtney was involved, and I have already a couple of years ago when Courtney Brown was first writing his book Cosmic Voyage. The visitors were terribly involved in the whole business of bringing remote viewing out into the public in a lot of different and very surprising ways. I watched that happen from the inside, and then they indicated this book is important, and I took the book and wrote a cover blurb for it, and encouraged John Mack to do the same for that reason. And now we have him out here with the one of the first really verifiable communications tools that we've got it coming along just at the time when it seems like we probably need it. So it's exciting times, real exciting, extraordinary, and sobering.
 
 [02:07:46] Art Bell:  
-Yes. Now this this astronomer that we've been discussing all morning. When did you learn about this astronomer, or is this the astronomer that you communicated with?
+Yes. Now this astronomer that we've been discussing all morning. When did you learn about this astronomer, or is this the astronomer that you communicated with?
 
 [02:07:57] Whitley Strieber:  
 No, no, no. I've never communicated directly with him. I thought about doing it, but then I decided I would wait. And
@@ -2007,7 +2007,7 @@ Okay, and you know, and then to Courtney Brown and Ed, I sense there's some fric
 I think not on this subject. I don't know that Ed has released the kind of details that Courtney has, but intelligent control, I would say, is pretty far out on a limb, and they both seem to agree on at least that much.
 
 [03:04:35] Caller 13 (David):  
-Whitley, yeah. I was wondering, just on a sort of a human level about all this, you know, on a maybe even a small level, for those of us, if this happens, you know, which it seems like it will, you know, I'm a musician, and for people who are musicians and artists and all this, once this this change or whatever takes place or whatever happens, if we come into contact afterwards, you know, the you know, will music and poetry and art and things like this be of the same importance that they are?
+Whitley, yeah. I was wondering, just on a sort of a human level about all this, you know, on a maybe even a small level, for those of us, if this happens, you know, which it seems like it will, you know, I'm a musician, and for people who are musicians and artists and all this, once this change or whatever takes place or whatever happens, if we come into contact afterwards, you know, the you know, will music and poetry and art and things like this be of the same importance that they are?
 
 [03:05:07] Art Bell:  
 Oh, what a very good question.
@@ -2148,7 +2148,7 @@ In a silo, a missile silo, down below ground, two objects, and he chronicled thi
 Oh yeah, I've heard that story.
 
 [03:11:28] Art Bell:  
-Yeah, well, it's a real story, and our government has it clearly said at the end of Blue Book, you'll recall, whatever these are, they are not a threat to national security. Well, this this incident occurred prior to that statement. Clearly, that's a non-operative statement. If there is a threat to national security, then it is defined by shutting down ICBMs.
+Yeah, well, it's a real story, and our government has it clearly said at the end of Blue Book, you'll recall, whatever these are, they are not a threat to national security. Well, this incident occurred prior to that statement. Clearly, that's a non-operative statement. If there is a threat to national security, then it is defined by shutting down ICBMs.
 
 [03:11:54] Whitley Strieber:  
 Well, they they they have a they have an enormous policy problem, and I think that the that that that they're not going to solve it. That they will probably we won't hear from government much about this. One possibility is that the scientific community will say this is first contact. That this this is this is an intelligently guided object from another world, and and all of the UFO stuff and the grays and whatnot and so forth. It's just people's imagination, and this is new and this is fresh and this is first contact. And I can see the the the the media that follows the government line and the government really sticking to that because it gets them out of so much trouble. It enables them to make policy in reference to this object and not have to deal with the mess they made in the past.

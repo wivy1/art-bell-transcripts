@@ -1826,7 +1826,7 @@ How long was he home before he went into the hospital? Right. Did you get a deat
 You know, I mean, these are such basic questions about the death of your husband that I don't see how there could be non-answers.
 
 [02:25:11] Roger Leir:  
-Of course, she was terrified, absolutely terrified. But then others, for example, the wives of some of the military police officers that were on the base. There's an interesting story. They, they're used to their husbands coming home on weekends. Their stint on the base is five days.
+Of course, she was terrified, absolutely terrified. But then others, for example, the wives of some of the military police officers that were on the base. There's an interesting story. They're used to their husbands coming home on weekends. Their stint on the base is five days.
 
 [02:25:35] Art Bell:  
 Sure.

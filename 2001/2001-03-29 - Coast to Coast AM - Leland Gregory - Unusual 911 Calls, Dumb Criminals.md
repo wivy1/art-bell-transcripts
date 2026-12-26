@@ -1253,7 +1253,7 @@ Correct.
 Nobody sells a book that cheap anymore.
 
 [01:06:31] Leland Gregory:  
-I'm telling you, man. I'm one. I'm one of the last few. I, I'm doing it out of the goodness of my heart.
+I'm telling you, man. I'm one. I'm one of the last few. I'm doing it out of the goodness of my heart.
 
 [01:06:37] Art Bell:  
 Oh, I bet you're laughing that laugh all the way to the bank. This is good stuff. I'm sure that the quantity makes up, I suppose, for it.

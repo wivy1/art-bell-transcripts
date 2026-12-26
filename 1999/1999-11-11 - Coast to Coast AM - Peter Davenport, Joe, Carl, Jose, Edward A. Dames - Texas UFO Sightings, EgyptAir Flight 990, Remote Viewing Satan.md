@@ -1004,7 +1004,7 @@ No, I I would like to hear more from air traffic control, just to just to know h
 [01:09:27] Jose:  
 That.
 
-Well, that's that's kind of interesting hearing that. You know, I think it'd be kind of kind of difficult at that time.
+Well, that's kind of interesting hearing that. You know, I think it'd be kind of kind of difficult at that time.
 
 [01:09:36] Captain Carl:  
 Well, the only reason I I I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because. a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
@@ -1318,7 +1318,7 @@ You'll hear that on the on the recorder. That should be retrievable, and as soon
 [01:43:15] Art Bell:  
 High season.
 
-All right, here's here's a question for you, and this calls for speculation, unfortunately. If that's what occurred, will they, assuming they recover the cockpit voice recorder, would they release that Ed or not?
+All right, here's a question for you, and this calls for speculation, unfortunately. If that's what occurred, will they, assuming they recover the cockpit voice recorder, would they release that Ed or not?
 
 [01:43:33] Edward A. Dames:  
 Actually, that's an interesting question. My fiance asked me that yesterday, and I think that the answer is yes because we're dealing with the safety of passengers. If something breaks on an aircraft, the airline industry needs to know that, and people need to know that so that that that fix is occurs.
@@ -1970,7 +1970,7 @@ Think particularly, there seems to be it seems to be particularly aggravated in 
 Yes.
 
 [02:33:58] Edward A. Dames:  
-The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in in combination with the pyridostigmine bromide, seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this this tragedy occurred.
+The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in in combination with the pyridostigmine bromide, seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this tragedy occurred.
 
 [02:34:20] Art Bell:  
 Ed, do you know what MJ five is, or was?
@@ -2060,7 +2060,7 @@ From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-50
 Do you think Lennon was a prophet or just a dreamer?
 
 [02:41:11] Art Bell:  
-Might be a pretty good question to ask, actually. It involves our future. That kind of one world peace, not the one world terror that some imagine. Would that be our future, or is it all kind of a moot point? Listen, Tuesday night I'm going to do a program that I'm calling " Death and Taxes," and I'm calling it that because my guest is going to be an IRS employee. He remains an IRS employee, by the way, who had an NDE, a very serious NDE, all vital signs stopped, and yet he remains an IRS employee. I don't know whether he had a full life review, but we'll find out. So I call that " Death and Taxes" on Tuesday. On Wednesday of next week. Oh no! Wait a minute. I'm sorry. I'm wrong. "Death and Taxes" that's Monday. I'll be here Monday live. I've got to tell you that. Be here Monday live. Then Tuesday evening, we're going to have the producer of his name is David Israel, of the NBC movie coming up, which ha ha ha I will have seen by then. In fact, I should have my copy Monday. Maybe I ought to have my copy now. I don't know. The Y2K movie, Y2K the movie, which some fear more than Y2K the reality of whatever may occur, because of course the effect that it may have on on the American public, all of you, all of us. Y2K the movie is going to run on NBC, but before it does, we're going to have the producer of that movie here, where we can grill him in great detail about all of this.
+Might be a pretty good question to ask, actually. It involves our future. That kind of one world peace, not the one world terror that some imagine. Would that be our future, or is it all kind of a moot point? Listen, Tuesday night I'm going to do a program that I'm calling " Death and Taxes," and I'm calling it that because my guest is going to be an IRS employee. He remains an IRS employee, by the way, who had an NDE, a very serious NDE, all vital signs stopped, and yet he remains an IRS employee. I don't know whether he had a full life review, but we'll find out. So I call that " Death and Taxes" on Tuesday. On Wednesday of next week. Oh no! Wait a minute. I'm sorry. I'm wrong. "Death and Taxes" that's Monday. I'll be here Monday live. I've got to tell you that. Be here Monday live. Then Tuesday evening, we're going to have the producer of his name is David Israel, of the NBC movie coming up, which ha ha ha I will have seen by then. In fact, I should have my copy Monday. Maybe I ought to have my copy now. I don't know. The Y2K movie, Y2K the movie, which some fear more than Y2K the reality of whatever may occur, because of course the effect that it may have on the American public, all of you, all of us. Y2K the movie is going to run on NBC, but before it does, we're going to have the producer of that movie here, where we can grill him in great detail about all of this.
 
 [02:43:09] Art Bell:  
 And then the following night, Wednesday night, we're going to do again a show on Y2K called Y2K Ready or Not Here It Comes, title of the book telling you how to get ready just in case you think what Bill Clinton said about Y2K may not be the case. Some people don't believe every word he utters. Okay, once again, here is Major Ed Dames and Lennon, John Lennon. Was he, with regard to our future, Ed, a genius, a prophet? Was he seeing our future or was he dreaming and hoping about dreaming and hoping? Dreaming and hoping. Yeah,
@@ -2209,7 +2209,7 @@ Yes.
 But if there were any possibility at all, any probability, any likelihood, that I would tell you what those results would be, I would not be able to derive anything except nonsense from my data. I wouldn't be able to nail it down. There is a paradox problem that we run into in remote viewing.
 
 [02:52:44] Art Bell:  
-All right, back to our weather for a moment. If the sun is affecting our weather, then it's going to be affecting the ocean and ocean temperatures. And we've had a lot of reports, and of anomalous ocean temperatures, the Atlantic current not doing what it ought to be doing. And that's the subject of a book that Whitley Strieber and myself are about to come out with. It's going to be a walloping book. All of this this change is underway, and it could provoke a sudden change. People don't realize this, but our climate, historically, going back not just since we began recording modern weather phenomena, but going back through the archaeological records and doing digs and coming up with core samples and stuff, we found out that the Earth's weather has changed violently, suddenly, many, many, many times in the past. Are we looking at that kind of change?
+All right, back to our weather for a moment. If the sun is affecting our weather, then it's going to be affecting the ocean and ocean temperatures. And we've had a lot of reports, and of anomalous ocean temperatures, the Atlantic current not doing what it ought to be doing. And that's the subject of a book that Whitley Strieber and myself are about to come out with. It's going to be a walloping book. All of this change is underway, and it could provoke a sudden change. People don't realize this, but our climate, historically, going back not just since we began recording modern weather phenomena, but going back through the archaeological records and doing digs and coming up with core samples and stuff, we found out that the Earth's weather has changed violently, suddenly, many, many, many times in the past. Are we looking at that kind of change?
 
 [02:53:46] Edward A. Dames:  
 Yes, we're looking at. In fact, the ocean levels are rising now, as you know. The island nation of Kiribati, 33 different islands, actually 31 atolls in the Cocos Islands.
@@ -2413,7 +2413,7 @@ Like, is it coming out in a book or what? Are you going to be talking about it?
 Actually, Ed may be about to write a book. Finally, he hasn't done it for years and years. Nobody knows that. Maybe they shouldn't be knowing it now. Ed, you are about to write a book, aren't you?
 
 [03:10:32] Edward A. Dames:  
-I'm thinking about it. I'm thinking about it. I'm, I'm toying with retiring, and now because of things that I've discovered, but I'm not sure at this juncture right now what I'm going to do.
+I'm thinking about it. I'm thinking about it. I'm toying with retiring, and now because of things that I've discovered, but I'm not sure at this juncture right now what I'm going to do.
 
 [03:10:46] Caller 3 (Alessandra):  
 Well, just you know, why is it not? Is there a particular reason it's not good to talk about this at this time?

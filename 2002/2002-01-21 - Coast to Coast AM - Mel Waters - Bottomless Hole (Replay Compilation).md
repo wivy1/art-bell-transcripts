@@ -1151,7 +1151,7 @@ The story is the guy was out hunting and he saw his dog and he knew it was his d
 Oh man, does anybody have any theories about what properties would be in the hole to resurrect a canine?
 
 [00:39:47] Mel Waters:  
-Gosh, I, I'd like to think that this is something like really benign. Like, I mean, cows have gone down there. I mean, I haven't heard any cows coming back, and/or at least that you would know. But I don't. Boy,
+Gosh, I'd like to think that this is something like really benign. Like, I mean, cows have gone down there. I mean, I haven't heard any cows coming back, and/or at least that you would know. But I don't. Boy,
 
 [00:40:06] Art Bell:  
 Well, it's not the creator. Well, look, we're out of time, Mel. You get the honors from near the hole in Washington State.
@@ -2401,7 +2401,7 @@ Yes, hello, fellas. Hi. Hi.
 Allegedly Zionists, allegedly anti-religion Zionists, with billions of U.S. dollar profits... What does this have to do with... makers in currency future derivatives markets?
 
 [01:43:37] Art Bell:  
-All right, well, I don't know where he's- he's always going all over the place where it has nothing to do with our topic. First-time caller line, you're on the air with Mel. Hello.
+All right, well, I don't know where he's always going all over the place where it has nothing to do with our topic. First-time caller line, you're on the air with Mel. Hello.
 
 [01:43:45] Caller 24 (Flo):  
 Hi, this is Flo from Vancouver, BC.

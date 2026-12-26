@@ -1934,7 +1934,7 @@ Fears. Fears of persecution from the government or someone else.
 Oh, I don't know if that's what I said. I said that a lot of people believe the government's lying to us.
 
 [01:35:06] Alex Heard:  
-Well, I'm sorry, I jumped the gun a little bit. I, I'm referring to the fact that some people will tell you that inventors of free energy devices, or people investigate UFOs, are actually murdered. I'm sure you've heard that.
+Well, I'm sorry, I jumped the gun a little bit. I'm referring to the fact that some people will tell you that inventors of free energy devices, or people investigate UFOs, are actually murdered. I'm sure you've heard that.
 
 [01:35:22] Art Bell:  
 I have heard that,

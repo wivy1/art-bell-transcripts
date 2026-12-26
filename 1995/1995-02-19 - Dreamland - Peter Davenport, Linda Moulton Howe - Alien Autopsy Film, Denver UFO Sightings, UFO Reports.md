@@ -1146,7 +1146,7 @@ I haven't been able to find any. I personally believe that they they are hiding 
 Yes,
 
 [01:16:28] Caller 15:  
-To to prove that, and I have access to that kind of information.
+To prove that, and I have access to that kind of information.
 
 [01:16:32] Peter Davenport:  
 Yes.
@@ -1157,7 +1157,7 @@ That's- it's very frustrating.
 [01:16:34] Peter Davenport:  
 Well, Stan Friedman has dealt with this issue very, very well. The government clearly does have information in its possession that it is not sharing with its citizens. We pay their six-figure salaries, and they turn around and either give us no information or lie to us. And I too used to work in military intelligence. I used to be a Russian translator for the U.S. Army, Army Security Agency in West Germany. I worked on the border. I had access to some interesting information.
 
-I never saw a trace of this this subject whatsoever. I saw my first UFO over St. Louis Airport in the summer of 1954. It took me 36 years to see my next one. I'm not surprised that some people don't see them or don't see information about them.
+I never saw a trace of this subject whatsoever. I saw my first UFO over St. Louis Airport in the summer of 1954. It took me 36 years to see my next one. I'm not surprised that some people don't see them or don't see information about them.
 
 [01:17:22] Caller 15:  
 One more question for you, Peter.

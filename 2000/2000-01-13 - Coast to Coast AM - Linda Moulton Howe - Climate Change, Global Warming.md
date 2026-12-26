@@ -1594,7 +1594,7 @@ I don't know. Hey, your poster is in the mail. Now, listen, you have a spot on y
 Actually, it's getting pretty cluttered in here.
 
 [02:17:58] Caller 16 (Missing Learjet Tim):  
-It is. It's only it's about three feet by two. It is the ultimate alien poster. It it's absolutely fantastic. I'm looking at it here because I bought two.
+It is. It's only it's about three feet by two. It is the ultimate alien poster. It's absolutely fantastic. I'm looking at it here because I bought two.
 
 [02:18:07] Art Bell:  
 It would have to be awfully damn good to replace the Raider cheerleaders poster that was personally signed by the Raiders cheerleaders.
@@ -1722,7 +1722,7 @@ Well, of course, fusion-real fusion-is the process they claim is going on in the
 Well, here's the scary thing they're doing. They've gotten-they're saying the same things they were saying when they set off the first nuclear bomb. Like, I hope they don't destroy the world.
 
 [02:28:25] Art Bell:  
-I know, I know. They're-they're also trying to create what they call a mini Big Bang, and that one worries me as well. In other words, what is a mini Big Bang? The Big Bang, they tell us, created all that is: our planet, our system, our sun, and all of the suns and all of the planets that you can see twinkling at night. All of that came from the Big Bang. So they're going to try to create a mini Big Bang, and you've got to imagine that even a mini Big Bang could take out our planet, the other planets, our sun, and so much more, and still be considered mini. But they're going to push that button anyway. Wildcard line, you're on the air. Hi.
+I know, I know. They're also trying to create what they call a mini Big Bang, and that one worries me as well. In other words, what is a mini Big Bang? The Big Bang, they tell us, created all that is: our planet, our system, our sun, and all of the suns and all of the planets that you can see twinkling at night. All of that came from the Big Bang. So they're going to try to create a mini Big Bang, and you've got to imagine that even a mini Big Bang could take out our planet, the other planets, our sun, and so much more, and still be considered mini. But they're going to push that button anyway. Wildcard line, you're on the air. Hi.
 
 [02:29:17] Caller 18:  
 Oh, hi, Art. Welcome back.
@@ -1758,7 +1758,7 @@ Anyway, Putin is coming out tomorrow with this new military doctrine. Today, it'
 Yes.
 
 [02:31:03] Caller 18:  
-Well, now that's that's in this doctrine. That's a fact now. And the new president, whoever it is, has to go along with it because that's the way they constructed this doctrine. And now another piece of wording in it. This, this to me, this is Cold War two. It says two. There'll be mutually exclusive tendencies are now locked in combat on the globe, meaning the West against them.
+Well, now that's in this doctrine. That's a fact now. And the new president, whoever it is, has to go along with it because that's the way they constructed this doctrine. And now another piece of wording in it. This, this to me, this is Cold War two. It says two. There'll be mutually exclusive tendencies are now locked in combat on the globe, meaning the West against them.
 
 [02:31:25] Art Bell:  
 Yeah.

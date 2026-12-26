@@ -236,7 +236,7 @@ It's very disturbing because that arouses up the good old territorial imperative
 Could what is coming, Doctor, be spiritual? In other words, something that will affect all of us?
 
 [00:25:28] Malachi Martin:  
-Actually, you know, and you you you you you've got a source of information that most people haven't got with your marvelous syndication, and your own intelligence. There's no doubt about it. We all know that the big change we sense and are afraid of, in that sense, because we don't know what it is, is in our spirit, in our human spirit, as such. We know there are forces moulding it, shaping it, as the consensus of a race of people, and not merely as five billion different consciousnesses. You understand me? Do you understand what I'm trying to say?
+Actually, you know, and you've got a source of information that most people haven't got with your marvelous syndication, and your own intelligence. There's no doubt about it. We all know that the big change we sense and are afraid of, in that sense, because we don't know what it is, is in our spirit, in our human spirit, as such. We know there are forces moulding it, shaping it, as the consensus of a race of people, and not merely as five billion different consciousnesses. You understand me? Do you understand what I'm trying to say?
 
 [00:26:05] Art Bell:  
 Yes, sir.
@@ -424,7 +424,7 @@ However, for individuals that are balanced,
 Yes,
 
 [00:42:16] Edward A. Dames:  
-They can perceive many many things, including turning this this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I I have noticed on the part of my seniors, including a a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
+They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I I have noticed on the part of my seniors, including a a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
 [00:42:54] Edward A. Dames:  
 These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.
@@ -1937,7 +1937,7 @@ And I'll tell you something, caller. Too, if you if you do read that, do read in
 I read in the English.
 
 [02:27:20] Malachi Martin:  
-Okay, it doesn't matter. In double Dutch, it it's just as good. If you read it and cultivate him, you'll find that you you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
+Okay, it doesn't matter. In double Dutch, it's just as good. If you read it and cultivate him, you'll find that you you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
 
 [02:27:42] Caller 6:  
 Besides,

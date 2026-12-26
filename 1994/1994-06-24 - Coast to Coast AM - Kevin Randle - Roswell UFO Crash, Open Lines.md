@@ -346,7 +346,7 @@ Oh, absolutely, absolutely. I'm just saying we have to keep in mind it is possib
 Our own experimentation with our aircraft?
 
 [00:30:53] Kevin Randle:  
-With our aircraft, well, yes, but it may be- But it may be, as has been alleged, that it's experimentation with something that was captured from the aliens or experimentation of an alien-type craft based on, on the technology recovered at Roswell, among other places.
+With our aircraft, well, yes, but it may be- But it may be, as has been alleged, that it's experimentation with something that was captured from the aliens or experimentation of an alien-type craft based on the technology recovered at Roswell, among other places.
 
 [00:31:09] Art Bell:  
 That's right.
@@ -611,7 +611,7 @@ But I know that I have seen the theories that have been presented lately about h
 So there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
 
 [00:50:21] Art Bell:  
-Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to, to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
+Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
 
 [00:50:41] Kevin Randle:  
 I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an, an area where it demands that we take another look at it.
@@ -1068,7 +1068,7 @@ Yeah, that really is true. People have - I've had one UFO sighting, Kevin. I had
 [01:14:04] Kevin Randle:  
 Yeah, I think people also overlooked that if you're trying to photograph an object that is fairly small in the sky that you can make out with your eye, but when you try to photograph it, you lose an awful lot of detail. There's a lot of variables involved.
 
-There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with the technology available today, you can fake things so many different ways, and it's impossible to to detect.
+There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with the technology available today, you can fake things so many different ways, and it's impossible to detect.
 
 [01:14:30] Art Bell:  
 It's absolutely true, and so photographic evidence or the value of it is diminishing as we begin to deal with each pixel.
@@ -1452,7 +1452,7 @@ The Reverend Falwell. I mean, the guy's, the guy's a scuzz. The guy's a scuzz bu
 Well, I follow you. I wouldn't call him a scuzz bucket. I think that, you know, don't you worry about being eternally damned, Charles?
 
 [01:47:53] Caller 20 (Charlie Liberal):  
-No, I was, I - when, when that guy did that, I was going to call into the, into his show and say, "I'm going to send the money to God and so he can hurry up and kill the guy." I mean, I could care less whether God killed him or not. But the guys, the, the - what Bill Clinton's basically saying is that these people have no right to, to involve themselves in politics to the level that they've done.
+No, I was, I - when, when that guy did that, I was going to call into the, into his show and say, "I'm going to send the money to God and so he can hurry up and kill the guy." I mean, I could care less whether God killed him or not. But the guys, the, the - what Bill Clinton's basically saying is that these people have no right to involve themselves in politics to the level that they've done.
 
 [01:48:16] Art Bell:  
 And how about that, Rush Limbaugh?
@@ -1707,7 +1707,7 @@ Well, it's interesting. It's kind of scary. There are a number of people that, y
 Well, I thought a lot of what the president had to say yesterday was very chilling indeed, because it feels like a precursor to either regulation or legislation that would attempt to silence such critics.
 
 [02:02:42] Caller 22 (Otis):  
-Uh-huh. Well, you know what is amazing to me? Him being the president of the United States, if anybody has the ability to get his word and his message out, it's this man. And you know, I mean, who is he to, to start going off and putting down on talk show hosts? This is a free country - where it used to be. I'm not so sure if my generation is going to have much of a free country in the next 10 to 20 years, or even in the next couple.
+Uh-huh. Well, you know what is amazing to me? Him being the president of the United States, if anybody has the ability to get his word and his message out, it's this man. And you know, I mean, who is he to start going off and putting down on talk show hosts? This is a free country - where it used to be. I'm not so sure if my generation is going to have much of a free country in the next 10 to 20 years, or even in the next couple.
 
 [02:03:12] Art Bell:  
 Yeah,
@@ -2935,7 +2935,7 @@ As a matter of fact, just yesterday on local radio, some woman thought I was a c
 You're absolutely right.
 
 [03:03:26] Caller 40 (Nathan):  
-Congressman. And I think that that I'm sorry, I'm losing my my track here, but I think that I'm upset by this notion that I'm somehow a fascist or something. I don't support the fairness doctrine for television or talk radio.
+Congressman. And I think that that I'm sorry, I'm losing my track here, but I think that I'm upset by this notion that I'm somehow a fascist or something. I don't support the fairness doctrine for television or talk radio.
 
 [03:03:45] Art Bell:  
 All right, how did you read the president's comments yesterday?
@@ -3011,7 +3011,7 @@ That's right, and if it goes through, then his crime, his crime bill is not goin
 I I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
 
 [03:07:59] Art Bell:  
-Yes. Yeah, I imagine he's lashing or even caning Stephanopoulos on, on a regular basis for all of this.
+Yes. Yeah, I imagine he's lashing or even caning Stephanopoulos on a regular basis for all of this.
 
 [03:08:09] Caller 41 (Jose):  
 Oh, gosh, that's funny.

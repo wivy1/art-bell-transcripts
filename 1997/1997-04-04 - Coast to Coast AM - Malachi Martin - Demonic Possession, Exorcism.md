@@ -287,7 +287,7 @@ Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism i
 Yes,
 
 [00:28:11] Malachi Martin:  
-Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
+Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
 
 [00:29:34] Art Bell:  
 In you know the movie I saw the movie, of course, like everybody else did. Yes,
@@ -1301,7 +1301,7 @@ I hate them, but we know we all have our choices.
 Sure.
 
 [02:03:33] Malachi Martin:  
-And we have this choice, and God has that choice too, and therefore He makes His choices. For instance, in the Gospels, Christ, His favorite was John. Peter wasn't His favorite; He was His choice to be head of the apostles, but not his favorite. John was, and but but so God is peculiar in this sense. And number two, he has this this insistence that I choose him freely. I can reject him forever for eternity, but he wants me to say no. I will willingly adopt what you say. I find it difficult. I don't like the hand you've dealt me.
+And we have this choice, and God has that choice too, and therefore He makes His choices. For instance, in the Gospels, Christ, His favorite was John. Peter wasn't His favorite; He was His choice to be head of the apostles, but not his favorite. John was, and but but so God is peculiar in this sense. And number two, he has this insistence that I choose him freely. I can reject him forever for eternity, but he wants me to say no. I will willingly adopt what you say. I find it difficult. I don't like the hand you've dealt me.
 
 [02:04:11] Art Bell:  
 Yes.
@@ -1718,7 +1718,7 @@ And how do you do? You make the sign of the cross in the far with your thumb, an
 That's really something.
 
 [02:32:41] Malachi Martin:  
-Yeah, but we've lost that whole theology has been wiped out by our by our sort of our garbage today. But that's that's Christian tradition. That's how you guard these children, and how you preserve them and teach them to get down on their knees and to pray to God.
+Yeah, but we've lost that whole theology has been wiped out by our by our sort of our garbage today. But that's Christian tradition. That's how you guard these children, and how you preserve them and teach them to get down on their knees and to pray to God.
 
 [02:32:59] Art Bell:  
 All right, Wildcard Line, you're on the air with Father Malachi Martin. Hi, where are you, please?
@@ -2330,7 +2330,7 @@ Let's assume 10 years from now,
 No, I cannot assume that because I will not assume a scientific question.
 
 [03:03:24] Art Bell:  
-All right, let's let's try let's try this this question. It'll cut down the middle of both. Father, if other intelligent life is is eventually found,
+All right, let's let's try let's try this question. It'll cut down the middle of both. Father, if other intelligent life is is eventually found,
 
 [03:03:34] Malachi Martin:  
 Yes,
@@ -2396,7 +2396,7 @@ Oh.
 Not saying he's born.
 
 [03:04:52] Caller 11 (Gordon):  
-Okay. Okay. Now, does this Antichrist, this this person, or well, you said I guess it would be a man. Would this person know that they're the Antichrist?
+Okay. Okay. Now, does this Antichrist, this person, or well, you said I guess it would be a man. Would this person know that they're the Antichrist?
 
 [03:05:02] Malachi Martin:  
 Oh yeah.
@@ -2558,7 +2558,7 @@ I would think they were, but have patience, Shane. People are funny.
 They're grasping. As Art says, there's a quickening going on, and people are getting panicky.
 
 [03:13:44] Caller 13 (Shane):  
-Yeah. Well, just one more question. Sure. I was told that there's there's a great resurgence of Christianity in Ireland at the moment.
+Yeah. Well, just one more question. Sure. I was told that there's a great resurgence of Christianity in Ireland at the moment.
 
 [03:13:55] Malachi Martin:  
 No, on the contrary, it's going downhill.
@@ -2651,7 +2651,7 @@ Well, you know, I don't know the details of all that. I know it was invented way
 Yeah, he claims that a disembodied voice gave the inventor-I can't remember his name right now-word for word plans, and not only that, he said that the Xerox Corporation founded and is funding in perpetuity the parapsychology department of Duke University.
 
 [03:16:06] Malachi Martin:  
-Ah. Yes, I-I-I'm not acquainted with all that. I really am not. I can't say I know that.
+Ah. Yes, I'm not acquainted with all that. I really am not. I can't say I know that.
 
 [03:16:12] Art Bell:  
 All right. Thank you very much. Gee, I'd never heard that.

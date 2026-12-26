@@ -1092,7 +1092,7 @@ And one of the things that just absolutely astounded him was the incredible simi
 There are some people, Krsanna, who say this is something that can be avoided. That whatever changes lie ahead, or disaster lies ahead, can be changed with human thought and with human participation in becoming more. What's the word? Spiritual, if not religious, but spiritual. Are you of that school of thought, or would you say that what lies ahead lies ahead inevitably, and we are no more in control of it than we are the bad winter we're having right now?
 
 [01:14:33] Krsanna Duran:  
-Well, the bad winter is a perfect example because yes, we're having a bad winter, but the way you deal with that bad winter makes a big difference. Right. You know, I do believe I do believe that people, and there's evidence in with meditation groups that in you know meditation groups have been taken to to war zones.
+Well, the bad winter is a perfect example because yes, we're having a bad winter, but the way you deal with that bad winter makes a big difference. Right. You know, I do believe I do believe that people, and there's evidence in with meditation groups that in you know meditation groups have been taken to war zones.
 
 [01:14:55] Art Bell:  
 Oh yes.
@@ -1322,7 +1322,7 @@ He was 14 years old.
 Four fourteen years old.
 
 [01:37:23] Caller 7 (Jake):  
-Yes. my dad, as a matter of fact, is the administrator of the juvenile court here in Grant County, which is the county Moses Lake is at. So he's kind of dealing with this this boy for the criminal proceeding.
+Yes. my dad, as a matter of fact, is the administrator of the juvenile court here in Grant County, which is the county Moses Lake is at. So he's kind of dealing with this boy for the criminal proceeding.
 
 [01:37:39] Art Bell:  
 Do you Do you know of any motive?
@@ -4468,7 +4468,7 @@ This is Gloria
 From Spokane. Okay.
 
 [03:22:37] Caller 61 (Gloria):  
-Yes, I just wanted to say it was a great pleasure of listening to to Ma Bell and welcome her to come back anytime.
+Yes, I just wanted to say it was a great pleasure of listening to Ma Bell and welcome her to come back anytime.
 
 [03:22:48] Jane Bell:  
 Thank you.

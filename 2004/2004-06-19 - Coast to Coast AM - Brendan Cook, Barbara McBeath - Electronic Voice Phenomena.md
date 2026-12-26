@@ -1491,7 +1491,7 @@ I'm not sure. I don't know what I hear. I'm going to have to try it again. I don
 If anyone's in the car, please get out.
 
 [01:53:06] Art Bell:  
-I, I'm not sure what I hear, Barbara.
+I'm not sure what I hear, Barbara.
 
 [01:53:13] Barbara McBeath:  
 When we were listening to it. That's all I could hear was "See you go."

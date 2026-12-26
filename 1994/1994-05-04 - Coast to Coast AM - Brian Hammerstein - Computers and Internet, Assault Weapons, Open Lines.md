@@ -94,7 +94,7 @@ You don't get a modem. I'm glad you mentioned that. A modem is something that yo
 That's what I've got a 14.4. But you know, you know, Brian, I've got to warn everybody out there. Computers, there's a big program I'm going to talk about later on 48 hours about infectious diseases. Computers are an infectious disease, Brian. I decided that I would get in, and I got a very bottom line beginning type. Right. and now I have experienced computer creep, until the point where now I'm at a 486 DX-33 and all kinds of drives, 512 megabytes of hard drive, and a modem, and all the rest of it, a high speed modem, and it creeped on me, and it seems to do that to you. It's a kind of a sickness, isn't it?
 
 [00:13:07] Brian Hammerstein:  
-Yeah, it certainly is, and I really don't like to think how much I spend on on my computer equipment. Online services are the same way. I recently discovered a less expensive way to connect to the internet. You can go through the services like America Online and CompuServe and Delphi and so on, but there are things called independent service providers that offer a more economical way to connect to the internet that also can be more fully featured.
+Yeah, it certainly is, and I really don't like to think how much I spend on my computer equipment. Online services are the same way. I recently discovered a less expensive way to connect to the internet. You can go through the services like America Online and CompuServe and Delphi and so on, but there are things called independent service providers that offer a more economical way to connect to the internet that also can be more fully featured.
 
 [00:13:39] Art Bell:  
 Sort of a generic superhighway.
@@ -127,7 +127,7 @@ That really is.
 Yes.
 
 [00:15:23] Art Bell:  
-A lot of people now. There's a big move across America, and it's going to go on over the next decade, Brian. To to work at home, people working at home, and the computer is what's allowing that.
+A lot of people now. There's a big move across America, and it's going to go on over the next decade, Brian. To work at home, people working at home, and the computer is what's allowing that.
 
 [00:15:35] Brian Hammerstein:  
 Yes.
@@ -184,7 +184,7 @@ Well, all right, that's a rather religious issue. I don't know if I want to get 
 That's what we deal here. With we deal with religious issues here.
 
 [00:20:01] Brian Hammerstein:  
-The new version of Windows that's coming out next year is really spectacular. I had a chance to to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the quality of the product.
+The new version of Windows that's coming out next year is really spectacular. I had a chance to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the quality of the product.
 
 [00:20:15] Art Bell:  
 Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they do. They scoff at it as though why? What a wimp to work in Windows. I I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
@@ -406,7 +406,7 @@ I'll tell you. Sometimes I feel really stupid as far as computers go. I go to a 
 If you can afford one, I'd buy one.
 
 [00:34:34] Caller 4 (Ivan):  
-Okay. My next question is, I'm kind of a little bit like everybody in my generation. I want it all at once, as far as I want the printer, the modem, everything. How would, what would you recommend? Would you recommend a certain way of, a certain person to deal through, or a an agent of some kind? If there's any anything like that, because I go to these computers, you know, these standard computer stores, and it just feels like they're trying to sell me something that I, I'm not sure that I need or I want.
+Okay. My next question is, I'm kind of a little bit like everybody in my generation. I want it all at once, as far as I want the printer, the modem, everything. How would, what would you recommend? Would you recommend a certain way of, a certain person to deal through, or a an agent of some kind? If there's any anything like that, because I go to these computers, you know, these standard computer stores, and it just feels like they're trying to sell me something that I'm not sure that I need or I want.
 
 [00:35:07] Art Bell:  
 Now that really is a good point, Brian. Thank you, caller. When you go to a computer store, it's like going into a used car lot these days. And if you don't know a lot about computers, you can really be led down the wrong road.
@@ -592,7 +592,7 @@ Huh.
 Concentrate in your local area, and then when you gather strength there, you could branch out into other regions. Sounds like a great idea.
 
 [00:42:30] Caller 7:  
-It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just $3 a month, you know, to to list your number. You know, so so it's certainly affordable.
+It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just $3 a month, you know, to list your number. You know, so so it's certainly affordable.
 
 [00:42:44] Art Bell:  
 Then you might make money on both ends
@@ -815,7 +815,7 @@ I just want to. I agree. In my work, I'm a retired police officer. Also, the cri
 Well, why why do you say that as a retired police officer? I mean, most cops are out there trying to do the best they can, anyway.
 
 [01:04:10] Caller 10:  
-I, that my own opinion is the old adage of you're you know stepping over nickels to pick up dimes. They're doing that. They're stepping over misdemeanors to to try to get a felony to look good on their record. And a prime example is what I've just gone through recently. I live in an apartment complex. A neighbor lady, after 17 calls in the last four months of complaints and you know various problems, comes into my apartment and beats the Dickens out of my fiance, and the police do nothing about it.
+I, that my own opinion is the old adage of you're you know stepping over nickels to pick up dimes. They're doing that. They're stepping over misdemeanors to try to get a felony to look good on their record. And a prime example is what I've just gone through recently. I live in an apartment complex. A neighbor lady, after 17 calls in the last four months of complaints and you know various problems, comes into my apartment and beats the Dickens out of my fiance, and the police do nothing about it.
 
 [01:04:41] Art Bell:  
 I'm going to have to get this story in some greater detail. I'm coming up on a break. Do you want to hold?
@@ -1136,7 +1136,7 @@ Well, you know, it's funny. I've got, I took notes throughout the whole thing, a
 He come back at her. Well, excuse me, madam. Thanks to people like you and your reporting, you're giving everybody else the impression that we flip flop. But I think you're clearly mistaken.
 
 [01:17:11] Art Bell:  
-Well, I don't need Christiane Amanpour of CNN to to convince me that he has flip flopped and really has no foreign policy because it is the truth. I don't even think he likes foreign policy, and I'm willing to bet you his advisors had to prod him to do this.
+Well, I don't need Christiane Amanpour of CNN to convince me that he has flip flopped and really has no foreign policy because it is the truth. I don't even think he likes foreign policy, and I'm willing to bet you his advisors had to prod him to do this.
 
 [01:17:28] Caller 13 (Pagan Plinton):  
 Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and and Jane there in the room with him, and
@@ -3091,7 +3091,7 @@ And just the way that they have it, and the way that it's worded, I can't help b
 Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
 
 [02:36:17] Caller 40 (Kevin):  
-Yes, I I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to to accomplish their agenda. I mean, that's really what it boils down to.
+Yes, I I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to accomplish their agenda. I mean, that's really what it boils down to.
 
 [02:37:13] Art Bell:  
 That has to it has to be their agenda.
@@ -4010,7 +4010,7 @@ Yeah, this is Don from Kent, Washington.
 Hi there.
 
 [03:16:35] Caller 56 (Don):  
-You know, I think the reason this this gun ban is going to pass is because of this grandfather clause they have on there.
+You know, I think the reason this gun ban is going to pass is because of this grandfather clause they have on there.
 
 [03:16:45] Art Bell:  
 Well, what else could they do? Would they buy all these guns up?

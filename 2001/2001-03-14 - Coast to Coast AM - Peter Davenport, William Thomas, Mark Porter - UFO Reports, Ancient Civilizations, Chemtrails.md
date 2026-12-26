@@ -1152,7 +1152,7 @@ Lots of it, some two hundred and fifty different varieties of it.
 Yeah, I had somebody who emailed me earlier in the day and said, " Art, that fungus is actually athlete's foot, and the United States should immediately destroy the Mir with a Tanachin rocket."
 
 [02:23:27] William Thomas:  
-Well, it's it's more than athlete's foot. We have Aspergillus, Penicillium and Fusarium for starters.
+Well, it's more than athlete's foot. We have Aspergillus, Penicillium and Fusarium for starters.
 
 [02:23:34] Art Bell:  
 I know. I don't even want to hear it. A wild card line. You're on the air with William Thomas. Hello.
@@ -1248,7 +1248,7 @@ Will, uh, my stepfather was a flight training instructor, Pensacola NAS. I've be
 I take it you have seen them by now, right?
 
 [02:28:24] Caller 11 (John):  
-Yes, sir. I see them over Jacksonville all the time. They're they're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
+Yes, sir. I see them over Jacksonville all the time. They're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
 
 [02:28:53] Art Bell:  
 Chaff. Chaff. Yes, radar chaff
@@ -1470,7 +1470,7 @@ And I was I have a sort of a two part call. One was a little information. It may
 Certainly. First, the tanker that you mentioned-were they painted the usual camouflage or gray?
 
 [02:43:11] Caller 16 (John):  
-No, they're they're like white or almost white.
+No, they're like white or almost white.
 
 [02:43:14] William Thomas:  
 Really?
@@ -1494,7 +1494,7 @@ through the fence? It's possible. It's possible. And the other thing, why I thou
 Yeah, white is not a military designation for standard military designation for tankers. It's camouflage or gray. So again, if there's any possibility of getting photographs of these particular aircraft, telephoto lens on a tripod through the fence, perfectly legal. That'd be very useful for this investigation.
 
 [02:44:17] Art Bell:  
-They might chase you around, but that's the worst of it. Yeah, they don't like people pointing cameras through fences at military installations, but you have every right really to do that if it's something you're you're able to do without you know breaking the law. West of the Rockies, you're on the air with William Thomas. Hello.
+They might chase you around, but that's the worst of it. Yeah, they don't like people pointing cameras through fences at military installations, but you have every right really to do that if it's something you're able to do without you know breaking the law. West of the Rockies, you're on the air with William Thomas. Hello.
 
 [02:44:35] Caller 17 (Lee):  
 Hello, it's Lee East of Seattle.

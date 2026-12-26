@@ -109,7 +109,7 @@ It's two thirty-seven in the afternoon on Friday, on Friday, and I can tell you 
 Well, if the weather pattern's old. Listen now. How many years did you work on these kind of craft?
 
 [00:21:58] Stan Deyo:  
-In the States, probably about three or four. In the, I guess I did work on them from about sixty-eight, sixty-nine to seventy-one when they sent me down to to Australia, and I was made contact with my intelligence group down here.
+In the States, probably about three or four. In the, I guess I did work on them from about sixty-eight, sixty-nine to seventy-one when they sent me down to Australia, and I was made contact with my intelligence group down here.
 
 [00:22:14] Art Bell:  
 Would it be your view that the technology in the Philadelphia experiment was the genesis of what led toward the kind of work you did?
@@ -172,7 +172,7 @@ You know, Stan, you sound very much like somebody else that I've interviewed man
 John, I've never. I've talked to John a couple times on the phone, but I've never met him.
 
 [00:30:27] Art Bell:  
-Well, he he says much the same kind of thing, Stan. That you really ought to perhaps live your life day to day, enjoy your life, and there are some things that you you'd be better off not knowing, and that is in essence what you are saying.
+Well, he he says much the same kind of thing, Stan. That you really ought to perhaps live your life day to day, enjoy your life, and there are some things that you'd be better off not knowing, and that is in essence what you are saying.
 
 [00:30:41] Stan Deyo:  
 Yes,
@@ -181,7 +181,7 @@ Yes,
 I want to know these things, Stan.
 
 [00:30:44] Stan Deyo:  
-I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I I wouldn't want that to happen. This is it's difficult for me to to figure out how to say it.
+I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I I wouldn't want that to happen. This is it's difficult for me to figure out how to say it.
 
 [00:31:15] Art Bell:  
 All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon Michael Scallion has said regarding Earth changes.
@@ -610,7 +610,7 @@ Well, something I read that had your name on it as being the author of it. It wa
 All right. Well, listen. Let's hold it there. I think we've got enough to know what she was the road she was going down is is.
 
 [01:10:17] Stan Deyo:  
-Karen, to start with, I don't recognize the the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
+Karen, to start with, I don't recognize the the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
 
 [01:11:06] Art Bell:  
 All right. On the first time caller line, you're on the air with Stan Deyo. Hello.
@@ -781,7 +781,7 @@ I don't have an answer to that. I think it's time people kind of start looking a
 So you, very much like John Lear, would advise people to enjoy your life, enjoy your families, and don't look too hard at what's ahead because you might not want to know.
 
 [01:20:18] Stan Deyo:  
-Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to to give some thought that if such a thing, if if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
+Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to give some thought that if such a thing, if if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
 
 [01:20:53] Art Bell:  
 In other words, that that's that's the best thing to look forward to because the the cataclysm that's coming is coming.
@@ -1012,7 +1012,7 @@ And I understand from some scientists and from Scallion both Pinatubo and other 
 It's a good point or a good question, and one that is most frequently raised. Pat, they say, look, CFCs are nothing. Volcanoes are throwing enough up there to do in the ozone.
 
 [01:35:40] Pat:  
-Well, my reply to that is, over five years or less, the volcanic fallout is gone from the ozone, and it's able to to recover. On the other hand, carbon from the CFCs remains up there indefinitely.
+Well, my reply to that is, over five years or less, the volcanic fallout is gone from the ozone, and it's able to recover. On the other hand, carbon from the CFCs remains up there indefinitely.
 
 [01:35:55] Art Bell:  
 Indefinitely.
@@ -1337,7 +1337,7 @@ That's absolutely true, but there are no there are no environmental problems tha
 Well, it is anybody who does not believe that massive earth movement is possible.
 
 [02:10:51] Caller 17 (Charlie):  
-Now, massive earth movement is absolutely possible. Yes, it is. Constant. It's been constant for years. But certainly, certainly, if you look at the the deaths that have occurred, you haven't had like losses of hundreds of thousands of people in one end. You've had thousands. But I think the thing is this: I envy any child born right now who will live well into the next century. If you look at if you look at the things that we've done in this century, going from create creating planes to to creating vehicles.
+Now, massive earth movement is absolutely possible. Yes, it is. Constant. It's been constant for years. But certainly, certainly, if you look at the the deaths that have occurred, you haven't had like losses of hundreds of thousands of people in one end. You've had thousands. But I think the thing is this: I envy any child born right now who will live well into the next century. If you look at if you look at the things that we've done in this century, going from create creating planes to creating vehicles.
 
 [02:11:21] Art Bell:  
 Oh, it's amazing!
@@ -1604,7 +1604,7 @@ Well, the bottom line is if you raise the I think I think if you raise the the g
 Well, so it's important. In other words, if there is actually a warming going on, it's not it's a non trivial matter, correct?
 
 [02:26:38] Caller 21:  
-The evidence for it isn't there. That's my point. huh. Okay, and I'm thinking I'm thinking this thing has gone the gamut. It's gone from global cooling to global warming, and you know and who's making who's making you know money off the agenda? I was talking with a guy once who's stationed up in in his job was to meter this this depletion, you know, for this very thing. I don't know if he worked for the government or if it was a private agency or what.
+The evidence for it isn't there. That's my point. huh. Okay, and I'm thinking I'm thinking this thing has gone the gamut. It's gone from global cooling to global warming, and you know and who's making who's making you know money off the agenda? I was talking with a guy once who's stationed up in in his job was to meter this depletion, you know, for this very thing. I don't know if he worked for the government or if it was a private agency or what.
 
 [02:27:11] Art Bell:  
 Right.
@@ -1682,7 +1682,7 @@ Yes.
 Okay.
 
 [02:34:22] Caller 23:  
-Art, I agree with you on on Bosnia, but I remember when we started this bombing. You know, they say.
+Art, I agree with you on Bosnia, but I remember when we started this bombing. You know, they say.
 
 [02:34:31] Art Bell:  
 By the way, when you when you're a member of For the People,
@@ -1757,7 +1757,7 @@ Yes.
 You know, I I know, and I just I I see I can't find the upside to it.
 
 [02:37:18] Caller 23:  
-No, there there is none. It's a feel good measure, I think, and I'm not trying to belittle people who really feel a compassionate need to intervene in this. I understand the way they feel. I really do, but you laid it out beautifully as to to what's going to happen. Logically, we're going to have to stay there forever if we want the fighting to stop. And even then, it won't stop.
+No, there there is none. It's a feel good measure, I think, and I'm not trying to belittle people who really feel a compassionate need to intervene in this. I understand the way they feel. I really do, but you laid it out beautifully as to what's going to happen. Logically, we're going to have to stay there forever if we want the fighting to stop. And even then, it won't stop.
 
 [02:37:41] Art Bell:  
 Yeah. Well, I think eventually we'll be regarded about as the the English are in Ireland.

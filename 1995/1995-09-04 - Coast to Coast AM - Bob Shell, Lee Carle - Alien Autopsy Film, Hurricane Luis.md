@@ -413,7 +413,7 @@ Sure.
 He was set for probably a six-foot guess focus, something like that.
 
 [00:22:40] Art Bell:  
-Fixed focus. Well, I, I've said to people that have called, Bob—look, you know they criticize no color. They criticize the blurriness. I said my feeling about this is, if it had been in perfect color and in perfect focus, people would have called and said, "God, what a fake! You know, it's in color." They barely had color then. They had no automatic focus then. This thing ought to be out of focus so it's going to be criticized either way. But-
+Fixed focus. Well, I've said to people that have called, Bob—look, you know they criticize no color. They criticize the blurriness. I said my feeling about this is, if it had been in perfect color and in perfect focus, people would have called and said, "God, what a fake! You know, it's in color." They barely had color then. They had no automatic focus then. This thing ought to be out of focus so it's going to be criticized either way. But-
 
 [00:23:07] Bob Shell:  
 Some some people have already criticized it for being too good as it is. But what they don't realize is that Fox is only showing you the best of it. Footage does vary in quality.
@@ -845,7 +845,7 @@ Right.
 So, you know, that adds so much to the credibility of this whole thing. Then why in God's name hasn't Fox come to you to extend the story and the credibility of what they've got?
 
 [00:48:36] Bob Shell:  
-Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this from the beginning. I was quite surprised when I saw the, the TV special the first time because I had been promised repeatedly that I would have a credit in the end credits of the film, and when I saw, saw the program, it wasn't there. Fox has been pushing me to, to do things faster than I'm comfortable to do them.
+Fox, Fox, and I have had a sort of a, I would say, rocky relationship on this from the beginning. I was quite surprised when I saw the, the TV special the first time because I had been promised repeatedly that I would have a credit in the end credits of the film, and when I saw, saw the program, it wasn't there. Fox has been pushing me to do things faster than I'm comfortable to do them.
 
 [00:49:02] Art Bell:  
 I see.
@@ -876,7 +876,7 @@ And we don't know what these boxes were they were clutching. Maybe these were li
 [00:50:54] Art Bell:  
 Sad. That's the word I come up with. Is sad. And here we go again. I said in the earlier hour that I had the name of the cameraman, and here's the kind of response I get. "Art, if you have the cameraman's name, you are now part of the cover-up. At least to maintain some credibility, you or someone else should verify that this name was in the armed services. My God, you know yourself how important it is. We all know the truth."
 
-Well, he was in the armed services. There's no question about that. The question is whether or not we pursue this guy and break his privacy, and it would be broken severely. He's in his 80s. I'm going to say it again. I am not going to out this guy. I'm not going to do it. He's got a right to his privacy, and I'm not going to be the one to, to break it. And Bob, you are respecting- you also have his name, and you're respecting that confidence as well, right?
+Well, he was in the armed services. There's no question about that. The question is whether or not we pursue this guy and break his privacy, and it would be broken severely. He's in his 80s. I'm going to say it again. I am not going to out this guy. I'm not going to do it. He's got a right to his privacy, and I'm not going to be the one to break it. And Bob, you are respecting- you also have his name, and you're respecting that confidence as well, right?
 
 [00:51:49] Bob Shell:  
 All I can say is welcome to the conspiracy. You're part of it now.
@@ -1212,7 +1212,7 @@ Yeah, and he, he was a military pathologist who would have been at a high enough
 My God, Bob, you've got so many details that Fox has not aired. So many corroborating, important pieces of evidence that Fox has not aired. Why aren't they doing this?
 
 [01:12:36] Bob Shell:  
-Well, in some cases, because they don't even know about it themselves, because they haven't really done a really in-depth research effort on, on the project.
+Well, in some cases, because they don't even know about it themselves, because they haven't really done a really in-depth research effort on the project.
 
 [01:12:45] Art Bell:  
 All right. Try this question: Could a hoaxer, hoaxer of today manufacture a film that would simulate the chemical makeup of the '47 film and fool somebody?
@@ -1617,7 +1617,7 @@ What, what they are is they look like they're about two and a half feet long, ab
 Huh.
 
 [01:36:53] Bob Shell:  
-And they have on, on the top surface- I'm assuming the top surface- They have the impression of two hands, two six-fingered hands.
+And they have on the top surface- I'm assuming the top surface- They have the impression of two hands, two six-fingered hands.
 
 [01:37:03] Art Bell:  
 Really?
@@ -1734,7 +1734,7 @@ Yeah.
 Maybe this man is an abductee and is suffering from the consequence.
 
 [01:42:11] Art Bell:  
-Well, I, you know, I don't want to be mean to him, but I, I've had a lot of calls like that. I understand where they originate from, and I understand the why of them, and I think, Bob, it explains why the government is hesitant to come out and really admit this because it would just- it would be socially horrendously disruptive. Not for Bob Shell and maybe not for Art Bell and maybe not for a lot of the callers, but the kind of guy who just called us would absolutely come apart.
+Well, I, you know, I don't want to be mean to him, but I've had a lot of calls like that. I understand where they originate from, and I understand the why of them, and I think, Bob, it explains why the government is hesitant to come out and really admit this because it would just- it would be socially horrendously disruptive. Not for Bob Shell and maybe not for Art Bell and maybe not for a lot of the callers, but the kind of guy who just called us would absolutely come apart.
 
 [01:42:46] Bob Shell:  
 One, one of the problems and one of the possible reasons for all this cover-up also is that the government doesn't really want to admit to us that there are people flying around out there who can come into our most sensitive areas at will and we can't do a darn thing about it.
@@ -2727,7 +2727,7 @@ No, I—look, I'm sorry I had to bleep that.
 Oh, okay.
 
 [02:47:27] Art Bell:  
-I, I'm sorry, my friend. I, other than my call letters, and I let my, I'm W6OBB.
+I'm sorry, my friend. I, other than my call letters, and I let my, I'm W6OBB.
 
 [02:47:34] Caller 22:  
 Oh, okay.
@@ -2964,7 +2964,7 @@ Well, we are very, very fortunate to be able to bring the world together, as you
 Oh, you sure did, and that was real. And it was so strange. I, I heard you at 11 o'clock say you were going to be talking to the Virgin Islands, and I fell asleep. And I just happened to wake up just before the first guy called. It was- I kept my radio on, and I and it must have been the vibrations came through to me, and I just woke up when that first gentleman called by the name of Roy, and it was interesting to listen to them, but pretty spooky for them.
 
 [02:55:40] Art Bell:  
-I- I'll tell you, and I'm- I don't mean to exaggerate this or get over emotional about it, but I've been feeling this, ma'am, for some time. Things are changing. The weather patterns are changing. The storms are going to be a lot worse this year, and this I'm sorry to say is the first really serious example of it.
+I'll tell you, and I'm- I don't mean to exaggerate this or get over emotional about it, but I've been feeling this, ma'am, for some time. Things are changing. The weather patterns are changing. The storms are going to be a lot worse this year, and this I'm sorry to say is the first really serious example of it.
 
 [02:55:57] Caller 24 (Diana):  
 Oh, you're not kidding, because like my mother, for instance, is 79 years old, and you know, talking to her a couple days, or about a day and a half ago, she said that never in her life has she known so many hurricanes to be coming off of Africa like they're coming this year, and they're just one right after the other.

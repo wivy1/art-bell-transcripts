@@ -886,7 +886,7 @@ All right, yeah. We thank you. We have no way of knowing the magnitude of proble
 No.
 
 [00:57:25] Art Bell:  
-All right. Here's here's one from the other side, Ann. See if you can answer it, Art. I'm surprised you didn't know about rendering. I'm an old farm boy, and I'm well aware of the process. It's grotesque, ugly, but it's absolutely necessary. Where do you think the billions of pets and other animals we use cow disposables go when they die? Something has to be done with the waste. In quotes, I share the sentiment and disgust, but art the alternative is unspeakable. Best regards, Gary in Peoria, Arizona. What is the alternative?
+All right. Here's one from the other side, Ann. See if you can answer it, Art. I'm surprised you didn't know about rendering. I'm an old farm boy, and I'm well aware of the process. It's grotesque, ugly, but it's absolutely necessary. Where do you think the billions of pets and other animals we use cow disposables go when they die? Something has to be done with the waste. In quotes, I share the sentiment and disgust, but art the alternative is unspeakable. Best regards, Gary in Peoria, Arizona. What is the alternative?
 
 [00:57:56] Ann N. Martin:  
 The only alternative is incineration. What I have suggested is the pet food companies have told us that we don't use companion animals in the foods. These foods are wonderful. What they should do is take some of their money that they use for advertising dollars and invest it in some incinerator, so we can have these animals disposed of in a proper means.
@@ -946,10 +946,10 @@ Right.
 Yeah.
 
 [00:59:16] Ann N. Martin:  
-But there again, that's that's a section of the industry that is not near where the animal feed and so on is processed.
+But there again, that's a section of the industry that is not near where the animal feed and so on is processed.
 
 [00:59:28] Caller 4:  
-Well, the other gentleman was talking about the part of the industry that's that's right where the slaughterhouse is. That's for human consumption. Right. That's made for edible cattle.
+Well, the other gentleman was talking about the part of the industry that's right where the slaughterhouse is. That's for human consumption. Right. That's made for edible cattle.
 
 [00:59:40] Ann N. Martin:  
 Right, but a lot of that is used in cosmetics too.
@@ -2071,7 +2071,7 @@ Yeah, nor had I told the KSFO. And also, people should ought to look into the le
 All right. Would I guess one question would be: Would a cat, as a normal circumstance, go and eat a cat that had been killed on the road. I think the answer is no.
 
 [02:15:59] Caller 21 (Joe):  
-Oh no, that's that's the heinous thing of it all. Definitely so.
+Oh no, that's the heinous thing of it all. Definitely so.
 
 [02:16:02] Art Bell:  
 All right, I appreciate the call, sir. You see, look, I'm not going to try to mix into this discussion the natural events of nature: cats chasing birds, birds chasing worms, cats chasing rats or mice. You know, I'm just not going to do that because what we're talking about here. I don't want it to get diluted with that sort of conversation. We're not talking about the same thing. My God, I understand that in nature things eat each other. One species eats another species. We do it. What we're talking about here is cannibalism? You understand cannibalism, and that we know instinctually is profoundly wrong. And I think that's backed up by what's occurred in Britain, and eventually, if we continue the practice, what's going to occur, or is already occurring, God help us here. Are we clear on the difference?
@@ -2317,7 +2317,7 @@ Well,
 They would just try to save.
 
 [02:28:53] Art Bell:  
-That's that's screwed. I I think that's screwed. Was that clear enough for you?
+That's screwed. I I think that's screwed. Was that clear enough for you?
 
 [02:29:00] Caller 25 (Matthew):  
 Yeah.
@@ -2650,7 +2650,7 @@ Right, and the thing about cancer is that it is shielded in a sheath of fat, so 
 Right.
 
 [02:42:47] Caller 29 (Chris):  
-So that's that's exactly what what they'll expect, and also the from yes the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
+So that's exactly what what they'll expect, and also the from yes the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
 
 [02:43:20] Art Bell:  
 I would. How long is it?
@@ -2776,7 +2776,7 @@ Yeah. So exactly. So our instincts should tell us what to do here, but apparentl
 This is true, and the second thing I wanted to address: I'm a licensed practical nurse, and I've been in on many, many births, and I'm really kind of up in the air about this partial birth abortion. I'm, I'm, I'm pro-choice, but
 
 [02:52:28] Art Bell:  
-Yeah, me too. I'm, I'm up in the air about it. I mean, to me, there should be a reasonable solution to this that should include saving a woman's life if it rarely becomes necessary to do so, but not allowing it to be a matter of convenience. You know, so to me, that's the reasonable middle, and I don't know why nobody can find it.
+Yeah, me too. I'm up in the air about it. I mean, to me, there should be a reasonable solution to this that should include saving a woman's life if it rarely becomes necessary to do so, but not allowing it to be a matter of convenience. You know, so to me, that's the reasonable middle, and I don't know why nobody can find it.
 
 [02:52:48] Caller 31 (Lynn):  
 I, I have found I have a problem with the gray area. I really do, but this much I know: it seems to be from what I've been hearing, listening to show tonight. It seems to be the opinion of most people. Oops, sorry. Let me shuff my arm.
@@ -2803,7 +2803,7 @@ It takes some people. It takes hours.
 Yeah, I know. What I've been trying to tell people is that there is no hard, clear cut. Here's the way it happens every time, kind of deal, because that just isn't the way life is.
 
 [02:53:38] Caller 31 (Lynn):  
-Absolutely. And you, you know, I've I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
+Absolutely. And you, you know, I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
 
 [02:54:03] Art Bell:  
 I agree. Thank you.
@@ -3085,7 +3085,7 @@ That just goes goes to show you that all the way down the line, even our agricul
 I think grains is what they ought to be eating. You know, I'm not, but I'm not a farmer. I wrote it up.
 
 [03:10:00] Caller 36 (Phyllis):  
-Well, they're they're grazers. You know,
+Well, they're grazers. You know,
 
 [03:10:02] Art Bell:  
 at least the only thing I'm fairly sure of is they should not be eating other— Cows should not be eating cows. Cats shouldn't be eating cats.
@@ -3346,7 +3346,7 @@ I when I was an airman, sir, they told me to fraternize with an officer was a no
 Did have anybody have anything going on with a nurse when you were in the Air Force?
 
 [03:19:03] Art Bell:  
-Not only yes, but hell yes, it went on all the time. Of course it did. I that's what I said earlier. I understand that this went on and that the good old boys let it slide a lot of times. But you know, there's there's a lot of things now that are coming out about this woman that weren't known before.
+Not only yes, but hell yes, it went on all the time. Of course it did. I that's what I said earlier. I understand that this went on and that the good old boys let it slide a lot of times. But you know, there's a lot of things now that are coming out about this woman that weren't known before.
 
 [03:19:22] Caller 39 (Bob):  
 No, no, but it hasn't been established by

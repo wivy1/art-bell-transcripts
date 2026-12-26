@@ -2627,7 +2627,7 @@ Well, it's just I take everything with a grain of salt, and I hear a lot of the 
 Well, if it sure with twins, I absolutely believe it could be. So, why don't you and your twin try to do some experiments and some fairly serious ones at a distance? I mean, you don't have to have a skunk, really, but a you know, a cologne or a perfume or a distinctive smell of some kind.
 
 [02:40:01] Caller 24 (Russ):  
-We could we could do that. It's it's funny that it always happens when you least expect it. Of course, I mean, we've had many of these experiences since, and it's always when you least expect it. So, you know, you have one of those jar dropping experiences.
+We could we could do that. It's funny that it always happens when you least expect it. Of course, I mean, we've had many of these experiences since, and it's always when you least expect it. So, you know, you have one of those jar dropping experiences.
 
 [02:40:15] Art Bell:  
 It's an Alan Funt experience,
@@ -2723,7 +2723,7 @@ Huh?
 What are you going to do? Sell it again? This could get to be very expensive.
 
 [02:43:06] Caller 25:  
-Yeah, yeah. I I don't know what I'm going to do. Like I said, it's it's really a scary thought, but all I'm going to do is just I plan to double check everything and make sure that this doesn't happen because I.
+Yeah, yeah. I I don't know what I'm going to do. Like I said, it's really a scary thought, but all I'm going to do is just I plan to double check everything and make sure that this doesn't happen because I.
 
 [02:43:20] Art Bell:  
 So you're saying the guy on the cycle blows a red light, right?
@@ -2867,7 +2867,7 @@ right,
 to our lives.
 
 [02:46:37] Caller 26:  
-Then again, I mean, you think about it; there are like so many other shipping options. I don't know. That's that's politics.
+Then again, I mean, you think about it; there are like so many other shipping options. I don't know. That's politics.
 
 [02:46:43] Art Bell:  
 There actually aren't, though. That's the whole problem. In other words, UPS carried such a big percentage of the load that a lot of companies are going to go out of business because of the strike. You know, little guys.

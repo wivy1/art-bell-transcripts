@@ -1841,7 +1841,7 @@ Mm-hmm.
 So?
 
 [02:23:47] Caller 12 (Sam):  
-Well, we colonize. We well, first man on Mars. It happens about 2008. Okay. We begin colonizing about 2015 because it becomes more cheaper for us to people start having airlines in the atmosphere above in the in outer space and they travel around the world much faster. Just basically, space travel drops in price as a whole. That figures. And then we start colonizing about 2015, as I said, and then they a new form of government starts taking over in 2030. Okay. And it's it's more of a global government.
+Well, we colonize. We well, first man on Mars. It happens about 2008. Okay. We begin colonizing about 2015 because it becomes more cheaper for us to people start having airlines in the atmosphere above in the in outer space and they travel around the world much faster. Just basically, space travel drops in price as a whole. That figures. And then we start colonizing about 2015, as I said, and then they a new form of government starts taking over in 2030. Okay. And it's more of a global government.
 
 [02:24:32] Art Bell:  
 Well, that figures. And how did you get an opportunity to go to Mars? I mean, you claim that you're a homosexual, and you were in a an elite group that would not have favored you. Were you was was your going to Mars a different kind of being banished, or how did you get to go to Mars?

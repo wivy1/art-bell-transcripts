@@ -257,7 +257,7 @@ And the second time was with part of the Schor Expedition.
 So, in other words, through ultrasound, and then now through X-ray as well. There's confirmation in both technologies that there is a chamber indeed under the Sphinx.
 
 [00:39:58] Boris Said:  
-Right. Now, what's in it? That's another story. I, I'm perfectly willing to accept that there's a library down there. But I think that I still believe that the obvious clue to the existence of an advanced technology is 500 feet above the earth in plain sight. I mean, you can walk in there for six dollars and have a look at it and measure and test to your heart's content. There's nothing secret about it. We just don't understand how to figure it out yet, like Rubik's cube or something. You know, if you don't know how to do it, you can't do it.
+Right. Now, what's in it? That's another story. I'm perfectly willing to accept that there's a library down there. But I think that I still believe that the obvious clue to the existence of an advanced technology is 500 feet above the earth in plain sight. I mean, you can walk in there for six dollars and have a look at it and measure and test to your heart's content. There's nothing secret about it. We just don't understand how to figure it out yet, like Rubik's cube or something. You know, if you don't know how to do it, you can't do it.
 
 [00:40:30] Art Bell:  
 All right, Boris. That's a good place to hold it. We'll be back after the top of the hour. Take a rest. It's going to be a very interesting night. There's no question about it. I'm Art Bell. This is Coast to Coast.

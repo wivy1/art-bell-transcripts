@@ -311,7 +311,7 @@ I know that people like yourself like to be positive in nearly every aspect of w
 It is a good thing, and it's a it's a duty, you know, to to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
 
 [00:31:24] Art Bell:  
-Purification. Your your words seem to echo so closely Hopi prophecy.
+Purification. Your words seem to echo so closely Hopi prophecy.
 
 [00:31:31] Lori Toye:  
 Well, I feel close Hopi prophecy just because of my experience with the master teachers, and then of course I've read Frank Waters' work and also Thomas Mails' work, and the work of Dan and Vema. Of course, their whole prophecy centers around the idea of spiritual migration and emergence, and their whole culture, in essence, is built around the idea of prophecy.
@@ -329,7 +329,7 @@ But the prophecies, they are they are frightening. There's there's no two ways a
 But, you know, the realistic, pragmatic person says renewal, and the phoenix from the ashes, and all the rest of that. But the reality of what's going to occur is going to mean that before that change happens, millions and millions of people are going to die, and a lot of people have a really, or maybe even billions, and a lot of people have a hard time getting past that reality.
 
 [00:34:22] Lori Toye:  
-Well, I guess we have to bring it around to what we were talking about-reincarnation and the, you know, the immortality of the soul-and maybe there's some solace there in thinking of that, and maybe also, that might be their purpose at this time, you know, to go through that in that way. And the way that I've come to understand all of this is that it is an honor for us to be here at this time, to recognize the time, and to start making the right choices. Because prophecy is also a spiritual teaching by warning, and I always feel that there is enough time in this this countdown to make a difference in how we perceive the changes, how we live through the changes, and it might even alter the effect.
+Well, I guess we have to bring it around to what we were talking about-reincarnation and the, you know, the immortality of the soul-and maybe there's some solace there in thinking of that, and maybe also, that might be their purpose at this time, you know, to go through that in that way. And the way that I've come to understand all of this is that it is an honor for us to be here at this time, to recognize the time, and to start making the right choices. Because prophecy is also a spiritual teaching by warning, and I always feel that there is enough time in this countdown to make a difference in how we perceive the changes, how we live through the changes, and it might even alter the effect.
 
 [00:35:13] Art Bell:  
 I have come to the conclude it might, but I must tell you, I've come to the conclusion that what's coming is now irreversible. Like there was an old movie, The High and the Mighty. I don't know if you remember that or not, John John Wayne.
@@ -1874,7 +1874,7 @@ You've got it. Well, there are some correlations. Although these aren't propheci
 That, that may have been the book that I was paging through, and I noticed that, and it just clicked together what you had mentioned in that area, and I felt that because of the energy created, possibly by in in those ruined areas.
 
 [02:15:58] Lori Toye:  
-Yeah, that's that's really interesting. I've never thought of it that way, but it's probable. I mean, there is a lot of energy that's built up from past civilizations, and then one wonders, you know, where that energy goes. It kind of lays out a whole other way of thinking. You know, after the times it changes, and many many eons from now, I wonder if there'll be energy from Washington D.C. or New York City.
+Yeah, that's really interesting. I've never thought of it that way, but it's probable. I mean, there is a lot of energy that's built up from past civilizations, and then one wonders, you know, where that energy goes. It kind of lays out a whole other way of thinking. You know, after the times it changes, and many many eons from now, I wonder if there'll be energy from Washington D.C. or New York City.
 
 [02:16:21] Art Bell:  
 I think every now and then somebody pushes a giant reset button up there.
@@ -2087,7 +2087,7 @@ Sounds like a nice trip. Art, I got a question for you.
 All right.
 
 [02:29:12] Caller 20:  
-Did you mention the other night that there was a fire on on Mir?
+Did you mention the other night that there was a fire on Mir?
 
 [02:29:17] Art Bell:  
 Yes, sir, I did.

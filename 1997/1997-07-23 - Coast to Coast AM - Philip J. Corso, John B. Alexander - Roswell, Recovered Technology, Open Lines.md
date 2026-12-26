@@ -2686,7 +2686,7 @@ Well, the petroglyphs down there.
 Oh, oh, I see, I see, I see, I see.
 
 [03:13:33] Caller 19:  
-So there would be kind of a correlation. You know, they've they've tried to relate that to a spaceport and numerous other things.
+So there would be kind of a correlation. You know, they've tried to relate that to a spaceport and numerous other things.
 
 [03:13:38] Art Bell:  
 Yes, I know.
@@ -2743,10 +2743,10 @@ I know.
 Actually recorded the goings on in the room.
 
 [03:14:52] Art Bell:  
-That's what I'm hearing. They're they're working on that now.
+That's what I'm hearing. They're working on that now.
 
 [03:14:56] Caller 20:  
-Yeah, that's that's that's been around for a little while, actually. What I wanted to say about the alien thing is that everything he said tonight is I don't even think it's an issue. I mean, I think what he's the stuff he's saying is is a given.
+Yeah, that's been around for a little while, actually. What I wanted to say about the alien thing is that everything he said tonight is I don't even think it's an issue. I mean, I think what he's the stuff he's saying is is a given.
 
 [03:15:15] Art Bell:  
 Yeah, I know that's how everybody's reacting. I just but how do we break this out? How do we?

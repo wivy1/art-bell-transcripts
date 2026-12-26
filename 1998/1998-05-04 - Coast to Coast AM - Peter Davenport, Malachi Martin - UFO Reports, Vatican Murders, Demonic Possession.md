@@ -1169,13 +1169,13 @@ No, city, the underground city, in or near Rome.
 Are you referring to the catacombs below the Vatican?
 
 [01:35:24] Caller 4 (Annie):  
-No, I'm- I'm talking about an underground city that is actually in place now for the new world order. Many of the Japanese and the Chinese and many of the European countries have started their- It's underground, and it's near Rome.
+No, I'm talking about an underground city that is actually in place now for the new world order. Many of the Japanese and the Chinese and many of the European countries have started their- It's underground, and it's near Rome.
 
 [01:35:49] Malachi Martin:  
 But it's not. I mean, you have the advantage. I don't know anything about it.
 
 [01:35:52] Art Bell:  
-I don't know a thing about it either. No, I- I guess. I guess we're going to have to wonder. She's already gone. But I, I've never heard anything about it. Here is a criticism, Father. Yeah. Let me read it to you. Sure. Aren't you and your guest's comments are pointing out what most true Christians know to be the inherent blasphemous nature of the Catholic religion? Your guest himself made a blasphemous statement when he said that Jesus was quote bled like a pig end quote. Excuse me, and he better ask God to excuse him too. Jesus was bled like a lamb. Anyone at all familiar with the Scripture knows. I think he should make an on-air apology.
+I don't know a thing about it either. No, I- I guess. I guess we're going to have to wonder. She's already gone. But I've never heard anything about it. Here is a criticism, Father. Yeah. Let me read it to you. Sure. Aren't you and your guest's comments are pointing out what most true Christians know to be the inherent blasphemous nature of the Catholic religion? Your guest himself made a blasphemous statement when he said that Jesus was quote bled like a pig end quote. Excuse me, and he better ask God to excuse him too. Jesus was bled like a lamb. Anyone at all familiar with the Scripture knows. I think he should make an on-air apology.
 
 [01:36:35] Malachi Martin:  
 Well, I will make an apology if it hurt the sensibility of anybody. We don't bleed lambs, actually. We do bleed pigs, and I wasn't comparing Jesus to a pig either. And that, taken like that, it is very offensive. And I apologise without any difficulty, and I won't use it again since I've offended at least one other person on the face of the earth with that phrase. And I see that it could be taken indelicately, and I apologise very much because I venerate the Lord Jesus as my saviour.

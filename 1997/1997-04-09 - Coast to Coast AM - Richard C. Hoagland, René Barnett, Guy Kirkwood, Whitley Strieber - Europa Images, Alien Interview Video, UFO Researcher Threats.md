@@ -13,7 +13,7 @@ And Ted Koppel did a committed a good act. Ted Koppel committed an honest act, a
 Well, yesterday time and today Nightline, yes.
 
 [00:00:38] Art Bell:  
-That's that's right.
+That's right.
 
 [00:00:39] Richard C. Hoagland:  
 So I I really want to extend a very sincere appreciation to Ted Koppel. I met with him a few years ago, and he said to me, "Dick, he says I can't believe any of this could be going on, meaning the stuff on Mars and on the Moon, without us being aware." I've been in this town 25 years, and someone would have leaked. He says, "Bring me some evidence." So tonight, his staff, his able staff, including my dear friend Keith Morgan, brought him the evidence. The NASA press conference held today at JPL at about 11 o'clock this morning, West Coast time, with a group of very excited scientists sitting there, all amazed at these stunning images which have come in now from Galileo, which passed in February 363 miles above the ice fields of Europa.
@@ -157,7 +157,7 @@ How long is the actual footage?
 Now, the actual footage that the gentleman has, I'm not sure how long. The Rocket Pictures people have obtained just about three minutes, just shy of three minutes.
 
 [00:13:26] Art Bell:  
-All right, about three minutes. That's that's all I've really heard there is. Now, maybe there's more. There
+All right, about three minutes. That's all I've really heard there is. Now, maybe there's more. There
 
 [00:13:30] René Barnett:  
 Is more. There is more. Supposedly more, but this is what they have to work with.
@@ -316,7 +316,7 @@ No, I won't be in it. I'm a behind the scenes kind
 Of person. Behind the scenes, huh? How do you? I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
 
 [00:22:18] René Barnett:  
-Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
+Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
 
 [00:23:19] Art Bell:  
 Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
@@ -475,7 +475,7 @@ Well, I won't speak for Jesse. He could certainly speak, I think, very eloquentl
 Sure.
 
 [00:29:44] Whitley Strieber:  
-But I will say that that he has had experiences over about I believe a 30-year period, which have involved exposure to numerous children that he thought that he thinks has something to do with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's that's supported by this unusual physical evidence.
+But I will say that that he has had experiences over about I believe a 30-year period, which have involved exposure to numerous children that he thought that he thinks has something to do with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's supported by this unusual physical evidence.
 
 [00:30:26] Art Bell:  
 Okay.
@@ -619,7 +619,7 @@ That was the implication of the threat.
 Oh my God. I don't know how much you can talk about on the air, guy, but I know that at some level the Federal Bureau of Investigation is involved.
 
 [00:40:07] Guy Kirkwood:  
-I spent some time with them the following morning on on Monday.
+I spent some time with them the following morning on Monday.
 
 [00:40:11] Art Bell:  
 Mm-hmm.
@@ -646,7 +646,7 @@ Sunday night. All right. I didn't air the business with David Oates until last n
 Yes, I do know. I've known David since he lived in Dallas some few years ago.
 
 [00:41:00] Art Bell:  
-So this this phone call threat occurred certainly prior to my broadcast, and at that point, not too many people knew that David had been.
+So this phone call threat occurred certainly prior to my broadcast, and at that point, not too many people knew that David had been.
 
 [00:41:09] Guy Kirkwood:  
 I asked David how many people he had informed of the of the fire, and he said, as of that time, roughly about a dozen. Of course, those could have talked to others in the meantime, but
@@ -661,7 +661,7 @@ Oh no, no, no, it hadn't received any widespread exposure.
 In until my show. All right, Guy, it doesn't even stop there. There was another woman who worked with Doctor Greer who was also threatened. Can you tell us about that?
 
 [00:41:37] Guy Kirkwood:  
-I Monday morning attempted to contact Steven Greer to bring him up to date on on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Shari Adamiak, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
+I Monday morning attempted to contact Steven Greer to bring him up to date on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Shari Adamiak, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
 
 [00:42:20] Art Bell:  
 My God, so she received the similar threats, and in fact they did do it. So based on that much information, you obviously decided not to go to Washington.

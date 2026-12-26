@@ -647,7 +647,7 @@ Oh.
 My partner in crime, man. He's the second Rod man that's here with me tonight.
 
 [00:51:55] Art Bell:  
-He-he's actually there with you tonight?
+He's actually there with you tonight?
 
 [00:51:58] Jose Escamilla:  
 Yeah, yeah. He's going to be on the show with me if you don't mind, man.
@@ -695,7 +695,7 @@ All right. Well, you had not mentioned to me James was going to be with us tonig
 All right. Well, he's here.
 
 [00:53:30] Art Bell:  
-I'm- I'm happy to have his input. How did you discover rods, Jose?
+I'm happy to have his input. How did you discover rods, Jose?
 
 [00:53:36] Jose Escamilla:  
 Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about 9 miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I looked for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
@@ -2798,7 +2798,7 @@ I mean, if you want to say if they hit a windshield of a car, they're getting th
 Yeah,
 
 [02:45:41] James A. Peters:  
-Not to be facetious, but if the way they move, they're moving through the air. They're moving the molecules of the air for propulsion. I-I'm not quite sure what you mean, though.
+Not to be facetious, but if the way they move, they're moving through the air. They're moving the molecules of the air for propulsion. I'm not quite sure what you mean, though.
 
 [02:45:48] Caller 10 (Cindy):  
 Well, the reason I ask is you talked about some of their playful nature and the way that they would move around the man who was falling.

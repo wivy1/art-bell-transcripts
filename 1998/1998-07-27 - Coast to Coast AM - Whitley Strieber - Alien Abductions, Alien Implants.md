@@ -590,7 +590,7 @@ And you say it's near Medford?
 It's about an hour north of Medford, and it's the Oregon Vortex, and it's I guess many many years ago when they.
 
 [00:31:38] Art Bell:  
-You know that's that's where my network headquarters it is is Medford.
+You know that's where my network headquarters it is is Medford.
 
 [00:31:42] Caller 7 (Sharon):  
 Oh yeah.

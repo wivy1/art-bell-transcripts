@@ -205,7 +205,7 @@ And that's that was the problem with doing that in the in the first place becaus
 Well, what bothers me about listening to the president is that his words, it's not such a subtle shift in policy, you know. It's kind of blatant. It's like saying, "Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
 
 [00:32:25] Caller 3:  
-Well, yeah. I mean, he's he's showing us the recipe to the double speak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
+Well, yeah. I mean, he's showing us the recipe to the double speak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
 
 [00:32:32] Art Bell:  
 I'm with you.
@@ -867,7 +867,7 @@ Exactly.
 Perhaps not as specific a pulse as might come from a probe in a directed manner towards some place.
 
 [01:18:33] Seth Shostak:  
-That's true. The probe might you know you might the probe would have a transmitter that's tuned to a frequency that you would be monitoring, and the probe would have certain advantages. There's there's truth in that, but on the other hand, this probe has got to sit there and maybe wait billions of years before making its report. That's got to be a darn reliable probe, and I find it a little difficult to imagine that these civilizations are willing to seed the galaxy with probes that are going to sit there for billions of years before they do anything. You know, that's that's a high level of engineering and a big expense.
+That's true. The probe might you know you might the probe would have a transmitter that's tuned to a frequency that you would be monitoring, and the probe would have certain advantages. There's truth in that, but on the other hand, this probe has got to sit there and maybe wait billions of years before making its report. That's got to be a darn reliable probe, and I find it a little difficult to imagine that these civilizations are willing to seed the galaxy with probes that are going to sit there for billions of years before they do anything. You know, that's a high level of engineering and a big expense.
 
 [01:19:06] Art Bell:  
 It certainly would be. Do you know who Stanton Friedman is?
@@ -1251,7 +1251,7 @@ I think the answer is never.
 Never,
 
 [01:44:30] Seth Shostak:  
-Never. We got very close in 1997. We were looking up the phone numbers, but it didn't happen. And so yes, that's the answer. Never, never. We're very very very conservative. That's that's something that I think people probably don't expect to be the case. But we don't clearly. We don't call you know up other observatories and break up their observing schedule and maybe force them to mount a new receiver on their telescopes every time we get a signal that at
+Never. We got very close in 1997. We were looking up the phone numbers, but it didn't happen. And so yes, that's the answer. Never, never. We're very very very conservative. That's something that I think people probably don't expect to be the case. But we don't clearly. We don't call you know up other observatories and break up their observing schedule and maybe force them to mount a new receiver on their telescopes every time we get a signal that at
 
 [01:45:01] Art Bell:  
 Something that exciting, Seth, and you called, and Jodrell was down, and you called another observatory, do you would your expectation be they would be sufficiently excited at getting such a call to do as you asked?
@@ -1323,7 +1323,7 @@ You know, I sort of wonder what would happen if they began to get a Wow signal a
 Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, "We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intent look, and he's bent toward the screen. Seth,
 
 [01:52:03] Seth Shostak:  
-Well, he is. Willie, what are you looking at over there? Oh, he's he's checking out the web. Actually, our equipment runs the telescope, so the telescope operators have an easy time when we're down here.
+Well, he is. Willie, what are you looking at over there? Oh, he's checking out the web. Actually, our equipment runs the telescope, so the telescope operators have an easy time when we're down here.
 
 [01:52:18] Art Bell:  
 I see,
@@ -1341,7 +1341,7 @@ Yeah. Well, needless to say, I think that it would distract me a little bit. I g
 Yes.
 
 [01:53:01] Seth Shostak:  
-It's because the computers are actually much better than you would be. These signals are buried deep in the noise, right? The computers can average out the noise and find signals that you don't see with your eye and you wouldn't hear with your ears. And as it turned out, this signal was not it. But you know, in terms of what would happen if we found it right here, that's that's another misconception of the films.
+It's because the computers are actually much better than you would be. These signals are buried deep in the noise, right? The computers can average out the noise and find signals that you don't see with your eye and you wouldn't hear with your ears. And as it turned out, this signal was not it. But you know, in terms of what would happen if we found it right here, that's another misconception of the films.
 
 [01:53:24] Art Bell:  
 Would the show be ending?
@@ -1407,7 +1407,7 @@ Right.
 Since you're an astronomer, I've got this story from `abcnews.com` that I would like to read just a little bit of October 7th from ABC. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. Two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far beyond Pluto. Quote: "We were driven to this by rejecting everything else we could think of." That's a quote from the University of Louisiana physicist Daniel Whitmire. Any any comments?
 
 [01:57:08] Seth Shostak:  
-Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's that's a half a light year away.
+Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's a half a light year away.
 
 [01:57:36] Unknown Speaker 5:  
 Right.
@@ -1437,7 +1437,7 @@ That's why the you know Pluto's you know it's far out there, but it's not very b
 Well, as a matter of fact, they're I think in the middle of stripping it of its planetary status.
 
 [01:58:35] Seth Shostak:  
-Well, they yes, I find that very disheartening. I think this poor little planet deserves to be called a planet, but you know that's that's nomenclature, and people can argue about that interminably, and it never gets you anywhere. But the thing that I think is controversial, as I say, one is that how did it, you know, how do you get something so big out there? But the second thing that bears on Sitchin's theories is well, does that thing ever come this way? Has it ever come to the inner solar system?
+Well, they yes, I find that very disheartening. I think this poor little planet deserves to be called a planet, but you know that's nomenclature, and people can argue about that interminably, and it never gets you anywhere. But the thing that I think is controversial, as I say, one is that how did it, you know, how do you get something so big out there? But the second thing that bears on Sitchin's theories is well, does that thing ever come this way? Has it ever come to the inner solar system?
 
 [01:59:07] Art Bell:  
 If it would, though, it isn't unreasonable that something that massive would cause some pretty big problems.
@@ -1515,7 +1515,7 @@ Yeah, well, I, you know, I just don't see that happening simply because nobody's
 Well, as you well know, this is the only point of disagreement that you and I have.
 
 [02:04:05] Seth Shostak:  
-Well, that's that's fairly minimal then. Yeah. Well, listen, I think that the bottom line, actually, Art, is that any signal that you find, you see, the evidence here is not something you can cart away in a truck. The evidence is up in the sky.
+Well, that's fairly minimal then. Yeah. Well, listen, I think that the bottom line, actually, Art, is that any signal that you find, you see, the evidence here is not something you can cart away in a truck. The evidence is up in the sky.
 
 [02:04:20] Art Bell:  
 All right. He goes on. As you recall, the motion picture industry offered up two different scenarios for us to consider. In Contact, for example, with Jodie Foster, we experienced the first initial communication after a long wait, as we are to believe is going to happen someday, perhaps. But in Arrival with Charlie Sheen, we were to discover that construction of the massive dishes were funded on the basis that communication was already assured. So, which version is closer to the truth?
@@ -1793,7 +1793,7 @@ That that's a bit limiting. But the radio itself is probably sensitive enough. I
 Actually, interestingly, it covers the VHF television spectrum. So if you had a decent antenna, it's not all that outrageous.
 
 [02:27:47] Seth Shostak:  
-It isn't all that outrageous, and that's what you'd want to do. In fact, that's that's more of a technical story. But of course, you'd want to go to high frequencies because the lower frequencies, as every AM listener knows, tend to get bounced back by the ionosphere. So, higher frequencies is what you need if you want to punch right through all that and listen to space.
+It isn't all that outrageous, and that's what you'd want to do. In fact, that's more of a technical story. But of course, you'd want to go to high frequencies because the lower frequencies, as every AM listener knows, tend to get bounced back by the ionosphere. So, higher frequencies is what you need if you want to punch right through all that and listen to space.
 
 [02:28:06] Art Bell:  
 All right, wildcard line. You're on the air with Dr. Seth Shostak in Puerto Rico. Hello.

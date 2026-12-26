@@ -146,7 +146,7 @@ Yes, that's right
 [00:12:39] Richard C. Hoagland:  
 In Chile. In Chile, along with places like Cerro Tololo and the National Astronomical Observatory of the Japanese. I mean, I was on their web page last night while I was listening to you discuss with your NASA friends, Art, what you were discussing. 
 
-And what I've been doing is compiling and synthesizing all of these little bits and pieces of electronic public snippets, flash pictures from this place and that researcher, and this observatory and that research institute, to try to gather this material together on what is being painted of what we know about this incredible thing called Hale-Bopp, the real Hale-Bopp. And the more I have been putting this together, and obviously there's there's a reason why I'm doing this. I'm going to put expanded papers or articles on our website to follow the one that I put on last week relating to Tom's model, and what I've been looking for is evidence to either support or refute some of the major predictions of the Van Flandern cometary satellite model. And what's so incredibly interesting and really exciting and thrilling is that the more I'm looking, the more evidence already is in hand in favor of Tom's basic thesis: comets are fragments of a former exploded planet.
+And what I've been doing is compiling and synthesizing all of these little bits and pieces of electronic public snippets, flash pictures from this place and that researcher, and this observatory and that research institute, to try to gather this material together on what is being painted of what we know about this incredible thing called Hale-Bopp, the real Hale-Bopp. And the more I have been putting this together, and obviously there's a reason why I'm doing this. I'm going to put expanded papers or articles on our website to follow the one that I put on last week relating to Tom's model, and what I've been looking for is evidence to either support or refute some of the major predictions of the Van Flandern cometary satellite model. And what's so incredibly interesting and really exciting and thrilling is that the more I'm looking, the more evidence already is in hand in favor of Tom's basic thesis: comets are fragments of a former exploded planet.
 
 [00:14:01] Art Bell:  
 All right. Now let's let's try and get to the basis of why you and Tom are buddies. Why is it that that Dr. Van Flandern's model is a pleasurable thing for you to contemplate, Richard? What does it confirm about what you believe, or vice versa?
@@ -306,7 +306,7 @@ Make the cut, so that means the basic doesn't cut anymore. And you get all this 
 All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care.
 
 [00:32:16] Tom Van Flandern:  
-Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at three million years ago, that's that's quite recently in the history of the solar system, which is billions of years old. We need to to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And three million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a possibility that natural or an artificial process, the planet blowing up or the object blowing up three million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
+Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at three million years ago, that's quite recently in the history of the solar system, which is billions of years old. We need to to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And three million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a possibility that natural or an artificial process, the planet blowing up or the object blowing up three million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
 
 [00:33:24] Art Bell:  
 All right, is there any way to in any model understand where it blew up was when it blew up based on orbits of comets and and so forth?
@@ -415,7 +415,7 @@ That's a little bit of a confusion of another effect, which is called gravitatio
 All right,
 
 [00:41:26] Tom Van Flandern:  
-That's that's another explanation of the redshift. The whole point here is that astronomers all over the place have have devoted have gone over completely to the assumption that the Big Bang is the only viable interpretation. There are several others on the table. There was a table recently published that showed twenty different mechanisms that would redshift light.
+That's another explanation of the redshift. The whole point here is that astronomers all over the place have have devoted have gone over completely to the assumption that the Big Bang is the only viable interpretation. There are several others on the table. There was a table recently published that showed twenty different mechanisms that would redshift light.
 
 [00:41:48] Art Bell:  
 All right, I want to go now to something that, again, Tom, you would be the the one I think first answer, and then Richard also. It was probably the thing that generated more anger last night with the appearance of the data than anything else, and that is, at one time, we got data immediately when a probe went somewhere, when the men went to the moon. We got immediate information. Now, and they explained it very carefully last night. Grants and funding are given to scientists, people like yourself, Tom, and they then make a proposal to NASA, also a taxpayer organization, to send a rocket somewhere or probe somewhere or do something. NASA accepts or rejects it. If they accept it, particular science, a period of time, six months or a year, whatever it may be, to have exclusive proprietary possession of the data collected before the American public, who paid for the whole damn thing, gets to ever. You're a guy who would do that kind of thing. Do you defend that policy, or are you offended by it?
@@ -502,7 +502,7 @@ I remember that
 [00:53:06] Richard C. Hoagland:  
 We had a bunch of shirt sleeve guys, both in the press corps and in the engineering, you know, groups of NASA, hanging around monitors. I mean, I spent more sleepless nights at JPL up until I got to know a guy named Art Bell, watching data coming in from all over the solar system live, and not one person waived the proprietary rule. 
 
-Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze. Right. What they put out over TV over even before NASA Select over the monitors at JPL and the quick and dirty conversions. Was quick and dirty reduced NTSC 525 line resolution? Sure. I understand. Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's there's incredible algorithms around us. Oh, I know. We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
+Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze. Right. What they put out over TV over even before NASA Select over the monitors at JPL and the quick and dirty conversions. Was quick and dirty reduced NTSC 525 line resolution? Sure. I understand. Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's incredible algorithms around us. Oh, I know. We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
 
 [00:54:25] Art Bell:  
 So you're saying that data could easily, technically, be converted nearly immediately.
@@ -699,7 +699,7 @@ It's not accurate.
 It's not accurate.
 
 [01:10:04] Richard C. Hoagland:  
-No. Now the footage on STS-8. Let's see the payload bay. You got this this open cavern, which is 15 feet wide and 65 feet long. It's as big as an 18. When you pass an 18-wheeler on the highway on the freeway, you're passing an object that would fit in the payload bay of the space shuttle.
+No. Now the footage on STS-8. Let's see the payload bay. You got this open cavern, which is 15 feet wide and 65 feet long. It's as big as an 18. When you pass an 18-wheeler on the highway on the freeway, you're passing an object that would fit in the payload bay of the space shuttle.
 
 [01:10:22] Art Bell:  
 Okay.
@@ -874,7 +874,7 @@ And what he you know he made it sound like the Europa stuff came in out of someb
 To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do?
 
 [01:20:07] Richard C. Hoagland:  
-The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's he's one of one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
+The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
 
 [01:20:52] Art Bell:  
 I understand.
@@ -1022,7 +1022,7 @@ Good morning, everybody. Dr. Van Flandern, Tom Van Flandern is my guest, along w
 It is as follows. Your guests are being deceptive. If these clowns, Baxter's words, don't want to mention Comet Halley, I will. In March of 1986, three spacecraft swung by Comet Halley, Vega One, Vega Two, and Giotto or something, G I O T T O must have been Italian. All took many images of Comet Halley's nucleus from both long range and close in. and close in. As a matter of fact, Giotto was able to resolve features on Comet Halley's nucleus down to the 200 meter level, and not one, repeat not one of the many hundreds of images taken both near and far revealed anything other than one solitary nucleus, 16 kilometers by 7.5 kilometers by 8 kilometers. I can understand Richard not wanting to mention this hard data, but your astronomer should be ashamed of himself for withholding this information from your listeners. Don't take my word for it though. In depth articles on Comet Halley flybys can be found in March 1987 issue of Sky and Telescope and the June '87 issue of Astronomy Magazine. Would you have both of these gentlemen comment on this?
 
 [01:34:37] Richard C. Hoagland:  
-Well, first of all, let me say that I appreciate this this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail. Sure. That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule.
+Well, first of all, let me say that I appreciate this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail. Sure. That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule.
 
 [01:35:15] Art Bell:  
 All right, Tom.
@@ -1043,7 +1043,7 @@ And not other large satellites in orbit.
 Correct.
 
 [01:35:31] Tom Van Flandern:  
-However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. 1/100 of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's that's as big as the satellite
+However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. 1/100 of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's as big as the satellite
 
 [01:36:19] Art Bell:  
 Of asteroid Ida.
@@ -1317,7 +1317,7 @@ Well, no, wait, wait, is that fair? Arthur and I have known each other a long ti
 Yes.
 
 [01:51:25] Richard C. Hoagland:  
-And what he did was to follow his previous model, which was 2001. And what's what's the thesis of 2001? That the human species is the product of intelligent alien intervention as an experiment, and the experimenters have certain parameters and boundaries.
+And what he did was to follow his previous model, which was 2001. And what's the thesis of 2001? That the human species is the product of intelligent alien intervention as an experiment, and the experimenters have certain parameters and boundaries.
 
 [01:51:45] Art Bell:  
 Well, they had certain markers that were to be found if we evolved as they hoped that we would.
@@ -1795,7 +1795,7 @@ Don't. I don't argue with that. I know we are, and I know they keep secrets. The
 This is my point. If we got the administrator, if Dan Goldin would actually, you know, want to come on and have an interesting, wide-open discussion, the last thing I'm going to accuse him of is knowing things that he doesn't know, because there's no reason that he would know.
 
 [02:23:43] Art Bell:  
-Well, what I'm trying to do, okay, that's that's a sort of an answer. What I'm trying to do is is in fact to get you to say that, to get you to say if he does come on or or Malin or whoever we can get, that we will keep the discussion to a good Hard science.
+Well, what I'm trying to do, okay, that's a sort of an answer. What I'm trying to do is is in fact to get you to say that, to get you to say if he does come on or or Malin or whoever we can get, that we will keep the discussion to a good Hard science.
 
 [02:24:01] Richard C. Hoagland:  
 Remember, we had a very fruitful and worthwhile colloquy with Ed Mitchell.
@@ -2272,7 +2272,7 @@ Hi there, Mike.
 Yeah, I just felt absolutely compelled to call today. you know, I've been thinking about all this for a long time, and it's just become completely obvious to me that one of the biggest problems we've got is these lies that that are being told by the government and by agencies. It's made everybody so suspicious. Nobody trusts anything anybody has to say anymore. Yes, true. We don't believe anything that people say anymore. Cynicism has descended. Cynicism is rampant. Yep. If NASA is truly the people they say they are, they need to confront this head on, answer any questions that anybody has with the people that have the answers, and let us know what's going on, so that we can trust them.
 
 [02:49:39] Art Bell:  
-We have the beginning of that kind of dialogue possible right now. We really, really do. For the first time, I mean, NASA has moved. They contacted us. They came on the air. Now we're inviting them to a reasoned debate on on scientific questions, and so there is a chance for us all to move back together again. All NASA has to do is grab it and say, "Okay, we'll try it."
+We have the beginning of that kind of dialogue possible right now. We really, really do. For the first time, I mean, NASA has moved. They contacted us. They came on the air. Now we're inviting them to a reasoned debate on scientific questions, and so there is a chance for us all to move back together again. All NASA has to do is grab it and say, "Okay, we'll try it."
 
 [02:50:03] Caller 6 (Mike):  
 These people seem to think that they were kind of crazy for even questioning what they do. In other words, we're the scientists. We know what we're doing. You know, you people aren't smart enough to figure out what this is all about. You're not even worth the time to justify what we're doing.

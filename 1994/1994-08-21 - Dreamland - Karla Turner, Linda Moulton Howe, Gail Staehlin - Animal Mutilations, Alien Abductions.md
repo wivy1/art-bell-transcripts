@@ -1031,7 +1031,7 @@ Let me ask this: many, many abductions have occurred, and I do believe that they
 Well, I have very, very close friends, and myself, I have telepathic abilities, but I can't prove it. Just like the people who are on board can't prove they've been abducted, we have to start taking another viewpoint.
 
 [01:14:37] Art Bell:  
-All right, I- I do agree, but Dr. Turner, I- I've got to admit I'm one of the ones not very comfortable with the way you're laying it out. I- I don't know why. It's just- it kind of puts me on edge. I guess- I guess I-
+All right, I- I do agree, but Dr. Turner, I've got to admit I'm one of the ones not very comfortable with the way you're laying it out. I- I don't know why. It's just- it kind of puts me on edge. I guess- I guess I-
 
 [01:14:51] Karla Turner:  
 Wish I could give you a beautiful picture. I just don't have one.

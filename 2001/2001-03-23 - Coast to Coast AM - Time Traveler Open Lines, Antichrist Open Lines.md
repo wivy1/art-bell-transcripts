@@ -1027,7 +1027,7 @@ Yes,
 I think I've got it.
 
 [01:00:28] Caller 8:  
-We come from a place you might call another dimension. We call it the void, and it it's everywhere.
+We come from a place you might call another dimension. We call it the void, and it's everywhere.
 
 [01:00:40] Art Bell:  
 As in null and void.
@@ -3955,7 +3955,7 @@ No, there's no estrogen block. They feel you know, and as most people know, wome
 So then, is it just that men can handle it all easier because they're coarser and they care less?
 
 [02:51:43] Caller 30 (Rachel):  
-No, I think the truth of the matter is, is it about evens out as far as women and men who time travel? It does. It has to. It has to balance out. The thing is, just less women are likely to admit to it, and that is the truth because it it's useless. Most people, I'm surprised, admit to it. I'm not joking. It's not.
+No, I think the truth of the matter is, is it about evens out as far as women and men who time travel? It does. It has to. It has to balance out. The thing is, just less women are likely to admit to it, and that is the truth because it's useless. Most people, I'm surprised, admit to it. I'm not joking. It's not.
 
 [02:52:03] Art Bell:  
 I know you're not joking. I just don't. Why would women be less likely to admit it? What is it about women?

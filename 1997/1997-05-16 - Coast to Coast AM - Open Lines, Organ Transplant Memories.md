@@ -346,7 +346,7 @@ And that would be,
 And that would be, well, thanks to New York Magazine, a lot more unsuspecting Americans now know that the polio vaccines grown on the kidney tissues of monkeys have been contaminated with viruses, and the federal government public health agencies have known this all along and have covered it up.
 
 [00:32:02] Art Bell:  
-All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat four hundred black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First time caller line, you're on the air.
+All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat four hundred black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First time caller line, you're on the air.
 
 [00:33:22] Caller 6 (Wes):  
 Hi. Hi, Art.
@@ -397,7 +397,7 @@ Certainly, certainly a one of a kind. But I don't know if you've ever read any o
 What aspect of Malachi have you not heard?
 
 [00:34:30] Caller 6 (Wes):  
-Well, what it basically involves around involved is his work with the, I guess, the higher levels of the Vatican. He doesn't go into to his his his actual dealings with it, but in the books that I've read, but he kind of really just more describes the Vatican's view on on politics and and the state of the world and where the world's headed in general.
+Well, what it basically involves around involved is his work with the, I guess, the higher levels of the Vatican. He doesn't go into to his his his actual dealings with it, but in the books that I've read, but he kind of really just more describes the Vatican's view on politics and and the state of the world and where the world's headed in general.
 
 [00:34:54] Art Bell:  
 Right.
@@ -717,7 +717,7 @@ Oh, I've look. I've interviewed people.
 Thank you,
 
 [00:56:59] Art Bell:  
-Who have written books on on this subject, and I can't imagine it. I can't imagine it. I mean, it's simply impossible. Even wearing clothes. I'm a smoker. You know, if you drop a cigarette in your lap, believe me, in a few seconds you notice it, and you jump a mile high. And there's really nothing sitting in a car that I could imagine that would possibly burn a person up without touching the seat. It's horrible. But there are so many cases chronicled. I've got photographs. They're very gruesome on the website of people who have burned themselves, literally burned their bodies, and I. From apparently from the inside out, it's unimaginable. East of the Rockies, you're on the air. Good morning.
+Who have written books on this subject, and I can't imagine it. I can't imagine it. I mean, it's simply impossible. Even wearing clothes. I'm a smoker. You know, if you drop a cigarette in your lap, believe me, in a few seconds you notice it, and you jump a mile high. And there's really nothing sitting in a car that I could imagine that would possibly burn a person up without touching the seat. It's horrible. But there are so many cases chronicled. I've got photographs. They're very gruesome on the website of people who have burned themselves, literally burned their bodies, and I. From apparently from the inside out, it's unimaginable. East of the Rockies, you're on the air. Good morning.
 
 [00:57:54] Caller 10:  
 Oh, is this Art Bell?
@@ -864,7 +864,7 @@ Yes, I think it is logical. And so then the question is: Is it morally, morally,
 That's where the hard part comes in.
 
 [01:04:42] Art Bell:  
-That's that's exactly right. Thank you. That's where the hard part comes in. If that is the case, and this evidence would tend to lean in that direction, then is it morally proper? I think my answer would still be yes. And I'll give you my logic. Even though it might be a little god-like to be doing it. Let's think about it for a second. What is wrong with somebody giving the gift of life, even if it means they're giving some portion of themselves, their real selves? You know, we all imagine our bodies to be as nothing once we're dead, and I believe that's true. I think it's true. Anyway, even if some of what we are lingers in our organs, our cells, our DNA, our very being, and is transferred, you are giving the gift of yourself after you have died. I don't know. I This really does require some fairly serious thought. Maybe, maybe I'm wrong. Maybe there should be a moral objection to doing that. It depends on exactly what the nature of the soul really is, doesn't it? First-time caller line, you're on the air.
+That's exactly right. Thank you. That's where the hard part comes in. If that is the case, and this evidence would tend to lean in that direction, then is it morally proper? I think my answer would still be yes. And I'll give you my logic. Even though it might be a little god-like to be doing it. Let's think about it for a second. What is wrong with somebody giving the gift of life, even if it means they're giving some portion of themselves, their real selves? You know, we all imagine our bodies to be as nothing once we're dead, and I believe that's true. I think it's true. Anyway, even if some of what we are lingers in our organs, our cells, our DNA, our very being, and is transferred, you are giving the gift of yourself after you have died. I don't know. I This really does require some fairly serious thought. Maybe, maybe I'm wrong. Maybe there should be a moral objection to doing that. It depends on exactly what the nature of the soul really is, doesn't it? First-time caller line, you're on the air.
 
 [01:06:17] Caller 12 (Barbara):  
 Hi. Hi. This is Barbara from Hammett.
@@ -1305,7 +1305,7 @@ And you know, and yes, absolutely. And also, I wanted to ask a question about th
 There were eight. Indeed, there was an explosion heard 30 miles away, that did not. They're still saying involved the release of any nuclear materials, but did flood, and eight were taken to the hospital, apparently, unhurt. Keyword apparently. So that's all we know right now.
 
 [01:21:26] Caller 17 (Trudy):  
-Well, I. The thing is, after it was announced, I heard it on, on a newscast on your show. I looked for it the next day in newspapers, and I also, by the way, don't have a TV. So. Well,
+Well, I. The thing is, after it was announced, I heard it on a newscast on your show. I looked for it the next day in newspapers, and I also, by the way, don't have a TV. So. Well,
 
 [01:21:38] Art Bell:  
 They don't like to advertise that kind of thing. I mean, it gets you know, this kind of thing. It gets on the news, and then as soon as they're able to, they drop it like a hot rod. I mean, rock.
@@ -1626,7 +1626,7 @@ Hi. Go by my CB handle, Eagle seventeen.
 Wait a minute, why eagle seventeen?
 
 [01:36:44] Caller 21 (Ken):  
-Well, it's it's a Bible verse. We used to used to be part of a CB group in Long Island, New
+Well, it's a Bible verse. We used to used to be part of a CB group in Long Island, New
 
 [01:36:52] Art Bell:  
 York. I've never I've never read anything in the Bible. Eagle eagle seventeen.
@@ -1800,7 +1800,7 @@ This is a first-time caller.
 Yes, sir.
 
 [01:54:25] Caller 23 (Lee):  
-You have to excuse my breathing because I'm a shell fisherman. For the past year and a half, I hadn't been able to hardly breathe. I've been to hospital, and we heard this thing come on about the river front. You know, when the waters turn to blood, I'll take that whole thing. But I've been a clam fisherman, and it's it's a long story about what all the things that's happened around here.
+You have to excuse my breathing because I'm a shell fisherman. For the past year and a half, I hadn't been able to hardly breathe. I've been to hospital, and we heard this thing come on about the river front. You know, when the waters turn to blood, I'll take that whole thing. But I've been a clam fisherman, and it's a long story about what all the things that's happened around here.
 
 [01:54:50] Art Bell:  
 How old are you, sir?
@@ -1833,7 +1833,7 @@ and when did the problem begin to develop?
 About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've gotten out with this little microbe talking
 
 [01:55:19] Art Bell:  
-about-that's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide. It's it's much worse, and it definitely affects human beings.
+about-that's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide. It's much worse, and it definitely affects human beings.
 
 [01:55:28] Caller 23 (Lee):  
 That's right. And so are my brothers. Always been a lifetime commercial fisherman here.
@@ -1923,7 +1923,7 @@ Oh, okay. Because I know there's still the Ring of Fire in the Pacific is still 
 You better believe it. I know. If I could have Gordon on, I would do so. And when he becomes public again, I will.
 
 [02:00:47] Caller 25 (David):  
-Okay. Yeah, I was just really interested because I hadn't heard him in a while, and I guess it's been a couple years since I talked to him. That's why. He's he's a very interesting person.
+Okay. Yeah, I was just really interested because I hadn't heard him in a while, and I guess it's been a couple years since I talked to him. That's why. He's a very interesting person.
 
 [02:00:57] Art Bell:  
 He's a very a a very very interesting person. Yes. So be rest assured. When we can, we will have Gordon Michael Scallion back on. And those of you who can remember from those years ago the predictions that he made, still have not manifested themselves, but and and people will from time to time send me email or something and say, "See, he was wrong." No, he was not wrong. He said that when a certain cycle, a three-cycle, a ring of fire, series of earthquakes would occur, and it would have to be three in a row, that would complete a cycle that would begin a really serious group of earth changes, and we have never seen that cycle of three complete three times. So, those who say, “He was wrong, he was wrong,” you're wrong, because what he has predicted has not yet occurred. He only knew, you know, people who do that kind of thing rarely, if ever, can give you a timeline. They can only say when the following occurs, that will mean the following, and that's what Gordon Michael Scallion did. And we have not yet completed that cycle. We got very, very close once. We literally completed two thirds of it, but the third part of the cycle never manifested itself. Has not yet. But as the caller points out, it's pretty active out there right now. East of the Rockies, you're on the air.
@@ -2043,7 +2043,7 @@ Man, I've seen something that I wish you could have seen it.
 I wish I could have too, but I can do the next best thing. I can, I can see if anybody else saw it, and I will do that for you. All right.
 
 [02:05:28] Caller 26 (John):  
-All right. I tried to get through to you back in April. I had a, you know, there's been stuff going on here. I know it. I don't know if you recall it was in relation to Easter Sunday night with some relatives that were down from Chicago, and I've seen this again tonight, and it's, it's unbelievable.
+All right. I tried to get through to you back in April. I had a, you know, there's been stuff going on here. I know it. I don't know if you recall it was in relation to Easter Sunday night with some relatives that were down from Chicago, and I've seen this again tonight, and it's unbelievable.
 
 [02:05:47] Art Bell:  
 All right, my friend.
@@ -2357,7 +2357,7 @@ It's pretty. Pretty late.
 I'll hold while you turn it off, Amos. At least for a moment here.
 
 [02:23:35] Caller 29 (Amos):  
-I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I've followed this this business quite well. And I think if you only had on the person that I don't need to mention him, but he's the black adventure had on one day about three or four weeks ago.
+I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I've followed this business quite well. And I think if you only had on the person that I don't need to mention him, but he's the black adventure had on one day about three or four weeks ago.
 
 [02:23:53] Art Bell:  
 Yeah.
@@ -2885,7 +2885,7 @@ Yeah, but I mean,
 Second
 
 [02:41:08] Art Bell:  
-Time. Collectively, you understand? All Right, I got to run. Thank you very much for the call. From in Ukiah, Dave says, “Art, I have had an artificial heart valve made of titanium. I've had it for a year and a half now, and and now I've developed a taste for WD-40.” That's an ugly thought, Dave. How do you take it, Dave? Do you squirt it, or use one of the spray bottles and just sort of slosh it around in your mouth and swallow? To answer the question of the people in the chat room right now on AOL. Yes, it is me. Every now and then I just pop in there. If you would like to join us, feel free. America Online. Go to keyword. You know, you check keyword up there at the top, and just type in Art Bell, my name. It'll take you to a place called the ParaScope Area, and you just click on the Grassy Knoll chat room. The Grassy Knoll chat room. I've always thought that was a particularly intriguing name for a chat room, the Grassy Knoll. And I am in there presently. Every now and then I just pop in, you know, and whenever I do, there is an immediate great argument about whether it's really Art Bell or not. Yes, it's really me. So if you'd like to join us and you're on AOL, that's that's where you go. The way you get there is just keyword, just type in my name and then click on the Grassy Knoll chat room, and there you'll be.
+Time. Collectively, you understand? All Right, I got to run. Thank you very much for the call. From in Ukiah, Dave says, “Art, I have had an artificial heart valve made of titanium. I've had it for a year and a half now, and and now I've developed a taste for WD-40.” That's an ugly thought, Dave. How do you take it, Dave? Do you squirt it, or use one of the spray bottles and just sort of slosh it around in your mouth and swallow? To answer the question of the people in the chat room right now on AOL. Yes, it is me. Every now and then I just pop in there. If you would like to join us, feel free. America Online. Go to keyword. You know, you check keyword up there at the top, and just type in Art Bell, my name. It'll take you to a place called the ParaScope Area, and you just click on the Grassy Knoll chat room. The Grassy Knoll chat room. I've always thought that was a particularly intriguing name for a chat room, the Grassy Knoll. And I am in there presently. Every now and then I just pop in, you know, and whenever I do, there is an immediate great argument about whether it's really Art Bell or not. Yes, it's really me. So if you'd like to join us and you're on AOL, that's where you go. The way you get there is just keyword, just type in my name and then click on the Grassy Knoll chat room, and there you'll be.
 
 [02:43:10] Art Bell:  
 Wildcard line, you're on the air. Good morning.
@@ -3119,7 +3119,7 @@ Why?
 Well, I guess it means déjà vu, maybe. Ah, see, and then the other one is.
 
 [02:51:54] Art Bell:  
-Well, that's that's the answer to the riddle. Déjà vu.
+Well, that's the answer to the riddle. Déjà vu.
 
 [02:51:57] Caller 34 (Joe):  
 I don't know. I don't know. What did I come up with?

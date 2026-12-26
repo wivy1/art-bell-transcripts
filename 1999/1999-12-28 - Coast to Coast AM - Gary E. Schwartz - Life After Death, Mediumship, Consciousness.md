@@ -104,7 +104,7 @@ Yeah, that's a lot of wind.
 And it was hot, up in the seventy-five. For this time of year, it's very unusual.
 
 [00:34:07] Art Bell:  
-Well, look, weather everywhere right now, sir, is totally back-asswards. I'm telling you, it's-it's wrong. Something is changing, and not slowly, but quickly.
+Well, look, weather everywhere right now, sir, is totally back-asswards. I'm telling you, it's wrong. Something is changing, and not slowly, but quickly.
 
 [00:34:17] Caller 2:  
 Yeah, I'm beginning to think you have a point. I sure enjoyed hearing from your neighbors in Vermont. That was a great hour.
@@ -2006,7 +2006,7 @@ I believe he gave this example that so many people can on our planet right now c
 The collective consciousness.
 
 [02:57:48] Gary E. Schwartz:  
-Yes. Okay. Well, let me tell you what what the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's it's it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're we're we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
+Yes. Okay. Well, let me tell you what what the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
 
 [02:59:04] Art Bell:  
 Yeah, I've got a break in here.

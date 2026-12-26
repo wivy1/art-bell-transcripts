@@ -1549,13 +1549,13 @@ Okay. Well, right now, you can take your risk for cancer and heart disease down 
 Wow!
 
 [02:08:24] Ronald Klatz:  
-That's, that's, that's for starters. Now that's if you if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from eight to thirteen years to your expected lifespan. That's available right now.
+That's for starters. Now that's if you if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from eight to thirteen years to your expected lifespan. That's available right now.
 
 [02:08:45] Art Bell:  
 You're saying that can be done now.
 
 [02:08:46] Ronald Klatz:  
-That can be done immediately, and it has been done in thousands of patients. Our patients test out biologically. There's there's a thing called a biomarker biomatrix test, which is hundreds of laboratory and physical examination tests that measure one's chronological versus biological age. You see, you're not as old as how many candles there are on your birthday cake. You're really how you're as old. You're only as old as how many miles are on the odometer. And we now have a series of tests that can measure that. Can measure your biological aging versus your chronological aging. For example, I'm 44 years of age. The last time I checked myself, I tested out at age 33. Okay,
+That can be done immediately, and it has been done in thousands of patients. Our patients test out biologically. There's a thing called a biomarker biomatrix test, which is hundreds of laboratory and physical examination tests that measure one's chronological versus biological age. You see, you're not as old as how many candles there are on your birthday cake. You're really how you're as old. You're only as old as how many miles are on the odometer. And we now have a series of tests that can measure that. Can measure your biological aging versus your chronological aging. For example, I'm 44 years of age. The last time I checked myself, I tested out at age 33. Okay,
 
 [02:09:30] Art Bell:  
 practicing on yourself, huh?
@@ -1636,7 +1636,7 @@ I've got you.
 Not just because, as it were, I'm a, quote, “card-carrying Catholic,” but for serious theological reasons. I obviously had hoped you might say to have this considered under the context of some of the recent programs, it happens I didn't get through until tonight, but it was a subject that was referenced, so I thought it was relevant to get a call.
 
 [02:14:31] Art Bell:  
-Yeah. No, it's it's extremely relevant. Thank you. Now, now we just heard from the exact person that we were discussing in general terms earlier.
+Yeah. No, it's extremely relevant. Thank you. Now, now we just heard from the exact person that we were discussing in general terms earlier.
 
 [02:14:41] Caller 2:  
 Yes.
@@ -1885,7 +1885,7 @@ That's correct.
 And so I always ask my guests who would like to remain, who would like to go to bed and have a good day.
 
 [02:40:10] Ronald Klatz:  
-Well, Art, I'm always up for being on your show. I it's it's it's a big kick for me, and I really appreciate your audience. They're they're they're they're far forward thinkers, and it's hard to find another audience like this anywhere in the media.
+Well, Art, I'm always up for being on your show. I it's it's it's a big kick for me, and I really appreciate your audience. They're far forward thinkers, and it's hard to find another audience like this anywhere in the media.
 
 [02:40:24] Art Bell:  
 That's true.
@@ -1938,7 +1938,7 @@ The only catch is we would like to link it to enlightenment, so that it becomes 
 Yes. Well. All right. Then this question: How do your guests feel that religion and spirituality will be affected by the existence or the use of anti-aging technology? Will there be a backlash by the traditional mainstream religions? So will be people become more spiritual, or would they tend to become less so? Doctor Howard, this is your your yeah, right.
 
 [02:46:53] Vernon A. Howard:  
-This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand, or to grotesque extremes of materialism on the other.
+This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand, or to grotesque extremes of materialism on the other.
 
 [02:47:48] Art Bell:  
 Yes.
@@ -2416,7 +2416,7 @@ Well, I don't know how to respond other than the belief that as people gain more
 Well, we're actually trained against that. I mean, we we are absolutely mind conditioned against that. We are trained to be productivity is everything, but climbing socially and financially, it's everything.
 
 [03:19:06] Ronald Klatz:  
-Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there 20 years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another 50 years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this this utopian vision is achievable.
+Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there 20 years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another 50 years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this utopian vision is achievable.
 
 [03:19:56] Art Bell:  
 All right, west of the Rockies, without a lot of time, you're on the air with Doctor Klatz and Doctor Howard. Hello,

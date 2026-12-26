@@ -467,7 +467,7 @@ And that would be the last thing I would ever do. As you know, I've ceased these
 Rocket Man is actually how he answered the telephone when I called a couple minutes ago, so I thought I'd pull this one out. So he said, "Rocket Man." His name is Ky Michaelson, and here's a little info on Ky. Speed and danger have always fascinated Ky Michaelson since attempting to fly as a child. Get this, folks! By leaping off a hill with two ironing boards attached to his bike. I never thought of that. Sending his best friend off the top of Toronto's soaring CN Tower. Ky has broken a multitude of records and almost every bone in his body, performing daring performing daring feats of all sorts, rigging hundreds of stunts and special effects with his diversified background. Ky regarded as one of the most creative stuntman in the television and motion picture industry today. A native of Minnesota, his professional career began by the age of 15 when he got behind the wheel of the first race car. For the next 15 years, he went on racing motorcycles, dragsters, rocket-powered cars, snowmobiles. He's set 72 national and international speed records. He's become the highest-paid drag racer in the country. In addition, Ky also pioneered the new development of rocket-powered engines. Racing one of his specially designed vehicles, Kitty O'Neil raced 1,320 feet in only 3.72 seconds. Oh my God! Officially traveling at 396 miles an hour in 3.72 seconds. Ky's penchant for rockets extended well beyond the world of racing. He put his rocket engines on everything from roller skates to canoes. His work in this area led to the nickname " Rocket Man," and a coveted file in the Smithsonian for his developments to hydrogen peroxide rocket racing. His most you know he built. Do you remember that wonderful movie, *October Sky*? Oh God, what a great movie that was! He built all the rockets for *October Sky*. His most memorable stunt, one that resembled his childhood flying fiasco, took place at the world's tallest freestanding structure. Dar Robinson, Hollywood's number one stunt man, was featured in ABC's 60 Minutes special titled *The World's Most Spectacular Stuntman*. Ky was responsible for designing all of those stunts. After countless tests, weather interferences, and sleepless nights, Ky sent his friend off the top of the CN Tower in Toronto to catch Dar's 1,200-foot fall. As he neared the ground, Ky included a 1/8-inch steel cable. How dangerous was Ky's most spectacular stunt? While less than one minute after Robinson safely touched the ground, the wind, the wind snapped the cable. He formed a company in 1969 called Hollywood Stunt Masters, with over 30 years' experience as a stuntman, stunt coordinator with special effects. He's worked with shows like Live, Live and Die in L.A., Stick, Drop Dead Fred, Sharky's Machine, Purple Haze, Catch Me If You Can, The Bridge Scanners, Three, Seventeen Times on That's Incredible Live, The World's Greatest Stunts, The Ultimate Challenge, Superstunt One and Two, World's Most Spectacular Stuntman, America's Most Wanted, Unsolved Mysteries. Also a member of the Stuntman's Hall of Fame, currently Ky is the Program Director and Launch Director of Civilian Space eXploration Team, CSXT. The CSXT team is going to be the first of a number of civilian-based groups that are going to attempt to send a rocket into space and have it return to Earth safely with a full recovery. Ky Michaelson coming right up.
 
 [00:50:08] Art Bell:  
-Well, that's some introduction. Here's here's Ky Michaelson, Rocket Man, huh? That's how you answered the phone, right?
+Well, that's some introduction. Here's Ky Michaelson, Rocket Man, huh? That's how you answered the phone, right?
 
 [00:50:14] Ky Michaelson:  
 Yeah, that's it, Art. How you doing?
@@ -488,7 +488,7 @@ Only when I hit the jump.
 The jump?
 
 [00:51:39] Ky Michaelson:  
-Yeah. Well, yeah. See, because we built a we built a little curve into the the hill that we went off of, you know.
+Yeah. Well, yeah. See, because we built a we built a little curve into the hill that we went off of, you know.
 
 [00:51:46] Art Bell:  
 In other words, you were going down a hill.
@@ -671,7 +671,7 @@ And and then have the police waiting for you on the other end.
 Yeah, well, we start talking a little bit further out about our project we just launched in June, or where we had a launch, but we had to scrub because of the winds of the Black Rock. Well, we'll talk a little bit more about the federal government. You'll find out it's a pretty tough deal.
 
 [00:58:10] Art Bell:  
-Well, that's that's what this fellow up in Oregon is says a tough deal, and he might as well just go and do it and accept the consequences. And it's a once in a lifetime thing, so he's going to do it. Question is, do you think he's going to if he does it, is he going to live or is he going to die?
+Well, that's what this fellow up in Oregon is says a tough deal, and he might as well just go and do it and accept the consequences. And it's a once in a lifetime thing, so he's going to do it. Question is, do you think he's going to if he does it, is he going to live or is he going to die?
 
 [00:58:24] Ky Michaelson:  
 Well, I'll tell you what, he better have a pretty good test program because I I myself I'm willing to bet any amount of money with anybody on that deal that he will never do it. And I mean, I wish him luck, but I just don't. I just don't believe he's going to do it. When he really gets right down to doing it, I don't think he'll do it. You know, I think he'll sell a lot of toys by the time it's over with. But launching that rocket, I don't believe it. I looked at the design a number of times when he first started.
@@ -692,7 +692,7 @@ Oh yes, yes. In the right direction too, by the way. But I wish him luck. I'm ju
 Are you referring to the one where he made the jump that didn't go? Yeah, the Snake Canyon. Snake Canyon. Yeah, he came down about midway, right?
 
 [00:59:37] Ky Michaelson:  
-Yeah, but you know, if that was done, that would probably been the the easiest and most safe. If done right, it would been the easiest and the safest jump he ever made.
+Yeah, but you know, if that was done, that would probably been the easiest and most safe. If done right, it would been the easiest and the safest jump he ever made.
 
 [00:59:44] Art Bell:  
 Usually, stunt people aren't taking as much of a personal risk as they would have the public believe. In other words, they've usually tested this kind of thing out, test
@@ -988,7 +988,7 @@ Right. That he should be worried. I wish him luck. I, you know, I they were talk
 I heard a story that you saw apparently some junked rocket being trucked out of Edwards Air Force Base, and did you really like stop the driver and pay him off and take it home? Or
 
 [01:14:30] Ky Michaelson:  
-That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over 3,000 miles an hour. They also had another plane that was just like it. It was made to carry this this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled 275 bucks, $300, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
+That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over 3,000 miles an hour. They also had another plane that was just like it. It was made to carry this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled 275 bucks, $300, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
 
 [01:15:16] Art Bell:  
 Oh, yeah, yeah, sure. No, wait a minute. What was this trucker going to do with the rocket?
@@ -1083,7 +1083,7 @@ And what did Dar have to say about all this? I mean, after?
 Well, you got to realize that he just. Cathy Lee Crosby said to him right after he did the stunt. He says, " Well, what do you think was different? What do you think how how was?" He says, " I thought I was going to die." You know, because he really thought he was going to die. That, for if I can tell you a little bit about that, that night before the the jump, I went up to his room and I said, " Dar, says, how do you feel about the stunt?" He says, " Guy, I don't know." And so I said, " I tell you, because he was my best friend at the time, and I told him, I says, Dar, I'll tell you what, I'll go up there tonight and shove the equipment over the side of the building, and he said, " You do that for me." I said, " You're my buddy." I said, " It's not worth it," and he says, " Well, I'll think about it." So the next morning, we met down at six o'clock in the morning to rig the harness up, and nobody in the whole team said nothing. It was very, very quiet, and we put the harness on them and balanced them up. We went up this elevator, and when we were taking them up the elevator, I actually felt like I was taking somebody to his death and death roll.
 
 [01:20:39] Art Bell:  
-So it's like it sounds like the the crew thought he was going to die too.
+So it's like it sounds like the crew thought he was going to die too.
 
 [01:20:41] Ky Michaelson:  
 It was it was a scary deal, and so anyways, the CN Tower's big curved building up on top, and the director hollers action, and Dar and I start coming into the frame of the camera, and before we got there, Dar grabs me by the shoulder, and he says to me, " Ky, if I bounce, I want every camera out there busted. I don't want to be on the front page of nobody's paper. And I says, Dar, what are you saying? What are you saying, Dar? And I stand. And of course, that director's going action, action, because they're rolling film and it's very expensive. So, anyways, I take about two more steps, and he says, " I'll tell you what. If performing a autopsy on me if I hit, they're going to find sand in my eyes. Going to keep my eyes open till I hit the ground." And when he told me that, by the time we came into the the camera frame, I mean, I was shaking. I was shaking more than him. And he sat on the edge of the building, and he says, " Ky, I love you guys." And he jumped. I didn't think he was going to jump, and he jumped. And what had happened was, is this device, this cam device that I told you.
@@ -1203,7 +1203,7 @@ High heels. Ky Michaelson, hold it right there. All right, we're going to take a
 Guilty
 
 [01:29:20] Art Bell:  
-Well, I found it, the Big Kahuna. Here it is. Let's see, it weighs 55 pounds. Its diameter is 11 feet 41 inches. It's it's 19 feet 7 inches tall. That's perfect. It's got three fins. And you can read all about it as Big Kahuna, and that just go oh so well in my front yard. It's according to his website, $875. That that one's going right out front, baby, right out front. I'm Art Bell. My guest is Ky Michaelson. He'll be right back.
+Well, I found it, the Big Kahuna. Here it is. Let's see, it weighs 55 pounds. Its diameter is 11 feet 41 inches. It's 19 feet 7 inches tall. That's perfect. It's got three fins. And you can read all about it as Big Kahuna, and that just go oh so well in my front yard. It's according to his website, $875. That that one's going right out front, baby, right out front. I'm Art Bell. My guest is Ky Michaelson. He'll be right back.
 
 [01:32:19] Art Bell:  
 Once again, here is Ky Michaelson. Ky, welcome back. How you doing there? I'm doing just fine. And now, listen. I'm told that you are getting ready to or preparing to launch a rocket actually out of the atmosphere, actually into space. Can you tell us about that?
@@ -1323,7 +1323,7 @@ Well, of course they do. And now, and they normally we would call down to Reno a
 Wow.
 
 [01:39:40] Ky Michaelson:  
-And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
+And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
 
 [01:40:29] Art Bell:  
 It all, I mean, pushing through the red tape and all the rest of this to get-I mean, why in the world do you actually want to be the first private citizen to put a rocket into space? Why? Well, you
@@ -1407,7 +1407,7 @@ They don't allow me. I cannot go to any other country and do it because as Ameri
 Yeah, I know, but you wouldn't be launching from this country. You'd be launching from 12 miles out or even some other foreign
 
 [01:45:44] Ky Michaelson:  
-Nation. So they've taken technology, I'm telling you that's that's what it's about, and it makes no sense at all. You know, says I'm an American, I'm a proud American. You know, this thing that we're doing, this premier space shot 2002. You know, if we don't do it, another country's going to do it. It's you know, it's like back when we got caught with our pants down when Sputnik went out. We could have done that, no, because you know, I mean, goes all the way back to Goddard. You know, I mean, Goddard. You know, the the father of liquid motors. I mean, our country, you know, our government wouldn't listen to him at first. He just thought he was some kind of coupe plane out in his backyard. You
+Nation. So they've taken technology, I'm telling you that's what it's about, and it makes no sense at all. You know, says I'm an American, I'm a proud American. You know, this thing that we're doing, this premier space shot 2002. You know, if we don't do it, another country's going to do it. It's you know, it's like back when we got caught with our pants down when Sputnik went out. We could have done that, no, because you know, I mean, goes all the way back to Goddard. You know, I mean, Goddard. You know, the father of liquid motors. I mean, our country, you know, our government wouldn't listen to him at first. He just thought he was some kind of coupe plane out in his backyard. You
 
 [01:46:18] Art Bell:  
 Know, you know, I'm actually old enough to remember listening to the terrifying beeps that they were playing on the radio, saying this was from an orbiting Russian space satellite.
@@ -1605,13 +1605,13 @@ Old. No, yeah, old too soon and smart too late. How's
 That one sound? That's probably right. Yeah. Do you? By the way, what what happened to your? Is Kai still? Not not. He died. Kai Darns. He still alive?
 
 [01:57:09] Ky Michaelson:  
-No, he was killed in an accident right after right after doing a stunt in the movie. It was just a a weird deal. He was working on the Million Dollar Mystery, and after he'd done some major stunts, they were taking a break and get ready to go home. And the director came over to him and said, "You know, as soon as you're done, we need three motorcycles to drive by a fixed camera, and then take a left." And when he did it, there was three bikes, and he got squeezed off, and he went off the side of a cliff.
+No, he was killed in an accident right after right after doing a stunt in the movie. It was just a weird deal. He was working on the Million Dollar Mystery, and after he'd done some major stunts, they were taking a break and get ready to go home. And the director came over to him and said, "You know, as soon as you're done, we need three motorcycles to drive by a fixed camera, and then take a left." And when he did it, there was three bikes, and he got squeezed off, and he went off the side of a cliff.
 
 [01:57:36] Art Bell:  
 Oh
 
 [01:57:36] Ky Michaelson:  
-My! And he just broke his leg and some internal injuries that he had. But the ambulance had just left, and the chopper had just left, and as it turned out, the ambulance thought they were going to come back, and the chopper thought they were going to come back. Neither one came back, and he bled to death in an hour and forty-five minutes. It was horrible. Oh God! He was my best, best, beloved, dear friend, you know, and it just tore my heart out for years. That's why. So, my wife, my wife's my best friend now, but back then, you know, it just killed me. You, Dar faced, you know, life. I mean, death so many times, and I was right there with him, you know, and his hand, his life was in my hands on on a number of occasions. And you become very close to a person when you get like that. I mean, he thoroughly trusted me, and I trusted him.
+My! And he just broke his leg and some internal injuries that he had. But the ambulance had just left, and the chopper had just left, and as it turned out, the ambulance thought they were going to come back, and the chopper thought they were going to come back. Neither one came back, and he bled to death in an hour and forty-five minutes. It was horrible. Oh God! He was my best, best, beloved, dear friend, you know, and it just tore my heart out for years. That's why. So, my wife, my wife's my best friend now, but back then, you know, it just killed me. You, Dar faced, you know, life. I mean, death so many times, and I was right there with him, you know, and his hand, his life was in my hands on a number of occasions. And you become very close to a person when you get like that. I mean, he thoroughly trusted me, and I trusted him.
 
 [01:58:22] Art Bell:  
 He bled to death. I mean, from an external injury, his leg, or from some internal injury.
@@ -1647,10 +1647,10 @@ Well, there was a what happened was they were going to recreate an accident wher
 Oh, you mean just boom down into
 
 [01:59:40] Ky Michaelson:  
-The yeah, right? There was an area where there was you know the where the water was bubbling and coming up there, and so it was real thin ice. He went through it, and they brought a stunt man from California to do it. And as it turned out, he says I tried to light myself on fire to do this. He came back and he got so cold, it was you know well over ten below, and so anyways, I end up doing the stunt, and I'll tell you when I hit that water, you know, the the snowmobile just ripped right out of my hands, and then the first thing you do, of course, is take a big gulp of that cold water. It's kind of like eating ice cream, you know, cold ice cream, and the top of your brain froze. You know, that was pretty crazy.
+The yeah, right? There was an area where there was you know the where the water was bubbling and coming up there, and so it was real thin ice. He went through it, and they brought a stunt man from California to do it. And as it turned out, he says I tried to light myself on fire to do this. He came back and he got so cold, it was you know well over ten below, and so anyways, I end up doing the stunt, and I'll tell you when I hit that water, you know, the snowmobile just ripped right out of my hands, and then the first thing you do, of course, is take a big gulp of that cold water. It's kind of like eating ice cream, you know, cold ice cream, and the top of your brain froze. You know, that was pretty crazy.
 
 [02:00:23] Art Bell:  
-I just, I, I, I really would love to understand the the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes a person like you? I
+I just, I, I, I really would love to understand the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes a person like you? I
 
 [02:00:39] Ky Michaelson:  
 Have a picture of my great uncle coming off a ski jump in nineteen hundred and five on a bicycle. If you go on my website, you'll see
@@ -1809,7 +1809,7 @@ Well, they do when you go to apply for a license.
 Yeah, but of course they would argue you're not going to be launching only over your property.
 
 [02:07:53] Ky Michaelson:  
-Well, there's you know I mean there's there's areas. Okay, what about launching out into the ocean?
+Well, there's you know I mean there's areas. Okay, what about launching out into the ocean?
 
 [02:07:57] Art Bell:  
 You know, yeah, you would think that'd be all right.
@@ -1827,7 +1827,7 @@ Again, you still have to go through the space transportation department, and the
 Those areas not all that far from me that you could here in Nevada, where you could, I think, safely launch.
 
 [02:08:35] Ky Michaelson:  
-Well, the thing is, is a note that they have never licensed an amateur to do that. You know, I mean, they just haven't been licensed. I mean, there was a you know there was a project years ago where they they used you know I mean government propulsion system and stuff a group of people down in Texas that that that launched a rocket, but you know that's that's back before the laws came in. In 1984, the Space Transportation Department, I mentioned, was put into place, and that's when the laws came in. Where they, you know, before it was pretty free-you go do what you want to do. You know, it's just like when cars first came out; you didn't need a driver's license. And now they've got it so restricted that it restricts everybody. I mean, it's absolutely ridiculous. You think that the government would, you know, want the private sector to get involved and to do it
+Well, the thing is, is a note that they have never licensed an amateur to do that. You know, I mean, they just haven't been licensed. I mean, there was a you know there was a project years ago where they they used you know I mean government propulsion system and stuff a group of people down in Texas that that that launched a rocket, but you know that's back before the laws came in. In 1984, the Space Transportation Department, I mentioned, was put into place, and that's when the laws came in. Where they, you know, before it was pretty free-you go do what you want to do. You know, it's just like when cars first came out; you didn't need a driver's license. And now they've got it so restricted that it restricts everybody. I mean, it's absolutely ridiculous. You think that the government would, you know, want the private sector to get involved and to do it
 
 [02:09:21] Art Bell:  
 Cheaper? If you couldn't get enough get through the red tape to launch into space, and yet you were ready to launch into space,
@@ -1926,7 +1926,7 @@ Absolutely. And I'm a big kid too. I played with all the same toys you guys did 
 Fun stuff.
 
 [02:16:24] Caller 5:  
-Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport, and it's level to put that sucker in. I wonder what your opinion on on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
+Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport, and it's level to put that sucker in. I wonder what your opinion on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
 
 [02:16:58] Art Bell:  
 Yeah, I was pretty far off
@@ -2121,7 +2121,7 @@ Oh, excellent. Also, have you considered launching from Indian reservation, to s
 Having. You know, I've had that in the back of my mind. As a matter of fact, it's something I haven't gotten into. But who knows? You know, maybe I don't know. It's a that's a possibility. It's a it's a real good possibility. I you know I've driven by them and I I thought to myself, I wonder if you know. But we've gotten you know we've gotten our license now. And well, I'm just saying, is the difficulty of that for others to follow because that's my whole thing. What I'm all done. What I'm hoping is we're going to open up the doors for other people to follow through. And and and you know that's what it's all about. Then I can sit in my chair and watch somebody else do what what we're doing. But
 
 [02:25:25] Art Bell:  
-All right, here's here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
+All right, here's a question for you, Ky. You know, other than the man in Oregon, What about the prospect of launching a person, a person, to some great altitude, or even to low Earth orbit, or something of that magnitude? I mean, how far away? We're talking about payloads here, I suppose. But how far away? Once you launch something into low Earth orbit, would you be from launching a person? I mean,
 
 [02:25:54] Ky Michaelson:  
 It's doable. We the government we do it all the time. It's just what it's going to cost is, you know, it's kind of like altitude. It costs money. How high do you want to go? And when you get in there, of course, everything has to get bigger. I mean, you got more fuel, and you got more weight, so you got to have more fuel. It's it goes on and on and on. And I mean, but it's a doable thing. And guess what? Some people will be doing that in the near future, and you know, won't be long. You know, before we have the, I mean, actually, where you can actually take a ride in the space. I mean, the kids out there that are five, six years old, it's going to be, it's going to be a common occurrence by the time they're adults to be able to go in the space, take rides in the space. That's
@@ -2133,7 +2133,7 @@ Something to
 See. It's going to be it's going to happen, and believe me, the civilians are going to be the ones that are
 
 [02:26:41] Art Bell:  
-Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I, I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I I don't know if I certainly believe that, but I I kind of halfway believe it. I I can't explain why we've quit the way we have.
+Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I I don't know if I certainly believe that, but I I kind of halfway believe it. I I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
 I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
@@ -2547,7 +2547,7 @@ Yeah. Boy, if now that I'm talking about, I feel every break in my body.
 You see, there you are, and so you know when a rainstorm approaches, you just must be a total wreck.
 
 [02:46:37] Ky Michaelson:  
-Yeah, getting out of bed in the morning. You know, some of the the worst injuries that I have that's still bothering me are my broken toes.
+Yeah, getting out of bed in the morning. You know, some of the worst injuries that I have that's still bothering me are my broken toes.
 
 [02:46:44] Art Bell:  
 Toes, yeah. Oh,
@@ -2583,7 +2583,7 @@ How good job?
 How much money? I'm just being really bottom line here. I mean, if a person goes successfully into a stunt career, what kind of money can they expect to make today?
 
 [02:47:25] Ky Michaelson:  
-Well, you know, it's a really specialized thing. There's there's some deals out there. I mean, you can live very well. I mean, you you could become a millionaire from being a stunt man. You know, I mean, these full time guys, they make a tremendous amount of money that are locked in there.
+Well, you know, it's a really specialized thing. There's some deals out there. I mean, you can live very well. I mean, you you could become a millionaire from being a stunt man. You know, I mean, these full time guys, they make a tremendous amount of money that are locked in there.
 
 [02:47:39] Art Bell:  
 Have you have you become a millionaire?
@@ -2625,7 +2625,7 @@ And the Corvette, yeah, and and the Corvette, and the hot rods, and the all the 
 Well, that's why I'm going to be ordering your Big Kahuna.
 
 [02:49:12] Ky Michaelson:  
-Yeah, well, that's that's good,
+Yeah, well, that's good,
 
 [02:49:13] Art Bell:  
 Great. Because what else is there to do with it? East of the Rockies, you're on there with Ky Michaelson. Hello.
@@ -2736,7 +2736,7 @@ Okay, not a lot of time. So go ahead. Okay,
 Yeah. me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
 
 [02:52:51] Ky Michaelson:  
-Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need at least we need at least 26 miles. So there's there's a problem there.
+Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need at least we need at least 26 miles. So there's a problem there.
 
 [02:52:59] Art Bell:  
 26 miles. Yep. So that means probably you end up talking to the Bureau of Land Management because they're the kind of people out here in Nevada who's got that kind of land.

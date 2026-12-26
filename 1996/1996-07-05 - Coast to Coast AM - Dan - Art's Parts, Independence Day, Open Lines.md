@@ -40,7 +40,7 @@ Yes.
 And if you dip it in there for two minutes, it should be a pretty good photograph. If you dip it in there for like two seconds, it'll come out yellowed and almost looking like it's been.
 
 [00:24:30] Art Bell:  
-Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they they frankly looked exactly like this photograph in terms of the the yellowed oldness, almost identical.
+Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they they frankly looked exactly like this photograph in terms of the yellowed oldness, almost identical.
 
 [00:24:51] Caller 1:  
 Putting it in the fixer solution for about two seconds will will do almost the same thing. Does does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
@@ -244,7 +244,7 @@ I've got the entire article right here that that was in Fate Magazine.
 I thought this happened a couple days ago or something.
 
 [00:32:40] Art Bell:  
-No. The the recent aspect to it is it just got to me.
+No. The recent aspect to it is it just got to me.
 
 [00:32:45] Caller 4:  
 Ah.
@@ -478,7 +478,7 @@ Right. And you have been in contact significantly with Linda Howe.
 Yes, I have. I've been in long conversations with Linda.
 
 [00:45:05] Art Bell:  
-By the way, Linda will give a report this coming Sunday. But they've done a polished cross section of the the bismuth, magnesium, zinc, and I can't give you the exact figures. But the magnesium is 97%, 98%, something like that. The zinc varies from about 6 to 7%, and the bismuth is pure. And with all the people we've talked to, Dan, nobody, nobody has the slightest idea what this is, how to make it, or what it would be used for. But you have some hints in that direction, don't you?
+By the way, Linda will give a report this coming Sunday. But they've done a polished cross section of the bismuth, magnesium, zinc, and I can't give you the exact figures. But the magnesium is 97%, 98%, something like that. The zinc varies from about 6 to 7%, and the bismuth is pure. And with all the people we've talked to, Dan, nobody, nobody has the slightest idea what this is, how to make it, or what it would be used for. But you have some hints in that direction, don't you?
 
 [00:45:46] Dan:  
 Yeah, I have actually quite a few. I was involved over a seven-year period as basically a research physicist with the Air Force, and I worked out of two locations primarily, one being Wright-Patterson Air Force Base, the other one being Edwards Air Force Base. And as a part of my responsibilities, I was given quite often, or I was asked to perform quite often, reverse engineering tasks.
@@ -641,7 +641,7 @@ Huh. When you say lifting body, can you can you give us any more than that? Lift
 [00:54:51] Dan:  
 Well, basically, I'll try to use simpler terms. A lifting body could be considered an airfoil, or something that would could be used in the atmosphere to create lift, such as in an aircraft, a powered aircraft.
 
-The reason I referred to the material from a lifting body is some of the tests that I was able to conduct over a two-week period with the the material itself. Bismuth is a very, as I call it, phenomenal product that hasn't been discussed virtually at all in the aerospace industry, or in a good portion of the publications.
+The reason I referred to the material from a lifting body is some of the tests that I was able to conduct over a two-week period with the material itself. Bismuth is a very, as I call it, phenomenal product that hasn't been discussed virtually at all in the aerospace industry, or in a good portion of the publications.
 
 [00:55:33] Art Bell:  
 Well, there's a very interesting aspect to this, Dan. There was a lot of discussion about bismuth in the early '70s, and there were a number of scientific papers published, leading in the directions of discussion with regard to its anti-gravitic nature, and so forth and so on. And then all of a sudden, all papers and all information on bismuth simply disappeared and stopped being published, and there hasn't been anything since. And everybody we're talking to is incredibly tight-lipped about it.
@@ -656,7 +656,7 @@ That's right.
 By the name of Wallace, and Wallace worked for General Electric, and he produced a series of patents that basically proved, in a in a small scale type setup. He had a the the the the information provided on his patents is basically what I would consider test equipment, the way he had designed it and tested it. But he was pretty much able to prove that there's some very interesting properties that go with bismuth, and this this is all in the public information. There's certainly nothing classified about it. Anybody can pick these patents up and look at them.
 
 [00:56:56] Art Bell:  
-All right, Dan. We don't have much time before the bottom of the hour, but I want to ask you this, Dan. I'm perfectly willing to let you give your name on the air, your full name, if you want to. The best you say in this fax, your concern for your safety and your wife and children, and I don't blame you. The the reason I've gone public with this the way I have, and the reason Linda has, is for exactly that purpose. In other words, once you're public, if you're not giving away government secrets, which you are not, then you are safe. When you're not public, you're not so safe. Things can happen, and that's why I called you to give you the opportunity to go public. So you be as public, Dan, as you want to be.
+All right, Dan. We don't have much time before the bottom of the hour, but I want to ask you this, Dan. I'm perfectly willing to let you give your name on the air, your full name, if you want to. The best you say in this fax, your concern for your safety and your wife and children, and I don't blame you. The reason I've gone public with this the way I have, and the reason Linda has, is for exactly that purpose. In other words, once you're public, if you're not giving away government secrets, which you are not, then you are safe. When you're not public, you're not so safe. Things can happen, and that's why I called you to give you the opportunity to go public. So you be as public, Dan, as you want to be.
 
 [00:57:42] Dan:  
 Okay. Well, I think it might be better for me to to just go at least today with my first name.
@@ -718,7 +718,7 @@ One could theorize that you could create a situation where the magnetic fields w
 In other words, you could actually repel gravity.
 
 [01:05:14] Dan:  
-Theoretically, it might be possible. Now, Einstein says that can't be done. In all the work he did, he released the the last major release from Einstein was actually in 1929 when he released his unified field theory, which was basically pulled back quite early after he had released it because he saw some major holes in that. And there were probably two holes that I can think of. One of it was in that time period, there was very little known about electron spin, or actually how the how the electrons spin in their orbits, and that would have had to been considered in his unified field theory. And I'm sure it wasn't. So to correct his unified field theory for that, it would take it would not be a simple job to rewrite the the work itself. In fact, it would be a very arduous task to rewrite the electric field theory. But another portion of it is one of the things that's always remained constant since Newton's time is that gravity is a fixed value. It has a fixed gravity has a certain fundamental basis that's supposedly not changeable.
+Theoretically, it might be possible. Now, Einstein says that can't be done. In all the work he did, he released the last major release from Einstein was actually in 1929 when he released his unified field theory, which was basically pulled back quite early after he had released it because he saw some major holes in that. And there were probably two holes that I can think of. One of it was in that time period, there was very little known about electron spin, or actually how the how the electrons spin in their orbits, and that would have had to been considered in his unified field theory. And I'm sure it wasn't. So to correct his unified field theory for that, it would take it would not be a simple job to rewrite the work itself. In fact, it would be a very arduous task to rewrite the electric field theory. But another portion of it is one of the things that's always remained constant since Newton's time is that gravity is a fixed value. It has a fixed gravity has a certain fundamental basis that's supposedly not changeable.
 
 [01:06:24] Art Bell:  
 Right.
@@ -886,7 +886,7 @@ Well, you know that's interesting. That's what my roommate and I discussed. It w
 Sure.
 
 [01:14:23] Caller 7 (Gordon):  
-You know the the thing is, if if somebody was to break into your house and then they get caught, I don't think the police are going to care one way or the other if they were there to read you a bedtime story or there to kill you. I think the point is they broke in, and you really give a lot of slack to these people that you know. I mean, it's cool that they dig Bill Clinton, I guess, but you know you got to just learn when to. By the way, it's not the Republicans that put the name gate behind everything; it's the media. Media,
+You know the thing is, if if somebody was to break into your house and then they get caught, I don't think the police are going to care one way or the other if they were there to read you a bedtime story or there to kill you. I think the point is they broke in, and you really give a lot of slack to these people that you know. I mean, it's cool that they dig Bill Clinton, I guess, but you know you got to just learn when to. By the way, it's not the Republicans that put the name gate behind everything; it's the media. Media,
 
 [01:14:54] Art Bell:  
 No, that's right.
@@ -976,7 +976,7 @@ Okay, so I can trust in your judgment that this guy is legitimate.
 As best as I've been able to determine, yes.
 
 [01:18:27] Caller 8 (Tim):  
-Okay, you know, I was watching on CSPAN today the the convention for the Libertarian Party.
+Okay, you know, I was watching on CSPAN today the convention for the Libertarian Party.
 
 [01:18:34] Art Bell:  
 Ron, or not
@@ -1248,13 +1248,13 @@ Pretty average, boy.
 Yeah.
 
 [01:36:30] Art Bell:  
-You're really one of the few and the the disgusted. I haven't heard too many like that. Most most people have been very excited.
+You're really one of the few and the disgusted. I haven't heard too many like that. Most most people have been very excited.
 
 [01:36:38] Caller 12 (Dave):  
 I'll be honest with you. It goes from exciting, scientific, to love scenes, and back and forth.
 
 [01:36:44] Art Bell:  
-You got have love scenes. I mean, if the end of the world is coming-not that I know that it is-but if it it's coming, I mean, there's gonna be a lot of love scenes.
+You got have love scenes. I mean, if the end of the world is coming-not that I know that it is-but if it's coming, I mean, there's gonna be a lot of love scenes.
 
 [01:36:51] Caller 12 (Dave):  
 Well, it's hard to get a fix on what the movie's about.
@@ -1371,7 +1371,7 @@ If you're going to Germany, I would suggest you see the German Industrial Museum
 All right, I'll see what I can do. Yes, we'll be in Germany.
 
 [01:44:50] Caller 14 (David):  
-Well, the first chance I get to call you on on your Sunday show, Dreamland.
+Well, the first chance I get to call you on your Sunday show, Dreamland.
 
 [01:44:58] Art Bell:  
 Yes, sir.
@@ -1416,7 +1416,7 @@ Not armor.
 Ah.
 
 [01:45:51] Art Bell:  
-But the the coating, the the outside coating.
+But the coating, the outside coating.
 
 [01:45:54] Caller 16 (Ed):  
 Ah, the coating, because I know there's a certain type of armor called a Chobham armor, and it's used on tanks and I think on aircraft too, and it has bismuth in it as well. So it might be interesting to to check that out. But I was thinking about a couple of good candidates for an independent political party: the Chupacabra for blood sucking politicians, and the Bigfoot to stamp out government corruption.
@@ -1467,7 +1467,7 @@ Well, I mean, let's say the giving the genre the the
 For that matter, ID four is not meant to be believable. It's just meant to be entertainment.
 
 [01:48:29] Caller 17 (Pat):  
-Yeah, I know, but when you'll see what I mean. All right. Well, you'll see the the acting, especially on the male characters. The the female characters acted pretty well. Okay, but the male characters they're just a little too hokey for the for the for the.
+Yeah, I know, but when you'll see what I mean. All right. Well, you'll see the acting, especially on the male characters. The female characters acted pretty well. Okay, but the male characters they're just a little too hokey for the for the for the.
 
 [01:48:47] Art Bell:  
 All right, sir. I appreciate it. Thank you. All right. Well, we'll see. Sounded a little sexist. Female actors been okay, huh? Well, now you see what I mean. There are millions of you out there, and millions of different taste buds. So you're going to get millions of different opinions. But the fact remains, ID4 is breaking all records right now, shattering them, and I expect it will continue to do so. Will it be recognized at the end of the year by awards? I doubt it. I doubt it. Perhaps in the special effects category, but from what I've been hearing, I doubt it. They tend not to do that with science fiction movies for some reason. I don't know why. Because the American appetite for them has done nothing but grow. But you see what I mean about all the different opinions. It's kind of like when I get my mail. I get a lot of mail, hundreds and hundreds of letters per week. Probably an average of about 200 a day now. And I monitor my mail very carefully. And if there's not a mixture of criticism and praise, and I love you and I hate you, then I know something is wrong. And so I actually look for that. It's got to be there. And that's the way the public reacts to things, and that's fine. The only problem that it presents these days is when you're trying to look into something seriously. No matter what you present, there will be there'll be every flavor of opinion and criticism that you can imagine, and it tends to obscure pure research when you're trying to do it. You just do the best you can. That's all you can do. West of the Rockies, you're on the air.
@@ -2378,7 +2378,7 @@ I'm sort of fifty fifty on ID4. I thought it was an exciting film, but it was it
 Of course, it didn't pretend to be anything but Hollywood.
 
 [02:28:35] Caller 31:  
-Yeah, but but it was definitely an entertaining film, and there was quite a bit of awesome special effects. The special effects were superb. But I was going to just mention about the the guy that called, Dan.
+Yeah, but but it was definitely an entertaining film, and there was quite a bit of awesome special effects. The special effects were superb. But I was going to just mention about the guy that called, Dan.
 
 [02:28:48] Art Bell:  
 Yes.
@@ -2414,7 +2414,7 @@ So all I was saying was that he just by saying that he had been contacted earlie
 That's right, but that was intentional.
 
 [02:29:43] Caller 31:  
-Right, right. Well, anyway, I just it's I definitely think he sounded legit. It was just it's kind of scary. I lived in New Mexico for many many years, and I actually one of my best friends when I was growing up in Albuquerque. His dad worked at Sandia Labs, and he was very vehement as far as always saying no, there's absolutely no such, you know, it was a weather balloon. There was nothing, nothing to it. But I guess that's kind of the the company line.
+Right, right. Well, anyway, I just it's I definitely think he sounded legit. It was just it's kind of scary. I lived in New Mexico for many many years, and I actually one of my best friends when I was growing up in Albuquerque. His dad worked at Sandia Labs, and he was very vehement as far as always saying no, there's absolutely no such, you know, it was a weather balloon. There was nothing, nothing to it. But I guess that's kind of the company line.
 
 [02:30:07] Art Bell:  
 The company line, yeah. Well said, sir. Thanks, appreciate your call. Take care. Company line, yeah. Very well said. All right, we're going to take a break here, coming into the final stretch run, and we'll be right back. East of the Rockies, you're on the air. Top of the morning.

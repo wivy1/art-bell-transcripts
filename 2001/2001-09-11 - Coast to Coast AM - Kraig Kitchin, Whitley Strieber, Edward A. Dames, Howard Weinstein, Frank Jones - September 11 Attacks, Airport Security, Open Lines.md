@@ -2019,7 +2019,7 @@ Hi there. I'm surprised you were able to get through on the international line.
 I called the secret number of yours.
 
 [02:43:20] Art Bell:  
-Oh, okay. At the network. Oh, okay. You-you're a pilot, is that right?
+Oh, okay. At the network. Oh, okay. You're a pilot, is that right?
 
 [02:43:26] Caller 36 (Dave):  
 Yeah, I fly for an airline here in Canada in a Boeing 757.

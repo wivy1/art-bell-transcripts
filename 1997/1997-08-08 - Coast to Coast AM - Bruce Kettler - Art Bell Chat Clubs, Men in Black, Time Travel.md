@@ -2930,7 +2930,7 @@ I was a wolf.
 What was it like being a wolf?
 
 [02:15:54] Caller 21:  
-It's, it's terrifying, if as you might imagine. Well,
+It's terrifying, if as you might imagine. Well,
 
 [02:16:01] Art Bell:  
 I would imagine it has its high and low points. I mean, there are probably good things about being a wolf too.
@@ -3005,7 +3005,7 @@ Ah, Art, I think it goes without saying that I'll never be the same. I've had so
 That's something that that will always be with you and always gone at the same time. Is that about right?
 
 [02:21:15] Caller 21:  
-That's that's correct.
+That's correct.
 
 [02:21:17] Art Bell:  
 You swear this is true on your old whiskers?
@@ -3113,7 +3113,7 @@ the way things are handled-it's a very, it's a very touchy field. I mean, when y
 I'm sure he took a lot of that sort of thing. Yeah.
 
 [02:26:14] Caller 22 (Dave):  
-Yeah, but I mean, you're you're working with a loved one. You're working with somebody who people loved. With somebody's son.
+Yeah, but I mean, you're working with a loved one. You're working with somebody who people loved. With somebody's son.
 
 [02:26:22] Art Bell:  
 I always kind of thought I always kind of thought that morticians and those who worked around them put on one face, one obvious face for the relatives who are grieving, and had a very very different attitude when they were doing their everyday work. I mean, you literally cannot go through every day depressed and sad and grieving. So there's got to be a different kind of atmosphere.
@@ -3143,7 +3143,7 @@ the body is not a shell,
 but that may be it for the body. In other words, or but
 
 [02:27:28] Caller 22 (Dave):  
-this this is this is what represents the person. That's that's the thing that lots of people have to understand.
+this this is this is what represents the person. That's the thing that lots of people have to understand.
 
 [02:27:33] Art Bell:  
 I would change that to “it is what represented that person.”
@@ -3185,7 +3185,7 @@ near a pound that we could not figure out where it went, and it wasn't that we c
 Why?
 
 [02:29:16] Caller 22 (Dave):  
-And they call it the invisible weight. And it's it's scary because well,
+And they call it the invisible weight. And it's scary because well,
 
 [02:29:23] Art Bell:  
 that defies all logic. It defies.

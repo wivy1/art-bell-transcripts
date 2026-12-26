@@ -1178,7 +1178,7 @@ That's right.
 That you know there isn't anything there. So that gives you a clue to not only our denial of things, but of how long it takes people to even be made aware. I guarantee there are many teachers who aren't aware of this yet. And so I think that that's what's happening is that it's sort of gradually peeling away. A doorway may be opening, and I know that sounds incredibly new age, and I hate sounding that way, but the truth is, I don't know how else to express it.
 
 [01:39:32] Art Bell:  
-Nor do I. And that's not too agey for me. A door opening, a veil dropping. How it is? These are just words meaning roughly what you just suggested. That's a very good analogy. You know, the metal sort of wearing away, but you know if it really was that, then you would think that. No, but that is what we're getting. I, I'm quite puzzled by it all and troubled by it all too, because I don't want to think that when I die, that's what I'm going to be.
+Nor do I. And that's not too agey for me. A door opening, a veil dropping. How it is? These are just words meaning roughly what you just suggested. That's a very good analogy. You know, the metal sort of wearing away, but you know if it really was that, then you would think that. No, but that is what we're getting. I'm quite puzzled by it all and troubled by it all too, because I don't want to think that when I die, that's what I'm going to be.
 
 [01:40:07] Morgan Spence:  
 Well, I don't think that. First of all, I think we have a narrow view of what these things are, and we don't know that every soul stays in that form. It could be that they choose to be in that form, or that it's sort of an entertainment. You know, if you were a movie screen, and all you saw all day were people that come in and watch the movies, and you were told that when you die, you were going to become a person. You might say, "I don't want to be a person." All they do is they sit and they watch movies all day.
@@ -2306,7 +2306,7 @@ In Madrid, Spain?
 Yes, I am.
 
 [03:04:03] Art Bell:  
-Wow. That's that's excellent. And you sound just like you're next door, too.
+Wow. That's excellent. And you sound just like you're next door, too.
 
 [03:04:08] Caller 15:  
 I know. That's what my family always says.
@@ -2432,7 +2432,7 @@ Yes.
 And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like forty thousand members, and he said, like in Italy, there are like forty thousand different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like ninety nine percent Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
 
 [03:08:29] Art Bell:  
-Well, we've had a number of people, including the late Father Malachi Martin, who had a lot of things to say about the Catholic Church that were pretty shocking, involving what's what's going on, and so it really doesn't surprise me. It really doesn't surprise me. But I'm glad to hear you say it.
+Well, we've had a number of people, including the late Father Malachi Martin, who had a lot of things to say about the Catholic Church that were pretty shocking, involving what's going on, and so it really doesn't surprise me. It really doesn't surprise me. But I'm glad to hear you say it.
 
 [03:08:48] Caller 15:  
 Yeah. No, it's. I guess it's one of the things I just rather not think about. It's interesting to hear about it, but I don't go much further than just I don't look for information. I just like if you talk about it, I listen, but it just kind of gives me the
@@ -2501,7 +2501,7 @@ Up to Kruger.
 Yes, uh, yes, indeed, to Kruger, and I saw everything that everybody always wants to see when they come to Africa. But Cape Town was an amazing place, and I wonder, I wonder if Cape Town has changed a lot since I've been there.
 
 [03:10:48] Caller 16 (Marius):  
-I think it's the infrastructure is getting better. You know, although in African terms, the infrastructure in Cape Town is awesome. It's you know almost Western. But yeah, there's a lot of sort of new influences that's that's starting to happen here. Like there's a lot of casinos happening and things like that, which is not necessarily a good thing. But you know, you've got to live with it.
+I think it's the infrastructure is getting better. You know, although in African terms, the infrastructure in Cape Town is awesome. It's you know almost Western. But yeah, there's a lot of sort of new influences that's starting to happen here. Like there's a lot of casinos happening and things like that, which is not necessarily a good thing. But you know, you've got to live with it.
 
 [03:11:17] Art Bell:  
 When I was there, there was really a terrible amount of crime. That's what I remember very well about certainly Johannesburg and to a lesser extent Cape Town, and I remember people in the streets. You know, the street people would hold up signs saying, " I don't do crime." Is that still going on?
@@ -2852,7 +2852,7 @@ Sure.
 Okay. The theory that I've heard is that we have two eyes, and they're receiving this visual data. Every once in a while, the optical nerves as they go to the brain might have a little bit of a misconnection. Instead of receiving the data at the same time, there might be a very minute delay, and your brain interprets the visual data as if you had seen it twice.
 
 [03:34:29] Art Bell:  
-Oh, that's that's really interesting.
+Oh, that's really interesting.
 
 [03:34:31] Caller 19 (Ken):  
 Yeah.
@@ -2966,4 +2966,4 @@ It certainly could.
 Thanks, Art.
 
 [03:37:30] Art Bell:  
-Thank you very much. Imagine that a city, 2,200 feet below sea level. Anybody who's a little bit into science knows what that means. That means millions of years. Maybe, maybe that means Atlantis. So I'm, I'm so after this story. You can't believe it. All right, look, we're out of time. I'm sorry about that, everybody. Boy, what an hour, huh? In fact, what a night. Tomorrow night we'll be back with- I'm not sure what. Open lines, and I'm open to suggestions. From the High Desert, I'm Art Bell.
+Thank you very much. Imagine that a city, 2,200 feet below sea level. Anybody who's a little bit into science knows what that means. That means millions of years. Maybe, maybe that means Atlantis. So I'm so after this story. You can't believe it. All right, look, we're out of time. I'm sorry about that, everybody. Boy, what an hour, huh? In fact, what a night. Tomorrow night we'll be back with- I'm not sure what. Open lines, and I'm open to suggestions. From the High Desert, I'm Art Bell.

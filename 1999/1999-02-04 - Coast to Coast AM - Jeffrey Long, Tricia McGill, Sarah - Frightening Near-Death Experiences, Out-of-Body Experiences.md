@@ -1045,7 +1045,7 @@ Anyway, Sarah.
 Yeah.
 
 [01:01:53] Art Bell:  
-So, you come out of this. I just want you to keep going because I, I'm caught up. I've never heard anything as detailed as this in my life from somebody like you ever.
+So, you come out of this. I just want you to keep going because I'm caught up. I've never heard anything as detailed as this in my life from somebody like you ever.
 
 [01:02:08] Sarah:  
 Well, it really, absolutely, utterly changed my life forever, and it has been the pivotal event in my existence. Ever since then, and one of the reasons why I want to communicate it is so that I can move forward with this and join with other people in sort of celebrating this event, so that it no longer is something that is you know just my own, and you know it's just very it takes a lot of energy, and especially with something like this where you don't have any precedent in your existence for such a thing, how do you fit that back into an ordinary reality when you return to it?

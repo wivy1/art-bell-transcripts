@@ -397,7 +397,7 @@ So it's interesting, then. You accept some New Age philosophy, but you don't emb
 [00:39:53] David Scott:  
 Well, see, the thing is, is that New Age philosophy- there is some truth in New Age philosophy. There's no question about it. There is a life after death. There is spiritual planes of existence of all those avenues. There are people on this earth that can communicate with spirit who have passed on, and there's active communication going on between the spirit world and people. There's thousands, if not millions, of people throughout the world who have had some spiritual experience with someone from beyond our current existence.
 
-I- I'll tell you what I believe right now, so there's absolutely no confusion in the minds of anyone.
+I'll tell you what I believe right now, so there's absolutely no confusion in the minds of anyone.
 
 [00:40:31] Art Bell:  
 The God is the God, God of the Bible.

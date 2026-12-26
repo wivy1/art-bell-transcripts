@@ -234,7 +234,7 @@ May I stop you? Is there a way to induce a gigantic pulse, for example, into a n
 Sure, and one of the things we have now, of course, is with precision weapons, you can fly very close to your target, so that electrical pulse can be produced, you know, by standard explosives as well as by nuclear. It's just more exaggerated in the nuclear one. And that, of course, we found out after World War II as kind of an unexpected side effect. But you get a huge footprint. One of the problems, excuse me, with such systems is that you got to be quite a ways away from them yourself, or you have this tremendous fratricide issue because your equipment can be as subjected to the pulse as is the adversaries.
 
 [00:27:56] Art Bell:  
-Is there work being done on on the ability to produce a directed pulse of the kind we're talking about, short of a nuclear explosion or a conventional iron bomber smart bomb, you know, dropped on transformers? In other words, are we are we close to beam weapons?
+Is there work being done on the ability to produce a directed pulse of the kind we're talking about, short of a nuclear explosion or a conventional iron bomber smart bomb, you know, dropped on transformers? In other words, are we are we close to beam weapons?
 
 [00:28:15] John B. Alexander:  
 The whole field of directed energy has, in fact, been looked at for several decades, and pulse power is one of the systems in there. Of course, we have lasers and particle beams. We have been able to get power levels up. You can do some things in directionality. It's a fairly sophisticated and difficult task.
@@ -637,7 +637,7 @@ I'm sorry, you're getting a little weaker.
 All right, my question was, what does a wooden bullet do to you when it hits you?
 
 [01:16:53] John B. Alexander:  
-It gives you a big bruise. It's just a matter of, it's fired from a device like a grenade launcher, a standard grenade launcher, and it's about a 40-millimeter somewhere in the 38- to 40-millimeter wood round, and it's just a tremendous thud. I've got a picture taken in the the. of San Jose Mercury, where you can see the individual getting hit. He's chasing the police officers with an axe, and as he gets hit, I mean, it literally rocks him back, so his heels are off the ground. So it packs quite a thud, and you you'll definitely have a bruise the next morning, but most likely not be dead.
+It gives you a big bruise. It's just a matter of, it's fired from a device like a grenade launcher, a standard grenade launcher, and it's about a 40-millimeter somewhere in the 38- to 40-millimeter wood round, and it's just a tremendous thud. I've got a picture taken in the the. of San Jose Mercury, where you can see the individual getting hit. He's chasing the police officers with an axe, and as he gets hit, I mean, it literally rocks him back, so his heels are off the ground. So it packs quite a thud, and you'll definitely have a bruise the next morning, but most likely not be dead.
 
 [01:17:44] Art Bell:  
 And you'll probably think you were killed. Here's a question for you, Doctor. Please ask Doctor Alexander about any involvement or knowledge he may have about the MK Ultra Project Monarch. Do you know anything about that?

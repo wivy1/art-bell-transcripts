@@ -2725,7 +2725,7 @@ No, it's actually the phone company did that some number of years ago to ensure 
 Later.
 
 [04:40:24] Art Bell:  
-Yeah, that's right. That's that's the reason.
+Yeah, that's right. That's the reason.
 
 [04:40:26] Caller 23 (Dave):  
 Irritating. You think they go more than? I mean, if somebody tries to call your number, there's no way. Well, I got through, but there's usually no way.

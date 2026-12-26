@@ -24,7 +24,7 @@ The Supreme Court's backing a favorite tactic of law enforcement in the battle a
 
 Now, even without issuing a ruling, the Supreme Court has handed President Clinton a victory in the sexual harassment lawsuit filed against him by former Arkansas State employee Paula Jones. They're not going to consider it this term. That means it will not come home to roost before the campaign. The MOVE people won their lawsuit in Philadelphia, and there'll be about $1.5 million paid out to them. A communist presidential challenger, Gennady Zyuganov, Zyuganov actually, trailing Boris Yeltsin, wants a deal. No response yet from Yeltsin.
 
-AIDS in America. Last week there was big news about protease inhibitors, and it seems now, with a combination of drugs, it is claimed that HIV can be driven back to the point that it cannot be even detected in the blood. This is really big, expensive news. The news on AIDS is not good. Of 513,486 that had contracted AIDS through December of last year, 62% of that number have died already. It is the leading cause of death for all men between 25 and 44. It is the third leading cause of death for all women between 25 and 44. People now, all of a sudden, thanks to these protease inhibitors and AZT, and I think there's one other drug involved, are actually able to get better. Long term, nobody knows yet, but we finally have something that drives HIV back. Just one little problem here. It's going to cost between $25,000 and $75,000 per year per patient to give them these drugs. And how do we afford that? that's under the category of just one little problem here. Do any of you have any ideas how we do it, whether we should do it, or whether we should just turn our backs on these people? If it is up to the taxpayer to come up with what $25,000 to $75,000 per year per patient, what do you taxpayers say? Now, the alternative is obviously sure death, and so the the issue is non-trivial. Did you know that four of five mothers having babies in Cleveland are single mothers? Now that's an amazing figure, isn't it? Four out of five are having babies out of wedlock. How many of you remember the day when a young woman, pregnant and single, went away? She was in high school. She was pulled out, and everybody would wonder where she went. She was sent to a you know some sort of relative or away to another state or whatever. Then she would come back, and there was a stigma attached to such a thing. Today, it's not only the norm. I mean, four out of five in Cleveland. Try and imagine that. What has changed in our social system so so much that what used to be a stigma is now the accepted method? Four out of five, four out of five in Cleveland, Mid America's Cleveland, are having their babies without benefit of matrimony, and the men are who knows where. That is a remarkable stat and quite a change since since I recall the way it used to get handled when I was young. Well, listen, I've got some more, and we'll get to it, but time has run out, so here I must pause.
+AIDS in America. Last week there was big news about protease inhibitors, and it seems now, with a combination of drugs, it is claimed that HIV can be driven back to the point that it cannot be even detected in the blood. This is really big, expensive news. The news on AIDS is not good. Of 513,486 that had contracted AIDS through December of last year, 62% of that number have died already. It is the leading cause of death for all men between 25 and 44. It is the third leading cause of death for all women between 25 and 44. People now, all of a sudden, thanks to these protease inhibitors and AZT, and I think there's one other drug involved, are actually able to get better. Long term, nobody knows yet, but we finally have something that drives HIV back. Just one little problem here. It's going to cost between $25,000 and $75,000 per year per patient to give them these drugs. And how do we afford that? that's under the category of just one little problem here. Do any of you have any ideas how we do it, whether we should do it, or whether we should just turn our backs on these people? If it is up to the taxpayer to come up with what $25,000 to $75,000 per year per patient, what do you taxpayers say? Now, the alternative is obviously sure death, and so the issue is non-trivial. Did you know that four of five mothers having babies in Cleveland are single mothers? Now that's an amazing figure, isn't it? Four out of five are having babies out of wedlock. How many of you remember the day when a young woman, pregnant and single, went away? She was in high school. She was pulled out, and everybody would wonder where she went. She was sent to a you know some sort of relative or away to another state or whatever. Then she would come back, and there was a stigma attached to such a thing. Today, it's not only the norm. I mean, four out of five in Cleveland. Try and imagine that. What has changed in our social system so so much that what used to be a stigma is now the accepted method? Four out of five, four out of five in Cleveland, Mid America's Cleveland, are having their babies without benefit of matrimony, and the men are who knows where. That is a remarkable stat and quite a change since since I recall the way it used to get handled when I was young. Well, listen, I've got some more, and we'll get to it, but time has run out, so here I must pause.
 
 [00:20:08] Art Bell:  
 Top of the morning to you, everybody. Here's an interesting little item. From time to time, I'm asked where we are on satellite, so I'm going to give you that information. But apparently, we're also now in a new place. I just got a piece of email from Luann in Nashville or the Nashville area somewhere, and she said that she just discovered her station WWTN 99.7 Nashville is on satellite. And so, if they're on satellite, that must mean my program is on satellite. So somebody might take a listen and see if you hear it on G five in the clear, G5 transponder number 18, 7.38 and 7.56 stereo. Not that talk shows are cool, necessary, necessarily in stereo, but I just, you know, I just ran across this and I thought I would pass it on to you all. Give it a try, G5 transponder 18, 7.38, and 7.56 in stereo. Take a listen. We're also on satellite F1 transponder five, 5.8 wideband audio. So you can look for us in either of those places. That was satellite F1 transponder five, 5.8 wideband audio.
@@ -300,7 +300,7 @@ I'm in Rancho Cucamonga, California.
 All right.
 
 [00:33:23] Caller 5:  
-I wanted to talk to you, Art, about something I heard a couple weeks ago on on the news. I heard of an organization called Putting People First, and I wonder if you ever heard of them.
+I wanted to talk to you, Art, about something I heard a couple weeks ago on the news. I heard of an organization called Putting People First, and I wonder if you ever heard of them.
 
 [00:33:35] Art Bell:  
 It does ring a bell.
@@ -324,7 +324,7 @@ See, I wasn't aware of that.
 Now you are.
 
 [00:34:39] Caller 5:  
-You can't get these things from the media. It's not just McVeigh, but when you find out that they have been involved in these many different other acts of violence and terrorism, it it's I guess just another example of why we got to turn to talk radio to get the truth.
+You can't get these things from the media. It's not just McVeigh, but when you find out that they have been involved in these many different other acts of violence and terrorism, it's I guess just another example of why we got to turn to talk radio to get the truth.
 
 [00:34:56] Art Bell:  
 Well, at least here you hear both sides. No matter how you feel about it, you will hear what you don't hear elsewhere. And yes, yes, I think it is important that people understand there is a link. Now that doesn't mean that I'm deaf to environmental concerns, because far from it, I am not. But like so many other things, there is a decent middle ground. To me, as I said last week, you don't use animals to research makeup. You don't hurt animals and expend animal lives to create a new makeup. All right. But on the other hand, if you're doing AIDS research, then to me it is a moral thing to use the life of an animal to save the life of a human being. Now that's the middle ground that I would stake out and do. Just makes common sense.
@@ -446,7 +446,7 @@ There. You think they're both down there stoking coal?
 Oh, I think one of them's probably running the place.
 
 [00:39:25] Art Bell:  
-Yeah, you're probably right about that too. All right, thanks. Okay, see you later. Yeah, who would you conjure up? What dead president? And what would you ask him? Boy, I'll tell you, it's a it's a good thing we cannot talk to the dead, or we'd just keep them working and advising Einstein. think about that. We'd be conjuring up all kinds of people, for all kinds of nefarious reasons. Now it's probably better that the the dead stay dead, or at least in the plane of existence that they now reside, rather than being available for consultation. Boy, you imagine that, able to consult the dead about anything? At any rate, we're going to break here at the top of the hour, and we'll be right back.
+Yeah, you're probably right about that too. All right, thanks. Okay, see you later. Yeah, who would you conjure up? What dead president? And what would you ask him? Boy, I'll tell you, it's a it's a good thing we cannot talk to the dead, or we'd just keep them working and advising Einstein. think about that. We'd be conjuring up all kinds of people, for all kinds of nefarious reasons. Now it's probably better that the dead stay dead, or at least in the plane of existence that they now reside, rather than being available for consultation. Boy, you imagine that, able to consult the dead about anything? At any rate, we're going to break here at the top of the hour, and we'll be right back.
 
 [00:41:00] Art Bell:  
 Top of the morning, everybody. Good to be here. I am Art Bell, and this is Open Line Talk Radio. Well, all right. We're talking about I don't know all kinds of things. Hillary, her talk with the dead. Which dead president would you like to talk to? What would you ask him? And I say him because we've not had any females in that office yet. The FBI files-that is a very serious story, very serious, very serious. Of all the stories they've got right now, this holding on to files on Americans-that many of them-for two years. This has got a long way to go, and I think if if none of these other things-Whitewater, the Travelgate business-which is, you know, there may be an abuse there-I don't know-but I'll tell you, in this FBI files business, they have got real problems, very serious, real problems. Now it has not affected polls yet. President remains high in the polls, and maybe he's going to remain high through this. Hard to believe, but he might. He just might. Listen, I've got something that I want to get on the air for you, and I will explain what it is in a moment. So, get your pencils ready. You might want to make some notes. It is also available as of right now on my web page, and I'll tell you all about it in a moment.
@@ -837,7 +837,7 @@ Yes. Art. Good. Good morning. I guess it is. Yes. Good morning.
 Good morning.
 
 [01:01:27] Caller 11 (Dana):  
-The reason I wanted to call and talk to Was I wanted to discuss the situation with the the new medication for the AIDS?
+The reason I wanted to call and talk to Was I wanted to discuss the situation with the new medication for the AIDS?
 
 [01:01:37] Art Bell:  
 All right. What do you want to discuss?
@@ -870,7 +870,7 @@ All right. Well, actually, of five hundred five hundred and that contracted AIDS
 Hi.
 
 [01:04:50] Caller 12:  
-Hi, Art. I heard a little while back on Lowell Ponte, the the libertarian talk show host. That's just before your show.
+Hi, Art. I heard a little while back on Lowell Ponte, the libertarian talk show host. That's just before your show.
 
 [01:04:59] Art Bell:  
 Yes.
@@ -1024,7 +1024,7 @@ You use marijuana?
 [01:09:25] Caller 16 (Rittmeister Gerhard):  
 Yes, sir. Now I feel that you know, since we are no longer being eaten by lions and tigers and bears and other predators, that if people wish to commit suicide by using stupid things like heroin and cocaine, I feel that the human genetic pool is better served that these stupid people commit suicide.
 
-We would have far fewer liberals, for instance. But I know that Houston is online as I speak, so I'd like to send shout out to the so-called Christian identity types like Jeff in Houston who are listening. Jeff, you're a culturally confused white boy. On one hand, you badmouth Jews up, down, and sideways, but on the other hand, you buy lock, stock, and barrel the Bible, which is a book of Jewish mythology, and you worship this this phony YHWH, which is the god of the ancient Jews. Now that's sick.
+We would have far fewer liberals, for instance. But I know that Houston is online as I speak, so I'd like to send shout out to the so-called Christian identity types like Jeff in Houston who are listening. Jeff, you're a culturally confused white boy. On one hand, you badmouth Jews up, down, and sideways, but on the other hand, you buy lock, stock, and barrel the Bible, which is a book of Jewish mythology, and you worship this phony YHWH, which is the god of the ancient Jews. Now that's sick.
 
 [01:10:30] Art Bell:  
 All right. Well, you know, why don't you let people worship whoever they want? I don't have a problem with that. If you want to worship $100 bills, even the new ugly ones, go do it. I don't care. Your religion, your faith, that's your business. And I don't. I wouldn't endeavor to do what this man just did, no doubt under the influence of the leaf, taking a blast at somebody's faith. I. You. You know, I'm. I'm sick of it. I'm sick of hearing people like this on the air. How, however weird it may be, a person's faith is their faith, and I don't want to sit here and argue about it. It's dumb. It's a waste of time. It's like racism. First time caller line, you're on the air.
@@ -1078,7 +1078,7 @@ Okay. Well, isn't that weird? Remember Star Trek: Journey Home when Scotty and B
 Yes.
 
 [01:13:06] Caller 18:  
-Remember, and they went and they gave the sky all the what do you call it, the the components to build it.
+Remember, and they went and they gave the sky all the what do you call it, the components to build it.
 
 [01:13:12] Art Bell:  
 Yes.
@@ -1427,7 +1427,7 @@ Yeah, hi, Mr. Bell. Hello. Hi, I was wondering if we could talk about, like, Nos
 Okay, David, what do you want to say about the great?
 
 [01:28:10] Caller 26 (David):  
-Well, let's also about the the comet Hale-Bopp coming. Hale-Bopp.
+Well, let's also about the comet Hale-Bopp coming. Hale-Bopp.
 
 [01:28:15] Art Bell:  
 Hale-Bopp.
@@ -1677,7 +1677,7 @@ Yes,
 And they might even be planning or growing or reproducing more of it, so they'll have even more in the future. Like if we could go back and I don't know somehow make oil more abundant or something like that. I mean it makes perfect sense.
 
 [01:37:21] Art Bell:  
-Well, we would have to go back and conduct a a genuinely massive breeding program for dinosaurs prior to the K-T event, so that when it came smashing down, we had more oil.
+Well, we would have to go back and conduct a genuinely massive breeding program for dinosaurs prior to the K-T event, so that when it came smashing down, we had more oil.
 
 [01:37:34] Caller 30 (Jay):  
 Yeah, exactly. Just somehow mass, massively produced.
@@ -1995,7 +1995,7 @@ Eight Mile Road in Detroit. I drive. I get all over the place. There are people 
 Many do. That's right.
 
 [01:46:48] Caller 34:  
-Many, many. The the other point about the drugs in America. I am a very anti-drug person, but they need to legalize it because the system we have is a major failure. We've spent billions of dollars, and the drug problem is worse now than ever.
+Many, many. The other point about the drugs in America. I am a very anti-drug person, but they need to legalize it because the system we have is a major failure. We've spent billions of dollars, and the drug problem is worse now than ever.
 
 [01:47:10] Art Bell:  
 All right. All right. Now let's talk about that a little bit.
@@ -2154,7 +2154,7 @@ Oh, okay, okay. Yeah, I'm in northern Colorado. one thing I was wondering, you w
 Well, I played the tape. Yes.
 
 [01:55:56] Caller 37:  
-Okay. Yeah. You're talking about about the the metal and stuff that you had on there. Do you know where that? I mean, who sent it to you, or did you just get it anonymously?
+Okay. Yeah. You're talking about about the metal and stuff that you had on there. Do you know where that? I mean, who sent it to you, or did you just get it anonymously?
 
 [01:56:05] Art Bell:  
 It was anonymously delivered from Charleston, South Carolina.
@@ -2543,7 +2543,7 @@ Hello. Yes. Oh, yeah, Art. This is Apple Valley calling you. Yes. Been quite a w
 Has been, yes.
 
 [02:10:10] Caller 46:  
-We care an awful lot about the the media bias, but I'm equally concerned about what I call media bypass or disconnect. And the current bone of contention is the president's recent introduction of an entirely new entitlement in the way of guaranteed two additional years of education for all high school graduates.
+We care an awful lot about the media bias, but I'm equally concerned about what I call media bypass or disconnect. And the current bone of contention is the president's recent introduction of an entirely new entitlement in the way of guaranteed two additional years of education for all high school graduates.
 
 [02:10:36] Art Bell:  
 Yes,
@@ -2555,7 +2555,7 @@ I have heard nobody even pause to mention to him when he says he wants 14 years 
 Well, you haven't even heard very much comment about his recommendation for two years of college for people who maintain a certain grade point average, and the reason is because the American people know it's baloney in the first place, and it's not going to happen.
 
 [02:11:03] Caller 46:  
-Well, but there's an awful hard point in there too about the the whole concept because he's mentioned that they'll get $1,500 per year, but that is only the tip of the iceberg. You talked about how he financed that, but he hasn't.
+Well, but there's an awful hard point in there too about the whole concept because he's mentioned that they'll get $1,500 per year, but that is only the tip of the iceberg. You talked about how he financed that, but he hasn't.
 
 [02:11:20] Art Bell:  
 I'm trying to tell you, it's not going to happen.
@@ -2688,7 +2688,7 @@ Mm. He's still got them, but not for much longer. Stock on these is almost gone.
 So what do they look like? Are they like a little cell phone, or is it like a like more traditional type cell phone? I mean, a cordless. I mean.
 
 [02:16:13] Art Bell:  
-More like a traditional. It's kind of a a cross between cellular and regular cordless.
+More like a traditional. It's kind of a cross between cellular and regular cordless.
 
 [02:16:19] Caller 49:  
 I mean, I understand the technology is different. I just cares how they packaged it. Yeah.
@@ -3520,7 +3520,7 @@ Anchorage,
 Anchorage, Alaska. Yes, sir.
 
 [02:41:05] Caller 63:  
-Well, in keeping with the quickening, the the media is becoming more and more dishonest, wouldn't you say, at a quickening pace?
+Well, in keeping with the quickening, the media is becoming more and more dishonest, wouldn't you say, at a quickening pace?
 
 [02:41:17] Art Bell:  
 I think they're not necessarily being dishonest. I think they're just not covering a lot of things. In other words, I think we have censorship by omission.
@@ -3535,7 +3535,7 @@ Yes, I would.
 Yeah. Well, we're in agreement there.
 
 [02:41:38] Art Bell:  
-Okay. Well, then we'll have to leave it at that. I'm afraid on on a point of agreement. Not good on a talk show. Listen, from Alaska, you get the honors. Say it.
+Okay. Well, then we'll have to leave it at that. I'm afraid on a point of agreement. Not good on a talk show. Listen, from Alaska, you get the honors. Say it.
 
 [02:41:47] Caller 63:  
 Good morning, America.

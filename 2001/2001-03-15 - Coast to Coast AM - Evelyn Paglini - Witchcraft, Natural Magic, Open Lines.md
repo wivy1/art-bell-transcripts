@@ -1664,7 +1664,7 @@ I know it seems incredible that a court could rule based on something like that,
 And it shows you it exists, and-
 
 [02:00:42] Art Bell:  
-They're enforced. Well, I know all of this exists, and I wonder how the audience is going to react. Those who have been listening probably by now, Evelyn, are beginning to think, well, gosh, it does seem real. Magic is practical, magic is powerful, magic is real, and once you realize that, I guess it, it's gonna tug at a lot of what you believe, isn't it? Challenge a lot of what you believe.
+They're enforced. Well, I know all of this exists, and I wonder how the audience is going to react. Those who have been listening probably by now, Evelyn, are beginning to think, well, gosh, it does seem real. Magic is practical, magic is powerful, magic is real, and once you realize that, I guess it's gonna tug at a lot of what you believe, isn't it? Challenge a lot of what you believe.
 
 [02:01:11] Evelyn Paglini:  
 Well, it will in the beginning. Until again, you cannot get into nature and the elements without touching the spark of the divine because God created all things. It is up to you whether you decide to use it black or white.
@@ -2921,7 +2921,7 @@ Yes, I feel taken over. I usually hear a noise in the beginning. I hear some lik
 And then?
 
 [03:18:41] Caller 30:  
-And then I feel it coming in, and sometimes I see it coming in the form of a beast or sometimes a person. And then I'm in a fight. Literally, I'm. It's like I'm half passed out, or in almost like a dream state, but I, I'm not totally conscious. And sometimes I don't know how long I'm under. Sometimes I'll wake up the next morning, and but I always wake up the same way. I feel like the blood's been sucked out of me, or like my breath has been. I feel totally weak. I can't stand up for a long time. My whole body's shaking.
+And then I feel it coming in, and sometimes I see it coming in the form of a beast or sometimes a person. And then I'm in a fight. Literally, I'm. It's like I'm half passed out, or in almost like a dream state, but I'm not totally conscious. And sometimes I don't know how long I'm under. Sometimes I'll wake up the next morning, and but I always wake up the same way. I feel like the blood's been sucked out of me, or like my breath has been. I feel totally weak. I can't stand up for a long time. My whole body's shaking.
 
 [03:19:21] Art Bell:  
 All right, we're still out of time, Evelyn. What might this young lady be facing?

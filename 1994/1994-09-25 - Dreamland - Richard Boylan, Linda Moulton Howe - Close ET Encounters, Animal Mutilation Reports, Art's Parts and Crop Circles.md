@@ -451,7 +451,7 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
+Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
 
 [00:57:03] Art Bell:  
 Doctor, these messages that the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
@@ -709,7 +709,7 @@ I'm in Phoenix.
 Phoenix. Henry. Hello, Henry.
 
 [01:13:57] Caller 5 (Henry):  
-In Phoenix. I wanted to ask our guest here: Is he convinced that they have considerable power to, to influence and to, to even deceive if they wish, and put over whatever information they want to on a telepathic or whatever manner to humanoids?
+In Phoenix. I wanted to ask our guest here: Is he convinced that they have considerable power to influence and to even deceive if they wish, and put over whatever information they want to on a telepathic or whatever manner to humanoids?
 
 [01:14:23] Art Bell:  
 All right. Yes. When, when are they practicing to deceive, Doctor?
@@ -876,7 +876,7 @@ Well, gentlemen, I'm talking to you through the miracle of Clear Channel Radio. 
 Wow, it is a miracle. All right. Well, you're on with the doctor. Go ahead.
 
 [01:36:18] Caller 9:  
-Listen, I'd like to make a one point, and that is that coming up here, I've only seen this this promo in a movie theater, and that is for an upcoming Star Trek film entitled First Contact, where supposedly at the end of the film, the first contact is made, and I wanted to ask the doctor.
+Listen, I'd like to make a one point, and that is that coming up here, I've only seen this promo in a movie theater, and that is for an upcoming Star Trek film entitled First Contact, where supposedly at the end of the film, the first contact is made, and I wanted to ask the doctor.
 
 [01:36:39] Art Bell:  
 Believe that's going to be with Jodie Foster, isn't it?
@@ -1094,7 +1094,7 @@ Given the fact that time is not a standard across the galaxy, but is contingent 
 All right, very quickly. Time for one last, I think, wild card line. You're on the air with Dr. Richard Boylan.
 
 [01:52:42] Caller 13:  
-Hi, good evening, Art. Richard, say, I'm in Pocatello, [unclear] Bob, and we are listening to KVEG. You know, following up on this idea about disinformation, I mean, I understand it's possible. Of course, you don't hear much about it anymore. But 20 years ago, the government was, was experimenting around with high, high-power pulsed CO2 lasers, and it is possible to, to create, with known technology, create these crop circles and things using infrared radiation at the very high power levels from space. And of course, what this woman said brought that to mind. It would occur probably in a few milliseconds, and you might see some ionization occur overhead as it came through the ionized layers.
+Hi, good evening, Art. Richard, say, I'm in Pocatello, [unclear] Bob, and we are listening to KVEG. You know, following up on this idea about disinformation, I mean, I understand it's possible. Of course, you don't hear much about it anymore. But 20 years ago, the government was, was experimenting around with high, high-power pulsed CO2 lasers, and it is possible to create, with known technology, create these crop circles and things using infrared radiation at the very high power levels from space. And of course, what this woman said brought that to mind. It would occur probably in a few milliseconds, and you might see some ionization occur overhead as it came through the ionized layers.
 
 But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it talks about, you know, the, the, the East and the West uniting and in the ecological battle.
 

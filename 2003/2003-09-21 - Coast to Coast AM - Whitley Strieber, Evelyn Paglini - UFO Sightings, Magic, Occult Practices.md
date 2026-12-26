@@ -71,7 +71,7 @@ The first being from British Columbia, A gentleman, wife, stepped out on their d
 Oh, okay. What does it show? We don't have it, so describe it.
 
 [00:07:24] Whitley Strieber:  
-What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This this ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It it exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
+What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It it exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
 
 [00:08:49] Art Bell:  
 So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
@@ -185,7 +185,7 @@ All right.
 First, nosebleeds, spontaneous nosebleeds, exhaustion. One of them has had problems; her potassium level has gone crazy. The other one, though.
 
 [00:17:34] Art Bell:  
-Wait a minute. Let's think about these for a second. That's that's pretty usual. Spontaneous nosebleeds. What would cause that? Well, a big pressure change might cause that, right?
+Wait a minute. Let's think about these for a second. That's pretty usual. Spontaneous nosebleeds. What would cause that? Well, a big pressure change might cause that, right?
 
 [00:17:45] Whitley Strieber:  
 Well, I think mainly dry air would cause it.
@@ -254,13 +254,13 @@ No,
 And he was wondering if it was, you know, similar here, and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
 
 [00:26:29] Whitley Strieber:  
-That's that's all it is. And yet, it seems to me that if these people, like I did, are getting things implanted into their bodies and having genetic material taken from them, that that's kind of not a kicker.
+That's all it is. And yet, it seems to me that if these people, like I did, are getting things implanted into their bodies and having genetic material taken from them, that that's kind of not a kicker.
 
 [00:26:47] Art Bell:  
 You still have an implant, don't you?
@@ -440,7 +440,7 @@ They may, yeah. They may depend on us in some way. But, you know, I don't feel l
 Well, I frequently wonder about you, Whit. In other words, you've got a you've got an implant, and I would have no way of knowing what kind of control that implant has over what, you know, who you are, what you think, what you say. Have you ever wondered about that?
 
 [00:39:51] Whitley Strieber:  
-Well, of course I have. All I can say is this: that I have, in my life, in dealing with this, there's been a consistent pattern, which is that when it started to happen to me, I was absolutely terrified, and I decided to make something of it for myself because it was there, and I it was like the mountain to climb. I went out into the woods alone in the dead of the night to challenge it, and the result was a whole lot of knowledge came my way that I have been trying to communicate through my books and my website ever since. I have a new journal entry up on my website called "Dancing in the Mirrors," which is about this this amazing mirror like quality that the whole thing has.
+Well, of course I have. All I can say is this: that I have, in my life, in dealing with this, there's been a consistent pattern, which is that when it started to happen to me, I was absolutely terrified, and I decided to make something of it for myself because it was there, and I it was like the mountain to climb. I went out into the woods alone in the dead of the night to challenge it, and the result was a whole lot of knowledge came my way that I have been trying to communicate through my books and my website ever since. I have a new journal entry up on my website called "Dancing in the Mirrors," which is about this amazing mirror like quality that the whole thing has.
 
 [00:40:41] Art Bell:  
 I know this whole thing now is your life, and
@@ -1126,7 +1126,7 @@ Well, good. That was a question. That would be the difference. Okay,
 But responsibility for your actions.
 
 [01:29:38] Art Bell:  
-All right, fine. Let's take the the wider aspect of this. You just want to enhance a relationship, all right? You want to go to the next level. That's I think the way you put it. Yes. And you would do exactly what?
+All right, fine. Let's take the wider aspect of this. You just want to enhance a relationship, all right? You want to go to the next level. That's I think the way you put it. Yes. And you would do exactly what?
 
 [01:29:49] Evelyn Paglini:  
 All right. First of all, let's take what ABCs. We're going to take a female individual, gender wax figure,
@@ -1375,7 +1375,7 @@ Do you know anything about that?
 Let's say that there are many societies out there that have excellent hidden agendas, and they certainly practice magic very well. Practitioners, very proficient practitioners.
 
 [01:43:26] Art Bell:  
-So you you cite the the rumor that there could be others actually pulling the strings. Do you?
+So you you cite the rumor that there could be others actually pulling the strings. Do you?
 
 [01:43:33] Evelyn Paglini:  
 Yes, from England to the Middle East, to here in America.
@@ -1548,7 +1548,7 @@ Oh, oh yes.
 I do have on my web website `mysticalblend.com` love rituals on cassette tape and CD, as well as introduction to ritual for those people who want to get a foundation. And if they cannot get to a website, they can call me. And may I give that number?
 
 [01:53:56] Art Bell:  
-Oh well, look, I also know that you have because my wife receives them, essential oils, the the various accoutrements that somebody who is going to begin to practice the craft would use, available, correct?
+Oh well, look, I also know that you have because my wife receives them, essential oils, the various accoutrements that somebody who is going to begin to practice the craft would use, available, correct?
 
 [01:54:13] Evelyn Paglini:  
 Yes, I do.
@@ -1689,7 +1689,7 @@ Thank you.
 And take care. And Evelyn, why is it that so many practitioners-this may be an out-of-line question-totally, we're raised as Catholics.
 
 [02:00:01] Evelyn Paglini:  
-It depends on their background, but because just like any other culture, it can be absorbed by that which is in the the power.
+It depends on their background, but because just like any other culture, it can be absorbed by that which is in the power.
 
 [02:00:13] Art Bell:  
 Well, I mean, the Catholic Church is full of ritual, isn't it?
@@ -1872,7 +1872,7 @@ Oh, I see. All right, Amber, thank you very much for the call, and Evelyn, hold 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:10:05] Art Bell:  
-I'll tell you, there's also a lot of power in music. Can't you feel it? Power. There's a lot of emotional power and just a lot of power in music. No question about it. Doctor Evelyn Paglini is here tonight. She's a witch, a real witch. I don't know if she'd use that term, but I, I'm using it. We'll ask her what she'd use here in a moment. Just stay right where you are. Let's be sure of a couple things. Let's be really sure of a couple of things. Number one, since I don't know the ritual, did we get through all the way through the attraction ritual?
+I'll tell you, there's also a lot of power in music. Can't you feel it? Power. There's a lot of emotional power and just a lot of power in music. No question about it. Doctor Evelyn Paglini is here tonight. She's a witch, a real witch. I don't know if she'd use that term, but I'm using it. We'll ask her what she'd use here in a moment. Just stay right where you are. Let's be sure of a couple things. Let's be really sure of a couple of things. Number one, since I don't know the ritual, did we get through all the way through the attraction ritual?
 
 [02:10:49] Evelyn Paglini:  
 No, we did not.
@@ -2171,7 +2171,7 @@ Even even love magic.
 Well, I don't know. I think I buy that too. Anything that is controlling somebody else's will, as she said, that's that's dark. When you're controlling somebody else's will, that's dark.
 
 [02:24:21] Evelyn Paglini:  
-Like I said, the gray. They're they're using the color gray because they're sitting on the fence and don't want to take responsibility.
+Like I said, the gray. They're using the color gray because they're sitting on the fence and don't want to take responsibility.
 
 [02:24:27] Art Bell:  
 I mean, all of these are just words. This is a power, and how it's used determines, I guess, what color it is, eh?
@@ -2222,7 +2222,7 @@ Why? Why?
 Well, first of all, they are extremely proficient and cunning, and because they like to do that kind of bidding, they are used so often as a familiar. You will see many depictions of Wiccans where they were familiar will be a cat. That cat loves to be able to go out and be, let's say, the observer for you.
 
 [02:26:14] Art Bell:  
-Through their eyes, huh? Well, I'll tell you something. I have four cats. We have four cats. I'm sure you know that. And once one of ours got sick, and we took it to one of the best vets in the entire United States. I mean, this vet really knew cats. Saved our cat's life. But one of the things she said to me in an off moment when we were visiting is that the the physiology of cats, she said, it is so different than any other mammal on the planet that she said, I'm telling you, Art, they might as well be from another planet. I'm not kidding. Everything about them, though you recognize them as mammals, is so different that they might as well be from another planet.
+Through their eyes, huh? Well, I'll tell you something. I have four cats. We have four cats. I'm sure you know that. And once one of ours got sick, and we took it to one of the best vets in the entire United States. I mean, this vet really knew cats. Saved our cat's life. But one of the things she said to me in an off moment when we were visiting is that the physiology of cats, she said, it is so different than any other mammal on the planet that she said, I'm telling you, Art, they might as well be from another planet. I'm not kidding. Everything about them, though you recognize them as mammals, is so different that they might as well be from another planet.
 
 [02:26:55] Evelyn Paglini:  
 And that's why magically they are used so often as protectant,
@@ -2270,7 +2270,7 @@ Are you concerned?
 You know what? I'm very proud of. Richard C. Hoagland has now turned his attack, his attention, on ritual.
 
 [02:28:18] Art Bell:  
-Oh, he's been there all along, Evelyn. I can tell you right now, he's been there all along, ascribing many of the ancient Egyptian ritual and belief to modern NASA, I mean, he'll he'll tell you that it actually will cause them to launch and do things on certain dates.
+Oh, he's been there all along, Evelyn. I can tell you right now, he's been there all along, ascribing many of the ancient Egyptian ritual and belief to modern NASA, I mean, he'll tell you that it actually will cause them to launch and do things on certain dates.
 
 [02:28:39] Evelyn Paglini:  
 That's correct.
@@ -2447,7 +2447,7 @@ Yes.
 Drop down to his levels, go right back to that scene, to that energy, tap into it, and open up again.
 
 [02:40:51] Art Bell:  
-The vast majority of people in the world that are not practitioners of any sort of magic, Evelyn, what of them? Are they? How are they regarded by people like yourself? They're just. Are they the the sheeple that are out there, or you know, the the potential targets, or just the unwashed, or you know, how do you think of them?
+The vast majority of people in the world that are not practitioners of any sort of magic, Evelyn, what of them? Are they? How are they regarded by people like yourself? They're just. Are they the the sheeple that are out there, or you know, the potential targets, or just the unwashed, or you know, how do you think of them?
 
 [02:41:15] Evelyn Paglini:  
 Well, I think of them as untapped potential.

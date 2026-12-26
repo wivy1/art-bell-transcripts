@@ -354,7 +354,7 @@ It could be. I haven't felt anything.
 Have you been? Have you had physical marks, bruises from any?
 
 [00:28:42] Sherry:  
-I've had a bite on on my back in the middle of my back from it.
+I've had a bite on my back in the middle of my back from it.
 
 [00:28:47] Art Bell:  
 A bite on your back.
@@ -1403,13 +1403,13 @@ Well, the way we can tell, and I got a video of all this. You know, I I took a v
 Yes.
 
 [01:18:33] Caller 2 (Chuck):  
-And it they just work all summer, like chipping concrete, to get these artifacts out. I mean, some of the most incredible, incredible artifacts. Some of them are worth tens of thousands of dollars. This this ancient civilization was one of the most sophisticated in North America.
+And it they just work all summer, like chipping concrete, to get these artifacts out. I mean, some of the most incredible, incredible artifacts. Some of them are worth tens of thousands of dollars. This ancient civilization was one of the most sophisticated in North America.
 
 [01:18:48] Art Bell:  
 So you think you dug up this ancient meat to be reproduced?
 
 [01:18:53] Caller 2 (Chuck):  
-Well, I I called the lady when I when I got back. I sent I FedEx this. I put it on on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
+Well, I I called the lady when I when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
 
 [01:19:05] Art Bell:  
 No, please don't.
@@ -1475,7 +1475,7 @@ Think it's going to happen. I don't know about humans. I think these, these, the
 Yes, sir.
 
 [01:22:12] Caller 2 (Chuck):  
-Are the probably the way it will be done, and this stuff hasn't even come out yet. But as far as finding that guy, the Japanese guy that went to Russia and all that, the way they were going about it is not going to work. But they'll, they'll come up with a method. They'll be.
+Are the probably the way it will be done, and this stuff hasn't even come out yet. But as far as finding that guy, the Japanese guy that went to Russia and all that, the way they were going about it is not going to work. But they'll come up with a method. They'll be.
 
 [01:22:27] Art Bell:  
 I know the advisability of bringing. into the modern world an ancient animal that really doesn't belong here.
@@ -1505,7 +1505,7 @@ Well, the the the paleontologists say twenty thousand years.
 Oh, just twenty thousand.
 
 [01:22:54] Caller 2 (Chuck):  
-But the they have found evidence in Russia, like on Wrangel Island, three thousand years, and there's there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.
+But the they have found evidence in Russia, like on Wrangel Island, three thousand years, and there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.
 
 [01:23:09] Art Bell:  
 I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go
@@ -1939,7 +1939,7 @@ A witch would know.
 Yeah.
 
 [01:42:50] Art Bell:  
-Believe me, a witch would know. Well, that's that's an amazing story. You're not employed there any longer.
+Believe me, a witch would know. Well, that's an amazing story. You're not employed there any longer.
 
 [01:42:56] Caller 6 (Cat):  
 No, I'm not employed employed there any longer. Gotten long in the tooth and retired myself.
@@ -2340,7 +2340,7 @@ Last night I heard you talking about the Mothman, and I heard you make mention o
 It certainly did happen. Yes.
 
 [02:00:36] Caller 10 (David):  
-Okay, I have something similar that happened. Our family, well, the last three generations have in one house, and I'm 51 now. In 1996, my well, in 1995, my mother became ill, and she became so ill that my younger brother and I moved in with her to care for her. In September of 96, on my daughter's 16th birthday, my mother passed away. Sorry. Thank you. About a month later, sometime in October, I worked nights, and my brother worked early in the morning. I came home from work, and I went into the house. My mother had been dead for about month, and my brother was in the kitchen making coffee. And I said hi to him, went upstairs, turned the hall light on, and went upstairs. And down the hall, on the left is was my bedroom, and on the right was her old bedroom. Both bedroom doors were open. The hall light was shining into both. I turned right into my bedroom, clicked on the light, changed into my house clothes, and came out into the hall. I clicked off my bedroom light, came out of the hall, and as I passed by my mother's open bedroom doorway, my shadow went past my shadow went past her bed, but it was not in sync with my body. It seemed to move either slower or faster. I can't remember which now. I thought, wow, that's that's odd. And I I took a step back, and the hall light, you know, was shining on, you know, behind me, kind of going into her room,
+Okay, I have something similar that happened. Our family, well, the last three generations have in one house, and I'm 51 now. In 1996, my well, in 1995, my mother became ill, and she became so ill that my younger brother and I moved in with her to care for her. In September of 96, on my daughter's 16th birthday, my mother passed away. Sorry. Thank you. About a month later, sometime in October, I worked nights, and my brother worked early in the morning. I came home from work, and I went into the house. My mother had been dead for about month, and my brother was in the kitchen making coffee. And I said hi to him, went upstairs, turned the hall light on, and went upstairs. And down the hall, on the left is was my bedroom, and on the right was her old bedroom. Both bedroom doors were open. The hall light was shining into both. I turned right into my bedroom, clicked on the light, changed into my house clothes, and came out into the hall. I clicked off my bedroom light, came out of the hall, and as I passed by my mother's open bedroom doorway, my shadow went past my shadow went past her bed, but it was not in sync with my body. It seemed to move either slower or faster. I can't remember which now. I thought, wow, that's odd. And I I took a step back, and the hall light, you know, was shining on, you know, behind me, kind of going into her room,
 
 [02:02:25] Art Bell:  
 Sort of testing your own shadow again.
@@ -2396,7 +2396,7 @@ And he's like, "I'm like, you know, get up, get up." What was that? He's like, "
 What exactly did you see?
 
 [02:07:00] Caller 11:  
-He's he's telling me it's a monster. I'm just, you know, or something that's back there. I just think it's his little brother or something. You know, he is convinced though, and his little. Of course, I know it's not his little brother because you know he was out for the night at his friend's house, you know. And now, you know, he's had bad dreams about it because you know it's in his backyard. And then I have a second story. My grandma's house. Twenty. She's been renting it. Well, before she died, she rented it out.
+He's telling me it's a monster. I'm just, you know, or something that's back there. I just think it's his little brother or something. You know, he is convinced though, and his little. Of course, I know it's not his little brother because you know he was out for the night at his friend's house, you know. And now, you know, he's had bad dreams about it because you know it's in his backyard. And then I have a second story. My grandma's house. Twenty. She's been renting it. Well, before she died, she rented it out.
 
 [02:07:30] Art Bell:  
 Right.

@@ -2324,7 +2324,7 @@ Probably not. But out of this economic rubble is where-and I believe this Russia
 the Antichrist.
 
 [03:30:43] Caller 13 (Jim):  
-Exactly, and he will he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll he'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
+Exactly, and he will he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
 
 [03:31:14] Art Bell:  
 as the turban turns.
@@ -2543,7 +2543,7 @@ Well, that-that you're but wait a minute. Slow up. That would indicate a very ve
 No, disobedience is what he doesn't like.
 
 [03:36:46] Art Bell:  
-Well, yeah, but that's that's vengeance.
+Well, yeah, but that's vengeance.
 
 [03:36:49] Caller 17 (Pat):  
 It's called judgment. After people pick themselves up out of ashes, they'll have more thought toward what's right and wrong. And also, there's going to be a bad one in Missouri. It's going to be like a on a plateau. It's going to open up with lava that pours toward the west east coast. I saw that many years ago.

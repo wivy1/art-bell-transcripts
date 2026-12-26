@@ -90,7 +90,7 @@ Definitely, advanced knowledge that there was a probability or possibility that 
 All right. Also, in that same timeline, 1947, the establishment, the original establishment of MJ-12, and the MJ-12 documents, which I've seen, John, do you view those as legitimate?
 
 [00:10:57] John Lear:  
-The information is legitimate, not necessarily the documents. President Truman certainly formed MJ-12 on September 24, 1947. There's enough evidence in government documents that he did have a meeting with certain people, and did form this this body, which of course has been in charge ever since.
+The information is legitimate, not necessarily the documents. President Truman certainly formed MJ-12 on September 24, 1947. There's enough evidence in government documents that he did have a meeting with certain people, and did form this body, which of course has been in charge ever since.
 
 [00:11:21] Art Bell:  
 What what was the job of MJ-12? Did it have- it had a charter, right? What was it supposed to do?
@@ -379,7 +379,7 @@ Ah, boy, it's so hard to fill in the blanks sometimes. Incident in 1964, an agre
 [00:35:26] John Lear:  
 Yeah, that was- the Holloman incident was documented by Sandler Productions, the film that came was released in 1973, and that was actually supposedly the first attempt by the government to release information to the public. And they approached Sandler Films, who was a CIA front in Los Angeles, to write a documentary outlining the history of UFOs and to end it with the actual film- the actual landing at Holloman, and that was going to be the final part of the film.
 
-Well, they got all everything done. Emenegger himself, Robert Emenegger, who was the close friend, actually had 800 feet of this film in his house. He did not view the film, but he was given it to by Paul Shartle, who was head of the audiovisual department at Norton Air Force Base. And Shartle watched the film in its entirety, and he says there's no question that it was a real film, and that it showed these three saucers coming down, one landing, the other two going away, and then three people coming out. They were humanoid, but slightly different than us. They had a weapon, and this this film was supposed to be shown at the last part of the- the actual documentary was called UFOs: Past, Present, Future. At the last minute, the Pentagon withdrew the film and said, "We want you to not use this film, but depict the end in terms of it may have happened."
+Well, they got all everything done. Emenegger himself, Robert Emenegger, who was the close friend, actually had 800 feet of this film in his house. He did not view the film, but he was given it to by Paul Shartle, who was head of the audiovisual department at Norton Air Force Base. And Shartle watched the film in its entirety, and he says there's no question that it was a real film, and that it showed these three saucers coming down, one landing, the other two going away, and then three people coming out. They were humanoid, but slightly different than us. They had a weapon, and this film was supposed to be shown at the last part of the- the actual documentary was called UFOs: Past, Present, Future. At the last minute, the Pentagon withdrew the film and said, "We want you to not use this film, but depict the end in terms of it may have happened."
 
 And so, if you ever see a copy of this, you'll see Rod Serling, who does the narration, say, "Let's consider an incident that could happen in the future, or already may have happened in the past, and in fact, it had happened." And that's how the film got released. But that was the incident, the Holloman incident that that they talk about.
 
@@ -539,7 +539,7 @@ At any rate, the Dulce incident.
 [00:50:22] John Lear:  
 Okay, now the Dulce incident. I first heard about in 1986 or 1987 when I was invited to be part of a group of researchers who met at Crestone, Colorado, and we just traded information. And I was handed a letter by one of the guys who knew who had gotten this letter from a person who lived in Las Vegas, and said, "Why don't you research this?" And it talked about this underground base, and it was founded so far out. But I met with this person, and she had known one of the officers who had worked inside this base and originally told about the massacre at Dulce.
 
-I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
+I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
 
 So I just put this in the files. An interesting story, and it didn't come up again until Bob Lazar, who worked at the- at S-4, and we'll get into that later, read a report that documented this massacre. Now the only thing different about the report that he read was that it- In the report he read, the massacre occurred somewhere around Area 51 or Groom Lake.
 
@@ -730,7 +730,7 @@ Because the disinformation is so firmly in place after 46 years that there's jus
 What is the John Lear hypothesis?
 
 [01:07:48] John Lear:  
-That was the hypothesis that I wrote in December of 1987 when I felt really strongly that people had to know what we're here and and they have a deal with our government to to provide help in the in the security and the secrecy of the overall program in return for advanced technology, some of it weapons, some of it other technology, and it was just something that I wrote then, which became known as the John Lear hypothesis. Since then, I've you know modified several of the views, but essentially it's the same.
+That was the hypothesis that I wrote in December of 1987 when I felt really strongly that people had to know what we're here and and they have a deal with our government to provide help in the in the security and the secrecy of the overall program in return for advanced technology, some of it weapons, some of it other technology, and it was just something that I wrote then, which became known as the John Lear hypothesis. Since then, I've you know modified several of the views, but essentially it's the same.
 
 [01:08:24] Art Bell:  
 So by '87, you were deep into it.
@@ -1007,7 +1007,7 @@ I've heard some of the astronauts come out very vociferously and say, "Listen to
 The astronauts, particularly the ones that went to the moon, the early astronauts, have all had big trouble, John: psychological troubles, a lot of divorces, a lot of drinking, a lot of trouble. Period. And one source of that trouble, one might speculate, is that they have knowledge that they can't talk about. That's eating away at them. Could that be so?
 
 [01:28:23] John Lear:  
-Definitely. And that's one of the ways in which they they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and and it, it's hard to know something with this, you know, with the ramifications of this kind of thing
+Definitely. And that's one of the ways in which they they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and and it's hard to know something with this, you know, with the ramifications of this kind of thing
 
 [01:28:56] Art Bell:  
 And not be able to tell
@@ -1203,7 +1203,7 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:38:15] John Lear:  
-Yeah, element 115 is, is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion. And what they do is they control this explosion to create heat, and also out of this this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
+Yeah, element 115 is, is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion. And what they do is they control this explosion to create heat, and also out of this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
 [01:39:20] Art Bell:  
 At one time, and I, you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
@@ -1247,7 +1247,7 @@ That that sounds good.
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:41:28] John Lear:  
-Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their their shape, but you can't see their face. And that's prevalent. If you've read John Mack's book, that's prevalent throughout all the abductions. That they cannot see the face.
+Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their shape, but you can't see their face. And that's prevalent. If you've read John Mack's book, that's prevalent throughout all the abductions. That they cannot see the face.
 
 [01:41:47] Art Bell:  
 Yeah, it's true. I had John Mack on the program about three weeks ago. John.
@@ -1337,7 +1337,7 @@ Kodiak, Alaska. Yes, sir.
 Yes, this is Dave. I've heard John talk about time travel, and I'm convinced that time travel is possible, and it's already happened. I opened those seals when I was 30 years old, and that, together with my birth date and the scriptures, unlocked the whole mystery.
 
 [01:46:21] Art Bell:  
-All right, sir. John, time travel. Time travel. We, we've talked about it before. It's one of my favorite subjects. Do you believe time travel to be possible?
+All right, sir. John, time travel. Time travel. We've talked about it before. It's one of my favorite subjects. Do you believe time travel to be possible?
 
 [01:46:31] John Lear:  
 No question about it.
@@ -1352,7 +1352,7 @@ Absolutely possible. You can go forward in time much easier than you can go back
 I once wondered, and as have many people, and I'm going to make you tell me it's not true again, whether you and Mr. Lazar have thought of trying to construct something to traverse time.
 
 [01:46:57] John Lear:  
-Well, yes, we thought about it, but it's a big deal. I mean, it's just you just can't go out and make this thing. You need a lot of equipment, so that you know sheer speculation, and it it'd be fun to try, but you know we don't have any of the stuff. But we certainly have talked about
+Well, yes, we thought about it, but it's a big deal. I mean, it's just you just can't go out and make this thing. You need a lot of equipment, so that you know sheer speculation, and it'd be fun to try, but you know we don't have any of the stuff. But we certainly have talked about
 
 [01:47:15] Art Bell:  
 Just an idle question of curiosity, John. If you had such a device,
@@ -1364,7 +1364,7 @@ Incidentally, we were going to go forward because that's a lot easier to do than
 That was going to be my question. Where would you go, time-wise?
 
 [01:47:28] John Lear:  
-Well, all you have to do to to go forward in time is is create a strong gravitational field, and you more or less just stay there while all the rest of the world passes, you know, as time goes by. Then when you remove the gravitational field, you're wherever they were.
+Well, all you have to do to go forward in time is is create a strong gravitational field, and you more or less just stay there while all the rest of the world passes, you know, as time goes by. Then when you remove the gravitational field, you're wherever they were.
 
 [01:47:46] Art Bell:  
 I see. All right, on my east of the Rockies line, you're on the air with John Lear. Hello.
@@ -2083,7 +2083,7 @@ Well, I sometimes wonder if you know if they're saying that there's less action 
 Well, it could be either there or Holloman.
 
 [02:22:52] Caller 24:  
-I've also got two acquaintances. They don't know each other, but they have told me that they were involved. One worked for the contractor, and the other worked for somebody in the architectural design firm that built all these underground bunkers back in the early '80s out there. And they said that these these bunkers were as big as football fields, solid concrete. They're huge, and of course nobody knew what they were being built for.
+I've also got two acquaintances. They don't know each other, but they have told me that they were involved. One worked for the contractor, and the other worked for somebody in the architectural design firm that built all these underground bunkers back in the early '80s out there. And they said that these bunkers were as big as football fields, solid concrete. They're huge, and of course nobody knew what they were being built for.
 
 [02:23:17] John Lear:  
 Yeah, I had a friend that-
@@ -2344,7 +2344,7 @@ What it was for, I don't, I don't, I don't know. Some people say it was to elimi
 Well, I know that there was congressional testimony; it's on the record, John. An inquiry of some scientists about whether such a thing could be created that would produce or suppress the human immune system.
 
 [02:32:51] John Lear:  
-Yeah, I've got a copy of that, and that's where they they got their initial $10 million funding to to create that.
+Yeah, I've got a copy of that, and that's where they they got their initial $10 million funding to create that.
 
 [02:32:57] Art Bell:  
 So that much is at least on the record. All right, on the toll-free line, you're on the air with John Lear. Good morning.
@@ -2676,7 +2676,7 @@ MJ-12, and elaborate on that. Within the MJ-12 intelligence community, there's a
 
 Security clearances work like this: the lowest security clearance you can get is top secret. Above that, there's 28 levels of which is called top secret crypto, and they run through one to twenty-eight, twenty-eight being the highest. Above that, there's ten names like Umbra, Amber, Ultra, the top being Majestic.
 
-Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to to perform his job.
+Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
 
 [02:49:22] Art Bell:  
 All right, John. This and then we'll go back to the phones from San Clemente, California: "Art, I heard that a nuclear explosion can actually destroy a soul, and I heard Mark McCandless say there is a death ray that can eliminate the soul. Does John know if the soul can die or be destroyed?"

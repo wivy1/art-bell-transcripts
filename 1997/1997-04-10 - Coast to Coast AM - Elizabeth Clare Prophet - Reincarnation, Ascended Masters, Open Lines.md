@@ -86,7 +86,7 @@ No, I think that when we are ready, we don't even need to have hypnotic regressi
 There has been, though, impressive evidence rendered by a lot of studies, you know, done by clinicians with regressive therapy and taking people back into prior lives.
 
 [00:10:33] Elizabeth Clare Prophet:  
-That's that's true, and I'm sure that a lot of it is accurate, and some of it may not be accurate. But people are trying because people want to know what is the continuity of life.
+That's true, and I'm sure that a lot of it is accurate, and some of it may not be accurate. But people are trying because people want to know what is the continuity of life.
 
 [00:10:45] Art Bell:  
 It's the biggest question of all.
@@ -227,7 +227,7 @@ So many, many divisions.
 Many divisions, yes. There are the very high levels of the heaven world are in the planes of Nirvana and beyond.
 
 [00:28:33] Art Bell:  
-I interviewed the late Robert Monroe before he died. Have you read his his writings and?
+I interviewed the late Robert Monroe before he died. Have you read his writings and?
 
 [00:28:42] Elizabeth Clare Prophet:  
 No, I haven't.
@@ -857,7 +857,7 @@ I would recommend the book that I I have just recently finished, reincarnation: 
 Exactly. How did that message get removed?
 
 [01:21:19] Elizabeth Clare Prophet:  
-Well, as we were saying earlier, the Council of Nicaea, the situation of removing reincarnation because it was a threat to the church hierarchy, because the people would not have to toe the line. They knew that they were going to re-embody. So reincarnation is pivotal, and if we don't understand it, we don't know it. What we do is we sin, and we think that somebody else is going to take care of it. So we're non-accountable. we're not accountable, and that's that's a real problem.
+Well, as we were saying earlier, the Council of Nicaea, the situation of removing reincarnation because it was a threat to the church hierarchy, because the people would not have to toe the line. They knew that they were going to re-embody. So reincarnation is pivotal, and if we don't understand it, we don't know it. What we do is we sin, and we think that somebody else is going to take care of it. So we're non-accountable. we're not accountable, and that's a real problem.
 
 [01:21:48] Art Bell:  
 It is a very serious problem, and I've always felt it myself. That gosh, you can't just simply be absolved of wrongdoing. That whatever good or bad you do in life hangs with you throughout your life, and if one believes in reincarnation, in in future lives,
@@ -1292,7 +1292,7 @@ I would, I would suggest that you take up the teachings of the Ascended Masters,
 Elizabeth, are there writings that live today that document what originally was in the Bible with regard to reincarnation? Are there actual writings?
 
 [01:51:11] Elizabeth Clare Prophet:  
-Well, you know the main one that we we look to is the Elijah Come Again story. That's that's what we look to because that's what Jesus told his disciples. A lot has been cut out of the Bible. Scholars themselves are not certain. So I think that when you get to the Nag Hammadi texts and other documents that have been found, such as the Dead Sea Scrolls, you begin to get an entirely different take on Christianity. One that is strong. One that is hopeful, one that is full of love, compassion, and peace toward others.
+Well, you know the main one that we we look to is the Elijah Come Again story. That's what we look to because that's what Jesus told his disciples. A lot has been cut out of the Bible. Scholars themselves are not certain. So I think that when you get to the Nag Hammadi texts and other documents that have been found, such as the Dead Sea Scrolls, you begin to get an entirely different take on Christianity. One that is strong. One that is hopeful, one that is full of love, compassion, and peace toward others.
 
 [01:51:51] Art Bell:  
 All right, west of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi.
@@ -1559,7 +1559,7 @@ Right.
 But I, I think reincarnation is certainly a possibility. What about you?
 
 [02:03:25] Caller 16:  
-Well, I mean, I'm, I'm convinced there's reincarnation. I've, I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
+Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
 
 [02:04:05] Art Bell:  
 That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what what they really do believe. And there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the with the Heaven's Gate group. We'll be right back.
@@ -1631,7 +1631,7 @@ That's a lot to conclude on the basis of one day and not even staying for dinner
 There wasn't a smiling face in there. It was very depressing. These people just there wasn't one person who looked happy. I'll tell you that.
 
 [02:11:28] Art Bell:  
-All right. Well, look, I appreciate your call, but I, I'm sorry, I'm not buying into it's a cult because I didn't see smiles on their faces, or I went to visit and they didn't seem happy. God, that's so dangerous. The reason I had her on was that, so that you could actually hear what the woman believes, whether or not you agree with what she said. I wanted to do what most of the American media does not do, and that's actually allow you to hear what she believes, not to clip up sound bites and serve them up in an effort to shape a story the way you want it to be. Cult, guns, bunkers, that sort of thing. Did you really sense that that's what she was all about as you listened? Did you sense that here was a woman who was going to bring about, as David Koresh did, either by antagonizing the authorities or himself firing the first shot, depending on what you believe about that. He brought on his own apocalypse. Did you sense that from her? No, I don't think so. That's why I had her on. I've had a pretty good taste myself lately of what the American media serves up when it decides it wants a story portrayed in a certain way. It's not fair. A wild card line. You're on the air. Hi.
+All right. Well, look, I appreciate your call, but I'm sorry, I'm not buying into it's a cult because I didn't see smiles on their faces, or I went to visit and they didn't seem happy. God, that's so dangerous. The reason I had her on was that, so that you could actually hear what the woman believes, whether or not you agree with what she said. I wanted to do what most of the American media does not do, and that's actually allow you to hear what she believes, not to clip up sound bites and serve them up in an effort to shape a story the way you want it to be. Cult, guns, bunkers, that sort of thing. Did you really sense that that's what she was all about as you listened? Did you sense that here was a woman who was going to bring about, as David Koresh did, either by antagonizing the authorities or himself firing the first shot, depending on what you believe about that. He brought on his own apocalypse. Did you sense that from her? No, I don't think so. That's why I had her on. I've had a pretty good taste myself lately of what the American media serves up when it decides it wants a story portrayed in a certain way. It's not fair. A wild card line. You're on the air. Hi.
 
 [02:13:10] Caller 18 (Bob):  
 Good evening, Art.

@@ -114,7 +114,7 @@ Yeah, comfort. I think that's the word that I would apply to it. In some of the 
 Well, thank you, and you mean a lot to me too. I mean, you've inspired me as well, and your books have given me a lot to think about as well.
 
 [00:10:22] Art Bell:  
-Well, thank you, and I'm sure we owe you lots of residuals. Listen, maybe we'll we'll remember when we met out here in Las Vegas, and you said you'd love to come out here sometime rock hunting.
+Well, thank you, and I'm sure we owe you lots of residuals. Listen, maybe we'll remember when we met out here in Las Vegas, and you said you'd love to come out here sometime rock hunting.
 
 [00:10:35] Crystal Gayle:  
 I love rock hunting.
@@ -676,7 +676,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [01:21:27] Art Bell:  
 Good morning. My guest is Dr. Michio Kaku, one of the nation's best. We're talking about things that really are kind of hard to wrap your mind around. He makes it a lot easier. Try and imagine, if you can, for a moment, the theory of everything and what'll happen. We'll talk about that if it is discovered. A little formula, one inch long, or maybe you'd like to contemplate the possibility of a wandering black hole. For example, what happens? What happens if it wanders toward us?
 
-You know, I've actually been toying with the idea for years now of communicating with all of you after I'm gone, after I'm dead. I've said for a long time. When I'm gone, watch for me, listen for me in between stations. Listen for me somewhere on the airwaves, because that's no doubt if I could communicate back from the dead, where I would be. And I've said that for years and years. And it occurs to me that if I do go, you might check the area adjacent to the hydrogen frequency. You know, I'll make it easy for you. We'll we'll do it up near hydrogen somewhere. But I've been playing with that idea for years, Doctor. So it's an intriguing.
+You know, I've actually been toying with the idea for years now of communicating with all of you after I'm gone, after I'm dead. I've said for a long time. When I'm gone, watch for me, listen for me in between stations. Listen for me somewhere on the airwaves, because that's no doubt if I could communicate back from the dead, where I would be. And I've said that for years and years. And it occurs to me that if I do go, you might check the area adjacent to the hydrogen frequency. You know, I'll make it easy for you. We'll do it up near hydrogen somewhere. But I've been playing with that idea for years, Doctor. So it's an intriguing.
 
 So it was a good movie, though, even though it didn't quite agree with the way you think the theory of everything might be.
 
@@ -690,7 +690,7 @@ Well, you must have jumped right up at that one.
 Right, that's right. Because string theory gives us the possibility of perhaps one day building a wormhole that'll take us to the stars. Perhaps maybe a time machine that may allow us to communicate to some distant point in the past, or it may prove to us that these things are not possible. Einstein's theory doesn't go far enough. Einstein's theory of these wormholes, it says nothing about what happens when you fall through one. What happens if radiation effects kill you, or if radiation effects bottle up the wormhole? It says nothing about that.
 
 [01:24:00] Art Bell:  
-Well, it'd it'd be good to send some microwave energy before a human through, right?
+Well, it'd be good to send some microwave energy before a human through, right?
 
 [01:24:04] Michio Kaku:  
 That's right. I think definitely we should send radio and microwave through the thing before we do. And like I said, with the wandering black holes now being discovered, perhaps one day we might do experiments on some of these wandering black holes. They're only a few thousand light years from the Earth. That's very close to us.

@@ -278,7 +278,7 @@ All right, all right. Thank you very much. Doctor, can- have you made any determ
 [00:31:11] John Mack:  
 To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for 20 years.
 
-Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I, I mean, I, I'm not an alien demographer.
+Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I, I mean, I'm not an alien demographer.
 
 [00:31:58] Art Bell:  
 I understand. On the toll-free line, you're on the air with Dr. Mack. Hello, where are you calling from, please?
@@ -602,7 +602,7 @@ There have been several implants that found following abductions, small part obj
 [00:57:28] John Mack:  
 There are several quite well-known case in Nebraska where several people were taken from an amusement park. It's not always cars. It's not always the you know from the bedroom. There's been children that Budd Hopkins has described from schoolyards. The one woman who was talked with myself was taken off a snowmobile in a field. I mean, there are unusual situations, but they tend to be relatively difficult to get vivid documentation of the abduction itself. In other words, it tends to occur with a certain amount of disguise.
 
-And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know the reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
+And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know the reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
 
 [00:58:35] Art Bell:  
 All right, very good. That's a good answer. On the toll-free line, you are on the air with Doctor Mack. Where are you calling from, please? Hello there. No, you are not on the first time caller line. You are on the air with Doctor Mack. Hello.

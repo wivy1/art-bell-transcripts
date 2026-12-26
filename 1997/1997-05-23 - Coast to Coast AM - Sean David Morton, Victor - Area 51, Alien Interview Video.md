@@ -622,7 +622,7 @@ I'm sorry.
 No problem.
 
 [01:08:48] Victor:  
-Yes. At any rate, DNI is Department Naval Intelligence. Twenty seven is a refers to a system of division that DNI adopted back when they first began using timecode, and it's a very re-adaptation of an earlier logging system for visual documentation. And then the final eight digits are self-explanatory: there are hours, minutes, seconds, and frames. Okay. And twenty-seven has no meaning in and of itself. It it's merely a logging system that can be accessed according to codebook and what have you.
+Yes. At any rate, DNI is Department Naval Intelligence. Twenty seven is a refers to a system of division that DNI adopted back when they first began using timecode, and it's a very re-adaptation of an earlier logging system for visual documentation. And then the final eight digits are self-explanatory: there are hours, minutes, seconds, and frames. Okay. And twenty-seven has no meaning in and of itself. It's merely a logging system that can be accessed according to codebook and what have you.
 
 [01:09:31] Art Bell:  
 All right. Some people have said, "Why is the video so foggy?" Now, I view it as fairly clear, but one would imagine that with the high-tech video equipment we have, you would get very, very, very sharp images. Do you have any comment on that?

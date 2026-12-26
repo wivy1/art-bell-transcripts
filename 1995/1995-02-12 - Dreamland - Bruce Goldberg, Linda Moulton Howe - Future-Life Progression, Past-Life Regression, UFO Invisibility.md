@@ -237,7 +237,7 @@ Right, but what I'm saying is that people feel that the so-called big one. You k
 That's right. Well, actually, I think they narrowed down to the next 30 years. Could be tomorrow or within the next 30 years, but science is out there also warning right now of a big earthquake? So you're right. You're running against the trend, but that's fine. I hope you're right.
 
 [00:26:20] Bruce Goldberg:  
-You know, the point is that is not to be scared by. This is what you call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I believe me, I'm the last person in the world to to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
+You know, the point is that is not to be scared by. This is what you call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I believe me, I'm the last person in the world to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
 
 [00:26:39] Art Bell:  
 Well, maybe this is why somebody accosted Dan Rather and demanded to know the frequency. I don't know. But
@@ -321,7 +321,7 @@ Now the question is, again, did he tell his wife about the thing? As a matter of
 I'm sure.
 
 [00:34:35] Bruce Goldberg:  
-She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And and that's what happened. She's no longer in this on the earth plane on this this frequency anyway. But what is on earth? You see,
+She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And and that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
 
 [00:35:02] Art Bell:  
 I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not. Allowed her to go out on any of those nights and had changed it.
@@ -423,7 +423,7 @@ Wow.
 [00:43:15] Bruce Goldberg:  
 But see, the point here is that when you most people don't dream of splatting or landing, what they do is they simply wake up beforehand. He changed the rules by being a lucid dream, and now you can now you're in a different ballgame. Now you're in a you have you add another gear to the car here. You see, so now he can control that dream anyway he wants to.
 
-You know, there was a great movie called Dreamscape. I don't know if you remember, but it came out about five or six years ago, where people would dream about. Actually, the dreams were reality, and they were dreaming about this plot to kill the president or whatever they were doing. Right. It was a great movie where the dreams were actually real, and they were implanting real dreams into people to to do their thing. Of course, it was science fiction, but again, it's based upon science.
+You know, there was a great movie called Dreamscape. I don't know if you remember, but it came out about five or six years ago, where people would dream about. Actually, the dreams were reality, and they were dreaming about this plot to kill the president or whatever they were doing. Right. It was a great movie where the dreams were actually real, and they were implanting real dreams into people to do their thing. Of course, it was science fiction, but again, it's based upon science.
 
 But no, dreams are actually most people when they die at night. Those people that are old, you know, elderly or dying of natural causes, if you will, they will die in the middle of the night in the dream levels because the dream levels represent a very uptight and very tense area as compared to the unconscious mind. Whereas during the waking day, the dream levels or the daydream levels of alpha or hypnosis or simple daydreams, as you would call is really the more relaxing part of the day.
 
@@ -439,7 +439,7 @@ Now, the patients who will not be able to recall, where of course I will tape th
 What is the process that will prevent recall? Do you suppose?
 
 [00:45:14] Bruce Goldberg:  
-Well, of course there are a couple things. Number one, if a person is receiving anything that's traumatic and they don't want to recall it, just like a person will not remember, you know, if you ask most people to describe what they were like in junior high school and high school, they will probably tell you they were the captain of the football team and had 17 cheerleaders, when in fact they probably had, you know, pen holders in their pockets and very thick glasses. You know, I mean people have a tendency to exaggerate their background to to avoid the negativity.
+Well, of course there are a couple things. Number one, if a person is receiving anything that's traumatic and they don't want to recall it, just like a person will not remember, you know, if you ask most people to describe what they were like in junior high school and high school, they will probably tell you they were the captain of the football team and had 17 cheerleaders, when in fact they probably had, you know, pen holders in their pockets and very thick glasses. You know, I mean people have a tendency to exaggerate their background to avoid the negativity.
 
 [00:45:37] Art Bell:  
 Well, then what leads you to believe that they would not exaggerate the existence of a past life or a future life? In other words, two fantasies.
@@ -710,7 +710,7 @@ No.
 Okay. Because you actually can sleepwalk, even as an adult. It's rare, but it does happen.
 
 [01:04:10] Caller 3 (Rensel):  
-Well, the dream I come back to the bed, and it it's a recurring dream.
+Well, the dream I come back to the bed, and it's a recurring dream.
 
 [01:04:14] Bruce Goldberg:  
 But do you do you have other people where you live that might have testified whether you actually did walk and leave?
@@ -858,7 +858,7 @@ Yes.
 [01:12:11] Bruce Goldberg:  
 And and to me, it's a clinical discipline. So to me, although I do agree and believe in the theory because I've tested clinically myself, however, my bottom line as a therapist, most angels here, is that patients come to me because they have real issues, habits, phobias. They're victims of negative projection techniques. They have all kinds of things from sexual dysfunction to various forms of psychosomatic issues. 
 
-And using these techniques and energy cleansing techniques, which by the way are backed by hard science, simply helps them to resolve issues, to grow, to to empower themselves. Which is my main point here is having people become independent of drugs and of people like me, even therapists, is to go on with your lives. And to me, hey, if that's evil, then you know, sign me up for it.
+And using these techniques and energy cleansing techniques, which by the way are backed by hard science, simply helps them to resolve issues, to grow, to empower themselves. Which is my main point here is having people become independent of drugs and of people like me, even therapists, is to go on with your lives. And to me, hey, if that's evil, then you know, sign me up for it.
 
 [01:12:52] Art Bell:  
 All right. First time caller line. You're on the air with Dr. Bruce Goldberg. Hello.
@@ -1380,7 +1380,7 @@ Of course, I understand.
 [01:46:07] Bruce Goldberg:  
 What I'm saying is that my point here is that here you've done three hours of a show that's been, if anything, uplifting. And of course, maybe you can't do this on your overnight show every week or every night, every weekday night.
 
-But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented in a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
+But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented in a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
 
 [01:46:48] Art Bell:  
 Good point.

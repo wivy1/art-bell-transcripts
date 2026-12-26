@@ -1520,7 +1520,7 @@ No.
 Okay.
 
 [02:06:57] Art Bell:  
-No, it's still all clogged up. They can't decide to limit liability, and I would imagine that's probably the attorneys lobbying to keep everything wide open because they're going to be the winners. I, I've sort of thought over the years, Kevin, that eventually attorneys, by percentage, will own the entire world.
+No, it's still all clogged up. They can't decide to limit liability, and I would imagine that's probably the attorneys lobbying to keep everything wide open because they're going to be the winners. I've sort of thought over the years, Kevin, that eventually attorneys, by percentage, will own the entire world.
 
 [02:07:19] Kevin Ryerson:  
 Yeah. That could very well be. I don't know. I like the attorney's joke that came out in Philadelphia, where they- What is it? What is 10,000 attorneys chained to the bottom of the ocean? A good beginning, a good start. But I say that with all light heartedness.

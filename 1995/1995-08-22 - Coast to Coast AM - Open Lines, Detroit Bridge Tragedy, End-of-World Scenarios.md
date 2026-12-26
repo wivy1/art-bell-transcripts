@@ -337,7 +337,7 @@ How are you? It's a wonderful program. I enjoy you so much.
 Thank you.
 
 [00:38:11] Caller 6:  
-I, I'm from Texas.
+I'm from Texas.
 
 [00:38:14] Art Bell:  
 I can I can almost tell.
@@ -2621,7 +2621,7 @@ Yes, good morning, calling from KEX Portland.
 Yes, sir.
 
 [02:46:51] Caller 37:  
-Now the only thing that I find surprising in that Detroit fiasco is that popcorn and candy apples weren't sold at that thing. It seems that lately, you know, you you've talked about on your show before the desensitization, desensitization of human life in this country seems to be rampant.
+Now the only thing that I find surprising in that Detroit fiasco is that popcorn and candy apples weren't sold at that thing. It seems that lately, you know, you've talked about on your show before the desensitization, desensitization of human life in this country seems to be rampant.
 
 [02:47:07] Art Bell:  
 Yeah,

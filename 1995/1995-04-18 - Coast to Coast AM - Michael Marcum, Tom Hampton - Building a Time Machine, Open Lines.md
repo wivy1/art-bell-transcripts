@@ -229,7 +229,7 @@ A CD laser. So you tore apart a CD player.
 Yeah.
 
 [00:10:19] Art Bell:  
-And, and so then you got, you got the laser. Did it do what you wanted it to, to do? You know, start the spark.
+And, and so then you got, you got the laser. Did it do what you wanted it to do? You know, start the spark.
 
 [00:10:30] Michael Marcum:  
 Yeah, it's, it's like, had some other effects I didn't expect.
@@ -941,7 +941,7 @@ Before the cat.
 Yeah.
 
 [00:34:07] Art Bell:  
-All right, Michael. Hold on. We'll be right back to you. We- we're going to find out what he's experimenting with right now, and I may take a couple calls here.
+All right, Michael. Hold on. We'll be right back to you. We're going to find out what he's experimenting with right now, and I may take a couple calls here.
 
 [00:34:34] Art Bell:  
 All right, Michael. Are you there?
@@ -2054,7 +2054,7 @@ Area code 816. 8-1-
 All right, there you have it. West of the Rockies, you're on the air with Michael Marcum. Good morning.
 
 [01:19:03] Caller 12:  
-Well, good morning, Art. I think I'm going to go out play the lotto now. Hey, listen, I- I've really enjoyed this show. That, that woman that called in, a couple of the people, a couple of the naysayers that have called up, I'm going to have to say they're all but percents. This has got to be the funnest show you've ever done anywhere. From getting this guy after I heard the story initially last night on your show, and then this morning, and then the police officer calling up Art. This has got to be the greatest show that I have heard in a long time.
+Well, good morning, Art. I think I'm going to go out play the lotto now. Hey, listen, I've really enjoyed this show. That, that woman that called in, a couple of the people, a couple of the naysayers that have called up, I'm going to have to say they're all but percents. This has got to be the funnest show you've ever done anywhere. From getting this guy after I heard the story initially last night on your show, and then this morning, and then the police officer calling up Art. This has got to be the greatest show that I have heard in a long time.
 
 I want to know though: Is Mike, are you going to be publishing?
 
@@ -2961,7 +2961,7 @@ Yes, sir, I did.
 If you listen between the lines, he - that officer seemed to be saying, "Think about it. Don't do it. Don't you do it."
 
 [02:03:08] Caller 23:  
-Yeah, he did. But then again, he seemed to be almost commending him for having the chutzpah to, to actually do that.
+Yeah, he did. But then again, he seemed to be almost commending him for having the chutzpah to actually do that.
 
 [02:03:16] Art Bell:  
 Yeah, I do. Yeah, I do. Where are you calling from, sir?
@@ -3675,7 +3675,7 @@ Well, this isn't the end of the story yet.
 All right, go ahead.
 
 [02:42:47] Caller 32 (John):  
-And anyways, this time I, I'd shine my flashlight right in his face, in and I didn't have the dome light on in the car, and he wouldn't move. Just looking at me, his head just kind of bobbing back and forth.
+And anyways, this time I'd shine my flashlight right in his face, in and I didn't have the dome light on in the car, and he wouldn't move. Just looking at me, his head just kind of bobbing back and forth.
 
 So I start slamming on the seat on the, on the, on the driver- passenger-side seat, slamming at hard and hard, and he just slid off the back like he had one foot on the bumper and went down on the ground. And I didn't see him no more. So I drew, I pulled out, and I drove around. And there's a lot of equipment parked there, and I shine him my headlights all over, and he disappeared. Well,
 
@@ -4089,7 +4089,7 @@ That'd be very bad. Listen, I and
 it would short circuit every electrical thing in the world.
 
 [03:01:48] Art Bell:  
-Sure, it would. It would cause havoc. Sir, I've got to run. Thank you very, very much for the call. Particularly, gee, maybe we ought to be having more animal stories, huh? That was really weird. This desert tortoise. He wanted something with us. Now, of course, desert tortoise really you know can't do a lot. I mean, it's got a little chomper mouth, right? It eats eats vegetation with it. But this this guy, he wanted something. We finally got him going. You know, he took off into the desert. You worry about him because if they get out near roads, you know, they get squished.
+Sure, it would. It would cause havoc. Sir, I've got to run. Thank you very, very much for the call. Particularly, gee, maybe we ought to be having more animal stories, huh? That was really weird. This desert tortoise. He wanted something with us. Now, of course, desert tortoise really you know can't do a lot. I mean, it's got a little chomper mouth, right? It eats eats vegetation with it. But this guy, he wanted something. We finally got him going. You know, he took off into the desert. You worry about him because if they get out near roads, you know, they get squished.
 
 [03:02:24] Caller 37:  
 Hi, Art. How are you?

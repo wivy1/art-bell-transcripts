@@ -3574,7 +3574,7 @@ Well, that that is a pretty big deal. I mean, there should have been a big, bang
 So I never heard the tail end whether he was freaked out that he just killed somebody, and he didn't want to stop because of that, or he didn't know.
 
 [02:20:32] Art Bell:  
-That's absolutely awful. I appreciate your call, but that's that's awful. One can only imagine. Anyway, we've now got a combination of truth or trash, if you wish it, or open lines with whatever you want coming right up. Into the night, once again we go west of the Rockies. You're on the air. Good morning.
+That's absolutely awful. I appreciate your call, but that's awful. One can only imagine. Anyway, we've now got a combination of truth or trash, if you wish it, or open lines with whatever you want coming right up. Into the night, once again we go west of the Rockies. You're on the air. Good morning.
 
 [02:20:57] Caller 76 (Troy):  
 Hi, this is Troy. I'm calling from San Lorenzo.
@@ -4132,7 +4132,7 @@ I know.
 Pretty much the you know at this, and then the cat became you know just totally gentle. Got to where you could pet it, but from to this day it's been a year and a half, and that cat gets right up in his chair, sits there. Doesn't let anybody near that chair.
 
 [02:42:52] Art Bell:  
-I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's he's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
+I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
 
 [02:43:51] Caller 86 (Gino):  
 Yeah, I got a truth or trash story.

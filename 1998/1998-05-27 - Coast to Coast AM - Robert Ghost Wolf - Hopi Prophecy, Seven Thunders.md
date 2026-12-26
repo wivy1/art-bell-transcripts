@@ -1496,7 +1496,7 @@ I think that the volcano down in Mexico, which is very old, is the grandfather, 
 anytime.
 
 [02:07:58] Robert Ghost Wolf:  
-Anytime. Once that starts, it'll start a wave of volcanic action, which is already there's already streams that are coming up and breaking. There's new hot springs breaking out. There's there's there's thermal activity under the ground everywhere, all along the west coast. We're also told that in that what will happen is that we will see four very esteemed women who hold high positions of reverence perish. Now we've seen Princess Diana go. We've seen Mother Teresa go. I'm waiting for the other two.
+Anytime. Once that starts, it'll start a wave of volcanic action, which is already there's already streams that are coming up and breaking. There's new hot springs breaking out. There's thermal activity under the ground everywhere, all along the west coast. We're also told that in that what will happen is that we will see four very esteemed women who hold high positions of reverence perish. Now we've seen Princess Diana go. We've seen Mother Teresa go. I'm waiting for the other two.
 
 [02:08:37] Art Bell:  
 Two more.
@@ -1709,7 +1709,7 @@ Yes.
 Okay. I've studied a little bit of the Mayan philosophies, and I was wondering if there, when their civilization fell, if you think that that was prophesied prophesized by their elders?
 
 [02:34:27] Robert Ghost Wolf:  
-It's it's very clearly prophesized by their elders. Okay. The time of their, it's not so much a collapse as it is a disappearance of many of the hierarchy. Okay. Disappearance of many of the many the mystery schools and when the people would come from across the water and this very time that we're in right now is very clearly delineated in those prophecies.
+It's very clearly prophesized by their elders. Okay. The time of their, it's not so much a collapse as it is a disappearance of many of the hierarchy. Okay. Disappearance of many of the many the mystery schools and when the people would come from across the water and this very time that we're in right now is very clearly delineated in those prophecies.
 
 [02:34:52] Caller 7:  
 Okay. Do you think that some of them still exist in this day and age? The Mayans? Any?
@@ -1772,7 +1772,7 @@ I am in Louisiana.
 Louisiana, okay.
 
 [02:35:55] Caller 8:  
-Yes, I'm a new listener, and I'm one of the many people that you referred to that are looking for some answers. I've felt very uneasy for the last couple of years, and I've, I've tried to find out answers from different ways, and I've come across your radio station. When I was listening to Robert, he made a comment about the volcanic eruptions that are going to be taking place.
+Yes, I'm a new listener, and I'm one of the many people that you referred to that are looking for some answers. I've felt very uneasy for the last couple of years, and I've tried to find out answers from different ways, and I've come across your radio station. When I was listening to Robert, he made a comment about the volcanic eruptions that are going to be taking place.
 
 [02:36:16] Art Bell:  
 Yes.

@@ -740,7 +740,7 @@ Hi. This is Elizabeth from Philadelphia.
 Hi, Elizabeth.
 
 [01:11:05] Caller 1 (Elizabeth):  
-Hi. I'm a new listener as well, and I'm just so excited to hear this kind of talk going on. I just think this is so greatly needed, and I, I've heard of Ed Dames and I've heard Barbara and I think I'd like to choose Barbara's paradigm.
+Hi. I'm a new listener as well, and I'm just so excited to hear this kind of talk going on. I just think this is so greatly needed, and I've heard of Ed Dames and I've heard Barbara and I think I'd like to choose Barbara's paradigm.
 
 [01:11:25] Art Bell:  
 Well, it's certainly a more attractive scenario.

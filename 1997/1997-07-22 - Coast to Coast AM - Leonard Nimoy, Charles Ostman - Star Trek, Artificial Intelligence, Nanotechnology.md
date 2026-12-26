@@ -287,7 +287,7 @@ No doubt. I couldn't believe it when I heard it. I was like, they're up to it ag
 Well, as you well know, or maybe you don't know, Ed Dames was on the air last week.
 
 [00:30:39] Caller 1 (Ron):  
-No. Yes. Ah, I must have missed it. Obviously, because I, I'm trying to do both worlds. And
+No. Yes. Ah, I must have missed it. Obviously, because I'm trying to do both worlds. And
 
 [00:30:47] Art Bell:  
 Where was it? You said you were

@@ -1591,7 +1591,7 @@ Well, I guess I wouldn't because maybe they have to have the same thing.
 They'd be right there with you.
 
 [01:38:21] Caller 20 (Chris):  
-I don't know. I, I'm really kind of undecided. I don't think it's very ethical, but I mean, who's to say if you were given a chance at immortality? I mean, who would really turn it down? I guess
+I don't know. I'm really kind of undecided. I don't think it's very ethical, but I mean, who's to say if you were given a chance at immortality? I mean, who would really turn it down? I guess
 
 [01:38:34] Art Bell:  
 Maybe more people than you would imagine.

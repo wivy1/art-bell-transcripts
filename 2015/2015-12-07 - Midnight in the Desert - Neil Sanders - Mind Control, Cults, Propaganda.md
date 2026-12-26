@@ -226,7 +226,7 @@ Yeah, I mean, there are. I mean, certain questions should be asked about. They h
 I do. I know all that. Yes,
 
 [00:29:02] Neil Sanders:  
-It begs certain questions. I'll tell you, the only thing that I could liken them to is the PR firm, Norton and Hill. That's the only other firm that I've seen that has had such successful and far-ranging PR. I mean, for crying out loud, ISIS gets into more homes than Justin Bieber. It's ridiculous. Like they-they're really utilising the modern-day things. But that begs a lot of questions because you can shut down websites. You can find out where servers are based, IP addresses, and such like that. For them to have such a huge and apparent and overt mechanism is certainly I think very strange.
+It begs certain questions. I'll tell you, the only thing that I could liken them to is the PR firm, Norton and Hill. That's the only other firm that I've seen that has had such successful and far-ranging PR. I mean, for crying out loud, ISIS gets into more homes than Justin Bieber. It's ridiculous. Like they're really utilising the modern-day things. But that begs a lot of questions because you can shut down websites. You can find out where servers are based, IP addresses, and such like that. For them to have such a huge and apparent and overt mechanism is certainly I think very strange.
 
 [00:29:47] Art Bell:  
 All right, so here in America we have the First Amendment.
@@ -586,7 +586,7 @@ The problem is that basically you're so embedded in something that any outside i
 Do you think this is out in left field that there is any subliminal messages going on in the ISIS propaganda?
 
 [01:02:35] Neil Sanders:  
-No, not really, because I don't think there's any need to do that. Because again, it it's based on more sort of tried and tested methods of disaffected people being sold an ideology, being sold a way out of their dismal lives, for want of a better expression. So I don't think there's any need for subliminals. Interestingly, Harvard has proved that subliminals do work, mostly if they're negative. There was an experiment where people were told to complete a computer program, and unbeknownst to them, subliminal words were flashed up. Some were positive, like joyous, happy, handsome. Some were negative, like decrepit, old, diseased, that sort of thing. And it was discovered that if you flashed up the negative subliminals, the people found it incredibly difficult to actually get motivated and complete their task.
+No, not really, because I don't think there's any need to do that. Because again, it's based on more sort of tried and tested methods of disaffected people being sold an ideology, being sold a way out of their dismal lives, for want of a better expression. So I don't think there's any need for subliminals. Interestingly, Harvard has proved that subliminals do work, mostly if they're negative. There was an experiment where people were told to complete a computer program, and unbeknownst to them, subliminal words were flashed up. Some were positive, like joyous, happy, handsome. Some were negative, like decrepit, old, diseased, that sort of thing. And it was discovered that if you flashed up the negative subliminals, the people found it incredibly difficult to actually get motivated and complete their task.
 
 [01:03:33] Art Bell:  
 As yes, as I listen to you, I detect. I don't want to say a sympathy for ISIS. I think what I want to say is

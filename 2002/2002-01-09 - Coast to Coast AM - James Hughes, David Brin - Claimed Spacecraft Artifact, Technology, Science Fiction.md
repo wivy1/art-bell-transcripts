@@ -610,7 +610,7 @@ And I thought, I mean, this is the country of freedom of speech and and all that
 Sure is.
 
 [00:30:29] James Hughes:  
-Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
+Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
 
 [00:31:08] Art Bell:  
 So that's what you would do with the money.
@@ -724,7 +724,7 @@ I think it's hard to accept, but I believe it does. Yes.
 Really?
 
 [00:35:05] James Hughes:  
-That's that's something that I don't theorize much about because it is it's kind of too subtle for the theory at present.
+That's something that I don't theorize much about because it is it's kind of too subtle for the theory at present.
 
 [00:35:15] Art Bell:  
 In other words, people aren't exactly ready to accept that. So again,
@@ -1135,7 +1135,7 @@ Right? Yes, yes. There were several science fiction novels, and also LL Airlines
 That's right.
 
 [01:02:57] David Brin:  
-The old doctrine was was right. they did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper. That's right. Now, what's very interesting to me is all this emphasis on on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
+The old doctrine was was right. they did resist, and the airplane plowed into the ground. But the new doctrine is that it's better to have an airplane plowed into the ground than have it plowed into a giant skyscraper. That's right. Now, what's very interesting to me is all this emphasis on security breakdowns. And mind you, I think we should spend billions on learning how to get more security at airports. But I think we're overreacting to the actual event. Specifically, nine eleven, there were almost no failures of security. It was a failure of doctrine. And here's the interesting thing.
 
 [01:03:38] Art Bell:  
 That's fair.
@@ -1464,7 +1464,7 @@ Oh no, no, I'm not. I believe that there are a lot of reasons to think that life
 Just very rare, not common.
 
 [01:28:52] David Brin:  
-Well, it pretty much has to be. For one thing, take a look at time. There is about two billion years, a window of about two billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's that's two billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
+Well, it pretty much has to be. For one thing, take a look at time. There is about two billion years, a window of about two billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's two billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
 
 [01:29:37] Art Bell:  
 But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?

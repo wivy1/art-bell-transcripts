@@ -185,7 +185,7 @@ Well, I'll say that, see, there must be a misprint because in a real war, in a r
 Oh, yeah.
 
 [00:13:07] Michio Kaku:  
-Our missiles are pre-launched. We know when they're launched. We- we're told when we're going to launch the dummy missile.
+Our missiles are pre-launched. We know when they're launched. We're told when we're going to launch the dummy missile.
 
 [00:13:15] Art Bell:  
 Yeah, but baby steps though. I mean, first you hit the one that's coming on a known trajectory, then you get a little fancier and a little fancier. And what I'm saying is we haven't given up.

@@ -368,7 +368,7 @@ Well, I can totally understand if I were a small country with a superpower watch
 John, if Israel attacks, would that be the beginning in your view or the view of Nostradamus? I don't as the beginning of Armageddon
 
 [01:17:43] John Hogue:  
-For the prophetic record. Israel, I don't think will attack. What I think will happen, though, is people underestimate just what Barack Obama will do. If right now we're in a period which I did describe in the book astrologically, a period where diplomatic breakthroughs are possible between now and 2014. You're going to see a period where it looks like it could be solved, but there are forces on all three sides. I mean, they're even throwing eggs at Rouhani when he came home for talking to Americans. There are forces on all three sides that want this war to happen, and and and because of their religious and sometimes political geopolitical views, they need this war to happen, and so they're going to try to sabotage this this work on peace.
+For the prophetic record. Israel, I don't think will attack. What I think will happen, though, is people underestimate just what Barack Obama will do. If right now we're in a period which I did describe in the book astrologically, a period where diplomatic breakthroughs are possible between now and 2014. You're going to see a period where it looks like it could be solved, but there are forces on all three sides. I mean, they're even throwing eggs at Rouhani when he came home for talking to Americans. There are forces on all three sides that want this war to happen, and and and because of their religious and sometimes political geopolitical views, they need this war to happen, and so they're going to try to sabotage this work on peace.
 
 [01:18:35] Art Bell:  
 And don't doubt, don't doubt that many of them are in this country, John.
@@ -422,7 +422,7 @@ Yeah. The other thing he described was in the 911 prophecy. This is one that'll 
 Okay.
 
 [01:27:30] John Hogue:  
-It described hollow mountains being hit by something from the sky, terror from the sky at 45 degree angle. The planes that went into the North and South Tower in New York, were at a 45 degree angle. New York, the new city, the great new city, described. There was no great new city ever built near latitude 45. Got to understand that the maps in his day were off. They only had latitudes, not longitudes, and so that he got right. But he also said that the hollow mountains would fall into a a boiling cauldron of their own debris into a tub or a cuvee. Cuvee is a cauldron in old terms, but in modern French terms, it's tub. That's the name of the eight... of the watertight compartment of eight stories deep that tried to keep the Hudson River out of the subway system that was built underneath the two towers. It was called the tub.
+It described hollow mountains being hit by something from the sky, terror from the sky at 45 degree angle. The planes that went into the North and South Tower in New York, were at a 45 degree angle. New York, the new city, the great new city, described. There was no great new city ever built near latitude 45. Got to understand that the maps in his day were off. They only had latitudes, not longitudes, and so that he got right. But he also said that the hollow mountains would fall into a boiling cauldron of their own debris into a tub or a cuvee. Cuvee is a cauldron in old terms, but in modern French terms, it's tub. That's the name of the eight... of the watertight compartment of eight stories deep that tried to keep the Hudson River out of the subway system that was built underneath the two towers. It was called the tub.
 
 [01:28:31] Art Bell:  
 All right.
@@ -1527,7 +1527,7 @@ Okay, I want to ask.
 I'm just going to start saying that. Yes, it's you. Go ahead.
 
 [02:59:32] Caller 16:  
-Yeah, no kidding. Anyway, my question was about the the nuclear reactor problem that they've had in Japan and how and if it plays into any prophecy at all. You know.
+Yeah, no kidding. Anyway, my question was about the nuclear reactor problem that they've had in Japan and how and if it plays into any prophecy at all. You know.
 
 [02:59:48] Art Bell:  
 Ooh, darn good question. Yeah, it really is a darn good question because these things last so long. These cesium one thirty seven things. John,

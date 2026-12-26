@@ -428,7 +428,7 @@ A lot of people have been. Apparently, some kind of. I don't know exactly everyt
 Yeah, but there must be a reason.
 
 [00:25:13] Caller 3 (Al):  
-Well, I'm sure there is, but the reason is even too much for me to quite fathom. Maya, it's way out there and yet apparently true. But I, I'm remiss to even say anything about that. What I wanted to highlight is just this, and let on some of the more interesting callers call in. But is that George Bush apparently gave? Well, quite in fact, George Bush did issue an order. His senior to again, and that kind of mystifies me even to arrange. She said for a midair jumbo jet collision between my jet and another jet when I was going to visit my mother at Christmas time.
+Well, I'm sure there is, but the reason is even too much for me to quite fathom. Maya, it's way out there and yet apparently true. But I'm remiss to even say anything about that. What I wanted to highlight is just this, and let on some of the more interesting callers call in. But is that George Bush apparently gave? Well, quite in fact, George Bush did issue an order. His senior to again, and that kind of mystifies me even to arrange. She said for a midair jumbo jet collision between my jet and another jet when I was going to visit my mother at Christmas time.
 
 [00:25:50] Art Bell:  
 Your jet?
@@ -2684,7 +2684,7 @@ Really?
 But I would just-that's-I mean, that's a big if statement. You can ask a million if statements, and you-you can talk about as much as you can.
 
 [02:06:16] Art Bell:  
-Well, I would say presently, that's-that's all we can conclude because they have not made any demands, have not wanted any policy changes. They simply have killed a lot of us.
+Well, I would say presently, that's all we can conclude because they have not made any demands, have not wanted any policy changes. They simply have killed a lot of us.
 
 [02:06:26] Caller 24 (Tim):  
 Well, you know.

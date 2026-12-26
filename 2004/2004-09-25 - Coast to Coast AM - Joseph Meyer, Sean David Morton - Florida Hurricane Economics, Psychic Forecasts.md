@@ -1228,7 +1228,7 @@ No, I mean, I do this. I do this as a lot of my dharma, so to speak. I mean, I r
 For the that group then back to Iraq okay all right you mentioned change in mission right well explain yourself
 
 [01:32:49] Sean David Morton:  
-Okay well here's here's here's how things are going to shift because it's going to go from the excuses it was before from weapons of mass destruction
+Okay well here's how things are going to shift because it's going to go from the excuses it was before from weapons of mass destruction
 
 [01:32:56] Art Bell:  
 Yes

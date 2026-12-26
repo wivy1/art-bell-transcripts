@@ -21,7 +21,7 @@ Well, I don't want to get into that fight, and I'm not gonna. But I did think th
 
 Second time in one week, a major network, ABC, has apologized to the tobacco industry. ABC ate a lot of crow here. The tobacco industry gloated by reprinting the apology in major newspapers. And I don't quite understand the nature of the apology, but it's interesting. The whole issue was that of manipulating nicotine levels? ABC apologized for the story, which I guess, from a litigation point of view, satisfied the tobacco companies. But added that they stand by their story. So I'm not exactly sure what ABC is doing here. Maybe they're saying, " Well, we're we're sorry we ran the story because we didn't want to get into a big legal fight." But really, the story is true. Modern apologies, there's something to behold. Generally, when an individual is involved, the modern apology is not " I'm sorry for what I said or did." The modern apology, the politically correct apology, is to say " I'm sorry if my words offended anyone," which is also to say, " I'm sorry it offended you," but I'm not apologizing to you. A complicated world we live in today, isn't it?
 
-Long Island, New York, not so funny. A big fire, Westhampton area, Long Island. It's really on fire now. I don't know if you've seen any of the photographs of the fire raging on Long Island right now, but it's frightening. I shook my mom's tree at midnight, her her time on the East Coast, and said, " Look, is it close?" And she said, " No. Well, it's you know, to get to me, it would have to jump the bay." So I guess she's okay, you know. But Long Island is-you know-they call it that for a reason. It's an island, and there's but like one road she can get out of there on. So you you be very careful there, mom. This is a very serious fire. Very serious.
+Long Island, New York, not so funny. A big fire, Westhampton area, Long Island. It's really on fire now. I don't know if you've seen any of the photographs of the fire raging on Long Island right now, but it's frightening. I shook my mom's tree at midnight, her time on the East Coast, and said, " Look, is it close?" And she said, " No. Well, it's you know, to get to me, it would have to jump the bay." So I guess she's okay, you know. But Long Island is-you know-they call it that for a reason. It's an island, and there's but like one road she can get out of there on. So you you be very careful there, mom. This is a very serious fire. Very serious.
 
 Hurricanes also very serious. One of the busiest years in all of history. Hurricane Iris and Humberto are moving north and respectively west, probably gathering strength. The remains of tropical storm Jerry dumping up to 10 inches of rain on parts of Florida, and we are just now beginning to get to the hurricane season, the barest beginning. This could be something else.
 
@@ -2149,7 +2149,7 @@ It's a ringing sound.
 Sometimes actually, I hear that on you. I don't hear it on a lot of other people, but I am hearing it on you.
 
 [02:24:58] Caller 30 (Jim):  
-I get it on on the satellite seven hundred that I got from the C. Crane Company as well.
+I get it on the satellite seven hundred that I got from the C. Crane Company as well.
 
 [02:25:06] Art Bell:  
 Well, that's because it's probably there. What What radio station are you listening to? KX KEX KEX KEX in Portland. Yes. Well, there's you know there's a natural sort of ringing in phone connections generally, but and I do hear a little bit on you right now, kind of a very hard to describe sort of after is that what you're hearing?

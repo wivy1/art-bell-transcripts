@@ -1429,7 +1429,7 @@ Yes, yes, yes. He had cancer.
 I understand.
 
 [02:17:11] Caller 13:  
-And the next day, the next morning, just as I was waking up, I-I mean, I physically felt like a hug. The heat comes like next to your skin, and someone stroking my hair. Well, there was no one else in our home, and it-it really kind of freaked me out. Like I said, I'm-I'm very skeptical of anything. So when I went back to work, I told my partner. He was the only person I would tell, and he said, you know, you really need to just put this out of your mind and go on with it. Well, I kept thinking about it, and actually went to my director and told him what had happened and requested a lie detector test, which we do on a regular basis.
+And the next day, the next morning, just as I was waking up, I-I mean, I physically felt like a hug. The heat comes like next to your skin, and someone stroking my hair. Well, there was no one else in our home, and it-it really kind of freaked me out. Like I said, I'm very skeptical of anything. So when I went back to work, I told my partner. He was the only person I would tell, and he said, you know, you really need to just put this out of your mind and go on with it. Well, I kept thinking about it, and actually went to my director and told him what had happened and requested a lie detector test, which we do on a regular basis.
 
 [02:17:52] Art Bell:  
 That is interesting.
@@ -2434,7 +2434,7 @@ No, it doesn't have anything to do. Voodoo is-is Haiti.
 Is Haiti? That's right.
 
 [03:42:55] Caller 25 (Cynthia):  
-Yeah, but in the Caribbean, it's-it's the same type of culture. Like the people who live near to the forest, they claim they see these little creatures, and the people like artists would draw them with a type of floppy hat over their head. And I have a friend. He's of he's from Brazil. He talks about the same things too. He's an artist, and he draws them the same way like we draw them back home.
+Yeah, but in the Caribbean, it's the same type of culture. Like the people who live near to the forest, they claim they see these little creatures, and the people like artists would draw them with a type of floppy hat over their head. And I have a friend. He's of he's from Brazil. He talks about the same things too. He's an artist, and he draws them the same way like we draw them back home.
 
 [03:43:23] Art Bell:  
 So this may be a worldwide phenomenon.

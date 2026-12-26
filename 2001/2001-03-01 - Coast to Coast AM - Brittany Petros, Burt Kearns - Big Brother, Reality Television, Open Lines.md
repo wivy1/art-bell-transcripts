@@ -295,7 +295,7 @@ I think it was the same one.
 Either that, or they jabbed another chicken in the eye. Yeah. Listen, are people are how much like rats are people? In other words, getting all thrown together that way after a period of time, do some of them begin to eat each other alive?
 
 [00:18:49] Brittany Petros:  
-Ah, it's almost-I don't know if it's-it's so much that you eat each other alive. You start eating yourself alive inside because you are so focused on maintaining your sanity that you just-you do anything and everything you can to not be irritated, to not be bothered, and to just deal because you don't have any other choice besides go crazy or deal. So for me, it was very much turned internal. I actually felt more stable and more healthy with Will and Jordan in the Big Brother house because I had a platform to let things out.
+Ah, it's almost-I don't know if it's so much that you eat each other alive. You start eating yourself alive inside because you are so focused on maintaining your sanity that you just-you do anything and everything you can to not be irritated, to not be bothered, and to just deal because you don't have any other choice besides go crazy or deal. So for me, it was very much turned internal. I actually felt more stable and more healthy with Will and Jordan in the Big Brother house because I had a platform to let things out.
 
 [00:19:31] Art Bell:  
 Well, those two that you just mentioned, Will and Jordan, they were both the antagonists, big time antagonists. They really had things going in there, didn't they?

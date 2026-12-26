@@ -1472,7 +1472,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255 E
 It certainly is. John Zerzan is my guest. He's an anarchist, and he's very interesting. The things he believes, there are a few contradictions, of course, in what he says and what he does with regard to what he believes. But those are concessions, I guess you might have to make to a modern world. I'm not sure. I guess that's the way he would regard it. We'll ask that. Actually, stay right where you are.
 
 [02:32:27] Art Bell:  
-Once again, John Zerzan. John, here's an interesting topic for us. Do you believe in the collective defense? In other words, having a military. You demonstrated against Vietnam. I was in Vietnam. So we're going to probably separate on this issue as well. But I, I'm interested in what you think we need in America. Do we need an army and a navy and an air force and the U.S. Marines and Coast Guard and you know all these forces we have to protect America. What about them?
+Once again, John Zerzan. John, here's an interesting topic for us. Do you believe in the collective defense? In other words, having a military. You demonstrated against Vietnam. I was in Vietnam. So we're going to probably separate on this issue as well. But I'm interested in what you think we need in America. Do we need an army and a navy and an air force and the U.S. Marines and Coast Guard and you know all these forces we have to protect America. What about them?
 
 [02:33:03] John Zerzan:  
 Well, they presuppose the existence of the nation state first of all, which I'd rather see go away. So no, I, that's the national interests. I mean, when you break that down into what it's really about, you get to demystify some of the rhetoric. But I don't see a role for military.

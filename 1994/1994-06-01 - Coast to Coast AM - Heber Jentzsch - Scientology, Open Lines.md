@@ -221,7 +221,7 @@ So my point, simply being that the hysteria being generated here in America has 
 And I just want to make a point that religions do have a right to exist in America. They may be different, and they may have different philosophies, different religions. But that is America, and that's what's made America strong. And I think the respect for each other's religions is extremely important, and it's something that should be developed rather than something which should be played against each other.
 
 [00:27:38] Art Bell:  
-Is Scientology a fairly open-minded religion? In other words, it it's very inclusive, or not?
+Is Scientology a fairly open-minded religion? In other words, it's very inclusive, or not?
 
 [00:27:46] Heber Jentzsch:  
 It's very inclusive because people of all religions join Scientology, and I mean we've had people who, as I say, from many different faiths and even no faith, because as one becomes a part of Scientology and studies it, one finds that he has a greater understanding of himself, a greater feeling for others, and then he wants to help other people, and I think that's why we've been able to take 100,000 people off of drugs. Again, we have a, have a very, an existing technology that deals with drug addiction and drug problems, and we've been able to deal with that. We've also

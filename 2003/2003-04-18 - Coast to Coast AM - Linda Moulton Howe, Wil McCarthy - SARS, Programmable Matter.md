@@ -1224,7 +1224,7 @@ Well, I don't think there's anything in materials science that will enable us to
 But you might come up with a device by manipulating matter that would continue to accrue speed until you found out one way or the other, right?
 
 [01:56:38] Wil McCarthy:  
-Well, I'm not aware of any mechanism by which you could do that. So I, I'm sorry. I'd like to promise you that, but I don't think I can.
+Well, I'm not aware of any mechanism by which you could do that. So I'm sorry. I'd like to promise you that, but I don't think I can.
 
 [01:56:46] Art Bell:  
 Well, isn't magnetism though either attraction or being repelled from? It has that effect. So I'm envisioning some sort of drive that would continue, for example, to push itself away from the Earth, ultimately the Sun or whatever, all else, if it was strong enough, and/or begin to attract itself towards something else to move itself using magnetism or the manipulation of magnetic fields, even very weak ones, as a mode of travel.

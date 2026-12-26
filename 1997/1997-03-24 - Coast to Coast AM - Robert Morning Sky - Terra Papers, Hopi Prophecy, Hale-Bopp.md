@@ -47,7 +47,7 @@ Well, let's do that. In other words, you said you wrote a paper describing a hid
 I titled my my paper Terra, T E R R A, one of the old words for Mother Earth, Terra, the hidden history of planet Earth, and what I did was I simply took the documents from, for example, and I'm not picking on one religion, but for example, I took documents that were a matter of public record. They could be found in university stacks and libraries, and I examined what the original document said about that particular religion. And I found that what was being told to the public and what was being done in the back room, so to speak, were not the same thing. And I found, for example, every time that I examined one religion, not only was there an image that they were trying to portray and an underground reality designed to, you know, keep themselves in power, but I found that every religion seemed to be preceded by another religion. In other words, the roots of Christianity were found in an earlier religion. Yes, the roots of the Egyptian religions were found even earlier, and so I found myself having, because of my own desire, my own at this point passion, and having been branded a renegade with outrageous and blasphemous intent. And and I have to actually at this point thank my professor for having done that because it it was an inspiration or who knows what. But the impetus was that I was bound and determined to find the world's oldest religion, and so I had to take ancient languages. I had to learn how to read hieroglyphs, cuneiforms, and in fact, I found that the key to unlocking these mysteries was linguistics. So, in studying one religion, finding it's preceded by another one, I ultimately was brought to what I would suggest, and I say suggest because I believe there's even and a religion older than the one that that I have uncovered. I have come to a place where I believe there is at least a common starting point for most of the religions on the planet. Now, that was my original intent. That was my passion in the university. However, I now find myself 30 years later, having pursued the world's oldest religion, having, to at least my satisfaction, having a relatively good foundation that I can, you know, establish my work with. I find myself suddenly caught up in phenomena like Hale-Bopp, the crop circles, and all the present-day phenomena from the Phoenix Lights, the phenomena that we had here just a week ago. The it's just amazing to me, and perhaps I shouldn't be surprised that the world's oldest religion, again, these are my terms, this is my description of the research we had done. The world's oldest religion was explaining the comet Hale-Bopp, crop circles, and the phenomena of today.
 
 [00:13:35] Art Bell:  
-All right. Well, let's take some of it on. Let me read this to you. On Robert's last appearance on your show, he was suggesting that comet Hale-Bopp may be the Blue Star Kachina and the Great White Comet combined. I believe he's correct. Hale-Bopp now has two tails. That's true. One white, one blue. That's correct. That's that's absolutely correct. So they would like to ask you if that reinforces what you thought.
+All right. Well, let's take some of it on. Let me read this to you. On Robert's last appearance on your show, he was suggesting that comet Hale-Bopp may be the Blue Star Kachina and the Great White Comet combined. I believe he's correct. Hale-Bopp now has two tails. That's true. One white, one blue. That's correct. That's absolutely correct. So they would like to ask you if that reinforces what you thought.
 
 [00:14:04] Robert Morning Sky:  
 Absolutely, because I have to tell you I was very fortunate. Just a couple of weeks ago, I was in Zurich, Switzerland. It's the only appearance I have made in over a year and a half since an accident that I had, but in Zurich I spoke to some astronomers and some individuals who are researchers in Europe, and there they were most interested in the Hopi prophecies, Native American stories, et cetera. And I presented a paper specifically for the Zurich conference. I had never released it in the states. I'm actually going to release it based on your program this evening here in the United States.
@@ -590,7 +590,7 @@ Okay, thank you. And I'm familiar with the magazine and can't actually recommend
 Right, exactly right.
 
 [01:34:15] Robert Morning Sky:  
-If it occurred a year ago, then it was very likely the comet Hyakutake that she spotted. So that's that's probably the case, especially if it was during this time frame. In regards to the question, why do I not make appearances any longer?
+If it occurred a year ago, then it was very likely the comet Hyakutake that she spotted. So that's probably the case, especially if it was during this time frame. In regards to the question, why do I not make appearances any longer?
 
 [01:34:32] Art Bell:  
 Right.
@@ -752,7 +752,7 @@ That's true.
 And Mr. Bell, we mentioned about the Steves of the world. I like you or Robert. Maybe I'm to join with you in helping to keep the Steves from taking over this world. To do the right thing.
 
 [01:43:04] Art Bell:  
-All right. Well, that's the joke. I I wish I had caught that thing on on KOMO. Yeah. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right. Well, that's the joke. I I wish I had caught that thing on KOMO. Yeah. First time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [01:43:15] Caller 4 (Mal):  
 Hi. I'm Mal from Missoula.
@@ -1274,7 +1274,7 @@ That's
 Right.
 
 [02:24:54] Robert Morning Sky:  
-And love, for example, which is something that poets and writers have tried for thousands of years to to write about and describe. I don't think love is meant to be described. I don't think it's meant to be defined. I think it's meant to be experienced. This this entire thing we call life, we are visiting a land of living things, and the point is not to explain or define as much as it is to experience.
+And love, for example, which is something that poets and writers have tried for thousands of years to to write about and describe. I don't think love is meant to be described. I don't think it's meant to be defined. I think it's meant to be experienced. This entire thing we call life, we are visiting a land of living things, and the point is not to explain or define as much as it is to experience.
 
 [02:25:18] Art Bell:  
 Love is something you know when you feel it.
@@ -1399,7 +1399,7 @@ Right down in Phoenix.
 Yes, sir.
 
 [02:32:05] Caller 18:  
-Okay, I I saw something a year ago in the Arizona newspaper, the Arizona Republic, in the state section, it was a from taken from South Mountain. It was a flash of lightning, and it was the caption overhead was the beginning of the monsoon storms. And in that flash of lightning, at the very top of it, you could see the face of a person in that picture. And I'm wondering if David Morning Sky, because he's he's here in Arizona, if he happened to catch that same picture.
+Okay, I I saw something a year ago in the Arizona newspaper, the Arizona Republic, in the state section, it was a from taken from South Mountain. It was a flash of lightning, and it was the caption overhead was the beginning of the monsoon storms. And in that flash of lightning, at the very top of it, you could see the face of a person in that picture. And I'm wondering if David Morning Sky, because he's here in Arizona, if he happened to catch that same picture.
 
 [02:32:41] Art Bell:  
 Okay.
@@ -1474,7 +1474,7 @@ This is Howard Stern.
 Howard Stern.
 
 [02:40:08] Art Bell:  
-Yes. Oh, there's there's a girl over here taking her clothes off right now.
+Yes. Oh, there's a girl over here taking her clothes off right now.
 
 [02:40:12] Caller 19:  
 Yeah.
@@ -1534,7 +1534,7 @@ Yeah. But not on short wave. I don't
 Get overload.
 
 [02:40:53] Art Bell:  
-Well, yes, you do. I do as well on short wave. Uh huh. And you'll notice when there is a strong station nearby and you've got a lot of antenna on the Sony, it'll it'll bleed. Okay. Is the word that doesn't happen with the nine oh nine? And what they've got is sharper filtering inside to prevent that.
+Well, yes, you do. I do as well on short wave. Uh huh. And you'll notice when there is a strong station nearby and you've got a lot of antenna on the Sony, it'll bleed. Okay. Is the word that doesn't happen with the nine oh nine? And what they've got is sharper filtering inside to prevent that.
 
 [02:41:14] Caller 19:  
 Does that also that also the one that has that button where you can log in all the stations?
@@ -1684,7 +1684,7 @@ Go anywhere else, but do not touch Europa.
 Isn't that beautiful? Isn't that amazing?
 
 [02:47:23] Art Bell:  
-Well, I don't know if it is or not. We'll find out. I suppose we'll land something on on Europa and we'll get vaporized. Something about Arthur. I, you know, there is somebody I'd like to interview from Sri Lanka, and I would too, all the way from Sri Lanka. I'd spend lots of network money interviewing Arthur C. Clarke. I'd love to. Maybe I will. First time caller line, you're on the air. Hi.
+Well, I don't know if it is or not. We'll find out. I suppose we'll land something on Europa and we'll get vaporized. Something about Arthur. I, you know, there is somebody I'd like to interview from Sri Lanka, and I would too, all the way from Sri Lanka. I'd spend lots of network money interviewing Arthur C. Clarke. I'd love to. Maybe I will. First time caller line, you're on the air. Hi.
 
 [02:47:48] Caller 23:  
 Hi, Art.

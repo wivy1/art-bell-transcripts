@@ -107,7 +107,7 @@ Yes, that's true.
 To continue his trial on federal indictments, fraud and misrepresentation, something to have having to do with banks or something. And I am trying to find out whether at any time during that appearance in court, the governor went privately to chambers, and I have yet been unable to find out. Returning to the original announcement the governor made, his demeanor was dead serious, wasn't it? In other words, this was not presented originally as a joke. April Fools in March here.
 
 [00:15:09] Bill Hamilton:  
-No, it wasn't. In fact, he looked like he was interested. He looked like he was serious. I just saw a replay of it. He used some other words in the replay, but they were still serious. So I, I'm baffled by it, and a lot of other people are baffled by it. And they've issued a phone number to take a poll about people's opinion of what the governor did. And I understand the feedback I've heard so far is that there are a lot of people here in Phoenix that are very irked over what he did.
+No, it wasn't. In fact, he looked like he was interested. He looked like he was serious. I just saw a replay of it. He used some other words in the replay, but they were still serious. So I'm baffled by it, and a lot of other people are baffled by it. And they've issued a phone number to take a poll about people's opinion of what the governor did. And I understand the feedback I've heard so far is that there are a lot of people here in Phoenix that are very irked over what he did.
 
 [00:15:44] Art Bell:  
 Is the governor, in your opinion, a stable man?
@@ -299,7 +299,7 @@ I would hope not. First of all, he is not the type that's done this. You know, h
 Has he had any comment to make in the ongoing situation between the mayor and yourself. Now, the mayor has been, in my opinion, totally cruel to you. The aluminum foil thing-I got so angry about that last night. I put on an aluminum foil hat, and I talked into the aluminum foil, and I said, "Hello, mayor, can you hear me?" So I was having fun with that, but it's not really so funny what they've been doing, what the mayor and others have been doing to you. And has the governor, during this whole period, had any comment on the whole ongoing thing?
 
 [00:35:45] Frances Barwood:  
-No, not at all. And you know, like I said, it's-it's been interesting how people avoid talking about the lights over Phoenix. But he's-he's-he's not at all like the mayor, and-and. I would hope that he would never get that way, but he's never been one to put anybody down, or and I don't think this was an attempt to put me down either, because he's not like that at all.
+No, not at all. And you know, like I said, it's been interesting how people avoid talking about the lights over Phoenix. But he's-he's-he's not at all like the mayor, and-and. I would hope that he would never get that way, but he's never been one to put anybody down, or and I don't think this was an attempt to put me down either, because he's not like that at all.
 
 [00:36:12] Art Bell:  
 So then we have an act done with no apparent motivation,

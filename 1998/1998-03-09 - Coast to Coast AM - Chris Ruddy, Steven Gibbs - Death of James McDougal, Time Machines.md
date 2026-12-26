@@ -377,7 +377,7 @@ Right, right, and that is completely, again, the senators know they know Starr d
 Well, he tried to quit once.
 
 [00:26:13] Chris Ruddy:  
-Yo, yeah, he even tried to quit once, and he-he, I mean, let's remember those circumstances. He says he-he's quitting, and then everybody complains about how he did it and how inappropriate it was. He did it on a holiday through the university. Didn't even make-he didn't even tell his own deputies. So then he comes out and he gives a press conference and he says, "Well, actually, I'm going to stay because I never consulted with my own deputies on the status of my own investigation, and I think I really ought to stay." I mean, those literally were his words. So this is a guy who says that he's devoted to this case, and then he went through the embarrassing situation a couple of months ago of having-well, of having no-the the quitting took place in what was it, early '96?
+Yo, yeah, he even tried to quit once, and he-he, I mean, let's remember those circumstances. He says he's quitting, and then everybody complains about how he did it and how inappropriate it was. He did it on a holiday through the university. Didn't even make-he didn't even tell his own deputies. So then he comes out and he gives a press conference and he says, "Well, actually, I'm going to stay because I never consulted with my own deputies on the status of my own investigation, and I think I really ought to stay." I mean, those literally were his words. So this is a guy who says that he's devoted to this case, and then he went through the embarrassing situation a couple of months ago of having-well, of having no-the the quitting took place in what was it, early '96?
 
 [00:26:59] Art Bell:  
 That's right.

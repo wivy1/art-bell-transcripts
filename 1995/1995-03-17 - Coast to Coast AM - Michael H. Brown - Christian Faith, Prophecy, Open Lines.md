@@ -529,7 +529,7 @@ I did.
 That phenomenon - is it real? I mean, are people able to move things or affect material things with their mind?
 
 [00:52:56] Michael H. Brown:  
-Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to one against chance. These, these atomic-type machines, or machines run on, on, on thermal noise. So there's a lot of evidence for that.
+Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to one against chance. These, these atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
 
 But once again, you got to be careful because I used to think of it as just a scientific pursuit, another power of the mind, some kind of electrical dynamic coming from the brain.
 
@@ -678,7 +678,7 @@ All right. Well, it's a good question. Let's frame it this way: evil. Each one o
 [01:03:54] Michael H. Brown:  
 I am, and I- I think there are too many coincidences. Let's start with the the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
 
-I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of explaining negativity, and that all we need is a positive frame of mind.
+I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of explaining negativity, and that all we need is a positive frame of mind.
 
 I think your caller is right that a positive way of looking at things does- can transcend a negative experience. We call positive thinking faith, and I think with faith you can get above that. And I don't think that we should overly dwell on evil, but but you do have to expose certain problems in order to find a remedy.
 
@@ -742,7 +742,7 @@ Oh, I believe so. Yes, they're doing.
 I've seen a lot of stories, Michael. They've had a lot of shows on about angels, guardian angels, that sort of thing. You believe in those?
 
 [01:09:41] Michael H. Brown:  
-I do. I believe they're all around, and I and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I believe that this this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
+I do. I believe they're all around, and I and I believe that that's the positive side of all this. You got to be careful that it's not a deception, whether from the imagination or from another realm. But I believe that this whole explosion of people with angel experiences is another aspect of the supernatural episode in progress, the spiritual warfare.
 
 [01:10:04] Art Bell:  
 Okay, I'm going to tell you something, and I'm going to stick to my story here. Over the years, I've done programs with a fellow named John Lear. He is the son of Bill Lear, who invented the Learjet. He is a ufologist. He studied UFOs for a long time, and he has come in recent years to the spiritual side of the question with regard to UFOs. And he thinks, in fact, that they may be demonic in nature.
@@ -1122,7 +1122,7 @@ Ontario. Yes.
 Yeah, from Canada, there. Yeah, I just had a question, or actually a comment, I guess, for Michael there. This is about all the Bible, the Book of Revelations. There, it had this thing that was mentioned a couple times about this Babylon the Great thing, eh? And I just wondered if Michael, Mr. Brown, there knew anything about that, what that was, or anything.
 
 [01:43:11] Michael H. Brown:  
-Well, certainly, if you look at the Book of Revelation and you see the reference there to to Babylon, it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
+Well, certainly, if you look at the Book of Revelation and you see the reference there to Babylon, it's very striking. It's it seems like nearly a description of where I used to live, New York City, or I guess you could say Los Angeles too.
 
 [01:43:26] Art Bell:  
 Yes.
@@ -1300,7 +1300,7 @@ Okay, that's Michael Brown, and I hope you enjoyed it. That was a good, solid th
 Wasn't he, Michael Brown, nominated for a Pulitzer Prize? The man who broke the Love Canal story with three hours of, you know—you know what really got to me about the last three hours? If you were to take the tape of the program that we just did with Michael and compare it to the tape that we did with Gordon Michael Scallion, two great men coming from very different perspectives, it would stand the hair on the back of your head straight up. That was really something. That really was something. All right.
 
 [02:01:55] Art Bell:  
-There is a new medical breakthrough, they say, eliminating one of the last childhood diseases that we have—chickenpox. You'll be able to get a chickenpox vaccination in six to eight weeks at about forty dollars a shot. It'll be seventy to ninety percent effective, but it is controversial because they don't know for how long it will work, and there are a number of reputable scientists who argue vehemently that natural immunity from childhood is much better than any shot you could get. And you've got to wonder if we're not fooling a bit with Mother Nature, or maybe fooling one too too many times with Mother Nature. And I wonder if your inclination is to let your children get chickenpox naturally, instead of trying for this this vaccination. A lot of controversy about vaccinations.
+There is a new medical breakthrough, they say, eliminating one of the last childhood diseases that we have—chickenpox. You'll be able to get a chickenpox vaccination in six to eight weeks at about forty dollars a shot. It'll be seventy to ninety percent effective, but it is controversial because they don't know for how long it will work, and there are a number of reputable scientists who argue vehemently that natural immunity from childhood is much better than any shot you could get. And you've got to wonder if we're not fooling a bit with Mother Nature, or maybe fooling one too too many times with Mother Nature. And I wonder if your inclination is to let your children get chickenpox naturally, instead of trying for this vaccination. A lot of controversy about vaccinations.
 
 [02:02:50] Art Bell:  
 Open Line Talk Radio. We've got a couple of hours left. I'm going to run through a few things for you very quickly, and if you would like to continue to comment, as I'm sure many of you will, on what Michael Brown had to say, you're welcome to do that.
@@ -2117,7 +2117,7 @@ Do you think the average Chinese or Thai individual, or Indian, or Muslim, or wh
 
 I mean, look at again this morning's story from New Orleans. Somebody in a truck intentionally runs into a crowd for no discernible reason, killing and injuring a lot of people. It's somewhat reminiscent of the lady who drove up on the sidewalk in Reno. You remember that? No discernible reason, and people are doing more things of a criminal nature, immoral, unexplainable, inexplicable, and there's more and more and more of it.
 
-And how? Just tell me, how do you explain that? Well, I- I've listened to many of you, and the way you do explain it, what do you think people around the world are saying? In other parts of the world, people who study other disciplines and religions, do they feel the same quickening? We'll be right back.
+And how? Just tell me, how do you explain that? Well, I've listened to many of you, and the way you do explain it, what do you think people around the world are saying? In other parts of the world, people who study other disciplines and religions, do they feel the same quickening? We'll be right back.
 
 [02:53:19] Art Bell:  
 I don't know, there's just something about this song that soothes my soul. I do. Cactus is our friend. I do love the desert. Back to reality, though.

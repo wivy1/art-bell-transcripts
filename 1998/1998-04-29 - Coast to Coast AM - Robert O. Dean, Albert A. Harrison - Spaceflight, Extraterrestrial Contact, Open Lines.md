@@ -2168,7 +2168,7 @@ Okay. One other thing, Art. I was over in Russia earlier this year, and
 it's really something, isn't it?
 
 [03:10:33] Caller 25 (Kevin):  
-It's incredible. I was in Moscow, and it's it's a very beautiful city. And a lot of the things you hear in the West about it falling apart and that sort of thing, I was found quite the contrary. It was a very beautiful city, and
+It's incredible. I was in Moscow, and it's a very beautiful city. And a lot of the things you hear in the West about it falling apart and that sort of thing, I was found quite the contrary. It was a very beautiful city, and
 
 [03:10:47] Art Bell:  
 beautiful, yes. As a matter of fact, I was in the Kremlin. I had lunch in the Kremlin. That was really cool.
@@ -2270,7 +2270,7 @@ Well, yes, they're not as widespread all the time because we have a smaller medi
 You might be interested to know that Nexus magazine is becoming extremely, extremely popular over here as well.
 
 [03:18:41] Caller 26 (Mark):  
-Amazing! That's, that's great.
+Amazing! That's great.
 
 [03:18:43] Art Bell:  
 It is, it is great.

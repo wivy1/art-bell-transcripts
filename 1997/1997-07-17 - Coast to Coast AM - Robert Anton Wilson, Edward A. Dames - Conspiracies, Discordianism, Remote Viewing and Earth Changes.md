@@ -1061,7 +1061,7 @@ Yes.
 Okay. How can I get a hold of that?
 
 [01:14:08] Art Bell:  
-Well, I would. I think some of the best writing is done by Linda Moulton Howe with regard to crop circles. So pick up one of her books. While we're on the subject, crop circles-pretty interesting stuff. Robert, do you have any views on it? They're-they're-they're increasing in numbers rapidly and have been since about 1990. A message from somebody or some sort of weird atmospheric something?
+Well, I would. I think some of the best writing is done by Linda Moulton Howe with regard to crop circles. So pick up one of her books. While we're on the subject, crop circles-pretty interesting stuff. Robert, do you have any views on it? They're increasing in numbers rapidly and have been since about 1990. A message from somebody or some sort of weird atmospheric something?
 
 [01:14:33] Robert Anton Wilson:  
 I'm not sure. For a while, I thought there was something really profound going on. Then about nine different groups of people confessed how different tricks they had used to make different types of crop circles, and I got more suspicious. But it doesn't seem that hoaxes can explain all of them. They're all over the world and they're coming faster and faster. So I'm back to just being puzzled again.

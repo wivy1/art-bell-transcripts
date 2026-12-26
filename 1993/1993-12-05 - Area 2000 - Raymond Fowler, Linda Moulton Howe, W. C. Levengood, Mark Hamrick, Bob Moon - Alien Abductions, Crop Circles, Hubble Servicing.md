@@ -802,7 +802,7 @@ Good. Let's not be here.
 All right, it's a good question. There are a lot of missing children, Ray. Some of them are coming to no good because of foul play right here on Earth. I wonder how many of them might be meeting some other fate.
 
 [01:29:00] Raymond Fowler:  
-I haven't the slightest idea. I think that's in the realm of speculation, and until you had some eyewitness reports of a child being taken by a strange object or a beam of light or something like that and not returned, I would say that this most likely has to do with human abductions, and depending upon the age of the child, you have a lot of runaways, for example, as well as abductions. I mean, this this horrible thing that happened in California recently, where someone actually came into a house and took someone out of the house.
+I haven't the slightest idea. I think that's in the realm of speculation, and until you had some eyewitness reports of a child being taken by a strange object or a beam of light or something like that and not returned, I would say that this most likely has to do with human abductions, and depending upon the age of the child, you have a lot of runaways, for example, as well as abductions. I mean, this horrible thing that happened in California recently, where someone actually came into a house and took someone out of the house.
 
 [01:29:31] Art Bell:  
 Exactly.

@@ -2092,7 +2092,7 @@ I appreciate the call.
 Thank you very much.
 
 [02:13:34] Art Bell:  
-Thank you very much. That's something to think about, isn't it? That lady was pretty charged up about taking off after her dream man, but you may get more than you bargain for. And I, I'm the doubting Thomas on this astral projection thing. I, it may be all fine and warm and fuzzy, but I just, I sort of never bought that. I mean, on the astral plane and elsewhere, it seems like there's positive and negative, yin and yang to everything. And I know researchers are loath to talk about the yang part, but they yin it up pretty well. But the yang part, they don't talk about. I've always believed they're probably nearly equal forces. And west of the Rockies, you're on the air. Hello. Good morning. Good morning.
+Thank you very much. That's something to think about, isn't it? That lady was pretty charged up about taking off after her dream man, but you may get more than you bargain for. And I'm the doubting Thomas on this astral projection thing. I, it may be all fine and warm and fuzzy, but I just, I sort of never bought that. I mean, on the astral plane and elsewhere, it seems like there's positive and negative, yin and yang to everything. And I know researchers are loath to talk about the yang part, but they yin it up pretty well. But the yang part, they don't talk about. I've always believed they're probably nearly equal forces. And west of the Rockies, you're on the air. Hello. Good morning. Good morning.
 
 [02:14:26] Caller 20:  
 I was just thinking. There's been quite a few of us gals calling in with strange, erotic experiences in the night, but I haven't heard the men calling in as much, and I thought that was rather curious. I don't know.

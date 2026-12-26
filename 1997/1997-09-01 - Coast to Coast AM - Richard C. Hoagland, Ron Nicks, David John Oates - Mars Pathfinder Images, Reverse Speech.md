@@ -230,7 +230,7 @@ Yeah.
 Yeah, I got a hundred and seventy shares at eighty-eight, so that was really nice.
 
 [00:31:18] Art Bell:  
-You you're a rich man. Right. Have a great evening.
+You're a rich man. Right. Have a great evening.
 
 [00:31:20] Caller 4 (Earl):  
 Looking forward to hear the guys at midnight.

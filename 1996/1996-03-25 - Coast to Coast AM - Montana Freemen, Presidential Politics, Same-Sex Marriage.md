@@ -410,7 +410,7 @@ I
 I don't think she starred in any movies, did she?
 
 [00:51:37] Caller 7:  
-I listen to you all the time, and I was wondering, there's a couple movies that are that I've never heard you mention that I thought you might want to see sometime. One would kind of have to do with HAARP. One would do with all this this biological stuff that's going on.
+I listen to you all the time, and I was wondering, there's a couple movies that are that I've never heard you mention that I thought you might want to see sometime. One would kind of have to do with HAARP. One would do with all this biological stuff that's going on.
 
 [00:51:52] Art Bell:  
 What movies are those?
@@ -787,7 +787,7 @@ It's Ryan.
 It's Ryan. Excuse me. Yeah. I'll go the lead this way. I'm interested to know that you said you are Christian and things of that sort. Yes, I am. From my understanding of the Bible, and it's pretty much labeled out there pretty clearly that in God's eyes, two men being together is an abomination. Also, one of the reasons Sodom and Gomorrah were destroyed because of that practice becomes more and more pronounced. My feeling is somewhat is the ripple effect of society. The more things that you let get away, the more rules and rules that you start breaking, and you try to it just becomes more of a ripple effect where you lose your whole semblance of civilization. Or
 
 [01:19:13] Caller 15 (Ryan):  
-You're bringing up another concept here, which is that freedom is safety. Freedom, everything this society does to to make things free is to make things safe, and I don't I don't agree with that. With freedom comes a certain responsibility, and safety does not equal freedom.
+You're bringing up another concept here, which is that freedom is safety. Freedom, everything this society does to make things free is to make things safe, and I don't I don't agree with that. With freedom comes a certain responsibility, and safety does not equal freedom.
 
 [01:19:39] Caller 16 (John):  
 Okay, first, let's take it one at a time.
@@ -1009,7 +1009,7 @@ I realize that.
 Then why can't three people make a choice to get married? You said you were against that.
 
 [01:25:24] Caller 15 (Ryan):  
-I, I'd like to get back to the Kraftwerk.
+I'd like to get back to the Kraftwerk.
 
 [01:25:26] Art Bell:  
 All right. Well, we're going to end it right here. think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air.
@@ -1275,7 +1275,7 @@ Go ahead.
 Well, I kind of forgot what you left.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
 
 [01:37:03] Caller 18 (Alice):  
 Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.
@@ -1338,7 +1338,7 @@ Have those beliefs, and I'm going to disagree with a lot of other people. You sh
 Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
 
 [01:39:55] Caller 18 (Alice):  
-The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will it will change their way of thinking. Now, I heard you also argue back,
+The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will it will change their way of thinking. Now, I heard you also argue back,
 
 [01:40:28] Caller 17 (Anson):  
 But do you think they're going to be gay if they grow up in a gay mind open, and there are a lot of closed-minded people in this world. You're one of them, Alice.
@@ -1565,7 +1565,7 @@ Kansas City, Missouri.
 Kansas City, all
 
 [01:48:01] Caller 19 (Lance):  
-Right. Yes, sir. And that's where my mom's at. I came back. They recently retired, and I came back to visit them. And she's probably listening upstairs right now. I'm not, and I'm not sure. Well, say hi. Okay. Well, I will. Hello, mother. Okay. Well, Mister Bell, and she got your newsletter and all that stuff, and I really think you're just a really intelligent man on on all kinds of subjects.
+Right. Yes, sir. And that's where my mom's at. I came back. They recently retired, and I came back to visit them. And she's probably listening upstairs right now. I'm not, and I'm not sure. Well, say hi. Okay. Well, I will. Hello, mother. Okay. Well, Mister Bell, and she got your newsletter and all that stuff, and I really think you're just a really intelligent man on all kinds of subjects.
 
 [01:48:23] Art Bell:  
 Well, I appreciate that.
@@ -1687,7 +1687,7 @@ To buy attorneys back there, you got buy attorneys here.
 I
 
 [01:53:36] Caller 20 (Scott):  
-Know. And I'm going back to school to to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+Know. And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
@@ -1957,7 +1957,7 @@ You do. Yes. But you don't care.
 Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically
 
 [02:07:02] Art Bell:  
-Well. I would think that an insurance, yeah, an insurance company would be well within its rights to to take that risk as it assesses other risks when it insures.
+Well. I would think that an insurance, yeah, an insurance company would be well within its rights to take that risk as it assesses other risks when it insures.
 
 [02:07:12] Caller 23 (Mitch):  
 Right, it's a risky behavior, though, and
@@ -2418,7 +2418,7 @@ They have the choice to do that, but on the other, they have really no choice. T
 I think so. Yes.
 
 [02:28:18] Caller 29 (Mike):  
-Being as is, you are being raised by two people of the same sex who actually are are are has been united not through a strength but by a weakness and by actually an emotional disability to get outside of themselves to relate to someone of the other sex who's willing to do that, meet them, and what role model does the child have to to do that? And if the child, let's say, grows up,
+Being as is, you are being raised by two people of the same sex who actually are are are has been united not through a strength but by a weakness and by actually an emotional disability to get outside of themselves to relate to someone of the other sex who's willing to do that, meet them, and what role model does the child have to do that? And if the child, let's say, grows up,
 
 [02:28:44] Art Bell:  
 Okay, but you're basing that though on a judgment about their mental condition that I'm not sure you can verify scientifically.

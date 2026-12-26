@@ -1040,7 +1040,7 @@ I'm not.
 We-
 
 [01:26:29] Art Bell:  
-No, I- I'm with you all the way on this one. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+No, I'm with you all the way on this one. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [01:26:34] Caller 3:  
 Hello.

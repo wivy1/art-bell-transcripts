@@ -125,7 +125,7 @@ Yes, I have been trying to get through to you to get his last name.
 Are you referring, perchance, to the gentleman who talks about contrails?
 
 [00:25:41] Caller 2:  
-No, this this doctor was doing research on. He spoke about all the illnesses out in California and around the nation last year. The viruses
+No, this doctor was doing research on. He spoke about all the illnesses out in California and around the nation last year. The viruses
 
 [00:25:52] Art Bell:  
 and the. Yeah, I'm sorry. I'm not. I'm not immediately aware who you're talking about. I thought it was. I thought it was William Thomas.
@@ -386,7 +386,7 @@ Canadians don't lie about these kind of things. A chain link, a chain link fence
 Detective Hugh Long said officers were called to the Sherbourne and Wellesley Street area around 3:44 a.m. to find a man with his pants down.
 
 [00:33:36] Art Bell:  
-Well, look, you don't need the gory details. I, I can't. The whole thing conjures a mental picture that's untenable enough as it is. That's that's disgusting.
+Well, look, you don't need the gory details. I, I can't. The whole thing conjures a mental picture that's untenable enough as it is. That's disgusting.
 
 [00:33:49] Caller 5 (Rob):  
 He said the man could have suffered from hypothermia due to sub-zero temperatures at the time.

@@ -293,7 +293,7 @@ Well, I can't give you troop strength or any information on what personnel or as
 Right.
 
 [00:33:23] Caller 5 (Eric):  
-Of course, there are towers that spotlight different areas along the perimeter to try to keep unauthorized personnel out. What would happen is, as we, we're not able to maintain constant control of the airspace over the facility due to the Bremerton Municipal Airport being south of the facility.
+Of course, there are towers that spotlight different areas along the perimeter to try to keep unauthorized personnel out. What would happen is, as we're not able to maintain constant control of the airspace over the facility due to the Bremerton Municipal Airport being south of the facility.
 
 [00:33:45] Art Bell:  
 Right.
@@ -1010,7 +1010,7 @@ All right, then I'll tell you. I'll tell you what. I'll tell you what I'm going 
 Right off the website.
 
 [01:18:13] Art Bell:  
-Tell you what I mean. I, I'll look. Get a piece of paper and a pencil. When I come back after the top of the hour, I'll give my address just to be sure you get it. All right.
+Tell you what I mean. I'll look. Get a piece of paper and a pencil. When I come back after the top of the hour, I'll give my address just to be sure you get it. All right.
 
 [01:18:21] Caller 6 (Sandy):  
 Okay.

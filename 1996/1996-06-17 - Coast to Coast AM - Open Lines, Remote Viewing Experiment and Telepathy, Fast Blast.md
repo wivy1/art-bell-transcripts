@@ -267,7 +267,7 @@ Well, there are a lot of cars out there that ought to be crushed.
 Well, but should there be a tremendous economic incentive to government to do that?
 
 [00:31:51] Art Bell:  
-I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
+I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
 
 [00:32:24] Caller 4:  
 Art.
@@ -1262,13 +1262,13 @@ Hi, Art.
 Hi.
 
 [01:06:01] Caller 15:  
-To to finish where we were, the the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. for me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
+To finish where we were, the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. for me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
 
 [01:06:51] Art Bell:  
 All right, I think I've got it, and we'll get-I'm sure-additional confirmation of that. But I really want to thank you.
 
 [01:06:56] Caller 15:  
-Okay, one other thing. Sure. The the spookiest part about all this braille business-I was fine whenever I could go to the, you know, bank and do my banking all on my own. That was a great independent thing.
+Okay, one other thing. Sure. The spookiest part about all this braille business-I was fine whenever I could go to the, you know, bank and do my banking all on my own. That was a great independent thing.
 
 [01:07:06] Art Bell:  
 Sure.
@@ -2032,7 +2032,7 @@ Okay, they at school we were talking about Macs and IBM's and somebody said Macs
 Ooh.
 
 [01:42:41] Caller 31:  
-It was this this guy that loves Macs to death. He said that, and somebody that likes IBM's said the other
+It was this guy that loves Macs to death. He said that, and somebody that likes IBM's said the other
 
 [01:42:48] Art Bell:  
 One. Well, Mac people are. I mean, they're good people. They're good people. They're just yeah, definitely. They're just misled. Yep, exactly. All right, thank you very much for the call, Macs. Nah, I guess they're okay computers, but I am I am there's no question about it. I am an IBM person. I prefer IBM, and I have I have likened Macs to the Beta tape machine. Ooh, that really drives me crazy. I get email on that. East of the Rockies, you're on the air. Hello.
@@ -2402,7 +2402,7 @@ Exactly. That's why I was calling. Is there's no way that any part of that could
 Well, there's a lot of things done. lot of things done in God's name, huh?
 
 [01:53:00] Caller 36:  
-Well, I just I don't know the whole point behind. I mean, what what are they trying to to tell people by doing by burning those churches up?
+Well, I just I don't know the whole point behind. I mean, what what are they trying to tell people by doing by burning those churches up?
 
 [01:53:08] Art Bell:  
 I don't know. I think I can only imagine, in my mind, that the motive is to begin a race war. To to even though white churches have also burned per capita, if you think about it, there's only 14% blacks in America, and there's more black churches than white that are burned. So per capita, you'd have to burn about 300 white churches to burn the same number. And so obviously, it is racially motivated, and I think it's to begin a race war.
@@ -3248,7 +3248,7 @@ Yeah, the number of your years total is higher than the number of your IQ, your 
 Well, thank you. That's so sweet of you. East of the Rockies, you're on the air.
 
 [02:25:50] Caller 87:  
-Quick question. A couple of days ago, you had a a guy come on, just a caller who had dreams that were coming true about sports events. Yes, I was wondering which name did he say for the U.S.
+Quick question. A couple of days ago, you had a guy come on, just a caller who had dreams that were coming true about sports events. Yes, I was wondering which name did he say for the U.S.
 
 [02:26:03] Art Bell:  
 Open? I think it was Tom Watson, and I think he blew it. First-time caller line, you're on the air.
@@ -4900,7 +4900,7 @@ How's it going?
 Just fine.
 
 [03:12:31] Caller 196:  
-Listen, a few weeks ago, you had a a guest on your show that said that Neil Armstrong was going to reveal what he knew about UFOs.
+Listen, a few weeks ago, you had a guest on your show that said that Neil Armstrong was going to reveal what he knew about UFOs.
 
 [03:12:37] Art Bell:  
 That was Dannion Brinkley, and he misspoke. That was many weeks ago. He instead was referring to Gordon Cooper.
@@ -5263,7 +5263,7 @@ you know, I went over to the store the other day to buy some chicken.
 Yes.
 
 [03:20:41] Caller 203 (Burl):  
-And I, I got me a, a chicken that was raised in Arkansas. And I'm thinking, okay, Arkansas probably has chicken from Washington. And these guys tell me that I should save, energy, save gasoline. You know, buy a car that's efficient.
+And I, I got me a chicken that was raised in Arkansas. And I'm thinking, okay, Arkansas probably has chicken from Washington. And these guys tell me that I should save, energy, save gasoline. You know, buy a car that's efficient.
 
 [03:21:01] Art Bell:  
 Yes.

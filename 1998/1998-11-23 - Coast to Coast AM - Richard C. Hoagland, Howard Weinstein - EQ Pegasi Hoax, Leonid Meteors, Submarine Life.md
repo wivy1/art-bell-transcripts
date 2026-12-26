@@ -533,7 +533,7 @@ To, "I'm so damn angry at you. I may never listen to you. I certainly will never
 Absolutely.
 
 [00:32:45] Art Bell:  
-I mean, I just, I, I'll be all over the place with this program, and inevitably, the worst thing that can happen is nothing.
+I mean, I just, I'll be all over the place with this program, and inevitably, the worst thing that can happen is nothing.
 
 [00:32:55] Caller 2 (Greg):  
 That's right.

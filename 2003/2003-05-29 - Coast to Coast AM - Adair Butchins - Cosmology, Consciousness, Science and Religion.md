@@ -158,7 +158,7 @@ Yeah, of course. Yeah, be my guest.
 Okay, because I have family members who suffer from similar problems, and basically, if you can sometimes get something that can be adjustable enough that you can wind up relieving the pressure points, it can help. Now, I don't know if that's your specific problem, but I know that when you have compacted discs, you can get in really bad pain sometimes.
 
 [00:32:38] Art Bell:  
-Well, it's been a while, and I feel that I'm, I'm being healed, sir. So wonderful. Anyway, don't be afraid to email that to me. I appreciate it. Thank you.
+Well, it's been a while, and I feel that I'm being healed, sir. So wonderful. Anyway, don't be afraid to email that to me. I appreciate it. Thank you.
 
 [00:32:52] Caller 1:  
 Will do.

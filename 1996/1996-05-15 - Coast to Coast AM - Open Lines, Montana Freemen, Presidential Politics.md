@@ -44,7 +44,7 @@ That
 That would make any American wave the white flag and come out.
 
 [00:24:25] Caller 1:  
-Unfortunately, that's probably true. Now, I think what the problem here is is that these gentlemen didn't watch cable TV in the first place, and what they did was they learned about what common law is, and a lot of people don't understand that. That's a lot of what they're talking about is common law, and if they were allowed to to show people what the reality of what they were doing, I think there'd probably be be a lot of people that would change their minds about them.
+Unfortunately, that's probably true. Now, I think what the problem here is is that these gentlemen didn't watch cable TV in the first place, and what they did was they learned about what common law is, and a lot of people don't understand that. That's a lot of what they're talking about is common law, and if they were allowed to show people what the reality of what they were doing, I think there'd probably be be a lot of people that would change their minds about them.
 
 [00:24:48] Art Bell:  
 I don't. They're calling for a grand jury of their peers, and by that they mean people just like them. They don't mean your average citizen.
@@ -77,7 +77,7 @@ They were filing
 Deeds and no, they
 
 [00:25:39] Art Bell:  
-Were filing liens and then and then and then writing checks on on funds that had not been received.
+Were filing liens and then and then and then writing checks on funds that had not been received.
 
 [00:25:46] Caller 1:  
 A lot like the Federal Reserve does.
@@ -376,7 +376,7 @@ More grappling is you know
 Crunching. I mean, we gotta have some bone crunching. Yeah.
 
 [00:40:32] Caller 8 (Brian):  
-Also, I got a a suggestion about the Freemen. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
+Also, I got a suggestion about the Freemen. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
 
 [00:40:43] Art Bell:  
 Boy, that is cruel. That really is cruel. And and put up little chupacabra invitations on the fence all the way around. Oh yeah. Oh yeah. I don't know, sir. You're pretty. Anyway, thank you. Right. The Eighth Amendment requires me to end this call now. Any any further discussion along those lines, and the Eighth Amendment, police would come and close me down.
@@ -550,7 +550,7 @@ Good. This is Ken from Arkansas.
 Right.
 
 [00:53:26] Caller 12 (Ken):  
-I had a question about the the standoff up up in Montana.
+I had a question about the standoff up up in Montana.
 
 [00:53:32] Art Bell:  
 Where are you, by the way, in Arkansas?
@@ -958,7 +958,7 @@ Yep.
 Freemen, listen. I'm a militia officer back here in Indiana. I'm begging you, please give it up. Come out, surrender. If this keeps going, the government will have to move. What's going to happen is other people will jump in the fracas. It will escalate, escalate, escalate. Innocent blood will be spilled. The blood will be on your hands. God Almighty will judge you, not me, on that basis. I'm begging you, as a fellow American, a patriot, and a veteran, come out. Let's not kill any innocent souls.
 
 [01:13:21] Art Bell:  
-All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
+All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
 
 [01:15:37] Caller 18:  
 Yeah, Art, I got a quick question for you.
@@ -1000,7 +1000,7 @@ Yes.
 I can remember about 15 years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I I really can't be sure.
 
 [01:16:17] Art Bell:  
-Well, it may be a a pet to Bigfoot.
+Well, it may be a pet to Bigfoot.
 
 [01:16:20] Caller 18:  
 Or it could be something like the Jersey Devil. I don't know.
@@ -1480,7 +1480,7 @@ I just thought that was interesting.
 It is interesting. It's a totally fallacious argument. It's ridiculous.
 
 [01:38:24] Art Bell:  
-It's absolutely ridiculous. “Well, they can do it 'cause that's what the Fed does.” Well, it's wrong. A lot of people think the government imports drugs. Well, it doesn't. Certain people in the government, no doubt, are mixed up in drugs, and citing that doesn't mean the drug dealer on the street can tell the cop, “Hey, you can't arrest me. So-and-so's doing it.” Just doesn't work that way. You can never, ever justify wrongdoing by citing other wrongdoing. It just, at least for me, doesn't work that way. It's either right or it's wrong. Both cases, all cases, the law really is the law, and yes, that applies to the the federal government and the Fed as well. First time caller line, you're on the air.
+It's absolutely ridiculous. “Well, they can do it 'cause that's what the Fed does.” Well, it's wrong. A lot of people think the government imports drugs. Well, it doesn't. Certain people in the government, no doubt, are mixed up in drugs, and citing that doesn't mean the drug dealer on the street can tell the cop, “Hey, you can't arrest me. So-and-so's doing it.” Just doesn't work that way. You can never, ever justify wrongdoing by citing other wrongdoing. It just, at least for me, doesn't work that way. It's either right or it's wrong. Both cases, all cases, the law really is the law, and yes, that applies to the federal government and the Fed as well. First time caller line, you're on the air.
 
 [01:39:21] Caller 27 (Dan):  
 Well, hey, Art. Hello. This is Dan from La Grande, Oregon.
@@ -1735,7 +1735,7 @@ I Want to Change the subject A little bit.
 Go right ahead.
 
 [01:51:56] Caller 30 (Dave):  
-I think that the first thing we have to do to sort of get our country back on track is to stop identifying this this republic as a democracy.
+I think that the first thing we have to do to sort of get our country back on track is to stop identifying this republic as a democracy.
 
 [01:52:06] Art Bell:  
 Well, I I don't do that.
@@ -2416,7 +2416,7 @@ My name is John. So the second hour we had dead air.
 Oh no.
 
 [02:24:44] Caller 39 (John):  
-Yeah. So I'm probably going to get the the tape of the show.
+Yeah. So I'm probably going to get the tape of the show.
 
 [02:24:47] Art Bell:  
 It's well worth getting, even if you did. I'll tell you something. Even if you did hear all 3 hours, it's worth getting because the network, when they make up a tape, will eliminate all the commercials, and you'll get the whole context of the interviews straight through without a break. And there's never really been anything quite like it. It it was very unexpected.
@@ -3061,7 +3061,7 @@ And it has embedded in it some of the pieces. in essence is sand, glass, sand, a
 Okay, well, that's the only one that really had me interested. By the way, I did catch your program last night. It it did keep me awake. It was excellent. I mean, I really cannot believe how good the level of discourse between those two men.
 
 [02:54:50] Art Bell:  
-It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with a billion watts ultimately, to to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
+It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with a billion watts ultimately, to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
 
 [02:56:08] Art Bell:  
 The real Art Bell. Gee whiz! In the Grassy Knoll chat room, there's an impostor Art Bell, and somebody sent me a fax, and I logged in. Sure enough, it's an impostor. There's only one way you can know for sure. It'll be Art with a space and then Bell. That's me. The other guy is putting you people on imposters. People with little minds. West of the Rockies, you're on the air.
@@ -3085,7 +3085,7 @@ It's real easy. All you got to do is just remember the most important thing is n
 Ah, yeah, it smells great. Yeah,
 
 [02:58:15] Caller 49 (Dave):  
-The other thing is the the chupacabra. I was wondering about this. You know, you know the movie Aliens, right?
+The other thing is the chupacabra. I was wondering about this. You know, you know the movie Aliens, right?
 
 [02:58:22] Art Bell:  
 Yes.
@@ -3145,7 +3145,7 @@ Well, I I would like this to be my last call on the Chupacabra because I'm getti
 Well, I think he's made a brilliant move, Elizabeth, and and you're kind of taking a Charlie approach to it here.
 
 [03:01:30] Caller 50 (Elizabeth):  
-I I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
+I I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
 
 [03:02:17] Art Bell:  
 Oh well, with regard to foreign policy decisions and use of the military, Elizabeth, There's not even a contest.
@@ -3328,7 +3328,7 @@ But they
 Haven't even found a femur bone yet.
 
 [03:08:19] Art Bell:  
-Ah, well, that's right. They haven't. But in the case of chupacabra, they have all these dead animals. Now, what do you think is killing them? I mean, is it lies that that are killing them, or what? So, this guy imagines probably that David Rockefeller and the Rockefellers in general, and probably the the various commissions and the Federal Reserve and all that, is responsible for the chupacabra and everything else. West of the Rockies, you're on the air. Hello.
+Ah, well, that's right. They haven't. But in the case of chupacabra, they have all these dead animals. Now, what do you think is killing them? I mean, is it lies that that are killing them, or what? So, this guy imagines probably that David Rockefeller and the Rockefellers in general, and probably the various commissions and the Federal Reserve and all that, is responsible for the chupacabra and everything else. West of the Rockies, you're on the air. Hello.
 
 [03:08:58] Caller 53:  
 Yes, pleased to get through. I love your show.
@@ -3379,7 +3379,7 @@ How about how about if we can make some shoes out of?
 Now you're talking chupacabra shoes. Now there you'd have something.
 
 [03:11:16] Caller 54 (Charles):  
-Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to to move from place to place like it's moving and avoid the, avoid the.
+Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to move from place to place like it's moving and avoid the, avoid the.
 
 [03:11:31] Art Bell:  
 Well, if it look, if it can move with the ease they say it can move and the speed, 50, 60 miles an hour or faster, and it can fly, then it's understandable that it has not yet been caught by anybody.
@@ -3415,7 +3415,7 @@ Well, that sounds crazy. Yeah, we're sitting to wait for the earthquake now. I o
 Yes.
 
 [03:12:48] Caller 55 (Lou):  
-And that is that I read read in the paper that that Bob Dole has taken on the the campaign advisors of Ronald Reagan, stuff like that, and that would explain his his sudden, you know, I guess you say charisma that he's come across in the best.
+And that is that I read read in the paper that that Bob Dole has taken on the campaign advisors of Ronald Reagan, stuff like that, and that would explain his his sudden, you know, I guess you say charisma that he's come across in the best.
 
 [03:13:03] Art Bell:  
 Well, you don't, you don't, you don't make an omelet without breaking eggs, and now he's begun to break some eggs. We'll see if he follows up, but this is a good move, brilliant.

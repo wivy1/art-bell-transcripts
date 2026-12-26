@@ -74,7 +74,7 @@ And we were, by the way, we're also trying to, we were going to promote a port r
 Well, sure. Why not?
 
 [00:10:32] Walt Umenhofer:  
-So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and and we proceeded to to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
+So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and and we proceeded to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
 
 [00:11:07] Art Bell:  
 Tons.
@@ -86,7 +86,7 @@ That's what they estimated.
 Oh well, I'm sure it was every bit of that. It looked. I saw people standing next to it, and they were dwarfed. I mean, this was big.
 
 [00:11:17] Walt Umenhofer:  
-So we were able to, fortunately, get down. They were kind of keeping people back, but but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and and it was just it was just awful.
+So we were able to, fortunately, get down. They were kind of keeping people back, but but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and and it was just it was just awful.
 
 [00:11:39] Art Bell:  
 It was on its way.
@@ -502,7 +502,7 @@ Well, they would now, believe me. Biologists and everybody, and they weren't scr
 So there's no big protest when someone blew up a whale.
 
 [00:34:55] Art Bell:  
-No, no. Now, now bear in mind, this whale had, as Rush would say, assumed room temperature to to the point where it was hard to stay in the vicinity. So, I guess that's your answer. Where are you, sir?
+No, no. Now, now bear in mind, this whale had, as Rush would say, assumed room temperature to the point where it was hard to stay in the vicinity. So, I guess that's your answer. Where are you, sir?
 
 [00:35:09] Caller 5:  
 Where we're in Houston, Texas.
@@ -1060,7 +1060,7 @@ It is a little bit of that, Chris.
 You know, I'm overstating it slightly here, but the point is that here you had a major news event that took place. A prestigious financial newsletter held a conference. A preeminent expert. They used more examples and exemplars than the government did. They demonstrated how the government did not handle it properly. They demonstrated why it was a forgery over ten separate different points, yet, and yet, and yet, it was not on the top of the news. It's not on the top of the newspapers. AP ran it in two or three paragraphs at the end of its story.
 
 [01:14:27] Art Bell:  
-I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to to that level, I just don't see how they can ignore this.
+I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to that level, I just don't see how they can ignore this.
 
 [01:15:01] Christopher Ruddy:  
 Well, let's get something straight. Truth is not Republican or Democrat. One of the reasons why I think we're not having progress as much progress as we should in getting to the bottom of the Foster case.
@@ -1198,7 +1198,7 @@ Good morning. This is Rittmeister Gerhard in the Bay Area.
 Yes, huh? KSFO.
 
 [01:40:13] Caller 12 (Rittmeister Gerhard):  
-Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to to stay out of the way of the wind, even though they're up on the roof, you know it's. We we talked last night about how we we could grow brain for him, like like that mouse was growing an ear for somebody.
+Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We we talked last night about how we we could grow brain for him, like like that mouse was growing an ear for somebody.
 
 [01:40:40] Art Bell:  
 Yeah,

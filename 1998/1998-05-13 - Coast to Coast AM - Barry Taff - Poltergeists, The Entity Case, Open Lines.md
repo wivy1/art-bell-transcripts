@@ -2501,13 +2501,13 @@ Yeah, they're a they're a techno group.
 No.
 
 [03:22:57] Caller 27 (Jessie):  
-and it's it's an amazing, amazing version of that song, and they they took it to a whole new level.
+and it's an amazing, amazing version of that song, and they they took it to a whole new level.
 
 [03:23:02] Art Bell:  
 I love that. That song.
 
 [03:23:03] Caller 27 (Jessie):  
-That's great. Well, maybe if I can get a copy of it, I'll send it to you because it's it's great.
+That's great. Well, maybe if I can get a copy of it, I'll send it to you because it's great.
 
 [03:23:08] Art Bell:  
 This song, right?
@@ -2567,7 +2567,7 @@ Right. It's
 spare alien parts and
 
 [03:24:33] Caller 28:  
-whatever. It's it's a general auction to contractors that buy from the government. And I got this oddball machine.
+whatever. It's a general auction to contractors that buy from the government. And I got this oddball machine.
 
 [03:24:44] Art Bell:  
 Yes.
@@ -2810,7 +2810,7 @@ yeah, we're probably doing that in a lot of other countries.
 Oh, like in China, and I think that the Indians is just concerned about China as anyone else, and I don't see the president running around and ranting and raving about their weapons of mass destruction. I don't see an evenhandedness or it's always this. You have to subordinate to our.
 
 [03:33:19] Art Bell:  
-No, it's it's a point well taken. I mean, it really is a point well taken, but still, in all, you've got to imagine what can happen now.
+No, it's a point well taken. I mean, it really is a point well taken, but still, in all, you've got to imagine what can happen now.
 
 [03:33:28] Caller 30 (Mike):  
 Oh, absolutely, and I think that you know, it's. I think an embargo is an overreaction. I think we should send you know the U.N. or our ambassador to India could see this coming. It wasn't a CIA thing, and the president should have, you know, brought it to the attention. You know, how can we assist in your concerns if it helps to put the nuclear demon back in the box? And I guess that that rationale wasn't there. I guess they thought that they had India as their subordinate, if you will.

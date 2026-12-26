@@ -555,7 +555,7 @@ Portland, Oregon. All right, go ahead.
 Well, I had a recent experience, and I was just wondering how familiar this is. Not too long ago, I was I had just gone to bed with my fiance, and it was quite late. It was about midnight, and I felt as though something had entered my room. Mm-hmm.
 
 [00:50:57] Caller 1:  
-And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up. And then after that had happened, I still couldn't move or hear or anything. And then there was like this this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
+And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up. And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
 
 [00:51:59] Budd Hopkins:  
 Well, this is something that should definitely be looked into, and we have some people in Portland. You're very fortunate to be in the city where there's a very sensitive investigator, whose name I don't want to give over the air here.
@@ -803,7 +803,7 @@ This is you're talking about the ancient astronaut work and this is Sitchin's wo
 Yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.
 
 [01:04:49] Budd Hopkins:  
-Yeah, this answer you you've gotten from Sitchin's books is that right?
+Yeah, this answer you've gotten from Sitchin's books is that right?
 
 [01:04:53] Caller 5:  
 Some of them, yes, yeah, and some of the ancient writings of the Sumerians.

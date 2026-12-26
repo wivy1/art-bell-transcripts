@@ -155,7 +155,7 @@ It's entirely possible. We don't. We don't know what's causing all this autism a
 I'm kind of looking at it as an experiment by our government to create a super knowledgeable species, which has gone bad.
 
 [00:24:03] Art Bell:  
-Well, it could be that, or it could be any number of other things. But I have very few doubts that experiments on Americans. I mean, there is a long history, and you can look it up on the web if you like. People would be, I certainly was, astounded several years ago. Somebody recited to me the number of times that the American government has experimented on its own people, and I frankly at first did not believe it. I really didn't believe it, but there it was, and there is a law, and I can't recall specifically right now which one it is, but there really is a law that allows this to go on. And is it going? Is it still going on? I, I'd take bets on it. Well, let's see where to go. First time caller line, you are on the air.
+Well, it could be that, or it could be any number of other things. But I have very few doubts that experiments on Americans. I mean, there is a long history, and you can look it up on the web if you like. People would be, I certainly was, astounded several years ago. Somebody recited to me the number of times that the American government has experimented on its own people, and I frankly at first did not believe it. I really didn't believe it, but there it was, and there is a law, and I can't recall specifically right now which one it is, but there really is a law that allows this to go on. And is it going? Is it still going on? I'd take bets on it. Well, let's see where to go. First time caller line, you are on the air.
 
 [00:24:56] Caller 6:  
 Hi, Art.

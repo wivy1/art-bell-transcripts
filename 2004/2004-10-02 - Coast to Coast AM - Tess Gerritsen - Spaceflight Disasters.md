@@ -938,7 +938,7 @@ Right, right. And they are very, very busy. Plus, I mean, it's probably pretty h
 Do these astronauts generally understand the nature of the experiments they're doing?
 
 [01:18:13] Tess Gerritsen:  
-Yes. Well, you know, you'd be amazed by how many of them are PhDs up there. The the mission specialists, a lot of them are are doctors or they're physicists or they're engineers, so they are very sophisticated people. They're classic overachievers. These people. They're athletes. Plus, they probably have a couple of degrees, so they do understand what they're doing up there.
+Yes. Well, you know, you'd be amazed by how many of them are PhDs up there. The mission specialists, a lot of them are are doctors or they're physicists or they're engineers, so they are very sophisticated people. They're classic overachievers. These people. They're athletes. Plus, they probably have a couple of degrees, so they do understand what they're doing up there.
 
 [01:18:36] Art Bell:  
 And they really are burdened to that degree. Nearly every waking hour. In other words, there are these sponsored experiments, right? University of so and so sends up cultures and whatever all else
@@ -1594,7 +1594,7 @@ Right. His mother and sister were put in prison by the Romans, and years later t
 Right.
 
 [01:58:48] Tess Gerritsen:  
-And it does. It has, you know, was mentioned 41 times in the Bible. It's usually mentioned in terms of being, you know, punishment for sin. And through history, lepers have been horribly treated. They were burned alive. They were buried alive. In medieval times, they were forced to wear cloaks and walk around with these clappers or bells so that people could know the monster was coming and they could flee. So we've always we've always had this this ancient history of this particular disease, and you ask why? Because it doesn't really kill you. What it does is it does something which a lot of women think is much worse: it disfigures you, it completely destroys your face.
+And it does. It has, you know, was mentioned 41 times in the Bible. It's usually mentioned in terms of being, you know, punishment for sin. And through history, lepers have been horribly treated. They were burned alive. They were buried alive. In medieval times, they were forced to wear cloaks and walk around with these clappers or bells so that people could know the monster was coming and they could flee. So we've always we've always had this ancient history of this particular disease, and you ask why? Because it doesn't really kill you. What it does is it does something which a lot of women think is much worse: it disfigures you, it completely destroys your face.
 
 [01:59:26] Art Bell:  
 So better to be dead for some women.
@@ -1672,7 +1672,7 @@ Yes. Well, that that came about because I was working on a book about mad cow di
 Uh huh.
 
 [02:03:24] Tess Gerritsen:  
-That was Life Support, and I know you've probably had guests who've come in to talk about mad cow disease. But it's something that I've been interested in since I was in medical school. When I was in medical school, first of all, the human form of the disease is called Creutzfeldt-Jakob disease, right? Or CJD for short. When I was in medical school, they thought that it was due to a what they called a slow virus. They didn't really know what the the organism was yet, and I remember sitting in my medical school class for infectious disease, and you know those are really boring classes, and almost falling asleep when I heard the instructor suddenly use the word human cannibalism, and I kind of sat up straight and thought, what did I miss? Yeah, he was talking about a tribe in New Guinea called the Fore tribe, where a huge number of women were dying of CJD, and nobody knew why. Now CJD usually kills people who are older.
+That was Life Support, and I know you've probably had guests who've come in to talk about mad cow disease. But it's something that I've been interested in since I was in medical school. When I was in medical school, first of all, the human form of the disease is called Creutzfeldt-Jakob disease, right? Or CJD for short. When I was in medical school, they thought that it was due to a what they called a slow virus. They didn't really know what the organism was yet, and I remember sitting in my medical school class for infectious disease, and you know those are really boring classes, and almost falling asleep when I heard the instructor suddenly use the word human cannibalism, and I kind of sat up straight and thought, what did I miss? Yeah, he was talking about a tribe in New Guinea called the Fore tribe, where a huge number of women were dying of CJD, and nobody knew why. Now CJD usually kills people who are older.
 
 [02:04:17] Art Bell:  
 Yes.
@@ -2014,7 +2014,7 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It it's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
+They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
 
 [02:22:11] Art Bell:  
 Ah, oh, very controversial one indeed. And I'd not ventured quite that far until this moment. Wildcard line, you're on the air with Doctor Gerritsen. Hello.
@@ -2068,7 +2068,7 @@ On Lake Eufaula. Listen to you on XM Satellite Radio.
 Yes, sir.
 
 [02:23:31] Caller 9 (Stephen):  
-Got a question, Doc? Do they send a a suicide pill up with the astronauts?
+Got a question, Doc? Do they send a suicide pill up with the astronauts?
 
 [02:23:38] Art Bell:  
 Oh,

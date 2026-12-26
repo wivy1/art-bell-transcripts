@@ -203,7 +203,7 @@ Yes.
 Yeah. How come that didn't happen, Marv?
 
 [00:23:30] Caller 1 (Marv):  
-Well, because you just you just use your other engine to control the the amount of power that you've got on it, which will keep it from rolling. We had buffeting, but in order to keep it from rolling, you just increase the power on the other engine.
+Well, because you just you just use your other engine to control the amount of power that you've got on it, which will keep it from rolling. We had buffeting, but in order to keep it from rolling, you just increase the power on the other engine.
 
 [00:23:43] Art Bell:  
 All right. So anyway, you render up a trash on it, eh?
@@ -626,7 +626,7 @@ Yeah, it was the exact noise, and then after the accident, the noise went away. 
 Oh, now that is fairly incredible. And that that went on for a month, Teresa.
 
 [00:36:56] Caller 13 (Teresa):  
-It went on for about a month. I could be you know going for a walk with my dog or driving. It would just happen randomly. Not every day, but I would hear this this weird noise. And then during impact, I realized, my God, that's what I've been hearing all this.
+It went on for about a month. I could be you know going for a walk with my dog or driving. It would just happen randomly. Not every day, but I would hear this weird noise. And then during impact, I realized, my God, that's what I've been hearing all this.
 
 [00:37:10] Art Bell:  
 Oh,
@@ -1094,7 +1094,7 @@ So earlier this year, well, I ended up with like $55,000 after they they took ou
 Sounds about right.
 
 [00:53:22] Caller 25 (Roger):  
-So I had to pay off a few bills, so I held back like like $6,000, and I called my broker up, and there's this this penny stock that I've been looking at for a number of years, and I did a little research on it, and I sank $50,000 into this penny stock. Now, can I give the name of the company?
+So I had to pay off a few bills, so I held back like like $6,000, and I called my broker up, and there's this penny stock that I've been looking at for a number of years, and I did a little research on it, and I sank $50,000 into this penny stock. Now, can I give the name of the company?
 
 [00:53:43] Art Bell:  
 Yeah.
@@ -1529,7 +1529,7 @@ That's a strong swear. You really, you really swears true, huh?
 Aught that happened.
 
 [01:08:14] Art Bell:  
-All right, well, Lance, we're going to have to take your word for it, and the panel goes down in flames again. Thank you, Lance, and take care, my friend. Well, I don't know if I buy that one myself, but you-you-you've got to admit that his denials of any sort of use of controlled substances or otherwise were strong and clear.
+All right, well, Lance, we're going to have to take your word for it, and the panel goes down in flames again. Thank you, Lance, and take care, my friend. Well, I don't know if I buy that one myself, but you've got to admit that his denials of any sort of use of controlled substances or otherwise were strong and clear.
 
 [01:09:02] Art Bell:  
 Back now to Truth or Trash and you are on the air. What is your first name, please?
@@ -2794,7 +2794,7 @@ So, of course, the tower did their thing, gave him clearance. We called our disp
 Well, sure.
 
 [01:58:12] Caller 77 (Gary):  
-They stood there with their guns drawn. We went out, opened the aircraft. This is where it gets a little bit weird. Open the the cargo hold of the aircraft. Of course, all the passengers are on the plane. All their luggage is loaded in the plane below them. We opened the bins and looked in there. All the bags were all stacked nice, like they had been stacked in Philadelphia to be unloaded in Phoenix, in between all the bags, was what we referred to as an HR, a human remains, required to get up in the aircraft, look around, couldn't find anything, anything that would make any noise, any knocking noise. Talked to the captain. He said he had gone back from the cockpit.
+They stood there with their guns drawn. We went out, opened the aircraft. This is where it gets a little bit weird. Open the cargo hold of the aircraft. Of course, all the passengers are on the plane. All their luggage is loaded in the plane below them. We opened the bins and looked in there. All the bags were all stacked nice, like they had been stacked in Philadelphia to be unloaded in Phoenix, in between all the bags, was what we referred to as an HR, a human remains, required to get up in the aircraft, look around, couldn't find anything, anything that would make any noise, any knocking noise. Talked to the captain. He said he had gone back from the cockpit.
 
 [01:58:58] Art Bell:  
 Wait, wait, wait, wait. A human remains. You mean like a coffin?
@@ -3049,7 +3049,7 @@ And you could only go into one of these two areas from one of the two highways. 
 Yes.
 
 [02:09:01] Caller 84 (Rich):  
-And we have almost control, complete control of the base. And my friend joked and said to me, says, " If you wanted to steal something, this would be a good time to do it." So anyway, beside that, beside that one little tangent there, we went off and camped inside the Barry Goldwater Impact Range. We watched A-10 tank killers fly about several hundred feet above our campsite off to their bombing sites. We could hear the the guns going off in the distance, and they would fly back right over our campsite.
+And we have almost control, complete control of the base. And my friend joked and said to me, says, " If you wanted to steal something, this would be a good time to do it." So anyway, beside that, beside that one little tangent there, we went off and camped inside the Barry Goldwater Impact Range. We watched A-10 tank killers fly about several hundred feet above our campsite off to their bombing sites. We could hear the guns going off in the distance, and they would fly back right over our campsite.
 
 [02:09:29] Art Bell:  
 That's it.
@@ -3265,7 +3265,7 @@ Yes.
 Fire away.
 
 [02:16:22] Caller 90 (JJ):  
-Okay, I've got a a friend of mine that had some neighbors, and she was taking care of their animals for them. And so I was down there one day, and she said, " Come on down and help me." And these people were not very clean people. So she was taking care of some birds in the house, and I went around the back to take care of some animals in the back. And as I was feeding the animals in the back, I turned the corner where the washer was, and there, laying on the ground on the concrete, was the outline of a dead cat that had decomposed, and the only thing I could see was the outline of the body and the whiskers still on the concrete.
+Okay, I've got a friend of mine that had some neighbors, and she was taking care of their animals for them. And so I was down there one day, and she said, " Come on down and help me." And these people were not very clean people. So she was taking care of some birds in the house, and I went around the back to take care of some animals in the back. And as I was feeding the animals in the back, I turned the corner where the washer was, and there, laying on the ground on the concrete, was the outline of a dead cat that had decomposed, and the only thing I could see was the outline of the body and the whiskers still on the concrete.
 
 [02:17:15] Art Bell:  
 That's horrible.
@@ -3331,7 +3331,7 @@ I was living in Missouri in 1991, and I had to go to the hospital. I was really 
 Right.
 
 [02:18:50] Caller 92 (Martin):  
-And they ran a UPS truck off the road, completely off the road into the ditch because they were just all over the road. The guy had said, and they went around the next turn, and two two women were in a a car and and they hit the the car, and both cars turned into like accordions. Direct head-on.
+And they ran a UPS truck off the road, completely off the road into the ditch because they were just all over the road. The guy had said, and they went around the next turn, and two two women were in a car and and they hit the car, and both cars turned into like accordions. Direct head-on.
 
 [02:19:11] Art Bell:  
 One of those horrible.
@@ -4808,7 +4808,7 @@ Hi Art. I just have a little poem for you about the Fourth of July. Can I read i
 If it's little.
 
 [03:13:08] Caller 219:  
-It's little. it's Fourth of July and all over town, the the bars are serving round after round. Another three day weekend for execs and bankers to head for the hills and get away from the hassles and noise of a business day. A day for families to head for the park for food and fun until it gets dark. Then the excitement starts mounting. The time is near. Soon the sky sky will light up. They've wanted all year for the first explosion that fills the sky with millions of colors, ten thousand feet high.
+It's little. it's Fourth of July and all over town, the bars are serving round after round. Another three day weekend for execs and bankers to head for the hills and get away from the hassles and noise of a business day. A day for families to head for the park for food and fun until it gets dark. Then the excitement starts mounting. The time is near. Soon the sky sky will light up. They've wanted all year for the first explosion that fills the sky with millions of colors, ten thousand feet high.
 
 [03:13:39] Art Bell:  
 All right, well that'll have to do. It east of the Rockies, you're on the air. Hello.

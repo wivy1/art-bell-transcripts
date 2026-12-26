@@ -1462,7 +1462,7 @@ And I commend you for a couple of reasons. Number one, colloidal silver. I agree
 No, not me, man. I'm going to die with it.
 
 [01:32:44] Caller 1 (Dave):  
-And you know, Wayne published the build the bioelectrifier article written by Thomas Miller in 73 back last May. And so I called Tom Miller. He was very nice guy out there. He was in Richmond, Indiana, I believe it is, and probably in May or June. And I built four of the bioelectrifiers, and I have some, yeah, and I had some people that knew people that had AIDS and gave them out and gave them a trial and didn't kill them, didn't do anything for them. I've tried one myself for about six months, and I, I've got the Bob Beck stuff too, just like you have, Art. You know, where you've got to quit smoking. You've got to get on this fantastic, you know, diet and all these things.
+And you know, Wayne published the build the bioelectrifier article written by Thomas Miller in 73 back last May. And so I called Tom Miller. He was very nice guy out there. He was in Richmond, Indiana, I believe it is, and probably in May or June. And I built four of the bioelectrifiers, and I have some, yeah, and I had some people that knew people that had AIDS and gave them out and gave them a trial and didn't kill them, didn't do anything for them. I've tried one myself for about six months, and I've got the Bob Beck stuff too, just like you have, Art. You know, where you've got to quit smoking. You've got to get on this fantastic, you know, diet and all these things.
 
 [01:33:23] Wayne Green:  
 What fantastic diet?
@@ -2189,7 +2189,7 @@ I.
 That's what comes up on twenty twelve.
 
 [02:07:56] Art Bell:  
-And that's that's right. And that's what leads into my next, I guess, question for you. I'm. I've been watching the weather. I mean, everybody does it, right? Right. Got to watch the weather.
+And that's right. And that's what leads into my next, I guess, question for you. I'm. I've been watching the weather. I mean, everybody does it, right? Right. Got to watch the weather.
 
 [02:08:08] Wayne Green:  
 Well, it's certainly increasing.
@@ -2453,7 +2453,7 @@ Well, the school atmosphere is already changed
 In some small areas.
 
 [02:16:54] Art Bell:  
-No, I'm I'm a believer in the Second Amendment. You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
+No, I'm a believer in the Second Amendment. You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
 
 [02:17:16] Wayne Green:  
 Well, but can we? Now we have that lethal force being used against us by the FDA, by the IRS, and so forth. And I don't see anybody shooting FDA people.
@@ -2519,7 +2519,7 @@ Yeah, but we were given this Constitution, Wayne, that says
 being ignored by our courts.
 
 [02:18:26] Art Bell:  
-That says here, you all. All right, that's another argument, but it it's the only one I know that allows change from within without resorting to the gun. Mm-hmm. We had damn well better begin to live by it, or the gun is going to become the only. only solution.
+That says here, you all. All right, that's another argument, but it's the only one I know that allows change from within without resorting to the gun. Mm-hmm. We had damn well better begin to live by it, or the gun is going to become the only. only solution.
 
 [02:18:42] Wayne Green:  
 Well, I feel that we have to fix our government first, and fix Congress to start. You know where most of the problems start.
@@ -2621,7 +2621,7 @@ Yeah, but it's not going to happen because people are selfish. Now, let's look a
 Well, he is not going to be able to bring back anywhere near as much as we send out.
 
 [02:23:39] Art Bell:  
-Well, that's that's certainly true. Government cannot dispense that which it does not first take.
+Well, that's certainly true. Government cannot dispense that which it does not first take.
 
 [02:23:47] Wayne Green:  
 They take away dollars and give you back pennies.
@@ -2876,7 +2876,7 @@ So I've heard. Yes.
 Mm.
 
 [02:32:14] Art Bell:  
-If you were to, I even read in one book about AIDS. I got on a kick about reading about AIDS. That you could raise your own body's temperature, safely to a certain degree that would begin to kill the virus without, of course, killing your your brain cells and doing damage to you. And some people did experiments with that. I mean, even getting in a very hot bathtub for a period of time or something.
+If you were to, I even read in one book about AIDS. I got on a kick about reading about AIDS. That you could raise your own body's temperature, safely to a certain degree that would begin to kill the virus without, of course, killing your brain cells and doing damage to you. And some people did experiments with that. I mean, even getting in a very hot bathtub for a period of time or something.
 
 [02:32:41] Wayne Green:  
 Yeah.

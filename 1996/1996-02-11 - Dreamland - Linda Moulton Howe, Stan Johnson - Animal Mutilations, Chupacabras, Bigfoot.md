@@ -1217,7 +1217,7 @@ Money, old fellow.
 Uh huh. Well, yes, you are. You wrote a book.
 
 [00:54:42] Stan Johnson:  
-Oh my God! I spent several thousand dollars until we were broke to going and doing seminars on my own. I went to Washington. I came to to Nevada there one time. I went to Phoenix, Arizona. I paid every damn thing out of my own pocket.
+Oh my God! I spent several thousand dollars until we were broke to going and doing seminars on my own. I went to Washington. I came to Nevada there one time. I went to Phoenix, Arizona. I paid every damn thing out of my own pocket.
 
 [00:54:57] Art Bell:  
 Why? Well, the question is why, Stan. Why would you do that?

@@ -1946,7 +1946,7 @@ Well, Steve has been a friend of mine for about twenty, twenty-five years, and I
 But he's such a great read too.
 
 [02:45:07] Peter D. Ward:  
-Oh, he's he's good, but but just the computing power there is. Again, there's several of these people that I've met in my life, and they're they're just different than most of us.
+Oh, he's good, but but just the computing power there is. Again, there's several of these people that I've met in my life, and they're just different than most of us.
 
 [02:45:15] Caller 9:  
 Right.
@@ -2039,7 +2039,7 @@ And the answer is, in simple physics, in a way, that carbon dioxide is not the o
 You know, actually, I've heard that there are a lot of scientists who are concerned, silly as this sounds, about the massive passing of gas of cows.
 
 [02:50:49] Peter D. Ward:  
-It's it's a very great concern.
+It's a very great concern.
 
 [02:50:51] Art Bell:  
 Is it really?

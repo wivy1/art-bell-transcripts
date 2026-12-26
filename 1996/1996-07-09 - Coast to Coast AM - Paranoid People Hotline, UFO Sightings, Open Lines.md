@@ -564,7 +564,7 @@ Right.
 All right. Right. My general line when somebody asks me about this is, you know, what two people do in the privacy of their own bedroom is their own damn business, and I'm not about to go barging in. If they keep their hand off my knee, it's cool.
 
 [00:41:46] Caller 8 (Jeff):  
-Which, which I respect your opinion about that very much. That's a good one to have. But but what really what I'm what I was calling to say is with your opinion on on extraterrestrials and all that kind of stuff.
+Which, which I respect your opinion about that very much. That's a good one to have. But but what really what I'm what I was calling to say is with your opinion on extraterrestrials and all that kind of stuff.
 
 [00:41:59] Art Bell:  
 Same deal. They keep their hand off my knee. It's cool.
@@ -623,7 +623,7 @@ Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You 
 No, I from a personal point of view, I I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
 
 [00:46:21] Caller 9:  
-Right about the the aliens, the the aliens visiting our planet are basically the the way I'm not going to say you, but how Christians are offended about aliens.
+Right about the aliens, the the aliens visiting our planet are basically the way I'm not going to say you, but how Christians are offended about aliens.
 
 [00:46:44] Art Bell:  
 Yeah, you're.
@@ -691,7 +691,7 @@ Yeah, control, control, control. Only 65% of the people get some some recovery, 
 Devastated by the side effects. Well, as opposed to what? Dying.
 
 [00:49:08] Caller 10 (Terrence):  
-Well, actually, there's there there are a couple of cures. I'm an author. I have a couple of proven cures demonstrated by decades of testing that actually fully control AIDS without the the side effects. Fully control it.
+Well, actually, there's there there are a couple of cures. I'm an author. I have a couple of proven cures demonstrated by decades of testing that actually fully control AIDS without the side effects. Fully control it.
 
 [00:49:21] Art Bell:  
 So
@@ -739,7 +739,7 @@ Mm-hmm.
 But that clogs the arteries.
 
 [00:50:13] Caller 10 (Terrence):  
-Well, the the research came out the last couple of couple of months that says really salt's good food. Salts benevolent, a necessary nutrient.
+Well, the research came out the last couple of couple of months that says really salt's good food. Salts benevolent, a necessary nutrient.
 
 [00:50:20] Art Bell:  
 Right up there with ketchup.
@@ -1192,7 +1192,7 @@ And they had to stop the Tour de France.
 Oh my!
 
 [01:07:29] Caller 17:  
-Yeah, so it's really pretty bad. Now, not to take up too much of your time, I would like to discuss the the idea of small time investors, just your individual investor, investing in gold or any other kind of precious metal or precious rocks.
+Yeah, so it's really pretty bad. Now, not to take up too much of your time, I would like to discuss the idea of small time investors, just your individual investor, investing in gold or any other kind of precious metal or precious rocks.
 
 [01:07:46] Art Bell:  
 Okay,
@@ -1437,7 +1437,7 @@ Yeah.
 I can't remember his name.
 
 [01:15:06] Caller 20 (American Observer):  
-Well, he mentioned something about all the three parties getting together and deciding that Dole would be the the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it it made a lot of sense. It made a lot of sense to me.
+Well, he mentioned something about all the three parties getting together and deciding that Dole would be the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it it made a lot of sense. It made a lot of sense to me.
 
 [01:15:48] Art Bell:  
 Bob Dole never misses an opportunity to disappoint.
@@ -1592,7 +1592,7 @@ No, what did I miss?
 You miss the alternative to holding your nose and voting for Bob Dole.
 
 [01:20:37] Art Bell:  
-Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the in the the nominating process, and it was it was kind of boring. You know, they were just
+Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the in the nominating process, and it was it was kind of boring. You know, they were just
 
 [01:20:59] Caller 23 (Chris):  
 Right. Well, Harry Browne's acceptance speech just converted me right straight to libertarian. He's backing everything that the Republicans said they were going to do and didn't, and all the things that need to be done.
@@ -1786,7 +1786,7 @@ That's right. But I listened the other night about the the Mars face, which was 
 Yes, it was.
 
 [01:25:48] Caller 25:  
-And then the part about the the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
+And then the part about the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
 
 [01:26:07] Art Bell:  
 You have an anti-grav.
@@ -2585,7 +2585,7 @@ Yes. But I've been in the United States for the last 37 years. I'm American citi
 No, I'm going to visit Russia next month.
 
 [02:01:33] Caller 34 (Lydia):  
-I heard you on on the radio, right?
+I heard you on the radio, right?
 
 [02:01:36] Art Bell:  
 Yes.
@@ -3371,7 +3371,7 @@ And in fact, he lives not too far from where you are. And that was many years ag
 Right.
 
 [02:21:50] Caller 43:  
-He was in a parking lot, getting out of a low-slung car of some kind, and he he as he grabbed the the roof of the car, stood up, and looked up. There was this craft above the parking lot, huge a huge thing. And what was significant about it, as he told the story, was time seemed to to be suspended in some way. And it was not just the fact that it was very clear in his memory. The craft was like many of the crafts that have been described in your program before, and there was a figure he was able to remember looking, sort of looking at him. But as the craft went away silently, it was the same phenomenon that time was suspended in some way. It wasn't just the fact that it was silent and moved away quickly; that time itself was the dimension of time somehow was altered. And the unusual, the other unusual thing was this happened in the space of he estimates fifteen twenty seconds. There was another individual about thirty feet away. Excuse me.
+He was in a parking lot, getting out of a low-slung car of some kind, and he he as he grabbed the roof of the car, stood up, and looked up. There was this craft above the parking lot, huge a huge thing. And what was significant about it, as he told the story, was time seemed to to be suspended in some way. And it was not just the fact that it was very clear in his memory. The craft was like many of the crafts that have been described in your program before, and there was a figure he was able to remember looking, sort of looking at him. But as the craft went away silently, it was the same phenomenon that time was suspended in some way. It wasn't just the fact that it was silent and moved away quickly; that time itself was the dimension of time somehow was altered. And the unusual, the other unusual thing was this happened in the space of he estimates fifteen twenty seconds. There was another individual about thirty feet away. Excuse me.
 
 [02:23:03] Art Bell:  
 How could he know that if time was distorted?
@@ -3914,7 +3914,7 @@ Yeah, I mean Bob Dole by the day is disappointing me. I haven't even seen a camp
 No.
 
 [02:47:53] Art Bell:  
-And yesterday he he did it again. You know, with the the assault weapons thing. He had promised NRA he was going to try to repeal it because it's dumb, and now he's not going to do it.
+And yesterday he he did it again. You know, with the assault weapons thing. He had promised NRA he was going to try to repeal it because it's dumb, and now he's not going to do it.
 
 [02:48:05] Caller 51 (Mike):  
 And the fact that the campaigns on either side are even addressing the tobacco issue when that when that's so.
@@ -4025,7 +4025,7 @@ Well, it's a pretty quick one. I think you might like this one. There are three 
 Angry, hungry. See, you already-you stole from me the two that I could have gone for. I had angry right away.
 
 [02:50:37] Caller 53 (Ross):  
-The the closest I've come up with was is imagery, but that's actually G E R Y, and I'm just stuck, and I don't know if there's a.
+The closest I've come up with was is imagery, but that's actually G E R Y, and I'm just stuck, and I don't know if there's a.
 
 [02:50:47] Art Bell:  
 So, are you doing a crossword puzzle?
@@ -4133,7 +4133,7 @@ Some of the ones in Western Washington are that. That picky. Benson Kirkland.
 Have have have you ever had your gun out cleaning it when the ATF came in?
 
 [02:53:18] Caller 54 (Valerie):  
-No, but I had a couple of friends who got in hot water on on that, which is now I know.
+No, but I had a couple of friends who got in hot water on that, which is now I know.
 
 [02:53:25] Art Bell:  
 Really?

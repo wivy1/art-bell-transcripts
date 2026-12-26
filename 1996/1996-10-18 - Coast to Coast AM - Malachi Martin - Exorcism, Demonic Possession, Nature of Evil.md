@@ -2068,7 +2068,7 @@ No, it would not. Not the slightest way. It would expand my consciousness. For i
 Certainly was.
 
 [03:36:46] Malachi Martin:  
-It was a mind opener. I mean, it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our galaxy.
+It was a mind opener. I mean, it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our galaxy.
 
 [03:37:33] Art Bell:  
 That may well be.

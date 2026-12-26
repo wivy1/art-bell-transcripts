@@ -2615,7 +2615,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
 
 [02:27:34] Art Bell:  
 Sure.
@@ -3038,7 +3038,7 @@ You think so?
 Well, yeah. United Nations peacekeeping soldiers from Germany and Russia are already in place in some of the closed military bases. Yeah,
 
 [02:49:12] Art Bell:  
-But here's here's the problem. We're not going to really have a Y two K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
+But here's the problem. We're not going to really have a Y two K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
 
 [02:49:27] Caller 42 (Olin):  
 Well, they should be, but the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities. So you

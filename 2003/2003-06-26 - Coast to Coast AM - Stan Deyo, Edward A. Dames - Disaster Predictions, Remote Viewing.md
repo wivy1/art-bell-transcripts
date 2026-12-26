@@ -331,7 +331,7 @@ Well, I agree. This, as I say, this guy coming up to us in a store, just cold li
 Stan, assuming that all of this is correct, and just for the sake of conversation, that our government became aware of this coming catastrophic worldwide event, what do you think a government, the most powerful government on the face of the globe, ours, the U.S. government, would do? Would they issue warnings, Stan?
 
 [00:39:53] Stan Deyo:  
-I think they will at a certain point, and they've already apparently a lot of the things that we think are prison camps, they say are going to be survival camps that they're going to have the fences up to protect the people from you know other looters or whatever coming. But they they say that the the government they they maintain that the government will stay here and not go to Europe, and that if enough of government is left to govern like that.
+I think they will at a certain point, and they've already apparently a lot of the things that we think are prison camps, they say are going to be survival camps that they're going to have the fences up to protect the people from you know other looters or whatever coming. But they they say that the government they they maintain that the government will stay here and not go to Europe, and that if enough of government is left to govern like that.
 
 [00:40:19] Art Bell:  
 But I've heard a lot of reports, Stan, of what some people call concentration camps, and reports that pilots have seen them from the air. And frankly, I thought it was a bunch of ultra-right-wing claptrap.
@@ -652,7 +652,7 @@ I know, and they know, and they don't say, well, you know, he's full of baloney,
 Well,
 
 [01:14:03] Art Bell:  
-Instead of looking at the sort of thing they looked at and were trained to look at, and still, for the most part, look at. You know, I-I've asked him. I said, why don't you look at some of this incredible material that Ed Dames is talking about all the time, and they all say I don't want to do that. I don't want to look at those kind kinds of events. Why do you think?
+Instead of looking at the sort of thing they looked at and were trained to look at, and still, for the most part, look at. You know, I've asked him. I said, why don't you look at some of this incredible material that Ed Dames is talking about all the time, and they all say I don't want to do that. I don't want to look at those kind kinds of events. Why do you think?
 
 [01:14:27] Edward A. Dames:  
 Because if they become tainted with those kinds of very controversial things, you can't be a conservative scientist or a technician or a writer, and or a radio announcer and talk about UFOs and talk about the Grays and talk about crop circles and agriglyphs. You cannot do that and maintain your credibility. That's why I don't need to be politically correct, and I am not. And but I get but my life is very interesting. Getting more interesting all the time.

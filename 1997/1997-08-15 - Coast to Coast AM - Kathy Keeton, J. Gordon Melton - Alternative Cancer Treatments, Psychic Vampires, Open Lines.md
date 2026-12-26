@@ -1465,7 +1465,7 @@ Yeah, but he's. It's getting to the point with Elvis where it's almost like a re
 Oh yeah, well these people have to have something, aren't I? I mean, they're letting so many of these motor voter illegal aliens in nowadays that you know there's only a little piece of America left, or what we know of it. That is the white America.
 
 [01:11:50] Art Bell:  
-Well, there's there's a good approach, Tony. You're worried about illegal aliens coming in, so get down and worship a crying bust of Elvis Presley.
+Well, there's a good approach, Tony. You're worried about illegal aliens coming in, so get down and worship a crying bust of Elvis Presley.
 
 [01:11:59] Caller 16 (Tony):  
 I gather you don't like them.
@@ -1606,7 +1606,7 @@ That concert were incredible. He wasn't a songwriter, though. He wasn't, you kno
 No, never heard of it.
 
 [01:17:59] Caller 19:  
-Well, apparently the vehicle, Mr. Herzog from the University of Washington and somebody, Adam Bruckner from University of Washington as well. The vehicle dubbed the Smog Mobile gets its power by turning compressed liquid nitrogen into an expanding gas. The great thing is the pollution that comes out of it is actually there's no pollution. It's nil. It's it's absolutely zero. So it was just something I thought probably
+Well, apparently the vehicle, Mr. Herzog from the University of Washington and somebody, Adam Bruckner from University of Washington as well. The vehicle dubbed the Smog Mobile gets its power by turning compressed liquid nitrogen into an expanding gas. The great thing is the pollution that comes out of it is actually there's no pollution. It's nil. It's absolutely zero. So it was just something I thought probably
 
 [01:18:31] Art Bell:  
 probably water, isn't it?

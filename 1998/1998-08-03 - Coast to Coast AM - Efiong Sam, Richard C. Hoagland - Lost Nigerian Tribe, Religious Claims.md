@@ -1841,7 +1841,7 @@ Well, we've got a little bit of an update for the Giardia germ that has been in 
 How many? Can you tell me how many people got sick from that? Do you know?
 
 [02:20:10] Caller 13 (Ross):  
-Oh, they-they're not actually saying, but they're saying that the rumor mill is thousands.
+Oh, they're not actually saying, but they're saying that the rumor mill is thousands.
 
 [02:20:16] Art Bell:  
 Thousands.
@@ -2537,7 +2537,7 @@ So you want to know the future, huh?
 Well, I don't know if I do or not.
 
 [02:50:33] Caller 22 (Steve):  
-Well, you-you've been leading up to my call, and here it is. I know what's going to happen, and you could too. I'm a student of the Bible, servant of the Lord, and a student of His Word.
+Well, you've been leading up to my call, and here it is. I know what's going to happen, and you could too. I'm a student of the Bible, servant of the Lord, and a student of His Word.
 
 [02:50:53] Art Bell:  
 Uh-huh.

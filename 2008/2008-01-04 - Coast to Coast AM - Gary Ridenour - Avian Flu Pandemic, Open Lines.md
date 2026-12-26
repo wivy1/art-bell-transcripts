@@ -191,7 +191,7 @@ I'll ask him, but I don't think there's anything to that.
 I don't know, but it was an AP, and you brought it up, and it was on coast, and it seemed really interesting.
 
 [00:18:21] Art Bell:  
-I, I'll try to remember to ask. Yes, sir.
+I'll try to remember to ask. Yes, sir.
 
 [00:18:23] Caller 4 (Tim):  
 Okay, thank you very much, Art.
@@ -803,7 +803,7 @@ I see.
 But there were a lot of other people that I said that were incapacitated. It ended the First World War. I mean, that's just to give you an idea of how bad it was. In less than a year, it stopped the First World War.
 
 [01:07:10] Art Bell:  
-Ebola is an interesting virus. It does the same thing we were talking about earlier, right? It it's so lethal it just burns out.
+Ebola is an interesting virus. It does the same thing we were talking about earlier, right? It's so lethal it just burns out.
 
 [01:07:21] Gary C. Ridenour:  
 Yeah, that's the thing is that the Ebola is the same thing. It gets loose in one area, it just kills the whole village, right? It's over. But our little avian friend. Just

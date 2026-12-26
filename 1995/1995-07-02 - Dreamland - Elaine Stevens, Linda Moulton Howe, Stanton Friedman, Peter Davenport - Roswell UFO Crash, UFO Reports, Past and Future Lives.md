@@ -398,7 +398,7 @@ All right, but that was a one-session attempt.
 Exactly.
 
 [00:41:03] Art Bell:  
-If you spent a very long time with a person, many sessions, you you're telling me it would be possible.
+If you spent a very long time with a person, many sessions, you're telling me it would be possible.
 
 [00:41:11] Elaine Stevens:  
 Yes. Think of what happens to prisoners of war. Think of the, the way their minds are altered, and or anyone who becomes a prisoner, the Hearst woman, you know,
@@ -724,7 +724,7 @@ I think that at a soul level that person is trapped at the earth plane level. On
 So, in other words, Elaine, there are exceptions to what you said earlier. Not everybody has a peaceful transition, apparently, or at least it doesn't sound like to me. If you're stuck down here with a chain rattling behind.
 
 [00:58:18] Elaine Stevens:  
-But I think that you can do work with a ghost, and you can direct them to the light, to to a higher level of consciousness,
+But I think that you can do work with a ghost, and you can direct them to the light, to a higher level of consciousness,
 
 [00:58:30] Art Bell:  
 Really?
@@ -1031,7 +1031,7 @@ If we do that, what happens? A direct result is number one, our stress level goe
 Right.
 
 [01:14:59] Elaine Stevens:  
-We can handle this this glut of information we swim in a sea of, and secondly, we remember we begin to remember who we truly are, and we, I believe, are our- first and foremost spiritual beings. And we connect with that very beautiful part of ourselves by disconnecting from the technology, just briefly.
+We can handle this glut of information we swim in a sea of, and secondly, we remember we begin to remember who we truly are, and we, I believe, are our- first and foremost spiritual beings. And we connect with that very beautiful part of ourselves by disconnecting from the technology, just briefly.
 
 [01:15:22] Art Bell:  
 All right. Well, that that absolutely makes sense and brings out another question. Stay where you are. We're at the top of the hour.
@@ -1668,7 +1668,7 @@ Hi, Art. We must have some sort of conscious link going on here right now becaus
 All right, where are you, Bob?
 
 [01:52:04] Caller 7 (Bob):  
-Poteau, Oklahoma, and it was somewhat what you just touched on concerning reincarnation. It's it has been said that we are remnants from the very first man, and it is consistent throughout the Bible, which I don't want to really bring that up too much, but that there are things passed down from generation to to generation to generation, good and bad. 
+Poteau, Oklahoma, and it was somewhat what you just touched on concerning reincarnation. It's it has been said that we are remnants from the very first man, and it is consistent throughout the Bible, which I don't want to really bring that up too much, but that there are things passed down from generation to generation to generation, good and bad. 
 
 Now, in the subconscious level, which I believe exists, I could or anybody can tap into any past life from anybody.
 

@@ -1818,7 +1818,7 @@ Well, you know, I've had to learn to live with it, Art. You know, I don't have a
 I know.
 
 [02:15:12] Dannion Brinkley:  
-I know when tomorrow's not coming, and so I've learned to live the value of every minute and of every second, and every thought that we can put together. I think that by taking on this this great debate business in Egypt, that we go strong and it's America. You know, we as America.
+I know when tomorrow's not coming, and so I've learned to live the value of every minute and of every second, and every thought that we can put together. I think that by taking on this great debate business in Egypt, that we go strong and it's America. You know, we as America.
 
 [02:15:33] Art Bell:  
 It's going to be a hell of a fight. Can you tell people who's going to be there? I know you're going to be there.
@@ -1866,7 +1866,7 @@ because of us coming together, he's now being able that Zahi and the Egyptian ar
 Know it's absolutely incredible. Hold on, hold on, Dan. We'll be right back. Believe me, and we'll get to the phones.
 
 [02:18:54] Art Bell:  
-Here I am. Good morning, everybody. Tracy in Anchorage, Alaska, writes: "Art could sit with a dying person, could he? Sure, he could. And actually, yes, he did. He sat with Dannion Brinkley." But could Art go and sit with a dying person and give to them what Dannion does, with the same assurance, the absolute assurance of what lies beyond? No, I don't think I could. Here's one other fax I want to read, and then we'll get back to biz here. "Art Bell, you know, I spent five days in a VA hospital in Ann Arbor, Michigan. The only visitor I had was Dannion Brinkley. A three-way heart bypass on 2/16/99, and we'll keep you informed of any NDEs." So there's somebody, you know, who's been visited by Dan up in Michigan. That's that's what he does. It's incredible. That's what he does. He had his own NDE, and since then, he's been telling everybody that he can possibly tell what it's like to die, and that it's not all over. That's what he's done. We'll be back to Dannion Brinkley in a moment.
+Here I am. Good morning, everybody. Tracy in Anchorage, Alaska, writes: "Art could sit with a dying person, could he? Sure, he could. And actually, yes, he did. He sat with Dannion Brinkley." But could Art go and sit with a dying person and give to them what Dannion does, with the same assurance, the absolute assurance of what lies beyond? No, I don't think I could. Here's one other fax I want to read, and then we'll get back to biz here. "Art Bell, you know, I spent five days in a VA hospital in Ann Arbor, Michigan. The only visitor I had was Dannion Brinkley. A three-way heart bypass on 2/16/99, and we'll keep you informed of any NDEs." So there's somebody, you know, who's been visited by Dan up in Michigan. That's what he does. It's incredible. That's what he does. He had his own NDE, and since then, he's been telling everybody that he can possibly tell what it's like to die, and that it's not all over. That's what he's done. We'll be back to Dannion Brinkley in a moment.
 
 [02:20:16] Dannion Brinkley:  
 Hey Art.
@@ -2052,7 +2052,7 @@ There are a number of astronauts like Neil Armstrong who.
 They have to toe the line.
 
 [02:29:02] Art Bell:  
-Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. and Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I I cannot perfectly paraphrase what he said, but he's he's he's let go with a couple of shockers, and you're telling me they do know a lot of things.
+Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. and Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I I cannot perfectly paraphrase what he said, but he's let go with a couple of shockers, and you're telling me they do know a lot of things.
 
 [02:29:37] Dannion Brinkley:  
 Oh, Art, listen. If you had heard what I heard, if you would have heard what I heard, it changed me that day. All of a sudden, that became a scope in the way I look at my life and what is the possibilities out there. And then I, you know, how I am. I'm going into. I'm so nosy, and I've tested a theory that I believe that if someone came forth and they had just you know a little backing, they would know exactly where to go to prove once and for all through where the government is and the cover-up psychologies if it's true. When I heard these three guys talking and I heard the guy tell them what they could say and what they couldn't, and then help them create phraseology because they really want to unburden themselves and they think that we deserve to know.

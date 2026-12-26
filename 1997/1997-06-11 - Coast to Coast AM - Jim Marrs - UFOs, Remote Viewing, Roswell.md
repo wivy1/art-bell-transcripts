@@ -2036,7 +2036,7 @@ And I don't know what it's like anywhere else in the world, but here in Atlanta,
 Space blackout.
 
 [03:04:44] Caller 17 (Thor):  
-And you know normally here right now it's it's burning hot. It's been in the sixties.
+And you know normally here right now it's burning hot. It's been in the sixties.
 
 [03:04:49] Art Bell:  
 Yep, our weather. Thank you. Our weather is clearly undergoing some sort of change. I don't think there's any question about it. Now, the only argument would be whether it is a cyclical normal change or whether it's abnormally. And I'm afraid it's the latter. West of the Rockies, you're on the air. Good morning.
@@ -2316,7 +2316,7 @@ I would not.
 Okay, but if you could read that Jeremiah chapter four, it talks about.
 
 [03:20:21] Art Bell:  
-I would be happy to. And now that you have said it, many will rush to their Bibles and read. So your your mission is accomplished.
+I would be happy to. And now that you have said it, many will rush to their Bibles and read. So your mission is accomplished.
 
 [03:20:27] Caller 20 (Kathy):  
 Thank you.

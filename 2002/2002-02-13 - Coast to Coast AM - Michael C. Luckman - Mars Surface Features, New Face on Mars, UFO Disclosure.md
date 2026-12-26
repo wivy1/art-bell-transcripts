@@ -1833,7 +1833,7 @@ Yes.
 How do you think we will get to Mars? Any thoughts on what kind of technology we would use? How much money it's going to take?
 
 [02:02:48] Michael C. Luckman:  
-You know, it's going to take an incredible amount of money. I, I'm on the technology end of it. I'm not the one to talk to. That's Robert Zubrin or somebody like that.
+You know, it's going to take an incredible amount of money. I'm on the technology end of it. I'm not the one to talk to. That's Robert Zubrin or somebody like that.
 
 [02:02:58] Art Bell:  
 Well, if it's an incredible amount of money, it's going to take an incredible amount of justification.

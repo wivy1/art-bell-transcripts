@@ -37,7 +37,7 @@ Oh yes, you remember that?
 It was a fax, ma'am. It wasn't a call. It was a fax, and I read it on the air. And he had tried about four times. I kept hanging up on him. Yeah.
 
 [00:27:20] Caller 1:  
-Yeah. Well, the next day, I happened to be in Logan, and in the Herald Journal paper on the first page, it says Energy Flash Broke Satellite Tether, and there's a whole article on what they feel like happened, and I thought it was quite interesting that it was the very next day after your program that it came on with this this article.
+Yeah. Well, the next day, I happened to be in Logan, and in the Herald Journal paper on the first page, it says Energy Flash Broke Satellite Tether, and there's a whole article on what they feel like happened, and I thought it was quite interesting that it was the very next day after your program that it came on with this article.
 
 [00:27:47] Art Bell:  
 Well, you know, there's two sides to this. Now, I've seen the break, and I didn't see any charred pieces of tether. As a matter of fact, I've got to say what I saw of the broken tether looked like a stress break to me. But they're saying that it was a charge. Is that right?
@@ -3019,7 +3019,7 @@ And first mate, he wouldn't let him. He turned to me. He said, "This is a job fo
 Yeah.
 
 [02:34:54] Caller 75 (Doug):  
-So I met this this cameraman. He escorted me up to the bridge. He was telling me what the job was. Basically, pretty easy. You were going to get to watch
+So I met this cameraman. He escorted me up to the bridge. He was telling me what the job was. Basically, pretty easy. You were going to get to watch
 
 [02:35:05] Art Bell:  
 The Harpoon take off, right?

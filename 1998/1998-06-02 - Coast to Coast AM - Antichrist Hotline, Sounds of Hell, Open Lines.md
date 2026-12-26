@@ -3031,7 +3031,7 @@ Really, you realize you're on my Antichrist line?
 Oh yes, indeed, indeed. It would seem so.
 
 [02:15:28] Art Bell:  
-And so it's it's a pleasure talking to me, huh?
+And so it's a pleasure talking to me, huh?
 
 [02:15:31] Caller 37:  
 Of course, of course.
@@ -3100,13 +3100,13 @@ Oh, come on! The devil has a sense of humor.
 Yeah, probably very dry.
 
 [02:17:22] Caller 37:  
-Yeah, it's it's true. Dealing with him is isn't the most pleasant situation in the world. However, uh—
+Yeah, it's true. Dealing with him is isn't the most pleasant situation in the world. However, uh—
 
 [02:17:30] Art Bell:  
 I suspect the devil has a great sense of irony.
 
 [02:17:34] Caller 37:  
-He does. Yet he's he's very bitter. He just feels he feels that his brother has had all the limelight so so far, and he just feels very bitter about the whole situation.
+He does. Yet he's very bitter. He just feels he feels that his brother has had all the limelight so so far, and he just feels very bitter about the whole situation.
 
 [02:17:48] Art Bell:  
 You know him well.
@@ -3601,7 +3601,7 @@ Why is that?
 Well,
 
 [02:30:42] Caller 40:  
-well, that's that's why I think I thought about just calling in tonight because
+well, that's why I think I thought about just calling in tonight because
 
 [02:30:46] Art Bell:  
 I mean you know what our belly buttons are for right?
@@ -3637,7 +3637,7 @@ If I'm not if I'm the antichrist, I should know
 what your belly button is for. I mean, that's a basic thing.
 
 [02:31:12] Caller 40:  
-Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's
+Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's
 
 [02:31:35] Art Bell:  
 some of it. Do you do you willingly accept your lot in life?
@@ -3775,7 +3775,7 @@ He's going to sue you now.
 No, he's not.
 
 [02:35:23] Caller 41:  
-This is my prediction because he's going to come out and deny it because he's he's who it is.
+This is my prediction because he's going to come out and deny it because he's who it is.
 
 [02:35:29] Art Bell:  
 Well, I mean, you can say you think that.

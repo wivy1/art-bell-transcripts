@@ -32,7 +32,7 @@ This is Steve from Cleveland. Listening to you on the big one, WTAM.
 Hey, Steve.
 
 [00:30:05] Caller 1 (Steve):  
-Yeah, I just wanted to thank you for, especially because I'm a Gulf War vet. All your programs with Joyce Riley. I've been wrestling with the VA about Gulf War syndrome. The the cause that I got from them was cigarette smoke.
+Yeah, I just wanted to thank you for, especially because I'm a Gulf War vet. All your programs with Joyce Riley. I've been wrestling with the VA about Gulf War syndrome. The cause that I got from them was cigarette smoke.
 
 [00:30:20] Art Bell:  
 Cigarette smoke.
@@ -98,10 +98,10 @@ Excellent. I don't know. I was. I was. I this first time I've ever tried calling
 You know. You think something could conceivably go wrong?
 
 [00:33:20] Caller 4 (Pat):  
-Oh, definitely. Yeah, yeah. It could. There was a movie where now, now of course you know Hollywood, but there was a movie you know where they had set a bomb off on on one of the coastlines and it sent the it sent one of the plates moving at a rapid speed and they had to detonate another bomb to and that's that's what I was thinking of. And one other thing I had was this, you know this about going to Mars to look for microscopic life and that I don't know it's just I personally I think that's just a bad idea.
+Oh, definitely. Yeah, yeah. It could. There was a movie where now, now of course you know Hollywood, but there was a movie you know where they had set a bomb off on one of the coastlines and it sent the it sent one of the plates moving at a rapid speed and they had to detonate another bomb to and that's what I was thinking of. And one other thing I had was this, you know this about going to Mars to look for microscopic life and that I don't know it's just I personally I think that's just a bad idea.
 
 [00:33:57] Art Bell:  
-Another bad idea. Well, there are many who believe that bringing microscopic life back from Mars could conceivably be a poor idea. That there could be some microorganism, and a microorganism, to be fair, is quite likely to exist on on Mars. That we would not be prepared for. That our immune systems, for example, might never have seen. Well, would never have seen. Therefore, would be unprepared to combat. And well, away you go. Away we go. East of the Rockies, you're on the air. Hi. Hello.
+Another bad idea. Well, there are many who believe that bringing microscopic life back from Mars could conceivably be a poor idea. That there could be some microorganism, and a microorganism, to be fair, is quite likely to exist on Mars. That we would not be prepared for. That our immune systems, for example, might never have seen. Well, would never have seen. Therefore, would be unprepared to combat. And well, away you go. Away we go. East of the Rockies, you're on the air. Hi. Hello.
 
 [00:34:30] Caller 5:  
 Hey,
@@ -244,7 +244,7 @@ And what bothers me is that the federal government has not mandated to the to th
 Well, I think we have in this country, or at least certain animal byproducts. It kind of makes you wonder about the Burger Joint you were at 30 years ago, though, huh?
 
 [00:40:17] Caller 7:  
-Well, I mean, you know, the simple solution would be to put a ban on on feeding animal byproducts. Right now, it's only on a voluntary basis, and it just you know we don't we have no idea how many potential people are currently infected from until years from now? So maybe we can start a little fire and get something done.
+Well, I mean, you know, the simple solution would be to put a ban on feeding animal byproducts. Right now, it's only on a voluntary basis, and it just you know we don't we have no idea how many potential people are currently infected from until years from now? So maybe we can start a little fire and get something done.
 
 [00:40:39] Art Bell:  
 Well, the whole thing is kind of scary, right? And it could be, and it could be that all of us, or virtually all of us, to some degree or another, if that would be true, could be infected. And as I said, it sure does make you wonder about. I mean, I've always I have loved hamburgers. I have always been a hamburger guy since I was a little kid. I have loved hamburgers and ate scads of them. So I hate reading about this stuff, but you never know. Wildcard line, you're on the air. Hello.
@@ -790,7 +790,7 @@ Pretty captivating. The child, this event, and this is where people need to leav
 Oh my God!
 
 [01:17:15] Edward A. Dames:  
-Yeah, yeah. I'm not going to go into the details about the the abortion itself, the barbaric way in which it was handled. Obviously, you know, we've got water involved after the fetus was removed from the mother.
+Yeah, yeah. I'm not going to go into the details about the abortion itself, the barbaric way in which it was handled. Obviously, you know, we've got water involved after the fetus was removed from the mother.
 
 [01:17:29] Art Bell:  
 Oh God!
@@ -847,7 +847,7 @@ System.
 So it's influencing their nervous system.
 
 [01:23:09] Art Bell:  
-What about the effect on on the user of the device?
+What about the effect on the user of the device?
 
 [01:23:15] Edward A. Dames:  
 They have to be shielded, just like any any other, like a high powered microwave device or just regular microwave devices. You have to be in a you have to be fairly shielded. Have to... copper RF suit or behind a shield.
@@ -949,7 +949,7 @@ You would never know.
 Right.
 
 [01:33:54] Edward A. Dames:  
-Let's say I put that in another biological brain, and I give it some glucose, and I shoot it with a jolt of electricity, and this this bionic thing wakes up. It has no idea that it's not you, the original copy. It doesn't know it's a copy, and yet it is. Now, is that life? It can communicate with every, and you can even teach it, but it doesn't know anything past the point.
+Let's say I put that in another biological brain, and I give it some glucose, and I shoot it with a jolt of electricity, and this bionic thing wakes up. It has no idea that it's not you, the original copy. It doesn't know it's a copy, and yet it is. Now, is that life? It can communicate with every, and you can even teach it, but it doesn't know anything past the point.
 
 [01:34:20] Art Bell:  
 Is that life? If it's consciousness, then I'm not sure how else is it life.
@@ -1138,7 +1138,7 @@ I've acted on medical things. I've looked at my own. A very common thing in our 
 These things that you bring to us, like the prediction for the volcano that's on the website right now, was that done by you alone, Ed, or is this sort of a sign-sealed, delivered effort of a team?
 
 [01:47:41] Edward A. Dames:  
-That was done by me alone. My team is too busy right now. They're working on another missing child case and on a gold case. And let me check my operation sheet right here and see if they're working on anything else. Let's see, we've got and we've got we've got a project in Japan. We have one more. We have a serial killer on the loose in Edmonton, Canada. They're they're tied up on that. My projects are like the catastrophe predictions and Contact, which is my capstone career project.
+That was done by me alone. My team is too busy right now. They're working on another missing child case and on a gold case. And let me check my operation sheet right here and see if they're working on anything else. Let's see, we've got and we've got we've got a project in Japan. We have one more. We have a serial killer on the loose in Edmonton, Canada. They're tied up on that. My projects are like the catastrophe predictions and Contact, which is my capstone career project.
 
 [01:48:11] Art Bell:  
 I know. I know. E. T. Contact is what you're talking about, and we're going to touch on that. I think in a moment. Another thing that I want I'd like to ask you about, Ed, to either do if you have not yet done, or to discuss what you know about the inner Earth. We were talking about that in the first hour. Hold tight. We're here at the bottom of the hour. I really do want to know what's down there in the middle. Don't you?
@@ -1216,7 +1216,7 @@ Whoever did that, that's what we locked on to find out where we could contact th
 So you're saying there's going to be an incident or something that can be viewed that would be ground truth? How much of an incident are we talking about? Are we talking about sightings of a vehicle? Are we talking about a landing or an actual ET presence?
 
 [01:56:38] Edward A. Dames:  
-Well, the sightings idea that that I used to lead scientific teams in the Southwest, particularly in New Mexico, and and we've got that we've got that down. We've got the photographs, we've got the all the measurements in terms of artifacts of let's say propulsion. I use that term loosely. We've we've done all those studies and we've gotten flybys, actual flybys, but we're after we're after the same thing minimally, or something unknown minimally what those children had, and that is a CE three. We're talking about face to face kaffeeklatsch and and nothing less. Now, what will actually happen? We don't know, but the area is just brilliant in terms of their selection of where we should go to be. It is a brilliant, brilliant selection.
+Well, the sightings idea that that I used to lead scientific teams in the Southwest, particularly in New Mexico, and and we've got that we've got that down. We've got the photographs, we've got the all the measurements in terms of artifacts of let's say propulsion. I use that term loosely. We've done all those studies and we've gotten flybys, actual flybys, but we're after we're after the same thing minimally, or something unknown minimally what those children had, and that is a CE three. We're talking about face to face kaffeeklatsch and and nothing less. Now, what will actually happen? We don't know, but the area is just brilliant in terms of their selection of where we should go to be. It is a brilliant, brilliant selection.
 
 [01:57:27] Art Bell:  
 Do you want to say where?
@@ -1462,7 +1462,7 @@ I don't think so. I think the timing is immaculate.
 So, in other words, this contact, this CE3 contact, could have something to do with forewarning, preparing, or otherwise passing information about what's about to happen.
 
 [02:10:33] Edward A. Dames:  
-My gut feeling, and it's just a gut feeling, is not remote viewing, because remote viewing was concentrated on on actually determining the right. And my gut feeling is that it has something to do with avoiding a nuclear conflagration, a World War III, a nuclear exchange. It has something to do with turning mankind's attention to a higher intelligence and feeling a little bit more humbled and yet desirous of those toys.
+My gut feeling, and it's just a gut feeling, is not remote viewing, because remote viewing was concentrated on actually determining the right. And my gut feeling is that it has something to do with avoiding a nuclear conflagration, a World War III, a nuclear exchange. It has something to do with turning mankind's attention to a higher intelligence and feeling a little bit more humbled and yet desirous of those toys.
 
 [02:11:01] Art Bell:  
 That'd be a big job. Hold on, Ed. We're here at the top of the hour. I'm Art Bell, and from the High Desert, this is Coast to Coast AM. We're about to open the lines for Major Ed Dames, and that could really mean trouble. Stay right where you are.

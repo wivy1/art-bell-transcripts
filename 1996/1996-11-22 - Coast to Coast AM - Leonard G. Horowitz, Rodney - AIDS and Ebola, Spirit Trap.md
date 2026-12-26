@@ -768,7 +768,7 @@ Well, be that as it may, I believe in surveys of black people in America, they f
 Yeah, I have no doubt that that's a a clear possibility, if not a high probability.
 
 [00:59:02] Art Bell:  
-And those laws you you're suggesting were in place to ensure that it didn't get us. Is that right?
+And those laws you're suggesting were in place to ensure that it didn't get us. Is that right?
 
 [00:59:13] Leonard G. Horowitz:  
 Well, no. Here's where I'm going with this. You see, what I'm saying is that there was a population control agenda begun early in the 1920s, and here's where it went. It started virtually with the research funding with the Rockefellers. Hitler, when Hitler published Mein Kampf in 1932 and then started his rise to power in Germany, he cites in Mein Kampf. He says, " I'm not suggesting anything extraordinary. The fact we know that the Jews are genetically inferior to other white people, blacks are obviously genetically inferior because of the research that is ongoing now in the United States, showing that this is the case." So he was looking for international support for his quote racial hygiene agenda," and he got it. He was supported virtually by every country throughout the world, and that's and he was even funded by even some Jewish bankers, the Warburs, other people. I mean, it wasn't simply Jews that supported him, but he was supported by virtually everyone in the world because he embraced the Rockefeller's research. Now, that led to all of the studies being done in the concentration camps. They're horrible studies where they jabbed people's eyes with needles to extract eye color samples, and then genetically determined, you know, what genes were related to these things. They did incredibly horrible studies there, and that these, interestingly enough, Rockefeller's partner, where much of this research was being funded, also Rockefeller's partner was, of course, Rockefeller owned Standard Oil, and their partner was I. G. Farben, which was the company that used the slaves, slave labor out of the, you know, took the Holocaust victims and used them as slave labor, and they held the patent on the gas that killed them. That's Rockefeller's partner. At any rate, they they then continued that research in genetics, and it just was it was just completed in what was called the Human Genome Project at Cold Spring Harbor, and you've been reading about it in the newspapers now.
@@ -1379,7 +1379,7 @@ Possibly.
 All right. Well, I, Doctor, I've been talking to a lot of people. In fact, this acquaintance of mine who's got hepatitis C, absolutely no idea how they contracted it. Absolutely no idea. Some blood transfusions many years ago. Other than that, and that that blood was supposedly safe. No idea. I mean, people are contracting these strange diseases these days, who have no idea how they got them.
 
 [01:44:46] Leonard G. Horowitz:  
-Well, I, I'm certain that you can thank the Rockefeller Foundation and Rockefeller University and the New York City Blood Bank and their affiliated pharmaceutical industry. for all of these current and coming plagues. I mean, that's the evidence is just so overwhelming. You have to be a fool not to open your eyes to it.
+Well, I'm certain that you can thank the Rockefeller Foundation and Rockefeller University and the New York City Blood Bank and their affiliated pharmaceutical industry. for all of these current and coming plagues. I mean, that's the evidence is just so overwhelming. You have to be a fool not to open your eyes to it.
 
 [01:45:09] Art Bell:  
 Well, I would think this is also overwhelming that other than political action, the only thing a person can do is to take individual action to protect themselves and their families.
@@ -3191,7 +3191,7 @@ Haven't been tipping the bottle.
 Not a bit.
 
 [02:46:18] Art Bell:  
-And and and and you you'd swear on anything available this is all true.
+And and and and you'd swear on anything available this is all true.
 
 [02:46:24] Rodney:  
 Yes, sir.
@@ -3761,7 +3761,7 @@ Well,
 Not if it's trapped in the rid past thirty two hundredths.
 
 [03:05:30] Caller 31 (Ron):  
-Well, I agree with you, Art, on on that fact. But if it is trapped, he's just in a situation that he wants out of.
+Well, I agree with you, Art, on that fact. But if it is trapped, he's just in a situation that he wants out of.
 
 [03:05:38] Art Bell:  
 No, well, that's for doggone sure. All right, east of the Rockies, without a lot of time, you're on the air with Rodney in Arkansas.

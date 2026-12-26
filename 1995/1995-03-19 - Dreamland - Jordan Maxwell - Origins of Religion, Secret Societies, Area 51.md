@@ -42,7 +42,7 @@ Downtown.
 Burbank. All right. Jordan, I don't have a bio on you. I have a little bit of information that Linda sent me. We've only got a minute before the bottom of the hour. Tell us about Jordan Maxwell. Who are you?
 
 [00:02:53] Jordan Maxwell:  
-Well, I am an author and- and a teacher and a lecturer, and I- I've dealt for many years on the- with the subject of the occult societies, ancient theologies, secret societies, and their influence on us today in our modern day world, and especially how it influences our theological and political concepts and belief systems. I believe that the more we change, the more we stay the same, that so much of what we believe and understand today has been around for thousands and thousands of years.
+Well, I am an author and- and a teacher and a lecturer, and I've dealt for many years on the- with the subject of the occult societies, ancient theologies, secret societies, and their influence on us today in our modern day world, and especially how it influences our theological and political concepts and belief systems. I believe that the more we change, the more we stay the same, that so much of what we believe and understand today has been around for thousands and thousands of years.
 
 And as you introduced me a while ago, I really wasn't interested in talking about the book necessarily, but I do have a book out with Steve Allen called "The Book Your Church Does Not Want You to Read." It's a general anthology on the- on the background of ancient, ancient religions and where a lot of the concepts and ideas have come from.
 
@@ -114,7 +114,7 @@ Nothing at all. Nothing at all. So I don't know what in the world it was, and I 
 Oh, my.
 
 [00:11:41] Jordan Maxwell:  
-So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to, to mask themselves from a camera. So I don't think it would have done us any good if we had.
+So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to mask themselves from a camera. So I don't think it would have done us any good if we had.
 
 [00:12:15] Art Bell:  
 Jordan, what do you know about Area 51, aside from the sighting that you just had?
@@ -326,7 +326,7 @@ I'm just saying that it's logical to me that if there are many other smaller soc
 Then the next logical question is: To what end? In other words, what motivation or what motive do these people have?
 
 [00:33:22] Jordan Maxwell:  
-Well, I think that they have various motives at different times in history. We know that Adolf Hitler used chaos in the streets and bloodshed to frighten the people. I believe that that's - this is my opinion. I believe that our government has allowed, purposely allowed, according to a plan, allowed violence to go on, allowed terrorism to to go on, and when people are found guilty of terrorist acts, murder, in fact, that they are eventually allowed to go back on the streets, and we know that that is true. That that we do put many criminals back on the streets because we just don't have room for them.
+Well, I think that they have various motives at different times in history. We know that Adolf Hitler used chaos in the streets and bloodshed to frighten the people. I believe that that's - this is my opinion. I believe that our government has allowed, purposely allowed, according to a plan, allowed violence to go on, allowed terrorism to go on, and when people are found guilty of terrorist acts, murder, in fact, that they are eventually allowed to go back on the streets, and we know that that is true. That that we do put many criminals back on the streets because we just don't have room for them.
 
 However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers.
 
@@ -564,7 +564,7 @@ Is that what you think you saw at Area 51?
 [00:51:03] Jordan Maxwell:  
 Well, that I don't know. I really don't know what it was I saw at Area 51.
 
-But I'll tell you, if what I actually, if what we, the three of us, saw at Area 51, was real, if it was not a holograph bounced down on on our atmosphere by a satellite, if it was a real thing we were seeing, then one of two things is true: either our technology, and I mean human technology, is far, far surpassed anything that we normally would think that we have, or there is in fact an extraterrestrial presence here.
+But I'll tell you, if what I actually, if what we, the three of us, saw at Area 51, was real, if it was not a holograph bounced down on our atmosphere by a satellite, if it was a real thing we were seeing, then one of two things is true: either our technology, and I mean human technology, is far, far surpassed anything that we normally would think that we have, or there is in fact an extraterrestrial presence here.
 
 [00:51:36] Art Bell:  
 Well, gee, either way, it's an interesting story. East of the Rockies, you're on the air with Jordan Maxwell. Where are you calling from, please?
@@ -641,7 +641,7 @@ Well, I, you know, my answer to that is I'm not saying that there is one overall
 
 The Apostle Paul, it was Paulinus' New Testament theology that said that we are at war, not with flesh and blood, but with principalities and and secret societies and powers behind the throne, spiritual entities. So the whole idea of secret societies and even one great order of secret society operating in the world is not foreign to Christianity.
 
-So in the mere fact that in the old times in the Old Testament, every time angels appeared to to the prophets or to the people in the Bible, they always appeared in the form of men, and even in the New Testament theology, the Apostle Paul says to be hospitable to all men, for some have entertained angels unaware. The implication being is that you could be talking to an angel and don't even realize it.
+So in the mere fact that in the old times in the Old Testament, every time angels appeared to the prophets or to the people in the Bible, they always appeared in the form of men, and even in the New Testament theology, the Apostle Paul says to be hospitable to all men, for some have entertained angels unaware. The implication being is that you could be talking to an angel and don't even realize it.
 
 So the mere fact that someone like myself would say that it is at least possible, if not plausible, that that extraterrestrials may look like us, may have created us in their image, and we might in fact be talking to one and wouldn't even know it, has a lot of credibility in Christianity.
 

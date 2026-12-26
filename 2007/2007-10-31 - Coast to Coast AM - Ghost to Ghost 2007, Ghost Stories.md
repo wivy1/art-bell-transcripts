@@ -1141,7 +1141,7 @@ With. Right, and like I said, you know, when it we didn't hear it getting torn o
 Yeah.
 
 [01:35:02] Caller 22:  
-And the kids from the basement came running up, and the girls, of course, they wanted to light out of there as quick as could be. And I, I'll tell you what, I was the first one out the door myself.
+And the kids from the basement came running up, and the girls, of course, they wanted to light out of there as quick as could be. And I'll tell you what, I was the first one out the door myself.
 
 [01:35:13] Art Bell:  
 I was going to say, when it comes to that kind of thing, there's not a lot of difference between guys and gals.

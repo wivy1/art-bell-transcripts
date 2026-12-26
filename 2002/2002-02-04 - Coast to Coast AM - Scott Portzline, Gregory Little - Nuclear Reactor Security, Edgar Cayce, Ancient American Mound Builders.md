@@ -1444,7 +1444,7 @@ All right.
 So they refuse to believe it.
 
 [01:29:40] Art Bell:  
-Caller, thank you. I, I'm curious about something. We don't have a lot of time here, but before they had global travel, before we had global travel, in those very old days you're talking about, how pray tell did they get either information from point A to point B across oceans, or actually physically travel, they obviously could, or there could not be all these similarities.
+Caller, thank you. I'm curious about something. We don't have a lot of time here, but before they had global travel, before we had global travel, in those very old days you're talking about, how pray tell did they get either information from point A to point B across oceans, or actually physically travel, they obviously could, or there could not be all these similarities.
 
 [01:30:04] Gregory Little:  
 I think Thor Heyerdahl proved that they could do it with the Kon-Tiki. He

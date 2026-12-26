@@ -1561,7 +1561,7 @@ Yes.
 Boy, you would think it would be absolutely incumbent on any physician to tell you that, so you could plan for your life.
 
 [01:23:59] Claire Sylvia:  
-But I know that's not what happened, and that's kind of the way it's-it's been all through the course of my illness, and then even about getting the transplant. And the big lesson I learned was really to take charge of one's own life and take responsibility, not leave it in the hands entirely of others.
+But I know that's not what happened, and that's kind of the way it's been all through the course of my illness, and then even about getting the transplant. And the big lesson I learned was really to take charge of one's own life and take responsibility, not leave it in the hands entirely of others.
 
 [01:24:22] Art Bell:  
 So I take it over the years, then it-it began to get progressively more serious.
@@ -1789,7 +1789,7 @@ And nobody was telling me because since I was the first one to have it done, in 
 Wow, the trauma to your body from literally being sawed in half-I would think the body would go into some sort of shutdown, protective type shutdown for a while, and you would just have to sleep.
 
 [01:43:45] Claire Sylvia:  
-Yeah, well, that's what happens, and in fact, for me, as I describe it in the book, it's-it's like kind of like it takes a while, like ice cubes melting. That you are in a kind of shock, and I think that is a godlike protective thing for you. I mean, because you don't feel many emotions at first, you don't cry or laugh because I think that would be too traumatic to the stitches and the all that's going on and the healing process that takes place, and that doesn't happen for several days after.
+Yeah, well, that's what happens, and in fact, for me, as I describe it in the book, it's like kind of like it takes a while, like ice cubes melting. That you are in a kind of shock, and I think that is a godlike protective thing for you. I mean, because you don't feel many emotions at first, you don't cry or laugh because I think that would be too traumatic to the stitches and the all that's going on and the healing process that takes place, and that doesn't happen for several days after.
 
 [01:44:18] Art Bell:  
 You must have been amazed, though. Still, for that instant when they told you, "Yes, you got them. It's all done."
@@ -2773,7 +2773,7 @@ I came to Hong Kong on June 25th to see the handover, and was there during all o
 Well, that's wonderful. Let me tell you what my impressions were when I was there. I it was amazing to me to sit and watch the highway and to watch all of the trucks and all of the commerce going back and forth. I was shocked at the amount of commerce going back and forth. Have you also noticed that?
 
 [02:50:05] Caller 36 (Betty Story):  
-In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's-it's like a train, almost. They're so close to each other, and it's-it's just continual. It never stops.
+In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's-it's like a train, almost. They're so close to each other, and it's just continual. It never stops.
 
 [02:50:29] Art Bell:  
 Well, when I came back from China, I was very chastened. I-I-I was almost afraid because I realized what China is going to be, and I think most Americans have no idea, unless they've been over there, what the world is facing as far as China's growth is concerned. Eventually, they will probably lead the world. Would you agree with that?

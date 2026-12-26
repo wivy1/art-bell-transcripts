@@ -428,7 +428,7 @@ I can just tell you how this came about, Art. One of my colleagues at USC, Profe
 So you're still dead.
 
 [00:56:09] Bart Kosko:  
-You're still dead. So the soldiers right now in Iraq they have to have hard ceramic type or metal type materials inserted. They, they're not worried about handguns. We were looking at handguns, and that's what most soft body armor is. And we tried to find something that was simple. And we found, in the end, after fiddling with this for a long time, this was an unpaid project. I'll point out, no taxpayer money, just curiosity from some tenured professors and a PhD student, Ian Lee. And we found that you could make a real good comparison with getting hit with a baseball just on your bare chest. And roughly speaking, getting shot while wearing body armor by a .22 caliber, a very tiny bullet,
+You're still dead. So the soldiers right now in Iraq they have to have hard ceramic type or metal type materials inserted. They're not worried about handguns. We were looking at handguns, and that's what most soft body armor is. And we tried to find something that was simple. And we found, in the end, after fiddling with this for a long time, this was an unpaid project. I'll point out, no taxpayer money, just curiosity from some tenured professors and a PhD student, Ian Lee. And we found that you could make a real good comparison with getting hit with a baseball just on your bare chest. And roughly speaking, getting shot while wearing body armor by a .22 caliber, a very tiny bullet,
 
 [00:56:47] Art Bell:  
 Yes.

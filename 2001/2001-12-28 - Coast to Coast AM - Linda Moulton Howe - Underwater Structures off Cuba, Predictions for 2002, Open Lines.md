@@ -1918,7 +1918,7 @@ You think the world could handle it?
 I think so. Yeah, I think we're being prepared enough for it.
 
 [01:53:46] Art Bell:  
-Uh huh. Okay, I appreciate the call. I don't think so. Call me old fashioned, but I disagree with you, and I think the world could not handle it. And if you had sitting if you'd been sitting in the seat that I've been in for all these years, and talked to as many fundamentalists as I have talked to, I think you would hold my opinion as well. Trust me when I tell you that a high enough percentage of the people who would receive this news would view these whatever as devils, as representatives of the dark force, and you just can't imagine what would happen. You just can't imagine. So I, I've always thought we are not ready. Wildcard line, you're on the air.
+Uh huh. Okay, I appreciate the call. I don't think so. Call me old fashioned, but I disagree with you, and I think the world could not handle it. And if you had sitting if you'd been sitting in the seat that I've been in for all these years, and talked to as many fundamentalists as I have talked to, I think you would hold my opinion as well. Trust me when I tell you that a high enough percentage of the people who would receive this news would view these whatever as devils, as representatives of the dark force, and you just can't imagine what would happen. You just can't imagine. So I've always thought we are not ready. Wildcard line, you're on the air.
 
 [01:54:35] Caller 19:  
 Hello, hello, hi. Is it me? Hi,

@@ -5,7 +5,7 @@
 **Topics:** Art's Parts, Chupacabras, Open Lines  
 
 [00:00:24] Art Bell:  
-From the high desert in the Great American Southwest, I bid you good evening, good morning, wherever you are across all these time zones, from the Hawaiian and Tahitian island chains, all the way across this great nation to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. It is going to be a very interesting evening. In a moment, as promised, up at two o'clock in the morning. Thank you very much. Linda Moulton Howe is going to give us a report on what have come to be known affectionately as Art's Parts. And I'll explain about all that in a moment. We've got a lot of new listeners out there, and they will not know what we're talking about. We'll talk a little bit about that, and no doubt the chupacabra as well. Let me get a couple things done, clear away the half hour, and then an intriguing report on this stuff that I have received, and the continuing-and that's the good word for it-continuing dilemma: the Roswell 1947 crash. Do I have parts from that? We're going to ask. All right, here we go. It's been how long would you say, folks? I'm sorry, I don't remember. I don't have the original letter in front of me. Three weeks, a month ago, that I received from a gentleman who claims now to be in the military service, has a military career. Parts that he said he was. actually given after his grandfather died. His grandfather apparently was in the military and on the crash retrieval team. The story goes for the the saucer crash at Roswell, which of course is probably the best documented, most believed UFO story in in all of ufology. Now, when I first received the materials, I am no pun intended, no rocket scientist, but they looked interesting to me. And you know, what do you do when you get something like this? Do you have extraterrestrial parts on your hands, on your hand? I don't. I didn't really think so, but you know I had to get them tested. Now I put photographs. I took photographs of them to document it right away, and I put them up on my website, and they are up there now. By the way, if you want to get photographs of at least the initial materials that were sent to me, the first shipment, then go to my web page at `www.artbell.com`, because the mystery surrounding them is beginning to deepen, and what should have been a very simple solution-somebody just doing a little testing and saying these are some aluminum punchouts. Somebody's messing with you, and it's a hoax. Well, we're not so sure now. Then I received a second shipment from this same man of parts that claim to be a portion of the outer skin of the spacecraft-the last parts that he had. I sent those in as well, and I enlisted Linda Moulton Howe to act as a middle person. She knows top drawer scientists in the country that can look at this sort of thing, and it's an involved but fascinating story, and she's about to tell it. Linda Moulton Howe is an Emmy Award-winning documentary producer who began reporting years ago on doing documentaries on the environment, not on crop circles and animal mutilations, and the kind of things she's doing now. One of them being a very early investigation into this legend or not of the chupacabra, and of course we've got a photograph that pretends to be of the chupacabra as well. Very strange photograph. I sent Linda a printer copy of that. Knocked one off on my printer and sent it off. And so we've got a lot of subjects to cover. Not the least of which is what's going on with these alleged Roswell materials and that I've got-it's-it's a damn. I'll tell you, folks, when you get something like this, you first think, " Wow, neat! Oh, isn't this something?" And you will quickly learn that it's more of a burden than than you might imagine. It's strange. Hi, Linda.
+From the high desert in the Great American Southwest, I bid you good evening, good morning, wherever you are across all these time zones, from the Hawaiian and Tahitian island chains, all the way across this great nation to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. It is going to be a very interesting evening. In a moment, as promised, up at two o'clock in the morning. Thank you very much. Linda Moulton Howe is going to give us a report on what have come to be known affectionately as Art's Parts. And I'll explain about all that in a moment. We've got a lot of new listeners out there, and they will not know what we're talking about. We'll talk a little bit about that, and no doubt the chupacabra as well. Let me get a couple things done, clear away the half hour, and then an intriguing report on this stuff that I have received, and the continuing-and that's the good word for it-continuing dilemma: the Roswell 1947 crash. Do I have parts from that? We're going to ask. All right, here we go. It's been how long would you say, folks? I'm sorry, I don't remember. I don't have the original letter in front of me. Three weeks, a month ago, that I received from a gentleman who claims now to be in the military service, has a military career. Parts that he said he was. actually given after his grandfather died. His grandfather apparently was in the military and on the crash retrieval team. The story goes for the saucer crash at Roswell, which of course is probably the best documented, most believed UFO story in in all of ufology. Now, when I first received the materials, I am no pun intended, no rocket scientist, but they looked interesting to me. And you know, what do you do when you get something like this? Do you have extraterrestrial parts on your hands, on your hand? I don't. I didn't really think so, but you know I had to get them tested. Now I put photographs. I took photographs of them to document it right away, and I put them up on my website, and they are up there now. By the way, if you want to get photographs of at least the initial materials that were sent to me, the first shipment, then go to my web page at `www.artbell.com`, because the mystery surrounding them is beginning to deepen, and what should have been a very simple solution-somebody just doing a little testing and saying these are some aluminum punchouts. Somebody's messing with you, and it's a hoax. Well, we're not so sure now. Then I received a second shipment from this same man of parts that claim to be a portion of the outer skin of the spacecraft-the last parts that he had. I sent those in as well, and I enlisted Linda Moulton Howe to act as a middle person. She knows top drawer scientists in the country that can look at this sort of thing, and it's an involved but fascinating story, and she's about to tell it. Linda Moulton Howe is an Emmy Award-winning documentary producer who began reporting years ago on doing documentaries on the environment, not on crop circles and animal mutilations, and the kind of things she's doing now. One of them being a very early investigation into this legend or not of the chupacabra, and of course we've got a photograph that pretends to be of the chupacabra as well. Very strange photograph. I sent Linda a printer copy of that. Knocked one off on my printer and sent it off. And so we've got a lot of subjects to cover. Not the least of which is what's going on with these alleged Roswell materials and that I've got-it's-it's a damn. I'll tell you, folks, when you get something like this, you first think, " Wow, neat! Oh, isn't this something?" And you will quickly learn that it's more of a burden than than you might imagine. It's strange. Hi, Linda.
 
 [00:05:33] Linda Moulton Howe:  
 Hi, Art.
@@ -29,7 +29,7 @@ Right,
 And that his grandfather was sent to the crash site just after the incident was reported, and that he died in 1974, but not before he had sat down with his family or some of them and talked about the incident. And your anonymous source said, quoting from the April 10th letter, my grandfather stated that the metallic samples are quote pure extract aluminum unquote, and they were supposed to come from the crash of a UFO near Roswell, New Mexico. Well, we started three weeks ago the first test, and they were conducted on four of the ten different pieces that you sent the lab scientist colleague of mine.
 
 [00:06:48] Art Bell:  
-Maybe we better qualify without giving his name, of course, or where he is. The the level of of academic. What am I trying to say?
+Maybe we better qualify without giving his name, of course, or where he is. The level of of academic. What am I trying to say?
 
 [00:07:02] Linda Moulton Howe:  
 Well, he he has said that we could at least describe him as a professor in a major midwestern university with some of the lab facilities that we have been using to look at some of this material, and he has helped me and some of the other people investigating this phenomena for the last six or seven years. It's
@@ -259,7 +259,7 @@ My God!
 In between each of these thin, thin layers of magnesium, and that there are fifteen or more layers of the magnesium bismuth, magnesium bismuth, magnesium bismuth, and so forth.
 
 [00:27:18] Art Bell:  
-Ah, yeah, I could see the layers with a a magnifying glass. Now I couldn't see what your scientists could see, but I could tell that it was layered very strangely, Linda.
+Ah, yeah, I could see the layers with a magnifying glass. Now I couldn't see what your scientists could see, but I could tell that it was layered very strangely, Linda.
 
 [00:27:30] Linda Moulton Howe:  
 Yes, and there's something interesting. I talked about this specific layering tonight with a man who works as a nuclear engineer out in Washington in the Hanford facility.
@@ -289,7 +289,7 @@ Yes.
 Quite a bit smaller, but it is interesting that now here is our case. here is a historic case that has always been sort of hanging out there in the history of UFO phenomena. As what were these pieces, and the fact that they did find a slight density anomaly there. Now I know that some people I've talked to that have alleged artifacts, they're going to start looking at this density issue in other pieces that have come up. It may be that this is an area that may begin to separate out something where we would have everybody says, "Well, how can we prove that this wasn't built or manufactured on the Earth?"
 
 [00:32:06] Art Bell:  
-We may be on on the road with these parts to proving that.
+We may be on the road with these parts to proving that.
 
 [00:32:12] Linda Moulton Howe:  
 If there's something extraordinary in neutrons or in the crystalline structure, we may at least be saying we've got something that is not explainable in current technology. And if so, where did it come from, and how was it made?
@@ -424,7 +424,7 @@ Yeah, yeah. They're not. They're not something that could not be picked up easil
 Listen, it's getting to the point now where I'm beginning to be a little concerned that I'm liable to get a visit. Am I?
 
 [00:50:02] Linda Moulton Howe:  
-Well, all of this has been out so out front on the website, and we've been talking about it on the radio, and it is well known. I know, but I can't imagine what would be gained by anyone trying to threaten you or me or anybody else on this. These are out there; they're hanging out there. We're doing our best to understand what they are. If if the government at some level felt that it was compromising for the world to know that there could be aluminum structured with a different density, why? And why can we not all know? Now, I I understand, and I'm not naive about the Cold War and keeping technological advances, whether it was material and R and D that we were learning from actual spacecraft, and keeping it away from our perceived enemies. And understand that we were in that kind of a climate, and there may still be arguments today along those lines. But on the other hand, this is like a a gusher now. There are people and eyewitnesses and anomalous phenomena that are occurring on the planet globally, and they seem to be associated with silver discs. And in fact, in the Chupacabras phenomena that we were talking about just before this last break, there were children and adults in Juarez, Mexico, starting from about January through March, and they were reporting to police provoked a team that was the Channel Nine NBC affiliate station in El Paso to go down to Juarez because they were reporting that round, silver, saucer-shaped objects with a row of colored lights around the circumference were landing in this remote area of Juarez. Literally landing, and the children even claimed that they were seeing small beings that were brown-colored coming out of these disks. Well, there is first. There's the knee-jerk reaction, like the scientist that I talked to Friday, who says, " Well, this this can't be. That eyewitnesses can't possibly be correct. That if it doesn't fit our current accepted paradigm, it doesn't exist.
+Well, all of this has been out so out front on the website, and we've been talking about it on the radio, and it is well known. I know, but I can't imagine what would be gained by anyone trying to threaten you or me or anybody else on this. These are out there; they're hanging out there. We're doing our best to understand what they are. If if the government at some level felt that it was compromising for the world to know that there could be aluminum structured with a different density, why? And why can we not all know? Now, I I understand, and I'm not naive about the Cold War and keeping technological advances, whether it was material and R and D that we were learning from actual spacecraft, and keeping it away from our perceived enemies. And understand that we were in that kind of a climate, and there may still be arguments today along those lines. But on the other hand, this is like a gusher now. There are people and eyewitnesses and anomalous phenomena that are occurring on the planet globally, and they seem to be associated with silver discs. And in fact, in the Chupacabras phenomena that we were talking about just before this last break, there were children and adults in Juarez, Mexico, starting from about January through March, and they were reporting to police provoked a team that was the Channel Nine NBC affiliate station in El Paso to go down to Juarez because they were reporting that round, silver, saucer-shaped objects with a row of colored lights around the circumference were landing in this remote area of Juarez. Literally landing, and the children even claimed that they were seeing small beings that were brown-colored coming out of these disks. Well, there is first. There's the knee-jerk reaction, like the scientist that I talked to Friday, who says, " Well, this this can't be. That eyewitnesses can't possibly be correct. That if it doesn't fit our current accepted paradigm, it doesn't exist.
 
 [00:52:30] Art Bell:  
 Right.
@@ -454,7 +454,7 @@ And that's one of the reasons why it is definitely not anything in the bat categ
 Well, it is. It is a. It's a gross photograph. I'm going to put it in the newsletter, and we have no way of knowing if it's authentic or a hoax. No way of knowing at all. However, the claws are similar to those described with regard to the chupacabra, aren't they?
 
 [00:56:11] Linda Moulton Howe:  
-Well, maybe. I've looked at them, and I've compared them to my drawings and did this with the scientists. I'm looking at two or three of the drawings right now, and most of the people have said that the hands of the chupacabras that they have come close, face to face, encounter with in Puerto Rico resemble human hands, except that there are only three digits with very long two-inch nails. Now, the the drooping aspect of the drawings in Puerto Rico-it's hard to say whether or not those could be talons and could match what's in that picture.
+Well, maybe. I've looked at them, and I've compared them to my drawings and did this with the scientists. I'm looking at two or three of the drawings right now, and most of the people have said that the hands of the chupacabras that they have come close, face to face, encounter with in Puerto Rico resemble human hands, except that there are only three digits with very long two-inch nails. Now, the drooping aspect of the drawings in Puerto Rico-it's hard to say whether or not those could be talons and could match what's in that picture.
 
 [00:56:53] Art Bell:  
 I'm going to try to get you the original, and it's being offered to me, so we'll get the original photograph.
@@ -466,7 +466,7 @@ And if we could find out where exactly this photograph was taken and how big all
 Right,
 
 [00:57:18] Linda Moulton Howe:  
-And tends to go down on four. Well, if there's something 4 to 5 feet tall, there's, for example, there's not a bat body in the world that would be 4 to 5 feet long. There may be wide wing spreads, but the bodies of the bats are not 4 to 5 feet long. And this this particular creature that is drawn is often shown standing on two feet with this strange feather-like, whatever it is that goes from the head or the neck down to the bottom of the spine and seems to be red-colored, that has been described by many people. And if it's feathers, and if there are three fingers and three toes, one of the things that the vertebrate biologist brought up in that meeting Friday was that in on our planet now in modern life, the animal that has three toes is in the bird family, and the birds are connected in evolution back to the dinosaurs that became extinct about 65 million years ago, and the birds have continued until our modern age as the closest link to the dinosaurs, the dinosaurs had three digits with talons on them. Whether or not there is any possible link whatsoever to something in that kind of a evolutionary connection, I don't know. But most animals, and certainly not mammals, do not have three digits; they have more than three.
+And tends to go down on four. Well, if there's something 4 to 5 feet tall, there's, for example, there's not a bat body in the world that would be 4 to 5 feet long. There may be wide wing spreads, but the bodies of the bats are not 4 to 5 feet long. And this particular creature that is drawn is often shown standing on two feet with this strange feather-like, whatever it is that goes from the head or the neck down to the bottom of the spine and seems to be red-colored, that has been described by many people. And if it's feathers, and if there are three fingers and three toes, one of the things that the vertebrate biologist brought up in that meeting Friday was that in on our planet now in modern life, the animal that has three toes is in the bird family, and the birds are connected in evolution back to the dinosaurs that became extinct about 65 million years ago, and the birds have continued until our modern age as the closest link to the dinosaurs, the dinosaurs had three digits with talons on them. Whether or not there is any possible link whatsoever to something in that kind of a evolutionary connection, I don't know. But most animals, and certainly not mammals, do not have three digits; they have more than three.
 
 [00:58:56] Art Bell:  
 And this audience should know: some of them have not followed you. That for many, many months before it hit the mainstream press, which it's now doing with a vengeance, was on the front page of the San Diego Union-Tribune the other day. You have been going to Puerto Rico and reporting on the chupacabra back when nobody ever heard of the chupacabra unless they listened to your reports on Dreamland, so so you've been at this for a long time.
@@ -525,7 +525,7 @@ But a 60% variance says that there's something else going on there. Now, Linda t
 Okay.
 
 [01:03:53] Brent:  
-The the other thing they talked about there was the possibility of the isotopes, and then based on the first values I had, which was that the density was twice as high as the original aluminum might have, that would require an addition of something like thirty additional neutrons to try to get it get those densities up that high, and that just is a physical impossibility. There are with most isotopes or most materials that you deal with, there's a certain range where the element is very stable, and then the isotopes are the same number of protons for the atom, but have two or three less or more neutrons, depending upon the isotope we're talking about. They don't last very long, minutes and seconds in this particular case. But to have thirty of them would be just incredible.
+The other thing they talked about there was the possibility of the isotopes, and then based on the first values I had, which was that the density was twice as high as the original aluminum might have, that would require an addition of something like thirty additional neutrons to try to get it get those densities up that high, and that just is a physical impossibility. There are with most isotopes or most materials that you deal with, there's a certain range where the element is very stable, and then the isotopes are the same number of protons for the atom, but have two or three less or more neutrons, depending upon the isotope we're talking about. They don't last very long, minutes and seconds in this particular case. But to have thirty of them would be just incredible.
 
 [01:04:54] Linda Moulton Howe:  
 Do you have any other hypothesis that could explain this 1.6? It's actually 1.6, not exactly twice, but 1.6 times density. Is there anything else that you can think of that could explain this?
@@ -543,7 +543,7 @@ Oh, okay. Well, part of the wonders of the atomic bomb is that the materials are
 Can we do that now?
 
 [01:06:31] Brent:  
-Not that I know of. The problem is the the ability to withdraw the the heat from the material. So the best I've seen is 100 theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and 60% greater density, you've got a process that I'm not aware of here on Earth.
+Not that I know of. The problem is the ability to withdraw the heat from the material. So the best I've seen is 100 theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and 60% greater density, you've got a process that I'm not aware of here on Earth.
 
 Yeah,
 
@@ -608,7 +608,7 @@ And then because that pure material is is still there, and it doesn't matter how
 Right.
 
 [01:10:58] Brent:  
-The the other thing I looked at was the materials that were reported on the outside of the ship structure.
+The other thing I looked at was the materials that were reported on the outside of the ship structure.
 
 [01:11:07] Art Bell:  
 Right.
@@ -626,10 +626,10 @@ In your work as a nuclear engineer, have you ever come across a description of l
 Not, not in that particular application. I did some work for NASA a few years back with ultra lightweight ceramic materials for micrometeoroid protection of spacecraft, and the other application was a radiator for it, and in that we used composites, ceramic fibers with metals Layered much similarly, we'd in order to get a metal to stick to the ceramic fiber like glass, you'd have to coat it with a copper or a nickel plating first, and then you could put on a different metal. But it sounds like a vapor deposition process.
 
 [01:12:18] Linda Moulton Howe:  
-Well, how difficult do you think it would be to lay down 1 to 2 microns film of bismuth, and then two hundred to three hundred or one hundred to two hundred? It's millimeters of. Get my notes here. I get the the microns. I don't want to get it just mixed up or off. But the the layers are very small. Each one, 1 to 2 microns, is so small.
+Well, how difficult do you think it would be to lay down 1 to 2 microns film of bismuth, and then two hundred to three hundred or one hundred to two hundred? It's millimeters of. Get my notes here. I get the microns. I don't want to get it just mixed up or off. But the layers are very small. Each one, 1 to 2 microns, is so small.
 
 [01:12:44] Brent:  
-Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would would go about producing such a thing just to send it to art would be a a real good question in itself. But if the parts are forty years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
+Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would would go about producing such a thing just to send it to art would be a real good question in itself. But if the parts are forty years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
 
 [01:13:12] Art Bell:  
 Is there any way, and I presume there is not. I'll ask you both to date these materials.
@@ -665,7 +665,7 @@ That's correct. That's correct.
 And so, for the density of aluminum to change between the Earth and, say, another solar system, would it make sense that the density would change just because it was in a different part of the universe?
 
 [01:15:27] Brent:  
-No, not unless it was experiencing a very high gravitational field of some sort. No, I would think more that you've had some sort of intelligence process the material to to the way it is right now. I wouldn't expect that to come in naturally from without a huge amount of processing.
+No, not unless it was experiencing a very high gravitational field of some sort. No, I would think more that you've had some sort of intelligence process the material to the way it is right now. I wouldn't expect that to come in naturally from without a huge amount of processing.
 
 [01:15:49] Art Bell:  
 Brent, could you create what we have?
@@ -701,10 +701,10 @@ No.
 The question is, do do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
 
 [01:17:04] Brent:  
-Well, there may have been 40 years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
+Well, there may have been 40 years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
 
 [01:18:11] Art Bell:  
-All right. Well, whatever all of this is, the the early thoughts were that somebody was hoaxing us and just sending us a bunch of junkyard stuff. It isn't that, is it?
+All right. Well, whatever all of this is, the early thoughts were that somebody was hoaxing us and just sending us a bunch of junkyard stuff. It isn't that, is it?
 
 [01:18:23] Brent:  
 No, no, not not your not your aluminum samples, and certainly the the other sample with the bismuth and magnesium has been an interesting history in itself.
@@ -872,7 +872,7 @@ The problem with dogs, there are. I've seen so many photographs of dog attacks. 
 So these are not typical dog attacks at all, are they?
 
 [01:31:29] Linda Moulton Howe:  
-No, no, and this is now going by a veterinarian's examination of several animals, ranging from birds to rabbits to goats. The holes are well defined. I've seen the photographs and the videotape myself. The punctures have ranged on an average of three quarters of an inch by a quarter of an inch, and then there are these other strange ones, like the four-inch long. Well, there's no known fang that is a would make a four-inch straight tunnel from the lower jaw into the brain, as the doctor Soto said. What could make this kind of a penetrating hole and not leave any hemorrhaging along the the root of it, these are the kinds of anomalies that we don't understand. And when you then go to the fact that people in Puerto Rico and Mexico and in further geographic areas are describing a creature that sounds similar, I think you also have to give some deference to those large now numbers of eyewitness testimony.
+No, no, and this is now going by a veterinarian's examination of several animals, ranging from birds to rabbits to goats. The holes are well defined. I've seen the photographs and the videotape myself. The punctures have ranged on an average of three quarters of an inch by a quarter of an inch, and then there are these other strange ones, like the four-inch long. Well, there's no known fang that is a would make a four-inch straight tunnel from the lower jaw into the brain, as the doctor Soto said. What could make this kind of a penetrating hole and not leave any hemorrhaging along the root of it, these are the kinds of anomalies that we don't understand. And when you then go to the fact that people in Puerto Rico and Mexico and in further geographic areas are describing a creature that sounds similar, I think you also have to give some deference to those large now numbers of eyewitness testimony.
 
 [01:32:38] Art Bell:  
 All right, west of the Rockies, you're on the air with Linda Moulton Howe. Hello,
@@ -923,7 +923,7 @@ And what is the name of that company?
 I really couldn't tell you. It's been so long ago since I've done any business with them. it was on West Gwin Bay Road. That's about all I can tell you.
 
 [01:33:58] Art Bell:  
-All right, well maybe somebody. If you manage to find the name of the company, sir, by all means, let us know, and we'll definitely investigate. But again, it would seem almost impossible with the process that he described and the the layering that you described in the in the microns. it just wouldn't seem to lend itself to that process, would it?
+All right, well maybe somebody. If you manage to find the name of the company, sir, by all means, let us know, and we'll definitely investigate. But again, it would seem almost impossible with the process that he described and the layering that you described in the in the microns. it just wouldn't seem to lend itself to that process, would it?
 
 [01:34:22] Linda Moulton Howe:  
 Well, we need to learn more. It doesn't make sense to me. But then this is one of the areas that Brent and I talked about doing more research on this impact bonding, this explosive bonding, and so I'll see what more I can learn.
@@ -1042,7 +1042,7 @@ Now you're giving me new information, Linda. I had no idea you had talked to Sta
 Tonight, yeah. Well, I guess it was because he was asking me more questions. It was my
 
 [01:40:29] Art Bell:  
-Well, as you unwound the the information to Stanton, what? How would you describe his reaction?
+Well, as you unwound the information to Stanton, what? How would you describe his reaction?
 
 [01:40:38] Linda Moulton Howe:  
 He's definitely impressed with the nature of the evolution of what we have discovered. As he said, if you truly have eliminated the the possibilities of error in the lab,
@@ -1051,7 +1051,7 @@ He's definitely impressed with the nature of the evolution of what we have disco
 And we have haven't.
 
 [01:40:56] Linda Moulton Howe:  
-And as far as I'm concerned, as far as the the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. assuming all of that is correct, and that the density is one point six times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
+And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. assuming all of that is correct, and that the density is one point six times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
 
 [01:41:39] Art Bell:  
 All right, Linda, time wise, we've got to hold it. Stay right there. We'll be right back.
@@ -1159,7 +1159,7 @@ Mm-hmm.
 I spoke with you earlier today. I'm sorry I didn't identify who I was. I'm the one that wanted to remind your audience on our show tonight that your glimpses, Volume Two, will not be coming out on time.
 
 [01:48:00] Linda Moulton Howe:  
-Oh yes, thank you. You called about art. This is the the labor that I'm in on volume 2 of Glimpses of Other Realities, and a lot of people have been writing because I had hoped that I would have this book out this summer. But it's a very complex book, and it looks like now that the earliest that it will be out will be September of 1996.
+Oh yes, thank you. You called about art. This is the labor that I'm in on volume 2 of Glimpses of Other Realities, and a lot of people have been writing because I had hoped that I would have this book out this summer. But it's a very complex book, and it looks like now that the earliest that it will be out will be September of 1996.
 
 [01:48:23] Art Bell:  
 All right.
@@ -1300,7 +1300,7 @@ Yes, I'm calling. Do you think this chupacabra? Do you think these are the creat
 Well, it's a really interesting question because of the circumstantial, not direct, but the circumstantial links in the appearance of the chupacabras. Beginning basically, the first hard stories began in a place called Orocovis in the center of Puerto Rico in March of 1995, and that's when eight goats were found with these strange, bloodless puncture holes in them. And over the next few months, leading up to sort of the June to September of '95 period, there were several reports by people seeing disks, Mostly round shaped discs, and one of the most interesting. I've talked with this man. He does speak broken English. He is a father. has a She was six years old last year, seven years old now, and his wife. And they live in a part of Puerto Rico called Vega Baja, and they have a chicken coop and farm areas, like so many of the people who live out in the rural areas. And it was eleven o'clock or eleven thirty in the evening in June. It was hot, and his wife and his daughter were outside of their house. The father who I interviewed was on the inside of the house, and he heard them scream. He ran out the door, and saw this enormous round, glowing object near their house in the sky, hovering in the air. It had lights going around the perimeter, and his wife told him that a red beam of light came out of this object and touched the upper right arm of the child, and that that's what the screams were about. And the father said that it got red and bubbled up. Well, a friend of mine, a photographer for one of the newspapers in Puerto Rico, Eddie Deesconde, he went out there to interview them and could see that there were bumps in a pattern on the little girl's arm, he took photographs of the father who did draw what they saw in the sky. In that case, I think that with three witnesses, two adults, that something of a large, round, glowing nature was connected with some kind of a beam that interacted with that little girl's arm. There have been other cases in Mexico where children and adults have described silver discs landing in pastures and areas where, either at the same day or in and around the same time, there have been these alleged attacks that leave these puncture holes. And I started to say earlier, Art, that I had talked with a federal marshal, who told me that as recently as 3 years ago, in August of '93, he, on his own farm near the Kansas-Colorado border, that he couldn't believe that a silver dome, 50 feet wide, and he gauged that against his own fence post, 50 feet wide and no higher than about 12 feet, so definitely a disc-shaped object was sitting in his pasture, and the next morning found a steer calf with the classic excisions of a mutilation. These are happening around us now, and the chupacabra, regardless of what it is or where it comes from, it fits into a pattern of highly unusual animal deaths that appear to be circumstantially associated with sightings of some kind of discs in the air.
 
 [01:58:37] Art Bell:  
-You know, I sort of, and I know you do, separate the kinds of evidence that we get, whether it's regard with regard to the the parts submitted to me, or the chupacabra. In the case of the parts given to me, we've got something we can really lay our hands on and really subject to honest to God scientific investigation. Ditto when you get to the chupacabra, you've got animals that you can autopsy, and people need to understand this is not just eyewitness testimony. This is good, hard evidence in both areas.
+You know, I sort of, and I know you do, separate the kinds of evidence that we get, whether it's regard with regard to the parts submitted to me, or the chupacabra. In the case of the parts given to me, we've got something we can really lay our hands on and really subject to honest to God scientific investigation. Ditto when you get to the chupacabra, you've got animals that you can autopsy, and people need to understand this is not just eyewitness testimony. This is good, hard evidence in both areas.
 
 [01:59:19] Linda Moulton Howe:  
 That's right, exactly. And in the cattle mutilations, it's probably one of the largest single body of physical evidence over the last forty-seven, thirty-seven, forty years of a very unusual interaction with large animals down to small animals on this planet that have been documented over and over and over again. But for, I guess it's because of paradigms. Human nature wants to deny that which it's not comfortable with.
@@ -1429,7 +1429,7 @@ That's true. And the other thought I had when you were talking about your alumin
 I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully, that I'm going to be besieged, and I'm just not sure how I'm going to handle it.
 
 [02:15:19] Caller 18:  
-Yeah. The other thought I had, you were talking about the quickening, and I believe strongly in the power of prayer and our ability to contact God, and and I think that I think we should all prepare for the worst and pray for the best, and I hope that you will balance, you know, the fear with you know us praying and hoping that the best will work out because you're a very powerful man. You reach a lot of people, and I think we also need to pray that the best will work out. You know, the the new world order is out there, and and the chupacabra and the quickening is there. But I think we need to pray that these things don't happen, and that we can
+Yeah. The other thought I had, you were talking about the quickening, and I believe strongly in the power of prayer and our ability to contact God, and and I think that I think we should all prepare for the worst and pray for the best, and I hope that you will balance, you know, the fear with you know us praying and hoping that the best will work out because you're a very powerful man. You reach a lot of people, and I think we also need to pray that the best will work out. You know, the new world order is out there, and and the chupacabra and the quickening is there. But I think we need to pray that these things don't happen, and that we can
 
 [02:16:06] Art Bell:  
 Good idea
@@ -1483,7 +1483,7 @@ Hi, Art. Have you ever seen a Corona beer bottle?
 Yes, I have. As a matter of fact,
 
 [02:18:59] Caller 20:  
-Yeah. And the the front of it is a crown, and on each side is a a thing that is a little dragon looking thing. Boy, it sure looks like a chupacabra.
+Yeah. And the front of it is a crown, and on each side is a thing that is a little dragon looking thing. Boy, it sure looks like a chupacabra.
 
 [02:19:08] Art Bell:  
 Does it?
@@ -1591,7 +1591,7 @@ Oh, okay. Well, I was going to mention Hurricane Iniki that hit Hawaii was one o
 I remember it very well.
 
 [02:26:46] Caller 22 (Bill):  
-Yeah, it was very fierce. Winds were much higher than Andrew, except we don't get the pressway out here. Say, I don't know if you've noticed this past week how the coming election of the Israeli election how crestfallen! Particularly the the newscasterettes on CNN have been since.
+Yeah, it was very fierce. Winds were much higher than Andrew, except we don't get the pressway out here. Say, I don't know if you've noticed this past week how the coming election of the Israeli election how crestfallen! Particularly the newscasterettes on CNN have been since.
 
 [02:27:06] Art Bell:  
 I know
@@ -1612,7 +1612,7 @@ Yes.
 But the reason this is is that the liberals on the media are zealots, and zealots believe things that that only sophists put out, and they believe fervently in their cause, and I don't know how people can accept what's coming across CNN, particularly as objective journalism, but all they have to do is look at the body language of these people, and they will know that these are zealots that are that are being crushed.
 
 [02:28:10] Art Bell:  
-Well, in viewing, you can be objective and observing as you have observed, you're able to draw some objectivity from it yourself. So so yes, what you have suggested is absolutely correct. The the liberal media has been in a severe depression, and it's been very obvious. Very obvious. Wildcard line, you're on the air. Good morning.
+Well, in viewing, you can be objective and observing as you have observed, you're able to draw some objectivity from it yourself. So so yes, what you have suggested is absolutely correct. The liberal media has been in a severe depression, and it's been very obvious. Very obvious. Wildcard line, you're on the air. Good morning.
 
 [02:28:37] Caller 23 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
@@ -1639,7 +1639,7 @@ True, which is of course against what Einstein said, you could do. But even, eve
 It's true.
 
 [02:29:24] Caller 23 (Charlie Liberal):  
-Certainly, if governments were to get a hold of something like that, you would be they would do anything to to keep it keep it secret. Even on the Voyager, we have we put five, I think five, plutonium tablets in that thing.
+Certainly, if governments were to get a hold of something like that, you would be they would do anything to keep it keep it secret. Even on the Voyager, we have we put five, I think five, plutonium tablets in that thing.
 
 [02:29:38] Art Bell:  
 That's right.
@@ -1695,7 +1695,7 @@ Yes, and even Bo Gritz thinks that that there's at least four people there whom 
 As a matter of fact, the Reuters report suggests that that Actually, there are some people charged, wanted on warrants of threatening to kill a federal judge and financial fraud-very serious charges.
 
 [02:33:53] Caller 24:  
-Yes, that's correct. And my, from my point of view, no, I am not looking at it from the standpoint of. I would consider myself maybe a semi-patriot, but, but I, I'm very leery of what they have to say. But the real point that I want to make is that, Bo Gritz has said that he is personally willing, to lead a completely unarmed, and non-violent arrest effort, where he would just simply go in there with a group of people, completely unarmed and just go right up to their door and just pick them up and arrest them in that manner.
+Yes, that's correct. And my, from my point of view, no, I am not looking at it from the standpoint of. I would consider myself maybe a semi-patriot, but, but I'm very leery of what they have to say. But the real point that I want to make is that, Bo Gritz has said that he is personally willing, to lead a completely unarmed, and non-violent arrest effort, where he would just simply go in there with a group of people, completely unarmed and just go right up to their door and just pick them up and arrest them in that manner.
 
 [02:34:39] Art Bell:  
 Well, I think they've clearly indicated that they're not going to tolerate being arrested in that manner.
@@ -1788,7 +1788,7 @@ Yeah, I'm listening.
 Yeah, okay, fine. And there was a it was a strange form form of white light, in as much as there was no shadow formed by this bright white light, and it also had substance. It took the control of my truck. going eastbound. I was on the freeway. I was still alert on the trip, but what was really strange was I could see out and I could see other people of humankind history, people who were dressed sort of in Norman costume, Civil War costume, revolutionary dress. All it was absolutely a most amazing experience, and then basically ended almost just at the top of the Great Divide when a highway patrol passed. And like I lost track of time. My pager was out of sync with the truck clock. I felt totally strange and alone. It was just the most amazing experience. I mean, I don't know whether I was abducted. I'm waiting to have a hypnotherapy.
 
 [02:39:10] Art Bell:  
-Well, I was about to suggest that. Thank you. I was about to suggest that after an experience like that, regressive therapy might be in order. It's very hard for me and for everybody else. You know, this this sort of testimony is very hard to deal with in terms of it causing anybody to to believe. What I am very interested in now, rather than UFO reports or I saw this or I saw that, Is hard evidence of all kinds. That's why I have been so intrigued by and so careful to report to you the scientific findings regarding these materials that are so anomalous. This is finally something you can really put your hands on, and that puts it in an entirely different category. That is not to belittle anybody's report or sighting. It's just that that kind of evidence and the hard material kind of evidence that we can scientifically truly investigate are very different things, and we may be on the edge here of actually finally proving something now to me, that is important, and we shall continue to follow it. I appreciate your report, but you know what do you do with it? It's another sighting, one of the many, many thousands or tens of thousands of sighting reports that we've had across the world. East of the Rockies, you're on the air. Hello.
+Well, I was about to suggest that. Thank you. I was about to suggest that after an experience like that, regressive therapy might be in order. It's very hard for me and for everybody else. You know, this sort of testimony is very hard to deal with in terms of it causing anybody to believe. What I am very interested in now, rather than UFO reports or I saw this or I saw that, Is hard evidence of all kinds. That's why I have been so intrigued by and so careful to report to you the scientific findings regarding these materials that are so anomalous. This is finally something you can really put your hands on, and that puts it in an entirely different category. That is not to belittle anybody's report or sighting. It's just that that kind of evidence and the hard material kind of evidence that we can scientifically truly investigate are very different things, and we may be on the edge here of actually finally proving something now to me, that is important, and we shall continue to follow it. I appreciate your report, but you know what do you do with it? It's another sighting, one of the many, many thousands or tens of thousands of sighting reports that we've had across the world. East of the Rockies, you're on the air. Hello.
 
 [02:40:52] Caller 26:  
 Hi, Art. have you talked to Norio Hayakawa about aluminum pieces? He has a research center.
@@ -1922,7 +1922,7 @@ I think that there is something to it. I think they may do it, and I'm sorry, I 
 All right. Thanks. Good night.
 
 [02:47:48] Art Bell:  
-Good night. The passing of Timothy Leary, and I'm sorry, we were in the process of arranging an interview. We'd done a lot of work in that direction, and sometimes you just don't have enough time. That's something you all might bear in mind in life. It came home to me very clearly in the last few days. And while we're on that subject, I had been prepared to host a-I might as well tell you-a a bit of a a debate between Dr. Carl Sagan and Stanton Friedman, and that too was in the works. Carl Sagan is ill, and we wish him the best, and our prayers are with Dr. Sagan, and assuming he and hoping he will recover, we will probably get around to that pretty soon. East of the Rockies, you're on the air. Hi. Hello there.
+Good night. The passing of Timothy Leary, and I'm sorry, we were in the process of arranging an interview. We'd done a lot of work in that direction, and sometimes you just don't have enough time. That's something you all might bear in mind in life. It came home to me very clearly in the last few days. And while we're on that subject, I had been prepared to host a-I might as well tell you-a a bit of a debate between Dr. Carl Sagan and Stanton Friedman, and that too was in the works. Carl Sagan is ill, and we wish him the best, and our prayers are with Dr. Sagan, and assuming he and hoping he will recover, we will probably get around to that pretty soon. East of the Rockies, you're on the air. Hi. Hello there.
 
 [02:48:57] Caller 30:  
 Hello.
@@ -2150,7 +2150,7 @@ Okay, and I want to comment about the chupacabra.
 Yes,
 
 [02:56:39] Caller 34 (Mark):  
-You know that thing. It does look real, but I had a I thought the the eyeballs on it looked to be kind of dry, and I was wondering. I kind of questioned the the truthness of the photo.
+You know that thing. It does look real, but I had a I thought the eyeballs on it looked to be kind of dry, and I was wondering. I kind of questioned the truthness of the photo.
 
 [02:56:55] Art Bell:  
 Well, I have no way of verifying or that it is a hoax or real or anything else, sir? It was given to me. I didn't take it.
@@ -2204,7 +2204,7 @@ Art, this made me really angry to hear them talking about a fellow that called i
 Why did it make you angry? That that is an accurate report.
 
 [02:58:55] Caller 36 (Mike):  
-Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take twenty years to reach the upper stratosphere and also the the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
+Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take twenty years to reach the upper stratosphere and also the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
 
 [02:59:34] Art Bell:  
 I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. so I mean it's a positive report. I wouldn't get angry about it.
@@ -2216,7 +2216,7 @@ Well, I'm not, Artie. Just because I don't think it's based and grounded in good
 People people complain. People people come. No, there's no disagreement. People complained that the science that said there was a depletion was no good science, and now the science is saying that there is a stabilization, and you're saying it's no good science.
 
 [03:00:27] Caller 36 (Mike):  
-Well, it still isn't. I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in 10 minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
+Well, it still isn't. I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in 10 minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
 
 [03:01:28] Art Bell:  
 All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First time caller line, you're on the air.
@@ -2363,7 +2363,7 @@ Ah, Friday morning's program. There was a gentleman called in, gave another name
 No, I don't. I'm sorry. Maybe he'll call back in.
 
 [03:08:19] Caller 39 (Ken):  
-I hope. I hope he does. I certainly hope he does because I'd like some more information on on that. That is so. That this chupacabra thing is so intriguing. I got a friend that's following this on his internet.
+I hope. I hope he does. I certainly hope he does because I'd like some more information on that. That is so. That this chupacabra thing is so intriguing. I got a friend that's following this on his internet.
 
 [03:08:34] Art Bell:  
 Yes.
@@ -2423,7 +2423,7 @@ This he had mentioned that he autopsied some animals that, well, one for instanc
 Right?
 
 [03:10:37] Caller 40 (Jeff):  
-Certain organs, kidney, liver, and all what have you, like that. But I, I'd listened for that and hadn't heard anybody mention about that.
+Certain organs, kidney, liver, and all what have you, like that. But I'd listened for that and hadn't heard anybody mention about that.
 
 [03:10:45] Art Bell:  
 All right. Well, we'll try and ask about that. Thank you. On Sunday, she is a regular reporter for us and has been now for years on Dreamland, very faithfully so. And we generally get a report from her at the beginning of Dreamland. By the way, while I'm at it, if I can do it, let me tell you what's coming up on Dreamland this Sunday. Coming up this Sunday would be Doctor Pepsi Togar, author of Why God wants us to dream. So we're going to talk a little bit about dream and interpretation of dreams. And I've had some real wing dingers of dreams, and I'm sure you have too. It's a very, very interesting subject. Coming up this Sunday on Dreamland, West of the Rockies. You're on the air.
@@ -2543,7 +2543,7 @@ That's right. Listen, hopefully for the last time about Egypt, the gentleman in 
 All right. Well, let's let it end here, Rittmeister. All right.
 
 [03:17:05] Caller 44 (Rittmeister Gerhardt):  
-Well, the the Hyksos invasions were somewhere on the the mid second millennium BC, and Ramses was like mid third millennium BC, so we we just have to to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
+Well, the the Hyksos invasions were somewhere on the mid second millennium BC, and Ramses was like mid third millennium BC, so we we just have to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
 
 [03:17:40] Art Bell:  
 All right, well then maybe he or you or both of you can go there and stare at hair. East of the Rockies, you're on the air.

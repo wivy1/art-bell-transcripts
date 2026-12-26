@@ -1352,7 +1352,7 @@ That is correct.
 And also with the here, just right before they had this bombing.
 
 [01:36:35] Art Bell:  
-However, sir, that does not excuse the Taliban's harboring of the person who did this to us. If in fact that turns out to be the way it has occurred, and certainly looks that way. They, they're going to have to understand that we're going to take their infrastructure apart. We're going to take their military capability apart, and we're going to go in there and we're going to kill that son of a bitch.
+However, sir, that does not excuse the Taliban's harboring of the person who did this to us. If in fact that turns out to be the way it has occurred, and certainly looks that way. They're going to have to understand that we're going to take their infrastructure apart. We're going to take their military capability apart, and we're going to go in there and we're going to kill that son of a bitch.
 
 [01:36:58] Caller 29:  
 Yeah, right. But I still think, you know, the key to this thing could be with them four that they have in prison already. That you know, understand that there's got to be retaliation to something. But to those four that's in prison, that they might be able to negotiate something that with them to get this thing out on the front line to come to better, you know, something better than all-out war.

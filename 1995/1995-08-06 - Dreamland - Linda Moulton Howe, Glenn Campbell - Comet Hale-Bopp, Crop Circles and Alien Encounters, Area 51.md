@@ -141,7 +141,7 @@ I'm doing just great, Art.
 How is it living with that name, by the way?
 
 [00:19:21] Glenn Campbell:  
-Oh, it it's difficult, but I've learned to live with it.
+Oh, it's difficult, but I've learned to live with it.
 
 [00:19:25] Glenn Campbell:  
 Now the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
@@ -202,7 +202,7 @@ The question is, if you see a light in the sky and it's maybe not earthly, where
 I agree.
 
 [00:21:33] Glenn Campbell:  
-The avenue that I approach is that if any of this is happening, the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to to keep track of whatever is going through our atmosphere.
+The avenue that I approach is that if any of this is happening, the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to keep track of whatever is going through our atmosphere.
 
 [00:21:49] Art Bell:  
 But I take it no matter how hard you knocked on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
@@ -459,7 +459,7 @@ I don't... Nothing I see indicates that the aliens are in are evil in any way, a
 Let's center back on Area 51. In your Area 51 Viewer's Guide, right on - I don't know, page 1 or page 2. Page 1, I think it says, "Warning: Freedom Ridge and White Sides are now closed." And you warn people you go up into these areas, and you're going to get arrested. Is that right?
 
 [00:44:31] Glenn Campbell:  
-It's a great danger because the border is very, very poorly marked. These, by the way, are the hills that people used to climb up to look down on on the secret base. What you saw in the distance was looked like an average Air Force base. It's not much different from Nellis, looking down on Nellis Air Force Base.
+It's a great danger because the border is very, very poorly marked. These, by the way, are the hills that people used to climb up to look down on the secret base. What you saw in the distance was looked like an average Air Force base. It's not much different from Nellis, looking down on Nellis Air Force Base.
 
 [00:44:49] Art Bell:  
 Well, except that it's not supposed to be there,
@@ -501,7 +501,7 @@ Oh yes, well there are a lot of different earthly projects going on at Area 51, 
 There is another. I'm trying to give them the practical now. There is a place you can go for those who don't feel they can afford the $600. Called Tikaboo Peak. Is that correct?
 
 [00:46:28] Glenn Campbell:  
-There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to to get to it. You can't get there in the winter when it's snowed in.
+There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to get to it. You can't get there in the winter when it's snowed in.
 
 But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they will call off secret aircraft and suppress operations while you're there.
 
@@ -523,7 +523,7 @@ Well, this is yeah. I call it a sacred site, a religious site. There is a mailbo
 When is a good time to go? I'm sure you get that question all the time.
 
 [00:49:40] Glenn Campbell:  
-Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
+Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
 
 [00:50:16] Art Bell:  
 What kind of security people? I mean, if if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?
@@ -608,7 +608,7 @@ Okay, the web address is I can I will give out this long address, but if anyone 
 Rather than giving the actual address, what I think that's a better way to go. Give us a keyword when you get to the web search.
 
 [00:56:35] Glenn Campbell:  
-Well, certainly you can search for UFOs. That will bring you to a major UFO page, and from there there are links to to my page. This is the wonder of the of the World Wide Web. You don't have to remember these addresses.
+Well, certainly you can search for UFOs. That will bring you to a major UFO page, and from there there are links to my page. This is the wonder of the of the World Wide Web. You don't have to remember these addresses.
 
 [00:56:46] Art Bell:  
 Somewhere in your web address is Glenn Campbell or what?
@@ -840,7 +840,7 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.
@@ -1020,7 +1020,7 @@ Things are top secret, compartmentalized, which means that you have access only 
 In other words, it would be risking knowledge for no gain, and they don't do that.
 
 [01:19:24] Glenn Campbell:  
-They don't do that. Now, the other source, Jarod, says that what he has seen what is up there in that turret in the model that he was working with, and it's a navigation system. There are little windows along the side of that turret, and it's used to sight on on stars or whatever.
+They don't do that. Now, the other source, Jarod, says that what he has seen what is up there in that turret in the model that he was working with, and it's a navigation system. There are little windows along the side of that turret, and it's used to sight on stars or whatever.
 
 [01:19:41] Art Bell:  
 And this is exactly how information is gathered, isn't it, Glenn? In other words, a piece here, a piece there, and you piece it all together.
@@ -1409,7 +1409,7 @@ Yes, sir.
 [01:37:33] Caller 13:  
 I just want to say, when one looks at statistically from the amount of stars in the universe, the concept that there is some other form of intelligent life in the planet is, to me, statistically highly likely. I I don't feel that that that there's a that there's like a an impossibility that UFOs exist. I think that it's quite possible by statistical analysis.
 
-And I think that as far as the the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on on issues of leading edge technology. That's all I've got to say. Thank you.
+And I think that as far as the the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on issues of leading edge technology. That's all I've got to say. Thank you.
 
 [01:38:24] Art Bell:  
 All right. Well, thank you for saying it. I'd agree with that statement. Would you?
@@ -1480,7 +1480,7 @@ Yes, sir.
 How are you doing? Did you receive my fax from last - well, not really my fax, but did you receive a fax from a party close to me last night?
 
 [01:40:04] Art Bell:  
-I, I'm sorry. I, well, I think I do recall something. Anyway, do you have a question for our guests?
+I'm sorry. I, well, I think I do recall something. Anyway, do you have a question for our guests?
 
 [01:40:10] Caller 15 (the Professor):  
 Oh yeah. Okay. Well, as you know, I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
@@ -1777,7 +1777,7 @@ Well, I, you know, we don't want to talk about individual people. I think. Yeah,
 Well, that's a good final question. We're about out of time. I sure would like to see a lot of the UFO community heal, and it sort of rips itself apart bit by bit, doesn't it?
 
 [01:51:37] Glenn Campbell:  
-Well, this is the way humans are. I think that if you have any field, especially UFOs, where you have no solid base of agreement to begin with. No one can agree what UFOs are, never mind on on what we should be doing about them.
+Well, this is the way humans are. I think that if you have any field, especially UFOs, where you have no solid base of agreement to begin with. No one can agree what UFOs are, never mind on what we should be doing about them.
 
 What you see is is humans doing what they do best, which is arguing with each other. And I think this is inevitable, and there's nothing particularly wrong with that.
 

@@ -3232,7 +3232,7 @@ that's fine.
 Some gentleman was just on talking about iron deficiency. I wonder if he knows for sure which anemic deficiency he's talking about, because it is high meat eaters who become B12 deficient, and I am one who can speak for that from personal experience. I was a very high meat eater for years, and my oldest daughter as well has to take B12 injections as an adult.
 
 [03:07:27] Art Bell:  
-Okay, but but okay, but fine. But here's here's the difference. I have no problem whatsoever with what you're doing. I think what you're doing is fine. But you don't think what I'm doing is fine.
+Okay, but but okay, but fine. But here's the difference. I have no problem whatsoever with what you're doing. I think what you're doing is fine. But you don't think what I'm doing is fine.
 
 [03:07:40] Caller 16:  
 I'm not saying I don't think what you're doing is fine. I think a lot of meat eaters overdo it. They tend to eat meat three meals a day when it really isn't necessary. And by the way, animals-you know-people brought up the subject of how animals in the wild or, you know, in nature will kill. They kill to eat what they need.
@@ -3571,7 +3571,7 @@ The Bruce guy, yes.
 Yeah, I guess that's all I can say about him. But anyway, you know, he advocates the free-I mean, the good treatment of animals. Doesn't he realize that if they eliminate animals for food, that there'd be no economic factor involved, and pretty soon there'd be no animals left because it'd be
 
 [03:22:05] Art Bell:  
-well. Well, now wait a minute. Now, what he's advocating that I agree with is the ethical treatment of animals, and I-I think most people would agree with that. That if we're doing something that is not moral and ethical, if we were to have to view it, then that can be corrected. But what he's advocating goes far beyond that. You know, he'll say, "Oh well, that's a good first step." But then, when you say, "Okay, if you had your way and everybody, every animal was treated well," he still doesn't want them used for meat. That's to me. That's that's just flat over the line.
+well. Well, now wait a minute. Now, what he's advocating that I agree with is the ethical treatment of animals, and I-I think most people would agree with that. That if we're doing something that is not moral and ethical, if we were to have to view it, then that can be corrected. But what he's advocating goes far beyond that. You know, he'll say, "Oh well, that's a good first step." But then, when you say, "Okay, if you had your way and everybody, every animal was treated well," he still doesn't want them used for meat. That's to me. That's just flat over the line.
 
 [03:22:37] Caller 20 (John):  
 Yeah, he is pretty radical on that. But growing up in the farming community and being a being a hunter all my life, I realized that you know once I'm kind of nervous here, but once okay, like say a deer, once that people won't be using them for food, the economic factor that would be gone, so there'd be no reason for the state to have a game and fish, and then in turn, there would not have habitat for them, and eventually, there wouldn't be any left.
@@ -3616,7 +3616,7 @@ Well, you know, that and poultry. But I don't know if you catch Doctor Wallach o
 You know, I'll buy that, and I'll even go further. What about with respect to vegetables and grains, all the pesticides that are sprayed on them, and all the rest of that?
 
 [03:25:42] Caller 21:  
-Well, some some of them, no doubt, have an effect. But at the same time, you know, here's here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because. Well,
+Well, some some of them, no doubt, have an effect. But at the same time, you know, here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because. Well,
 
 [03:26:03] Art Bell:  
 we'll see.
@@ -3877,7 +3877,7 @@ Oh really?
 Yeah, but I want to like you lift me up. You stretch my mind in every direction. I tell everybody in the world about you. I email all my friends about you. I send them copies of your web pages. You just, you just, you're a fantastic guy.
 
 [03:33:11] Art Bell:  
-Well, thank, thank, listen, thank you very much, but stop already. Enough. I, I've thought about this for years, and I've had a lot of people approach me, in the very, very, very nice way that that man has, both in writing and just now on the phone. And I am locked into a solitary situation. I wouldn't know how to do it any other way. And I've gone in the field where I have, you know, you have producers, you have call screeners, you have people who are running the boards. You have engineers. You have all of these different aspects that are backing you up, and I can't work that way. Time magazine, in their recent article about me, said that I'm a throwback, and they're right. I am a throwback. I wouldn't know how to. I just it would never be the same program if I had all of those other people around me, all of those other producers and directors and screeners and engineers and all of that. It would not be the same program. I can assure you, I would not be comfortable. I would not like it. I wouldn't know how to make it sound the same, and it never would sound the same. So, I've always resisted. Thank you very, very much for the offer, but I wouldn't know how to do it, and it wouldn't be the same program, and you wouldn't like it. East of the Rockies, you're on the air. Hi.
+Well, thank, thank, listen, thank you very much, but stop already. Enough. I've thought about this for years, and I've had a lot of people approach me, in the very, very, very nice way that that man has, both in writing and just now on the phone. And I am locked into a solitary situation. I wouldn't know how to do it any other way. And I've gone in the field where I have, you know, you have producers, you have call screeners, you have people who are running the boards. You have engineers. You have all of these different aspects that are backing you up, and I can't work that way. Time magazine, in their recent article about me, said that I'm a throwback, and they're right. I am a throwback. I wouldn't know how to. I just it would never be the same program if I had all of those other people around me, all of those other producers and directors and screeners and engineers and all of that. It would not be the same program. I can assure you, I would not be comfortable. I would not like it. I wouldn't know how to make it sound the same, and it never would sound the same. So, I've always resisted. Thank you very, very much for the offer, but I wouldn't know how to do it, and it wouldn't be the same program, and you wouldn't like it. East of the Rockies, you're on the air. Hi.
 
 [03:34:50] Caller 25 (George):  
 Hi, George from Pittsburgh.

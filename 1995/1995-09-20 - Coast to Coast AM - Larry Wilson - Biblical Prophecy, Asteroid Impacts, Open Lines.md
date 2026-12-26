@@ -284,7 +284,7 @@ Yes,
 In other words, prior to 2000.
 
 [00:27:03] Larry Wilson:  
-Yes, that's correct. And and my objective, and I and I am deeply appreciative to you for two reasons. One, for the opportunity of being on your show to to share what I've come to understand. But I, secondly, I appreciate very much that you have been diligent, I believe, in trying to get people to look at a larger picture and to consider the findings of science and others who are trying to say something about the events that are before us.
+Yes, that's correct. And and my objective, and I and I am deeply appreciative to you for two reasons. One, for the opportunity of being on your show to share what I've come to understand. But I, secondly, I appreciate very much that you have been diligent, I believe, in trying to get people to look at a larger picture and to consider the findings of science and others who are trying to say something about the events that are before us.
 
 [00:27:42] Art Bell:  
 Well, I'm diligent pursuing information in this area, and I am disquieted by the similar nature of the Gordon Michael Scallions, the Larry Wilsons, and so many others who come from so many different directions. Yours is the Bible, but seem to conclude roughly the same thing. To me, that is very disquieting.
@@ -479,7 +479,7 @@ Yes, yes. My the reason I couched my words is that there is a possibility that I
 Okay, that's that's good, Larry. How do you connect? What what science would you quote? To connect your belief with regard to blowing trumpets.
 
 [00:39:38] Larry Wilson:  
-Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
+Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
 
 [00:40:48] Art Bell:  
 I see. 300 years is a lot longer, from my point of view as a mere mortal, than sometime before the year 2000.
@@ -559,7 +559,7 @@ Bring, bring so much devastation to the continent that it will that it in many p
 Vacant of life. And you believe this is going to occur prior to the year two thousand, in other words, soon.
 
 [00:47:52] Larry Wilson:  
-Yes. Not not you know I can't pinpoint time and location to to a resolution that goes beyond what the Bible seems to indicate, but I believe that it's before we reach the seventh millennium, which occurs somewhere between 1998 and shortly thereafter. I can't. I don't know exactly where. But we are about to enter a new age.
+Yes. Not not you know I can't pinpoint time and location to a resolution that goes beyond what the Bible seems to indicate, but I believe that it's before we reach the seventh millennium, which occurs somewhere between 1998 and shortly thereafter. I can't. I don't know exactly where. But we are about to enter a new age.
 
 [00:48:24] Art Bell:  
 Well, what I told the earlier audience, and what I'll repeat now, just before we go to the telephones, because I want to let some people at you, is that I've had Scallion, I've had various prophets, people coming at this from all different directions, and people have suggested I get somebody like yourself. So I have, and you're all saying about the same thing, coming from different directions, but saying about the same thing, which is what I find rather unnerving. Let's see what the audience has to say, Larry. East of the Rockies, someplace or another, you're on the air with Larry Wilson. Hello.
@@ -673,7 +673,7 @@ Yes. This is Keith in Seattle.
 Hello, Keith.
 
 [00:51:18] Caller 2 (Keith):  
-Hello. I just wanted to chime in on this this whole deal about this is this seems to me like between the predictions of Scallion and Larry and everybody. I mean, how many times is the horse going to be killed? You know, we have all this pollution. We have nuclear waste, nuclear this, ozone. You know, it's like beating a dead horse. If if God is giving us a message, I mean, don't you think it's a little... It's not subtle. It's ridiculous. It's coming from every angle. How many times you know you got asteroids coming in? You got floods. You got earthquakes. It just
+Hello. I just wanted to chime in on this whole deal about this is this seems to me like between the predictions of Scallion and Larry and everybody. I mean, how many times is the horse going to be killed? You know, we have all this pollution. We have nuclear waste, nuclear this, ozone. You know, it's like beating a dead horse. If if God is giving us a message, I mean, don't you think it's a little... It's not subtle. It's ridiculous. It's coming from every angle. How many times you know you got asteroids coming in? You got floods. You got earthquakes. It just
 
 [00:51:56] Art Bell:  
 Well, I know.
@@ -940,7 +940,7 @@ Yes,
 That's the bad news. That's pretty bad news, Larry. I mean, in terms of a scale of one to ten, that's very bad news.
 
 [01:06:01] Larry Wilson:  
-It is. It's very and it's very sobering. I don't mean to to trifle with it, but by the same token, if that's all there was to the story, you would have a sense of helplessness and hopelessness. But that's not all there is to the story. It is the dramatic part of the story. But here's something that I think that might help your listeners, and perhaps even as you are so instrumental in talking to so many people of varieties of backgrounds and differences and directions, but sort of heading in the same direction. This story, at least from the biblical perspective, is that God is not going to rescue the religious. He's going to rescue those who will live by faith and put their confidence in Him. Now, the rescue may be from death, or it may be after you have experienced death in this in these cataclysmic events that are coming. But the Bible doesn't teach, as I see it, that God saves religious people. Rather, He saves people who will put faith in Him as their Creator and Redeemer. Now, that's quite a that's a that's an entirely different feel than God saving the religious zealots. If you know what I'm saying,
+It is. It's very and it's very sobering. I don't mean to trifle with it, but by the same token, if that's all there was to the story, you would have a sense of helplessness and hopelessness. But that's not all there is to the story. It is the dramatic part of the story. But here's something that I think that might help your listeners, and perhaps even as you are so instrumental in talking to so many people of varieties of backgrounds and differences and directions, but sort of heading in the same direction. This story, at least from the biblical perspective, is that God is not going to rescue the religious. He's going to rescue those who will live by faith and put their confidence in Him. Now, the rescue may be from death, or it may be after you have experienced death in this in these cataclysmic events that are coming. But the Bible doesn't teach, as I see it, that God saves religious people. Rather, He saves people who will put faith in Him as their Creator and Redeemer. Now, that's quite a that's a that's an entirely different feel than God saving the religious zealots. If you know what I'm saying,
 
 [01:07:36] Art Bell:  
 I do, and I don't know what I'm feeling. And what I'm going to do is go back to the phone. East of the Rockies, you're on the air with Larry Wilson. Hi,
@@ -958,7 +958,7 @@ Which is Hollywood and the West Coast,
 Las Vegas, especially Las Vegas.
 
 [01:08:22] Caller 5:  
-This will they will not be able to to destroy it because we I believe we'll be in World War Three, after Bob Dole becomes president. Unfortunately.
+This will they will not be able to destroy it because we I believe we'll be in World War Three, after Bob Dole becomes president. Unfortunately.
 
 [01:08:31] Art Bell:  
 Well, gee, you're just a bowl of cheer.
@@ -988,7 +988,7 @@ I just wanted to ask Larry, which cataclysmic event is going to do us in first?
 Good question.
 
 [01:09:00] Larry Wilson:  
-There, here is an interesting thing in Revelation eight verse five, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this this angel casts down his censer. Now, bear in mind this is before the trumpets began.
+There, here is an interesting thing in Revelation eight verse five, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this angel casts down his censer. Now, bear in mind this is before the trumpets began.
 
 [01:09:25] Unknown Speaker 3:  
 Okay.
@@ -1123,7 +1123,7 @@ Yes.
 Which I don't necessarily relate to the Bible or anything else. Right. But then I listen to Scallion. You study Edgar Cayce, or you listen to Larry Wilson. They all seem to be saying about the same thing, and that that unnerves the hell out of me.
 
 [01:16:52] Caller 8:  
-I agree, and I think what's eerie about it is that with Scallion and and all these other people, there is no, how should I say it? There is no consequence to to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
+I agree, and I think what's eerie about it is that with Scallion and and all these other people, there is no, how should I say it? There is no consequence to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
 
 [01:17:24] Art Bell:  
 Wait a minute! Scallion never said we die and turn into goo.
@@ -2368,7 +2368,7 @@ Yeah.
 Mothers throwing kids through windows. This sort of thing. It's increasing. There's no question about it. And I hope you're right. I hope it's a cycle. But it seems to me like there's less hope for the next generation. Based on what I'm seeing right now, would you argue with that?
 
 [03:11:49] Caller 27:  
-I would. I think that this this generation that seems so debauched,
+I would. I think that this generation that seems so debauched,
 
 [03:11:55] Art Bell:  
 Yeah,

@@ -1238,7 +1238,7 @@ From Nanaimo.
 Okay. Oh, okay. Anyway, you're on the air.
 
 [01:18:03] Caller 16 (David):  
-Hi. The whole thing with the TV station-it's just a case of censorship. It's-it's totally unreasonable. Like completely. You know, the police chief has absolutely no right to do anything like that.
+Hi. The whole thing with the TV station-it's just a case of censorship. It's totally unreasonable. Like completely. You know, the police chief has absolutely no right to do anything like that.
 
 [01:18:16] Art Bell:  
 John, is that the way you?
@@ -1358,7 +1358,7 @@ Right.
 All right. That's area code 414-746-9725, right?
 
 [01:22:46] John McKinnon:  
-Yeah, yes, and I'd like to continue this mode of investigative reporting, but I'm afraid I'm not sure that I would like to, but I'm not sure that it's prudent. And I can I empathize with the kind of press that you you've gotten, and you know.
+Yeah, yes, and I'd like to continue this mode of investigative reporting, but I'm afraid I'm not sure that I would like to, but I'm not sure that it's prudent. And I can I empathize with the kind of press that you've gotten, and you know.
 
 [01:23:04] Art Bell:  
 Oh, you need a thick skin, John.
@@ -1413,7 +1413,7 @@ All right, we're about to go to open lines. Again, the president in Europe right
 
 The Montserrat volcano in the Caribbean is getting ready to let go again. Maybe it has been in constant ash eruption for the past 10 days, and it could either continue spewing ash or it could blow. Nobody knows for sure, so they're keeping a very careful, watchful eye on Montserrat. So beyond that, I've got several other items, but I'm going to hold them and I'm going to go to open lines here, and let you say whatever you want to say, and I'll sort of drop the rest of this in as we go. There is one other item.
 
-This is a very interesting article indicating that in Japan, it's from a Japanese newspaper, a project reminiscent of Steven Spielberg's movie Jurassic Park is underway. A team of scientists there are going to attempt to bring prehistoric mammoths back from 10,000 years of extinction. This is no joke, folks. The team, headed by a professor of animal husbandry at Kagoshima University, plans to extract sperm from the bodies of mammoths buried in the Russian region of Siberia. Once the sperm has been extracted, they will use it to fertilize ova taken from living elephants, and in this way, they expect to be able to bring back the woolly mammoth. That's incredible. According to Goto, the research project is the first of its kind in the world, and will take advantage of Japan's advanced technology in genetics. Researchers from the U.S. and Britain, who have probes equipped with lasers, are expected to join the search for the remains of mammoths, and Russian scientists are planning to take part in the effort as well. So, yesterday's science fiction becomes today's science reality, and we've done shows in the past that have speculated about doing this exact kind of thing, and now they're going to do it. So there you you've got it. Watch out! Coming soon to a zoo near you. From 10,000 years ago, a giant woolly mammoth. And who knows what all else. Reminiscent of Jurassic Park, oh my! And I sort of wonder if it's such a good idea. What do you guys think? In other words, if something has gone extinct, isn't there usually a good reason for it? What about the old "It's not nice to tamper with Mother Nature"? In other words, to bring back an animal that today would have no natural predator, and might be a predator itself. Whether it be to vegetation that we currently have, or other animals. Somehow, I've got this feeling that we're rushing in where angels and even God will not tread, because the woolly mammoth does not seem to have come back on its own. And if we bring it back from 10,000 years ago, we're going to get ourselves into deep doo doo. And that's just me and a little worry. And I don't know if it's a justified worry or not, but it's doing in my opinion God's work. Except that we're not gods. And something like this is going to bite us in the butt. I just know it is. I just know it is. All right, there's one more item, and then I'm going to the phones. As you know, my book-I am so proud of it. It's called *The Quickening*, and the first printing came out about what a month and a half ago. And the first printing sold in two weeks, like that-it was gone. And for a month, we had no books. The second printing has now arrived and is available now, as of right now, for immediate shipment. You can still get-even though it's the second printing-it is the first edition. It is a first edition copy, and you can get an autographed copy. What I'm going to do is, as I was doing when we had books before, and thank you all for buying them in such a tremendous frenzy. I was autographing books as fast as I could. I am going to continue to do that until I get tired of it. I've had a break, so it makes it a little easier. But I will tell you on the radio when I am no longer autographing books. It doesn't mean you can't get it. It just means you will not get an autographed version. So here they are, ready for immediate shipment. So I would be very honored to have you read this. It is a book that I had to write. One of those things that was easy because it just sort of poured out. And I would value your opinion and feedback on the book as well. And I'm not going to go into at this moment what it's all about. If you're a listener to this program, you know. So there you go. They're available until I say otherwise. Judging from the way the last printing went, I wouldn't wait. 1-800-864-7991. West of the Rockies, you're on the air. Good morning.
+This is a very interesting article indicating that in Japan, it's from a Japanese newspaper, a project reminiscent of Steven Spielberg's movie Jurassic Park is underway. A team of scientists there are going to attempt to bring prehistoric mammoths back from 10,000 years of extinction. This is no joke, folks. The team, headed by a professor of animal husbandry at Kagoshima University, plans to extract sperm from the bodies of mammoths buried in the Russian region of Siberia. Once the sperm has been extracted, they will use it to fertilize ova taken from living elephants, and in this way, they expect to be able to bring back the woolly mammoth. That's incredible. According to Goto, the research project is the first of its kind in the world, and will take advantage of Japan's advanced technology in genetics. Researchers from the U.S. and Britain, who have probes equipped with lasers, are expected to join the search for the remains of mammoths, and Russian scientists are planning to take part in the effort as well. So, yesterday's science fiction becomes today's science reality, and we've done shows in the past that have speculated about doing this exact kind of thing, and now they're going to do it. So there you've got it. Watch out! Coming soon to a zoo near you. From 10,000 years ago, a giant woolly mammoth. And who knows what all else. Reminiscent of Jurassic Park, oh my! And I sort of wonder if it's such a good idea. What do you guys think? In other words, if something has gone extinct, isn't there usually a good reason for it? What about the old "It's not nice to tamper with Mother Nature"? In other words, to bring back an animal that today would have no natural predator, and might be a predator itself. Whether it be to vegetation that we currently have, or other animals. Somehow, I've got this feeling that we're rushing in where angels and even God will not tread, because the woolly mammoth does not seem to have come back on its own. And if we bring it back from 10,000 years ago, we're going to get ourselves into deep doo doo. And that's just me and a little worry. And I don't know if it's a justified worry or not, but it's doing in my opinion God's work. Except that we're not gods. And something like this is going to bite us in the butt. I just know it is. I just know it is. All right, there's one more item, and then I'm going to the phones. As you know, my book-I am so proud of it. It's called *The Quickening*, and the first printing came out about what a month and a half ago. And the first printing sold in two weeks, like that-it was gone. And for a month, we had no books. The second printing has now arrived and is available now, as of right now, for immediate shipment. You can still get-even though it's the second printing-it is the first edition. It is a first edition copy, and you can get an autographed copy. What I'm going to do is, as I was doing when we had books before, and thank you all for buying them in such a tremendous frenzy. I was autographing books as fast as I could. I am going to continue to do that until I get tired of it. I've had a break, so it makes it a little easier. But I will tell you on the radio when I am no longer autographing books. It doesn't mean you can't get it. It just means you will not get an autographed version. So here they are, ready for immediate shipment. So I would be very honored to have you read this. It is a book that I had to write. One of those things that was easy because it just sort of poured out. And I would value your opinion and feedback on the book as well. And I'm not going to go into at this moment what it's all about. If you're a listener to this program, you know. So there you go. They're available until I say otherwise. Judging from the way the last printing went, I wouldn't wait. 1-800-864-7991. West of the Rockies, you're on the air. Good morning.
 
 [01:35:58] Caller 20 (Dixie):  
 Hey, Art. This is Dixie in [unclear] Berkeley.
@@ -1824,7 +1824,7 @@ uh huh.
 You're not actually changing the speed of the voice.
 
 [01:52:52] Caller 27 (Floyd):  
-It it it's the frequency, right?
+It's the frequency, right?
 
 [01:52:54] Art Bell:  
 You're changing the pitch.
@@ -2499,7 +2499,7 @@ Yeah. News on the Canadian front here. Well, I got I got some email from a frien
 Yes.
 
 [02:23:14] Caller 37:  
-The their military is building up on the borders. They're they're getting ready for that invasion.
+The their military is building up on the borders. They're getting ready for that invasion.
 
 [02:23:20] Art Bell:  
 The invasion's coming.
@@ -2523,7 +2523,7 @@ Canadian jets. They're jets-they're-they're-they're coming after us, Art.
 Us, sir?
 
 [02:23:35] Caller 37:  
-Well, I'm-I'm assuming.
+Well, I'm assuming.
 
 [02:23:37] Art Bell:  
 Oh, are-are you in Canada or here?

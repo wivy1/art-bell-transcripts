@@ -1133,7 +1133,7 @@ You know, at least me personally, my goal is to educate people that this is real
 But I am scared of it, and I am terrified of it. And you know, there are also a lot of people who say, "Look, what you're doing is going to lead to an open door policy for things that you might not like walking through the door," and I'm sure that's been said to you as well, hasn't it?
 
 [01:20:25] Barbara McBeath:  
-Oh yes, and you know I, I've been involved with this sort of thing all my life. I've never been harmed. I it's something that fascinates me so much. I can't get enough of it. I plan on doing this until the day I die.
+Oh yes, and you know I've been involved with this sort of thing all my life. I've never been harmed. I it's something that fascinates me so much. I can't get enough of it. I plan on doing this until the day I die.
 
 [01:20:44] Art Bell:  
 And we'll talk about that in a moment. I'm Art Bell. This is Coast to Coast AM with the Ghost Investigators Society.

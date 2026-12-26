@@ -181,7 +181,7 @@ All right. Well, they're fighting about everything else, so why not that?
 Yeah.
 
 [00:21:54] Art Bell:  
-All right. Well, so then, well, how did all this begin with Tesla? I mean, what what kind of a childhood did he have that led him into this this later career?
+All right. Well, so then, well, how did all this begin with Tesla? I mean, what what kind of a childhood did he have that led him into this later career?
 
 [00:22:08] J.W. McGinnis:  
 Well, he had a very auspicious childhood. He had a childhood in which he learned how to invent. He learned how to envision, and he got a lot of his creativity from his mother, who was an inventor herself.
@@ -711,7 +711,7 @@ Well, now wait a minute. What, what happened to this guy? Where is he?
 [00:59:38] J.W. McGinnis:  
 Well, this is what happened to him. I was impressed, and as I said before, you know, I travel around the country and I get to these different areas, and always somebody out of nowhere. Well, this guy shows up, and I I knew I had to see him again, and I had his address and so forth.
 
-So I arranged for another fellow to go down and, and visit him and try and get this technology. And this this fellow went down there and this guy lived about 70 miles out in the desert from Tucson, Arizona. I mean, he was way out there in the middle of nowhere.
+So I arranged for another fellow to go down and, and visit him and try and get this technology. And this fellow went down there and this guy lived about 70 miles out in the desert from Tucson, Arizona. I mean, he was way out there in the middle of nowhere.
 
 [01:00:07] Art Bell:  
 Yes.
@@ -779,7 +779,7 @@ Now that's remarkable. Have you ever heard of anything like that, or is that Tes
 [01:03:16] J.W. McGinnis:  
 Well, it is basically Tesla technology, but it was brought forth by George Lakhovsky, the great Russian scientist. I'm trying to think of some period, but it was early early 1900s or late 1800s when it was first introduced.
 
-But that that device itself, I use it myself. I I have one that I suspend over my bed. It, it's not charged with any exterior electricity all. I'm just using the magnetic field coming off of the Earth itself, and I use it rarely. But when those times arrive when I'm really low on energy and I just can't seem to go or anything else like that, I hang that over my head and I'll be up, you know, two hours earlier than when I-
+But that that device itself, I use it myself. I I have one that I suspend over my bed. It's not charged with any exterior electricity all. I'm just using the magnetic field coming off of the Earth itself, and I use it rarely. But when those times arrive when I'm really low on energy and I just can't seem to go or anything else like that, I hang that over my head and I'll be up, you know, two hours earlier than when I-
 
 [01:04:02] Art Bell:  
 Yeah. No offense, Mr. McGinnis, but you know this sounds a little like the kind of thing the FDA agents usually rush in and raid and haul away and call the people quacks. I've seen these kinds of things.
@@ -915,7 +915,7 @@ Well, I have been in that particular subject. covers a lot of area. goes right i
 Aurora borealis.
 
 [01:12:43] J.W. McGinnis:  
-Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be could be harvested. I don't think we have to take those dramatic steps to to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
+Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be could be harvested. I don't think we have to take those dramatic steps to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
 
 [01:13:19] Caller 3 (Ray):  
 Can you discuss HAARP?

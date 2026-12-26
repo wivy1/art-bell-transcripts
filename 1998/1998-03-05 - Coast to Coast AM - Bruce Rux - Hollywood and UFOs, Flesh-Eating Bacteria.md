@@ -1441,7 +1441,7 @@ You like it? Okay, good. I'm glad. Here's our caller. Caller, you're back on the
 Yeah. The point that I was just trying to make is I was going to say under kind of extreme stress you could get somebody to do anything. And the point that I was trying to make was like during the Second World War, when the Nazis were going and they were trying to learn human behavior, they realized that sleep deprivation and stuff like that you could get someone to virtually go crazy.
 
 [01:26:35] Art Bell:  
-Well, you you've made our case.
+Well, you've made our case.
 
 [01:26:37] Caller 5:  
 No, do the same thing. The point I'm trying to say is that you were talking about this doing this strictly on a hypnosis point.

@@ -437,7 +437,7 @@ Well, and of course that you know was part of, you know, because when you blow b
 Yes, yes, we're certainly going to get to that. I had a guest on recently who suggested to me that he has measured the Earth's magnetic field, and that in the last hundred or two hundred years, if two hundred years ago we were at a strength of ten, we're now at about a one point five. And it is his position that our magnetic field is has weakened that far. Is there any indication that is true?
 
 [00:35:36] Charles Cagle:  
-I don't. See, I, you know, that puts me in an awkward position. I, I'd say there's not a word of truth. Okay. I think that they have measured what they believe is a slight decline, but it's at the most a tenth of a percent or so. It's a very small amount, and it they're not even sure that it's an ordinary decline or just a statistical up and down.
+I don't. See, I, you know, that puts me in an awkward position. I'd say there's not a word of truth. Okay. I think that they have measured what they believe is a slight decline, but it's at the most a tenth of a percent or so. It's a very small amount, and it they're not even sure that it's an ordinary decline or just a statistical up and down.
 
 [00:36:04] Art Bell:  
 All right. Here's another one. About three or four times a year, I have a lot of listeners out there who monitor a lot of strange things just because it's their hobby, and I will start to get calls and faxes, and people will say the Earth's or true north is beginning to wobble, and they will note anywhere between a five or a six degree change to a 12 to 13 degree change, and this will seem to last for a short period of time, and then it will come back just as it should to true north. Any thoughts on that?
@@ -830,7 +830,7 @@ I don't know. I, you know, they have M class flares, X class.
 X, according to the information I've been receiving, would be the highest degree of measurement of a flare.
 
 [01:04:19] Charles Cagle:  
-Yeah, I would think so. That, but I, I'd be just talking into the wind if I because I can't answer you for sure. But the guy who could answer you is probably Cary Oler, and if you do a search, he has a site on the web, C-A-R-Y, and his last name O-L-E-R, and he actually sells software that that analyzes the raw data that NASA supplies from the SOHO program.
+Yeah, I would think so. That, but I'd be just talking into the wind if I because I can't answer you for sure. But the guy who could answer you is probably Cary Oler, and if you do a search, he has a site on the web, C-A-R-Y, and his last name O-L-E-R, and he actually sells software that that analyzes the raw data that NASA supplies from the SOHO program.
 
 [01:04:42] Art Bell:  
 All right. Well, anyway, okay.

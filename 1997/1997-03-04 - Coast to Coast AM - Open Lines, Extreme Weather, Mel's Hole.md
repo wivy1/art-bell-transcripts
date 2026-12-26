@@ -1836,7 +1836,7 @@ Yes.
 And what does it seem to do?
 
 [01:38:19] Caller 29 (Nancy):  
-Well, it it's not doing anything right now.
+Well, it's not doing anything right now.
 
 [01:38:21] Art Bell:  
 I'm sorry.
@@ -3237,7 +3237,7 @@ Thanks for the call.
 That just struck me.
 
 [02:24:12] Art Bell:  
-Yeah. See you later. Lots and lots of people from Austin. We must really be catching fire in Austin. But that's that's how she got her ten. A lot of people think it's you know something else. It's not. She claimed to have violated all ten commandments. Now you think about that a little bit. West of the Rockies, you're on the air.
+Yeah. See you later. Lots and lots of people from Austin. We must really be catching fire in Austin. But that's how she got her ten. A lot of people think it's you know something else. It's not. She claimed to have violated all ten commandments. Now you think about that a little bit. West of the Rockies, you're on the air.
 
 [02:24:35] Caller 48:  
 Good morning, Art. I want to say that you have some excellent guests of late. I really enjoyed it. The one person was a Jesuit priest. Oh yes. Gave an excellent perspective. I think something that maybe we don't hear across the news, but in reference to cloning,
@@ -4151,7 +4151,7 @@ Well, then why don't they put a better quality enticement together? Do you agree
 Well, it's more for the type of people that you know, basically like chicks, you know, babe, rock and roll, that kind of crap.
 
 [02:54:45] Art Bell:  
-Yeah. So, in a lot of ways, I am. I mean, Howard's very funny. I, I've always maintained that if he would just cut out about like 1 or 2% of the very worst stuff he does, he'd be on a lot more stations.
+Yeah. So, in a lot of ways, I am. I mean, Howard's very funny. I've always maintained that if he would just cut out about like 1 or 2% of the very worst stuff he does, he'd be on a lot more stations.
 
 [02:54:58] Caller 61:  
 Well, I mean, I.
@@ -5108,7 +5108,7 @@ Well, no, no. I mean, I agree.
 I'm also associated with the CIA and
 
 [03:20:18] Caller 71 (Ron):  
-The FBI and the DEA. If you don't have any information on it, yeah, that's that's fine. I I understand the fact that that you're saying that you don't have any information.
+The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I I understand the fact that that you're saying that you don't have any information.
 
 [03:20:28] Art Bell:  
 I give up. I I appreciate that. Goodbye. I give up. Get a new phone. East of the Rockies, you're on the air. Hello.

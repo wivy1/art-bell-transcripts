@@ -101,10 +101,10 @@ Well, okay, atheist. But if I, as you said, I'll say atheist. Obviously, I'm an 
 Well, sure. Here's one way of thinking about it for you, Bill, and that is that. Either way you think about it, whether you think that they really are signs of the end times and that might happen, which I know you don't, or you think that it is because so many believe and so many do believe, Bill. Compared to you, that that it will be a self-fulfilling, a fulfilling prophecy. Either way, your ass is grass.
 
 [00:26:33] Caller 2 (Bill):  
-Yeah, and and that's right. And me, as a non-believer, just one more time, take it to one more time, as an atheist, as well as other atheists, speaking for other atheists and agnostics who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
+Yeah, and and that's right. And me, as a non-believer, just one more time, take it to one more time, as an atheist, as well as other atheists, speaking for other atheists and agnostics who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
 
 [00:27:08] Art Bell:  
-Already had one. All right, all right, Bill. Either way, either either way, either way, either way, Bill. You know, grass, grass, grass. Okay. So complain as you will, it won't matter. You are of such a minority, and there are so many believers that, according to what you just told me, you're you're dead anyway. East of the Rockies, you're on the air. Hello.
+Already had one. All right, all right, Bill. Either way, either either way, either way, either way, Bill. You know, grass, grass, grass. Okay. So complain as you will, it won't matter. You are of such a minority, and there are so many believers that, according to what you just told me, you're dead anyway. East of the Rockies, you're on the air. Hello.
 
 [00:27:29] Caller 3 (Joe):  
 Hi, Art. How are you doing?
@@ -731,7 +731,7 @@ That's what I was wondering. How the infrared emits that that beam and it comes 
 Ah. child's voice. You know, you get these emails from people who say you've probably seen them. They're just sort of spam emails, and they say, "I've resigned as an adult. I'm going back to being an eight-year-old." You know. I wonder if some adults who die, even seniors, are able to do the cocoon thing on the other side, and if they want to, become children again. That would be the bright side of looking at the children's voices.
 
 [00:58:57] Barbara McBeath:  
-That's that's kind of a theory that I'm thinking about. Takes place. I just can't imagine there being that many children's spirits.
+That's kind of a theory that I'm thinking about. Takes place. I just can't imagine there being that many children's spirits.
 
 [00:59:09] Art Bell:  
 Well, I don't know, Barbara. A lot of children die, but I mean, if that thought theory is comfortable for your mind, then embrace it.
@@ -1205,7 +1205,7 @@ This next voice was recorded by Barry. We had been invited to a friend's relativ
 I tried to get up, and was there anything that prompted it? Was it interactive, or you don't think so?
 
 [01:20:08] Barbara McBeath:  
-We just we had just gone out to sit out on on the porch. It had chairs out on the porch, and we were just going out to sit.
+We just we had just gone out to sit out on the porch. It had chairs out on the porch, and we were just going out to sit.
 
 [01:20:14] Art Bell:  
 Okay. I tried to get up, huh? Huh? I hear. I hear clearly. I tried. I'm not sure about get up. Everybody's ear is going to be a little different, but I clearly hear I tried. Let's do it again. All right, I got the I tried part down very clearly. I'm not sure about the last part. You two?
@@ -1559,7 +1559,7 @@ Boy, is that weird.
 It is. It's almost a phenomena inside of phenomena.
 
 [01:38:16] Art Bell:  
-Yeah, it might indicate the electromagnetic phenomena. It can be very narrow, very small. That the window can be very narrow and very small, or it can be large enough to hit all five recorders that are with you at the time. That's that's interesting. That's true. Have you ever taken with you magnetometers, other instruments that would indicate some sort of paranormal energy?
+Yeah, it might indicate the electromagnetic phenomena. It can be very narrow, very small. That the window can be very narrow and very small, or it can be large enough to hit all five recorders that are with you at the time. That's interesting. That's true. Have you ever taken with you magnetometers, other instruments that would indicate some sort of paranormal energy?
 
 [01:38:41] Brendan Cook:  
 Well, we do. We take EMF detectors, thermal scanners, the infrared cameras, things like that. And and
@@ -1631,7 +1631,7 @@ Yeah, that's hard to hear, but I hear it. They've heard me is obviously what's b
 Hello? Anyone here?
 
 [01:40:56] Art Bell:  
-They've heard me. That's that's what I hear. But boy, you've really got to dig for that one, huh?
+They've heard me. That's what I hear. But boy, you've really got to dig for that one, huh?
 
 [01:41:00] Brendan Cook:  
 Yeah, it's buried in the static, and I'm kind of afraid I amplified it too much on the last two loops. It just amplified the static with it.
@@ -1679,7 +1679,7 @@ Yeah.
 Yeah, it would. I mean, it's hard enough by itself, but you're doing it the right way. Absolutely doing it the right way. It's pure research. All right, number twenty-one.
 
 [01:43:39] Brendan Cook:  
-All right, this is definitely a weird voice. It it's almost kind of singy sounding, and the voice sounds like it says it's called the Fat Girl. This was recorded inside the prison by Barry.
+All right, this is definitely a weird voice. It's almost kind of singy sounding, and the voice sounds like it says it's called the Fat Girl. This was recorded inside the prison by Barry.
 
 [01:43:56] Art Bell:  
 Okay, and it's called the Fat Girl, is what said.
@@ -1835,7 +1835,7 @@ It is actually a good question, and that's something we were going to bring up e
 Like, there's DSP, for example.
 
 [01:52:26] Caller 9:  
-Yeah. Well, I mean, there's there's a lot of technology out there, but the cheapest available is like well, really it may sound stupid, but there are karaoke machines which you can put your tape in and erase the voice, and what he uses is a notch filter to do it.
+Yeah. Well, I mean, there's a lot of technology out there, but the cheapest available is like well, really it may sound stupid, but there are karaoke machines which you can put your tape in and erase the voice, and what he uses is a notch filter to do it.
 
 [01:52:41] Art Bell:  
 Yep,
@@ -2090,7 +2090,7 @@ Uh huh.
 I kind of wondered if that was them contemplating that question before it had been asked.
 
 [02:01:37] Barbara McBeath:  
-We've we've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have have said something and then one of the members will repeat almost word for word what the EVP said.
+We've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have have said something and then one of the members will repeat almost word for word what the EVP said.
 
 [02:01:55] Art Bell:  
 Boy, this is strange stuff. First time caller line. You're on the air with the GIS Group. Hello.

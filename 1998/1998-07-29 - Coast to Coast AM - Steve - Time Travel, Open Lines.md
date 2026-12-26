@@ -1403,7 +1403,7 @@ You can pick it.
 Okay. Let me see. If I had called last week, I could have told you that Clinton would testify, but we're too close to that now.
 
 [01:41:36] Art Bell:  
-We certainly are. He's already said that he would, so that wouldn't be good. Now. Now, now, I, I'll tell you what you could tell us. Okay. How it turns out.
+We certainly are. He's already said that he would, so that wouldn't be good. Now. Now, now, I'll tell you what you could tell us. Okay. How it turns out.
 
 [01:41:46] Caller 11 (Steve):  
 It turns out that it doesn't really damage the presidency in any way whatsoever, and it does continue on.

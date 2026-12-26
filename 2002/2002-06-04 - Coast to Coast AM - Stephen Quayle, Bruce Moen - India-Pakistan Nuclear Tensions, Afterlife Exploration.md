@@ -8,7 +8,7 @@
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. first time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:09] Art Bell:  
-Sure is. My guest is Stephen Quayle. You've got to have a an attitude about this kind of thing. You know, if they're going to go to war, there's not a whole hell of a lot we can do about it. Or maybe there is. I don't. You know, Richard Hoagland the other night was saying there is. We have the we could actually stop it if it got started. I'm not as confident about that. This is what Stephen Quayle has on his website is really cool. I don't know, I kind of like it. By the way, you'll notice on my website tonight on on the webcam photo, I've got a Premiere Network Operations T-shirt on. They just sent that to me. Thank you very much, guys. And in celebration of that, I think, see, I'm on the Map Blaster page, and so where is my network there in Sherman Oaks, California? So I think I'm going to blow them up. Let's see why. Well, let's go. Let's see, one megaton surface blast. That sounds good. One megaton surface blast fallout map, damage map, fallout map. Let's go with the damage map and make it one megaton, and let's go down here and put in Sherman Oaks, California, U.S. And now all we have to do is hit the detonate button, which is red. And looks like it detonates somewhere near Oxnard Street. And let's see, there's the network. Oh no, wouldn't be there. Wouldn't be there. In fact, it blasts out to Burbank actually. So now there went the network. All right, in a moment back to Stephen Quayle. Well Stephen, I really like your map damage setup here. Destroying the network was actually somewhat satisfying. Hitting that red button. You know you could, you know how you could make it even a little better, you need you would need some moving GIFs. But what you have is you have a mushroom cloud, and you show it detonating at the precise place, and then a spreading out, and then you have little red rays that are the radiation. Just a suggestion.
+Sure is. My guest is Stephen Quayle. You've got to have a an attitude about this kind of thing. You know, if they're going to go to war, there's not a whole hell of a lot we can do about it. Or maybe there is. I don't. You know, Richard Hoagland the other night was saying there is. We have the we could actually stop it if it got started. I'm not as confident about that. This is what Stephen Quayle has on his website is really cool. I don't know, I kind of like it. By the way, you'll notice on my website tonight on the webcam photo, I've got a Premiere Network Operations T-shirt on. They just sent that to me. Thank you very much, guys. And in celebration of that, I think, see, I'm on the Map Blaster page, and so where is my network there in Sherman Oaks, California? So I think I'm going to blow them up. Let's see why. Well, let's go. Let's see, one megaton surface blast. That sounds good. One megaton surface blast fallout map, damage map, fallout map. Let's go with the damage map and make it one megaton, and let's go down here and put in Sherman Oaks, California, U.S. And now all we have to do is hit the detonate button, which is red. And looks like it detonates somewhere near Oxnard Street. And let's see, there's the network. Oh no, wouldn't be there. Wouldn't be there. In fact, it blasts out to Burbank actually. So now there went the network. All right, in a moment back to Stephen Quayle. Well Stephen, I really like your map damage setup here. Destroying the network was actually somewhat satisfying. Hitting that red button. You know you could, you know how you could make it even a little better, you need you would need some moving GIFs. But what you have is you have a mushroom cloud, and you show it detonating at the precise place, and then a spreading out, and then you have little red rays that are the radiation. Just a suggestion.
 
 [00:03:15] Stephen Quayle:  
 Yeah, the other thing good about that is you can show the fallout pattern. The fallout pattern would be good too. You could extrapolate
@@ -92,7 +92,7 @@ The fuel rods actually dampen.
 But I'm not using it in different sense of the word. Actually, you know that. In essence, everything is going. You're you efficient. I'm talking fusion. I'm talking the the everything is going into critical mass.
 
 [00:10:56] Art Bell:  
-Yeah, it it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I I don't know why. It's just it's too the magnitude of it is
+Yeah, it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I I don't know why. It's just it's too the magnitude of it is
 
 [00:11:12] Stephen Quayle:  
 Too horrifying.
@@ -125,13 +125,13 @@ And then the deal is U.S. Air Force using that that specific computer program. T
 That's what 35 times the size of Hiroshima Nagasaki, right?
 
 [00:14:42] Stephen Quayle:  
-Well, Hiroshima Nagasaki, there's there's there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. An airburst actually does more damage. The surface burst produces more fallout, and so you know
+Well, Hiroshima Nagasaki, there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. An airburst actually does more damage. The surface burst produces more fallout, and so you know
 
 [00:15:04] Art Bell:  
 I would guess pretty much. How do you kill more people with a surface burst or an airburst?
 
 [00:15:09] Stephen Quayle:  
-Probably in in the the density of population, the the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
+Probably in in the density of population, the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
 
 [00:15:21] Art Bell:  
 Wouldn't it be lower tech to have a surface burst? In other words, go off when you hit the ground.
@@ -578,7 +578,7 @@ At least that was her reply.
 All right, so give it to me straight. I mean, what state do you go in? How do you get yourself in a place where you're able to begin this communication, whether it's your imagination or you know a voice in your head or whatever it is that allows you to communicate with it? What state do you get in to achieve that?
 
 [00:54:29] Bruce Moen:  
-Actually, it's so simple. Art, the hardest thing to do is believe you're doing it. Well, to begin, to begin, it's just a state of relaxation. Okay. I use a a breathing technique just to help a person relax.
+Actually, it's so simple. Art, the hardest thing to do is believe you're doing it. Well, to begin, to begin, it's just a state of relaxation. Okay. I use a breathing technique just to help a person relax.
 
 [00:54:44] Art Bell:  
 Right?
@@ -596,7 +596,7 @@ I would suggest that you first close your eyes and relax,
 Right?
 
 [00:55:06] Bruce Moen:  
-And then I would suggest that you begin to imagine a scene that you and your grandfather are going to be in. That essentially you pretend. Maybe you pretend that you're sitting on the back porch. It's a hot, muggy day. The the grass needs to be cut. You wanna you're gonna have this imaginary conversation with your grandfather. And it's such a hot day, you're gonna give him a cold beer.
+And then I would suggest that you begin to imagine a scene that you and your grandfather are going to be in. That essentially you pretend. Maybe you pretend that you're sitting on the back porch. It's a hot, muggy day. The grass needs to be cut. You wanna you're gonna have this imaginary conversation with your grandfather. And it's such a hot day, you're gonna give him a cold beer.
 
 [00:55:30] Art Bell:  
 That you so it's set and setting.
@@ -650,7 +650,7 @@ Yeah,
 That if I met them on the street here, I'd cross the street to avoid them.
 
 [00:57:53] Art Bell:  
-Well, that's that's close. In other words, you don't always get what you ask for.
+Well, that's close. In other words, you don't always get what you ask for.
 
 [00:57:58] Bruce Moen:  
 Or, or you may ask to contact somebody and not realize this person is very strange. But let me also say that that one of the techniques I teach deals exactly with this particular situation.
@@ -683,7 +683,7 @@ So then you affirm that once that door is open, you might get something you're n
 Yes, and I would say that one's beliefs can can really play into this. Okay. Part of my own afterlife exploration, and and what I've done with that is to work with people who might have who might be described as schizophrenic, people who hear voices, people, and in some cases more than just hear voices, are dealing with exactly the sort of thing you're talking about that that they are essentially in contact with what they perceive to be a demon.
 
 [01:00:40] Art Bell:  
-Right. Well, how why shouldn't I imagine that the people voluntarily or perhaps involuntarily got into the state you're talking about right now, and something got invited in, and now they're going to spend the rest of their life in a a mental hospital. Well,
+Right. Well, how why shouldn't I imagine that the people voluntarily or perhaps involuntarily got into the state you're talking about right now, and something got invited in, and now they're going to spend the rest of their life in a mental hospital. Well,
 
 [01:00:56] Bruce Moen:  
 If they deal with the standard psychiatric methods of treating it, that unfortunately may happen.
@@ -716,7 +716,7 @@ I would I would classify three specific areas in our afterlife. All right, that 
 Yes,
 
 [01:03:47] Bruce Moen:  
-And I'll use the labels that Robert Monroe used from his out-of-body explorations. Not the way I do it, but his labels. He labeled one area something called Focus Twenty Three. He was very generic in his labels. This this afterlife area is an area where people are stuck. These are people who are who have physically died, and through their expectations, their individual beliefs, circumstances of their death, they've gotten stuck in an isolated, self-created reality. You could say trapped in their own dream. The second major area I would describe in our afterlife is one that Monroe called the belief system territories. These are realities created by group beliefs.
+And I'll use the labels that Robert Monroe used from his out-of-body explorations. Not the way I do it, but his labels. He labeled one area something called Focus Twenty Three. He was very generic in his labels. This afterlife area is an area where people are stuck. These are people who are who have physically died, and through their expectations, their individual beliefs, circumstances of their death, they've gotten stuck in an isolated, self-created reality. You could say trapped in their own dream. The second major area I would describe in our afterlife is one that Monroe called the belief system territories. These are realities created by group beliefs.
 
 [01:04:35] Art Bell:  
 The belief system territories, like Catholic beliefs, for example.
@@ -749,7 +749,7 @@ Yes.
 So, is that is that essentially what it boils down to?
 
 [01:10:18] Bruce Moen:  
-Well, we were talking about this this place called the belief system territory.
+Well, we were talking about this place called the belief system territory.
 
 [01:10:23] Art Bell:  
 That's right.
@@ -821,7 +821,7 @@ Or there
 May at least for a short time.
 
 [01:12:41] Bruce Moen:  
-Or there may be no virgins. There may be only terrorists like themselves who are bent on on these heroic acts of horrific terrorism and perpetrating them on the other members of that belief system, territory.
+Or there may be no virgins. There may be only terrorists like themselves who are bent on these heroic acts of horrific terrorism and perpetrating them on the other members of that belief system, territory.
 
 [01:12:55] Art Bell:  
 That'd be more like hell.
@@ -860,7 +860,7 @@ Yes.
 And give me an example of what kind of a conversation you had. I'd be very curious.
 
 [01:14:35] Bruce Moen:  
-Well, as a matter of fact, we can use the example of Thief's Hell. The the dead guy that I interviewed was was someone who had been there and had escaped or had gotten out. He was offered what's called a back door out of hell.
+Well, as a matter of fact, we can use the example of Thief's Hell. The dead guy that I interviewed was was someone who had been there and had escaped or had gotten out. He was offered what's called a back door out of hell.
 
 [01:14:52] Art Bell:  
 Really?
@@ -896,13 +896,13 @@ Mm hmm. In my experience, there is one situation in which that is possible, but 
 Rare.
 
 [01:16:36] Bruce Moen:  
-That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves' Hell. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a a master thief who's who's running a game on him called Innocent Sucker.
+That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves' Hell. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a master thief who's who's running a game on him called Innocent Sucker.
 
 [01:17:24] Art Bell:  
 Oh.
 
 [01:17:25] Bruce Moen:  
-The man at the door is is obviously a master thief who's who's trying to lull him into a false sense of security by acting as a as a bumbling thief.
+The man at the door is is obviously a master thief who's trying to lull him into a false sense of security by acting as a as a bumbling thief.
 
 [01:17:35] Art Bell:  
 Uh huh.
@@ -950,7 +950,7 @@ And then began he could he could see a little light beginning to approach, and a
 So where is he now?
 
 [01:20:16] Bruce Moen:  
-Ah, I'm glad you asked, Art, because the the fellow who encountered him said you have some choices to make. He said you can choose to go back into your hell if you like. He said you can choose to incarnate again in in physical reality if you like, or you could choose to come and work at this place that I work called the Rehabilitation Center in Focus 27, the third major area of our afterlife, which is the choice he made, and it turned out that this Focus 27 place has something called a Rehabilitation Center. This is a place where people who have either through their own efforts escaped their hell, or have been offered a back door out of hell that I've just described by a helper, a place where these people go and learn how to become helpers, learn how to become someone who can go back into a hell.
+Ah, I'm glad you asked, Art, because the fellow who encountered him said you have some choices to make. He said you can choose to go back into your hell if you like. He said you can choose to incarnate again in in physical reality if you like, or you could choose to come and work at this place that I work called the Rehabilitation Center in Focus 27, the third major area of our afterlife, which is the choice he made, and it turned out that this Focus 27 place has something called a Rehabilitation Center. This is a place where people who have either through their own efforts escaped their hell, or have been offered a back door out of hell that I've just described by a helper, a place where these people go and learn how to become helpers, learn how to become someone who can go back into a hell.
 
 [01:21:12] Art Bell:  
 So he became who met him. He became okay.
@@ -977,7 +977,7 @@ Well, then let's do a flip on this. If you if you can get a back door out of hel
 Sure.
 
 [01:21:54] Art Bell:  
-Or the the heavens that people create. Could it be that you get up there and you somehow screw up and drop through a back door that sends you straight down?
+Or the heavens that people create. Could it be that you get up there and you somehow screw up and drop through a back door that sends you straight down?
 
 [01:22:05] Bruce Moen:  
 Straight down, well.
@@ -1067,7 +1067,7 @@ Why?
 If if it's an if it's someone who who essentially says, I really don't know what happens, and I'm choosing not to believe.
 
 [01:29:40] Art Bell:  
-No, that's that's an agnostic.
+No, that's an agnostic.
 
 [01:29:42] Bruce Moen:  
 Okay,
@@ -1106,7 +1106,7 @@ Yes, that's entirely possible.
 Oh, I I hope there's a few people out there tonight listening to that.
 
 [01:30:48] Bruce Moen:  
-And let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's that's what retrieval is for.
+And let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's what retrieval is for.
 
 [01:31:24] Art Bell:  
 Do you think there are angels and demons? That is to say, entities that either were from God or are from God, that are separate from human souls, living or dead.
@@ -1151,7 +1151,7 @@ A lot of people are sending me computer messages suggesting that you are encount
 I would say that that I'm hearing the expression of a very strong belief, and that it's a difficult one to argue against because I if I encounter a deceased person who gives me information that I had no other way of knowing, that I then verify with some physically living person, I would say that you know Occam's razor, the simplest explanation is that's what happened. Someone like you're talking about would say, well, no, what you encountered was a demon who was pretending to be that person only as a way of tricking you into losing your soul.
 
 [01:33:34] Art Bell:  
-That's that's correct, and perhaps coming on the radio and telling these kinds of stories even in order to capture more lost souls.
+That's correct, and perhaps coming on the radio and telling these kinds of stories even in order to capture more lost souls.
 
 [01:33:43] Bruce Moen:  
 Yes, and it's a belief held by many, by many people. In fact, some people who who have attended my workshop have held such beliefs.
@@ -1202,7 +1202,7 @@ It's an interesting world we have right now, and we may not be headed toward thi
 Well, we certainly have had our awareness opened to a number of things that we didn't really know about before, haven't we?
 
 [01:38:15] Art Bell:  
-Yes, yes. But but but as this momentum is underway, there's also this other force that seems to be pressing in very hard right now. That could result in our utter destruction. Yeah. So you think physical destruction? Physical destruction. Yes. Well, which do you think more likely to occur first? The general acceptance of unconditional love as as we pass through this this cloud, opening it all up for us, or utter destruction?
+Yes, yes. But but but as this momentum is underway, there's also this other force that seems to be pressing in very hard right now. That could result in our utter destruction. Yeah. So you think physical destruction? Physical destruction. Yes. Well, which do you think more likely to occur first? The general acceptance of unconditional love as as we pass through this cloud, opening it all up for us, or utter destruction?
 
 [01:38:48] Bruce Moen:  
 Oh, my strongest desire is that that this process we're going through leads us all to understand that. are all members of the same species, we are all members of the same group, and that nuking each other is counterproductive. My money's on unconditional love.
@@ -1220,7 +1220,7 @@ Well, yeah, but a lot of times that's a lousy bet. I I tried that with the NFL, 
 And maybe in maybe in losing, we can still learn more about what it means to experience and express unconditional love to an ever greater degree. And and and aside from that, yeah, we may blow our physical world to bits, but we are more than our physical bodies, in my opinion.
 
 [01:39:55] Art Bell:  
-Yeah, that's that's an interesting road to go down for a second. What? Of course, you've had conversations with the dead, so I was about to ask you what makes you. What is your understanding of the nature of our soul?
+Yeah, that's an interesting road to go down for a second. What? Of course, you've had conversations with the dead, so I was about to ask you what makes you. What is your understanding of the nature of our soul?
 
 [01:40:09] Bruce Moen:  
 Oh, the understanding of the nature of our soul. I would say that that the one you're talking to, this Bruce fellow, is an individual expression of a much larger being that some people might call their greater self, some might call their higher self. Monroe called it his I. There, I call it my disc only because, in my experience, that's how I encountered it. That that I exist as an individual expression of a larger being, and that even though I'm not aware, typically of that larger being, I and it are really the same being.
@@ -1283,7 +1283,7 @@ Yes, she was.
 Go to the air force. You're in processing for a while. You don't talk to anybody.
 
 [01:42:35] Bruce Moen:  
-And in in her specific case, she had carried along with her some of the the habits of her physical life, namely some of the the habits of disease and discomfort, pain that she had in her physical life, and a lot of what she was dealing with was sort of unlearning those habits.
+And in in her specific case, she had carried along with her some of the habits of her physical life, namely some of the habits of disease and discomfort, pain that she had in her physical life, and a lot of what she was dealing with was sort of unlearning those habits.
 
 [01:42:53] Art Bell:  
 Gotcha.
@@ -1301,7 +1301,7 @@ Yep.
 And a lot of people wonder over there on the other side, what kind of condition we're in.
 
 [01:43:28] Bruce Moen:  
-I would say that for some people in that condition, they carry at least temporarily the habit of the of the wrecked body, if you will. But that there is a a place that I've explored and a number of people have explored in our afterlife in this third area called Focus Twenty Seven by Monroe.
+I would say that for some people in that condition, they carry at least temporarily the habit of the of the wrecked body, if you will. But that there is a place that I've explored and a number of people have explored in our afterlife in this third area called Focus Twenty Seven by Monroe.
 
 [01:43:49] Art Bell:  
 Right.
@@ -1343,7 +1343,7 @@ I haven't found him in my explorations.
 No, huh?
 
 [01:49:07] Bruce Moen:  
-No. Each of the hells I talked about earlier appears to have sort of a a corporate climber who aspires to be the biggest and the best, and and that's the one that's the the devil or the Satan of that hell.
+No. Each of the hells I talked about earlier appears to have sort of a corporate climber who aspires to be the biggest and the best, and and that's the one that's the the devil or the Satan of that hell.
 
 [01:49:27] Art Bell:  
 So, in a sense, then, the creator or the God force is the architect of both heaven and hell, as you have described it.
@@ -1385,7 +1385,7 @@ Ah, that's the third one.
 That's. Oh, I'm getting all. See, I've got them listed here, and I looked at the the last and then the first, figuring. Okay,
 
 [01:51:04] Bruce Moen:  
-The the second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
+The the second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
 
 [01:51:31] Art Bell:  
 All right.
@@ -1502,7 +1502,7 @@ Okay.
 And it was kind of an emotional reunion. Still skeptical, and then she asked me if I would just follow her somewhere. And all of a sudden, I'm in territory that you know this wasn't my plan. I didn't have the intention to follow anybody.
 
 [02:01:18] Art Bell:  
-Yeah, this is this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words, the unexpected, something unexpected that suddenly enters into the the scene. That happened to you?
+Yeah, this is this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words, the unexpected, something unexpected that suddenly enters into the scene. That happened to you?
 
 [02:01:39] Caller 1 (Jenny):  
 Yes. And so I decided to follow her. Why not? My thinking was, well, if I am making this up, so what? Let's let's just follow.
@@ -1664,7 +1664,7 @@ Well, in in a little bit of experience I have with such things, I would say that
 Sounds a little communal.
 
 [02:14:33] Bruce Moen:  
-Yeah. As I said before, this this focus twenty seven place, a place where no one forces their will or beliefs on another person. In such an encounter, people who've gotten to that place in our afterlife are the kind of people who would not force their will on their previous mate. Each person would be allowed by the other to do as as they themselves seem best fit.
+Yeah. As I said before, this focus twenty seven place, a place where no one forces their will or beliefs on another person. In such an encounter, people who've gotten to that place in our afterlife are the kind of people who would not force their will on their previous mate. Each person would be allowed by the other to do as as they themselves seem best fit.
 
 [02:15:01] Art Bell:  
 Okay, east of the Rockies, you're on the air with Bruce Moen. Hello.
@@ -1700,7 +1700,7 @@ Or what I found out later was what this was. I watched this movie called Doctor 
 Oh,
 
 [02:18:08] Caller 3:  
-And that's that's when 10 years later I seen the movie art, and that's when it it hit me like a ton of bricks. I thought, my God,
+And that's when 10 years later I seen the movie art, and that's when it it hit me like a ton of bricks. I thought, my God,
 
 [02:18:15] Art Bell:  
 Got you.
@@ -1787,7 +1787,7 @@ It's an odd name, but these essentially were a group of beings who claimed to li
 Would you go as far as say, like a hive mentality?
 
 [02:22:40] Bruce Moen:  
-Yes, and and I would say that that my understanding of what telepathic meant was was very very thin and watery compared to what it's really like. These individuals essentially, because of the the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
+Yes, and and I would say that that my understanding of what telepathic meant was was very very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
 
 [02:23:26] Art Bell:  
 There are going to be a lot of people, Bruce, who are going to want to know more about what you do. We have an obvious link on our website to your website. That would be a beginning point. You have books. We also have a link that would take people to like `amazon.com` or whatever, and they can get your books. Or do you have an email address that you would care to give out? Think hard before you do that.

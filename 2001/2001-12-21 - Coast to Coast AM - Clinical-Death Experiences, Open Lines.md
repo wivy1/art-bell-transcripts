@@ -97,7 +97,7 @@ You know, that's a lot to understand for a dead baby.
 I know.
 
 [00:35:50] Art Bell:  
-Ah, I'm just-you know-I'm kidding with you a little bit. Oh, I mean, that is incredible. That I-I've never talked to anybody who had died at birth was more likely born dead. Do you have any idea what condition it was that caused?
+Ah, I'm just-you know-I'm kidding with you a little bit. Oh, I mean, that is incredible. That I've never talked to anybody who had died at birth was more likely born dead. Do you have any idea what condition it was that caused?
 
 [00:36:06] Caller 1:  
 Well, it's very odd. My mother was torn up having her first baby. She had a twin still, and we believe it's another. That's a whole other show. But there was a lot of scar tissue, and when I was coming through the birth canal two and a half years later, I couldn't fit, and I had to use ether on my mom at the last minute.
@@ -1417,7 +1417,7 @@ But she had a profound hypothermia, and with even with just a few degrees of hyp
 Had profound hypothermia. Profound, indeed,
 
 [02:16:33] Caller 15:  
-Yes. And she was on what I assume was cardiopulmonary bypass with low blood pressure. I, I'm not sure that her body was completely drained of the blood.
+Yes. And she was on what I assume was cardiopulmonary bypass with low blood pressure. I'm not sure that her body was completely drained of the blood.
 
 [02:16:43] Art Bell:  
 Well, they said completely drained. Actually, completely drained. It was the only way, apparently, to get the, you know, the bulge of the aneurysm to recede. So they said they actually took all the blood out. I mean, this is not, yeah, it's amazing, right? So that means there was nothing pumping any oxygen whatsoever to the brain. Zero oxygen.
@@ -1729,7 +1729,7 @@ Well. Well, listen, I respect Doctor Kaku a very great deal, but I said earlier 
 If he was right, though, imagine how many people have been watching their own autopsies.
 
 [02:46:01] Art Bell:  
-Yeah, I said that. If he would be right, it would be the biggest horror story of all time. It would be like you you'd know you were being wheeled into the morgue, and you know now we're gonna drain the juice.
+Yeah, I said that. If he would be right, it would be the biggest horror story of all time. It would be like you'd know you were being wheeled into the morgue, and you know now we're gonna drain the juice.
 
 [02:46:14] Caller 18:  
 No, no, not that.

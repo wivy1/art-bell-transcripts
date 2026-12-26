@@ -77,7 +77,7 @@ Oh yeah, it wasn't all that powerful. I mean, it was. I mean, I used clothes han
 Couple of kilowatts. Okay.
 
 [00:12:37] Michael Marcum:  
-Yeah. And I had I had no way to measure the the laser power, but it was it was hot enough. I mean, it was it was hot enough to where it lowered the resistance of the air to get an arc started. So,
+Yeah. And I had I had no way to measure the laser power, but it was it was hot enough. I mean, it was it was hot enough to where it lowered the resistance of the air to get an arc started. So,
 
 [00:12:46] Art Bell:  
 And that arc was about how big?
@@ -89,7 +89,7 @@ Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longe
 All right. Now, with that early experiment, Mike, was there that little thing appearing above the the Jacob's ladder?
 
 [00:13:13] Michael Marcum:  
-Yeah, it didn't exactly work as I expected it would. Basically, what happened was when I fired the the laser, the spark stuck where the laser was, and right above it there was like a little shimmering, like shimmering mirage effect, like anything, like a like a road in the desert, I guess you could say.
+Yeah, it didn't exactly work as I expected it would. Basically, what happened was when I fired the laser, the spark stuck where the laser was, and right above it there was like a little shimmering, like shimmering mirage effect, like anything, like a like a road in the desert, I guess you could say.
 
 [00:13:32] Art Bell:  
 Sure.
@@ -110,7 +110,7 @@ Toss a screw into
 The little circular shimmering thing.
 
 [00:14:05] Art Bell:  
-It was above the the ladder.
+It was above the ladder.
 
 [00:14:08] Michael Marcum:  
 Yeah, I mean, it was almost I almost didn't notice it. I mean, basically, it's so it was almost invisible. So, but anyhow, I tossed it in there, and the screw disappeared. And then, roughly half a second later or so, it reappeared where it would normally be landing.
@@ -428,7 +428,7 @@ Okay. Well, tell me when you is and. Let's see where to go. Slow down, Art. You 
 Yeah, and I couldn't use clothes hanger wire for that because it would simply melt the wire. Because it was too much. Yeah, I mean, it was at well volts at several amps. So.
 
 [00:27:02] Art Bell:  
-Okay, so what are you using now for the the ladder?
+Okay, so what are you using now for the ladder?
 
 [00:27:05] Michael Marcum:  
 I think it was like a half-inch metal rod. So.
@@ -443,7 +443,7 @@ Aluminum. So yeah. Yeah,
 Good idea. Okay. What about laser? Did you still fire it with a laser?
 
 [00:27:19] Michael Marcum:  
-Well, that's that's another thing too. Basically, well, what I ended up doing is I ended up rebuilding the the the CD laser, I guess you could say. Actually, what I did is ended up starting another one. Just got another CD player. So.
+Well, that's another thing too. Basically, well, what I ended up doing is I ended up rebuilding the the the CD laser, I guess you could say. Actually, what I did is ended up starting another one. Just got another CD player. So.
 
 [00:27:36] Art Bell:  
 Yeah, they're cheap.
@@ -644,13 +644,13 @@ Turns
 Through experience.
 
 [00:43:38] Art Bell:  
-Yeah, and so at this point, you you're out of jail. You want to build something even bigger and better. And there was a good aspect of your being on the show. I mean, you got donations, you got money from people, and help from people. You got some. I believe you got some transformers, right?
+Yeah, and so at this point, you're out of jail. You want to build something even bigger and better. And there was a good aspect of your being on the show. I mean, you got donations, you got money from people, and help from people. You got some. I believe you got some transformers, right?
 
 [00:44:00] Michael Marcum:  
 Yeah, yeah. Well, transformer lamination, so I could build my own. So right,
 
 [00:44:06] Art Bell:  
-Right. That's that's a lot of help, actually.
+Right. That's a lot of help, actually.
 
 [00:44:09] Michael Marcum:  
 Yeah, I mean, actually, yeah. I mean, I got I got some money out of it, but most of it was actually equipment. And
@@ -986,7 +986,7 @@ Yeah, and actually, I was actually getting video of these all this stuff, so.
 So you have that video.
 
 [00:55:34] Michael Marcum:  
-Well, that's well, that's what sucks. We'll we'll get to that part eventually, but.
+Well, that's well, that's what sucks. We'll get to that part eventually, but.
 
 [00:55:39] Art Bell:  
 All right. Anyway, you were getting video of it, and you were tossing these animals through. How how big was this thing at this point?
@@ -1052,7 +1052,7 @@ Obviously, that stuff's not going to run. So
 No, no. But where where did it show up?
 
 [00:58:36] Michael Marcum:  
-Same place. I mean, the small scale, the the low power tests, basically anywhere from a few feet to a few yards from where they disappeared.
+Same place. I mean, the small scale, the low power tests, basically anywhere from a few feet to a few yards from where they disappeared.
 
 [00:58:44] Art Bell:  
 So so the higher the voltage and power, the further away they would they would go.
@@ -1082,7 +1082,7 @@ Okay, can you hear me now?
 I can. Yeah, I hear you fine. it just eliminates the popping. Okay. all right. So now here we are. You're experimenting with animals. they're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
 
 [01:04:40] Michael Marcum:  
-Yeah, I mean, yeah, I mean, the the low power tests-they were actually, well, they weren't just stopping once, like disappear in the in the the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
+Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
 
 [01:05:01] Art Bell:  
 Well, when did you begin considering? I remember interviewing you, and you were considering yourself. you were considering trying this thing yourself, and that's how kind of what I last remember, and that's why I thought you were dead.
@@ -1142,7 +1142,7 @@ Yep, I ended up just crawling on top of the bucket. So.
 Yeah. And and how long did you sit there and think about it before you jumped?
 
 [01:08:35] Michael Marcum:  
-Well, that's that's the thing. I figured I figured if I'd think about too long, I'm going to chicken out here. I mean, normally, like at the like I said, I had almost infinite risk tolerance at the time. I mean, somebody dare me to do something, no matter what it was, I'd probably do it.
+Well, that's the thing. I figured I figured if I'd think about too long, I'm going to chicken out here. I mean, normally, like at the like I said, I had almost infinite risk tolerance at the time. I mean, somebody dare me to do something, no matter what it was, I'd probably do it.
 
 [01:08:50] Art Bell:  
 So.
@@ -1217,7 +1217,7 @@ So. And where were you? I mean, when you woke up, what were you on the ground? W
 Yeah, I was on the ground, basically in the middle of a field. So.
 
 [01:12:10] Art Bell:  
-Oh, that's that's actually at least lucky, I guess. Middle of a field.
+Oh, that's actually at least lucky, I guess. Middle of a field.
 
 [01:12:14] Michael Marcum:  
 Well, yeah. I mean, I guess it rides the Earth's gravitational field, so I don't I don't end up in space. So, which was basically one of my other concerns if I tried to leave too far. So.
@@ -1247,7 +1247,7 @@ This is all the time I thought you were dead.
 Well, from everybody else's point of view, for two years I didn't exist. I mean, if you if you basically do a social security search on me, for two years they won't be a peep.
 
 [01:13:53] Art Bell:  
-Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. so I, where to pick up on the story? All right. So now you're you're slowly beginning to remember. but at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
+Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. so I, where to pick up on the story? All right. So now you're slowly beginning to remember. but at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
 
 [01:14:29] Michael Marcum:  
 Yeah, eventually. Well, it's like it's like okay. Well, I just well, it's in the middle of a field. I figured okay, just maintain one direction. Eventually, you'll hit a road. Well, at least if I get a road, I'll have some idea where I am. Well, and what? Basically, long story short, I ended up meandering my way to Fairfield, which is well, it's not exactly a small town. It's just north of Cincinnati. So
@@ -1479,7 +1479,7 @@ In a small town in the middle of western Tokyo, there sits a patch of green. It'
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [01:39:48] Art Bell:  
-All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were you were building up to it, right?
+All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were you were building up to it, right?
 
 [01:40:50] Michael Marcum:  
 Well, that's the thing. I kind of after all the publicity, I basically the only people that knew about it is the people that donated. So I never told anybody else, not the people at work, nobody. So.
@@ -1608,7 +1608,7 @@ I haven't really looked into that. I mean, I've heard of basically. I've heard o
 What would really bother me is to lose you. I mean, really lose you. I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
 
 [01:47:37] Michael Marcum:  
-No, that's that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
+No, that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
 
 [01:48:09] Art Bell:  
 You know, I've got to say that even going forward in hops, going forward in hops, and holding your youth at the same time-if you didn't have to end up with a headache, no idea, and in the middle of a field somewhere-would be pretty cool.
@@ -1689,7 +1689,7 @@ Yes, I know you don't have a book to sell, right?
 Yeah, I don't. I. It's like I've never. That's one. That's my weak thing on the technical side. I'm a I'm a math and science guy, but as far as basically the English side of it, when I was in college, I barely passed that.
 
 [01:51:29] Art Bell:  
-All right. Here's here's what I recommend, Mike. Seriously, there will be a lot of people who would be willing to ghost author for you or co-author for you. So, in other words, you could, in detail, with drawings that. if you can remember, of the equipment, the warehouse, the whole thing, everything that's happened, beginning to end, as you've told it on this story, on this show rather, but in more detail, and write a book. I, I recommend you do it. Now, I'm not sure how we connect.
+All right. Here's what I recommend, Mike. Seriously, there will be a lot of people who would be willing to ghost author for you or co-author for you. So, in other words, you could, in detail, with drawings that. if you can remember, of the equipment, the warehouse, the whole thing, everything that's happened, beginning to end, as you've told it on this story, on this show rather, but in more detail, and write a book. I, I recommend you do it. Now, I'm not sure how we connect.
 
 [01:52:04] Michael Marcum:  
 I remember Stephen. Well, I did remember Stephen Hawking's publisher said every formula, including you, including this, is going to cut your sales in half.
@@ -2760,7 +2760,7 @@ If you went back to the day before you built it, well, well,
 Here's the thing about going backwards in time. I mean, this is why even theoretical physicists basically say you can't go backwards in time. For one, it violates every conservation law basically there is because well, you can go back and meet yourself and then do that an infinite number of times. That's a lot of free. Basically, that's a lot of mass energy from nowhere.
 
 [02:55:26] Art Bell:  
-Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I like the idea of a a book, but in terms of your actual experimentation, on the one hand you could say I'm done, I don't want to die. On the other hand you could say, I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better.
+Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I like the idea of a book, but in terms of your actual experimentation, on the one hand you could say I'm done, I don't want to die. On the other hand you could say, I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better.
 
 [02:56:00] Michael Marcum:  
 Well, I don't know about bigger. I mean, that was pretty. The last one was pretty big, and I did basically. There was like a oh geez, there was like probably four or five years worth of experimentation I could do with that before I decided to basically I want to get learn all I can. I mean, it's kind of like building a bigger and bigger particle accelerator. You don't. You want to basically milk it for all it's worth before you go build a bigger one. So,
@@ -2781,7 +2781,7 @@ Yeah, I just wanted to know: Do you really think it's time or probability states
 Mike, you have any comments on that?
 
 [02:56:51] Michael Marcum:  
-Well, I'm kind of. If you ever read those books by Brian Greene, he has like four of them on quantum physics and all that. My, my. This is just my personal view. My personal view is basically the future is actually every possible future exists simultaneously. We just can't see it. That's that's how I look at it.
+Well, I'm kind of. If you ever read those books by Brian Greene, he has like four of them on quantum physics and all that. My, my. This is just my personal view. My personal view is basically the future is actually every possible future exists simultaneously. We just can't see it. That's how I look at it.
 
 [02:57:09] Art Bell:  
 All right, well, Mike, you know it's been a pleasure knowing you all these years, decades now. And don't fry yourself alive, but on the other hand, don't give up because we need people like you. No,

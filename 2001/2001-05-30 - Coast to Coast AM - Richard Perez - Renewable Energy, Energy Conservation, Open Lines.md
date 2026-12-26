@@ -1670,7 +1670,7 @@ I can tell you this: it is a it's a big feeling of freedom to be free from the p
 I suffered with anxiety.
 
 [01:51:28] Art Bell:  
-Wait, wait, Lucinda. That was an inappropriate manner to begin this commercial set, so we're going to have to do it again. I don't know. Ah, computers. This was the fault of this computer. Now I'm telling you, the computer is beginning to gain on me. We're we're having a little contest. My fault, computer's fault. Lately, it's been more the computer's fault than mine, and so I'm beginning to wonder about this machine.
+Wait, wait, Lucinda. That was an inappropriate manner to begin this commercial set, so we're going to have to do it again. I don't know. Ah, computers. This was the fault of this computer. Now I'm telling you, the computer is beginning to gain on me. We're having a little contest. My fault, computer's fault. Lately, it's been more the computer's fault than mine, and so I'm beginning to wonder about this machine.
 
 [01:52:01] Art Bell:  
 Richard Perez is here from Home Power Magazine. He's been doing this since '87, November of '87. He's got a magazine that comes out bi-monthly, and you can order it. I'll give you the 800 number, or you can get it free on the web. The whole thing is published free on the web. If you don't have the web, then obviously getting the magazine. In fact, even if you do have the web, you might want to support them. But it's free. Sounds like a really good investment either way.
@@ -3257,7 +3257,7 @@ You're safe at least for a couple of days.
 I think that whoever introduced this device wouldn't live until noon. I mean, they'd introduce it like at nine o'clock in the morning or something. Big press conference, right? And by noon, they'd have a heart attack or a stroke.
 
 [03:17:53] Art Bell:  
-Ah, 'tis. Good morning, everybody. Yes, there'd be a press conference by nine o'clock in the morning. So in a pinstripe suit, would get up and he'd unveil, pull this veil off this free energy machine, and by noon he'd be out of it. He'd he'd be dreaming permanently. Also, his body would be thrown in a mass burial pit along with the guy who invented the water-using carburetor and a couple. A couple of other guys that have gone the same way. East of the Rockies, you're on the air. Hello.
+Ah, 'tis. Good morning, everybody. Yes, there'd be a press conference by nine o'clock in the morning. So in a pinstripe suit, would get up and he'd unveil, pull this veil off this free energy machine, and by noon he'd be out of it. He'd be dreaming permanently. Also, his body would be thrown in a mass burial pit along with the guy who invented the water-using carburetor and a couple. A couple of other guys that have gone the same way. East of the Rockies, you're on the air. Hello.
 
 [03:18:31] Caller 35:  
 Hi. Oh, wow, Art, I got through.
@@ -3557,7 +3557,7 @@ Yes.
 If I mean I know that we're all create you know we all have electricity going through us, and that when you die that if if it can keep its form or it can still mutate or would it dissipate?
 
 [03:27:52] Art Bell:  
-There are a lot of women who tell the story that you're now telling. They just they a lot of women don't want to talk about it publicly. You're you're rare.
+There are a lot of women who tell the story that you're now telling. They just they a lot of women don't want to talk about it publicly. You're rare.
 
 [03:28:04] Caller 37:  
 But it wasn't an orgasm.

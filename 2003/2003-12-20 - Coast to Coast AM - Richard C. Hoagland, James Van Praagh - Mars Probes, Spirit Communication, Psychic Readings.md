@@ -2480,7 +2480,7 @@ I guess you know, yeah, we can measure by the society that we live in. This, yea
 Or it could be genetic. It could just simply be that women are- I don't know- more likely to have time to think of esoteric things.
 
 [02:33:53] James Van Praagh:  
-Maybe because they give birth, also. Well, they- they're wired that way.
+Maybe because they give birth, also. Well, they're wired that way.
 
 [02:33:58] Art Bell:  
 Maybe.

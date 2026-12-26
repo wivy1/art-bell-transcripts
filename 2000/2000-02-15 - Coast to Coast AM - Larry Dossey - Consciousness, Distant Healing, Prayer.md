@@ -281,7 +281,7 @@ Don't pray to a personal god; they don't have that concept.
 That's right.
 
 [00:37:11] Larry Dossey:  
-But Buddhist prayer works just fine. So, what do you do with this this evidence? Here, you have you know groups that are at the opposite end of the theological spectrum. Both of their prayers work, and so this has caused a lot of Christians a tremendous amount of worry.
+But Buddhist prayer works just fine. So, what do you do with this evidence? Here, you have you know groups that are at the opposite end of the theological spectrum. Both of their prayers work, and so this has caused a lot of Christians a tremendous amount of worry.
 
 [00:37:30] Art Bell:  
 I'm sure it has.
@@ -372,7 +372,7 @@ Well, there are all kinds of as you pursue trying to answer that question about 
 I know.
 
 [00:46:23] Art Bell:  
-And they're serious, and they're real. They're as real as anything you can imagine, and that would seem to indicate that's that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
+And they're serious, and they're real. They're as real as anything you can imagine, and that would seem to indicate that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
 
 [00:46:41] Larry Dossey:  
 And I would emphasize also, Art, that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what what we call visitations following the death of a spouse.
@@ -1595,7 +1595,7 @@ Okay. Even in the New Testament, it states if a man has the the you know the bel
 It sure is.
 
 [02:16:00] Caller 15:  
-You have guests on. You you've done your Antichrist show.
+You have guests on. You've done your Antichrist show.
 
 [02:16:04] Art Bell:  
 Oh, I have guests all over the spectrum, sir. I mean, I mean, all over the spectrum.
@@ -1811,7 +1811,7 @@ Touch subjects that nobody else wants to mess with.
 I know.
 
 [02:25:38] Caller 19 (Christopher):  
-Wants to mess with, but your last caller about healing. I, I'm not a healer or anything, but I, I've been called to to set up this place to to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
+Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to to set up this place to to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
 
 [02:26:09] Art Bell:  
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.

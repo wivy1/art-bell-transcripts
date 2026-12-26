@@ -502,7 +502,7 @@ And so you could come up with the Same aluminum, but different atomic structure,
 Right. Right.
 
 [00:50:19] Art Bell:  
-Yeah, anything's possible. I I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a we've got a a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
+Yeah, anything's possible. I I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
 
 [00:51:18] Caller 11 (Dave):  
 Hi.
@@ -528,13 +528,13 @@ Well, you would think so, and you would think the elements would be identical.
 So on Earth, it should be identical to aluminum 1100, like you're saying. But when you go to Russia, regarding another topic, don't go near Chernobyl. Oh no! Yeah, there's 200 tons of uranium reactor fuel that's been melted into glass, and it's just like a heart of a monster, man. If you go near there, and that sarcophagus collapses, yeah.
 
 [00:51:58] Art Bell:  
-Did you happen to see the the coverage on this last Sunday of Russia?
+Did you happen to see the coverage on this last Sunday of Russia?
 
 [00:52:03] Caller 11 (Dave):  
 No, I didn't. But I've been doing some work in that, and it's just appalling what's going on over there. There's incredible things that. I mean, the Chernobyl disaster. Just a little bit of that information is starting to leak out.
 
 [00:52:15] Art Bell:  
-They should have had a a revolution already there. Yeah,
+They should have had a revolution already there. Yeah,
 
 [00:52:18] Caller 11 (Dave):  
 They
@@ -1107,7 +1107,7 @@ Yeah,
 Would you run it or not?
 
 [01:16:25] Caller 20 (Patrick):  
-I think I I would, but first of all, I think this this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
+I think I I would, but first of all, I think this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
 
 [01:16:47] Art Bell:  
 Yes, I am.
@@ -1131,7 +1131,7 @@ Right.
 Do you?
 
 [01:17:03] Caller 20 (Patrick):  
-No, I do not, and I, I'm aware of that. It's one thing I would, I would wonder about. I know they've been reporting that there were two two suicide notes that he left.
+No, I do not, and I'm aware of that. It's one thing I would, I would wonder about. I know they've been reporting that there were two two suicide notes that he left.
 
 [01:17:15] Art Bell:  
 Right. One for the enlisted men.
@@ -1140,7 +1140,7 @@ Right. One for the enlisted men.
 Right, and then, and of which a part has been made public. Right. The other one hasn't been read from at all, or hasn't hasn't been made public. One thing I would like to know is whether those notes were were written in his own handwriting, or whether, on the other hand, they were typed, or perhaps written out in all caps, something like that. And if they were typed, were they signed? I mean, I would certainly be satisfied if you know if it was clear that they were written in his own handwriting.
 
 [01:17:45] Art Bell:  
-Well, what would make me suspicious is if we found in one of them a paragraph that said, "And by the way, I cannot believe the innocence of the Clintons." Look, thank you. I have no reason to believe it's anything but a suicide. Now, what I am slightly suspicious about is that there may be more to it, folks, than than we have been led to believe. In other words, there may be reasons beyond the the medals that he wore. I am going to screen some calls between now and the end of the news at the top of the hour. Again, referring to the 60 Minutes piece on the Turner diaries by Dr. William Pierce, a Ph.D., a physicist, a man who has written virtually the bible for the extreme right wing politically in America. is regarded that way. A man who believes that we should get rid of all the blacks, Hispanics, and Jews, and get back the America we lost. A man who believes that America is disintegrating because of racial mixing. What I would like is somebody who agrees with Mr. Pierce. And so, if you agree with Mr. Pierce and these two statements that I just gave you, that are attributed to him, call me at area code 702-727-1222. If you sincerely agree, if you are a student of the Turner Diaries, then I want to hear from you. Everybody else, hold off on that line. I'm going to be screening calls during the news to get somebody willing to argue in a debate. Somebody who agrees with the Turner Diaries. If that's you, call me now at 702-727-1222, and we will have a debate. Be right back.
+Well, what would make me suspicious is if we found in one of them a paragraph that said, "And by the way, I cannot believe the innocence of the Clintons." Look, thank you. I have no reason to believe it's anything but a suicide. Now, what I am slightly suspicious about is that there may be more to it, folks, than than we have been led to believe. In other words, there may be reasons beyond the medals that he wore. I am going to screen some calls between now and the end of the news at the top of the hour. Again, referring to the 60 Minutes piece on the Turner diaries by Dr. William Pierce, a Ph.D., a physicist, a man who has written virtually the bible for the extreme right wing politically in America. is regarded that way. A man who believes that we should get rid of all the blacks, Hispanics, and Jews, and get back the America we lost. A man who believes that America is disintegrating because of racial mixing. What I would like is somebody who agrees with Mr. Pierce. And so, if you agree with Mr. Pierce and these two statements that I just gave you, that are attributed to him, call me at area code 702-727-1222. If you sincerely agree, if you are a student of the Turner Diaries, then I want to hear from you. Everybody else, hold off on that line. I'm going to be screening calls during the news to get somebody willing to argue in a debate. Somebody who agrees with the Turner Diaries. If that's you, call me now at 702-727-1222, and we will have a debate. Be right back.
 
 [01:20:41] Art Bell:  
 It is indeed. I'm Art Bell, and we're still looking for somebody. I've had many wannabes, but nobody who actually wants to argue the point. Sixteen minutes. Did a big piece on the Turner Diaries. Dr. William Pierce. They interviewed Dr. Pierce. The Turner Diaries are coming out once again. Turner Diaries are a collection of well, it's kind of a. Actually, it's a fiction that, unfortunately, today appears to have become reality with the explosion in Oklahoma City. At any rate, Doctor Pierce Sunday said that or agreed that his philosophy basically says that we have got to get rid of the blacks, Hispanics, and Jews and get back the America we have lost. Quoting 60 Minutes, he believes that America is disintegrating because of racial mixing. Do you agree with that? If you agree with that, call me at area code 702-727-1222. If you don't agree with that, don't call me on that number, because you'll just be wasting your money. I'm looking for somebody who basically agrees with those incredible tenets. If I find that person, we will do a debate. And for this purpose, I am screening calls, so it'd be an absolute waste of your money to call that number otherwise. But if you agree with those statements, call now 702-727-1222. If you disagree, any other number will do. So in a moment, I think we'll have ourselves a little debate on that exact topic
@@ -1533,7 +1533,7 @@ What changed it?
 Yeah, I'm curious too.
 
 [01:36:59] Caller 23 (Douglas):  
-I came to the Los Angeles area and saw how basically governments are disproportionately staffed. If you go into the United States District Court, for example, in Los Angeles for the Central District, it's almost all black women. If you go into other courts in Los Angeles, you'll find they're disproportionately staffed by black women, sometimes other minority groups, who seem to be in clusters. This is part of the group think. This is part of the herd instinct, and it's not healthy. You also find out that when you have bad policies in government, they're widely followed by these people who don't stand up and think for themselves. And I can give you one good example: car insurance. That a lot of less intelligent people tend to be more inclined to buy the insurance if they can afford it, if they can barely afford it, and they're they are insurance poor for that reason. What actually poor people do not need car insurance because if poor people get in a car wreck, all they have to do is do a bankruptcy, and they don't have to pay the the judgment anyway. This simple truth is not understood. They think that they're smart to buy insurance. is only smartly purchased by people who have assets they can lose by bankruptcy.
+I came to the Los Angeles area and saw how basically governments are disproportionately staffed. If you go into the United States District Court, for example, in Los Angeles for the Central District, it's almost all black women. If you go into other courts in Los Angeles, you'll find they're disproportionately staffed by black women, sometimes other minority groups, who seem to be in clusters. This is part of the group think. This is part of the herd instinct, and it's not healthy. You also find out that when you have bad policies in government, they're widely followed by these people who don't stand up and think for themselves. And I can give you one good example: car insurance. That a lot of less intelligent people tend to be more inclined to buy the insurance if they can afford it, if they can barely afford it, and they're they are insurance poor for that reason. What actually poor people do not need car insurance because if poor people get in a car wreck, all they have to do is do a bankruptcy, and they don't have to pay the judgment anyway. This simple truth is not understood. They think that they're smart to buy insurance. is only smartly purchased by people who have assets they can lose by bankruptcy.
 
 [01:38:21] Caller 24 (Curtis):  
 Yeah, but this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can they can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
@@ -1698,7 +1698,7 @@ Then go watch it again because, in fact, in fact, that's what 16 Minutes said. I
 Well, I I don't agree with that.
 
 [01:45:04] Art Bell:  
-Well, do you agree that there should not be a a racial mixture that the races should not mix?
+Well, do you agree that there should not be a racial mixture that the races should not mix?
 
 [01:45:13] Caller 26 (Paul):  
 I guess half of me should go back to Ireland, the other half should go back to Germany. No,
@@ -2055,7 +2055,7 @@ Think I know of.
 I heard everybody talk, and it was like I look at all the other ethnic groups in America, and they talk about themselves. You know, Cinco de Mayo or Martin Luther King Day. It's like we, the black people in America, they are a people. The Mexican Americans, they are a people. Their own culture. You know, I don't see anybody in the white community saying we are a people. We have, you know, we have to recognize that. You know, we are a people in this country, whether we like it or not, and just trying to just pass it off as an individual thing. Like, well, I'm just a white individual. I've got nothing to do with anybody else except her on an individual basis. Why every other culture runs around saying we are a people? I think that's insane, and I think that's what's bringing this country down. And it's not being against anybody, in my view.
 
 [02:06:08] Art Bell:  
-All right. Well, look, there is nothing wrong with being proud of your race. Nothing wrong with it. I'm very happy being a white person. I don't have a problem with that. What I do have a problem with is the hatred in this country right now. There's more of it, not less. That's what the the last couple of hours showed. And sadly, I could have gone on and on and on. Believe me, I could have gone on. There's so much hatred. There's more, not less. We are supposed to be. advancing and raising our consciousness in this country. I see. I'm sorry. Evidence that it's going the other way. What I call the quickening. And if the last two hours didn't prove it, I don't know what will. First time caller line. You're on the air. Hello.
+All right. Well, look, there is nothing wrong with being proud of your race. Nothing wrong with it. I'm very happy being a white person. I don't have a problem with that. What I do have a problem with is the hatred in this country right now. There's more of it, not less. That's what the last couple of hours showed. And sadly, I could have gone on and on and on. Believe me, I could have gone on. There's so much hatred. There's more, not less. We are supposed to be. advancing and raising our consciousness in this country. I see. I'm sorry. Evidence that it's going the other way. What I call the quickening. And if the last two hours didn't prove it, I don't know what will. First time caller line. You're on the air. Hello.
 
 [02:07:06] Caller 32 (Beverly):  
 Hello.
@@ -2384,7 +2384,7 @@ Well, Art, you know, there are people out there that make big bucks when they fi
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but
 
 [02:21:46] Caller 35 (Leonard):  
-It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the the the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
+It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
 
 [02:22:44] Art Bell:  
 Yeah,
@@ -2464,7 +2464,7 @@ Well, I got a lot of Indian blood in me, and the guy you had on earlier, I think
 And
 
 [02:24:51] Caller 38 (Claude):  
-He had mentioned the name of Yahweh. Well, I I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
+He had mentioned the name of Yahweh. Well, I I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
 
 [02:26:04] Art Bell:  
 Right, sir. Thank you. Yeah. Well, I suppose when it all comes down. It'll all run red in the same puddle. I wonder if that'll mean anything to anybody. Used to the Rockies, you're on the air. Hello.
@@ -2565,7 +2565,7 @@ Do you know about the committee to vote down, initiative twenty four?
 I've heard of it. Yes.
 
 [02:31:08] Caller 40 (Elizabeth):  
-He made a coalition of the right wing and the left wing, and it's called something like the committee to to vote down silly politicians who just want to grab our power committee or something like that. It's really funny, but I mean, he did he did something quite remarkable.
+He made a coalition of the right wing and the left wing, and it's called something like the committee to vote down silly politicians who just want to grab our power committee or something like that. It's really funny, but I mean, he did he did something quite remarkable.
 
 [02:31:24] Art Bell:  
 Well, maybe you'll get reinstated if you keep saying nice things. West of the Rockies, you're on the air. Hi.

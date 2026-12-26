@@ -397,7 +397,7 @@ I mean, it's wild. Press F2 again. That's not so outrageous, is it?
 Oh no, not at all. Not at all. No, no, because they're just mental states, mental and physical states, and we're looking here at changing those states. Whether we can do it in any of those things in terms of the arm implants, maybe, maybe not, but certainly in terms of brain implants later on.
 
 [00:31:28] Art Bell:  
-Well, all right. I guess I can see what you're about to do. I, what I, I'm not so sure about is hooking up to the internet now. Why have you decided to do that? I mean, after all, you can certainly experiment locally with, as you pointed out, nothing more than a dumb terminal. Why expose yourself to the possibility of somebody? Oh my God, a connection on the internet. I mean, what will you do? Will you have somebody in New York move your arm, or what's the idea?
+Well, all right. I guess I can see what you're about to do. I, what I'm not so sure about is hooking up to the internet now. Why have you decided to do that? I mean, after all, you can certainly experiment locally with, as you pointed out, nothing more than a dumb terminal. Why expose yourself to the possibility of somebody? Oh my God, a connection on the internet. I mean, what will you do? Will you have somebody in New York move your arm, or what's the idea?
 
 [00:32:02] Kevin Warwick:  
 Well, I'm hoping for a trip over to New York myself, to be honest. But it's that, that's what we're looking at. Yeah. I mean, for me, the communication possibilities here are perhaps the most exciting of all.

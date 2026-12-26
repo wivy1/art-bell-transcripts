@@ -174,7 +174,7 @@ And then I didn't pay too much attention, and then a few minutes later, I observ
 Now, that's where I want to stop you and ask you: When you say it filled up with light, was it emanating from a an identifiable source, or was it scattered general light covering the whole room?
 
 [00:13:46] Gordon-Michael Scallion:  
-It seemed like this this sphere that I saw.
+It seemed like this sphere that I saw.
 
 [00:13:50] Art Bell:  
 Sphere.
@@ -275,7 +275,7 @@ But I had this calmness, and I saw a woman's face begin to appear in the sphere,
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -694,7 +694,7 @@ You know, you can understand that. But when you're seeing large large sections o
 Yes. And this is going to turn to the social aspect for a second. But I've been using a term, Gordon. I watch the news very carefully. I talk about it every night here on the air, and we'll get to some contemporary news here shortly. But I feel, Gordon, a quickening, a quickening of everything, of our social deterioration, of the the events like the weather stuff we were just talking about. Almost in every aspect of human life, there's a kind of a quickening going on, and things are beginning to occur at a faster pace.
 
 [01:04:23] Gordon-Michael Scallion:  
-It's an exponential thing. As my my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
+It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
 
 So what you are referring to as the quickening, I referred to as a as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
@@ -847,7 +847,7 @@ I mean, these are coming so close together, Gordon, that I can almost imagine th
 [01:17:32] Gordon-Michael Scallion:  
 It is hard, like some of the the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up for, for Hat- for Cape Hatteras in those areas, and it really was one event.
 
-It's possible that this this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This this quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
+It's possible that this this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
 
 [01:18:24] Art Bell:  
 I even see one predicted for within 50 miles of Portland, 7.2, and again, that could be part of this just this first series. I know it sounds incredible to people because these would be devastating, but it's only the beginning, isn't it?
@@ -1003,7 +1003,7 @@ So so it's so it's even better than just a map. In other words, it is a map, but
 [01:35:24] Gordon-Michael Scallion:  
 Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the in the in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
 
-And the other item is to keep people informed is our is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It it's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in in some post office because of bulk mail demands.
+And the other item is to keep people informed is our is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in in some post office because of bulk mail demands.
 
 [01:36:05] Art Bell:  
 Right.
@@ -1120,7 +1120,7 @@ What what I see occurring is that the weather pattern changes are going to becom
 Oh, Gordon, let me stop you. I have two reports that I'd like to run by you. One is that the the level of water wells around the Palm Springs area has been increasing. I also have another report from a larger scientific source that says the level of the oceans is now beginning to rise. Have you read any of that?
 
 [01:46:50] Gordon-Michael Scallion:  
-Both of those things have we have watched it. We've seen it significantly or measurably in Greece, for example, in the harbors there. We know that there there are shifts, and what's actually happening is that the contour of the Earth is actually shifting. We're seeing a bulging. This this magma displacement, the core displacement, is actually pushing land masses, and it's displacing water. So we I have been aware of that, but it's going to occur slowly at first.
+Both of those things have we have watched it. We've seen it significantly or measurably in Greece, for example, in the harbors there. We know that there there are shifts, and what's actually happening is that the contour of the Earth is actually shifting. We're seeing a bulging. This magma displacement, the core displacement, is actually pushing land masses, and it's displacing water. So we I have been aware of that, but it's going to occur slowly at first.
 
 We're going to see, you know, this year we're going to see massive winds and massive flooding. Those are two things that that we predicted for the year in January. A lot of wind, incredible amounts of wind and tornadoes, record-breaking this year, and those winds will will be, you know, throughout the eastern seaboard and out in the southwest, and we're seeing indications of that already.
 
@@ -1478,7 +1478,7 @@ Okay.
 [02:18:59] Gordon-Michael Scallion:  
 In in what it did, however, is it immediately started, and and other things have happened, like major quakes have been forecasted, and so the the plants across the country begin to shut down like dominoes, literally shut down.
 
-Most of the plants are old and are are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this this plant that they built to do that, and they've they built several of them.
+Most of the plants are old and are are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
 
 The the chemicals and many of those things that's another story. I see much of the water being being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
 
@@ -1544,7 +1544,7 @@ I did not specifically see the Oklahoma in a vision. We did, but it was interest
 And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to to a single explosion, and and and the visions that I have seen since then indicate to me that that it clearly was a terrorist act.
 
 [02:26:50] Art Bell:  
-Well, yes, but my point was that as you were pointing out, a lot of people. I mean, you you've made an incredible statement that by the end of the year, their presence will be known, and a lot of people will think it is the government, as they have thought it's the government in Oklahoma City. Right, that's remarkable. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you calling from, please?
+Well, yes, but my point was that as you were pointing out, a lot of people. I mean, you've made an incredible statement that by the end of the year, their presence will be known, and a lot of people will think it is the government, as they have thought it's the government in Oklahoma City. Right, that's remarkable. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you calling from, please?
 
 [02:27:13] Caller 6:  
 50 miles north of New Madrid, Missouri.
@@ -1621,7 +1621,7 @@ Oh, that's fascinating.
 And that will include the people who are well known futurists as well as as novices. Anybody can participate. The more people who participate, the more data that we're going to get.
 
 [02:31:51] Art Bell:  
-Well, you say we're all in the same playbook now. Obviously, you you've already begun this. How do what you get from that when there is a consensus? How does that seem to compare to what you see?
+Well, you say we're all in the same playbook now. Obviously, you've already begun this. How do what you get from that when there is a consensus? How does that seem to compare to what you see?
 
 [02:32:07] Gordon-Michael Scallion:  
 If I understand your question correctly,

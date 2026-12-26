@@ -701,7 +701,7 @@ I take it that even if you were almost a hundred percent sure that something lik
 Oh, absolutely. Yeah, I'm. I actually, I had the head of one of the wire services here come to me the other day and said, " Look, we've got to have lunch sometime, and you you should tell me what plans I should be implementing for covering this quake, because it's not a question of you know if it's going to happen. It's a question of when. And I have my plans already for coverage, and and it possibly involves a boat trip because it's going to be very difficult to get down to the epicenter by land. And those who are prepared will probably cover it best.
 
 [01:13:24] Art Bell:  
-Oh, so you you've actually then given it really serious thought. In other words,
+Oh, so you've actually then given it really serious thought. In other words,
 
 [01:13:28] Peter Hadfield:  
 Oh, everybody here has. I I don't think I've met a correspondent here who hasn't, you know, in some way, prepared for this. And I mean, certainly, it's one of the stories I expect to be covering during my time here. I have got that well prepared. I've spoken to a lot of the people I work for about this, and we've discussed eventualities for when it happens.
@@ -788,7 +788,7 @@ Yes, sorry, I I believe I've heard about this. Yes, interesting. Maybe that shou
 Actually,
 
 [01:24:42] Peter Hadfield:  
-There's there's another one. I don't want to digress too far, but Taiwan. I don't know if you've heard how a hospital there is coping with it. They put all their computers back four years, and all of their medical records now are four years out of date. Everything is four years out of date, but they figure when when the new year rolls around, they're not going to be in any problem whatsoever. They're going to have to deal with it in 2004, by which time they reckon they're going to update their systems.
+There's another one. I don't want to digress too far, but Taiwan. I don't know if you've heard how a hospital there is coping with it. They put all their computers back four years, and all of their medical records now are four years out of date. Everything is four years out of date, but they figure when when the new year rolls around, they're not going to be in any problem whatsoever. They're going to have to deal with it in 2004, by which time they reckon they're going to update their systems.
 
 [01:25:06] Art Bell:  
 I see. I see. Well, it's going to be an interesting time. Are you going to be reporting for ABC and the various networks on what's going on in Tokyo on that night?
@@ -833,7 +833,7 @@ Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earth
 Yeah, subduction zone, that's right.
 
 [01:28:44] Caller 1 (Tim):  
-Subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
+Subduction. Okay, I was born and raised in Vancouver Island, and that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
 
 [01:29:16] Peter Hadfield:  
 I don't know it. What's it called?
@@ -863,7 +863,7 @@ I I guess I mean you know there is a rule of thumb in the media about about you 
 So we, despite pleadings of some organisations, we really don't think globally, do we?
 
 [01:33:16] Peter Hadfield:  
-That's that's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we we live in a you know a market oriented society, and and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point.
+That's the problem. It's the reader's choice. You know, readers demanded that they should be given this information. I tell you, the media organisations would very quickly comply because we we live in a you know a market oriented society, and and that that demand would be very quickly filled. But yeah, it is a shame that that kind of thing is not known. But it brings me on to another point.
 
 [01:33:36] Art Bell:  
 Actually, hold hold the point where the bottom we are. We'll be right back. I'm Art Bell.
@@ -1054,7 +1054,7 @@ Yeah. Oh, yeah. I think there's a tendency once these things are done to forget 
 Yeah, well, that's what I'm getting at. In other words, if you have some sort of really current hook, you're going to get it on the air. But I mean, this is a monster story that ought to be run whenever anybody would be willing to look at it.
 
 [01:53:10] Peter Hadfield:  
-Well, yeah. I mean, for example, do you know what's going on in Taiwan? You know, remember we had that earthquake a few months ago, and I bet you know there's there's very little being done to say, well, how how is the situation out there now, and how they're recovering. I guess you know we all see something, we we gasp, and then we move on. That that is the nature of humanity, isn't it?
+Well, yeah. I mean, for example, do you know what's going on in Taiwan? You know, remember we had that earthquake a few months ago, and I bet you know there's very little being done to say, well, how how is the situation out there now, and how they're recovering. I guess you know we all see something, we we gasp, and then we move on. That that is the nature of humanity, isn't it?
 
 [01:53:31] Art Bell:  
 Short attention spans. 10,000 people die in India in a cyclone, and you sort of go, oh wow, and then it's on with the rest of the day. Listen, I would like to I'd like to take this opportunity to thank you for coming on the show with me, Peter.
@@ -1423,7 +1423,7 @@ Yeah.
 But anyway, he did one DMV check, and the guy he said, "What we got to do?" I know, but he doesn't know how to do this, so they ran another one. He wasn't happy with that one, so they ran another one. I said, "He looks as well." I mean, I'm being kidding. Like, of course, truck drivers are some of yours in most places anyway, and they're, of course, I always say the difference between crime and a traffic ticket is crime don't pay. Yeah. But that.
 
 [02:28:20] Art Bell:  
-No, I hear you. I mean, it's crazy. Thank you very much. In other words, you're treated like the perpetrator. I mean, that's that gentleman just said is is is fair. I mean here he something smashes his right windshield, obviously a rock or something like that, and he's treated as the criminal. Now that's backwards. It's like the thing with me, completely backwards. Somebody needs to get their priorities straight. I mean people are going to die here. And what kind of a system would do this? Well, only a really screwed up one. That's that's what I'd say. And and or it might be just the individuals involved. It's hard to say, but they were amazingly non-helpful, rude, angry. And all I'm wanting to know is, is this guy on the way to kill me? I don't know. Whole thing's nuts, absolutely nuts. But I, I told that story. It's in the first hour of the show, which will get repeated. I think at three o'clock Pacific time or something like that. West of the Rockies, you're on the air. Hi. Hello.
+No, I hear you. I mean, it's crazy. Thank you very much. In other words, you're treated like the perpetrator. I mean, that's that gentleman just said is is is fair. I mean here he something smashes his right windshield, obviously a rock or something like that, and he's treated as the criminal. Now that's backwards. It's like the thing with me, completely backwards. Somebody needs to get their priorities straight. I mean people are going to die here. And what kind of a system would do this? Well, only a really screwed up one. That's what I'd say. And and or it might be just the individuals involved. It's hard to say, but they were amazingly non-helpful, rude, angry. And all I'm wanting to know is, is this guy on the way to kill me? I don't know. Whole thing's nuts, absolutely nuts. But I, I told that story. It's in the first hour of the show, which will get repeated. I think at three o'clock Pacific time or something like that. West of the Rockies, you're on the air. Hi. Hello.
 
 [02:29:41] Caller 9:  
 Hello.
@@ -1884,7 +1884,7 @@ Yeah,
 And see,
 
 [02:59:23] Art Bell:  
-Well, that's that's the bitch they're having with the WTO.
+Well, that's the bitch they're having with the WTO.
 
 [02:59:26] Caller 16 (Rudy):  
 You know, that that was really the thing that just it stuck in my craw. But when I got to thinking about, because we've all heard about the WTO for quite a while, it's not a new item.

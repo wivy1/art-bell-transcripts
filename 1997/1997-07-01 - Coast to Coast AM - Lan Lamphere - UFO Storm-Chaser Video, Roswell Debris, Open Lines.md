@@ -167,13 +167,13 @@ And I can't figure out how we get up to 94 so fast. I don't know. I don't rememb
 Well, this mission is a replacement mission, I believe, for a mission that was aborted because of a bad power cell.
 
 [00:13:34] Caller 3 (John):  
-That's correct. That's what they're saying. But they-they're displaying on ground control on their trajectory for the orbiter.
+That's correct. That's what they're saying. But they're displaying on ground control on their trajectory for the orbiter.
 
 [00:13:42] Art Bell:  
 I don't know how we would get to ninety-four.
 
 [00:13:43] Caller 3 (John):  
-Yeah, well, they're-they're saying ninety-four on their narrator, and they're displaying STS ninety-four on their mission display board.
+Yeah, well, they're saying ninety-four on their narrator, and they're displaying STS ninety-four on their mission display board.
 
 [00:13:52] Art Bell:  
 Well, maybe they launched a few things we didn't notice. Who knows?

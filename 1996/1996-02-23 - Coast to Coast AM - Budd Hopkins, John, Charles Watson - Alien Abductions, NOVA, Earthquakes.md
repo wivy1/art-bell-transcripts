@@ -455,7 +455,7 @@ He was fairly new at it. Right. Yes, I got, of course, one of the cautions. He's
 I'll do that.
 
 [01:04:56] Budd Hopkins:  
-But the point is, in terms of built-in methods, it isn't that there isn't any of us who couldn't probably be fooled by some sort of very careful researcher who is an excellent actor and so forth in some way or other? Just as you could be fooled and no one could be fooled or anybody could be fooled but the point is i have uh ways in which i can test especially under hypnosis uh people uh which i would rather not go into because it's important that i keep this this material uh secret there are testing methods which have many times or not many times but quite often uh have exposed somebody who is in fact confabulating
+But the point is, in terms of built-in methods, it isn't that there isn't any of us who couldn't probably be fooled by some sort of very careful researcher who is an excellent actor and so forth in some way or other? Just as you could be fooled and no one could be fooled or anybody could be fooled but the point is i have uh ways in which i can test especially under hypnosis uh people uh which i would rather not go into because it's important that i keep this material uh secret there are testing methods which have many times or not many times but quite often uh have exposed somebody who is in fact confabulating
 
 [01:05:38] Art Bell:  
 Well as you pointed out john John is certainly good-hearted, and I'm sure he feels like he's been struck on the head by lightning here. In your opinion, will this further? Could this endanger his academic standing, or is that now fairly well settled, despite what Nova may do?
@@ -1689,7 +1689,7 @@ That's correct.
 Right when you run out of water.
 
 [02:37:01] Charles Watson:  
-Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this this recent surge that we had is it's a good thing to see. it relieves some stress, but more needs to be relieved.
+Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this recent surge that we had is it's a good thing to see. it relieves some stress, but more needs to be relieved.
 
 [02:37:36] Art Bell:  
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFo, which happens to be in San Francisco, so you see the reason for the concern.

@@ -134,13 +134,13 @@ It's still a prototype system and it's still being tested.
 Ok, but right now there ARE these measurements of 1,000 times background radiation, and I've been told that it's cesium-137 that has been reported and you usually associate that with nuclear waste and core meltdowns and things like that. Where would cesium-137 be coming from?
 
 [00:10:32] Robert North (recording):  
-It's, it's something that is normally associated with releases from nuclear power plants.
+It's something that is normally associated with releases from nuclear power plants.
 
 [00:10:39] Linda Moulton Howe (recording):  
 And, would it suggest, if it's in the atmosphere floating over parts of Europe, that there has been some kind of nuclear accident?
 
 [00:10:50] Robert North (recording):  
-Uh, that's, that's a possibility. There's still lots of cesium-137 floating around Europe from Chernobyl, still being detected 10 years later. It sounds, though, like this is something new.
+Uh, that's a possibility. There's still lots of cesium-137 floating around Europe from Chernobyl, still being detected 10 years later. It sounds, though, like this is something new.
 
 [00:11:04] Linda Moulton Howe (recording):  
 And, did I understand today, on June 15, that you are saying that you don't have any idea where the source of this is?

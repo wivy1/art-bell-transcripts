@@ -1236,7 +1236,7 @@ I heard that.
 That's not a rumor. That's a fact.
 
 [02:11:32] Stan Deyo:  
-I know. I know. I, I'm glad I'm living in Australia when it happens. I think I. It's you know Herodotus spoke of the Great Pyramid in some of his writings at that time of having a moat all the way around it and.
+I know. I know. I'm glad I'm living in Australia when it happens. I think I. It's you know Herodotus spoke of the Great Pyramid in some of his writings at that time of having a moat all the way around it and.
 
 [02:11:46] Art Bell:  
 Stan, before we leave this half hour, what is your email address in case people want to send you mail?

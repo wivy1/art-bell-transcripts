@@ -665,7 +665,7 @@ Yeah, but if all if you can really leave your body, then all the rest of it is t
 Well, I think so, and I think this is the great capacity that the human being has. This is and it was. It has been said that this, above all other phenomenon, this is the crux. This is the essence of it. If the human spirit can leave the body before death, then, as you said, that this is the apex. This proves it all. This establishes it all. And I believe that the people who have had near-death experiences, out-of-body experiences, have their own personal proof. And once you have had that personal proof, again, as we were saying, no one can dissuade you. No one can present an argument that makes sense because you know.
 
 [01:14:42] Art Bell:  
-But I, you see, I haven't had that. I, I've seen this triangular UFO up close, but I don't know where it's from.
+But I, you see, I haven't had that. I've seen this triangular UFO up close, but I don't know where it's from.
 
 [01:14:50] Brad Steiger:  
 No.

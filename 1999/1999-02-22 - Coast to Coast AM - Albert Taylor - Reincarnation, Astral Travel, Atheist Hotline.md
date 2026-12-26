@@ -1255,7 +1255,7 @@ I'm on a cell phone. I'm so sorry, but it's about the only way. I'm at work, so 
 It's all right.
 
 [01:00:16] Caller 3 (Tina):  
-I don't know. I, I'm not sure about the definition of atheist. I thought I always thought that an atheist was just someone who didn't believe in God, not necessarily someone who didn't believe in your soul. So maybe I don't believe in God. I've been reading a lot of Zecharia Sitchin's books, and I read Lloyd Pye's "Everything You- What is it? Everything You Thought You Know Was Wrong" or something.
+I don't know. I'm not sure about the definition of atheist. I thought I always thought that an atheist was just someone who didn't believe in God, not necessarily someone who didn't believe in your soul. So maybe I don't believe in God. I've been reading a lot of Zecharia Sitchin's books, and I read Lloyd Pye's "Everything You- What is it? Everything You Thought You Know Was Wrong" or something.
 
 [01:00:36] Art Bell:  
 Right.

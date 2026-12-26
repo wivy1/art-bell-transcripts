@@ -857,7 +857,7 @@ But then, she, knowing that they're set ahead, doesn't bother with it and still 
 Okay. Well, I guess we can always trick ourselves into failing.
 
 [00:57:31] Art Bell:  
-Yeah, that's right. Thank you. I, I'm a nut about time. When the time changes, I will put on WWV, the National Bureau of Standards, and I will insist that every watch, every clock, every everything, and believe me, I must have. Well, I did it the other night, so I'm going to guess I've got 30 clocks, honest to God, that have to be set. So it's a horrible time of year, twice a year for me, to go around and reset all clocks. But for me, a clock is nothing if it's not dead on. If it's not dead on, it's a piece of garbage, not even to be kept around. Should be just trashed. And I love clocks that are on time, and I hate clocks that are consistently not on time. It's just one of those compulsive things of mine. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Yeah, that's right. Thank you. I'm a nut about time. When the time changes, I will put on WWV, the National Bureau of Standards, and I will insist that every watch, every clock, every everything, and believe me, I must have. Well, I did it the other night, so I'm going to guess I've got 30 clocks, honest to God, that have to be set. So it's a horrible time of year, twice a year for me, to go around and reset all clocks. But for me, a clock is nothing if it's not dead on. If it's not dead on, it's a piece of garbage, not even to be kept around. Should be just trashed. And I love clocks that are on time, and I hate clocks that are consistently not on time. It's just one of those compulsive things of mine. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [00:58:32] Caller 12:  
 Good morning, Artie. I agree with you 100 on the clock.
@@ -2529,7 +2529,7 @@ Oh, I agree with you, Art. And there's a lot of people out there that would, you
 Oh yes, sir.
 
 [02:32:45] Caller 42:  
-This this small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a minister come to the house, and he no longer was in the house. Maybe 10 minutes, and he said that there was a oh he got scared himself just being in the house.
+This small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a minister come to the house, and he no longer was in the house. Maybe 10 minutes, and he said that there was a oh he got scared himself just being in the house.
 
 [02:33:12] Art Bell:  
 Sure.
@@ -2559,7 +2559,7 @@ Oh, I'm so sorry.
 And I didn't know that it was shot. I saw the wound, but I never related it to a bullet wound. And it in fact healed, but the poor cat died of lead poisoning. And I never knew it until afterward. It was it was horrible. It died in my lap, and I I once that it was a cat named Yaesu, and it was the saddest thing that ever happened to me. But I once and in fact a few times I felt the presence of that cat. Now see that'll really drive people crazy. the soul of an animal returned. Oh
 
 [02:34:32] Caller 42:  
-Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
+Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
 
 [02:34:53] Art Bell:  
 I

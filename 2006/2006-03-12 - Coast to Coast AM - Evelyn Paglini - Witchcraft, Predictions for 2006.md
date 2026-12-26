@@ -566,7 +566,7 @@ Oh, how weird is that?
 And some of us could move our eyes, and we were looking at each other sideways, trying to figure out what was going on. And of course, we were all paralyzed. But I had this sensation of not only trying to move my arms and legs, but I was trying to push time. I was trying to get it to go again. And then I was stuck in that state for a while, with all these people, and then suddenly I was enveloped in white light, and my sensation was, my first thought was, I've just died. That's it for me.
 
 [00:31:41] Art Bell:  
-Wow, that's that's really something.
+Wow, that's really something.
 
 [00:31:43] Caller 9 (Amy):  
 And I was in the white light for a little bit, and then I came back trying to get awake.
@@ -1154,7 +1154,7 @@ Yeah.
 Number two, pay down your debt, especially on credit cards. Three, all facets of the health industry will be looking for employees. There's a good job security, and with all of the people having layoffs and having to change their careers, that's one industry to look into.
 
 [01:10:11] Art Bell:  
-You know something I've I've wondered about, Evelyn, if something as bad as the bird flu got out, and let's say that it had a mortality rate anywhere between 50 and 60%-that's you know five out of six are going to die at least who get it-and it becomes transmissible as the flu. I wonder if it seems to me the healthcare system itself would almost immediately fail because half or better than half of the healthcare workers would die very quickly.
+You know something I've wondered about, Evelyn, if something as bad as the bird flu got out, and let's say that it had a mortality rate anywhere between 50 and 60%-that's you know five out of six are going to die at least who get it-and it becomes transmissible as the flu. I wonder if it seems to me the healthcare system itself would almost immediately fail because half or better than half of the healthcare workers would die very quickly.
 
 [01:10:44] Evelyn Paglini:  
 I would have to agree, especially if they do not have immunization. But again, because there is such a shortage in the healthcare industry on all levels, that is still an excellent job opportunity to get into. For all of those people you have been mentioning, gold and platinum and silver, and they certainly have raised their prices, and people have made a lot of money.

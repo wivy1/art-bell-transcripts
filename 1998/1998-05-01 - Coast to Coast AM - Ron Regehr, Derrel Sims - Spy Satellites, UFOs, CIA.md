@@ -247,7 +247,7 @@ Yeah.
 You wouldn't think they'd have to add that to the list. Do you have a little sign in your school that says no guns, no knives, that kind of thing?
 
 [00:22:04] Caller 3 (Leah):  
-No, but we have like rules that everybody should know that they're they're posted up. Yeah, I think we do.
+No, but we have like rules that everybody should know that they're posted up. Yeah, I think we do.
 
 [00:22:14] Art Bell:  
 Yeah, and now they're going to have to add weapons of mass destruction. Yep. Great. What grade are you in?
@@ -268,7 +268,7 @@ Was this person in your class?
 I well, see, we don't really know who it was because you're not supposed to put the name out.
 
 [00:22:33] Art Bell:  
-That's that's right. You don't with minors.
+That's right. You don't with minors.
 
 [00:22:35] Caller 3 (Leah):  
 Yeah.
@@ -787,7 +787,7 @@ Yes, I do.
 Do you? You remember when you were young and something awful would happen and nobody knew who did it and everybody got punished?
 
 [00:36:43] Caller 8 (Tina):  
-Yeah, that's that's what it sounds like here.
+Yeah, that's what it sounds like here.
 
 [00:36:45] Art Bell:  
 Kind of like that, huh?
@@ -904,7 +904,7 @@ Well, I'm. I'm some sort of beacon. Sometimes it's the truth. Sometimes it's bal
 and we know that, and we're smart enough to sort it out.
 
 [00:46:27] Art Bell:  
-There you are. That's that's what I've always thought.
+There you are. That's what I've always thought.
 
 [00:46:29] Caller 11:  
 And I've been visiting your web page every morning to get caught up on what I slept through the night before.

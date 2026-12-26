@@ -1148,7 +1148,7 @@ Hi, it's Robert from Los Angeles. It's sort of hot. I'm sort of like James, plag
 All right. Well, anyway, do you have a question for Steve?
 
 [02:12:17] Caller 10 (Robert):  
-Yes, Steve. Yeah, I'm predicted. I, I've purchased while back the NBC stuff because I know something's going to happen in LA, like you're aware of. And I'm sure you're aware a few hours right after the buildings were hit, our CIA and intelligence blew up areas in Afghanistan where they had facilities of biological weapons there, and that's where the spread came from. Are you aware of that?
+Yes, Steve. Yeah, I'm predicted. I've purchased while back the NBC stuff because I know something's going to happen in LA, like you're aware of. And I'm sure you're aware a few hours right after the buildings were hit, our CIA and intelligence blew up areas in Afghanistan where they had facilities of biological weapons there, and that's where the spread came from. Are you aware of that?
 
 [02:12:43] Stephen Quayle:  
 Well, you know, I am aware of that, but I can share this with you. Where the facilities that were blown up is a great-it's a distance from the area where we're talking about the Ebola or Crimean hemorrhagic fever, same thing as Ebola, where that broke out. So I'm not so sure that those two are related, but I do believe Bin Laden was behind it to send a message to the Pakistanis and to all the resistance around him that he's got that stuff and watch out. I think that's his way of posturing.

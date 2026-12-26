@@ -2936,7 +2936,7 @@ Hey, Art. How you doing?
 Okay.
 
 [02:35:54] Caller 16:  
-Listen, I, I've got one for you. I actually have three things, but I don't know if we're going to have time for all of them before you go to the break. Earlier this year, I was on my way home from work and I saw something in the sky. And I came home and I tried to call you and I couldn't get through. So I called 800 directory assistance and started asking for the numbers for UFO reporting centers.
+Listen, I've got one for you. I actually have three things, but I don't know if we're going to have time for all of them before you go to the break. Earlier this year, I was on my way home from work and I saw something in the sky. And I came home and I tried to call you and I couldn't get through. So I called 800 directory assistance and started asking for the numbers for UFO reporting centers.
 
 [02:36:15] Art Bell:  
 Yes.

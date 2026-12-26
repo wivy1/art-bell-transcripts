@@ -1886,7 +1886,7 @@ My husband was one of the big fishes and has been totally addicted for the last 
 Oh my God!
 
 [02:43:30] Caller 13 (Jane):  
-And I-he has destroyed the family, the marriage. It's-it's a really bad situation. And my question to Lauren is, what would the repercussions be to my husband, were I to report him to the Secret Service or the FBI?
+And I-he has destroyed the family, the marriage. It's a really bad situation. And my question to Lauren is, what would the repercussions be to my husband, were I to report him to the Secret Service or the FBI?
 
 [02:43:49] Lauren Weinstein:  
 Well, I'm assuming here that your husband is a victim.

@@ -1717,7 +1717,7 @@ Right. Well, I-I got the watch, the duty officer, and he just dissed me. So what
 Tell. Look, here's what you do. Tell him to call Curtis. Curtis Sliwa. He'll vouch for me.
 
 [01:18:05] Caller 20:  
-Right. Oh, it's not you. It's-it's the legitimacy of what a remote viewer is. It's hard to describe one to somebody who doesn't know what one is,
+Right. Oh, it's not you. It's the legitimacy of what a remote viewer is. It's hard to describe one to somebody who doesn't know what one is,
 
 [01:18:13] Art Bell:  
 I wouldn't try it,
@@ -2089,7 +2089,7 @@ yeah.
 At rather inflated prices, by the way. Well, and
 
 [01:35:01] Art Bell:  
-I have an advertiser, for example, North American Trading, and their prices, I think, are just about right. If you look at the price of an ounce of gold, and then you look at the, you know, they're they're graded. Coins are graded, you know, MS sixty, sixty two, three, four, and whatever, and they're pretty close to what it should be-an ounce of gold plus the grade.
+I have an advertiser, for example, North American Trading, and their prices, I think, are just about right. If you look at the price of an ounce of gold, and then you look at the, you know, they're graded. Coins are graded, you know, MS sixty, sixty two, three, four, and whatever, and they're pretty close to what it should be-an ounce of gold plus the grade.
 
 [01:35:23] Caller 24 (Nick):  
 Oh, I'm sure that knowing knowing your integrity with sponsors, I'm sure that your company's okay. But there are some out there. But the thing I wanted to mention about it was it-the thing that people should think about is that all the government has to do is the same thing they did back in 1933 and make gold illegal for private citizens to own or use as a means of exchange, and all this is going to be down the tube.
@@ -2134,7 +2134,7 @@ Yeah, or the fast busy. Either one. Sometimes it's one or the other.
 Telling you, we're onto something here. I think we're onto something because I've been around a while now. I'm, you know, 53 years old. And in early in all the earlier years of my life, I never experienced this ever, except maybe as I said on Christmas Day. What has changed?
 
 [01:37:10] Caller 24 (Nick):  
-I don't think it's just the breakup of the phone company, sir. I think it's a little more than that, but that's just an opinion. I don't want to sound like Richard Hoagland right now, although my middle initial is the same as his. But, but I do think it's it's something. I don't think they're able to carry the loads that they're having. Apparently, they're not.
+I don't think it's just the breakup of the phone company, sir. I think it's a little more than that, but that's just an opinion. I don't want to sound like Richard Hoagland right now, although my middle initial is the same as his. But, but I do think it's something. I don't think they're able to carry the loads that they're having. Apparently, they're not.
 
 [01:37:33] Art Bell:  
 Yeah, but why have the loads changed? Hey, I've got one idea. I know what it might be.
@@ -2302,7 +2302,7 @@ So you never, you never saw this woman, this beautiful—
 No, she, she disappeared from the face of the
 
 [01:46:13] Art Bell:  
-that's some story. All right, sir. I appreciate it. Thank you. That's that's really something. Yeah. You'll have the rest of your life to regret that. Now you know what he should have done. What he should have done is excused himself into the men's room, and removed the battery from the pager. And then the entire ripple of time might have changed, and right now you might have you might be married to that gorgeous woman, but no. West of the Rockies, you're on the air. Hello. Hello.
+that's some story. All right, sir. I appreciate it. Thank you. That's really something. Yeah. You'll have the rest of your life to regret that. Now you know what he should have done. What he should have done is excused himself into the men's room, and removed the battery from the pager. And then the entire ripple of time might have changed, and right now you might have you might be married to that gorgeous woman, but no. West of the Rockies, you're on the air. Hello. Hello.
 
 [01:46:52] Caller 27:  
 Hello, Art.
@@ -4072,7 +4072,7 @@ Yes.
 Yeah. When you talk about it has three LEDs, is that enough to actually illuminate to see where you're going in the dark?
 
 [03:07:54] Art Bell:  
-Yes, it is. It is. Yep. Oh, cool. It's it's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
+Yes, it is. It is. Yep. Oh, cool. It's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
 
 [03:08:18] Caller 43:  
 Yeah, that that's the missing element for LEDs because you have the reds and the greens.

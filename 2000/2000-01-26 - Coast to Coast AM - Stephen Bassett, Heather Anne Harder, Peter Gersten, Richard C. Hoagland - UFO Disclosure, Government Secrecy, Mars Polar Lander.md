@@ -698,7 +698,7 @@ But even all that given, again, I said, well, I'm really serious about this audi
 By the way, Steve, you've missed only one. We only have nine questions. We need a tenth.
 
 [01:20:05] Stephen Bassett:  
-Oh, there's going to be more. This this list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But but the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
+Oh, there's going to be more. This list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But but the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
 He was a real member of the of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
@@ -733,7 +733,7 @@ What? So I what?
 Are you serious?
 
 [01:22:53] Peter Gersten:  
-Yeah, I put in a call to him to find out what agency he was from or they were from, and so that he hasn't called me back. He was it was his day off today, but I'm going to follow up on that. And you know what I would like in court on on the seventh? I would like some of the witnesses who submitted the affidavits. And if I can't get the witnesses who submitted the affidavits, I I must have included about thirty five affidavits, including yours, are
+Yeah, I put in a call to him to find out what agency he was from or they were from, and so that he hasn't called me back. He was it was his day off today, but I'm going to follow up on that. And you know what I would like in court on the seventh? I would like some of the witnesses who submitted the affidavits. And if I can't get the witnesses who submitted the affidavits, I I must have included about thirty five affidavits, including yours, are
 
 [01:23:16] Art Bell:  
 Yes,
@@ -798,7 +798,7 @@ That was
 Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
 [01:27:45] Stephen Bassett:  
-Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
+Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
 
 We did get, you know, there was an acknowledgement, I think, from the president that that that information was received because the day after the State of the Union, he made a UFO statement. That was the famous statement about Social Security, the one that actually Dr. Harder referred.
 
@@ -2010,7 +2010,7 @@ So if it responded and they got a successful detection this afternoon, it means 
 Well, if there's nothing wrong with the X band receiver, then what Cook said is a lie.
 
 [02:42:33] Richard C. Hoagland:  
-Because remember, we have a broken antenna on on Galileo.
+Because remember, we have a broken antenna on Galileo.
 
 [02:42:39] Art Bell:  
 Wait a minute. That would imply I didn't realize what you had said. Apparently, before you're saying we transmitted on X band and commanded it to transmit to us on UHF.
@@ -2073,7 +2073,7 @@ And with great resistance, they claim they were sticking to the original plan, e
 Right?
 
 [02:47:06] Richard C. Hoagland:  
-Because of some other reason. And this this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this this choice of the one nine five longitude was absolutely nineteen point five. So he's absolutely right. There is a reasonable suspicion based on the the Denver Post, you know, story.
+Because of some other reason. And this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this choice of the one nine five longitude was absolutely nineteen point five. So he's absolutely right. There is a reasonable suspicion based on the the Denver Post, you know, story.
 
 [02:47:26] Art Bell:  
 Sure.

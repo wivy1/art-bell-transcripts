@@ -11,7 +11,7 @@ The High Desert and the Great American Southwest. I bid you good evening or good
 Earlier in the day, I had a call from a friend who said, "God, there is all kinds of military activity going on in Northern California, and I won't specify where, but just all kinds. C-5As, a big aircraft taking off in in greatly unusual amounts." So I called Richard Hoagland, who's going to be my guest, by the way, Thursday night, Friday morning, and he said that he had sources at CNN who thought that maybe a U-2 or an SR-71 might have gone off down off the coast of California, someplace. Now, mark that in your mind: off the coast of California, not far from San Francisco. That came from Richard Hoagland, and that was a you know an inside tip, I guess, from CNN. They ran no story, as far as I know. He said more that I will not relate here.
 
 [00:05:55] Art Bell:  
-Then I'll, I'll let my guest tell you about what time it was. Here's where the story really begins to get interesting. I called Peter Davenport, and Peter said, "Well, that's really strange because you should see what I've got." And you will indeed see what he has got. Peter, are you there?
+Then I'll let my guest tell you about what time it was. Here's where the story really begins to get interesting. I called Peter Davenport, and Peter said, "Well, that's really strange because you should see what I've got." And you will indeed see what he has got. Peter, are you there?
 
 [00:06:17] Peter Davenport:  
 I am here, Art. Good evening.
@@ -494,7 +494,7 @@ Yeah, but you wouldn't think that that would cause a rise in our DEFCON status.
 No, I wouldn't either. I still believe the A-10 was stolen. I think we have a pilot that got bought off and disappeared.
 
 [00:51:52] Art Bell:  
-Well, personally, well, okay, that that of course is speculation. Thank you. But there is a little more for us on on Cheyenne Mountain, east of the Rockies. You're on the air with Peter Davenport. Hello.
+Well, personally, well, okay, that that of course is speculation. Thank you. But there is a little more for us on Cheyenne Mountain, east of the Rockies. You're on the air with Peter Davenport. Hello.
 
 [00:52:03] Caller 5:  
 Hello, Art.
@@ -614,7 +614,7 @@ And we've
 Tried to get information out of Peterson Air Force Base, both the Space Command and NORAD. And I have to say, I was roundly disappointed by not only what we didn't get, but how we were treated. It could have been done vastly differently, and we were being handled by the public relations office there. And I don't want to criticize these people too badly, but they really couldn't help us with three. All we wanted to know is what the three satellites were that were flying in formation over the United States. The Canadians discovered it. There was a very skilled astronomer up in Canada who answered this question for the Canadians, but the U.S. military would not answer our question on that point.
 
 [01:00:33] Art Bell:  
-That's that's very disappointing. And yet, I guess I understand that if something big was going on, they wouldn't want to panic anybody, whether it was strategic or something apparently from space. They wouldn't want to panic anybody, so they would tell us some sort of little cover story, much like the one we're hearing right now about domestic terrorism. Is just very hard to buy, where in Cheyenne Mountain and NORAD are concerned. All right, Peter, hold on, and we'll be right back to you. So a lot of high strangeness tonight that may turn out to be explained very easily, but at this moment the answer is not. I'm Art Bell.
+That's very disappointing. And yet, I guess I understand that if something big was going on, they wouldn't want to panic anybody, whether it was strategic or something apparently from space. They wouldn't want to panic anybody, so they would tell us some sort of little cover story, much like the one we're hearing right now about domestic terrorism. Is just very hard to buy, where in Cheyenne Mountain and NORAD are concerned. All right, Peter, hold on, and we'll be right back to you. So a lot of high strangeness tonight that may turn out to be explained very easily, but at this moment the answer is not. I'm Art Bell.
 
 [01:01:58] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Peter Davenport, and we are talking about the alert at Cheyenne Mountain NORAD. We're talking about an object imaged by a GOES nine satellite. That those images, plural, are on my website. One analog and one infrared. Take a look and let us know what you think. Said to be at the tropospheric level, five to ten or eleven miles above ground, or in this case, water, off the coast of San Francisco. On the west coast, we've had many, many reports of increased military activity. This is in concert again with an alert at Cheyenne Mountain. For unknown reasons, they're talking about a terrorist. It doesn't make sense. Cheyenne is hardened against a nuclear attack. Why would they be concerned about a terrorist with an A ten or a truck bomb or anything else? Just thought. Back now to Peter Davenport at the UFO Reporting Center in Seattle, and Peter. Before I forget it, would you give out your number?
@@ -671,7 +671,7 @@ All right, there's you're right. Thank you. There's a lot of great puzzles about
 Yes,
 
 [01:05:48] Art Bell:  
-That's that's a pretty good point.
+That's a pretty good point.
 
 [01:05:50] Peter Davenport:  
 That's my assessment too, and I think had they been worried about that A-10, they would have been they would have been initiating this elevated security two weeks ago, not now.
@@ -713,7 +713,7 @@ For brevity here, the theory is right now that the security increase, which now 
 Bill Settlemyer is at NSN, which is the company that uplinks My Signal. by the way, folks. So, he's a credible source. Boy, I really want to thank you, and I'll look forward to that email being forwarded.
 
 [01:07:59] Caller 8 (Bryan Smeathers):  
-Okay, Art, it'll it'll be there shortly.
+Okay, Art, it'll be there shortly.
 
 [01:08:01] Art Bell:  
 Thank you, my friend. Take care. All right, bye
@@ -1070,7 +1070,7 @@ Aircraft.
 How How different is that from any other day?
 
 [01:20:29] Caller 16 (William):  
-Well, usually on on the weekdays there are they do rounds, just one one or two DC-10s do rounds, but that's just the usual-just one or two. But this morning there was lines because we live right outside the base, and so we can actually see the airfield, and they were all lined up getting ready to go, and we actually watched them go.
+Well, usually on the weekdays there are they do rounds, just one one or two DC-10s do rounds, but that's just the usual-just one or two. But this morning there was lines because we live right outside the base, and so we can actually see the airfield, and they were all lined up getting ready to go, and we actually watched them go.
 
 [01:20:51] Art Bell:  
 What the hell is going on? All right, thank you. So I'm beginning to see a sort of pattern here, aren't you, Peter?
@@ -1535,7 +1535,7 @@ Sure. So, to sum up, something very strange is is going on at the moment, and it
 Well, you know, I had a report that on May 22nd at five o'clock in the morning there was a V-shaped formation of 30 lights seen moving north. Then just received a report earlier tonight that Saturday night there were lights seen in Tucson and jets went up to chase them.
 
 [01:58:51] Art Bell:  
-Yeah, that's that's in your in your fax. Right. And is that the one where the the jets got near and the object went straight up?
+Yeah, that's in your in your fax. Right. And is that the one where the the jets got near and the object went straight up?
 
 [01:58:59] Bill Hamilton:  
 No, no, that was over here in Phoenix on the 13th. This is more recent.
@@ -1729,7 +1729,7 @@ And he basically said, "Take mom and the rest of the family and get out of Louis
 Yeah,
 
 [02:11:40] Caller 19:  
-And you know what? That's that'd be a hell of a statement for somebody to make. You know, just for this A10 just to come in and blend in with the air show, and you know, I hate to say it, but I mean, if they found this A10, that would be fine. I mean, everything would, you know, it wouldn't be a you know a threat. But I mean, this was a we don't hear from him. But maybe like I say, on on his mother's birthday, he usually calls and around Christmas, and it was just a he and there was a weird ending to the phone call. He really didn't say goodbye or anything. We heard a voice in the background and just hung up. That's why I didn't want to call from my house. So you can take that with a grain of salt or whatever. But I mean, it was just a very odd thing to you know to go through this afternoon.
+And you know what? That's that'd be a hell of a statement for somebody to make. You know, just for this A10 just to come in and blend in with the air show, and you know, I hate to say it, but I mean, if they found this A10, that would be fine. I mean, everything would, you know, it wouldn't be a you know a threat. But I mean, this was a we don't hear from him. But maybe like I say, on his mother's birthday, he usually calls and around Christmas, and it was just a he and there was a weird ending to the phone call. He really didn't say goodbye or anything. We heard a voice in the background and just hung up. That's why I didn't want to call from my house. So you can take that with a grain of salt or whatever. But I mean, it was just a very odd thing to you know to go through this afternoon.
 
 [02:12:16] Art Bell:  
 Well, thanks for scaring the hell out of everybody in Louisville.

@@ -20,7 +20,7 @@ Here is John Chambers. John, welcome to the program.
 Thanks, Art. I'm glad you found me.
 
 [00:21:02] Art Bell:  
-Oh, you know, I began to get these rather obscure stories about this, and I have this incredible romance with time travel. And I went, oh my God, could the Vatican? I mean, the Vatican. Number one, they have a lot of secrets. They keep all kinds of things secret. John, they've got this whole area below the Vatican full of secrets, tunnels under the Vatican, and they've got the third secret of Fatima that I don't believe they've still told us the real truth about the whole truth. They've got, they've got, they've got power. They've, they've got telescopes in, in Arizona. They went zooming by all this ecological problem that anybody else would have to get a telescope, and the Vatican is fascinating. And so when I saw this story connected to a time machine in the Vatican, it about drove me nuts. And I started to do some research, and we found you. So how did you get involved with all of this?
+Oh, you know, I began to get these rather obscure stories about this, and I have this incredible romance with time travel. And I went, oh my God, could the Vatican? I mean, the Vatican. Number one, they have a lot of secrets. They keep all kinds of things secret. John, they've got this whole area below the Vatican full of secrets, tunnels under the Vatican, and they've got the third secret of Fatima that I don't believe they've still told us the real truth about the whole truth. They've got, they've got, they've got power. They've got telescopes in, in Arizona. They went zooming by all this ecological problem that anybody else would have to get a telescope, and the Vatican is fascinating. And so when I saw this story connected to a time machine in the Vatican, it about drove me nuts. And I started to do some research, and we found you. So how did you get involved with all of this?
 
 [00:22:01] John Chambers:  
 It's kind of a long story. Let me think. I you know sort of as a journalist, I went up to an Erich von Däniken, Chariots of the Gods conference in Orlando, Florida, in 1997, just because I covered that kind of thing.
@@ -1386,7 +1386,7 @@ That is what everything around me, and it was scary.
 It was like seeing a VCR in fast forward, is what you're saying. That's the way the world looked to you.
 
 [01:46:59] Caller 12 (Gilbert):  
-It was life. Yes, this would happen. I would feel a, a tingling, almost a feverish sensation come to me, and I would know it was about to happen. And I always wore a watch as a child, and I started the first time it happened, even I started looking at my watch and checked the second hand, and very as soon as it would look hit the second hand would hit at the top, you know, at twelve o'clock. I would flip the watch over and start counting, and at sixty seconds would come back around, and I mean it was totally off beat. It was I wasn't even near, so I didn't know if I was early, I didn't know if I was late, I didn't know what was happening. Okay, so then I turned it over and counted and watched it, and it's moving so fast. When I counted the fifteen seconds each time, fourteen to fifteen seconds, it was going to a minute.
+It was life. Yes, this would happen. I would feel a tingling, almost a feverish sensation come to me, and I would know it was about to happen. And I always wore a watch as a child, and I started the first time it happened, even I started looking at my watch and checked the second hand, and very as soon as it would look hit the second hand would hit at the top, you know, at twelve o'clock. I would flip the watch over and start counting, and at sixty seconds would come back around, and I mean it was totally off beat. It was I wasn't even near, so I didn't know if I was early, I didn't know if I was late, I didn't know what was happening. Okay, so then I turned it over and counted and watched it, and it's moving so fast. When I counted the fifteen seconds each time, fourteen to fifteen seconds, it was going to a minute.
 
 [01:47:52] Art Bell:  
 Huh.
@@ -1690,7 +1690,7 @@ Yes, and I heard that tonight.
 Oh, you did know that.
 
 [02:00:54] Caller 15 (Robert):  
-What you are? Well, see, the the concepts they do have the physics because all of this was based on the work of Tesla, who was by far ahead of his time. Most of his writings that were confiscated later on have never been seen.
+What you are? Well, see, the concepts they do have the physics because all of this was based on the work of Tesla, who was by far ahead of his time. Most of his writings that were confiscated later on have never been seen.
 
 [02:01:10] Art Bell:  
 That's right.
@@ -1900,7 +1900,7 @@ Well, I usually got home around 6:30, and I usually did the same thing. When I w
 Yeah.
 
 [02:12:23] Caller 17 (Don):  
-She said, You were here thirty minutes ago. Oh. Okay. Oh, really? The thing with it is, she heard me come through the door and she heard the count the the lunch container hit the counter. Right. And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there. Of course,
+She said, You were here thirty minutes ago. Oh. Okay. Oh, really? The thing with it is, she heard me come through the door and she heard the count the lunch container hit the counter. Right. And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there. Of course,
 
 [02:12:46] Art Bell:  
 And then you're telling me 30 minutes later you came home. You came home for what you considered to be the first time, right? And she's totally freaked out behind the door.

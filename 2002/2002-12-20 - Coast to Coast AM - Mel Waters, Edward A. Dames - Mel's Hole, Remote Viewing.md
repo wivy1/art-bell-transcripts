@@ -2077,7 +2077,7 @@ I don't know. Maybe it's destiny. I'm beginning to think that destiny is real. I
 Mars being this close, Ed, with what you've said about Mars and what you seem to know about Mars, then it's the happenstance of its being closer to Earth than in 50,000 years.
 
 [02:14:00] Edward A. Dames:  
-I, I'm a little bit embarrassed at my ignorance, but I did not know that until you did that commercial, and that's my eyebrows really went up. So I don't think anything. I don't think anything's coincidental. Now this especially is very interesting.
+I'm a little bit embarrassed at my ignorance, but I did not know that until you did that commercial, and that's my eyebrows really went up. So I don't think anything. I don't think anything's coincidental. Now this especially is very interesting.
 
 [02:14:15] Art Bell:  
 All right, all right, all right.

@@ -205,7 +205,7 @@ LDS. Yes,
 They will come right out and tell you that they are LDS. I don't see how, but they they do.
 
 [00:29:46] Art Bell:  
-Well, and you know, this is the first time that I've heard that they claim to be LDS. Do they claim to be the same brand of LDS that you all have there in Utah, or is this a kind of a a splinter?
+Well, and you know, this is the first time that I've heard that they claim to be LDS. Do they claim to be the same brand of LDS that you all have there in Utah, or is this a kind of a splinter?
 
 [00:30:00] Caller 3 (Steve):  
 Ah, a splinter. They've been in a group.
@@ -262,7 +262,7 @@ It did make the news. I seen it on television myself. But they they have a their
 Yeah, it's probably 220 and draws draws a lot of starting current. A real deep well or something.
 
 [00:34:03] Caller 3 (Steve):  
-Sure, sure. Probably that. I, as I said all along, I said it when I first went up there, and I felt it then. And when I went up just here recently, I felt it again. It's, it's. If you look at what's went on since the the standoff has began, they have no shown no signs at all of ending this thing through negotiations. It's going to be a a hostile takeover. I can just, I can.
+Sure, sure. Probably that. I, as I said all along, I said it when I first went up there, and I felt it then. And when I went up just here recently, I felt it again. It's, it's. If you look at what's went on since the standoff has began, they have no shown no signs at all of ending this thing through negotiations. It's going to be a hostile takeover. I can just, I can.
 
 [00:34:32] Art Bell:  
 A dynamic, dynamic entry.
@@ -714,7 +714,7 @@ You know, even like building these temples and stuff that cost millions of dolla
 All right. Well, I guess that is worth chewing over. In other words, the churches with this tax benefit build great empires to God, and they are only accessible to members of the church, or is that true? In Colorado, thousands of people have signed a petition to get on the ballot a measure that would cause churches to begin to have to pay taxes, property taxes, just like all the rest of us. Now, it would lower my property tax if churches had to pay if they join the crowd. But then again, the other side of the argument is churches do a lot of beneficial work. They feed the homeless, house them. Maybe there are waiting lists to get on or help. I'm sure that is true. But gee, folks, are you sure you want to pass that particular chore on to the government? Because that is what's going to occur if the churches can no longer do it. It's going to go to the government. It's going to be more power in the hands of the government that y'all say you don't like so much. East of the Rockies, you're on the air. Hello.
 
 [00:53:41] Caller 12:  
-Art, I was just wondering what ever happened with the the parts, the space parts.
+Art, I was just wondering what ever happened with the parts, the space parts.
 
 [00:53:49] Art Bell:  
 Well, I just finished talking about that, sir.
@@ -942,7 +942,7 @@ And you know, the cat now won't eat its. I had her on dry food. You know, I try 
 Right.
 
 [01:01:59] Caller 16:  
-And now the the cat, the only thing she'll eat now is sushi.
+And now the cat, the only thing she'll eat now is sushi.
 
 [01:02:02] Art Bell:  
 All right, thanks. What happened is his cat was out on his porch. Now he was several stories up, and his cat kept trying to get to this bird, and then found a way to get outside. And the bird was sitting right on the edge of the ledge, and the cat made a usual cat leap, jumped like crazy, and caught the bird. And they both went tumbling down several stories, and the cat landed on top of the bird. The bird is dead meat. The cat is apparently doing quite well. Well, listen. While we're on the subject of chupacabra, this is going to absolutely blow your mind. I want to give you a little bit of this going toward the break. It's from a fellow named Andy Ross. Listen to the words very, very carefully. Listen now. This is really cool. Andy Ross did this ode to the chupacabra.
@@ -954,7 +954,7 @@ We'll be
 You may enter the kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may dial 702-727-1222, and Art is taking calls on the wildcard line at area code 702-727-1295. For callers outside of the United States, Canada, and Mexico, first dial your USA access number, then 1-800-893-0903. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:05:36] Art Bell:  
-It is, and I'm Art Bell. Good morning, Art. A favor from your board op at KPQ in Wenatchee, Washington. I'm doing a feature program on people who work overnights. In other words, cops, nurses, firemen. I'll add talk show hosts, and I'd like to have some comments from you. One, what are the pros and cons of working the hours you do? What do you like best about overnights? How long have you been doing it? Any tips for newcomers to the wee hours regarding sleep, social life, family life, etc.? Thanks very much. I'm recording. Okay. Well, I can't speak for the cops, nurses, or firemen, but I guess as a talk show host, I can. What are the pros and cons? Well, the cons are that when the rest of the world is doing business, you know, whatever it is, whether it's a network business or anything else, I'm asleep, so I miss a lot of business. It's very hard. In other words, and and people don't understand it. People who work during the day expect me. They don't think about the fact that I work all night long, so they think I'm wide awake at noon or two o'clock in the afternoon. Well, for me, that's midnight or two o'clock in the morning. So a con is that that people expect you to be there when you can't be there, unless you're willing to get up at two o'clock in the morning. The pro, the nighttime hours are much better. People have time to think about things other than the hustle and bustle during the day. So if you're doing a talk show, as far as I am concerned, the night times are far better, and I would never, never, never take this talk show or any other two days. I just wouldn't do it. I like the night people. How long have I been doing it? This program about 12 years. Any tips for newcomers? No. the The other hard part is when you're off. For example, I have been off now three days. Very unusual. I normally work six days a week. Well, I had three days off. You know what I did? I slept all night long, two of those nights. Very, very, very bad idea. Because now, I've got to come back and get back into my regular routine. And my routine, so you might know, is to you know I'll be on the air until 4 o'clock a.m. Pacific, and then I will stay up until about noon time or one o'clock, and then I will go to bed. That's evening for me. The late morning is evening, and I will go to bed. If I can stay awake that long, because I am now kind of back for two nights to, you know, the other sleep pattern. So that's a rough one. And my advice, even though I don't adhere to my own advice, to you, is to on your days off maintain the the same schedule, or you will be sorry. But the best part of working at night, all the people out there, the people who have time to think about things other than the you know you hear during the day. I mean, that's what makes this talk program what it is. You don't think this would work during the day, do you? I don't. The kind of material that we cover here, it's for the nighttime hours. It's for the time when the sun is gone, and the moon and the stars are out. It's for that. It's not for the daytime. So that's my feeling. Maybe some of the rest of you that work these hours have some advice. I don't know. West of the Rockies, you're on the air. Hello.
+It is, and I'm Art Bell. Good morning, Art. A favor from your board op at KPQ in Wenatchee, Washington. I'm doing a feature program on people who work overnights. In other words, cops, nurses, firemen. I'll add talk show hosts, and I'd like to have some comments from you. One, what are the pros and cons of working the hours you do? What do you like best about overnights? How long have you been doing it? Any tips for newcomers to the wee hours regarding sleep, social life, family life, etc.? Thanks very much. I'm recording. Okay. Well, I can't speak for the cops, nurses, or firemen, but I guess as a talk show host, I can. What are the pros and cons? Well, the cons are that when the rest of the world is doing business, you know, whatever it is, whether it's a network business or anything else, I'm asleep, so I miss a lot of business. It's very hard. In other words, and and people don't understand it. People who work during the day expect me. They don't think about the fact that I work all night long, so they think I'm wide awake at noon or two o'clock in the afternoon. Well, for me, that's midnight or two o'clock in the morning. So a con is that that people expect you to be there when you can't be there, unless you're willing to get up at two o'clock in the morning. The pro, the nighttime hours are much better. People have time to think about things other than the hustle and bustle during the day. So if you're doing a talk show, as far as I am concerned, the night times are far better, and I would never, never, never take this talk show or any other two days. I just wouldn't do it. I like the night people. How long have I been doing it? This program about 12 years. Any tips for newcomers? No. the The other hard part is when you're off. For example, I have been off now three days. Very unusual. I normally work six days a week. Well, I had three days off. You know what I did? I slept all night long, two of those nights. Very, very, very bad idea. Because now, I've got to come back and get back into my regular routine. And my routine, so you might know, is to you know I'll be on the air until 4 o'clock a.m. Pacific, and then I will stay up until about noon time or one o'clock, and then I will go to bed. That's evening for me. The late morning is evening, and I will go to bed. If I can stay awake that long, because I am now kind of back for two nights to, you know, the other sleep pattern. So that's a rough one. And my advice, even though I don't adhere to my own advice, to you, is to on your days off maintain the same schedule, or you will be sorry. But the best part of working at night, all the people out there, the people who have time to think about things other than the you know you hear during the day. I mean, that's what makes this talk program what it is. You don't think this would work during the day, do you? I don't. The kind of material that we cover here, it's for the nighttime hours. It's for the time when the sun is gone, and the moon and the stars are out. It's for that. It's not for the daytime. So that's my feeling. Maybe some of the rest of you that work these hours have some advice. I don't know. West of the Rockies, you're on the air. Hello.
 
 [01:09:27] Caller 17 (Betty):  
 Yes. Good morning.
@@ -1158,7 +1158,7 @@ Really?
 Yes, including the infamous or famous photograph by Roger Patterson that was taken back in 1967, considered to still be the best.
 
 [01:17:21] Caller 20 (Bob):  
-Yes, I'm looking at it now, and I've been studying this very grainy, of course, black and white photo. And I'm looking at what a what appears to be the right anterior lateral of this this anthropoid creature in stride, and it has its head turned to the right, and it appears to have now. Don't laugh. Breast.
+Yes, I'm looking at it now, and I've been studying this very grainy, of course, black and white photo. And I'm looking at what a what appears to be the right anterior lateral of this anthropoid creature in stride, and it has its head turned to the right, and it appears to have now. Don't laugh. Breast.
 
 [01:17:49] Art Bell:  
 Really. Well, who's to say that it might not have been a female Bigfoot?
@@ -1307,7 +1307,7 @@ This is CBC.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:26:13] Art Bell:  
-Once again, I seem to be here. Good morning, everybody. Good to be here. Back after three days off. Oh, you have no idea what that does to an all-night man. Two of them, I slept all night long. I don't know how I did that, but I did. So now I pay. All right. Back now to the the telephones. We'll talk about anything you want. The convictions, of course, in Arkansas, big news. Perceptually, politically, how it will affect the Clintons more important at this juncture than whether there is a legal line that leads to, I think, first, if at all, the first lady and then the president. Nothing to say that is occurring, but a perceptual political problem does exist for the Clintons now, so that's big news. Lots of other things in the news we can talk about. Actually, anything that's on your mind. This is live, unscreened talk radio because this radio station cares enough to have live talk radio on. Latest of them is 3WE in Cleveland. Glad to have you guys on board this morning, east of the Rockies. You're on the air. Hi.
+Once again, I seem to be here. Good morning, everybody. Good to be here. Back after three days off. Oh, you have no idea what that does to an all-night man. Two of them, I slept all night long. I don't know how I did that, but I did. So now I pay. All right. Back now to the telephones. We'll talk about anything you want. The convictions, of course, in Arkansas, big news. Perceptually, politically, how it will affect the Clintons more important at this juncture than whether there is a legal line that leads to, I think, first, if at all, the first lady and then the president. Nothing to say that is occurring, but a perceptual political problem does exist for the Clintons now, so that's big news. Lots of other things in the news we can talk about. Actually, anything that's on your mind. This is live, unscreened talk radio because this radio station cares enough to have live talk radio on. Latest of them is 3WE in Cleveland. Glad to have you guys on board this morning, east of the Rockies. You're on the air. Hi.
 
 [01:27:30] Caller 23:  
 Good morning, Mr. Bell from Baton Rouge, Louisiana.
@@ -2223,7 +2223,7 @@ All right, where are you calling from, sir?
 I'm from St. Louis, Missouri.
 
 [02:00:52] Art Bell:  
-St. Louis. All right, you're a little hard to hear. You're way down in the mud there. Well, that's a good question. What has happened to to America and to our values? And a lot of things have happened, haven't they? We now have a president who is able to politically co-opt just about every issue that Bob Dole might bring up. And about the only way that I think Mr. Clinton is going to lose the election is if he does it to himself. Do you understand what I mean? He's got to lose the election. The election is his to lose. Even with Whitewater, they will keep it at bay at least until the election. I guarantee. I guarantee. And barring a miracle, Mr. Clinton's going to be reelected. Simple as that. That's what I believe. I wish I didn't believe it, but I do. And so I guess that's one of the reasons, aside from yesterday's news, that I am just sort of disenchanted with politics altogether. Not excited yet this year. Maybe I will be. Maybe I will be. Maybe something will come along and make it make it exciting, but it's not there now. Good morning, east of the Rockies. You're on the air.
+St. Louis. All right, you're a little hard to hear. You're way down in the mud there. Well, that's a good question. What has happened to America and to our values? And a lot of things have happened, haven't they? We now have a president who is able to politically co-opt just about every issue that Bob Dole might bring up. And about the only way that I think Mr. Clinton is going to lose the election is if he does it to himself. Do you understand what I mean? He's got to lose the election. The election is his to lose. Even with Whitewater, they will keep it at bay at least until the election. I guarantee. I guarantee. And barring a miracle, Mr. Clinton's going to be reelected. Simple as that. That's what I believe. I wish I didn't believe it, but I do. And so I guess that's one of the reasons, aside from yesterday's news, that I am just sort of disenchanted with politics altogether. Not excited yet this year. Maybe I will be. Maybe I will be. Maybe something will come along and make it make it exciting, but it's not there now. Good morning, east of the Rockies. You're on the air.
 
 [02:02:23] Caller 37 (Sheldon):  
 Hi, Art. Sheldon from Fond du Lac, Wisconsin.
@@ -2463,7 +2463,7 @@ Well, you can go ahead and live live in your dream world, but I guarantee you th
 Now, see, now that's all we're doing here. We're going after crime, Charlie.
 
 [02:10:19] Caller 39 (Charlie Liberal):  
-Yeah, right. Anyway, on this religious religious taxes thing. What do you think about? Say that you know something that I don't have a problem with church. Well, yeah, I do have a problem with church, but the the thing about church is that when churches become too strong and too powerful, they become a threat to this country. And if you look at the what's happened, especially with the Christian churches, with the far right extremist Christian churches, they try to as they try to get political power, they need to be they need to be slowed down and they need to be watched. And I think that the I think that not only do they need to be taxed, I think they need to be monitored because the thing is, is that when churches become too powerful, they start to threaten they start to threaten the average citizen's right.
+Yeah, right. Anyway, on this religious religious taxes thing. What do you think about? Say that you know something that I don't have a problem with church. Well, yeah, I do have a problem with church, but the thing about church is that when churches become too strong and too powerful, they become a threat to this country. And if you look at the what's happened, especially with the Christian churches, with the far right extremist Christian churches, they try to as they try to get political power, they need to be they need to be slowed down and they need to be watched. And I think that the I think that not only do they need to be taxed, I think they need to be monitored because the thing is, is that when churches become too powerful, they start to threaten they start to threaten the average citizen's right.
 
 [02:11:06] Art Bell:  
 All right, all right, all right. Hold it. You said that. Now let me ask you this: Do you think the government, which is who certainly where the burden is going to fall to take care of these people. Once the churches are taxed, we'll be able to do a better job than the churches.
@@ -2475,7 +2475,7 @@ As far, hell yeah, the church. Let me tell you something. That you look at the g
 So you're saying there is more greed, more selfishness, more self interest in the churches than there is in government? Is that correct?
 
 [02:11:50] Caller 39 (Charlie Liberal):  
-Oh, you're damn straight. I guess you never heard of that incident with the gal with the makeup and the the guy that went to jail and there's. I mean, the churches are absolutely.
+Oh, you're damn straight. I guess you never heard of that incident with the gal with the makeup and the guy that went to jail and there's. I mean, the churches are absolutely.
 
 [02:12:01] Art Bell:  
 Jim and Tammy. That was Jim and Tammy.
@@ -2541,7 +2541,7 @@ Oh, still, yeah, we're still number one, but not for long. We got a new governor
 Well, I wish you all luck.
 
 [02:15:02] Caller 40 (Tim):  
-Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the the misuse of the Constitution of the United States and the way all the politicians in in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
+Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the misuse of the Constitution of the United States and the way all the politicians in in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
 
 [02:15:48] Art Bell:  
 I appreciate your call, sir. Thank you. Anybody else want to nominate the most politically corrupt state? Is it Louisiana? Is it Arkansas? Is it one not yet mentioned? Who knows? On our international line, you're on the air. Top of the morning. Where are you calling from, please?
@@ -3387,7 +3387,7 @@ And the third question is, I live in Montana. You said that they had reports of 
 Not yet, but if you're desperate for something, I know a lot of truckers, and if we can catch one, I'm sure we could get one up there for you.
 
 [02:54:39] Caller 52 (Al):  
-And one other thing, how big are those? I couldn't tell by the picture the the size of how big this thing would be.
+And one other thing, how big are those? I couldn't tell by the picture the size of how big this thing would be.
 
 [02:54:48] Art Bell:  
 Well, they are reputed to be about 4 feet tall.
@@ -3563,7 +3563,7 @@ Well, I was just going to ask inquire about them and see if they, if they know a
 I mean, just hearing this makes me want to tell you guys to set up a chupacabra checkpoint.
 
 [03:01:09] Caller 55 (Johnny):  
-Anyways, I wanted to talk a little bit today too about the the ruling in Arkansas down there. I really don't think it's going to affect the president that much. He's got a twenty point lead over Dole right now, and I don't know as far as Hillary. I don't know if they want to have the baby now, you know, now that they're going to be-I think Bill's going to be reelected myself,
+Anyways, I wanted to talk a little bit today too about the ruling in Arkansas down there. I really don't think it's going to affect the president that much. He's got a twenty point lead over Dole right now, and I don't know as far as Hillary. I don't know if they want to have the baby now, you know, now that they're going to be-I think Bill's going to be reelected myself,
 
 [03:01:35] Art Bell:  
 With or without the baby.
@@ -3632,7 +3632,7 @@ In Norman, Oklahoma, listening on WKY, the first radio station west of the Missi
 You you betcha.
 
 [03:07:20] Caller 57 (Steve):  
-I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
+I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
 
 [03:09:03] Art Bell:  
 Well, I
@@ -3641,7 +3641,7 @@ Well, I
 And I think it's further delineated by the fact that you know the militia movement is is distancing itself from you know the the Justus Township people.
 
 [03:09:15] Art Bell:  
-Well, it seems to be now, but it it certainly was not in the beginning. I I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
+Well, it seems to be now, but it it certainly was not in the beginning. I I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
 
 [03:10:20] Caller 58:  
 Hi, Art. How are you?
@@ -3733,7 +3733,7 @@ Yeah. All right. Well, hang in there. I mean, you might even see something throu
 It's low. The cloud cover is real low.
 
 [03:11:38] Art Bell:  
-Bummer. All right. Well, thank you very much. Hang in there. You never know. You might see a bright orange glow through the cloud. So we're the the reports will come from the west first. I wonder if Hawaii will see it. On my shuttle reporting line, you're on the air. No, that's not a shuttle report. Obviously, east of the Rockies, you're on the air.
+Bummer. All right. Well, thank you very much. Hang in there. You never know. You might see a bright orange glow through the cloud. So we're the reports will come from the west first. I wonder if Hawaii will see it. On my shuttle reporting line, you're on the air. No, that's not a shuttle report. Obviously, east of the Rockies, you're on the air.
 
 [03:12:01] Caller 59:  
 Hi, Art. How are you this morning?
@@ -3984,7 +3984,7 @@ It should be obvious by now that I am a complex, tangled mixture of a person.
 Yes, he certainly is. And if you want to know more about the man behind the microphone, call for your copy today. Call 1-800-864-7991. That's 1-800-864-7991.
 
 [03:19:44] Art Bell:  
-Hey, I saw it. I saw it. I saw it. Ha ha ha ha ha! It was about three quarters of the way across the the sky here, and it was to the north, way to the north of us. But she's streaking across the sky, man. That was call toll free 1-800-618-8255. East of the Rockies, you're on the air. Good morning.
+Hey, I saw it. I saw it. I saw it. Ha ha ha ha ha! It was about three quarters of the way across the sky here, and it was to the north, way to the north of us. But she's streaking across the sky, man. That was call toll free 1-800-618-8255. East of the Rockies, you're on the air. Good morning.
 
 [03:20:10] Caller 63:  
 Well, I bet you got to see. That's great. Thanks for joining the air.

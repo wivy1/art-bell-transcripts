@@ -63,7 +63,7 @@ Yes.
 You like him. I don't. So I can't relate. Sorry.
 
 [00:29:32] Art Bell:  
-Well, you pick them. They're all about the same, left or right. They, they're good politicians. They have the ability to answer a question without ever answering it.
+Well, you pick them. They're all about the same, left or right. They're good politicians. They have the ability to answer a question without ever answering it.
 
 [00:29:42] Caller 1:  
 Oh, I think I answered it by saying that more so it's a societal karmic problem.
@@ -288,7 +288,7 @@ Good morning.
 You didn't tell us the most important news of the day. Where did you find Comet?
 
 [00:34:29] Art Bell:  
-Yeah, yes, yes, yes, and almost had a heart attack in the process. We searched every corner of our house for this this wild cat of ours, and he was not to be found. Just when we were thinking, well, maybe he figured out a way to get outside, impossible though it seems, because we couldn't find him.
+Yeah, yes, yes, yes, and almost had a heart attack in the process. We searched every corner of our house for this wild cat of ours, and he was not to be found. Just when we were thinking, well, maybe he figured out a way to get outside, impossible though it seems, because we couldn't find him.
 
 [00:34:50] Caller 4:  
 Right.
@@ -3015,7 +3015,7 @@ I know.
 With three million of them here now, the people are kind of getting outraged at the whole thing.
 
 [03:14:56] Art Bell:  
-Well, look, whether yes, okay, Diane, I'm sure that's true, and with some reason, Diane, because having said all of the things you said, and you're right, and I even understand it intellectually. I understand how unbelievably angry those policemen were. But whether it's Rodney King or a white guy or brown guys or any colored guys, there really is not justification to beat people up. Period. Now, a baton may be used to to achieve submission. It cannot be used to dispense street justice. It's just as simple as that. So you can say a million different things in defense of what the police did, and in understanding how their adrenaline was pumping, why they were ticked off, their own lives had been at risk. None of it, though, justifies dispensing justice on the spot. And look, I've seen that thing a million times, and that's basically what it boiled down to was a sort of a dispensing of justice right there on the spot. And I'm not in favor of that, and none of what you said really justifies that. So hopefully, the authorities, and it looks as though they are, will treat this quickly, and fairly, and justly, and if they do, then there should not be trouble. The trouble comes when there is no justice perceived.
+Well, look, whether yes, okay, Diane, I'm sure that's true, and with some reason, Diane, because having said all of the things you said, and you're right, and I even understand it intellectually. I understand how unbelievably angry those policemen were. But whether it's Rodney King or a white guy or brown guys or any colored guys, there really is not justification to beat people up. Period. Now, a baton may be used to achieve submission. It cannot be used to dispense street justice. It's just as simple as that. So you can say a million different things in defense of what the police did, and in understanding how their adrenaline was pumping, why they were ticked off, their own lives had been at risk. None of it, though, justifies dispensing justice on the spot. And look, I've seen that thing a million times, and that's basically what it boiled down to was a sort of a dispensing of justice right there on the spot. And I'm not in favor of that, and none of what you said really justifies that. So hopefully, the authorities, and it looks as though they are, will treat this quickly, and fairly, and justly, and if they do, then there should not be trouble. The trouble comes when there is no justice perceived.
 
 West of the Rockies, you're on the air.
 

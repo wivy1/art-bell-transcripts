@@ -657,7 +657,7 @@ No, all right, I'll tell you a story in a moment. You two stand by, my guests, D
 We're talking about ghosts, and again, it is very important. And I take a very serious approach to this topic because I believe there is something to it, as I believe there is something to an afterlife. And this is one method, and I particularly enjoy these two because they're doing actual measurements and finding actual differences in magnetic flux fields, and they're finding it in photography and all the rest of it. It's a hands-on kind of thing. Dave and Sharon, is that the way you decided to follow this as a hands-on kind of operation?
 
 [00:50:57] Dave Oester:  
-Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because, like you said before, if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on, on medication and you see something.
+Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because, like you said before, if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on medication and you see something.
 
 [00:51:21] Art Bell:  
 Right.
@@ -710,7 +710,7 @@ I mean, I don't know.
 Okay, that's fair. Have you ever recorded any phantom audio from a mic in an empty room? This one actually comes from my engineer up at the network, Brian. In other words, have you ever put a microphone in there? We all know that sometimes voices show up on tapes.
 
 [00:56:43] Dave Oester:  
-Right, I haven't, but I've had reports in from people who have done that. I haven't asked for copies of the audio yet, but they have said they have captured on, on that. We do take a tape recorder with us. Most of time, it's too noisy when we're there.
+Right, I haven't, but I've had reports in from people who have done that. I haven't asked for copies of the audio yet, but they have said they have captured on that. We do take a tape recorder with us. Most of time, it's too noisy when we're there.
 
 [00:56:59] Art Bell:  
 In other words, you guys are making noise.
@@ -1012,7 +1012,7 @@ They hid the fact. Besides the fault line, we'll talk about that. But they, they
 That nuclear facility is no longer online. It was plagued from the day one that it was built with problems, substandard material. It just had nothing but problems. It only ran for a couple years before it was finally, you know, I mean, it was always the offline more than it was online, and you know, I never given it much thought to your question there. Perhaps by being built on the, on the sacred burial grounds, there's a lot of restless spirits who really resented what was being done. I mean, you never can tell.
 
 [01:17:08] Art Bell:  
-Well, it would seem a poor idea to me. And again, I, I'm going back to Poltergeist or Poltergeist II. I can't recall, but it was awful. I remember the. You remember that one scene in the swimming pool.
+Well, it would seem a poor idea to me. And again, I'm going back to Poltergeist or Poltergeist II. I can't recall, but it was awful. I remember the. You remember that one scene in the swimming pool.
 
 [01:17:20] Dave Oester:  
 Yeah.
@@ -1226,7 +1226,7 @@ And not the essence of the soul or the spirit doesn't die.
 Well, if the spirit remains sometimes near the body, as in the case of a graveyard, would the spirit remain near the ashes in the case of an urn,
 
 [01:29:17] Dave Oester:  
-It could very well because perhaps it, it's a resting place for memories, and perhaps that's all they are for the ghost, are memories of who they once were.
+It could very well because perhaps it's a resting place for memories, and perhaps that's all they are for the ghost, are memories of who they once were.
 
 [01:29:26] Art Bell:  
 That may be.
@@ -1264,7 +1264,7 @@ And
 Not bad in the sense also that it would show you the direction of the magnetic radiation.
 
 [01:30:57] Dave Oester:  
-Yeah, and so you actually can home in, track it down, which the same thing I do with, with magnetic meter. You have to keep moving around to, to pick up a field and then home in on it. And do the same thing with a compass. And we talked about the type of films you can use to buy, and which some were better than others. And the cameras themselves really doesn't make any difference. We've had the one lady who.
+Yeah, and so you actually can home in, track it down, which the same thing I do with, with magnetic meter. You have to keep moving around to pick up a field and then home in on it. And do the same thing with a compass. And we talked about the type of films you can use to buy, and which some were better than others. And the cameras themselves really doesn't make any difference. We've had the one lady who.
 
 [01:31:19] Art Bell:  
 Well, let me stop you on that point. Let's say somebody wants to go ghost hunting. Would they be better with higher ASA film, or what seems to work better in catching the image,
@@ -1417,7 +1417,7 @@ There sure are.
 Oh, there are.
 
 [01:38:25] Dave Oester:  
-Yeah, they've heard voices. They no, they, they haven't seen. I believe, if I'm not mistaken, they've seen all three of them, and they've heard voices at different times. But it, it, it's spooky when you go in there.
+Yeah, they've heard voices. They no, they, they haven't seen. I believe, if I'm not mistaken, they've seen all three of them, and they've heard voices at different times. But it's spooky when you go in there.
 
 [01:38:38] Sharon Gill:  
 Definitely.

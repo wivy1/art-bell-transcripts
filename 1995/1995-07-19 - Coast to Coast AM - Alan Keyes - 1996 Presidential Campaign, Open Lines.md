@@ -2527,7 +2527,7 @@ Chico, California. Well, that's KPAY country.
 Yes, and I went over to the band for that radio station in Utah, and lo and behold, it was there. Was there.
 
 [02:51:44] Art Bell:  
-It's kind of a minor cheat to, to do it that way, but it's
+It's kind of a minor cheat to do it that way, but it's
 
 [02:51:48] Caller 29:  
 It's, I believe, as we say, within the boundary of the law.

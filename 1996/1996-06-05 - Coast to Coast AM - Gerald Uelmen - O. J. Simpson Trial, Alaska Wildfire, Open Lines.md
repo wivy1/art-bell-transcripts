@@ -95,7 +95,7 @@ Every issue that that we talk about in courses in criminal law, criminal procedu
 Toward that end, was there any precedent, legal precedent established, do you think, in that trial?
 
 [00:12:26] Gerald Uelmen:  
-Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this this new technology of DNA that's going to really have tremendous impact on on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and and realize if you're going to use this technology, you've got to gear up so that you can do it right.
+Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this new technology of DNA that's going to really have tremendous impact on on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and and realize if you're going to use this technology, you've got to gear up so that you can do it right.
 
 [00:13:31] Art Bell:  
 Can you discuss? Well, are you representing O.J. Simpson in any way in the civil matter that's presently underway, wrongful death suit?
@@ -110,7 +110,7 @@ Well, I'm going to try a question on you, and maybe you can and can't answer it.
 I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I I would be very careful about what what stock you put into these leaks of what's coming out of the of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to, to the criminal trial with the LAPD leaking a lot of information.
 
 [00:15:49] Art Bell:  
-Speaking of reluctance, did did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this this whole thing? A lot of reluctance.
+Speaking of reluctance, did did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
 
 [00:16:03] Gerald Uelmen:  
 That's one reason I ultimately concluded that the television cameras were a mistake. It really affected the willingness of witnesses to come in and testify for fear of the the notoriety that would accompany their testimony, and other witnesses testified like like they were doing a gig. I think when the cameras start to have that impact on what actually is going on in the courtroom, that's the time that the cameras should be put out.
@@ -939,7 +939,7 @@ I don't know. I don't have that answer. Maybe the photographic scale fooled you 
 Well, it it didn't look that huge, you know. It's just-I don't think there was any ribs on it. It was just the spine and the head. As I remember.
 
 [01:38:39] Art Bell:  
-Yeah, I have absolutely no answer for you. I just, you know, I read the Reuters story, and you-you're ahead of me because you've seen the photographs.
+Yeah, I have absolutely no answer for you. I just, you know, I read the Reuters story, and you're ahead of me because you've seen the photographs.
 
 [01:38:46] Caller 12:  
 Yeah. Well, there's a video out on it somewhere, so maybe you'll see it someday.

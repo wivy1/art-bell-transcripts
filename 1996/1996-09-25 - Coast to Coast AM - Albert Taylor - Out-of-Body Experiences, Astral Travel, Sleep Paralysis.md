@@ -253,7 +253,7 @@ Back now, to Al. Well, I don't know. Should we call you Albert or Al?
 Al, Al fine.
 
 [00:31:37] Art Bell:  
-Al, it shall be then. All right, Al. So many people have shared this experience with you, and I have felt Al the beginnings of it. But I, I'm a kind of a control freak, and it scared the hell out of me. And when I have felt it, I have always fought it like crazy. I mean, like I'm fighting for my life. And it goes away.
+Al, it shall be then. All right, Al. So many people have shared this experience with you, and I have felt Al the beginnings of it. But I'm a kind of a control freak, and it scared the hell out of me. And when I have felt it, I have always fought it like crazy. I mean, like I'm fighting for my life. And it goes away.
 
 [00:32:01] Albert Taylor:  
 Exactly.
@@ -565,7 +565,7 @@ Yes, it is possible. As a matter of fact, time only exists in the physical plane
 Time is a function. Time is a function of the physical world.
 
 [00:46:57] Albert Taylor:  
-Correct. Correct. And see, but this is a warning I give people, and I don't give a lot of warnings about this. But one of the warnings I do give is that because it's very real, it's not a figment of your imagination. You, if you, especially if you go forward in time, you go forward in time, and you may see something, and something you may not like, and when you come back to the physical, you you'll have to deal with it, and you may even see this particular thing begin to manifest. So that's why I tell people be very careful, because once you know, you you know you will have to live with it.
+Correct. Correct. And see, but this is a warning I give people, and I don't give a lot of warnings about this. But one of the warnings I do give is that because it's very real, it's not a figment of your imagination. You, if you, especially if you go forward in time, you go forward in time, and you may see something, and something you may not like, and when you come back to the physical, you'll have to deal with it, and you may even see this particular thing begin to manifest. So that's why I tell people be very careful, because once you know, you you know you will have to live with it.
 
 [00:47:28] Art Bell:  
 What then are we able to discern about the nature of time? In other words, if you go forward in time and see something that is going to occur, and then you see it begin to manifest, can you change it?

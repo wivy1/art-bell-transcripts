@@ -46,7 +46,7 @@ No.
 All right. What in the world got you interested in the Philadelphia experiment, Marshall?
 
 [00:05:15] Marshall Barnes:  
-See. To avoid the long version of the story, basically just the fact that the experiment seemed to be possible. I think that's one of the things that attracts people to it anyway, because the basic idea of the concept of invisibility goes back a long way into ancient history. I mean, like you know, the idea of like you know being able to be invisible to hide from your enemies and all that kind of stuff. You know, in fact, the military various military forces throughout history have used various forms of cloaking, camouflage, and all kinds of stuff to to attempt you know one form of invisibility or another. So, but aside from that,
+See. To avoid the long version of the story, basically just the fact that the experiment seemed to be possible. I think that's one of the things that attracts people to it anyway, because the basic idea of the concept of invisibility goes back a long way into ancient history. I mean, like you know, the idea of like you know being able to be invisible to hide from your enemies and all that kind of stuff. You know, in fact, the military various military forces throughout history have used various forms of cloaking, camouflage, and all kinds of stuff to attempt you know one form of invisibility or another. So, but aside from that,
 
 [00:05:56] Art Bell:  
 It's an attractive idea. The military, of course, Obviously, if you can be invisible in the military, you can be invincible.
@@ -448,7 +448,7 @@ Right? You know what what happens to everything that's in the bend? It doesn't m
 All right,
 
 [00:45:25] Marshall Barnes:  
-You know it just doesn't, and I don't buy it. It just no, and no one, no one's been able to to address that particular fact.
+You know it just doesn't, and I don't buy it. It just no, and no one, no one's been able to address that particular fact.
 
 [00:45:31] Art Bell:  
 Green cheese and bologna, then.
@@ -616,7 +616,7 @@ Yeah, exactly. I've heard other stories about it that were in publications, like
 A lot of what Al Bielek said made sense. The magnetic fields, the rotating RF fields, all of that made sense to me. He even talked about what frequency, VHF frequency, the fields were operating at. Does that make sense?
 
 [00:56:54] Marshall Barnes:  
-Yeah, and even some of the stranger parts of the story makes sense because there's always background information. If anyone reads like the Montauk Project books, particularly the second one, Adventures in Synchronicity, there's all this weird background stuff that's connected to the Montauk Project and and the base and the land and all this other kind of stuff that you know seems to to lead credence to the idea that there was something going on. I know that the actual nature of the Montauk Project that makes total complete sense. Where you run where I run into problems in terms of being able to back anything up about it is when they start talking about aliens being involved and all that kind of stuff. Of course, because you're not going to be able to find any kind of evidence to back that up. But in terms of the concepts that they were trying to deal with, then yeah, I see those concepts popping up all the time, like I mentioned before, and in some of the even more mainstream scientific magazines like Discovery Magazine or in Scientific American.
+Yeah, and even some of the stranger parts of the story makes sense because there's always background information. If anyone reads like the Montauk Project books, particularly the second one, Adventures in Synchronicity, there's all this weird background stuff that's connected to the Montauk Project and and the base and the land and all this other kind of stuff that you know seems to lead credence to the idea that there was something going on. I know that the actual nature of the Montauk Project that makes total complete sense. Where you run where I run into problems in terms of being able to back anything up about it is when they start talking about aliens being involved and all that kind of stuff. Of course, because you're not going to be able to find any kind of evidence to back that up. But in terms of the concepts that they were trying to deal with, then yeah, I see those concepts popping up all the time, like I mentioned before, and in some of the even more mainstream scientific magazines like Discovery Magazine or in Scientific American.
 
 [00:57:52] Art Bell:  
 All right, West of the Rockies, you're on the air with Marshall Barnes. Hi.
@@ -2431,7 +2431,7 @@ You're right. You're right. Look, I had to. People don't know. This fellow calle
 I'm sure.
 
 [02:32:43] Art Bell:  
-And I had to call him and talk him into going on the air. He did that very, very reluctantly. You would have had to have heard the conversation I had with him. Then, then, as you point out, after he was on the air, he sat up, of course. After you, you know, he was really scared, and he listened to what people had to say. Oh, sure. And and over the hours, I'd have felt the same way. I, I'll be damned if I'd have come back on the air or said another word. I'd have done exactly what he did: sent me a fax and said, " I'm sorry, I did the whole thing." See you.
+And I had to call him and talk him into going on the air. He did that very, very reluctantly. You would have had to have heard the conversation I had with him. Then, then, as you point out, after he was on the air, he sat up, of course. After you, you know, he was really scared, and he listened to what people had to say. Oh, sure. And and over the hours, I'd have felt the same way. I'll be damned if I'd have come back on the air or said another word. I'd have done exactly what he did: sent me a fax and said, " I'm sorry, I did the whole thing." See you.
 
 [02:33:15] Caller 36 (Andy):  
 And and that's why I think a lot of the people that have had some of these out of the ordinary experiences.

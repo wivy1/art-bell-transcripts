@@ -1191,7 +1191,7 @@ Let's say you burn one gallon of gasoline.
 Yes.
 
 [01:54:25] Caller 8:  
-You you're going to produce hundreds of gallons of carbon dioxide and other gases.
+You're going to produce hundreds of gallons of carbon dioxide and other gases.
 
 [01:54:30] Art Bell:  
 No doubt.

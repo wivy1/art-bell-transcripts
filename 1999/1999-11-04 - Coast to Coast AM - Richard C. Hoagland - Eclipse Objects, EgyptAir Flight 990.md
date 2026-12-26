@@ -104,7 +104,7 @@ The fact is that the Taurid stream, which we enter on Saturday,
 Right,
 
 [00:11:34] Richard C. Hoagland:  
-And enter every year on on November the sixth, and and cross and leave on the fifteenth, and enter again in June.
+And enter every year on November the sixth, and and cross and leave on the fifteenth, and enter again in June.
 
 [00:11:42] Art Bell:  
 Yeah, the peak of it is going to be like the seventeenth or eighteenth.
@@ -137,7 +137,7 @@ Bright
 Star. Anyway, I'm sitting here looking at this Milwaukee Journal Sentinel article, which says that while Waukesha County is staging a mock bioterrorist attack beginning November 6, it's called Operation Wake Up Call, and federal and local officials will embark on the first of its kind in the nation disaster drill. built around a mock anthrax attack, which of course mirrors exactly what Nightline did several weeks ago for five solid nights. Right. So as we're looking at this November seventh event, and remember, everybody, we got this November seventh event from an anonymous caller that called in the day after you and I had discussed what was on this eclipse video, and that was the only solid source of that date.
 
 [00:15:29] Art Bell:  
-And that's that's reason for immediate suspicion. The rest of it was all internet rumor.
+And that's reason for immediate suspicion. The rest of it was all internet rumor.
 
 [00:15:33] Richard C. Hoagland:  
 Well, we do have our NSA source who we have talked to. You know, I talked to him just earlier this evening. There is interesting and curious and rather remarkable behavior of police agencies of the FBI, of as I said, well

@@ -284,7 +284,7 @@ Ah, Stanton, I will do that. I want to stop you for a second, though, and I want
 Yeah, you know, I'm truly fascinated by that art. I mean, the aluminum stuff. Well, yeah, forget that. Yeah, and I'm intrigued all the pieces. As you remember, the original letter from the source of that sounded like science fiction. You remember some of the details on that?
 
 [00:57:42] Art Bell:  
-Of course, but Linda went through. Oh I mean, every machination you can imagine in getting these pieces tested, and we still are at a point where nobody knows what they are, what it's for. Nobody can duplicate it, and I, I'll tell you what, Stanton. If we can get together physically, I will arrange for you to have a piece.
+Of course, but Linda went through. Oh I mean, every machination you can imagine in getting these pieces tested, and we still are at a point where nobody knows what they are, what it's for. Nobody can duplicate it, and I'll tell you what, Stanton. If we can get together physically, I will arrange for you to have a piece.
 
 [00:58:08] Stanton Friedman:  
 All right, I'll keep that in mind. I should point out something. One of the difficulties, Linda and I have talked about this at some length. I worked with a lot of crazy materials when I was in industry, and one of the problems you run into is if you have elements that are definitely here and certainly bismuth and magnesium aren't, then you always worry about maybe this is something that had to do with a super secret weapons related.

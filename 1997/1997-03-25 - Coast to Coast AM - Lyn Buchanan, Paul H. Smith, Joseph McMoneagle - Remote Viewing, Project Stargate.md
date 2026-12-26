@@ -41,7 +41,7 @@ All of the real. This is Lyn. All of the real world targets and the tasked targe
 Okay, kind of kind of like the military out flying out following seven twenty sevens or seven forty sevens over the Atlantic.
 
 [00:13:17] Lyn Buchanan:  
-Well, you could say that. Actually, the best thing we found to ever work with was pictures cut out of National Geographic magazines, sealed in envelopes, and you describe what's what's in the picture. Describe what's at the site.
+Well, you could say that. Actually, the best thing we found to ever work with was pictures cut out of National Geographic magazines, sealed in envelopes, and you describe what's in the picture. Describe what's at the site.
 
 [00:13:32] Art Bell:  
 So practice. All right.
@@ -92,7 +92,7 @@ Paul, here, I I wouldn't say it quite so precisely. One of the factors. Let's le
 Oh boy, that that would be it. Must be very difficult for the remote viewer when you're dealing with a human target, which would, as you point out, change its mind.
 
 [00:18:24] Joseph McMoneagle:  
-Well, there's this is Joe. There's there's inherent problems in remote viewing as well. It doesn't work all the time. So if you're operating with 60 or 70 percentile chance of actually making contact with a target, then you have to also look at the fact that there are times when you're going to be wrong.
+Well, there's this is Joe. There's inherent problems in remote viewing as well. It doesn't work all the time. So if you're operating with 60 or 70 percentile chance of actually making contact with a target, then you have to also look at the fact that there are times when you're going to be wrong.
 
 [00:18:44] Lyn Buchanan:  
 Do you mean to say that this is not 100% correct?
@@ -179,7 +179,7 @@ There was one instance in the database where he got 100% correct.
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
+One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
@@ -761,7 +761,7 @@ Anybody have comments on it?
 I really, I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
-I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to, to validate their perceptions in, in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
+I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to, to validate their perceptions in, in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
 All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
@@ -860,7 +860,7 @@ I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what L
 What's going on. Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
 
 [01:41:36] Lyn Buchanan:  
-Yes, I did on on several occasions meet a now let me preface this by saying that there was never any proof, but in several sessions I did generally at random. I met a Chinese remote viewer. Oh.
+Yes, I did on several occasions meet a now let me preface this by saying that there was never any proof, but in several sessions I did generally at random. I met a Chinese remote viewer. Oh.
 
 [01:41:53] Art Bell:  
 Oh,
@@ -1184,7 +1184,7 @@ Yes, that's right.
 Joe.
 
 [02:10:58] Joseph McMoneagle:  
-This is Joe. Can I? I just want to add one thing before I get off here. I would encourage people to retain their skepticism and to ask questions, it's okay to challenge whoever's doing this and and have them explain or open to review and criticism what exactly it is that they're doing. That's that's where knowledge is developed and it's how we decide whether something is truly valid or not. So I would encourage continued interest, but to be skeptical and ask questions.
+This is Joe. Can I? I just want to add one thing before I get off here. I would encourage people to retain their skepticism and to ask questions, it's okay to challenge whoever's doing this and and have them explain or open to review and criticism what exactly it is that they're doing. That's where knowledge is developed and it's how we decide whether something is truly valid or not. So I would encourage continued interest, but to be skeptical and ask questions.
 
 [02:11:28] Art Bell:  
 Well, you know, somebody might likely say, and we've only got a few seconds. All right, I want an instant demonstration. You know, Art's holding up something. Tell us what it is. That is not the kind of thing that remote viewing lends itself toward, is it?
@@ -1241,10 +1241,10 @@ Infiltrate.
 It's it's it's get boy, my site is getting to be such a gigantic site.
 
 [02:13:48] Lyn Buchanan:  
-It's it's amazing. I was noticing today you have over one million three hundred thousand hits already.
+It's amazing. I was noticing today you have over one million three hundred thousand hits already.
 
 [02:13:55] Art Bell:  
-Yeah, that's main page hits since the first of the year. Yeah, I know it's it's really awesome. All right, that's one. You said two things.
+Yeah, that's main page hits since the first of the year. Yeah, I know it's really awesome. All right, that's one. You said two things.
 
 [02:14:02] Lyn Buchanan:  
 The other thing was I noticed that you said in the break at you know that was sponsored by your tax dollars. $20 million over more than 20 years' time is pretty much of a bargain, as I understand it. The space toilet, which I understand is a vacuum cleaner in a plastic bag, cost almost $20 million to develop, and for this $20 million, there was a research side and an operational side. The finance people loved the operational side simply because in every unit you have two financial factors: you have personnel and equipment. And in the remote viewing unit, the personnel were the equipment. So the finance people got two for the price of one.
@@ -1403,7 +1403,7 @@ Well, everybody's obvious question is: if remote viewing is possible and you can
 That's a fair question, and let me answer it with a question: If you could, if you yourself could target the stock market, and you were making all kinds of money. How many people would you tell about it?
 
 [02:25:06] Art Bell:  
-That's true. That's that's absolutely true. And then, if that knowledge became public, another question is, what would it do to the entire market structure? Period.
+That's true. That's absolutely true. And then, if that knowledge became public, another question is, what would it do to the entire market structure? Period.
 
 [02:25:18] Lyn Buchanan:  
 I think it would do all kinds of damage.
@@ -2008,7 +2008,7 @@ Howdy. I'm Michael in California. Just as a footnote, I recall the government do
 Well, all right. Let's let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
 
 [03:05:25] Lyn Buchanan:  
-I think that some experiments were tried with a medical project that was attempted on you know to see what happens physiologically with remote viewers. as far as I know, the SRI project, and I'm absolutely certain the Fort Meade operational group never did that. The feeling was, and I, I'm very firm about this, that anything you do to dull your mind is going to dull your results. And
+I think that some experiments were tried with a medical project that was attempted on you know to see what happens physiologically with remote viewers. as far as I know, the SRI project, and I'm absolutely certain the Fort Meade operational group never did that. The feeling was, and I'm very firm about this, that anything you do to dull your mind is going to dull your results. And
 
 [03:06:10] Art Bell:  
 Well, I guess some yes, yes, sir. But some would contend, Lyn, that not all drugs dull the mind. Some of them alter its state to a degree. Certainly, there are many drugs that dull the mind or fuzz the mind, but there are some drugs that some would argue alter your state and don't so much fuzz it up but alter it, and so I can see that that would certainly be one area they would want to know about.
@@ -2290,7 +2290,7 @@ Changing it. One obvious question for a remote viewer is: Have you ever thought 
 Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was what I was viewing, what the target was, and basically what I got was an old fat man with you know in a in a bed with people around him that cared.
 
 [03:26:15] Art Bell:  
-Well, that's that's good result. I I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.
+Well, that's good result. I I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.
 
 [03:26:36] Lyn Buchanan:  
 Oh yeah, I wouldn't give that target to anyone else. I gave it to myself just basically out of curiosity,

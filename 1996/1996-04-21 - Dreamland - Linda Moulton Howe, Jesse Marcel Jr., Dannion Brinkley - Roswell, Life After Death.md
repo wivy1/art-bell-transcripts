@@ -349,7 +349,7 @@ A lot of people say they're given a choice. A lot of times I don't like those pe
 Why do you think you did, Dannion?
 
 [00:38:08] Dannion Brinkley:  
-Well, I think it was because people ask me all the time, Dannion, why do you think you were chosen to bring about this information and to to build the centers, the things that I work on, and to deal with the health care issues, which is what they told me.
+Well, I think it was because people ask me all the time, Dannion, why do you think you were chosen to bring about this information and to build the centers, the things that I work on, and to deal with the health care issues, which is what they told me.
 
 [00:38:21] Art Bell:  
 You you see so much death, Dannion's. You said a hundred and how many?
@@ -410,7 +410,7 @@ Surely, without that intervention, you would not have come back, right?
 Yeah, don't you hate it?
 
 [00:44:53] Art Bell:  
-Well, it depends on how you look at it. I mean, you may that may be part of the great thread of time and happenings that you you've got to live out.
+Well, it depends on how you look at it. I mean, you may that may be part of the great thread of time and happenings that you've got to live out.
 
 [00:45:03] Dannion Brinkley:  
 Well, I mean, I'm here doing that, and I realize it as common as commonly as my own breath that I breathe. It is the value of breath that is the most important. People have to understand that why you how you breathe, what is the value of breath, and why are you to hold on to that last breath? And we've been religions, governments, and institutions have us go into thinking that we're holding onto this last breath so we don't all go to hell. You know, I come from the deep south, and everybody's going to hell where I come from because of fundamentalism and that kind of thought pattern. But what you have to realize is 50% of the breath you breathe is for you; the other 50% is for spirit. When you breathe air into your nostrils, you breathe it in. It fills your lungs, but it also fills your sinus cavities. As it does that, it activates the brain. The brain activates and attaches itself to the mind. The mind activates to the universal consciousness, and then spirit sprinkles little. You know, when you go to get yogurt, you get those little candy things, those little different flavored things on top of it.
@@ -1227,7 +1227,7 @@ Thank you for taking my call, and thank you for bringing this to the air.
 You bet.
 
 [01:51:54] Caller 4:  
-And my question is: first of all, we didn't get on with any visions that he might have had, any prophecy, anything that's going to come about. And I wanted to cover that if we get time. And second of all, I'd like to ask you, Mr. Brinkley. I'm involved right now in a group in our area. In we live up here in the forest, and we're very concerned about the direction that this has taken. And I've lived here in the area for many years, and have seen the forest practically disappear. And it was the new sessions act that was just recently passed. you know, Mister Clinton gave sold the land for a dollar to to destroy the entire virgin timber.
+And my question is: first of all, we didn't get on with any visions that he might have had, any prophecy, anything that's going to come about. And I wanted to cover that if we get time. And second of all, I'd like to ask you, Mr. Brinkley. I'm involved right now in a group in our area. In we live up here in the forest, and we're very concerned about the direction that this has taken. And I've lived here in the area for many years, and have seen the forest practically disappear. And it was the new sessions act that was just recently passed. you know, Mister Clinton gave sold the land for a dollar to destroy the entire virgin timber.
 
 [01:52:35] Caller 4:  
 That's right, and we're seeing that because we live here in it, and I've lived here in it for a long time, and I'm very concerned in it, and it wrenches me deep in my heart.

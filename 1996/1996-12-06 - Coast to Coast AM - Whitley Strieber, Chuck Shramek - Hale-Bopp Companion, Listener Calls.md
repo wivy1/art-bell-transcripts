@@ -223,7 +223,7 @@ No, I've I've not heard it, and you know that was one of the first thoughts that
 And it it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.
 
 [00:11:45] Chuck Shramek:  
-It's pretty unmistakable, and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
+It's pretty unmistakable, and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
 
 [00:12:14] Whitley Strieber:  
 And

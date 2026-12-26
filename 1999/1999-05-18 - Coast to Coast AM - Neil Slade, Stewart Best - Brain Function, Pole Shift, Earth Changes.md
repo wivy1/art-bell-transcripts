@@ -2065,7 +2065,7 @@ What what grade level is that being? It's
 it's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
 
 [02:15:06] Caller 4 (Greg):  
-Yeah, because our kids are well, they're young. I mean, they're they're in first and second grade ending these years, and we're very involved in their in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
+Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
 
 [02:15:22] Art Bell:  
 got to admit I haven't either.
@@ -2203,7 +2203,7 @@ that he was the Son of God.
 I know.
 
 [02:24:07] Stewart Best:  
-and so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's it's like the statement. Well,
+and so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's like the statement. Well,
 
 [02:24:19] Art Bell:  
 that's such a rough road, though. I mean,
@@ -2290,7 +2290,7 @@ Sure.
 And I, you know, I'm a skeptic. I want to believe. You know, I'm like Agent Mulder. You from The X-Files.
 
 [02:28:20] Art Bell:  
-Why do you want to believe? I mean, if you, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
+Why do you want to believe? I mean, if you, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
 
 [02:28:38] Caller 6 (Tim):  
 Well, I disagree with you on that because in Matthew 24, and I think your guest is familiar with that chapter.
@@ -2338,7 +2338,7 @@ Okay, I was studying Nostradamus, so first I went to the most scholarly works, a
 Somewhat subjective, but all right.
 
 [02:30:07] Caller 6 (Tim):  
-All right, and I read their their commentaries on the subject of Nostradamus, and I saw, and I just have to say, I saw such an incredible pattern of disinformation.
+All right, and I read their commentaries on the subject of Nostradamus, and I saw, and I just have to say, I saw such an incredible pattern of disinformation.
 
 [02:30:19] Art Bell:  
 Oh,
@@ -2353,7 +2353,7 @@ Well, there's no no question that the biblical aspect of it that there is in a c
 Sounds like another episode of South Park.
 
 [02:31:16] Stewart Best:  
-It's it's a deadly battle. and many many human lives are going to be destroyed over this.
+It's a deadly battle. and many many human lives are going to be destroyed over this.
 
 [02:31:22] Art Bell:  
 Well, that's that's the part that I have a hard time just sort of glossing over, saying, " Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.
@@ -3177,7 +3177,7 @@ Excellent. Well, you really have been an excellent guest.
 Well, thank you.
 
 [03:21:48] Art Bell:  
-Absolutely excellent, and I'm, I'm glad we had you on the air and good luck answering all your email.
+Absolutely excellent, and I'm glad we had you on the air and good luck answering all your email.
 
 [03:21:57] Stewart Best:  
 Well, thank you.

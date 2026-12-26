@@ -1603,7 +1603,7 @@ My dad, when he goes up in the mountains with me, he'll take a cell phone with h
 I know.
 
 [02:27:27] Caller 7 (Kevin):  
-It's it's worthless. I don't. I think they ought to just throw them all in the lake somewhere.
+It's worthless. I don't. I think they ought to just throw them all in the lake somewhere.
 
 [02:27:31] Art Bell:  
 Hey, I'm with you. There there ought to be a bounty on the damn things.
@@ -1636,7 +1636,7 @@ Oh. And all right. Well, then you've heard the news.
 Ah, no. I I caught something about his wife said no, and that's all.
 
 [02:28:16] Art Bell:  
-That's that's what I said. I called Bugs earlier tonight before the show. I thought I'd given him enough days, and he said, "Art, my wife won't let me do it."
+That's what I said. I called Bugs earlier tonight before the show. I thought I'd given him enough days, and he said, "Art, my wife won't let me do it."
 
 [02:28:26] Caller 8:  
 I see. Well, I believe the man's telling the truth.
@@ -1735,7 +1735,7 @@ Okay. And on a cell phone too, aren't you?
 Well, yes, I am.
 
 [02:36:50] Art Bell:  
-Okay, we were thinking of burning them all. Having people like you turn them in. I, I, you know, I'd, I'd a lot rather see cell phones burned and destroyed than I would have guns collected.
+Okay, we were thinking of burning them all. Having people like you turn them in. I, I, you know, I'd a lot rather see cell phones burned and destroyed than I would have guns collected.
 
 [02:37:04] Caller 9:  
 You know, I, I would agree with you because anything that goes through the air is not protected because it, it, it, it, it's an, it's an object that if you wanted to see it, and certain people can, you can see it.
@@ -2158,7 +2158,7 @@ Yeah.
 I mean, if anybody really had that ability and didn't apply it when they were putting their money into the market,
 
 [02:49:52] Caller 12 (Steve):  
-well, he's he's he works as a translator for a very large firm, so he's kind of bound by certain things. Also, he's he's very wealthy. I mean, he's a very wealthy individual.
+well, he's he's he works as a translator for a very large firm, so he's kind of bound by certain things. Also, he's very wealthy. I mean, he's a very wealthy individual.
 
 [02:50:05] Art Bell:  
 I've got that. But well, I'll ask him in person. Why don't you get him in touch with me, all right?

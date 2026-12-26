@@ -83,7 +83,7 @@ Holy mackerel!
 Too hot.
 
 [00:29:39] Art Bell:  
-That's, that's all wrong.
+That's all wrong.
 
 [00:29:40] Caller 2 (Boston):  
 I know. It should be cooler.
@@ -1418,7 +1418,7 @@ Okay, well then, then apparently you were not convinced enough of what was happe
 Oh no, no, I wasn't. It wasn't the hell experience because I was necessarily being evil or anything. I don't know why it kept happening.
 
 [02:20:11] Art Bell:  
-Well, that's that's even worse.
+Well, that's even worse.
 
 [02:20:14] Caller 10 (Howard):  
 Well,
@@ -1481,7 +1481,7 @@ What you know that in the Bermuda Triangle, the reason they thought ships sank a
 Well, I've heard that methane can do that. Yes.
 
 [02:23:11] Caller 11:  
-Yes, and the density gets less, and therefore it would sink because it's it's less than water. But anyway, depending on
+Yes, and the density gets less, and therefore it would sink because it's less than water. But anyway, depending on
 
 [02:23:19] Art Bell:  
 but how does that translate into? I could understand that as standing and moving with the ocean as the ocean would move, but here you can clearly see the movement. Do you have a radio on there?
@@ -1493,7 +1493,7 @@ There's a TV on in the base—
 TV, okay.
 
 [02:23:36] Caller 11:  
-Shut that door. I'm, I'm very sorry, Art.
+Shut that door. I'm very sorry, Art.
 
 [02:23:37] Art Bell:  
 Okay, you can actually see. It's worth watching before before you really comment. It's worth watching this because you can actually see at the edges of the whirlpool. You can see the way the ocean would normally be moving, and this is completely obscuring that and doing its own thing. Just absolutely impossible.
@@ -1616,7 +1616,7 @@ Welcome to the show.
 Yes, I. My uncle had a near death. Well, he's dead again now, but he died and went to hell. And he was talking about it being dark and something fighting him down there. And he thought about why am I down here? I'm too good to be down here. But he did call on Jesus, and he saw him coming towards him.
 
 [02:30:39] Art Bell:  
-See, there's there's ego again.
+See, there's ego again.
 
 [02:30:41] Caller 14:  
 Uh huh.
@@ -1637,7 +1637,7 @@ But he brought him back, and all of his teeth was gnashed and cracked out of his
 Ma'am, I appreciate your call. I've got a break here. I agree with you. It sounded like the truth to me too. That's why I put it on the air. Good morning.
 
 [02:33:36] Art Bell:  
-A lot of times, what I like to do on the air is what I think has never been done before, and I think a story like that has basically never been done before. It was pretty interesting, wasn't it? Anyway, we're in open lines between now and the end of the program, so anything you want to talk about is fair game. You really, you really need to take a look at that whirlpool. It's It's a stumper. It's a head shaker, and when you look at it, think about crop circles. Think real hard about crop circles when you see this. Just a thought. All right, back to open lines we go. First-time caller line, you are on the air. Good morning.
+A lot of times, what I like to do on the air is what I think has never been done before, and I think a story like that has basically never been done before. It was pretty interesting, wasn't it? Anyway, we're in open lines between now and the end of the program, so anything you want to talk about is fair game. You really, you really need to take a look at that whirlpool. It's a stumper. It's a head shaker, and when you look at it, think about crop circles. Think real hard about crop circles when you see this. Just a thought. All right, back to open lines we go. First-time caller line, you are on the air. Good morning.
 
 [02:34:28] Caller 15 (Walter):  
 Good morning. My name is Walter, and I'm calling from Phoenix, Arizona.
@@ -1697,7 +1697,7 @@ I was—I was gonna ask you how you died. So you've been shot.
 Yes, I got I get shot in the head.
 
 [02:36:01] Art Bell:  
-Oh, that's that's a headshot. Is bad.
+Oh, that's a headshot. Is bad.
 
 [02:36:03] Caller 15 (Walter):  
 Yeah, and but I'm not. Afraid, and the thing about is that I used to be afraid of dying, and after I've had a couple of dreams, the fear is gone.
@@ -1856,7 +1856,7 @@ I'm rereading a book that I've read by the Dalai Lama, and you know it's a Buddh
 Yes, sure.
 
 [02:41:57] Caller 17 (Ray):  
-And while I was reading that, this this little conundrum jumped into my head. Ready? What I'm thinking of saying at this moment, I'm thinking of saying in the very near future. But now that I've said it, it's in the past. Okay, Art. Have a good morning.
+And while I was reading that, this little conundrum jumped into my head. Ready? What I'm thinking of saying at this moment, I'm thinking of saying in the very near future. But now that I've said it, it's in the past. Okay, Art. Have a good morning.
 
 [02:42:14] Art Bell:  
 Yeah, you too, sir. Take care. First-time caller line, you're on the air. Hello.
@@ -2123,7 +2123,7 @@ Okay, good.
 Take care.
 
 [02:48:06] Art Bell:  
-Take care. That's that's a new one. Suicide in a dream, and then seeing it as a third person, and then back awake again. First time caller line, you're on the air. Hello.
+Take care. That's a new one. Suicide in a dream, and then seeing it as a third person, and then back awake again. First time caller line, you're on the air. Hello.
 
 [02:48:19] Caller 22:  
 Hi.
@@ -2219,7 +2219,7 @@ That was the last time.
 But my point was.
 
 [02:52:13] Art Bell:  
-Yeah. Well, your point is well taken, sir. In other words, not always are these experiences positive, and that's what I hear from people. It's just that from the NDE experts, I hear no, no, no. That's not the way it happens. It's it's all wonderful stuff when you leave your body.
+Yeah. Well, your point is well taken, sir. In other words, not always are these experiences positive, and that's what I hear from people. It's just that from the NDE experts, I hear no, no, no. That's not the way it happens. It's all wonderful stuff when you leave your body.
 
 [02:52:29] Caller 22:  
 Well, the point I was trying to get to though was that people say that they have a different experience. You know, people's experiences are different.

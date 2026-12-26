@@ -224,7 +224,7 @@ I'm doing okay, sir.
 I think what people mostly forget about the Second Amendment is it was stated to help us, you know, just in case the government got out of control, as our way of fighting that.
 
 [00:33:06] Art Bell:  
-That's that's one of the reasons. Yes, huh? Right. It makes everybody a little uneasy, as they should be, and that means not just criminals, but our government too. It's what the Second Amendment is is all about. It should make those who wish to do evil uncomfortable, because most well intentioned, good citizens are armed. Something anybody of evil intent would have to keep in mind before committing it. First-time caller line, you're on the air. Good morning.
+That's one of the reasons. Yes, huh? Right. It makes everybody a little uneasy, as they should be, and that means not just criminals, but our government too. It's what the Second Amendment is is all about. It should make those who wish to do evil uncomfortable, because most well intentioned, good citizens are armed. Something anybody of evil intent would have to keep in mind before committing it. First-time caller line, you're on the air. Good morning.
 
 [00:33:37] Caller 7:  
 Yeah, I got an analogy for your buddy who is a medicinal surgeon guy that uses the ham radio.
@@ -667,7 +667,7 @@ Oh, I know. I know this, doctor. Listen, we're coming up to a break. Yeah, that'
 Oh, good.
 
 [01:26:54] Art Bell:  
-So wonderful. Hold it right there, Doctor Moody. As a matter of fact, in that case, one like it was on 60 Minutes. It, it's a remarkable story. Doctor Raymond Moody is my guest.
+So wonderful. Hold it right there, Doctor Moody. As a matter of fact, in that case, one like it was on 60 Minutes. It's a remarkable story. Doctor Raymond Moody is my guest.
 
 [01:27:08] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
@@ -1050,7 +1050,7 @@ Right.
 He just said, "I don't know."
 
 [02:16:48] Raymond Moody:  
-Right. Right. And I heard one a couple of years ago that's really quite fascinating, like this too. And I heard this from a well-known psychotherapist, a very fine woman who's about my age. I'm 60 now, and it happened to her son, who was 30 years old at the time, and it happened to him about four years before she told it to me. I also heard this from a cardiologist in Washington, who had also looked into the case through this this same woman psychotherapist. And what happened was that her son, who was thirty and who was a very macho individual, specifically he was a firefighter. And you know that generally my experience, anyway, is that those are very sensitive, sweet people. But also there's a macho culture to it.
+Right. Right. And I heard one a couple of years ago that's really quite fascinating, like this too. And I heard this from a well-known psychotherapist, a very fine woman who's about my age. I'm 60 now, and it happened to her son, who was 30 years old at the time, and it happened to him about four years before she told it to me. I also heard this from a cardiologist in Washington, who had also looked into the case through this same woman psychotherapist. And what happened was that her son, who was thirty and who was a very macho individual, specifically he was a firefighter. And you know that generally my experience, anyway, is that those are very sensitive, sweet people. But also there's a macho culture to it.
 
 [02:17:51] Art Bell:  
 Oh, absolutely.
@@ -1266,7 +1266,7 @@ Yeah, yeah, it was really weird. I was traveling very very fast.
 Got it. All right. Thank you very much. So, are those reports common?
 
 [02:39:51] Raymond Moody:  
-Oh yeah, yeah. I've heard of this, like a sudden ascent upward. You know, Jung had a similar thing when he had a cardiac arrest during a heart attack in about 1944. He describes being propelled upward like that at high speed. And yeah, that's something I hear from time to time. And again, this this passage into or through the realm of light is you know a feature you hear again and again in these stories.
+Oh yeah, yeah. I've heard of this, like a sudden ascent upward. You know, Jung had a similar thing when he had a cardiac arrest during a heart attack in about 1944. He describes being propelled upward like that at high speed. And yeah, that's something I hear from time to time. And again, this passage into or through the realm of light is you know a feature you hear again and again in these stories.
 
 [02:40:18] Art Bell:  
 And of course, many doctors and psychiatrists explain as the brain dying from the outside in, with the center being the last vestige of life and therefore the light.
@@ -1499,7 +1499,7 @@ Drowning in cold water, or if the person is frozen in a snowbank, then these app
 Maybe you would be willing to comment on those people who wish to be cryogenically preserved. you know. Since we know that slowing down the metabolic rate allows us a little extra time, perhaps being frozen would not be so scientifically crazy a thing to do at death, or even just prior to death. Or people have actually gone to courts and tried to get permission to be frozen while they're still actually alive.
 
 [02:50:44] Raymond Moody:  
-You know, Art. I'm thinking. I wonder if maybe technology won't someday, maybe even soon, supersede that. With all of the amazing things they're doing now with the the the genetic engineering and the stem cells and all this other stuff and the the maybe maybe that sort of complicated arrangement won't even be necessary one day. I mean, in the New York Times Sunday Magazine today, there's a really fascinating article, for example, about stem cells and the the way that they can now create sort of hybrid entities that have human cells and cells of various animal species.
+You know, Art. I'm thinking. I wonder if maybe technology won't someday, maybe even soon, supersede that. With all of the amazing things they're doing now with the genetic engineering and the stem cells and all this other stuff and the the maybe maybe that sort of complicated arrangement won't even be necessary one day. I mean, in the New York Times Sunday Magazine today, there's a really fascinating article, for example, about stem cells and the the way that they can now create sort of hybrid entities that have human cells and cells of various animal species.
 
 [02:51:36] Art Bell:  
 Yes, I'm a little uncomfortable with that.

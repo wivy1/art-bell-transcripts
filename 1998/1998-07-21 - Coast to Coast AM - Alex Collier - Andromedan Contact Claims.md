@@ -2419,7 +2419,7 @@ Yes, ma'am. A lot of that is on the website and contained in the books and the t
 Thank you.
 
 [02:59:53] Art Bell:  
-Yeah, indeed, thank you. You know, as I listen to you, Alex, I, I'm not firmly sure what to believe because I haven't had the contacts you've had, and that's going to be true of a lot of people. They're not going to just automatically embrace what you say. But the other side of this coin is, I am coming as I listen to you to believe absolutely that you believe what you're saying. That's one important step. It's not the final step, but it's one very important step. I don't think you're sitting here feeding us a bunch of what you know to be lies. I think you're telling us what you think to be the truth.
+Yeah, indeed, thank you. You know, as I listen to you, Alex, I'm not firmly sure what to believe because I haven't had the contacts you've had, and that's going to be true of a lot of people. They're not going to just automatically embrace what you say. But the other side of this coin is, I am coming as I listen to you to believe absolutely that you believe what you're saying. That's one important step. It's not the final step, but it's one very important step. I don't think you're sitting here feeding us a bunch of what you know to be lies. I think you're telling us what you think to be the truth.
 
 [03:00:35] Alex Collier:  
 Yes, sir. Otherwise, why bother? You know, I mean, why?

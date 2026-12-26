@@ -338,7 +338,7 @@ Right. The next one that he showed me was you had to look very closely, but the 
 Wait a minute! Wait a minute! The entity was moving?
 
 [00:13:40] Sonny Nestor:  
-Well, whatever you call it, because it was fuzzy on the film, moving across. And this this man is I've known him for a long time.
+Well, whatever you call it, because it was fuzzy on the film, moving across. And this man is I've known him for a long time.
 
 [00:13:47] Art Bell:  
 What do you mean by fuzzy? You mean like sort of out of it?
@@ -467,7 +467,7 @@ I hear that.
 But when you're at home and you're used to having a home and raised that the home's important. it. It just seemed like not an option to give up on my home. Most people said not to leave and stuff, but.
 
 [00:23:26] Art Bell:  
-So you you've talked to a lot of people about this.
+So you've talked to a lot of people about this.
 
 [00:23:29] Lawrence Notts:  
 Yes, I have.
@@ -509,7 +509,7 @@ The last one. So then, even before that, you said was it your fiance?
 Yeah, it messed with her.
 
 [00:25:20] Art Bell:  
-This this gal was living with in the house with you as your
+This gal was living with in the house with you as your
 
 [00:25:24] Lawrence Notts:  
 House. She was she was living here beside me, and she was over here a lot of the time, but that thing messed with her. She moved out.
@@ -764,7 +764,7 @@ Yeah.
 Okay. You had something you wanted to continue with when we broke at the hour.
 
 [00:44:54] Lawrence Notts:  
-Yeah, you you'd ask me a question there. I thought maybe it might be mind thing. Well,
+Yeah, you'd ask me a question there. I thought maybe it might be mind thing. Well,
 
 [00:45:02] Art Bell:  
 Yeah, your mind, because you said you said you could suggest to it with your mind to mentally shake the bed, and the bed would start shaking.
@@ -1157,7 +1157,7 @@ Right, I heard that.
 But it's a lot worse than that, apparently, because it's burial ground, and he said kids dug up Native American bodies. So, oh man, how do you get out of this one?
 
 [01:06:24] Katia Romanoff:  
-Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's he's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to to deal with them on their own terms and make peace.
+Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to to deal with them on their own terms and make peace.
 
 [01:07:07] Art Bell:  
 When something as serious as grave robbing occurs,
@@ -1286,7 +1286,7 @@ Wow.
 Then I, I mean, what do you say to this man? If if she experienced this until the day she died, this is a 49-year-old man that we just talked to. You know, a disabled man who owns a lot of property, built his own house. He actually built the house with his own hands. His mother's been run out. His his fiancee has been run out. His life has been ruined, and he won't leave. So then, what?
 
 [01:12:56] Katia Romanoff:  
-There's there's only two options. He's got to make peace with it, or go. If he continues this conflict, he's not going to get anywhere. That's the problem. Our two cultures, the white man, the Native American, has been in conflict for what 300 years now, and it's still not going away. So if he can somehow show them that he's a white man to be trusted, they could rest in peace. But see, they're not resting. They're not resting at all. They're making his life miserable. They're very active.
+There's only two options. He's got to make peace with it, or go. If he continues this conflict, he's not going to get anywhere. That's the problem. Our two cultures, the white man, the Native American, has been in conflict for what 300 years now, and it's still not going away. So if he can somehow show them that he's a white man to be trusted, they could rest in peace. But see, they're not resting. They're not resting at all. They're making his life miserable. They're very active.
 
 [01:13:30] Art Bell:  
 All right. How sure? How sure are you about this, Doctor? Again, the men I had last night would say this is absolute bunk. That there's no such thing because when we die, it's death. Good night, baby. Maybe there is another side. Certainly, they believe with the Lord in heaven, I guess. But you're dead. You're dead. That's their very fundamentalist view, and they, you know, they expressed it. They were very articulate, but they strongly hold that view, and you strongly, obviously, disagree.
@@ -1334,7 +1334,7 @@ Well, consciousness. Oh, what a realm that is. We have our unconscious, our subc
 Okay, but he was asking this entity questions, and it was answering by slapping him.
 
 [01:17:34] Katia Romanoff:  
-Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's that's a very provocative theory. I I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it it makes us all doubters and skeptics. But hey,
+Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's a very provocative theory. I I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it it makes us all doubters and skeptics. But hey,
 
 [01:18:11] Art Bell:  
 If he's got photographs, videotape even better, and he does of the bed coming up off the floor.
@@ -1385,7 +1385,7 @@ No. I well, I have. I have one situation, and it's interesting. You should menti
 Oh my! There's a big difference. Yeah.
 
 [01:20:11] Art Bell:  
-They will get angry. Yeah. Yeah. That's what. That's that's why I said that. Quickly corrected myself.
+They will get angry. Yeah. Yeah. That's what. That's why I said that. Quickly corrected myself.
 
 [01:20:15] Katia Romanoff:  
 She was a true Satanist.
@@ -1484,7 +1484,7 @@ Did you mention high schools and lockers? But of course, high schools and locker
 Oh yes, absolutely. But look, I guess I should put it this way. Without going into the details that I obviously don't want to read on the air, there are enough details that I have considered. I don't know. I've tossed around two ideas. One, actually finding the people, because I know I know they're there. I know the town they're in. And talking to the people, or even getting on an airplane, and going to a couple of these places now. I'm really hesitant to do this, but I'm almost driven to do this. So that's why I called you. Now, in in the dreams that you've lined up here, to talk about just exactly where pray tell does what's happening to me fit in. Any thoughts?
 
 [01:30:25] Katia Romanoff:  
-Well, it's a classic case of tapping into the collective unconscious. If your dreams were all in contemporary settings, which they're not, they would still be valid experiences where you're touching the minds or the life, the lives, the life experiences of other beings, other human beings, but since some of them are historical in a historical context, they could be genetic memory, triggering something, something one of your grandparents, great grandparents went through. Reincarnation, of course, past lives is a whole kettle of worms. I've been grappling with reincarnation for years, and I, I'm not sure I believe in it, but I do believe in genetic memory. In other words, anything that your ancestors did, felt, experienced, you can access through your DNA. Every cell in your body has that same DNA code. The same DNA code is in your hair, that's in the cells that make up your heart muscle.
+Well, it's a classic case of tapping into the collective unconscious. If your dreams were all in contemporary settings, which they're not, they would still be valid experiences where you're touching the minds or the life, the lives, the life experiences of other beings, other human beings, but since some of them are historical in a historical context, they could be genetic memory, triggering something, something one of your grandparents, great grandparents went through. Reincarnation, of course, past lives is a whole kettle of worms. I've been grappling with reincarnation for years, and I'm not sure I believe in it, but I do believe in genetic memory. In other words, anything that your ancestors did, felt, experienced, you can access through your DNA. Every cell in your body has that same DNA code. The same DNA code is in your hair, that's in the cells that make up your heart muscle.
 
 [01:31:32] Art Bell:  
 Okay, but what? Just out of curiosity, do you imagine might cause a man my age to, who's dreamt just like everybody dreams? I I think, which is a foolish statement because I don't know how everybody dreams, but you know I've had your run of the mill anything from terror to romance to funny stuff to sad stuff to scary stuff, but always just dreams. I know that if I make the trip, I'm going to find what I lived, and when I tell you I lived it, I mean I lived it. I'm going to find that it's there, and I don't know if I want to know.
@@ -1646,7 +1646,7 @@ Give me a minute to think about that. We're at a break point here. Let me think 
 Obviously, I'm going to get away with using all my dream bumper music here. My guests are Doctor Katia and Lauri. I'm Art Bell, and we are talking about dreams. I think they're dreams. Anyway, I think I've got a good answer, and it's coming up.
 
 [01:42:19] Art Bell:  
-Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right, here's here's my answer to your question. Again, I'm going to refer, believe it or not, back back to last night, to the fundamentalists that I had on because there were certain things that I really agreed with them about. You no doubt recently have heard. You asked me if my attitude on death and dying has changed, and the answer I think is no, but here is what my attitude I think is. Charles Schulz just died, the man who did Peanuts.
+Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right, here's my answer to your question. Again, I'm going to refer, believe it or not, back back to last night, to the fundamentalists that I had on because there were certain things that I really agreed with them about. You no doubt recently have heard. You asked me if my attitude on death and dying has changed, and the answer I think is no, but here is what my attitude I think is. Charles Schulz just died, the man who did Peanuts.
 
 [01:42:54] Katia Romanoff:  
 Right.
@@ -2246,7 +2246,7 @@ Your five senses were still operating; they were bringing in information to you,
 Okay.
 
 [02:17:18] Katia Romanoff:  
-Good job. That's that's a rare occurrence. That's that's not run of the mill.
+Good job. That's a rare occurrence. That's that's not run of the mill.
 
 [02:17:23] Art Bell:  
 All right.
@@ -2324,7 +2324,7 @@ Right.
 Yes, yeah, that's the standard Protestant fundamentalist response, and it's sad, but fortunately, there's a whole wave of people who are evolving and moving into the open-minded modern world. But yes, many many Christians will have their faith shaken by by some of these new, but really aren't new; they're ancient beliefs, and many will cry, "That's of the devil." It's so easy to point out things as being of the devil.
 
 [02:25:12] Art Bell:  
-Sure, that's that's a lot. I'm not so sure about needing a new religion. You know, some great mixture of the world's current religions, why do we need a new one? The old ones are still causing lots of trouble.
+Sure, that's a lot. I'm not so sure about needing a new religion. You know, some great mixture of the world's current religions, why do we need a new one? The old ones are still causing lots of trouble.
 
 [02:25:27] Katia Romanoff:  
 Very good point.
@@ -2609,7 +2609,7 @@ Write that one down. It's a good one.
 The keeper. Well, it's so it's so indelibly imprinted in my mind. I could never forget it. And I just always wondered about the triangular beam of light that always seems so mysterious to me.
 
 [02:38:10] Katia Romanoff:  
-Again, that's that's sacred geometry. We were just talking about that a minute ago.
+Again, that's sacred geometry. We were just talking about that a minute ago.
 
 [02:38:14] Art Bell:  
 Back to the geometry.
@@ -3206,7 +3206,7 @@ That's my own little pet thing that I've been following for years.
 Yeah, you and me both. Because of the fact is that just through the common sense, where if you're if you're taking on this type of energy, where is that energy going to go?
 
 [03:18:51] Art Bell:  
-Yeah, I talked. You know, I talked to Jim Berkland about this, and he went, Yeah, right. So it'll it'll be interesting to watch the next few days in more ways than one.
+Yeah, I talked. You know, I talked to Jim Berkland about this, and he went, Yeah, right. So it'll be interesting to watch the next few days in more ways than one.
 
 [03:19:02] Caller 11:  
 Yes, sir. Great show, Art.

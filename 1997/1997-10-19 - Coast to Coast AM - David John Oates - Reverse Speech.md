@@ -167,7 +167,7 @@ Yeah. Do it once more. Did you hear that?
 Ah, I did. But what is that supposed to mean? That must be metaphoric.
 
 [00:06:49] David John Oates:  
-It's well, I've never heard rubber duck in reverse before. And what he says straight after that is nearly cry. And he's got this. I, I'm assuming this is a real childish like nature. He's really taken this very hard. And I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature. Okay. Let me run it once more. Yeah,
+It's well, I've never heard rubber duck in reverse before. And what he says straight after that is nearly cry. And he's got this. I'm assuming this is a real childish like nature. He's really taken this very hard. And I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature. Okay. Let me run it once more. Yeah,
 
 [00:07:19] Mike Tyson (recording):  
 I am rubber duck.
@@ -1072,7 +1072,7 @@ I think that's a very good explanation for it. I really do. Yeah, that is, I you
 Or there's so many things, David, that we don't understand about ourselves.
 
 [00:48:08] David John Oates:  
-Yes, there's so many things that I don't understand about myself. Yeah, yeah. I had a fairly good self image before I started reverse speech. I kind of figured I knew how the world worked and how everything went and who I was and why I was here. And in the first few years, reverse speech just tore away everything I knew about myself and everything I believed. And it it's pretty shocking to look at yourself in the mirror and see what's really there.
+Yes, there's so many things that I don't understand about myself. Yeah, yeah. I had a fairly good self image before I started reverse speech. I kind of figured I knew how the world worked and how everything went and who I was and why I was here. And in the first few years, reverse speech just tore away everything I knew about myself and everything I believed. And it's pretty shocking to look at yourself in the mirror and see what's really there.
 
 [00:48:39] Art Bell:  
 When you expose people to their own reversals,

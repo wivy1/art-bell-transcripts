@@ -390,9 +390,9 @@ I'm sorry, but
 The... it doesn't matter. The contention was, the fact was, that as you crossed the Atlantic Ocean in an airplane, there comes a point, or did then, when a little light would come on on the control panel, indicating you had gone past the point of no return. In other words, no matter what happened, no matter what you did, you do not have enough fuel to return to your base. You must go forward or go down. Now, have we, in your opinion, past the point of no return with regard to the circle you spoke of?
 
 [00:55:35] Robert Morning Sky:  
-Oh, absolutely. We, we're in the final descent stage, and we need to decide where we're going to to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the the point of no return that analogy absolutely is is correct.
+Oh, absolutely. We're in the final descent stage, and we need to decide where we're going to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the the point of no return that analogy absolutely is is correct.
 
-We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this this madness that we are responsible for to continue, or for the sake of our children and our grandchildren, make some changes for their sake.
+We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this madness that we are responsible for to continue, or for the sake of our children and our grandchildren, make some changes for their sake.
 
 [00:56:21] Art Bell:  
 In modern America, Robert, there does appear to be a great deal of madness. I just dealt with the story toward the end of last week about a father who glued his five-year-old daughter's eyes shut with superglue. This is madness.
@@ -574,7 +574,7 @@ Yes, sir.
 All right. This fax very interesting. "Dear Art, Gordon Michael Scallion, has stated in one of his newsletters, quote: 'Shortly in 1996 or seven, a great gathering of elders and young heart-centered warriors shall convene in the Southwest. Here, prophecies of old and new shall be revealed, brought forth by both women and men.' Please ask your guest if he knows of any plans, when, where."
 
 [01:22:24] Robert Morning Sky:  
-Again, hesitantly, yes, I am aware. It is not appropriate for me to, and I believe most of your listeners will understand. This is their place. This is their circle, and it would certainly not be my place to announce or or say where this would occur. This properly belongs to the elders who are holding the circle. So I can only say, yes, I do. I am aware, but it is not my place to to speak of those things.
+Again, hesitantly, yes, I am aware. It is not appropriate for me to, and I believe most of your listeners will understand. This is their place. This is their circle, and it would certainly not be my place to announce or or say where this would occur. This properly belongs to the elders who are holding the circle. So I can only say, yes, I do. I am aware, but it is not my place to speak of those things.
 
 [01:22:59] Art Bell:  
 All right. The man who wrote the early fax, who you've mentioned now several times, Steve in Santa Barbara, the man who believes the earth Earth is but an inert rock. I just happened to be able to get him on the line. Steve, you're on the air with Robert Morning Sky.
@@ -782,7 +782,7 @@ Now, if you then turn around and look at this being who my grandfather and the o
 All right. Well, we don't have a lot of time. So what became of the creature?
 
 [01:39:01] Robert Morning Sky:  
-The star elder remained for a short period of time. He returned. I will say that he has returned at least twice since 1947. There is an ongoing relationship with a handful of Native Americans. And again, not wanting to to get into depth, but he is alive. He is well, and continues to to make contact when necessary because of the situation that occurs here on planet Earth and the ending of the cycle.
+The star elder remained for a short period of time. He returned. I will say that he has returned at least twice since 1947. There is an ongoing relationship with a handful of Native Americans. And again, not wanting to get into depth, but he is alive. He is well, and continues to make contact when necessary because of the situation that occurs here on planet Earth and the ending of the cycle.
 
 [01:39:34] Art Bell:  
 The ending of the cycle. You know, I wish I didn't believe that. Somehow, I worry about the ending of the cycle. Robert, you seem to be prepared for it, rejoicing in it, and I wish I could adopt that same attitude. And maybe I need to study more.
@@ -967,7 +967,7 @@ All right, Robert, I want to ask you a question myself. It's about the nature of
 [02:02:42] Robert Morning Sky:  
 That's correct. I I can only suggest, and it's probably dangerous in a very brief period of time, to say that there is out there an essence of which we have been born, whether one chooses to call it God or some other title, I'd leave that to the individual. But I can only suggest that we choose, and within the in our workshops we talk about Earth 101. We have chosen to experience life in, on this plane. Some of us choose to be males, some choose to be females, some choose to be doctors, lawyers, attorneys. I mean, there are numerous things. But it is much like a university. We have chosen to be in this place to learn what we feel we need. Having completed that course, it may be necessary to repeat the course. It may be necessary, having been a male doctor, to return and now become a female doctor. I don't believe punishment has anything to do with it, karma that has turned against us. I think it is a learning process that we do have a connection far out there, and this is this is our learning process. This is our Earth 101.
 
-And perhaps at some point, the only way that we can understand peace or wisdom or awareness is if, in fact, we live and taste a life where there is madness, where there is chaos, where we are in fact murderers and rapists and and cruel, vicious beings. Perhaps some of us actually need to experience that in order to to learn. So,
+And perhaps at some point, the only way that we can understand peace or wisdom or awareness is if, in fact, we live and taste a life where there is madness, where there is chaos, where we are in fact murderers and rapists and and cruel, vicious beings. Perhaps some of us actually need to experience that in order to learn. So,
 
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…

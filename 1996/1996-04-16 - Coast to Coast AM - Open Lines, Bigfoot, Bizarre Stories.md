@@ -612,7 +612,7 @@ Well, I was already asleep. My wife was listening to you, and she woke me up.
 Woke woke you up, eh? All right. There's a lot of confusion. People misheard the facts. Some people thought it was 50 yards in that you crawled. It wasn't. It was about, according to the fax, 50 feet. Correct?
 
 [00:48:19] Caller 11 (Bugs):  
-Right. Now this this thicket was, oh, I would say about 50 feet wide by 100 150 feet long. It was in a draw, or ravine, or whatever you want to call it. And it you could not see down into it, but you there was no leaves, so you could see what was in front of you.
+Right. Now this thicket was, oh, I would say about 50 feet wide by 100 150 feet long. It was in a draw, or ravine, or whatever you want to call it. And it you could not see down into it, but you there was no leaves, so you could see what was in front of you.
 
 [00:48:42] Art Bell:  
 All right. Let me take you back before this, if I can, the only part-and you may have heard me, or your wife may have heard me-mention this-that I had a hard time was with was that the shot, the first shots that were taken, apparently were taken at night from about a hundred yards.
@@ -2011,7 +2011,7 @@ Wonder—yes, you're exactly right. Wonderful movie.
 Okay, see ya.
 
 [01:58:15] Art Bell:  
-Thank you. Take care. I'm really into movies. I've been into movies all my life. I collect movies. Why? I don't know, because I rarely watch a movie more than once, but I still feel the need. Isn't that strange? To to capture it, capture it on tape. East of the Rockies, you're on the air. Hello.
+Thank you. Take care. I'm really into movies. I've been into movies all my life. I collect movies. Why? I don't know, because I rarely watch a movie more than once, but I still feel the need. Isn't that strange? To capture it, capture it on tape. East of the Rockies, you're on the air. Hello.
 
 [01:58:42] Art Bell:  
 Goodbye.
@@ -2370,7 +2370,7 @@ Well, they what they did was
 They had some doubts about it. They didn't say trash. No,
 
 [02:17:37] Caller 36 (Lone Eagle):  
-They didn't. They said that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
+They didn't. They said that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
 
 [02:18:01] Art Bell:  
 Yeah,
@@ -3142,7 +3142,7 @@ Charlie, liberal in California.
 Well, then again, there are some heads that would look all right on the wall. Yes, Charles.
 
 [03:08:45] Caller 50 (Charlie Liberal):  
-First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this this virus, you know, that infected the the primates.
+First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this virus, you know, that infected the the primates.
 
 [03:09:10] Art Bell:  
 There are now three more that have come down with it, and they are saying they may have to eliminate the entire population.

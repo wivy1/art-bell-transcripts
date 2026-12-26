@@ -2834,7 +2834,7 @@ Yeah.
 And what's so interesting or funny about that is, that's exactly what Christ believed. That's why he cried when they told him Lazarus has died. They said, "Your friend Lazar. If you would have been here," Martha said, "He wouldn't have died." And he he wept bitterly.
 
 [03:10:59] Art Bell:  
-Well, that's what my friend Matthew Alper thinks too, and he's he's going to be on the air with me here shortly.
+Well, that's what my friend Matthew Alper thinks too, and he's going to be on the air with me here shortly.
 
 [03:11:04] Caller 22 (Dan):  
 Well, I know recently your father died last year.
@@ -2987,7 +2987,7 @@ And remember, I said a little while ago the Europeans are eating what now? Horse
 Thank you, sir.
 
 [03:20:58] Art Bell:  
-Thank you. So, if beef is no longer an option, the horses better be okay. And I'm not big on horse meat. And I know a lot of people would argue with that. What's the difference? They would say, "You eat cows. Why not eat horses?" I don't know. A horse is a different creature than a cow. A cow is kind of dumb. Well, actually, a cow's really dumb. A horse is a noble creature. A horse is a friend of man. I've had horses. I know. I've I've been near cows too, and they're not exactly what you would call friends of man. They're not enemies, oh man, either. They're they're just kind of dumb horses. I don't know. I realize that's a very tenuous position. Many of you will find and think, but nevertheless, it's what I feel. First time caller line, you're on the air. Hello.
+Thank you. So, if beef is no longer an option, the horses better be okay. And I'm not big on horse meat. And I know a lot of people would argue with that. What's the difference? They would say, "You eat cows. Why not eat horses?" I don't know. A horse is a different creature than a cow. A cow is kind of dumb. Well, actually, a cow's really dumb. A horse is a noble creature. A horse is a friend of man. I've had horses. I know. I've been near cows too, and they're not exactly what you would call friends of man. They're not enemies, oh man, either. They're just kind of dumb horses. I don't know. I realize that's a very tenuous position. Many of you will find and think, but nevertheless, it's what I feel. First time caller line, you're on the air. Hello.
 
 [03:22:07] Caller 24 (Todd):  
 Hi, my name's Todd, and I'm in Indianapolis, Indiana.
@@ -3092,7 +3092,7 @@ And man's tired.
 Yeah, and that's right.
 
 [03:28:00] Caller 25 (Christopher):  
-He's he's been through a lot. You know, he's tired, and it's wearing on him. And he's a human being, for God's sakes. You know, and people forget about this. You know, I say the man's close to Mother Teresa. You know, for the effort he's put out for his fellow human beings.
+He's been through a lot. You know, he's tired, and it's wearing on him. And he's a human being, for God's sakes. You know, and people forget about this. You know, I say the man's close to Mother Teresa. You know, for the effort he's put out for his fellow human beings.
 
 [03:28:13] Art Bell:  
 Well, a lot of people kill the messenger. You know how that goes.

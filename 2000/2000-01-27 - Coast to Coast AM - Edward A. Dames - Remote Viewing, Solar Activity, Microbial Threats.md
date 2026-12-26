@@ -153,7 +153,7 @@ Whether I'm supposed to be in the dream.
 Yeah, but not me. I'm really someone else. Someone.
 
 [00:25:16] Caller 2:  
-No, I mean that's that's the thing. I'm somebody else, and I'm thinking their thoughts and everything, but it doesn't feel any different. It's like almost like a past life.
+No, I mean that's the thing. I'm somebody else, and I'm thinking their thoughts and everything, but it doesn't feel any different. It's like almost like a past life.
 
 [00:25:27] Art Bell:  
 Yeah. Well, either a past life or a parallel. Who knows? But another life, a completely unrelated to the one I'm living now, without even a hint of it.
@@ -608,7 +608,7 @@ That's probably me. It's just me. All right. So anyway, bottom line, though, was
 Jesus of Nazareth, as described in popular literature, yes, yes, yes, was a real individual, was crucified by a centurion in a lean-to shack, and
 
 [00:46:50] Art Bell:  
-All right. Here's here's here's the request, and this I would think would really stand out. There are a lot of people who have had NDEs, you know, their pulse and their brain waves and all that. Everything stops, and they yet somehow come back to life, but usually after a matter of minutes. Nobody that I know of has come back from the dead after three days, in the way you have described remote viewing to me, and the events standing out kind of above the noise level, the bigger events standing out more in time, I would think that the resurrection of Jesus, the reanimation of Christ, a Christ coming back to life, that should be a standout item in the timeline.
+All right. Here's the request, and this I would think would really stand out. There are a lot of people who have had NDEs, you know, their pulse and their brain waves and all that. Everything stops, and they yet somehow come back to life, but usually after a matter of minutes. Nobody that I know of has come back from the dead after three days, in the way you have described remote viewing to me, and the events standing out kind of above the noise level, the bigger events standing out more in time, I would think that the resurrection of Jesus, the reanimation of Christ, a Christ coming back to life, that should be a standout item in the timeline.
 
 [00:47:42] Edward A. Dames:  
 If it was not, if the event itself was not apocryphal, if it was real, yes, it would be. But as a remote viewer, there might be very little that I could report as an observer about the event because it might be the elements that that initiated it might be beyond our ken. We might not be able to deal with it intellectually, if you know what I mean. Except in very general metaphysical terms. Would would you physical descriptions? Yes.
@@ -699,7 +699,7 @@ My guest is Major Ed Dames. PSI TECH. Major Ed Dames. Remote viewing is a remark
 Anyway, I wanted to move on to all over the world right now, Ed, and I mean all over the world, not just the U.S. Where right now they're missing forecasts left and right. They're complaining about the new million-dollar computers. We're hearing that 40% of the ice at the Arctic is gone. A little secret they kept kept during the Cold War because they didn't want to indicate where our submarines had been, i.e., where they might go again, but we've lost 40% of the ice at the Arctic over the last two decades. That's amazing and not good. The Antarctic in trouble, on and on and on. I could go through a litany. Storms that have just-they're unheard of in strange places. Tornadoes. There was tornado warning in Texas earlier today. I don't know if they actually had one or not, but it was pretty bad. And they're just missing forecasts like crazy. They're attributing it to-I don't know-all kinds of different things. Whatever it is, they're not getting it right. All of a sudden, something is really, really wrong. And I wonder if you've-I know-I know you've looked at this in some way.
 
 [01:01:34] Edward A. Dames:  
-Well, for at least two and a half years on on your program, I have been saying, and before Y2K was was even an issue, that we as technical remote viewers saw nothing connected with Y2K of that was eventful.
+Well, for at least two and a half years on your program, I have been saying, and before Y2K was was even an issue, that we as technical remote viewers saw nothing connected with Y2K of that was eventful.
 
 [01:01:52] Art Bell:  
 You have said that absolutely right down the line.
@@ -824,7 +824,7 @@ That it's already started. That that biological warfare attack has already start
 He did,
 
 [01:12:01] Edward A. Dames:  
-And it's almost at the unconscious level. He knows that something is that this is going to be needed. But in fact, the Centers for Disease Control and any defense establishment P4 facility, high high containment facility, will not be able to keep up with the rapidity with which microbes take off and begin their attack. We're not going to be able to keep up with that. So that's it's starting now, right now, and in a natural logarithmic curve, you know, you have that little dogleg, and then you have this this curve that goes straight up. We're hitting straight up right now. We're past the little bend in the turn in the road. So,
+And it's almost at the unconscious level. He knows that something is that this is going to be needed. But in fact, the Centers for Disease Control and any defense establishment P4 facility, high high containment facility, will not be able to keep up with the rapidity with which microbes take off and begin their attack. We're not going to be able to keep up with that. So that's it's starting now, right now, and in a natural logarithmic curve, you know, you have that little dogleg, and then you have this curve that goes straight up. We're hitting straight up right now. We're past the little bend in the turn in the road. So,
 
 [01:12:47] Art Bell:  
 Is there? And everybody would ask this: Is there anything that will prevent or, in some way, mitigate what's going to happen? Don't don't don't sugarcoat this.
@@ -907,7 +907,7 @@ Are you going to do this from Hawaii?
 It will be Hawaii, Los Angeles, and New York initially.
 
 [01:18:48] Art Bell:  
-Holy smokes, Ed! That's that's quite an announcement. So you'll have. I know you have an office in in in in Los Angeles area, and are you going to get one in New York as well?
+Holy smokes, Ed! That's quite an announcement. So you'll have. I know you have an office in in in in Los Angeles area, and are you going to get one in New York as well?
 
 [01:19:04] Edward A. Dames:  
 Yes, that's correct. So I won't be there all the time, just training, as until I have a cadre that can train, and that is why I'm putting together a master's program. But these will be engineers, scientists, and physicians, and I will be training in the areas where technical remote viewing has proved most successful, and we will be eschewing the areas where it has either failed to produce or is weak.
@@ -1225,13 +1225,13 @@ We have streaming video on our modules and on our news presentations of various 
 I would I would think your tapes in a school, would be a really controversial item, really controversial.
 
 [01:43:01] Edward A. Dames:  
-It depends on the school. Are it all depends on the school, and I'm sometimes I'm a little reticent about the program myself, only because once high school kids get rolling on these tapes, they le they sometimes are remiss in doing their homework and other things because it's a very exciting thing, you know. You've got to realize to be able to look through time and space and and discern things that you could never do before because you have a skill that is essentially a superpower, so there's there's some pros and cons about distributing these to young people, but I think the pros outweigh the cons.
+It depends on the school. Are it all depends on the school, and I'm sometimes I'm a little reticent about the program myself, only because once high school kids get rolling on these tapes, they le they sometimes are remiss in doing their homework and other things because it's a very exciting thing, you know. You've got to realize to be able to look through time and space and and discern things that you could never do before because you have a skill that is essentially a superpower, so there's some pros and cons about distributing these to young people, but I think the pros outweigh the cons.
 
 [01:43:40] Art Bell:  
 Ah, you did something that you said you would never do-you remote viewed your own death. Something that can be done with a technical remote viewing, and you didn't exactly expound on the manner of your death, if you even know, or the time of your death, if you know. But I do note that you did it after remote viewing Satan, and I wondered if the two were in any way connected.
 
 [01:44:12] Edward A. Dames:  
-I wouldn't be able to tell you if they're. I I wouldn't know at the conscious level right now. I'd have to explore that using these techniques. Remote viewing uses the unconscious as a venue. So our conscious awareness that you and I are speaking right now are consciously aware of each other. At that, that's just the tip of the iceberg. About nominally eighty eighty percent of our mind is at the unconscious level. I don't mean subconscious. That's something else, and I want to get into technicalities right now. But at the unconscious level, there's a lot going on, and that's that's where remote viewing operates at that level.
+I wouldn't be able to tell you if they're. I I wouldn't know at the conscious level right now. I'd have to explore that using these techniques. Remote viewing uses the unconscious as a venue. So our conscious awareness that you and I are speaking right now are consciously aware of each other. At that, that's just the tip of the iceberg. About nominally eighty eighty percent of our mind is at the unconscious level. I don't mean subconscious. That's something else, and I want to get into technicalities right now. But at the unconscious level, there's a lot going on, and that's where remote viewing operates at that level.
 
 [01:44:56] Art Bell:  
 Do you know how you're going to die?
@@ -1329,7 +1329,7 @@ I used that passage, knowing that the Ark has in it, the original Ark has the br
 Yes.
 
 [01:50:40] Edward A. Dames:  
-The broken tablet, the original ones, Aaron's rod and Samana at least were said to be in the original Ark. So what I did to make sure I had target lock on, or to be relatively sure, I used the tablets of the testimony, Moses' tablets, as a lock on. So if I find those broken tablets, I know I've got the ark. That's that's my premise. So I'm working that right now, and it does look like it's not discovered.
+The broken tablet, the original ones, Aaron's rod and Samana at least were said to be in the original Ark. So what I did to make sure I had target lock on, or to be relatively sure, I used the tablets of the testimony, Moses' tablets, as a lock on. So if I find those broken tablets, I know I've got the ark. That's my premise. So I'm working that right now, and it does look like it's not discovered.
 
 [01:51:11] Art Bell:  
 Let's say you find it, Ed.
@@ -1389,7 +1389,7 @@ No, I don't think I would open it because I I I think it's just a matter of resp
 But it would be ethical to to show the world where it is.
 
 [01:53:56] Edward A. Dames:  
-It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
+It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
 
 [01:54:30] Art Bell:  
 I remember, yes.

@@ -2353,7 +2353,7 @@ Yes, Walter.
 But I was, I had an interesting experience with sleep paralysis, and I got over it in one time. But first, I want to ask you a short question about Fatima, if that's okay. I'd like to ask you why you guys don't use mass consciousness to ask Mary to reappear again and tell us what we're supposed to do.
 
 [02:15:13] Art Bell:  
-Well, that begs the entire question of using mass consciousness, and that's a great, big, giant field to talk about. And I, I'm not prepared to talk about it. Nor am I prepared to talk about what little I do know of the Third Secret. I was told some things by Father Martin when he was alive. I did a lot of communicating with him off as well as on the air. And there were some. He said some amazing, really amazing things. East of the Rockies, you're on the air. Hi. Hello.
+Well, that begs the entire question of using mass consciousness, and that's a great, big, giant field to talk about. And I'm not prepared to talk about it. Nor am I prepared to talk about what little I do know of the Third Secret. I was told some things by Father Martin when he was alive. I did a lot of communicating with him off as well as on the air. And there were some. He said some amazing, really amazing things. East of the Rockies, you're on the air. Hi. Hello.
 
 [02:15:57] Caller 12 (Chuck):  
 Hello.

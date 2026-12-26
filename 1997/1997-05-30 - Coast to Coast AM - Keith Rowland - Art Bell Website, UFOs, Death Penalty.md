@@ -2303,7 +2303,7 @@ Indeed, sir. Wish you came on along.
 God bless you. Assalamualaikum to you.
 
 [02:22:19] Art Bell:  
-Thanks for the call. Oh yes, I have been so close to getting an interview with Louis Farrakhan. I consider him to be a very, very intriguing individual, more so than the Reverend Sharpton, Al Sharpton, Louis Farrakhan. For all the racist things that he has said, is undeniably brilliant, and would make a fantastic, an utterly fantastic interview. He's very high on my list of those I would like to interview, and a lot of what he says makes absolute sense. And I, I'll tell you, I watched him in an interview on Meet the Press. It was now probably a month or two ago, and they took their best shots at Farrakhan, and not only did he hold his ground, but he fed it back to them double. And it was one of the most brilliant interviews I've ever seen. So, would I like to interview Farrakhan? You bet I would. West of the Rockies, you're on the air.
+Thanks for the call. Oh yes, I have been so close to getting an interview with Louis Farrakhan. I consider him to be a very, very intriguing individual, more so than the Reverend Sharpton, Al Sharpton, Louis Farrakhan. For all the racist things that he has said, is undeniably brilliant, and would make a fantastic, an utterly fantastic interview. He's very high on my list of those I would like to interview, and a lot of what he says makes absolute sense. And I'll tell you, I watched him in an interview on Meet the Press. It was now probably a month or two ago, and they took their best shots at Farrakhan, and not only did he hold his ground, but he fed it back to them double. And it was one of the most brilliant interviews I've ever seen. So, would I like to interview Farrakhan? You bet I would. West of the Rockies, you're on the air.
 
 [02:23:31] Caller 47:  
 Well, good morning to you, Art,
@@ -3314,7 +3314,7 @@ I if this is my first time calling, and I hope I got the right line.
 It's fine.
 
 [03:10:49] Caller 71:  
-Okay, listen. I've just started listening, and I, I've missed a lot, and I'm very interested in all of the information about the Earth and the changing patterns and the alien beings and all of this. And is there any way that I can find information like in a book, or have you written something like a paragraph of each of these people, basically summing up what they believe and what they've seen, so that I can kind of catch up. Yeah, information.
+Okay, listen. I've just started listening, and I've missed a lot, and I'm very interested in all of the information about the Earth and the changing patterns and the alien beings and all of this. And is there any way that I can find information like in a book, or have you written something like a paragraph of each of these people, basically summing up what they believe and what they've seen, so that I can kind of catch up. Yeah, information.
 
 [03:11:32] Art Bell:  
 Yeah, I've written a book, which I would recommend to you. It's called The Quickening.

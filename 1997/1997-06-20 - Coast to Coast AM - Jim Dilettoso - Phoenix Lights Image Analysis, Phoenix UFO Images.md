@@ -287,7 +287,7 @@ A square mile. We're talking something akin to what was in ID-4, hanging over a 
 Yes,
 
 [00:34:37] Art Bell:  
-There are a lot of people here who smell agenda. Yes, and I'm sort of one of them. I, I'm not certainly denying that it occurred. I mean, up on my website, thank you very much for sending photographs. We've got three separate pictures. Yes, picture one, two, and three. Would you like to describe for the audience? Can you describe?
+There are a lot of people here who smell agenda. Yes, and I'm sort of one of them. I'm not certainly denying that it occurred. I mean, up on my website, thank you very much for sending photographs. We've got three separate pictures. Yes, picture one, two, and three. Would you like to describe for the audience? Can you describe?
 
 [00:35:00] Jim Dilettoso:  
 Yes.

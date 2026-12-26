@@ -2042,7 +2042,7 @@ Well. My point is, is that he had said something about underground bases current
 Currently being built.
 
 [03:05:28] Caller 16:  
-Right. Well, it's something that kind of I don't know. It's it's hard to explain. It strikes me as funny because don't you think this would have already been done, being that we have so many underground tunnels beneath Washington?
+Right. Well, it's something that kind of I don't know. It's hard to explain. It strikes me as funny because don't you think this would have already been done, being that we have so many underground tunnels beneath Washington?
 
 [03:05:43] Art Bell:  
 What do you mean already be done?
@@ -2066,7 +2066,7 @@ right?
 And we are not.
 
 [03:06:20] Caller 16:  
-Well, don't you? I mean, that's that's my point: is that we already have these things, these installations, under Washington.
+Well, don't you? I mean, that's my point: is that we already have these things, these installations, under Washington.
 
 [03:06:25] Art Bell:  
 Really? For what group?
@@ -2360,7 +2360,7 @@ Not bad at all. Part of the National UFO Hotline's investigation of advanced wea
 Well, again, I think the headline was the naming of Mercury 18, a program which has already caused earthquakes through natural energy means.
 
 [03:20:20] Caller 22 (Ross):  
-Exactly. We didn't know the name Mercury 18, but we knew about just about everything else. And I think you'd be interested in looking at these documents that we've put together on the internet. If you do go to Yahoo, search for the Australian UFO Hotline, and under Fourth State Technology, there's there's there's a probably 3,000 pages of information there.
+Exactly. We didn't know the name Mercury 18, but we knew about just about everything else. And I think you'd be interested in looking at these documents that we've put together on the internet. If you do go to Yahoo, search for the Australian UFO Hotline, and under Fourth State Technology, there's a probably 3,000 pages of information there.
 
 [03:20:46] Art Bell:  
 You know what? I've had a feeling now for a couple of days that an earthquake is coming. I would be almost willing to wager with you that in the next six days, five days, we're going to have somewhere close by an earthquake-a pretty good one.
@@ -2543,7 +2543,7 @@ So this it it fits right into that same category.
 I called you the other night to tell you that that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And well,
 
 [03:30:07] Art Bell:  
-thank you. In some ways, you really are correct. I'm, I'm more considerate. As a matter of fact, you know what? I don't even think it's proper that somebody in my position have any influence. And I do have influence, and that's wrong. I think it's wrong.
+thank you. In some ways, you really are correct. I'm more considerate. As a matter of fact, you know what? I don't even think it's proper that somebody in my position have any influence. And I do have influence, and that's wrong. I think it's wrong.
 
 [03:30:29] Caller 25:  
 No,

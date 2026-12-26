@@ -1538,7 +1538,7 @@ Wow. Well, you know what level of proof of the existence of the afterlife do you
 Well, first of all, let me just state that when I put on my scientist hat, which is the first hat that I wear, I am very cautious about all of this. We're obviously not at this stage yet. In fact, from a scientific point of view, we still have to rule out, for example, telepathy with the living and the mediums not just reading the memories of the sitter. We have to rule out that the medium is not just picking up some sort of you know master tape recorder in the sky.
 
 [02:11:09] Art Bell:  
-Yes, and I, I've been sitting here thinking that the whole time, and I don't know how you ultimately rule that out?
+Yes, and I've been sitting here thinking that the whole time, and I don't know how you ultimately rule that out?
 
 [02:11:16] Gary E. Schwartz:  
 Well, there actually are ways. Would you like some examples?

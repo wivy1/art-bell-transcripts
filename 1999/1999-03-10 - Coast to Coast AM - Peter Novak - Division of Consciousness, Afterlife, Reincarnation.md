@@ -1623,7 +1623,7 @@ You bet.
 Christianity that we know of.
 
 [02:10:04] Art Bell:  
-Oh no, you bet. I'm with you there. I have that curiosity that you spoke you spoke about intense curiosity. But has it been satiated? No. A lot of people don't really understand that about me. And actually, you know, this is something we really covered on Larry King, when I did the visit with Larry King. I think that surprised a lot of people. When you ask me absolute questions of that sort, that's the only way I can respond because that really is the way I am. I'm in search of, but that which I have not actually experienced, I can't. I just can't say that is what I believe, that is what I know. And I in that in a way puts down those who do know, do believe, and don't hesitate to say so. And I don't put those people down at all. I, in fact, if anything, I'm somewhat envious of them, because they do have this concrete faith, this absolute faith. I'm, I'm a little envious of those who do. In a way, I wish I did. It would be a lot simpler in life. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
+Oh no, you bet. I'm with you there. I have that curiosity that you spoke you spoke about intense curiosity. But has it been satiated? No. A lot of people don't really understand that about me. And actually, you know, this is something we really covered on Larry King, when I did the visit with Larry King. I think that surprised a lot of people. When you ask me absolute questions of that sort, that's the only way I can respond because that really is the way I am. I'm in search of, but that which I have not actually experienced, I can't. I just can't say that is what I believe, that is what I know. And I in that in a way puts down those who do know, do believe, and don't hesitate to say so. And I don't put those people down at all. I, in fact, if anything, I'm somewhat envious of them, because they do have this concrete faith, this absolute faith. I'm a little envious of those who do. In a way, I wish I did. It would be a lot simpler in life. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
 [02:11:25] Caller 15 (Wanda):  
 Hi, Art.
@@ -2121,7 +2121,7 @@ Now, what good would a satellite phone be if the satellite goes because of the Y
 None at all. However, however, the Canadian government may be well aware that the satellite phones that the Canadians are able to use is, in fact, Y2K compliant, and if that's the case, then it's not so dumb what they're doing, because if landline communication goes down, because of ground computer problems, and there's a lot that has to go right. Why it would be very logical indeed to use a satellite phone.
 
 [02:36:15] Caller 21 (Jeff):  
-It's it's very possible that I think I'll personally stick with a nice little portable handheld ham. I'll feel a little bit more comfortable knowing that it doesn't rely on something else to operate.
+It's very possible that I think I'll personally stick with a nice little portable handheld ham. I'll feel a little bit more comfortable knowing that it doesn't rely on something else to operate.
 
 [02:36:27] Art Bell:  
 Well, it it relies on a repeater a lot of times.

@@ -1394,7 +1394,7 @@ Yeah,
 That'll go on national radio. No problem.
 
 [01:55:10] Richard C. Hoagland:  
-And what apparently happened is it it's like a spider web. You know, you are never ex in any of these intelligence communities. You're always on some kind of status.
+And what apparently happened is it's like a spider web. You know, you are never ex in any of these intelligence communities. You're always on some kind of status.
 
 [01:55:20] Art Bell:  
 Yep.

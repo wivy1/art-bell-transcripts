@@ -1970,7 +1970,7 @@ Yeah, I wanted to ask, Mr. Actually, Major Dames, a question here. I pretty much
 All right.
 
 [02:47:48] Caller 9 (Matt):  
-It's my mother's birthday today too. Yeah, thank you. Yeah, I am. I followed your show here, and I followed you know pretty much Major Dames through the path, you know, the plant pathogen and everything else. Right. And I, I'm wondering, have you guys been able to break through that? I guess the year 2000 barrier. Is there going to be a light at the end of the tunnel for all of us here? Because my own feeling is that this is a gut feeling that we are in for some pretty bad times. It's going to come quick, swift, hard, and it's going to be pretty horrific. But in the long run, it's going to be better for all the generations beyond.
+It's my mother's birthday today too. Yeah, thank you. Yeah, I am. I followed your show here, and I followed you know pretty much Major Dames through the path, you know, the plant pathogen and everything else. Right. And I'm wondering, have you guys been able to break through that? I guess the year 2000 barrier. Is there going to be a light at the end of the tunnel for all of us here? Because my own feeling is that this is a gut feeling that we are in for some pretty bad times. It's going to come quick, swift, hard, and it's going to be pretty horrific. But in the long run, it's going to be better for all the generations beyond.
 
 [02:48:20] Art Bell:  
 Don't even have to. This is basically the light at the end of the tunnel question, and you did tonight for the first time answer that you can look past this, whatever it is.

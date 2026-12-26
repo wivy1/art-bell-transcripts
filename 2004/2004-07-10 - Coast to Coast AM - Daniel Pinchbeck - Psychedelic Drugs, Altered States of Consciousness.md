@@ -296,7 +296,7 @@ Yeah, there's. I don't know about the illegal ones because I've steered away fro
 You really want them to look at this, don't you?
 
 [00:38:35] Caller 5 (Carlisle):  
-Well, I've been studying it for a few years, and I'm fascinated by it. It it's really got my attention as a means to spirituality. I don't know that all of these plants, or in cases of some drugs, are really will lead to a door to open into that dimension. But it appears for some people, some of them can.
+Well, I've been studying it for a few years, and I'm fascinated by it. It's really got my attention as a means to spirituality. I don't know that all of these plants, or in cases of some drugs, are really will lead to a door to open into that dimension. But it appears for some people, some of them can.
 
 [00:38:57] Art Bell:  
 Well, I'm very interested in that, sir, and I thank you for the call. I really am quite interested in that. In other words, you'll hear people talk about gateway drugs and the negative side of drugs all the way, all the time, right? But I wonder if some of these drugs-and you will hear people admit it from time to time-that yes, they can be, they can open doors to spiritual experiences that you might not have otherwise. That's not to say you can't have them without the drugs, but when honesty prevails, and I've had a lot of guests on, and they will hesitantly, because of the attitude of, you know, the U.S. government about drugs these days, they'll hesitantly admit that they may open doors of that sort. It's a very interesting subject, and tonight we shall explore it, no matter what. Wildcard line, you are on the air. Hello. Hello.
@@ -1391,7 +1391,7 @@ We probably tried to imagine ourselves in the far future, and there you are.
 Right, but actually, I mean, I think that I mean I'm much more interested in the idea that Jose Arguelles puts forth that the future will be actually post-technological. That technology is a kind of bridging mechanism to get us from one state of consciousness to another. And I think that actually these entities are they're almost like kind of cosmic bacteria, and they are functioning on the level of consciousness very much like a different kind of virus or bacteria that are going to break down levels of densified consciousness that aren't ready for this transitional shift.
 
 [02:17:13] Art Bell:  
-Whew! That's quite a view of the Grays. Now I'm going to jump, and then we're going to go to the phones. But I can't resist this question because it it'll answer so much for so many people. I suppose DMT. Once you got past the terrifying stage, and you got to the joyful, incredible, hard to describe with any words stage.
+Whew! That's quite a view of the Grays. Now I'm going to jump, and then we're going to go to the phones. But I can't resist this question because it'll answer so much for so many people. I suppose DMT. Once you got past the terrifying stage, and you got to the joyful, incredible, hard to describe with any words stage.
 
 [02:17:37] Daniel Pinchbeck:  
 Did I say joyful?
@@ -1769,7 +1769,7 @@ Huh. Yeah, I mean, there's the whole family of. Well, I mean, there's Datura. Be
 Daniel, tomorrow night, I'm going to have Evelyn Paglini here. She's a witch. She's a really powerful witch. And witches, for one thing, they don't joke around. They firmly and absolutely believe that magic, so-called as we call it, is real. They also use in their ceremonies a great number of things, various forms of incense, and there are all kinds of ceremonies involved in witchcraft. Is that sort of an American version of a path? The same kind of path that can be followed other ways in other parts of the world?
 
 [02:44:16] Daniel Pinchbeck:  
-I suppose. I mean, I, you know, personally, I find some of that. You know, I mean, you know, all power to this woman and her powerful witchiness. You know, I mean, that's all good, I guess. But, you know, I, I'm kind of more into like the whole idea of, you know, the Taoist teachings. I mean, in the Tao, it talks about how, you know, occult abilities are just flowers of the Tao and the beginnings of foolishness. That it's kind of like-
+I suppose. I mean, I, you know, personally, I find some of that. You know, I mean, you know, all power to this woman and her powerful witchiness. You know, I mean, that's all good, I guess. But, you know, I'm kind of more into like the whole idea of, you know, the Taoist teachings. I mean, in the Tao, it talks about how, you know, occult abilities are just flowers of the Tao and the beginnings of foolishness. That it's kind of like-
 
 [02:44:39] Art Bell:  
 Yes, but you saw some of the very same dark forces that they talk about.

@@ -3787,7 +3787,7 @@ No, no, I have nothing bad to say about Newark or.
 When you said that, I felt like it was.
 
 [02:43:50] Caller 31 (Mike):  
-Well, no, no, I, I'm not prejudiced, pro or con or any other ways. But no, I've lived in Phoenix for 10 years and I moved back down to Delaware. But Delaware is like a large fishbowl. You know somebody who knows somebody because there's only 600,000 of us. And when we leave the state, we have to make sure.
+Well, no, no, I'm not prejudiced, pro or con or any other ways. But no, I've lived in Phoenix for 10 years and I moved back down to Delaware. But Delaware is like a large fishbowl. You know somebody who knows somebody because there's only 600,000 of us. And when we leave the state, we have to make sure.
 
 [02:44:10] Art Bell:  
 You're kidding. You mean there's only 600,000 people in all of Delaware?
@@ -3874,7 +3874,7 @@ Yes, I do.
 Well, there you go. That proves I was right about that.
 
 [02:46:12] Art Bell:  
-You're-you're correct.
+You're correct.
 
 [02:46:14] Caller 32 (Steve):  
 And I told you at the end of that second Area 51 line night on that night, I told you that where David Oates got the reversal, where David from Philadelphia said he was going to get a shot.

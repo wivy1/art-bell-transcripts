@@ -49,7 +49,7 @@ Where it happened? In fact, the reporter for the story was Kevin Macri, M-A-C-R-
 Well, no, I didn't say probably a hoax. I said may well be a hoax. And when you go to the AP archives and you can't find it, you've got to at least put in that caveat because it's happened to me before, Richard. And so, understand. So I began to have Keith or Scotty, as you call him, you know, begin to research this from email that was coming in, and we started getting all these emails saying, "Hey, it was on Paul Harvey. Hey, it was on Matt Drudge." And I heard it here, and I heard it there, and I heard it on ABC, and blah blah blah.
 
 [00:11:37] Richard C. Hoagland:  
-Okay, we were emailed this story a couple, three days ago from one of the people who's been very dedicated to kind of our enterprise family, whose name escapes me, and I, I'm sure someone will remind me who it is so I can give him proper acknowledgement. He sent it over to Mike Bara. Mike forwarded it on to me. I read it, and I got goosebumps because sure, it's exactly what we have been since last fall.
+Okay, we were emailed this story a couple, three days ago from one of the people who's been very dedicated to kind of our enterprise family, whose name escapes me, and I'm sure someone will remind me who it is so I can give him proper acknowledgement. He sent it over to Mike Bara. Mike forwarded it on to me. I read it, and I got goosebumps because sure, it's exactly what we have been since last fall.
 
 [00:12:02] Art Bell:  
 All right, this is a guy. Let's go over the story a little bit. All right.

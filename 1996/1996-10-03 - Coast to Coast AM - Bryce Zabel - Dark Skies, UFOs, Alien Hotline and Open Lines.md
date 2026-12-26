@@ -179,7 +179,7 @@ Like Roy Neary did in the movie, and our feeling, our kind of motto at Dark Skie
 Well, you said you believe they are not friendly little guys. Sure, based on
 
 [00:18:33] Bryce Zabel:  
-Well, I when I say I believe, I don't know that they're you know Dark Skies takes its own interpretation, and we'll I'm sure get into it later tonight about you know my feeling about Dark Skies being entertainment first, I'm not personally sure whether this this interaction is of a completely hostile nature, but I don't think that it it's of a benevolent bringing us into the cosmic universe kind of nature either. So that that's really where I come down on a personal level.
+Well, I when I say I believe, I don't know that they're you know Dark Skies takes its own interpretation, and we'll I'm sure get into it later tonight about you know my feeling about Dark Skies being entertainment first, I'm not personally sure whether this interaction is of a completely hostile nature, but I don't think that it's of a benevolent bringing us into the cosmic universe kind of nature either. So that that's really where I come down on a personal level.
 
 [00:19:05] Art Bell:  
 All right, hang tight. We are at the bottom of the hour. We'll take a break, and when we come back, I'm going to replay free shot on this one, the Dark Skies commercial, and then ask you a little bit about it. How's that?
@@ -1232,7 +1232,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first time caller line. You're on the air with Bryce Zabel. Hi,
@@ -1808,7 +1808,7 @@ He. I. It's the first time I heard your show.
 Yes, sir.
 
 [01:55:08] Caller 16 (Wayne):  
-And it it's changed my life over the last few months. I'd like to know when you're going to have him on the show again.
+And it's changed my life over the last few months. I'd like to know when you're going to have him on the show again.
 
 [01:55:13] Art Bell:  
 Soon, the answer is soon.
@@ -2591,7 +2591,7 @@ Really?
 Yeah. At least from what I've been reading.
 
 [02:27:10] Art Bell:  
-Well, maybe they were smarter than we give them credit for. Maybe they knew that you know, by the if you're Mayan, you you're going to get caught in a lie unless you know how to talk in both directions.
+Well, maybe they were smarter than we give them credit for. Maybe they knew that you know, by the if you're Mayan, you're going to get caught in a lie unless you know how to talk in both directions.
 
 [02:27:23] Caller 28:  
 Well, there's a lot of evidence that states that the Mayans may, in fact,
@@ -3842,7 +3842,7 @@ It was proven to be from Mars because of the mass of impact fragments from Mars.
 No, that that is not how they proved it was from Mars. They proved it was from Mars because of the chemical composition, as compared to samples that they had from Mars during our earlier missions,
 
 [03:11:23] Caller 50:  
-You're correct. I take, pardon me for that, but in any event, it it's reasonable to believe that the rocks are from Mars.
+You're correct. I take, pardon me for that, but in any event, it's reasonable to believe that the rocks are from Mars.
 
 [03:11:33] Art Bell:  
 Yes.

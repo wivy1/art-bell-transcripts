@@ -902,7 +902,7 @@ And so, when I had this, when he put me under, when they took me in the room, an
 Yeah, I remember, Dannion, some things. I remember when you were not really conscious, and I was next to your bed with some others, one or two others, I think, with Ramona and one other person. And you were talking about masters, and you were talking about people in white robes.
 
 [01:28:02] Dannion Brinkley:  
-Yeah, they were all, they were everywhere. They didn't come back again. The, I, there they were, like whole legions. And I'm watching it, and it was as though they had a, there was a certain amount of accomplishment or a certain amount of pride, and there was a certain distance traveled, you know. And as I, I'm glimpsing a panorama of the things that some of them I recognized, but a lot of them I didn't that had occurred, and it was as though it was a brief moment of a celebration, kind of. You know, I'd hate to say I don't know how to describe it yet, Art. I don't know how to describe it because I didn't never. I don't remember seeing you on any level.
+Yeah, they were all, they were everywhere. They didn't come back again. The, I, there they were, like whole legions. And I'm watching it, and it was as though they had a, there was a certain amount of accomplishment or a certain amount of pride, and there was a certain distance traveled, you know. And as I'm glimpsing a panorama of the things that some of them I recognized, but a lot of them I didn't that had occurred, and it was as though it was a brief moment of a celebration, kind of. You know, I'd hate to say I don't know how to describe it yet, Art. I don't know how to describe it because I didn't never. I don't remember seeing you on any level.
 
 [01:28:54] Art Bell:  
 I'm sure you don't. Oh, you weren't conscious.
@@ -1800,7 +1800,7 @@ But I can tell you this, Kath. Listen. After the pain that I just went through, 
 Okay.
 
 [02:27:57] Dannion Brinkley:  
-And thanks for calling because it's nice to hear from us. I, nice to hear from us. And new things are coming. New things, new changes. I, I'm just putting it in order.
+And thanks for calling because it's nice to hear from us. I, nice to hear from us. And new things are coming. New things, new changes. I'm just putting it in order.
 
 [02:28:09] Caller 6 (Kathy):  
 So many new things have happened to me since 1965. My father had cancer of the brain and he died. And but we had hospice.

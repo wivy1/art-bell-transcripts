@@ -1677,7 +1677,7 @@ And another another interesting thing about this particular species of algae, it
 And
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?
@@ -1956,7 +1956,7 @@ In other words, everybody will perceive it in their own way. But I, I see. I'm n
 Right.
 
 [02:52:44] Art Bell:  
-And I really have come to the conclusion that we are in this quickening process, and it's headed towards something. Ed's discontinuity, Father Martin's a two to three year forecast of a big religious event. I don't know, but it's it's coming.
+And I really have come to the conclusion that we are in this quickening process, and it's headed towards something. Ed's discontinuity, Father Martin's a two to three year forecast of a big religious event. I don't know, but it's coming.
 
 [02:53:03] Caller 15 (Charlotte):  
 I feel it too. I believe there is going to be a change.
@@ -2085,7 +2085,7 @@ Well,
 and I can't buy it anywhere. You told me I can't buy it anywhere.
 
 [03:04:13] Art Bell:  
-No. Yeah, I'll, I'll, I'll play that out in the open one night for you.
+No. Yeah, I'll play that out in the open one night for you.
 
 [03:04:16] Caller 18:  
 Oh, really?

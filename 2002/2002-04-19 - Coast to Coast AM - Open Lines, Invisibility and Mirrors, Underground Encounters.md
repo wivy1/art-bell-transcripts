@@ -931,7 +931,7 @@ Almost ten years now.
 Ten years?
 
 [01:10:50] Caller 9 (Mike):  
-Yeah, not focusing just on on the monitor filming and all the connections to infinity, but
+Yeah, not focusing just on the monitor filming and all the connections to infinity, but
 
 [01:10:55] Art Bell:  
 Have you published any of your work?
@@ -1548,7 +1548,7 @@ Yeah, I've become quite the klepto when things like this happen.
 Well, you know, I didn't exactly say that earlier, but I suppose you know, fooling around with something like that might be something you try to sort of prove the theory.
 
 [01:45:24] Caller 21:  
-It's something. It's real easy to do. Like, say, you're in Circuit City and you're looking at the DVDs and things go wiggie, and you you've got a copy of something sitting there in front of you, and everything stops. It's like, well, I'll just take this and walk out of the store with it
+It's something. It's real easy to do. Like, say, you're in Circuit City and you're looking at the DVDs and things go wiggie, and you've got a copy of something sitting there in front of you, and everything stops. It's like, well, I'll just take this and walk out of the store with it
 
 [01:45:47] Art Bell:  
 In your hand, in the open.
@@ -3135,7 +3135,7 @@ We're rigging it the with our calculation for the rigging the weights, brought i
 You had miscalculated the probable weight.
 
 [03:15:04] Caller 31 (Mark):  
-I'd say we we didn't miscalculate. We calculated it based on on known aluminum's magnesium.
+I'd say we we didn't miscalculate. We calculated it based on known aluminum's magnesium.
 
 [03:15:12] Art Bell:  
 I understand.
@@ -3401,7 +3401,7 @@ Here's Jon Voight. John, welcome.
 Hi, Art. How are you?
 
 [03:26:41] Art Bell (recording):  
-I'm, I'm just fine. I don't know why, why does, why do people say how are you?
+I'm just fine. I don't know why, why does, why do people say how are you?
 
 [03:26:49] Ross Mitchell:  
 This is

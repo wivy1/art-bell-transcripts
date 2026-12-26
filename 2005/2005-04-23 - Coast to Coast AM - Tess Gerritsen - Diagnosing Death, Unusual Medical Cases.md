@@ -1430,7 +1430,7 @@ Yes, I mean, then all your secrets would be made available to your loved ones, a
 Ah, yes. All right.
 
 [01:36:59] Tess Gerritsen:  
-I, you know, this brave new world stuff. It, I have to admit that I haven't really thought about the interface of computers and people. I, I'm more focused on things like bacteria and the microbiological world because that's what I think of as having the worst potential to hurt mankind.
+I, you know, this brave new world stuff. It, I have to admit that I haven't really thought about the interface of computers and people. I'm more focused on things like bacteria and the microbiological world because that's what I think of as having the worst potential to hurt mankind.
 
 [01:37:18] Art Bell:  
 Have you started watching Grey's Anatomy on TV yet?

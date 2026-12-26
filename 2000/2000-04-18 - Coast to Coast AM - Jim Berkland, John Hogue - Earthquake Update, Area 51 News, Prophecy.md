@@ -971,7 +971,7 @@ Yes. So yeah, it is. It there's a lot of factors more than just simply looking a
 Well, how do you get from- Okay, the big shift I don't think is going to happen although by the way how are you going to be sleeping on the fourth, going into the fifth?
 
 [02:08:17] John Hogue:  
-Well, I think it'll be-I'll have a party or something. Or you know, I live right here, right smack dab, on a pretty big fault line here in Seattle, Washington. Yes. And it's my rebellion against all the Earth changes prophets. I think, and I'm just going to happily stay in one of the more dangerous areas of the world. Have a party. Yeah, I've-I've survived a few big earthquakes. I grew up in California. I remember the Sylmar quake. That was pretty amazing.
+Well, I think it'll be-I'll have a party or something. Or you know, I live right here, right smack dab, on a pretty big fault line here in Seattle, Washington. Yes. And it's my rebellion against all the Earth changes prophets. I think, and I'm just going to happily stay in one of the more dangerous areas of the world. Have a party. Yeah, I've survived a few big earthquakes. I grew up in California. I remember the Sylmar quake. That was pretty amazing.
 
 [02:08:45] Art Bell:  
 Well, amazing, but not of the scale that we're discussing here. No. Not even to-

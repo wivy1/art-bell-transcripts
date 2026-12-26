@@ -361,13 +361,13 @@ He has been investigating a technology based on the work of Michael Faraday. Mic
 Okay.
 
 [00:25:12] Richard C. Hoagland:  
-Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent 25 years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It it demeans it to say it's free.
+Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent 25 years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It it demeans it to say it's free.
 
 [00:25:53] Art Bell:  
 It makes it easy to criticize.
 
 [00:25:54] Richard C. Hoagland:  
-Exactly, and in fact, it it's a politically loaded term because things in the society that are free, we do not value. So there's a whole other dimension to that that we could we could get into, which I will not. I will I will avoid the sidetracks here.
+Exactly, and in fact, it's a politically loaded term because things in the society that are free, we do not value. So there's a whole other dimension to that that we could we could get into, which I will not. I will I will avoid the sidetracks here.
 
 [00:26:08] Art Bell:  
 Okay.

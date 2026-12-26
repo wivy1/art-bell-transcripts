@@ -2486,7 +2486,7 @@ The only thing that you can't know, though, is as articulate as you are now. May
 Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
 
 [02:47:36] Art Bell:  
-Well, I'm not sure that you're helping. I mean, by sounding very articulate and very together, and yet admitting you you've been using this for 20 years, you sort of become a marijuana poster boy.
+Well, I'm not sure that you're helping. I mean, by sounding very articulate and very together, and yet admitting you've been using this for 20 years, you sort of become a marijuana poster boy.
 
 [02:47:51] Caller 50:  
 Well, there's millions and millions of marijuana poster people, I suppose. You know, and as I say, they do everything under the sun. I just don't think that the real issue is marijuana any more than it's alcohol or tobacco or anything. I think that the real issue that's critical to our development as humans is self-awareness and personal responsibility across the board. Whether it's about how many drinks you have, or whether you choose to go out and get in a car after you drink, you know. And I think that a lot of these okay,
@@ -2605,7 +2605,7 @@ Yes, sir.
 Been listening to you for about a year, and I got just about everybody here at work hooked on you now.
 
 [02:54:54] Art Bell:  
-Really? On on what station do you listen?
+Really? On what station do you listen?
 
 [02:54:57] Caller 52 (Earl):  
 I listen to you some nights. We can get you on KOMO.
@@ -2623,7 +2623,7 @@ KGA. Yeah. KGA fifteen ten. Yeah.
 Yeah. It all depends on the weather. Which channel we get you on.
 
 [02:55:11] Art Bell:  
-Interesting. But at least one of them is serviceable on on one night or the other. Yeah.
+Interesting. But at least one of them is serviceable on one night or the other. Yeah.
 
 [02:55:16] Caller 52 (Earl):  
 Oh yeah. Actually, most nights we can get you on both there, but on real hot, sweltery nights, KOMO don't come in at all, but Spokane does.
@@ -2890,7 +2890,7 @@ So the farther back you go, the less word I will get to include them in their co
 In that rough area.
 
 [03:03:27] Caller 55 (Milton):  
-Yeah. Well, this this report ends in 1967.
+Yeah. Well, this report ends in 1967.
 
 [03:03:31] Art Bell:  
 Figures.

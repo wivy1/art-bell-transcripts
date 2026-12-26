@@ -766,7 +766,7 @@ Is that is that the one with the blue dish? Yes,
 Blue dish.
 
 [00:41:24] John Hutchison:  
-Yeah, that's that's one. That was one of the blue dish ones.
+Yeah, that's one. That was one of the blue dish ones.
 
 [00:41:26] Art Bell:  
 Now that looks like to me, and I'm going to just sit here and play it again and again. But it looks to me like water is being pulled up prior to the dish itself being pulled up. Yeah, that's incredible, John. Incredible. A broom just stands up straight and then takes off.

@@ -958,7 +958,7 @@ So I started experimenting with this and I started getting into particle physics
 I see. So in other words, the work on robotics slid you into the work on what really is anti-gravity. I mean, where do you take this from here? If you really have anti-gravity, this is no small matter. This is a gigantic thing. So, what do you do with it now?
 
 [01:00:59] Jan Newcombe Hodges:  
-That's just one of the things I have. It's all part of an overall approach of what's coming next. We could probably get in as the time goes along. Here, we'll cover probably every single aspect of how this all comes together and what is actually coming through the the particle generation system that I needed to clock a computer faster. I found I needed something up in the ektahertz range, which is totally impossible. We have nothing that can generate those kind of signals,
+That's just one of the things I have. It's all part of an overall approach of what's coming next. We could probably get in as the time goes along. Here, we'll cover probably every single aspect of how this all comes together and what is actually coming through the particle generation system that I needed to clock a computer faster. I found I needed something up in the ektahertz range, which is totally impossible. We have nothing that can generate those kind of signals,
 
 [01:01:32] Art Bell:  
 Right?
@@ -1015,7 +1015,7 @@ Close to it. Close to home. So you've got quite a lab put together.
 Yeah.
 
 [01:02:57] Art Bell:  
-You would have to. I mean, to be into some of this technology, certainly at the nanotube level. My my, that's that's a lot of pretty fancy stuff in a lab. So, how long have you been doing this?
+You would have to. I mean, to be into some of this technology, certainly at the nanotube level. My my, that's a lot of pretty fancy stuff in a lab. So, how long have you been doing this?
 
 [01:03:11] Jan Newcombe Hodges:  
 I've been presently working on these projects since '92.
@@ -1908,7 +1908,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:50:04] Art Bell:  
 Gotta wonder a little bit if Jan Newcombe Hodges working in a quiet but well-equipped laboratory in Northern Nevada, connected with a whole bunch of three-letter agencies, he says, and an inventor of things that move people, souls, allow time travel, levitation, anti-gravity. Working with a technology that would allow all of this is the man who just filed the patent for the device that may be getting under your skin sometime soon. We're about to find out.
 
-Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone that we could connect with more easily. Let's see. Got it. You there?
+Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone that we could connect with more easily. Let's see. Got it. You there?
 
 [01:52:29] Jan Newcombe Hodges:  
 Oh yeah.
@@ -2013,7 +2013,7 @@ Well then, suppose you wanted to implant the result of this patent in me, how wo
 All right, I'm totally opposed to this whole thing of identifying people, tagging people.
 
 [01:54:55] Art Bell:  
-Well, wait a minute, whoa, you're you're dead flat. How can you say that? You're dead flat in the middle of the development of techna of the of the technology that would allow that.
+Well, wait a minute, whoa, you're dead flat. How can you say that? You're dead flat in the middle of the development of techna of the of the technology that would allow that.
 
 [01:55:06] Jan Newcombe Hodges:  
 Okay,
@@ -2604,7 +2604,7 @@ Yeah, yeah, ELF,
 Right,
 
 [02:24:08] Jan Newcombe Hodges:  
-Way up there, and that bass just goes right through you, and it-it's just jarring electrons around. It's actually affecting the actual organs and materials that we're made up from. It does some damage. It really can.
+Way up there, and that bass just goes right through you, and it's just jarring electrons around. It's actually affecting the actual organs and materials that we're made up from. It does some damage. It really can.
 
 [02:24:25] Art Bell:  
 What? All right, west of the Rockies, you're on the air with Jan Hodges. Hello.
@@ -2715,7 +2715,7 @@ Yes.
 What? What? You know, he has expressed a couple times concerns about this technology falling into the wrong hands. What kind of countermeasures are there for it?
 
 [02:26:44] Jan Newcombe Hodges:  
-Well, there's different kinds of countermeasures depending on who has it. Let's say I. All right. Here's here's one example of a possible use of the technology that's been brought up a few times. The soldiers in the field they wear a waistband reader that can read everything he's carrying, including his rifle, how many bullets he's had, how much food. Plus, not only that, it's monitoring his heart and his breathing, everything else.
+Well, there's different kinds of countermeasures depending on who has it. Let's say I. All right. Here's one example of a possible use of the technology that's been brought up a few times. The soldiers in the field they wear a waistband reader that can read everything he's carrying, including his rifle, how many bullets he's had, how much food. Plus, not only that, it's monitoring his heart and his breathing, everything else.
 
 [02:27:10] Art Bell:  
 Sure.

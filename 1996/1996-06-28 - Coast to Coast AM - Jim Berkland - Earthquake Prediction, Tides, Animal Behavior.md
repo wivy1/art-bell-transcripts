@@ -275,7 +275,7 @@ Back now to Jim Berkland. Jim,
 Yes, sir.
 
 [00:20:47] Art Bell:  
-All right. So we're in this this window. How frequently do we get in a window of this clarity?
+All right. So we're in this window. How frequently do we get in a window of this clarity?
 
 [00:20:58] Jim Berkland:  
 No more than five times a year that you have a syzygy and a close approach or perigee on the same day, as few as two times a year. But to get them only a few hours apart is about a once a year occurrence. This this is about a about once a year.
@@ -302,7 +302,7 @@ I'm afraid so, and they even detected it in the spring water in Japan before the
 I recall
 
 [00:22:24] Jim Berkland:  
-That last year on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the the old water, but they hadn't been doing it, the monitoring it. So they just got the the bottled water that had dates on it, uncapped it, and analyzed each bottle,
+That last year on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the the bottled water that had dates on it, uncapped it, and analyzed each bottle,
 
 [00:22:42] Art Bell:  
 Its
@@ -497,7 +497,7 @@ Do you know a fellow named Charles Watson?
 Oh yes, I think he does wonderful job.
 
 [00:32:29] Art Bell:  
-He does. He's a fellow who sends me the the faxes.
+He does. He's a fellow who sends me the faxes.
 
 [00:32:33] Jim Berkland:  
 Yeah.
@@ -700,7 +700,7 @@ Well, we get a five, about three fives of day, actually on average. For a quick 
 Okay.
 
 [00:44:18] Jim Berkland:  
-And for a five, you put down a thousand, so that's three a day. And for a four, about ten thousand. So see, these are really logarithmic. The the energy involved of the earthquakes and the frequency, which is just the opposite. In fact, your single eight magnitude quake may have more energy in it than all of the other quakes that we've had experience.
+And for a five, you put down a thousand, so that's three a day. And for a four, about ten thousand. So see, these are really logarithmic. The energy involved of the earthquakes and the frequency, which is just the opposite. In fact, your single eight magnitude quake may have more energy in it than all of the other quakes that we've had experience.
 
 [00:44:40] Art Bell:  
 Boy, that's
@@ -712,7 +712,7 @@ Right. All
 Right. Well, the Bay Area is online now, so let's repeat the basic window information. What the special time is we're in right now, why we're in it, and what you predict to occur within it.
 
 [00:44:55] Jim Berkland:  
-Okay, this is what I call a seismic window, and it's the the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the the tides.
+Okay, this is what I call a seismic window, and it's the the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the tides.
 
 [00:45:38] Art Bell:  
 In other words, it's going to be a lot closer. It's going to look huge because
@@ -724,7 +724,7 @@ It is huge. Yes, yes, it'll be quite a bit larger. In fact, that's the only time
 Right.
 
 [00:45:53] Jim Berkland:  
-But if the the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
+But if the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
 
 [00:46:50] Art Bell:  
 All right, look, let's get back to it because they want to hear it. So you've given us a window now through the sixth of July, a particularly dangerous time, and you predict to occur within this time the following:
@@ -762,7 +762,7 @@ Yes, there is probably a 25% chance there because they don't have as many quakes
 It's just when they get them, it's not good.
 
 [00:51:05] Jim Berkland:  
-Well, the big one in 1812 was on the the day after the new moon, on December 16th of 1812, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
+Well, the big one in 1812 was on the day after the new moon, on December 16th of 1812, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
 
 [00:51:37] Art Bell:  
 So then, what about these people that talk about when all the planets align? You know, that
@@ -930,7 +930,7 @@ Oh yes, I felt a little pea under my mattress last night.
 Why don't you tell people what a few of the societies that you belong to, where you were educated, that sort of thing?
 
 [01:03:19] Jim Berkland:  
-Yes, I got my bachelor's in geology at the University of California, Berkeley, and I worked six years with the U.S. Geological Survey. Then I went back to school to get my master's in geology at San Jose State University, and then I worked for five years with the U.S. Bureau of Reclamation as an engineering geologist. And then I went back to school to work on my doctorate at UC Davis. I worked three years and did everything but passed my orals and did everything but complete my dissertation. I had a 250-page dissertation which I brought with me to my teaching back at Appalachian State University, and so many other activities and exciting things developed that I never completed that part of my work. And then I accepted the role as the first county geologist in Santa Clara County, and I did teach one class in engineering geology to San Jose State University. I've published more than fifty scientific papers. But interestingly, when I tried to publish on earthquakes and seismic windows, I find the the critics refusing to accept them for publication.
+Yes, I got my bachelor's in geology at the University of California, Berkeley, and I worked six years with the U.S. Geological Survey. Then I went back to school to get my master's in geology at San Jose State University, and then I worked for five years with the U.S. Bureau of Reclamation as an engineering geologist. And then I went back to school to work on my doctorate at UC Davis. I worked three years and did everything but passed my orals and did everything but complete my dissertation. I had a 250-page dissertation which I brought with me to my teaching back at Appalachian State University, and so many other activities and exciting things developed that I never completed that part of my work. And then I accepted the role as the first county geologist in Santa Clara County, and I did teach one class in engineering geology to San Jose State University. I've published more than fifty scientific papers. But interestingly, when I tried to publish on earthquakes and seismic windows, I find the critics refusing to accept them for publication.
 
 [01:04:20] Art Bell:  
 Yes. Well, I have a feeling the fax here, unsigned, other than a real geologist is one of your critics.
@@ -996,10 +996,10 @@ You've had some really interesting guests on lately, Art.
 Thank you.
 
 [01:07:01] Caller 2 (Dave):  
-I really appreciate it. I grew up near the San Andreas Fault, north end San Bernardino, and then at age 13, I moved to Alaska and commercial fish in Prince William Sound and seeing a lot of the the destruction, the aftermath from the 64 earthquake, and I have a question. I'm still in the fishing industry. I live here in Avila Beach, fairly close to Parkfield, and I was wondering, is there any changes in regards to like sea mammals or fish before an earthquake?
+I really appreciate it. I grew up near the San Andreas Fault, north end San Bernardino, and then at age 13, I moved to Alaska and commercial fish in Prince William Sound and seeing a lot of the destruction, the aftermath from the 64 earthquake, and I have a question. I'm still in the fishing industry. I live here in Avila Beach, fairly close to Parkfield, and I was wondering, is there any changes in regards to like sea mammals or fish before an earthquake?
 
 [01:07:36] Jim Berkland:  
-Absolutely, absolutely. For example, in the three weeks prior to our Loma Prieta quake, at Ocean Beach in San Francisco, there were two beaked whales, baby beaked whales, that washed ashore, and these things were about nine feet long. They were alive, and they'd never seen live ones before. It's extremely rare. They brought them over to Marine World, and they tried to give them ground up fish food, and they were trying to nurse from the fingers of the keepers, and so they realized these were younger than they thought, and they brought in milk, and they survived for oh, just a couple of weeks. But they died, I believe, before the earthquake itself. While these rare beasts were being taken care of at Marine World, another rare pygmy sperm whale washed up to Santa Cruz Beach, and that they brought down to the Monterey Aquarium, where they were taking care of that. That did last past the time of the earthquake. But just the the existence and washing up of these critters alive would have been newsworthy, even if the quake hadn't followed. So the strongest quake since 1906 in the Bay Area is accompanied by this extremely rare of marine mammal beaching. The worst case of marine mammal beaching in the history of California was in late January of 1971, and you know what happened on February 9th of 1971, on the day of the eclipse of the moon, we got the San Fernando earthquake, and there were 200 dolphins that had beached on San Clemente Island in late January.
+Absolutely, absolutely. For example, in the three weeks prior to our Loma Prieta quake, at Ocean Beach in San Francisco, there were two beaked whales, baby beaked whales, that washed ashore, and these things were about nine feet long. They were alive, and they'd never seen live ones before. It's extremely rare. They brought them over to Marine World, and they tried to give them ground up fish food, and they were trying to nurse from the fingers of the keepers, and so they realized these were younger than they thought, and they brought in milk, and they survived for oh, just a couple of weeks. But they died, I believe, before the earthquake itself. While these rare beasts were being taken care of at Marine World, another rare pygmy sperm whale washed up to Santa Cruz Beach, and that they brought down to the Monterey Aquarium, where they were taking care of that. That did last past the time of the earthquake. But just the existence and washing up of these critters alive would have been newsworthy, even if the quake hadn't followed. So the strongest quake since 1906 in the Bay Area is accompanied by this extremely rare of marine mammal beaching. The worst case of marine mammal beaching in the history of California was in late January of 1971, and you know what happened on February 9th of 1971, on the day of the eclipse of the moon, we got the San Fernando earthquake, and there were 200 dolphins that had beached on San Clemente Island in late January.
 
 [01:09:08] Caller 2 (Dave):  
 Wow,
@@ -1142,7 +1142,7 @@ That's okay. Anyway, I have three questions, but a comment first. Just a little 
 Yes,
 
 [01:18:15] Caller 4:  
-Throughout the world, of course, it's a multi billion year old cycle. Do you have any theories that vary much from the the general thinking in the geologic community towards plate tectonics and you know how they affect the movement or how how the mantle movement affects the the movement of the plates, and then the second question that I have is, and I'll listen off the air. Are you familiar with Lawrence Livermore's attempt to drill about a fifty thousand foot well in the Carrizo Valley within a half a mile of the San Andreas Fault, stopping every thousand meters or so to drill a horizontal lateral three to four thousand feet through the fault zone, continuously coring?
+Throughout the world, of course, it's a multi billion year old cycle. Do you have any theories that vary much from the general thinking in the geologic community towards plate tectonics and you know how they affect the movement or how how the mantle movement affects the movement of the plates, and then the second question that I have is, and I'll listen off the air. Are you familiar with Lawrence Livermore's attempt to drill about a fifty thousand foot well in the Carrizo Valley within a half a mile of the San Andreas Fault, stopping every thousand meters or so to drill a horizontal lateral three to four thousand feet through the fault zone, continuously coring?
 
 [01:19:05] Jim Berkland:  
 No, I just was aware of what they're doing up in the Tehachapi's, and it was interesting that when they drilled down about over five thousand feet, they got water samples, expecting it might be juvenile water coming up from below, and from the isotopic analysis, it turned out to be meteoric water. It was rainwater that had filtered its way down, which helps to explain why landslides will develop often after the heaviest rainfall, maybe a month or so, as the water percolates down to the slide plane. The same thing with earthquakes, and that's why I was telling people up in the northwest. They had their record, their you know, hundred-year floods here this last winter.
@@ -1151,7 +1151,7 @@ No, I just was aware of what they're doing up in the Tehachapi's, and it was int
 That's right. And
 
 [01:19:45] Jim Berkland:  
-I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
+I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
 [01:20:16] Unknown Speaker 3:  
 Yep.
@@ -1169,7 +1169,7 @@ Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that 
 Right.
 
 [01:22:01] Jim Berkland:  
-Well, I think it actually began with the the heat, the the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and and through a few million years, even a thousand feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this if this is the right order,
+Well, I think it actually began with the heat, the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and and through a few million years, even a thousand feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this if this is the right order,
 
 [01:22:29] Art Bell:  
 Right.
@@ -1199,7 +1199,7 @@ My guest is retired geologist, California geologist Jim Berkland. People on the 
 Back to Jim Berkland. I want to remind everybody there is a photograph of my wild cat, my wild comet, on my web page. Now you can see it. Everybody's asking asking me to put up a photograph of Comet. So there he is on the web page. And this morning's guest, Jim Berkland, while he doesn't have a web page, there we found a number of references to Jim Berkland and earthquakes, and so we put links in from my webpage. Of course, with Keith Rowland right on top of it. Boom, boom, boom. We've got those links in. So if you want to know more about Jim Berkland, you should visit my webpage. That is `www.artbell.com`. `www.artbell.com`. Back now. We go to Jim Berkland. Jim.
 
 [01:25:39] Jim Berkland:  
-Yes, sir. You mentioned the the books on tape, and it made me reminded me that I'm a life member of our Lions Blind Center, and every month I record my Syzygy newsletter for the Blind Center.
+Yes, sir. You mentioned the books on tape, and it made me reminded me that I'm a life member of our Lions Blind Center, and every month I record my Syzygy newsletter for the Blind Center.
 
 [01:25:51] Art Bell:  
 Excellent.
@@ -1265,7 +1265,7 @@ Well, there's nothing like your show. I really have been wanting to be on your s
 Well, people have been bugging me for a couple of years. I don't know why it took me this long to get it done, but I had several calls about you the other day, and so it just all came together.
 
 [01:28:31] Jim Berkland:  
-Well, perfect timing with this this window, the transparent window that just opened at midnight.
+Well, perfect timing with this window, the transparent window that just opened at midnight.
 
 [01:28:37] Art Bell:  
 All right, we will. Yeah, that's about an hour and fifteen minutes ago, West Coast time. We'll tell everybody about that again because we had a lot of stations just join us top of this hour. We're in a big window. It's big strange time we're in right now. I will tell you about it in a moment. Phone calls waiting. Let's get to these first. First time caller line. You're on the air with Jim Berkland. Hi.
@@ -1450,7 +1450,7 @@ It can't happen here. We've heard that before. Yeah,
 And it did.
 
 [01:38:21] Jim Berkland:  
-Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our safety measures are about ten years behind Mother Nature. We came up with the the Field Act, which in California is the probably the the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
+Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our safety measures are about ten years behind Mother Nature. We came up with the the Field Act, which in California is the probably the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
 
 [01:39:07] Art Bell:  
 They
@@ -1564,13 +1564,13 @@ Yes, four main predictions, specific ones for time, place, and magnitude. That w
 Quite a record, yeah.
 
 [01:47:56] Jim Berkland:  
-Uh huh. So then, other seismically active areas in the world should also look to their own local effects. The tides only really tell you when; they give you an idea as to when, but they don't really tell you where or how big. And so you look at your springs or your. If you have hot springs, they may change their temperature often over a period of months prior to quake. The the volume of water will decrease and the temperature will decrease, and then suddenly the quake will hit, and you'll find the temperature is ten or twenty degrees warmer, and maybe full of H two S gas, or maybe releasing a lot of radon gas that could have been detected days in advance of the earthquake.
+Uh huh. So then, other seismically active areas in the world should also look to their own local effects. The tides only really tell you when; they give you an idea as to when, but they don't really tell you where or how big. And so you look at your springs or your. If you have hot springs, they may change their temperature often over a period of months prior to quake. The volume of water will decrease and the temperature will decrease, and then suddenly the quake will hit, and you'll find the temperature is ten or twenty degrees warmer, and maybe full of H two S gas, or maybe releasing a lot of radon gas that could have been detected days in advance of the earthquake.
 
 [01:48:33] Art Bell:  
 All right.
 
 [01:48:34] Jim Berkland:  
-The the ground may tilt if you're near a a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping thirty times faster than it was for the previous 30 years. Yeah,
+The ground may tilt if you're near a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping thirty times faster than it was for the previous 30 years. Yeah,
 
 [01:48:47] Art Bell:  
 I heard that. And here's the perfect place for this fax, Jim, Art. My house sits actually directly on the Hayward Fault. I was wondering if you could ask Mr. Berkland if he thinks any movement might occur on this particular fault. Thanks, Mark, KSFO, San Francisco.
@@ -1588,7 +1588,7 @@ I would not live on the Hayward. That's ridiculous. It moved at least three feet
 When did that come into effect that you had to disclose? Say, by the way, you're on a fault line here.
 
 [01:49:49] Jim Berkland:  
-Yeah, on the on my arrival in the Santa Clara County in 1973, when I started that year, started to work for the county, I found that this bill had just been adopted because largely of the San Fernando earthquake in 1971. And they said, hey, if your house is on a moving landslide, you have to disclose that because that's a material fact. But we had no regulations about next to a fault that's either moving or likely to move, and people always had this feeling. Well, I know there's a fault around here somewhere, and not understand that they're right on top of it until the sidewalk begins to move apart. Yes. And you know this winery down south of Hollister was the first place they ever discovered creeping faults, where the the fault would move without benefit of earthquakes.
+Yeah, on the on my arrival in the Santa Clara County in 1973, when I started that year, started to work for the county, I found that this bill had just been adopted because largely of the San Fernando earthquake in 1971. And they said, hey, if your house is on a moving landslide, you have to disclose that because that's a material fact. But we had no regulations about next to a fault that's either moving or likely to move, and people always had this feeling. Well, I know there's a fault around here somewhere, and not understand that they're right on top of it until the sidewalk begins to move apart. Yes. And you know this winery down south of Hollister was the first place they ever discovered creeping faults, where the fault would move without benefit of earthquakes.
 
 [01:50:37] Art Bell:  
 So in other words, if you lived on the Hayward Fault right now, you would not be sleeping well over the next week or so.
@@ -2156,7 +2156,7 @@ Yes. Good morning, Art and Jim. This is John from Portland, Oregon.
 Right, John.
 
 [02:20:22] Caller 14 (John):  
-A couple of very quick comments, and then two questions. First of all, Art, you were really surprised a while ago when Jim spoke of the the seismic activity in in Hawaii.
+A couple of very quick comments, and then two questions. First of all, Art, you were really surprised a while ago when Jim spoke of the seismic activity in in Hawaii.
 
 [02:20:37] Jim Berkland:  
 Yes.
@@ -2342,7 +2342,7 @@ Yes, and not until the Japanese got pictures of them were high scientists willin
 Really?
 
 [02:30:46] Jim Berkland:  
-Yeah, my dad saw ball lightning in Iowa, about the size of a grapefruit, came right through the garden and went ate it just right through the the window in the door.
+Yeah, my dad saw ball lightning in Iowa, about the size of a grapefruit, came right through the garden and went ate it just right through the window in the door.
 
 [02:30:57] Art Bell:  
 Yes.
@@ -2402,7 +2402,7 @@ Yeah, temporarily, and then it go back into liquid on the other side, and but it
 Wow!
 
 [02:33:08] Jim Berkland:  
-Like the Doppler, you know, Doppler effect is not the Doppler, but the the sine wave, and meanwhile, the S waves can't go through liquid at all, and so they're stopped at the core. They never get to that solid inner core, and so the the S waves are restricted to outside the liquid zone, and because of seismology, they've been able to tell us what's in the inside of the Earth. That's one of the interesting things. When I retired, my gift that I'm so pleased with is a beautiful nickel iron meteorite with giant crystals of peridot. They're olivine crystals, and it looks like it's burnished, you know, with silver. The meteorites are of that kind of material. Some of them are like that. Some are pure stony, and some are have organic material in. And that kind of says that the the source of the meteorites must be a larger body, like you know, a planet that did get disrupted.
+Like the Doppler, you know, Doppler effect is not the Doppler, but the sine wave, and meanwhile, the S waves can't go through liquid at all, and so they're stopped at the core. They never get to that solid inner core, and so the the S waves are restricted to outside the liquid zone, and because of seismology, they've been able to tell us what's in the inside of the Earth. That's one of the interesting things. When I retired, my gift that I'm so pleased with is a beautiful nickel iron meteorite with giant crystals of peridot. They're olivine crystals, and it looks like it's burnished, you know, with silver. The meteorites are of that kind of material. Some of them are like that. Some are pure stony, and some are have organic material in. And that kind of says that the source of the meteorites must be a larger body, like you know, a planet that did get disrupted.
 
 [02:34:14] Art Bell:  
 To have organic material with it.
@@ -2444,7 +2444,7 @@ It's seldom the only bismuthinite is the only mineral I ever heard of that had b
 Well, it will be soon. There's a lot of things I can't talk about related to that right now. Okay, well, I just wanted to get your input on that. West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:36:59] Art Bell:  
-All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
+All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
 
 [02:37:46] Jim Berkland:  
 I have one on my wall, a small device like that, set up for the Peru scare back about 15 years ago.
@@ -2911,10 +2911,10 @@ Well, that's putting your money where your dreams are.
 Yeah.
 
 [02:56:30] Jim Berkland:  
-Well, did you you put in about the the flooding, your floods of the century? This last winter. Yes,
+Well, did you you put in about the flooding, your floods of the century? This last winter. Yes,
 
 [02:56:35] Caller 20 (Denise):  
-I know. And one of the reasons why I think we've been having a a lot of floodings. Is a few several months back, Art had a gentleman on or a whole bunch of people talking about. Remember when they were saying they felt that the earth shifted and all this stuff? Just about the same time the earth shifted, our weather changed dramatically here.
+I know. And one of the reasons why I think we've been having a lot of floodings. Is a few several months back, Art had a gentleman on or a whole bunch of people talking about. Remember when they were saying they felt that the earth shifted and all this stuff? Just about the same time the earth shifted, our weather changed dramatically here.
 
 [02:56:56] Jim Berkland:  
 Well, the earth didn't shift.
@@ -2944,7 +2944,7 @@ Oh yes, yeah, and the 5.5 was the strongest quake in 31 years up there. The the 
 Yes.
 
 [02:58:13] Jim Berkland:  
-And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their their equipment, we started back to the town. And they said, "Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous 48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
+And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their equipment, we started back to the town. And they said, "Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous 48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
 
 [02:59:01] Art Bell:  
 All right, Jim, hold on. Jim Berkland is my guest. He'll be right back.
@@ -2965,7 +2965,7 @@ Well, it's a clue. We would add it to the others. Now the sea lions have been ge
 Yes.
 
 [03:01:25] Jim Berkland:  
-And now that that's happened down in Monterey, where they're becoming quite a hazard. So it may be that some of these emboldened sea lions have worked their way further south. But I had a call. A lady was in Mexico, and she heard at the beach, and just sunning herself by Acapulco, and heard somebody yell " Tiburón, Tiburón!" They look and they saw this this dorsal fin, and it was a lone dolphin that came into this little shallow water. And a Mexican youth went over and and went up to it and grabbed it by the fin and swam around with it, and everybody was taking pictures. And it reared up out of the water and let out the most plaintive bleat. And they all were wondering about this when this seven magnitude quake came rolling through.
+And now that that's happened down in Monterey, where they're becoming quite a hazard. So it may be that some of these emboldened sea lions have worked their way further south. But I had a call. A lady was in Mexico, and she heard at the beach, and just sunning herself by Acapulco, and heard somebody yell " Tiburón, Tiburón!" They look and they saw this dorsal fin, and it was a lone dolphin that came into this little shallow water. And a Mexican youth went over and and went up to it and grabbed it by the fin and swam around with it, and everybody was taking pictures. And it reared up out of the water and let out the most plaintive bleat. And they all were wondering about this when this seven magnitude quake came rolling through.
 
 [03:02:09] Art Bell:  
 Uh huh. So the answer is maybe.
@@ -3179,7 +3179,7 @@ Open up the warehouses. Get ready to move foods. Check all the batteries. Check 
 Sort of thing. Yeah, but the word would get out.
 
 [03:11:02] Jim Berkland:  
-Yes, and that's why I don't think they really had that. You know, I've gotten a few rumors at times. Well, they put all the fire engines outside the the fire station.
+Yes, and that's why I don't think they really had that. You know, I've gotten a few rumors at times. Well, they put all the fire engines outside the fire station.
 
 [03:11:12] Art Bell:  
 Yeah.

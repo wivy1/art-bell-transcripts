@@ -1000,7 +1000,7 @@ Yeah.
 Terence lives in Hawaii, and he is a philosopher. He is probably Tim Leary's successor. The other day, he's as a matter of fact, he's a little younger than I am. The other day, he began to have seizures, very serious seizures, and they rushed him to the hospital, and they of course did a bunch of tests, Alan. And what they found is an extremely aggressive, malignant tumor in his frontal lobe, in a inoperable place. Inoperable. He has anywhere from days to weeks to no better no better than months to live. They did something called the gamma knife, and they got about 90% of the tumor. But these tumors have been known to be so aggressive they can grow to regrow to full size in a week. Prognosis almost zero, Alan. Almost zero. I talked to him on the phone, as a matter of fact, just two days ago, and I'm going to call him this week. Maybe even have him on the air, get his reflections on his own mortality and so forth. But would this be the kind of case that Alan Mesher would take on?
 
 [01:38:45] Alan Mesher:  
-Boy, Art, that is a heck of a question. It's the kind of case that I would take on, but I could guarantee no result. And you know, that's that's what I tell everyone when they start working with me. I'll do the best I can. I guarantee no result.
+Boy, Art, that is a heck of a question. It's the kind of case that I would take on, but I could guarantee no result. And you know, that's what I tell everyone when they start working with me. I'll do the best I can. I guarantee no result.
 
 [01:39:01] Art Bell:  
 What percentage of the time do you get result?
@@ -1204,7 +1204,7 @@ If they're good, they can.
 Do you think, Alan, that the realm that they use, or the power they use, to do their remote viewing, is similar to the power that you use, or that you conduit to patients?
 
 [01:51:06] Alan Mesher:  
-I think it's a bit different. I would say this: I think it's the same ballpark, different position, because that is more of a of a mental focus. That's strictly mental, detached viewing. But what I do has a really powerful emotional component, and it's it's the power of unconditional love. It's the power of warmth, and any really good healer will have a real, a real amount, a large amount of unconditional love to transfer along with the other power, the higher power, to the client.
+I think it's a bit different. I would say this: I think it's the same ballpark, different position, because that is more of a of a mental focus. That's strictly mental, detached viewing. But what I do has a really powerful emotional component, and it's the power of unconditional love. It's the power of warmth, and any really good healer will have a real, a real amount, a large amount of unconditional love to transfer along with the other power, the higher power, to the client.
 
 [01:51:39] Art Bell:  
 Now let's let's spend a second with unconditional love. I don't understand that. In other words, I'm human. Jesus perhaps had unconditional love a couple couple thousand years ago, but I don't have unconditional love, and I don't even begin to think I have unconditional love. What I have, Alan, is sort of a live-and-let-live attitude. I'm a libertarian, and when when people leave me alone, I leave them alone. I try to keep an open mind and listen to what everybody has to say and consider it fairly, and reasonably, but on the other hand, if somebody comes after me, Alan, then I go after them. So I don't have unconditional love at all, and I don't turn the other cheek.
@@ -1240,7 +1240,7 @@ Probably, but I never would, under any circumstances, ever do that.
 But it would be your belief you could.
 
 [01:54:42] Alan Mesher:  
-Possibly, but I would never try. I have never tried. It's it's certainly possible because you can misuse the power. That's what the black arts is all about.
+Possibly, but I would never try. I have never tried. It's certainly possible because you can misuse the power. That's what the black arts is all about.
 
 [01:54:50] Art Bell:  
 Well, Alan, if you were if you were sitting strapped in a chair,
@@ -1426,7 +1426,7 @@ It is interesting you would mention that. Do you? I have a very good friend whos
 I know the name. He does that stuff. He has a newsletter, and it's about the maps and the earthquakes.
 
 [02:04:45] Art Bell:  
-That's right. That's that's exactly right. But do you know that before Gordon acquired the power to see the things he sees, the larger picture, the Earth changes, what he sees ahead for the Earth, he first went through years of doing what you're doing, healing, and in much exactly the same way as you do it, he would virtually see or sense what was wrong with somebody, and tell them how to proceed. Now he moved from that to beginning to have visions that were outside the realm of the personal and the physical, and he left doing that, and now sees things, sees the larger, you know, the larger picture. Have you ever? I guess you would describe yourself as an intuitive, a sensitive. Certainly, he says he's an intuitive, a sensitive. Have you ever begun to see things, the wider picture of things, rather than the individual ills of a person? Have you ever seen earth changes coming? What's going to happen to society?
+That's right. That's exactly right. But do you know that before Gordon acquired the power to see the things he sees, the larger picture, the Earth changes, what he sees ahead for the Earth, he first went through years of doing what you're doing, healing, and in much exactly the same way as you do it, he would virtually see or sense what was wrong with somebody, and tell them how to proceed. Now he moved from that to beginning to have visions that were outside the realm of the personal and the physical, and he left doing that, and now sees things, sees the larger, you know, the larger picture. Have you ever? I guess you would describe yourself as an intuitive, a sensitive. Certainly, he says he's an intuitive, a sensitive. Have you ever begun to see things, the wider picture of things, rather than the individual ills of a person? Have you ever seen earth changes coming? What's going to happen to society?
 
 [02:05:51] Alan Mesher:  
 I've seen earthquakes coming.

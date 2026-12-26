@@ -330,7 +330,7 @@ Number two, if you have more than three speeding tickets in a year, you're unsaf
 Really? Unsafe at any speed. Unsafe at any speed is the way you would phrase it.
 
 [00:33:28] Caller 4 (Andy):  
-You're- you're unsafe getting that many tickets, so you're a high risk. Or-
+You're unsafe getting that many tickets, so you're a high risk. Or-
 
 [00:33:31] Art Bell:  
 Yes.

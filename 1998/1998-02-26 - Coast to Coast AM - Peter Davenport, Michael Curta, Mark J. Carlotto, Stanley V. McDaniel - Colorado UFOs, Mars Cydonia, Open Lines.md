@@ -1820,7 +1820,7 @@ Oh, you're not gonna believe this. I got a fax. Well, I'll tell you about it in 
 Hi, Art. Yeah, I was just wanted to kind of go along with you on what you were saying about the Big Bang theory and stuff. I can't really get into it either. It doesn't seem possible that all the material in the universe could be squeezed down.
 
 [02:29:15] Art Bell:  
-I, I'll tell you. And all the energy. You know how much I believe it. I believe it about as much as I do the tooth fairy. Now, you know, I mean, when I was really young, I left a buck, a tooth under the bed, and I always got a buck next morning.
+I'll tell you. And all the energy. You know how much I believe it. I believe it about as much as I do the tooth fairy. Now, you know, I mean, when I was really young, I left a buck, a tooth under the bed, and I always got a buck next morning.
 
 [02:29:26] Caller 14 (Crow):  
 It just doesn't make sense.
@@ -2456,7 +2456,7 @@ Well, it's a gray area. Sometimes you are, and sometimes you aren't, and sometim
 The phrase is "unwitting dupe."
 
 [02:54:26] Caller 17 (Greg):  
-Yes, right. What's what's it called? A useful idiot.
+Yes, right. What's it called? A useful idiot.
 
 [02:54:29] Art Bell:  
 Useful idiot. That's another one. I don't really like that one. I like unwitting dupe.
@@ -2570,7 +2570,7 @@ And we have, I mean, obviously you've got to kind of put quite a bit of faith in
 That's right.
 
 [02:56:52] Caller 18 (Kay):  
-And we have days that I'm, I'm just kind of there, you know, kind of along for the ride. You know what I'm saying? I mean, we're, we're together. We work as a team.
+And we have days that I'm just kind of there, you know, kind of along for the ride. You know what I'm saying? I mean, we're together. We work as a team.
 
 [02:57:00] Art Bell:  
 Sure.
@@ -2774,7 +2774,7 @@ no
 been affected by this?
 
 [03:03:51] Caller 20 (Marlene):  
-It's not that you can't see through it. It-it would be you know like there would be the color black, but then there would be a black velvet color. It's-it's just a different density. I can't describe it any other way than that. But I can sense it before I notice it.
+It's not that you can't see through it. It-it would be you know like there would be the color black, but then there would be a black velvet color. It's just a different density. I can't describe it any other way than that. But I can sense it before I notice it.
 
 [03:04:07] Art Bell:  
 Is it—are, are you frightened of it?
@@ -2786,7 +2786,7 @@ Well, I was kind of curious. I've seen this about three or four times, and yeah,
 You wouldn't rush up and embrace it to see what it is.
 
 [03:04:25] Caller 20 (Marlene):  
-No, but I'm just curious if any other listeners have ever seen or sensed anything like that. And the other thing, I want to know what exactly are men in black supposed to be. I know this sounds kind of silly asking, but are they supposed to be government workers or aliens or what's what's their purpose?
+No, but I'm just curious if any other listeners have ever seen or sensed anything like that. And the other thing, I want to know what exactly are men in black supposed to be. I know this sounds kind of silly asking, but are they supposed to be government workers or aliens or what's their purpose?
 
 [03:04:43] Art Bell:  
 Men in black are really just agents, and they call them men in black, but they you know, they wear black suits, black shoes, black sunglasses. You know, black ops guys who would come and steal evidence or dispose of witnesses, or you don't even want to know a lot of what they do. So, but that's MIBs, Men in Black.
@@ -3134,7 +3134,7 @@ You agree with that?
 I think there is bad in all. We have the possibility of having good and bad. Whether they're basically all bad or all good, but I
 
 [03:17:34] Art Bell:  
-well, that's that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors. going to come down here, and yeah, that's not me.
+well, that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors. going to come down here, and yeah, that's not me.
 
 [03:17:46] Caller 23:  
 No, I don't agree with that either. But I do believe in a bad, quote-unquote, race of species coming. That they are coming, and I think sometimes.
@@ -3155,7 +3155,7 @@ Mm-hmm.
 What do you, what do you think would key their invasion?
 
 [03:18:27] Caller 23:  
-Speculating, and I think it's it's more of a game. It's a game against the grays, with them, and I think it is happening. How involved this is with Nostradamus, and in that era,
+Speculating, and I think it's more of a game. It's a game against the grays, with them, and I think it is happening. How involved this is with Nostradamus, and in that era,
 
 [03:18:47] Art Bell:  
 Nostradamus. Look, I had an expert on Nostradamus the other day, and Nostradamus never said one word, as far as I know, and the expert knew about aliens.

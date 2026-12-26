@@ -410,7 +410,7 @@ Okay. Well, as of June 6, I finally started feeling better, and I don't ever wan
 Now, there is another story coming out of Taipei. There are now 50 children dead to this virus 71. They're calling it. You have no idea what it is, or what it's a derivative of, but it's killing children.
 
 [00:40:24] Caller 6 (Andy):  
-That's that's sad.
+That's sad.
 
 [00:40:25] Art Bell:  
 I know it's pretty eerie to see things that have been predicted begin to come true. It's really eerie.
@@ -2069,7 +2069,7 @@ I'm going to give you an example of my website, for example, which has a lot of 
 Art, stop the spam. Yeah, that's spam. Not necessarily you getting hacked. That someone using your mail software to relay the messages.
 
 [02:17:25] Art Bell:  
-That's that's exactly correct.
+That's exactly correct.
 
 [02:17:27] Disorder:  
 Right. That is not getting hacked. That's the configuration of your mail software.

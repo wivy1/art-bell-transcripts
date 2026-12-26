@@ -1005,7 +1005,7 @@ It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then
 All right, stop there. How how is a conservative black different than a conservative white?
 
 [01:44:51] Caller 18:  
-I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and and not blaming white people and the white power structure, whatever that is, you know, on on the problems of Black America and taking all the responsibility upon themselves.
+I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and and not blaming white people and the white power structure, whatever that is, you know, on the problems of Black America and taking all the responsibility upon themselves.
 
 [01:45:11] Art Bell:  
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
@@ -1055,7 +1055,7 @@ Scallion.
 Scallion. He's making some good guesses. Okay. And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
 
 [01:53:06] Art Bell:  
-Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on on your side, but not up in the 80s.
+Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on your side, but not up in the 80s.
 
 [01:53:50] Caller 19 (Ed):  
 Okay. Yeah. Yeah. I mean, that's you know quite quite valid a valid point. But I the question is is you know whether a prediction in you know such a large area is you know really worth studying or is it valid?
@@ -1839,7 +1839,7 @@ Mm-hmm.
 And I absolu… you know, I'm no, uh, 100% Caribbean expert either, but I don't…
 
 [02:34:59] Art Bell:  
-Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I know exactly where Martinique is. I was there three years ago, so I promise you that's in the Caribbean.
+Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to Martinique, and I know exactly where Martinique is. I was there three years ago, so I promise you that's in the Caribbean.
 
 [02:35:14] Caller 30 (Dan):  
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
@@ -2591,7 +2591,7 @@ Oh yes.
 And he did not say that Vesuvius and Etna were in the Caribbean. He said that there were lava vents underground connected that connected all of them.
 
 [03:08:07] Art Bell:  
-And then he mentioned activity, I believe, on on each side of Martinique, correct?
+And then he mentioned activity, I believe, on each side of Martinique, correct?
 
 [03:08:13] Caller 43 (Sandy):  
 Right.

@@ -582,7 +582,7 @@ But the Constitution, as we know it today, would never have been adopted had tha
 Right.
 
 [00:55:58] Charles Duke:  
-Then we're not going to ratify the Constitution, and this this country never would have been formed in the first place. But it was always intended that the states be more or less sovereign states, and having acceded certain powers to the federal government for protection and interstate disputes and so forth.
+Then we're not going to ratify the Constitution, and this country never would have been formed in the first place. But it was always intended that the states be more or less sovereign states, and having acceded certain powers to the federal government for protection and interstate disputes and so forth.
 
 [00:56:17] Art Bell:  
 All right. So in the practical world, then, if implemented, what is this going to do, and what is this going to cost Colorado in terms of federal dollars you might have received otherwise? Will there be any cost there?
@@ -747,7 +747,7 @@ All right. Very good.
 And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
-Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
+Well, we have cause to feel that way, and and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
 A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
@@ -1201,7 +1201,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the on the India
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -1254,7 +1254,7 @@ Yes. Go ahead.
 [01:42:41] Caller 15:  
 Okay. Thanks. I'm calling from Sacramento. I'm a law student. and I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
 
-Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
+Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
 
 And I wanted to make a suggestion.
 
@@ -1387,7 +1387,7 @@ Oh, I I completely agree, and I think you do as well, Representative. correct?
 [01:52:30] Charles Duke:  
 Absolutely, I, I think that would be a disaster. You know, you just have to imagine the same people who are designing healthcare systems and that sort of thing are the ones who would be running that convention. And I do not trust those people, and I do not wish to give them the authority to change something that has been fairly useful for 150 years.
 
-And it's only in the last 50 years that we, as the people, have let have become complacent and allowed them to to usurp it. And we don't have to do that. We can we can reassert it.
+And it's only in the last 50 years that we, as the people, have let have become complacent and allowed them to usurp it. And we don't have to do that. We can we can reassert it.
 
 [01:53:07] Art Bell:  
 All right, caller.
@@ -2070,7 +2070,7 @@ Okay. I read a lot of astronomy books. I read a lot of literature on planets and
 Right.
 
 [02:26:35] Caller 29:  
-In fact, I've just gotten the latest astronomy magazine on on what's going to happen there, and they did say that there was a very slight possibility that it could turn into a sun.
+In fact, I've just gotten the latest astronomy magazine on what's going to happen there, and they did say that there was a very slight possibility that it could turn into a sun.
 
 [02:26:48] Art Bell:  
 Right.
@@ -2377,7 +2377,7 @@ I don't know much about the particular character in question, but it was, in fac
 Yeah, kind of a ragtag. Got it from the local, you know, cheap store. Look, yeah, I understand.
 
 [02:40:12] Caller 32 (Tom):  
-It it's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they when they get on it.
+It's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they when they get on it.
 
 [02:40:29] Art Bell:  
 Sure.
@@ -3126,7 +3126,7 @@ Yeah, that's what I'm hearing.
 [03:12:51] Caller 47 (Texas Bob):  
 Well, now these last two years, we got a lot of rain. Now I live about 20 miles from the bay. As they've continued to fill up the bay, the bay keeps receding towards the north from me. We've been finding salmon in a stream probably two, three blocks from my house, and and they keep working their way further upstream. So I'm sorry for the Northwest having their problems, but we're getting better down here.
 
-You know, I want to thank you on behalf of musicians all over the world for spending some time, enough time anyway, to to give Darin Isaacs a break that most musicians who are trying to earn their livings look for and look for, and most in most cases never find. And you've done a wonderful thing for him.
+You know, I want to thank you on behalf of musicians all over the world for spending some time, enough time anyway, to give Darin Isaacs a break that most musicians who are trying to earn their livings look for and look for, and most in most cases never find. And you've done a wonderful thing for him.
 
 [03:13:36] Art Bell:  
 Well, I hope so. His product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.

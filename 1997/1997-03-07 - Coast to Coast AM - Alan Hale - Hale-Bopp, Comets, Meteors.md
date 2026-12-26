@@ -161,7 +161,7 @@ Jupiter.
 I'm sorry, seemed to be so bright, unaccountably bright, outgassing like crazy, more outgassing than should occur for the amount of energy available from the sun to be causing that. And for that reason, a lot of them back then were saying, "We think this is first time round for Hale-Bopp."
 
 [00:13:18] Alan Hale:  
-No, they really weren't quite saying that. The comet was definitely very active and very bright. In fact, unprecedentedly bright for a comet at that distance. Although we do occasionally see comets that have outbursts, which blow off material for some for reasons which we don't entirely understand yet. At that distance, there's there's one comet that travels around the sun in almost circular orbit between Jupiter and Saturn, and usually is a very dim object. But every once in a while, every once or twice a year or so, blows off material, brightens up for two or three weeks, and then fades kind of fades around again until six or eight months later when it blows again. So there was some thought that comet was actually something like this. Tom and I just happened to spy this thing when it was going through such an outburst like that, and of course it turns out it wasn't. The comet continued to brighten from that point. It didn't didn't fade away.
+No, they really weren't quite saying that. The comet was definitely very active and very bright. In fact, unprecedentedly bright for a comet at that distance. Although we do occasionally see comets that have outbursts, which blow off material for some for reasons which we don't entirely understand yet. At that distance, there's one comet that travels around the sun in almost circular orbit between Jupiter and Saturn, and usually is a very dim object. But every once in a while, every once or twice a year or so, blows off material, brightens up for two or three weeks, and then fades kind of fades around again until six or eight months later when it blows again. So there was some thought that comet was actually something like this. Tom and I just happened to spy this thing when it was going through such an outburst like that, and of course it turns out it wasn't. The comet continued to brighten from that point. It didn't didn't fade away.
 
 [00:14:12] Art Bell:  
 So then we don't really fully understand the physics behind what can cause that kind of an outburst that far away from an energy source that could cause it, huh?
@@ -355,7 +355,7 @@ Yes, I'm seeing two tails myself.
 Oh, you are.
 
 [00:27:49] Alan Hale:  
-Yes, the tails are made of different substances. the The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It it's the dimmer of the tail, at least to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the left side and hanging straight.
+Yes, the tails are made of different substances. the The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It's the dimmer of the tail, at least to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the left side and hanging straight.
 
 [00:28:24] Art Bell:  
 Mm-hmm.
@@ -373,7 +373,7 @@ Yeah.
 And there were some early pictures taken of the comet that could use some explaining. One was on the Hale-Bopp dot com site itself, called Hale-Bopp's Eyes. What's your best take? what that was. It seemed to show two equally bright comets side by side.
 
 [00:29:21] Alan Hale:  
-I took a brief look at that picture. My feeling is that that was just probably an artifact in the electronic CCD camera that was used. I happened to be looking at the comet that very same night that that photo was taken, and I didn't see anything unusual about it. So, more than likely, at least my my feeling is, is that it was just an artifact, a cosmic ray hits, an artifact in the processing of CCD images. I'm not an expert really in taking CCD images, but I've taken some, and a lot of cosmic ray hits, just glitches in the software can produce things like this. So, it's not not all that unusual.
+I took a brief look at that picture. My feeling is that that was just probably an artifact in the electronic CCD camera that was used. I happened to be looking at the comet that very same night that that photo was taken, and I didn't see anything unusual about it. So, more than likely, at least my feeling is, is that it was just an artifact, a cosmic ray hits, an artifact in the processing of CCD images. I'm not an expert really in taking CCD images, but I've taken some, and a lot of cosmic ray hits, just glitches in the software can produce things like this. So, it's not not all that unusual.
 
 [00:29:59] Art Bell:  
 All right. I want to read you something and see if this makes any sense to you, and and have you explain what it means to me. Here we go. This is written by an astronomer named Mike. I can't identify better than that. We lost 3.5 days of our recent observing run due to a winter storm, but managed to obtain a total of six hours observing on the comet. The water production rate is running about 1e31 molecules per second, and the spectral lines are bright. However, the continuum longward of 3 µm, whatever that is, has brightened enormously, enormously since January 21st. So the line continuum brightness ratio is small. This is getting tough. Typically 0.1 for bright lines. This is similar to Comet Hyakutake during the IRTF TO team survey in mid-April of '96. In contrast sharply with our PI team, don't fall asleep, folks. Data of March 23rd and 24th. We believe this is the interesting line. We believe we are seeing the signature of organic grain emission in the continuum intensity versus wavelength. What does that mean?
@@ -1381,7 +1381,7 @@ Sure.
 A step backwards, kind of, as I look at it. Yet, in a science, a society that is more dependent upon science with each passing year, when you get right down to it, all the new technology and everything that is coming out, and people who don't really understand how science operates, and so I think that's all been tied up in the fact that we just there's there's very little work for a person that goes to college and wants to contribute to our knowledge about the universe. So, and it's not just astronomy; it's a lot of science.
 
 [01:37:48] Art Bell:  
-Well, here let me tell you my situation. I've been in electronics, microwave all my life, and when I began with electronics, the day those were the days when you sat down and you built your own gear, and you went out and you bought parts and you designed something, or you took somebody's circuit and put it together. Those days are long gone, and I'm long lost in terms of present-day state-of-the-art electronics, and most people are, in other words, we're down to black-box technology. If something goes wrong, you either throw it away or pull a module if it's worth enough and replace a module, but you don't understand how you fixed it. And that seems to have been what's what's happened to science. There's there's very little room anymore for the layman. It's very very specialized. Is that occurring across the spectrum?
+Well, here let me tell you my situation. I've been in electronics, microwave all my life, and when I began with electronics, the day those were the days when you sat down and you built your own gear, and you went out and you bought parts and you designed something, or you took somebody's circuit and put it together. Those days are long gone, and I'm long lost in terms of present-day state-of-the-art electronics, and most people are, in other words, we're down to black-box technology. If something goes wrong, you either throw it away or pull a module if it's worth enough and replace a module, but you don't understand how you fixed it. And that seems to have been what's happened to science. There's very little room anymore for the layman. It's very very specialized. Is that occurring across the spectrum?
 
 [01:38:47] Alan Hale:  
 Somewhat. I mean, I can only offer a perspective on astronomy. I guess astronomy is actually one place where the amateur, as it were, can make contributions. I mean, we do have CCDs available these days, and there are actually quite a few amateur astronomers are making quite a few good contributions and discoveries. I can't really speak from for some of the other sciences.
@@ -1714,10 +1714,10 @@ I don't know.
 Okay.
 
 [01:54:25] Alan Hale:  
-That's that's a good question. Okay. I've never really investigated it.
+That's a good question. Okay. I've never really investigated it.
 
 [01:54:28] Caller 6 (Jack):  
-Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's she's long dead now, but she was when she was a little girl, I guess it was back in oh, I don't know, somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
+Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's long dead now, but she was when she was a little girl, I guess it was back in oh, I don't know, somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
 
 [01:54:56] Art Bell:  
 Yeah, that's a fair, fair question. A comparison between Halley's then and Hale-Bopp now.
@@ -2152,7 +2152,7 @@ Heard some heterodyning, like it was sort of on there. But whoever was tuning th
 Well, you know, somebody of your radio expertise, I would have expected that you would have recorded it. What's the matter with you?
 
 [02:26:56] Caller 13:  
-I didn't have a recorder near the radio. That's that's what got me a little bit ticked off. and I, in fact, I was wondering if I heard HAARP at all because I don't know CW, so I didn't know there was a HAARP message. I did hear the Morse code.
+I didn't have a recorder near the radio. That's what got me a little bit ticked off. and I, in fact, I was wondering if I heard HAARP at all because I don't know CW, so I didn't know there was a HAARP message. I did hear the Morse code.
 
 [02:27:07] Art Bell:  
 Oh yes, there is a message. Yeah, it was in Morse code, and there's a definite message. You would have known if you could read CW exactly what was said, and I've got it in front of me, but I don't want to read it.
@@ -2574,7 +2574,7 @@ List in Eugene, Oregon, listening to on the mighty blowtorch KEX eleven ninety f
 Oh boy, that's a way to do a station idea. All right. So you heard HAARP, albeit somewhat weakly. There, I take it.
 
 [02:38:25] Caller 20:  
-Well, it came in about six pounds here in Eugene on sixty nine ninety, but I couldn't get it at all on on thirty four hundred.
+Well, it came in about six pounds here in Eugene on sixty nine ninety, but I couldn't get it at all on thirty four hundred.
 
 [02:38:35] Art Bell:  
 All right. Well, let's hear what you got.

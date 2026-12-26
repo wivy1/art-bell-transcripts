@@ -101,7 +101,7 @@ All right, I want to point out to my audience that those little blips or apparen
 That gentleman knows aviation, as we heard him say. He's been a police officer in that area for many, many years. A very factual, matter-of-fact, objective rendition of what allegedly happened. Now, some might ask, well, why didn't the units on the ground that were pursuing the suspects also see it? I don't have an answer to that.
 
 [00:16:30] Art Bell:  
-Well, I do. How about they weren't? If you're in a pursuit of suspects, you're looking everywhere but up. The last place your suspects are going to be is the sky above you. You're you're you're looking for your suspects real hard.
+Well, I do. How about they weren't? If you're in a pursuit of suspects, you're looking everywhere but up. The last place your suspects are going to be is the sky above you. You're looking for your suspects real hard.
 
 [00:16:46] Peter Davenport:  
 Yeah, that would be my guess too. Particularly if you have any reason to believe they might be armed, you're not going to be you're not going to be looking at the sky to see if there are UFOs over you. You've got other issues, as I believe you correctly point out.

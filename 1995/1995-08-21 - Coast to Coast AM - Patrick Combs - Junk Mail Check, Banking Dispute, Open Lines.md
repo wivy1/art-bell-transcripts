@@ -300,7 +300,7 @@ No, I'm not. I don't have a plan for getting a lawyer right now.
 Are you going to keep them? Are you going to try to keep the money?
 
 [00:49:03] Patrick Combs:  
-You know, you know. The here's the way I feel about it. I have have actually always wanted to to give the money back. And well,
+You know, you know. The here's the way I feel about it. I have have actually always wanted to give the money back. And well,
 
 [00:49:12] Art Bell:  
 Well, you tried, didn't you?
@@ -1219,7 +1219,7 @@ Right.
 That is what you're saying, right?
 
 [01:34:23] Patrick Combs:  
-Yes. You know, yeah, I'm close to to wanting to actually adopt that stance exactly because I really see the importance in doing that. Because it's the law. Exactly. If the law is wrong, then let's change it. And if the law doesn't conform to my morality, then maybe I ought to really put my best foot forward to have it reversed.
+Yes. You know, yeah, I'm close to wanting to actually adopt that stance exactly because I really see the importance in doing that. Because it's the law. Exactly. If the law is wrong, then let's change it. And if the law doesn't conform to my morality, then maybe I ought to really put my best foot forward to have it reversed.
 
 [01:34:40] Art Bell:  
 And everybody should know. And you really mean this, huh? That if you win the money, if the money turns out to be, it all
@@ -1808,7 +1808,7 @@ People read the whole thing, and it only takes a couple hours. But at the end, t
 All right. So how do they get your book? Where is it?
 
 [02:08:52] Patrick Combs:  
-It's in bookstores. It's in all major bookstores. All right. I have had the finest time on your show, and I want to compliment you from the bottom of my heart that I wanted, I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to to get to exercise their right to to morals and values about this.
+It's in bookstores. It's in all major bookstores. All right. I have had the finest time on your show, and I want to compliment you from the bottom of my heart that I wanted, I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to get to exercise their right to morals and values about this.
 
 [02:09:18] Art Bell:  
 And you have them. Those who have accused you of not having them, I think, have been unfair to you. It is the way people are, though, and you have acknowledged you have no moral right nor claim on the money. However, there are some principles, and it just seems to me that what you're asking is not unreasonable. That they deal with you on a human basis, that they restore your account. That's it. You don't want part of the money, you don't want a pound of flesh. You just want reasonable treatment, and I'll bet you that you'll get it. I'll bet you, perhaps as a result of this show. I mean, I'm sure there's a bunch of bank people listening to this right now, and listening to you. And my guess is that's what they'll do when you get back. When do you go back to San Francisco?
@@ -1835,13 +1835,13 @@ All right. Thank you so much. Take care, my friend, and say hi to Mr. Markham if
 You're
 
 [02:12:10] Art Bell:  
-Well, I told you, this is the kind of talk radio where anything can happen, usually does. This is Coast to Coast AM live talk radio throughout the night time, the largest live overnight program in America. From Blaine in Honolulu, how about this for an ethical question? Check this out, folks. I work for a TV station. The station was recently sold. The old owners did not stop the automatic deposits, so even after they no longer owned us, and technically I no longer work for them. They accidentally put money in my bank account via automatic deposit. They cannot legally remove it without my permission. There it sits. What would you do with it? And he does. Well, yes, he does sign it. Lane in Honolulu, Hawaii. Interesting question. Not dissimilar to to Patrick's dilemma at the moment.
+Well, I told you, this is the kind of talk radio where anything can happen, usually does. This is Coast to Coast AM live talk radio throughout the night time, the largest live overnight program in America. From Blaine in Honolulu, how about this for an ethical question? Check this out, folks. I work for a TV station. The station was recently sold. The old owners did not stop the automatic deposits, so even after they no longer owned us, and technically I no longer work for them. They accidentally put money in my bank account via automatic deposit. They cannot legally remove it without my permission. There it sits. What would you do with it? And he does. Well, yes, he does sign it. Lane in Honolulu, Hawaii. Interesting question. Not dissimilar to Patrick's dilemma at the moment.
 
 You're welcome to talk about anything you like.
 
 I thought the Encounters show last night was fabulous. All about Noah's Ark. They think they found Noah's Ark in eastern Turkey on Mount Ararat. May 15th, 1948, the very day the nation of Israel was created. You believe in coincidences? There was an earthquake, and one of our satellites saw what may be Noah's Ark. To give you some idea of how real this may be, the possibility, numerically, that this is something out of nature as opposed to the real thing, are a hundred thousand to one. It is a military surveillance photo that found it. I saw it.
 
-An archaeologist, in fact, the very guy who the Indiana Jones movies were modeled after, is beginning a dig on Mount Ararat this summer. Now, this this thing that they think is Noah's Ark is larger than the Queen Mary. Try and imagine that, larger than the Queen Mary. What would it be doing up on Mount Ararat if it is not Noah's Ark? On the other hand, if it is Noah's Ark, oh my, that's going to change a lot of things, isn't it?
+An archaeologist, in fact, the very guy who the Indiana Jones movies were modeled after, is beginning a dig on Mount Ararat this summer. Now, this thing that they think is Noah's Ark is larger than the Queen Mary. Try and imagine that, larger than the Queen Mary. What would it be doing up on Mount Ararat if it is not Noah's Ark? On the other hand, if it is Noah's Ark, oh my, that's going to change a lot of things, isn't it?
 
 There are a number of stories right now in the headlines, including the Roswell or wherever autopsy films, and we had real breaking news on that on Dreamland Sunday. To Noah's Ark. You know we are on the we're we're at a very interesting precipice right now, this human race of ours, and it's a very narrow little fence we're sitting on. And I really, frankly, wonder what would occur socially if they prove this is Noah's Ark on Mount Ararat. Try and imagine it. Try and think about it. Try and dream about it. What if this is it, and they think it is? What does that mean? Fair amount, actually, when you think about it, it happened once before. The Earth flooded so that mankind, basically, with the exception of those who were saved in Noah's Ark, perished. Everybody else gone. The animals two by two. Remember? Could this be it? If it is, what does it mean? Quite a bit. If these, if these, if these aliens that are depicted in this film are real, what does that mean? I should say quite a bit. Going to be broadcast on Fox August 28th worldwide. In fact, West of the Rockies, you're on the air. Hi.
 
@@ -2083,7 +2083,7 @@ No, sir, I've not missed it. I am aware of that search as well, and I've seen a 
 He's going back in November and December, and he will probably unearth it, probably then.
 
 [02:26:12] Art Bell:  
-Well, yeah, I am aware of it. Thank you for the call, sir. And and here's what I would say: whether it's the Ark of the Covenant, truly an important find, or Noah's Ark on Mount Ararat, proving so many things at one time, it is going to force the world. It is going to force the world to look at the Bible afresh, wouldn't you say? To to discover the Ark of the Covenant, to discover Noah's Ark. Either one of these two would cause the entire world, all religions, to review suddenly what's contained in the Bible. It would change many, many things. There would, of course, be people who would not believe anything. But for the vast majority, if it is proven to them scientifically, oh, believe me, it's going to bring on a lot of changes. East of the Rockies, you're on the air. Good morning.
+Well, yeah, I am aware of it. Thank you for the call, sir. And and here's what I would say: whether it's the Ark of the Covenant, truly an important find, or Noah's Ark on Mount Ararat, proving so many things at one time, it is going to force the world. It is going to force the world to look at the Bible afresh, wouldn't you say? To discover the Ark of the Covenant, to discover Noah's Ark. Either one of these two would cause the entire world, all religions, to review suddenly what's contained in the Bible. It would change many, many things. There would, of course, be people who would not believe anything. But for the vast majority, if it is proven to them scientifically, oh, believe me, it's going to bring on a lot of changes. East of the Rockies, you're on the air. Good morning.
 
 [02:27:18] Caller 24:  
 KSL, Salt

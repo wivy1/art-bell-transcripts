@@ -340,7 +340,7 @@ Well, the activity on the reservation that was recorded by Bill Vogel and his fi
 
 The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few a few full time secretaries to keep track of it.
 
-There's something very unique, something very special about this this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
+There's something very unique, something very special about this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
 
 What I tried to do after amassing all this evidence was try to find patterns and try to find some kind of theory, some kind of hypothesis that we could test with the data as well as with physics to try to determine exactly what was going on.
 

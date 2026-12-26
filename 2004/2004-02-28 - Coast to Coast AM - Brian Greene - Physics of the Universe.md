@@ -132,7 +132,7 @@ True,
 Honestly.
 
 [00:29:38] Caller 3 (Charlie):  
-Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
+Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
 
 [00:29:56] Art Bell:  
 Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
@@ -947,7 +947,7 @@ Oh no, really? Well, it was a computer that got a hold of the nuclear arsenals, 
 Sure.
 
 [01:16:31] Art Bell:  
-That's that's quite something to contemplate, isn't it? And okay, well, and then there's the quantum aspect as well, isn't there? In other words, aren't people beginning to talk about quantum computers?
+That's quite something to contemplate, isn't it? And okay, well, and then there's the quantum aspect as well, isn't there? In other words, aren't people beginning to talk about quantum computers?
 
 [01:16:45] Brian Greene:  
 Yeah, quantum computers would be a kind of computer that would be based on a completely different idea than the conventional computers that we all use.
@@ -2232,7 +2232,7 @@ You don't. You really might want to look into that. It's really quite fascinatin
 Have they made any predictions that were actually borne out?
 
 [02:50:40] Art Bell:  
-I don't think they're in the prediction business. They're they're trying to discover something about the nature of what they consider to be perhaps mass.
+I don't think they're in the prediction business. They're trying to discover something about the nature of what they consider to be perhaps mass.
 
 [02:50:49] Brian Greene:  
 Yeah.

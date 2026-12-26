@@ -966,7 +966,7 @@ And we're sitting round table talking to her, and she says, "Grandma's behind mo
 Really.
 
 [01:04:25] Caller 7 (Ken):  
-And my ex-wife said she just she felt this chill. and my daughter says grandma's putting her hand on on mommy's shoulder and saying everything's going to be okay.
+And my ex-wife said she just she felt this chill. and my daughter says grandma's putting her hand on mommy's shoulder and saying everything's going to be okay.
 
 [01:04:42] Art Bell:  
 And how long did this continue?

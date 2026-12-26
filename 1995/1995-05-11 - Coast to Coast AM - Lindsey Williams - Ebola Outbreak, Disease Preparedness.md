@@ -667,7 +667,7 @@ Okay, I hate to throw gasoline on the fire here, but my wife is monitoring the -
 Okay, you're the second person to report that.
 
 [01:12:13] Caller 1:  
-Right now, I want to get on to, to a different aspect of this. This aspect of the quickening, I think, is probably the most horrific of all because, you know, you might be in the right place at the right time when an earthquake comes, but if something like this comes along, I want to refer back to a warning I received a long time ago from someone I really respected about this sort of thing, and he insisted that a fast of at least seven days' duration is necessary to begin the process of rebuilding the immune system. And I'll hop off, and I'd like to get some feedback from this expert because that's what I believe I'm going to do.
+Right now, I want to get on to a different aspect of this. This aspect of the quickening, I think, is probably the most horrific of all because, you know, you might be in the right place at the right time when an earthquake comes, but if something like this comes along, I want to refer back to a warning I received a long time ago from someone I really respected about this sort of thing, and he insisted that a fast of at least seven days' duration is necessary to begin the process of rebuilding the immune system. And I'll hop off, and I'd like to get some feedback from this expert because that's what I believe I'm going to do.
 
 And I also want to note that chlorophyll and hemoglobin are identical carbon chains, except they're both bound to a different mineral at the end. So the ingestion of large amounts of chlorophyll, I think, are going to be really helpful in ensuring that we might end up in the 10%.
 
@@ -784,7 +784,7 @@ Art, the Ebola virus is the most lethal virus that medical science has ever come
 And it occurs from the inside, coming out.
 
 [01:31:57] Lindsey Williams:  
-And every organ of the body begins to to disintegrate. I understand that the blood coagulates in the vessels. It is a horrible death,
+And every organ of the body begins to disintegrate. I understand that the blood coagulates in the vessels. It is a horrible death,
 
 [01:32:12] Art Bell:  
 Lindsey. The magnitude of the problem. Now, in what I read you from Reuters, they're still talking about. Well, there was an expansion because Kikwit, of course, is surrounded there by the military at the moment. But Kinshasa now has closed off travel and has that. You've told me that you believe as many as six million people are now under quarantine. Would you, would you give us the source of that again, please?
@@ -1154,7 +1154,7 @@ Concrete Tea. Right, right, right. Okay, let's hold it there. You don't need to 
 [02:00:40] Lindsey Williams:  
 Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.
 
-And as far as the, I'm not going to mention a product name, but as far as the the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
+And as far as the, I'm not going to mention a product name, but as far as the the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
 
 [02:01:43] Art Bell:  
 You know, but still Ebola, Ebola. Now I I heard a discourse, I think it was yesterday on CNN, and they were saying, well, why hasn't there been more study about Ebola? And the answer was, one, it's not that much of a problem, of course, until now. So we have, you know, spent the big bucks like cancer and AIDS and all the rest of it.
@@ -1527,7 +1527,7 @@ And, and I believe there was a man, a scientist, at the end who, who said that w
 And then, if we destroy nature, you're saying nature in turn reacts.
 
 [02:35:45] Caller 10 (Jane):  
-Partly that, but also that that these things just happen as part, as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to, to survive, really, and nature is always one step ahead of us.
+Partly that, but also that that these things just happen as part, as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to survive, really, and nature is always one step ahead of us.
 
 [02:36:05] Lindsey Williams:  
 Are you indicating that this possibly might be the nature or the divine method of controlling mass population?

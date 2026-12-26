@@ -966,7 +966,7 @@ Hello, Art.
 Hello.
 
 [01:14:53] Caller 14:  
-I was thinking like a chess player, looking several moves in advance, and this is kind of conspiracy thinking. If you know the theory that the Russian Perestroika, you know, even Gorbachev said they've never abandoned communism, the Serbs being a pawn in the hand of the Russians. If they're good boys for a year, can make Clinton look good, and if he's part of a one-world conspiracy to, to more or less form this one-world government, that could be one possible explanation of why we're in Bosnia and not Rwanda or whatever, you know, any other place where there's. You
+I was thinking like a chess player, looking several moves in advance, and this is kind of conspiracy thinking. If you know the theory that the Russian Perestroika, you know, even Gorbachev said they've never abandoned communism, the Serbs being a pawn in the hand of the Russians. If they're good boys for a year, can make Clinton look good, and if he's part of a one-world conspiracy to more or less form this one-world government, that could be one possible explanation of why we're in Bosnia and not Rwanda or whatever, you know, any other place where there's. You
 
 [01:15:28] Art Bell:  
 Know, I hear about this all the time. Let's say we had one world, and Clinton was the one-world leader.

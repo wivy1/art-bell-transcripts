@@ -1387,7 +1387,7 @@ Is because of-
 Or Europeans did, and we didn't.
 
 [02:16:58] Matthew Alper:  
-Because of the genetic nature of religiosity, it can actually be passed through genes. So they've they've done genetic studies.
+Because of the genetic nature of religiosity, it can actually be passed through genes. So they've done genetic studies.
 
 [02:17:08] Caller 2:  
 Okay, but what about all the religious stuff that happened in Europe? They had the Crusades and all the rest of it. That was- I mean, they shouldn't be atheists now.

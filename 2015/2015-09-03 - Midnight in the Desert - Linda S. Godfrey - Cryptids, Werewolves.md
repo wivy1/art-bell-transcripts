@@ -71,7 +71,7 @@ Yeah, I think that they're actually, and now we're talking about the original Pu
 Okay, I'm not sure I could make the distinction, but okay.
 
 [00:15:36] Linda S. Godfrey:  
-Well, they're the ones that were reported in Puerto Rico and parts of Mexico, and even up into Texas, the the with all of the huge mutilations and the the goats were having their blood drained, that sort of thing.
+Well, they're the ones that were reported in Puerto Rico and parts of Mexico, and even up into Texas, the the with all of the huge mutilations and the goats were having their blood drained, that sort of thing.
 
 [00:15:53] Art Bell:  
 Yes.
@@ -215,7 +215,7 @@ Did you say people who take bad medicine?
 Who followed the bad path of what Native Americans would call a medicine path? That means a spiritual way that they take. And no, it's not like getting a bad dose of Maalox and you turn into to a.
 
 [00:33:03] Art Bell:  
-You take a bad dose of something or another, and you'll you'll probably see something. Well,
+You take a bad dose of something or another, and you'll probably see something. Well,
 
 [00:33:08] Linda S. Godfrey:  
 Yeah, there's an there's another whole world there.
@@ -290,13 +290,13 @@ That's how it seems to me. You know, it to me it seems a difference in terminolo
 And so that is, if you had to make a guess, that's your best guess.
 
 [00:41:19] Linda S. Godfrey:  
-Well, it suits the large majority of the facts given in these reports. The best. It it it's the paradigm that fits everything the best because, after a while, you get so many reports from credible witnesses saying things like, you know, it was running from me and all of a sudden it just disappeared. I saw footprints. I heard it going through, but I couldn't see the animal.
+Well, it suits the large majority of the facts given in these reports. The best. It's the paradigm that fits everything the best because, after a while, you get so many reports from credible witnesses saying things like, you know, it was running from me and all of a sudden it just disappeared. I saw footprints. I heard it going through, but I couldn't see the animal.
 
 [00:41:49] Art Bell:  
 Okay, so the foot the footprints remain to be measured, Linda. I'm sorry to interrupt. They remain to be measured.
 
 [00:41:57] Linda S. Godfrey:  
-Yes, yes, in many cases. That happens both with a dog man and with the Bigfoot. I've seen Bigfoot prints. You know, I've I've cast some. I've never had a good enough, deep enough one that it was a great cast. But you know, I've seen them and and measured them and that sort of thing. I've got lots of photos of dog man prints that just look like large, very large, larger than wolf prints, even canine prints in many cases. I've got one place where I've been working with a property owner for two years, and we have several different kinds of footprints. And in one instance, the footprint started in the middle of a snowy field, six inches of snow with a delicate crust on the top, and all of a sudden something appears, rolls around in this area a little bit, and then gets up and walks off in a biped fashion towards some woods.
+Yes, yes, in many cases. That happens both with a dog man and with the Bigfoot. I've seen Bigfoot prints. You know, I've cast some. I've never had a good enough, deep enough one that it was a great cast. But you know, I've seen them and and measured them and that sort of thing. I've got lots of photos of dog man prints that just look like large, very large, larger than wolf prints, even canine prints in many cases. I've got one place where I've been working with a property owner for two years, and we have several different kinds of footprints. And in one instance, the footprint started in the middle of a snowy field, six inches of snow with a delicate crust on the top, and all of a sudden something appears, rolls around in this area a little bit, and then gets up and walks off in a biped fashion towards some woods.
 
 [00:42:59] Art Bell:  
 And these footprints begin in the middle of a pristine field.
@@ -410,7 +410,7 @@ Well, you know, there have been some pioneering researchers. Persinger and Lafre
 What what's out there that's likely to? I mean, we get these reports of ripped out throats, and again, I guess I'm headed toward the chupacabra. But these things are so real, Linda. You know, they they empty the blood of the victim, whether it's a goat or whatever it is. They come out bloodless. What do we know about creatures that drink that drain the blood of their victim and otherwise leave them alone? That.
 
 [00:53:51] Linda S. Godfrey:  
-Yeah, that's that's a good question, and these. It's true that these things are found. The place where I have, and that happens a lot in the cattle mutilations that have been occurring around the country. I know there are bigger experts on that than than me, Linda Moulton Howe, you know, for one. And they find these animals bloodless. There's no blood splattered around the area. Things are surgically removed.
+Yeah, that's a good question, and these. It's true that these things are found. The place where I have, and that happens a lot in the cattle mutilations that have been occurring around the country. I know there are bigger experts on that than than me, Linda Moulton Howe, you know, for one. And they find these animals bloodless. There's no blood splattered around the area. Things are surgically removed.
 
 [00:54:19] Art Bell:  
 Oh yeah.
@@ -911,7 +911,7 @@ Thank you.
 I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen. And the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
 
 [01:35:38] Linda S. Godfrey:  
-Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've I've had a lot of correspondence with some Central and South American people who who study these things quite a bit. But did you have a special question about him or
+Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've had a lot of correspondence with some Central and South American people who who study these things quite a bit. But did you have a special question about him or
 
 [01:36:00] Caller 5:  
 Was just that because he talks about the being able to become a creature, and you know I somewhat tie that to that, and just talking to my family and what I've got them on camera talking in Spanish about what they see, I you know just started doing my own research. I also came upon an author known as Daniel Britton Garrison from the eighteen hundreds. I don't know if you're familiar with his works as well.
@@ -965,7 +965,7 @@ And I'd also love a whole show on that, by the way.
 Well, we don't have a whole show left, but Linda, what about Mothman? A lot of people have a lot of interest, like this caller.
 
 [01:38:54] Linda S. Godfrey:  
-Yes. Yeah. That's that's a really well-known and and popular topic, and and well should be was very well studied by the late great John Keel, who sort of actually moved into the area for a while, and if you read his he wrote The Mothman Prophecies, and has written about it quite a in quite a few other places, and the interesting thing that not many people realize is that there was a lot more going on there than these giant strange birdlike creatures, there were hundreds of UFO sightings that he personally investigated, and also Men in Black were appearing. It was a whole combination of phenomena that took place in this area over those that that time frame, so I think it's a much more complex thing than just the Mothman, you know. And sadly, the I guess the man who created that Mothman statue that's become sort or or sculpture that's become sort of iconic right down in downtown Point Pleasant, where they have the festival every year, just passed away. I think in the last week, but and maybe that's bringing that the thought of that story to a lot of people's minds. But yeah, there are lots and lots of witnesses. There are many other materials. There are some really great photographic books that have been brought out recently about it. If you go looking, you can find a lot of interesting material. Did you have any special question about it or one certain?
+Yes. Yeah. That's a really well-known and and popular topic, and and well should be was very well studied by the late great John Keel, who sort of actually moved into the area for a while, and if you read his he wrote The Mothman Prophecies, and has written about it quite a in quite a few other places, and the interesting thing that not many people realize is that there was a lot more going on there than these giant strange birdlike creatures, there were hundreds of UFO sightings that he personally investigated, and also Men in Black were appearing. It was a whole combination of phenomena that took place in this area over those that that time frame, so I think it's a much more complex thing than just the Mothman, you know. And sadly, the I guess the man who created that Mothman statue that's become sort or or sculpture that's become sort of iconic right down in downtown Point Pleasant, where they have the festival every year, just passed away. I think in the last week, but and maybe that's bringing that the thought of that story to a lot of people's minds. But yeah, there are lots and lots of witnesses. There are many other materials. There are some really great photographic books that have been brought out recently about it. If you go looking, you can find a lot of interesting material. Did you have any special question about it or one certain?
 
 [01:40:30] Caller 6 (Trey):  
 Actually. Do you think this is something sort of spiritual or otherworldly, or do you think this is maybe an alien thing? I mean, what are your opinions on it?
@@ -992,7 +992,7 @@ I I do believe that many of these things seem to be perceived that way by people
 All right. How about this? I have heard you now mention any number of times a UFO report connected to a nearby sighting of one of these things that we have talked about. So, how frequently does that connection get made?
 
 [01:42:25] Linda S. Godfrey:  
-Fairly often. That was another thing that I've I've explored in my forthcoming book. I've been really, really looking at this, and it ties into the idea that a lot of people like to believe that the, especially Bigfoot, possibly Dogman, are actually aliens, and that they're either piloting the the UFOs, or that they're sort of left out as agents or pets, or you know there are all sorts of different theories. But very very often, where you've got especially a flap area or a hot spot of sightings, you will also find UFOs or spook lights and or other types of strange lights. And it's kind of like the Skinwalker Ranch in Utah, where they had the whole panorama of things happening. And I actually had a UFO experience myself in this very field I was talking about earlier, where we've been finding the enigmatic footprints and having deer carcasses mutilated and all that sort of thing.
+Fairly often. That was another thing that I've explored in my forthcoming book. I've been really, really looking at this, and it ties into the idea that a lot of people like to believe that the, especially Bigfoot, possibly Dogman, are actually aliens, and that they're either piloting the the UFOs, or that they're sort of left out as agents or pets, or you know there are all sorts of different theories. But very very often, where you've got especially a flap area or a hot spot of sightings, you will also find UFOs or spook lights and or other types of strange lights. And it's kind of like the Skinwalker Ranch in Utah, where they had the whole panorama of things happening. And I actually had a UFO experience myself in this very field I was talking about earlier, where we've been finding the enigmatic footprints and having deer carcasses mutilated and all that sort of thing.
 
 [01:43:28] Art Bell:  
 You know, I interviewed Robert Bigelow.
@@ -1013,16 +1013,16 @@ Yes, he's a rare catch, to be sure. Bob and I are actually kind of friends. He's
 Mm.
 
 [01:44:07] Art Bell:  
-Putting hotels into space. He's got oh he's got contracts with NASA. He's he's really turned a corner. But I think with that ranch, he answered some questions, Linda, and I think the answers are amazing answers. And he just
+Putting hotels into space. He's got oh he's got contracts with NASA. He's really turned a corner. But I think with that ranch, he answered some questions, Linda, and I think the answers are amazing answers. And he just
 
 [01:44:23] Linda S. Godfrey:  
 I would like to know those answers. Did he did he share that with you?
 
 [01:44:27] Art Bell:  
-Not in every case. He shared with me the things, the impossible things that happened there. He bought it because those things were happening there, and then he documented them. I believe he found out what he wanted to know and moved on. That's that's just my opinion.
+Not in every case. He shared with me the things, the impossible things that happened there. He bought it because those things were happening there, and then he documented them. I believe he found out what he wanted to know and moved on. That's just my opinion.
 
 [01:44:46] Linda S. Godfrey:  
-Well, that's that's terrific. Well, and I do know that he had a lot of the scientific equipment and real scientists to throw at.
+Well, that's terrific. Well, and I do know that he had a lot of the scientific equipment and real scientists to throw at.
 
 [01:44:55] Art Bell:  
 Oh yes,
@@ -1064,10 +1064,10 @@ Were you saying did it have a relationship to that doctor? I wasn't quite sure. 
 It was, yeah, it was just outside when he was coming in. This guy came in late at the evening because he was like an emergency room doctor and he worked late, and I, I had been staying up a little bit later. I guess this was close to midnight, maybe around that time, but I never expected anything. I just thought, well, there he comes. But the way the car drove into where the lights came into my yard, see, and I did not see any hands or arms, but I did see it move its body, and it had huge shoulder. I've never seen anything like that in my life, and it had to be at least maybe six foot tall, maybe, but its back was so large when it turned its head. Now I want you to know, I thought all that stuff was a joke, and I never believed in anything like werewolves because I grew up. I'm an older lady, and I watched all those horror films years ago, and I just thought that type stuff was a joke. But when I saw that, that freaked me out so much. Like I say, I had.
 
 [01:49:15] Art Bell:  
-Well, that's that's where the jokes stop. When you actually have an experience like that, the jokes stop, and you become different. Yeah,
+Well, that's where the jokes stop. When you actually have an experience like that, the jokes stop, and you become different. Yeah,
 
 [01:49:22] Linda S. Godfrey:  
-That's that's really true. And I have such a great respect for all the people who come forward and share their stories. And if I would love also if you'd like to send this one to me, and I don't mind giving my email, it's just lindagodfrey99 at gmail dot com, or you can go to lindagodfrey dot com and find the link to send me that. But I would really love to have that report.
+That's really true. And I have such a great respect for all the people who come forward and share their stories. And if I would love also if you'd like to send this one to me, and I don't mind giving my email, it's just lindagodfrey99 at gmail dot com, or you can go to lindagodfrey dot com and find the link to send me that. But I would really love to have that report.
 
 [01:49:42] Art Bell:  
 We've had actually a pretty good number of pretty good reports. Short the Italian tonight, they've been very good.
@@ -1199,7 +1199,7 @@ Yeah, you have. You have. I was on hold on the. The infamous turn down your devi
 Sure.
 
 [01:56:49] Caller 9 (Nathan):  
-I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll I'll make this short, Linda. I was just curious what your what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
+I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll make this short, Linda. I was just curious what your what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
 
 [01:57:54] Art Bell:  
 All right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to it.
@@ -1232,7 +1232,7 @@ Okay, you're breaking up a little bit, so.
 Okay, I'm sorry.
 
 [01:59:27] Art Bell:  
-That's that's all right. Just get good and close to whatever your device is.
+That's all right. Just get good and close to whatever your device is.
 
 [01:59:32] Caller 9 (Nathan):  
 Okay, it's this tablet here.
@@ -1253,7 +1253,7 @@ Okay, okay. Sorry again. Thank you again so much for having me, Art. I've been o
 Sure. You bet.
 
 [02:00:23] Caller 9 (Nathan):  
-A shout out to Bordentown, my dad John, who I experienced lost time with, and turned me onto your show, and my uncle Bob. And you know, keep it weird, New Jersey. I love you so much, Art. You're you're a huge, huge influence in my life. It's so great to hear you back on the air.
+A shout out to Bordentown, my dad John, who I experienced lost time with, and turned me onto your show, and my uncle Bob. And you know, keep it weird, New Jersey. I love you so much, Art. You're a huge, huge influence in my life. It's so great to hear you back on the air.
 
 [02:00:39] Art Bell:  
 Thank you, my friend. All right, well there you have it, the Jersey Devil. I have no idea what is the Jersey Devil anyway.
@@ -1310,7 +1310,7 @@ I have seen ghosts, and shockingly enough, it was when I was looking for them. I
 You know anything about EVPs?
 
 [02:07:45] Linda S. Godfrey:  
-EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I, I'm not sure if they're from actual dead people or if they are other entities. I don't know that either. That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're they're usually really really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
+EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I'm not sure if they're from actual dead people or if they are other entities. I don't know that either. That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're usually really really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
 
 [02:08:26] Art Bell:  
 Okay, James on Skype. Hello there, you're on the air with Linda Godfrey.

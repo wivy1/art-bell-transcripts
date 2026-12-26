@@ -971,7 +971,7 @@ I'm just fine. I think this is a first for us, William. Is it not?
 Well, I was on with Phil Corso from Roswell.
 
 [02:02:42] Art Bell:  
-Oh, that's that's right.
+Oh, that's right.
 
 [02:02:42] William J. Birnes:  
 Remember, we had that show.
@@ -1419,13 +1419,13 @@ And Dan took a pause. And Dan's a pretty sharp guy, very bright guy, and he come
 And so there's a great deal of concern that NASA, on the one hand, is involved in defense-related projects, black budget projects, stuff that's not being over oversided by the proper authorities. And on the other hand, you've got some wonderful scientists trying to do some absolute pure scientists that would excite the world, and they're treated like, you know, Cinderella, you know, the orphan sister or the step sister. This is troubling. Thing I'm not in the middle of it, so you know, in a sense, I could be wrong. But from just a citizen standpoint, someone who's actually paying the bills with my meager taxes, there's something very deeply troubling about that. And if American people would get behind some of these gentlemen in this group a little bit more, they might get things moving in a little different direction.
 
 [02:53:07] James Erjavec:  
-Yeah, there's no question we need that. I mean, that's a big part of it. You know, we're we're a bigger group than we were, but we're still really small compared to the government, compared to NASA, compared to JPL, and it's very difficult to persuade them to do anything.
+Yeah, there's no question we need that. I mean, that's a big part of it. You know, we're a bigger group than we were, but we're still really small compared to the government, compared to NASA, compared to JPL, and it's very difficult to persuade them to do anything.
 
 [02:53:22] Stephen Bassett:  
 You don't have any of your own launch vehicles.
 
 [02:53:26] Art Bell:  
-James, this is Art. I'm, I'm curious. You have this collection of professionals. How far are they willing to stick their necks out? I mean, they, they communicate privately and say a lot of things, but when it comes to going public, how many of them really are willing to step forward?
+James, this is Art. I'm curious. You have this collection of professionals. How far are they willing to stick their necks out? I mean, they, they communicate privately and say a lot of things, but when it comes to going public, how many of them really are willing to step forward?
 
 [02:53:47] James Erjavec:  
 You mean in going public, you know, making claims that we have found artificial structures or just,

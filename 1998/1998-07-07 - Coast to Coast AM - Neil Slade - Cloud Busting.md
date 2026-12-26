@@ -3107,7 +3107,7 @@ I've had a question troubling me for a couple of years now. I had tried acid for
 Saw it go down where it came up.
 
 [03:20:44] Caller 27 (Melissa):  
-I saw the sun go down in the east instead of in the west, the exact same place. And what troubled me the most about this was I could have dismissed it I guess as a flashback or of as my mind still being altered I guess. But my friend who had not taken the drug with me saw it before I did even, and I, I've always just kind of gone back to that in my head to this instance, and I was wondering if you could give me any insight as to how both of us were able to see this strange thing when we were on such different wavelengths at the time.
+I saw the sun go down in the east instead of in the west, the exact same place. And what troubled me the most about this was I could have dismissed it I guess as a flashback or of as my mind still being altered I guess. But my friend who had not taken the drug with me saw it before I did even, and I've always just kind of gone back to that in my head to this instance, and I was wondering if you could give me any insight as to how both of us were able to see this strange thing when we were on such different wavelengths at the time.
 
 [03:21:17] Neil Slade:  
 Yeah, I don't really have an explanation for it. I do know, and I've had a fair amount of experience with the kind of substances you're talking about in the past. I had an experience where my friend and I both could read each other's minds at the peak of this kind of experience, and we stopped being two different people. We became one mind that was floating in the center of the room, and it was something I will never ever forget.

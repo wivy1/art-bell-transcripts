@@ -710,7 +710,7 @@ Yes.
 Is that the kind of first contact we might have?
 
 [01:06:02] Derrel Sims:  
-I don't think so. I, I'll tell you my thinking, and it's nothing I can prove, but a lot of this is going to come out in the book, and then I'll give you an illustration of this. I don't think they're quote unquote going to come to invade or anything like that. I think they're already here.
+I don't think so. I'll tell you my thinking, and it's nothing I can prove, but a lot of this is going to come out in the book, and then I'll give you an illustration of this. I don't think they're quote unquote going to come to invade or anything like that. I think they're already here.
 
 [01:06:21] Art Bell:  
 Oh, so do I.

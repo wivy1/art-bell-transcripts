@@ -1493,7 +1493,7 @@ All part of the signs that this is the end times. Hal Lindsey-I don't know. I'm 
 I've interviewed Hal.
 
 [02:03:14] John Milor:  
-Oh, okay. Yeah, he's-he's compiled a very large list of weather changes. I don't even know if I could add to it. Huh. It's definitely a lot of weather changes going on.
+Oh, okay. Yeah, he's compiled a very large list of weather changes. I don't even know if I could add to it. Huh. It's definitely a lot of weather changes going on.
 
 [02:03:30] Art Bell:  
 We were talking about astral projection, and you said my event-you did hear about that. It was very quick. And any comments on that?
@@ -1736,7 +1736,7 @@ Blasphemy.
 Baloney.
 
 [02:21:52] John Milor:  
-Yeah. Well, that part-that that part that they twist into their message-the fact that they're there, that they're beings, that they're out there-that's true. But this this big message that they're saying that there are gods and that they're going to help us be one with God and be as God. That's the part that's complete deception.
+Yeah. Well, that part-that that part that they twist into their message-the fact that they're there, that they're beings, that they're out there-that's true. But this big message that they're saying that there are gods and that they're going to help us be one with God and be as God. That's the part that's complete deception.
 
 [02:22:15] Art Bell:  
 Gotcha. All right, here we go. First time caller line. You're on the air with John Milor. Hello.

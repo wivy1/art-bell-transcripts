@@ -254,7 +254,7 @@ Pretty isolated. Yeah.
 Yeah. And then there was like a house in the back, which would be like a quarter of a mile down the road behind us. But and back then he was very active. He'd go running around at night and getting tin and hitting sheds and screaming and quacking and doing everything because one of the guys was deaf and so apparently he thought he could make all the noise he wanted. And one of our neighbors was deaf, you know, so things were kind of radical back then, and he's changed a lot throughout the years.
 
 [00:23:20] Art Bell:  
-Okay, a lot of people don't know. You know what they're going to say, Elaine? They're going to say, all this time, surely you've you've gotten some photographs or audio or you know something from Bigfoot.
+Okay, a lot of people don't know. You know what they're going to say, Elaine? They're going to say, all this time, surely you've gotten some photographs or audio or you know something from Bigfoot.
 
 [00:23:33] Elaine:  
 Art, I have tried. Believe me, I have tried. My son set up, you know, video cameras, little, you know, the small cameras now they have, and little tiny computer type things, pads stuff. But there was one on the front gate, and we had an extension cord running from the front porch plug out to it, and he unplugs it.
@@ -581,13 +581,13 @@ Me, yeah. That's why I sent you some of those sounds because it's something you 
 I don't want to hear it at all, Sierra. I wouldn't want to hear that sound outside. I hear coyotes, but boy, nothing like what you sent. And that's what this thing does is scream. Yeah.
 
 [00:47:34] Sierra:  
-And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's there's roaring and it's like it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
+And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's roaring and it's like it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
 
 [00:48:18] Art Bell:  
 Would you say you've ever been in fear of your life?
 
 [00:48:26] Sierra:  
-At times, I was scared so, and just like around Halloween, it picks up just like you wouldn't believe. So there's, there's really some stuff out there.
+At times, I was scared so, and just like around Halloween, it picks up just like you wouldn't believe. So there's really some stuff out there.
 
 [00:48:36] Art Bell:  
 All right. Well, I'd like to get other recordings from you. We've got to take a break here, Sierra. You can go ahead and put your mom back on, and we'll continue in a moment. That's Sierra. Oh,
@@ -743,7 +743,7 @@ Once again to Elaine. But just before I do that, I want to again say, listen to 
 
 Now, with respect to calling us, here's the easy way to do it. The public number, as Asia said, area code 952-225-5278. The Skype way to do it is as follows. If you've got a smartphone, doesn't matter what kind, download Skype. It's free and easy. When you get it downloaded, don't go to where you dial. You know it's got a keypad on there. Don't go there. Go to where you add a contact. It's like a little plus sign that you hit. Add contact and add us. If you're in North America, that's America and Canada, we would be MITD fifty one MITD five one. If you're outside North America, put in MITD five five. That's MITD five five, and then we'll appear in your contact list. And to call us, all you've got to do is go to your contact list and click on it, and it will call us, and it's free, no matter where in the world you are. 
 
-Okay, once again, Elaine's back, and that's that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd you'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
+Okay, once again, Elaine's back, and that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
 
 [01:07:11] Unknown Speaker 6:  
 Now
@@ -1064,7 +1064,7 @@ Well,
 Were they normal human type legs, or were they a little different?
 
 [01:26:48] Elaine:  
-No, you know, it's just like comparing any animal to a human. There's a distinct difference. Human beings are human, no matter how you look at it, and this guy is just big, tall, and hairy, and I've I've seen they have claws because he's tried to look in my windows. This was before he stopped. He don't do it much anymore, but he used to try to look in my windows, and I could see where his claws were in the ground by the windows where he had been down on his knees trying to look through the cracks, and I saw claw prints. And I've seen claw prints on my air conditioners. On the he'll take his hand and go down the back of an air conditioner. I've seen that.
+No, you know, it's just like comparing any animal to a human. There's a distinct difference. Human beings are human, no matter how you look at it, and this guy is just big, tall, and hairy, and I've seen they have claws because he's tried to look in my windows. This was before he stopped. He don't do it much anymore, but he used to try to look in my windows, and I could see where his claws were in the ground by the windows where he had been down on his knees trying to look through the cracks, and I saw claw prints. And I've seen claw prints on my air conditioners. On the he'll take his hand and go down the back of an air conditioner. I've seen that.
 
 [01:27:32] Art Bell:  
 That must sound great.
@@ -1187,7 +1187,7 @@ All right. Well, let me ask you this: you've been listening to her now, what for
 No, I absolutely believe her. I think she sounds extremely convincing. She definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And to be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
-I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
+I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
 
 [01:35:59] Caller 8 (Tom):  
 I mean, I think that's actually so far in left field that that I mean that that that could be believable. I mean these these be these beings or creatures whatever they are could very well be making their own clothing or things that they put on to protect themselves from the elements.
@@ -1199,7 +1199,7 @@ Honestly, it hits me that way too. I mean, if these things are intelligent to so
 Oh yeah, yeah. They're. I think these. These. I think they're more intelligent in certain aspects than we are, because they're not destroying the environment. They're. They. They seem like they're. They're friendly when they need to be, or maybe they're defensive when they need to be as well. They. They sound like defensive creatures, and and they do small or they do sound very intelligent.
 
 [01:37:12] Art Bell:  
-She also is defensive. Defensive of it. In other words, she's she's worried about it. She doesn't want it hurt. All right. Listen. Thanks, buddy. I appreciate the call and your assessment.
+She also is defensive. Defensive of it. In other words, she's worried about it. She doesn't want it hurt. All right. Listen. Thanks, buddy. I appreciate the call and your assessment.
 
 [01:37:22] Caller 8 (Tom):  
 Thank you, buddy.
@@ -1274,7 +1274,7 @@ Yeah, I, you know, probably would have been a skeptic until about two months ago
 Okay, so you believe the story?
 
 [01:42:28] Caller 9 (Mike):  
-Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's there's something out there. I don't know what it was. It looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
+Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's something out there. I don't know what it was. It looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
 
 [01:43:05] Art Bell:  
 Okay. Thank you. I understand my producer has sent over to the website and now has posted not footprint pictures, but pictures of scat and living area, which is now on her guest page. So if you want to take a look at that, feel free, please. Let's try Brad on Skype. Hi, Brad.
@@ -1613,7 +1613,7 @@ But something that I wanted to bring up, you know, there was some mention about 
 That's right.
 
 [02:04:25] Caller 16 (Aaron):  
-And could it be that it's above the 20k limit that humans hear, and they're they're able to pick it up just as dogs can pick up frequencies higher than we can.
+And could it be that it's above the 20k limit that humans hear, and they're able to pick it up just as dogs can pick up frequencies higher than we can.
 
 [02:04:36] Art Bell:  
 Of course, that could be true, sure.
@@ -1658,7 +1658,7 @@ Hello.
 Okay, you're back on, Aaron.
 
 [02:09:55] Caller 16 (Aaron):  
-Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
+Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
 
 [02:10:33] Art Bell:  
 Well, it sure is true that—
@@ -1787,7 +1787,7 @@ It does
 It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to have been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
 
 [02:18:44] Elaine:  
-Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't.
+Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't.
 
 [02:19:29] Caller 20:  
 Oh, he doesn't?
@@ -1877,7 +1877,7 @@ Describe what you please. Describe what you saw.
 We were actually coming up. My husband was with me. We were coming up. We live a mile up a dirt road, up a hill. We're on the top. We're about almost the end of the house. End of the houses. There's only seven houses up here, and then beyond that, there's nothing but woods. But we were coming up, and he was navigating the road because there was a bunch of switchbacks. And I was looking off to the side, and it was about I could have touched the car. It was so close to me that to the vehicle, I couldn't see this him fully when we were right next to him. It's just they're huge. The chest is huge. There's tons of muscle definition on the in the chest area down into the stomach area. Big bubble butt. The legs, they're built like a bodybuilder. At least the one I saw. Tilted. They weren't. Was he wasn't standing straight up. Tilted. got different views because we were going up the hill and around a corner, and he was staying stationary. He didn't move, so I got different views of them as well.
 
 [02:24:07] Art Bell:  
-You know, I'm beginning to think that human or non-human, whatever these things are, they're they're like humans in that some of them are built differently. I mean, there's big, big, fat ones, and there's skinny ones, and there's all kinds apparently.
+You know, I'm beginning to think that human or non-human, whatever these things are, they're like humans in that some of them are built differently. I mean, there's big, big, fat ones, and there's skinny ones, and there's all kinds apparently.
 
 [02:24:22] Caller 22:  
 I have to. I agree with you. I think that I think that I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.

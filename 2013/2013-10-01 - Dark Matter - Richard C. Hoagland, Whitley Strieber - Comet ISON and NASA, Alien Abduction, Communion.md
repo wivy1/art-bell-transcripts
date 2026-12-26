@@ -524,7 +524,7 @@ Okay, magic number seven, image number seven.
 Right.
 
 [00:46:24] Richard C. Hoagland:  
-This is a this is an Earth photograph taken by an exquisite amateur British astronomer named Damian Peach, who has one heck of a website. Go Google him and go look at those stunning images. He's doing professional Hubble level stuff with an amateur's telescope from Earth. This was a photograph he took a few days ago, and yeah, the comet is wonderfully emerald green. Why? It has to do with chemistry. Whatever comets are made of, when they get close to the sun, the solar ultraviolet light, both the wavelength and the intensity, the brightness increases. The brightness increases as it gets closer and closer. There's a magic point reached where the chemicals begin to combine. First of all, they have to melt. They have to sublime in a vacuum. Then they combine in weird ways, and then they stream off into the background. And the green comes from a gas called cyanogen, which is a mixture of carbon and hydrogen, and it's related to cyanide. It's deadly. When we passed through the tail of Halley's comet back in 1910, there were folks selling comet pills. There were other folks, yeah, really, to ward off the the cyanide.
+This is a this is an Earth photograph taken by an exquisite amateur British astronomer named Damian Peach, who has one heck of a website. Go Google him and go look at those stunning images. He's doing professional Hubble level stuff with an amateur's telescope from Earth. This was a photograph he took a few days ago, and yeah, the comet is wonderfully emerald green. Why? It has to do with chemistry. Whatever comets are made of, when they get close to the sun, the solar ultraviolet light, both the wavelength and the intensity, the brightness increases. The brightness increases as it gets closer and closer. There's a magic point reached where the chemicals begin to combine. First of all, they have to melt. They have to sublime in a vacuum. Then they combine in weird ways, and then they stream off into the background. And the green comes from a gas called cyanogen, which is a mixture of carbon and hydrogen, and it's related to cyanide. It's deadly. When we passed through the tail of Halley's comet back in 1910, there were folks selling comet pills. There were other folks, yeah, really, to ward off the cyanide.
 
 [00:47:36] Art Bell:  
 I'd be over on another radio channel.
@@ -2025,7 +2025,7 @@ I did.
 Man, Man, great! Because I saw this movie, The Fourth Kind, and that really kind of-it was a really disturbing movie, but it made me kind of believe a lot.
 
 [03:23:26] Whitley Strieber:  
-Well, it's a fiction. The Fourth Kind. It's-it's called a faux documentary. In other words, it's a false documentary. There, it didn't really happen.
+Well, it's a fiction. The Fourth Kind. It's called a faux documentary. In other words, it's a false documentary. There, it didn't really happen.
 
 [03:23:33] Caller 12:  
 Oh, okay. That-that-that's what I wanted to know.

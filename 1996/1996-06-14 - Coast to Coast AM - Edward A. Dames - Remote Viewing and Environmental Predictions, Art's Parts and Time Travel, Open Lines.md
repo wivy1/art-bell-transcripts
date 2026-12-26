@@ -26,7 +26,7 @@ Well, I enlisted as a paratrooper in 1967. I took a short break to go to Berkele
 Do they come to you, by the way, and tap you on the shoulder and say, "We've got special work for you"? Or can you even talk about how it happens?
 
 [00:05:11] Edward A. Dames:  
-Only in the very elite units. Some of the the the sexier jobs in the military, and by the way, it's the CIA and the Army that collect intelligence. The others analyze, but it's the Army and the CIA that actually have intelligence officers. For the for the very sexy jobs, you have to be a water walker, superb officer. But for the extremely elite units, you are tapped on the shoulder. I was tapped on the shoulder. You were tapped on the shoulder for three very elite units.
+Only in the very elite units. Some of the sexier jobs in the military, and by the way, it's the CIA and the Army that collect intelligence. The others analyze, but it's the Army and the CIA that actually have intelligence officers. For the for the very sexy jobs, you have to be a water walker, superb officer. But for the extremely elite units, you are tapped on the shoulder. I was tapped on the shoulder. You were tapped on the shoulder for three very elite units.
 
 [00:05:45] Art Bell:  
 And what were these units?
@@ -50,7 +50,7 @@ No, I'm talking about intelligence targeting. Intelligence targeting. For instan
 Did these involve on the ground, in country assets?
 
 [00:07:40] Edward A. Dames:  
-They involved everything. They involved boxes in the sky that looked down and through buildings. They involved agents on the ground and training case officers to to manage those agents. They involved extremely sophisticated technologies, and sometimes by hook or by crook, all those things did not work.
+They involved everything. They involved boxes in the sky that looked down and through buildings. They involved agents on the ground and training case officers to manage those agents. They involved extremely sophisticated technologies, and sometimes by hook or by crook, all those things did not work.
 
 [00:08:00] Art Bell:  
 Right, and and so I guess that brings us to at some point, you got converted from that sort of intelligence work to what we know as and will explain in a moment, a remote viewing. How in the world can you talk about how that project got started-the genesis of it.
@@ -80,7 +80,7 @@ Let me mention first that prior to its discovery in 1983, the Army, my team, use
 Other words, you you would go after General Gazarov or whoever he is in Moscow, and that would be your target, and you you would literally try to see. Let's define what it is. Do you, when you're on target, see what he sees. See what's around him. Get a general picture of him. Are you able to actually read his mind? What do you do?
 
 [00:13:38] Edward A. Dames:  
-Well, again, let me hark back to the the early days where six or seven individuals from within the army's ranks were in altered states. And when one is in an altered state, I used those techniques prior to the discovery of the thing that I teach now. You are an observer. hears your speech slurred. You are not operating at the same pace that you would normally operate in the waking state. And we practiced against known targets so that we could validate and calibrate each. We could calibrate each individual team member, that really wasn't. That's what the the extent of remote viewing was in those days. And in an altered state like that, indeed one could be much aware of the mind state of an individual and their surroundings. But we had lots of problems with regard to dimensionality and positioning. We were not sure. For instance, I'll give you an example. There was an individual on the television. I think his name was Joe McMoneagle. He was a Warren officer assigned to our early team. Joe was a natural psychic, and he was employed by me against a number of intelligence operations. When Joe would report on a room next door, I would go to satellite photography, look down at the light table, and indeed there was a next door, but it was down the street. So Joe did not was not aware of that. Those are the kinds of problems you have in altered states: distances, directions, vectors, azimuths, those kinds of things.
+Well, again, let me hark back to the early days where six or seven individuals from within the army's ranks were in altered states. And when one is in an altered state, I used those techniques prior to the discovery of the thing that I teach now. You are an observer. hears your speech slurred. You are not operating at the same pace that you would normally operate in the waking state. And we practiced against known targets so that we could validate and calibrate each. We could calibrate each individual team member, that really wasn't. That's what the extent of remote viewing was in those days. And in an altered state like that, indeed one could be much aware of the mind state of an individual and their surroundings. But we had lots of problems with regard to dimensionality and positioning. We were not sure. For instance, I'll give you an example. There was an individual on the television. I think his name was Joe McMoneagle. He was a Warren officer assigned to our early team. Joe was a natural psychic, and he was employed by me against a number of intelligence operations. When Joe would report on a room next door, I would go to satellite photography, look down at the light table, and indeed there was a next door, but it was down the street. So Joe did not was not aware of that. Those are the kinds of problems you have in altered states: distances, directions, vectors, azimuths, those kinds of things.
 
 [00:15:13] Art Bell:  
 Depth perception, even.
@@ -134,13 +134,13 @@ You would have electrodes hooked up from head to toe, on your head and on your t
 Okay.
 
 [00:21:30] Edward A. Dames:  
-And you can do this with anyone. All of us are naturally gifted to one degree or another, some much much more than others. What we did in the military unit was to take these new discoveries, these protocols, and that are trainable, and to train teams to do this very precisely and very rigid and very rigorous conditions, the same conditions that we we train civilians here twenty a year in the Beverly Hills office to do, to become so consistent they can hold a target, a person, place, a thing, or an event in their mind, and preclude the inrush of imagination and personal analysis of the data. So we so the the old altered states days are gone as far as operational remote viewing goes, and also.
+And you can do this with anyone. All of us are naturally gifted to one degree or another, some much much more than others. What we did in the military unit was to take these new discoveries, these protocols, and that are trainable, and to train teams to do this very precisely and very rigid and very rigorous conditions, the same conditions that we we train civilians here twenty a year in the Beverly Hills office to do, to become so consistent they can hold a target, a person, place, a thing, or an event in their mind, and preclude the inrush of imagination and personal analysis of the data. So we so the old altered states days are gone as far as operational remote viewing goes, and also.
 
 [00:22:22] Art Bell:  
 Wait wait wait. Was there the use of did you use any chemicals?
 
 [00:22:27] Edward A. Dames:  
-We never used chemicals. The Soviet GRU, the Soviet military intelligence, did and they killed a couple of young troops doing that. They attempted to induce an altered state using drugs, thinking that they could produce good intelligence. But in fact, you must be highly alert, awake and alert. Good, a good time to work is after that second cup of coffee in the morning for most of us. The same way that you would work a normal job, because you're trying to listen to this little signal. I use the term listen metaphorically, trying to perceive a very small signal. And if you're in an altered state, for instance, taking LSD or amphetamine or something like that, indeed you have the whole universe at your disposal, but it's all coming in through your modem or your liminal gate. If you're an experimental clinical psychologist, at one time, and you can't manage that technical remote viewing, the the technique that we use in our company is attention management, highly structured way of managing your attention so that you recognize that data that's associated with the target, as opposed to your own imagination, and as opposed to your own analysis of the data.
+We never used chemicals. The Soviet GRU, the Soviet military intelligence, did and they killed a couple of young troops doing that. They attempted to induce an altered state using drugs, thinking that they could produce good intelligence. But in fact, you must be highly alert, awake and alert. Good, a good time to work is after that second cup of coffee in the morning for most of us. The same way that you would work a normal job, because you're trying to listen to this little signal. I use the term listen metaphorically, trying to perceive a very small signal. And if you're in an altered state, for instance, taking LSD or amphetamine or something like that, indeed you have the whole universe at your disposal, but it's all coming in through your modem or your liminal gate. If you're an experimental clinical psychologist, at one time, and you can't manage that technical remote viewing, the technique that we use in our company is attention management, highly structured way of managing your attention so that you recognize that data that's associated with the target, as opposed to your own imagination, and as opposed to your own analysis of the data.
 
 [00:23:42] Art Bell:  
 In other words, you've got to separate your own well, imagination is the right word from what you're getting, so that you get the pure thing.
@@ -190,7 +190,7 @@ Actually, when you work when you use technical remote viewing, it's uncannily si
 I see.
 
 [00:26:23] Edward A. Dames:  
-And there we found the the biological warfare program hidden amidst the agricultural department. And I was actually the Army's biological warfare case officer. So together with Dr. Barry Ehrlich at the Armed Forces Medical Intelligence Center, we demonstrated to the National Security Council that biochemical warfare was offensive. Biochemical warfare program was ongoing in the Soviet Union, and as a result of that, we briefed the President of the United States, and we set up the Btac, the Biological Threat Analysis Center, Fort Detrick, Maryland, the former home of the Army's own offensive chemical warfare program, biological warfare program.
+And there we found the biological warfare program hidden amidst the agricultural department. And I was actually the Army's biological warfare case officer. So together with Dr. Barry Ehrlich at the Armed Forces Medical Intelligence Center, we demonstrated to the National Security Council that biochemical warfare was offensive. Biochemical warfare program was ongoing in the Soviet Union, and as a result of that, we briefed the President of the United States, and we set up the Btac, the Biological Threat Analysis Center, Fort Detrick, Maryland, the former home of the Army's own offensive chemical warfare program, biological warfare program.
 
 [00:27:04] Art Bell:  
 Wow. So I thought it was important that the audience understand a little background and what you have done, and that you were involved with the military. People have been, as I said, sending me faxes saying things like, "You have no idea what this man was doing. He was involved in the military."
@@ -268,7 +268,7 @@ It was extremely frightening to members of Congress that were briefed on the exi
 Yeah, they have a tough enough time as it is. So, if Bob Dole's campaign people came to PSI TECH and said, "Look, we're in trouble with this campaign. We've got this guy Clinton. We need to know what's going on," and they laid cash on the table at PSI TECH. Now, I know you've done work, for example, looking at Japanese car companies for American car companies.
 
 [00:32:47] Edward A. Dames:  
-Actually, that was serendipitous. We were approached by a very large automobile company that wanted to help us. They wanted us to help them research hydrogen power plants and to take a look at some of their potential designs to see if there were dead end research pathways. In so doing, when you go into this library in the sky, if you will, what we call the matrix, the collective unconscious, we pulled out designs that were Japanese and German. And so it was it was serendipitous. It was not intentional. That's called you know corporate espionage or the the more polite term these days is business research. Business
+Actually, that was serendipitous. We were approached by a very large automobile company that wanted to help us. They wanted us to help them research hydrogen power plants and to take a look at some of their potential designs to see if there were dead end research pathways. In so doing, when you go into this library in the sky, if you will, what we call the matrix, the collective unconscious, we pulled out designs that were Japanese and German. And so it was it was serendipitous. It was not intentional. That's called you know corporate espionage or the more polite term these days is business research. Business
 
 [00:33:30] Art Bell:  
 Research. So PSI TECH does that.
@@ -313,7 +313,7 @@ Even with a little pile of cash from the Dole campaign.
 Absolutely not.
 
 [00:35:16] Art Bell:  
-All right, boy, you you're in a real minefield of ethical dilemma with this business. Now it is a business. It's the
+All right, boy, you're in a real minefield of ethical dilemma with this business. Now it is a business. It's the
 
 [00:35:26] Edward A. Dames:  
 Only business of its kind in the world. We have a monopoly on accuracy, and we're not an institute, a center, a foundation. We have to deliver, and so we're the first in the world to guarantee 100.
@@ -421,10 +421,10 @@ The
 Metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have have said as much. But they're not here yet. It slipped back.
 
 [00:50:00] Art Bell:  
-Well, this this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
+Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
 
 [00:50:31] Edward A. Dames:  
-About another generation out there of technology, and it just slipped back. But I want to illustrate how this this first event occurred. In phenomenology, there is an occasional report of when a tornado passes by a certain place that later people find pieces of straw and sometimes wood right through a glass window. The window supposedly fused around the straw.
+About another generation out there of technology, and it just slipped back. But I want to illustrate how this first event occurred. In phenomenology, there is an occasional report of when a tornado passes by a certain place that later people find pieces of straw and sometimes wood right through a glass window. The window supposedly fused around the straw.
 
 [00:50:58] Art Bell:  
 That's right.
@@ -476,7 +476,7 @@ The same way, yes, essentially that kind of thing.
 Yes.
 
 [00:56:55] Edward A. Dames:  
-And we were picking up. We were looking into the future, and we were looking at certain things and in ways that that we we do. I don't want to get into all the technologies tonight, but but we the team was describing and sketching dying babies over wide areas, and we we traced back the source of the dying babies, and they were cows. Cows' milk, cows' milk was killing dying babies. And late in later years, actually about four years ago, I had PSI TECH take a look at the the cause, the causal agent behind that, and it appears to be a virus in in the milk. We think it's a bovine AIDS. We're not positive about that, but we think that it is something like a bovine AIDS that's transmitted by dairymen's needles, the same needle that's used to inject each cow.
+And we were picking up. We were looking into the future, and we were looking at certain things and in ways that that we we do. I don't want to get into all the technologies tonight, but but we the team was describing and sketching dying babies over wide areas, and we we traced back the source of the dying babies, and they were cows. Cows' milk, cows' milk was killing dying babies. And late in later years, actually about four years ago, I had PSI TECH take a look at the cause, the causal agent behind that, and it appears to be a virus in in the milk. We think it's a bovine AIDS. We're not positive about that, but we think that it is something like a bovine AIDS that's transmitted by dairymen's needles, the same needle that's used to inject each cow.
 
 [00:57:50] Art Bell:  
 An immune problem of some kind.
@@ -554,7 +554,7 @@ Now we're looking at high winds beginning in about four and a half to six years,
 Oh, you know what's interesting? You should mention that because another news story that popped up a couple of days ago on Reuters was our government has suddenly cut loose with about $250 million, $0.25 billion, to establish 12 early warning centers for new disease around the world, Major. There's $0.25 billion, serious amount of money to cut loose with in times like these. Early warning centers for disease, and they're going to be looking for new stuff popping up. And I said at the time, these guys have got to know something we don't.
 
 [01:05:57] Edward A. Dames:  
-Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They they mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to to produce vaccines fast enough. They're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
+Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They they mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to produce vaccines fast enough. They're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
 
 [01:06:38] Art Bell:  
 Have we already have we overused antibiotics? Is that the problem, or is there another profound change that's coming, even even beyond that problem? As
@@ -634,7 +634,7 @@ You Know, unknown quantity, and water is going to be a real problem. So, and the
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
 
 [01:13:42] Edward A. Dames:  
-I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the the bird.
+I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the bird.
 
 [01:14:25] Art Bell:  
 Yes.
@@ -691,13 +691,13 @@ Well, I would think the people that know your track record, the people that you 
 That was an old boy network consisting of captains of industry that did contract the military-industrial complex. Yes, many government officials are or there are too many congressmen, and so there is there is some there is an audience for that kind of thing. Yes.
 
 [01:19:37] Art Bell:  
-What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watched the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the the beginning of this, I take it.
+What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watched the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the beginning of this, I take it.
 
 [01:20:07] Edward A. Dames:  
 Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very very serious conditions environmentally.
 
 [01:20:34] Art Bell:  
-I saw somebody ask you on on one of the programs that was on the videotape. I think
+I saw somebody ask you on one of the programs that was on the videotape. I think
 
 [01:20:39] Edward A. Dames:  
 That might have been on the Discovery Channel, The Real X Files, The True Story of America's Psychic
@@ -750,13 +750,13 @@ They can see the hot flame of a missile, and they can see other things that are 
 Right,
 
 [01:24:51] Edward A. Dames:  
-Signatures and and footprints of the type of activity that would lead to the signature, the setting up of the missile, the the things that are associated with that kind of a thing. Now we have a problem though, because once a missile is launched, it is extremely difficult to interdict that missile.
+Signatures and and footprints of the type of activity that would lead to the signature, the setting up of the missile, the things that are associated with that kind of a thing. Now we have a problem though, because once a missile is launched, it is extremely difficult to interdict that missile.
 
 [01:25:09] Art Bell:  
 Right,
 
 [01:25:10] Edward A. Dames:  
-We by the time we get around to doing it, we may or may not be able to intercept, and if we do, we don't know whether we're intercepting a decoy and wasting precious anti ballistic missile defenses against a decoy or the real thing. We have real problems there. So, what to do? What to do? If we see somebody allegedly gearing up to launch one, do we launch a first strike or preempt it? If someone is getting ready to launch a potential adversary is getting ready to launch a preemptive strike against the United States, and all indications to our intelligence community, our indications and warning communities say that that's going to happen, what do we do? Well, the answer is we we wait. We wait until we see the missile take off. Now, that means we have to have an effective anti missile, anti ballistic missile defense for the United States, or we have to do something else, and that something else is what goes on in Area 51. There is another way to to to defend or attempt to defend, which is almost. impossible against ballistic missiles once they go ballistic and once they enter the the Earth's atmosphere over North America, we really can't defend effectively against them. But there's something else that we can do if we can get to a missile launch site fast enough before an ICBM gets into the upper levels of the Earth's atmosphere. We can kill it there in the enemy's own country, in a potential adversary's own land. Now you have to move really fast to do that, and you run into all kinds of problems. But when people like Ben Rich and the Skunk Works back years ago got together to build some really esoteric devices, satellites and SR-71s and all kinds of wonderful things. They pulled together a group of very eclectic thinkers, brilliant engineers, who really didn't work well as a group. But if you really babysit these individuals and you're a good project manager, individuals, very brilliant engineers working together can come up with objects that, for all intents and purposes, appear to be alien. And that is in fact what's happening at Area 51. You're seeing the limits of our technical technological base being pushed, because people, these engineers, theoretically, can develop all kinds of things that can exceed most of our wildest dreams. But we're limited by our material sciences Predominantly, to what we can build, but still, when you build something that flies like a bat out of hell and it's coated with diamond-coated surfaces, very expensive, can move at levels of Mach eighteen, something very fast. You can take it off from the United States, where U.S. held territory, beyond the ground and in the area in the neighborhood of an ICBM that has just taken off, kill it, disable it, and come back home. That's what's going on there. This is the nation.
+We by the time we get around to doing it, we may or may not be able to intercept, and if we do, we don't know whether we're intercepting a decoy and wasting precious anti ballistic missile defenses against a decoy or the real thing. We have real problems there. So, what to do? What to do? If we see somebody allegedly gearing up to launch one, do we launch a first strike or preempt it? If someone is getting ready to launch a potential adversary is getting ready to launch a preemptive strike against the United States, and all indications to our intelligence community, our indications and warning communities say that that's going to happen, what do we do? Well, the answer is we we wait. We wait until we see the missile take off. Now, that means we have to have an effective anti missile, anti ballistic missile defense for the United States, or we have to do something else, and that something else is what goes on in Area 51. There is another way to defend or attempt to defend, which is almost. impossible against ballistic missiles once they go ballistic and once they enter the the Earth's atmosphere over North America, we really can't defend effectively against them. But there's something else that we can do if we can get to a missile launch site fast enough before an ICBM gets into the upper levels of the Earth's atmosphere. We can kill it there in the enemy's own country, in a potential adversary's own land. Now you have to move really fast to do that, and you run into all kinds of problems. But when people like Ben Rich and the Skunk Works back years ago got together to build some really esoteric devices, satellites and SR-71s and all kinds of wonderful things. They pulled together a group of very eclectic thinkers, brilliant engineers, who really didn't work well as a group. But if you really babysit these individuals and you're a good project manager, individuals, very brilliant engineers working together can come up with objects that, for all intents and purposes, appear to be alien. And that is in fact what's happening at Area 51. You're seeing the limits of our technical technological base being pushed, because people, these engineers, theoretically, can develop all kinds of things that can exceed most of our wildest dreams. But we're limited by our material sciences Predominantly, to what we can build, but still, when you build something that flies like a bat out of hell and it's coated with diamond-coated surfaces, very expensive, can move at levels of Mach eighteen, something very fast. You can take it off from the United States, where U.S. held territory, beyond the ground and in the area in the neighborhood of an ICBM that has just taken off, kill it, disable it, and come back home. That's what's going on there. This is the nation.
 
 [01:28:15] Art Bell:  
 I believe it. I believe it. This is
@@ -804,7 +804,7 @@ Yes, my vice president Jonina Dourif has has informed me of that a couple weeks 
 So it's underway, and that they claim they were toxically poisoned.
 
 [01:30:10] Edward A. Dames:  
-Now, yeah, the fuels are there's a mixture of two fuels actually. There's a spontaneous combustion. The Aurora, for instance, the the engines outside of the the craft after it gets to a certain modality of operation, and there are follow on vehicles that are more esoteric that used attempted the electrogravitational propulsion, those kind of things that people see hovering about the Area 51. All these are physics is physics, and and we'll build stuff that that can increase our capabilities to deliver this kind of Sunday punch because that threat's still very real out there. Aliens? Nope. Sorry. Are there extraterrestrials out and about? You bet, but not there at Area 51.
+Now, yeah, the fuels are there's a mixture of two fuels actually. There's a spontaneous combustion. The Aurora, for instance, the engines outside of the craft after it gets to a certain modality of operation, and there are follow on vehicles that are more esoteric that used attempted the electrogravitational propulsion, those kind of things that people see hovering about the Area 51. All these are physics is physics, and and we'll build stuff that that can increase our capabilities to deliver this kind of Sunday punch because that threat's still very real out there. Aliens? Nope. Sorry. Are there extraterrestrials out and about? You bet, but not there at Area 51.
 
 [01:30:50] Art Bell:  
 All right. I've got a series of questions posed by fax, and there's a lot of good ones here.
@@ -870,7 +870,7 @@ Yeah yeah, that was one of ours. That was one of our prototypes, and that was th
 There's a fellow down in Australia, Stan Deyo. I don't know if you know of Stan or have heard of him, but Stan says a lot of things about our craft, just like you're saying, that we have these things and have had them for a long time.
 
 [01:36:50] Edward A. Dames:  
-We take them off from one place and we land them somewhere else, just like we used to do with the SR-71. But we continue to to to buy in as as a populace to these conspiracy theories. I mean, I and and my vice president announced at a UFO Congress in in Germany that the Santilli alien is a hoax. It's a bag filled under pressure with a pump inside. Pressure's there so that when you cut it open, it looks like fluids are oozing out. You notice that there was no sound on the tapes. Actually, I have not seen these tapes. There's no sound because if there were, you hear the pump, the little pump that's pumping that keeping that bag pumped up.
+We take them off from one place and we land them somewhere else, just like we used to do with the SR-71. But we continue to buy in as as a populace to these conspiracy theories. I mean, I and and my vice president announced at a UFO Congress in in Germany that the Santilli alien is a hoax. It's a bag filled under pressure with a pump inside. Pressure's there so that when you cut it open, it looks like fluids are oozing out. You notice that there was no sound on the tapes. Actually, I have not seen these tapes. There's no sound because if there were, you hear the pump, the little pump that's pumping that keeping that bag pumped up.
 
 [01:37:28] Art Bell:  
 Huh. Fascinating.
@@ -888,7 +888,7 @@ Of the new solar system.
 Yes, about eight light years or a little bit away. We've
 
 [01:37:49] Edward A. Dames:  
-Begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
+Begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
 
 [01:38:27] Art Bell:  
 With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by humans who don't really want to live underground?
@@ -930,7 +930,7 @@ That that's what the study is.
 That's right.
 
 [01:40:00] Edward A. Dames:  
-It is one of the most fascinating projects I've ever been involved in. The jury's still out within our own ranks as to what's going on. But the answer to the question is yes. There's something that survives death. Our minds fluff off, however, which is an interesting development. When we remote view a dying person, we see the something split off that we call the soul, and we cannot track that. It's beyond our capabilities. We know of other places that have very strange life forms that we think might be where people are reconstructed, but we have no chain of custody. So we there's a there is a discontinuity between what leaves a a dying body and what we see in other places, which we suspect might be worlds where personalities are recreated.
+It is one of the most fascinating projects I've ever been involved in. The jury's still out within our own ranks as to what's going on. But the answer to the question is yes. There's something that survives death. Our minds fluff off, however, which is an interesting development. When we remote view a dying person, we see the something split off that we call the soul, and we cannot track that. It's beyond our capabilities. We know of other places that have very strange life forms that we think might be where people are reconstructed, but we have no chain of custody. So we there's a there is a discontinuity between what leaves a dying body and what we see in other places, which we suspect might be worlds where personalities are recreated.
 
 [01:40:50] Art Bell:  
 So there's a sort of dead zone to you.
@@ -948,7 +948,7 @@ Yo, hey yo.
 Welcome to the program, those of you who join at this hour, anything is possible tonight. Anything at all. Who knows? But then again, that's kind of the way I like it. Back now to Major Ed Dames. Major, you've affirmed we have a soul, and that when we die, you kind of lose track of it, as in a reentry period. And then it may be-is it your view that it is recycled, or do you have any thoughts on what occurs?
 
 [01:42:47] Edward A. Dames:  
-I don't have a lot of thoughts. It's a very difficult thing for us to do. It may seem odd that a military team would have applied itself under the the rubric of advanced training to this type of thing. But I was looking for really extreme challenges, and this was the most extreme one I could find.
+I don't have a lot of thoughts. It's a very difficult thing for us to do. It may seem odd that a military team would have applied itself under the rubric of advanced training to this type of thing. But I was looking for really extreme challenges, and this was the most extreme one I could find.
 
 [01:43:05] Art Bell:  
 Oh yes, it is the most extreme, the biggest question for mankind. All right, let's try this one out. Those who can look ahead and see big spikes ahead of us to the right, does such person dare look ahead to their own death?
@@ -1020,10 +1020,10 @@ Yes.
 Would you give people, and I'm sure that Keith is quickly linking to your site, but what is your web address again, please?
 
 [01:46:00] Edward A. Dames:  
-Our our web address is `www.transition-three-thousand.de`. That is the that is transition three thousand, and that that particular distribution channel deals exclusively with PSI TECH bulletins, reports, and studies. They'll be available quite shortly.
+Our web address is `www.transition-three-thousand.de`. That is the that is transition three thousand, and that that particular distribution channel deals exclusively with PSI TECH bulletins, reports, and studies. They'll be available quite shortly.
 
 [01:46:27] Art Bell:  
-All right. What about Tunguska? That must have been a big spike in the past. The the event that may have killed off the dinosaurs and a big transition point for Earth. Have you ever looked at that?
+All right. What about Tunguska? That must have been a big spike in the past. The event that may have killed off the dinosaurs and a big transition point for Earth. Have you ever looked at that?
 
 [01:46:44] Edward A. Dames:  
 Now Tunguska was in about 1906 or 8, if I'm not mistaken.
@@ -1164,7 +1164,7 @@ I have. Oh, I never said I did not have hope. I just said that we're going to be
 Earth changes, major earthquakes, that sort of thing. What do you see?
 
 [01:55:09] Edward A. Dames:  
-Beyond all that, humans are more durable. We go. We appear to undergo some changes. Humans appear on a couple of generations from now to be what we would call more durable. We are a little bit tougher. Thick skin, allegorically. terms of Earth changes, only what only what my company stands by, and that is again the high winds and and the the atmospheric geological geological changes that I've already talked about.
+Beyond all that, humans are more durable. We go. We appear to undergo some changes. Humans appear on a couple of generations from now to be what we would call more durable. We are a little bit tougher. Thick skin, allegorically. terms of Earth changes, only what only what my company stands by, and that is again the high winds and and the atmospheric geological geological changes that I've already talked about.
 
 [01:55:44] Art Bell:  
 And the babies.
@@ -1203,10 +1203,10 @@ Yes,
 This is not very entertaining, but it's very true. And the tools that we teach-that again, tax dollars paid for so many years of research and operations-it's a tool that can discern direct knowledge and truth. And we'll try to get that in the hand of as many young people as possible in the future.
 
 [01:58:02] Art Bell:  
-The the people who directed those tax dollars, if they heard this this morning, and I presume many of them did, are they they really upset with you for this?
+The people who directed those tax dollars, if they heard this this morning, and I presume many of them did, are they they really upset with you for this?
 
 [01:58:13] Edward A. Dames:  
-I think a couple may be and are already, but others like Stan Spill, Turner, former head of the CIA, would not be at all. We tend in our eleventh hour of life to to change. Oftentimes, I I have a little practical exercise. I move along to the moment just before I die, and I look back along to the left, and I ask myself at that point, problematically, is there anything I regret? And if I can find something I regret, then I make sure I take note of that, so I don't let it happen. I don't have any roads not taken that I regret not taking. That's a good exercise to do.
+I think a couple may be and are already, but others like Stan Spill, Turner, former head of the CIA, would not be at all. We tend in our eleventh hour of life to change. Oftentimes, I I have a little practical exercise. I move along to the moment just before I die, and I look back along to the left, and I ask myself at that point, problematically, is there anything I regret? And if I can find something I regret, then I make sure I take note of that, so I don't let it happen. I don't have any roads not taken that I regret not taking. That's a good exercise to do.
 
 [01:58:49] Art Bell:  
 So, in other words, the old saying is operative: live every day as though it was your last.
@@ -1281,7 +1281,7 @@ And
 That type of thing, all throughout history, isn't you know there's always doomsday. I'm not saying you're a doomsday prophet, but there's
 
 [02:07:12] Art Bell:  
-Always look. Yes, absolutely. The the answer is absolutely yes. I view it that way, but you know what?
+Always look. Yes, absolutely. The answer is absolutely yes. I view it that way, but you know what?
 
 [02:07:19] Caller 1 (Dan):  
 What?
@@ -1314,7 +1314,7 @@ Yeah, I believe that there's probably going to be big changes, but I believe the
 We may be just entering a period of time that which I call the quickening that will bring faster changes, bigger changes, and we may have been through these cycles before.
 
 [02:08:13] Caller 1 (Dan):  
-Yeah, it's true. The the second part, and I'll hang up and hopefully I can get your list answer to this. It revolves around the remote viewing. Yes. Have you done much research into it? I went on his page, and there's not everything is email, email, email.
+Yeah, it's true. The second part, and I'll hang up and hopefully I can get your list answer to this. It revolves around the remote viewing. Yes. Have you done much research into it? I went on his page, and there's not everything is email, email, email.
 
 [02:08:30] Art Bell:  
 Right, that's what I understand. There's a second site. Oh, I should have mentioned that. I just talked to Keith. I went
@@ -1813,7 +1813,7 @@ I wanted to. Uh huh. I just
 Couldn't get it all in. I mean, there
 
 [02:30:46] Caller 7 (Mike):  
-Were oh, I know. But that has a lot of that information in there, I believe, because what I was I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the about the Mars stuff, especially and the the way Martian civilization came to its demise.
+Were oh, I know. But that has a lot of that information in there, I believe, because what I was I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the about the Mars stuff, especially and the way Martian civilization came to its demise.
 
 [02:31:18] Art Bell:  
 Mm

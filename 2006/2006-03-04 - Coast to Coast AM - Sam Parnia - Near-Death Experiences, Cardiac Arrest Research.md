@@ -101,7 +101,7 @@ So, on subject with tonight's guest, the way I see it, there's like there's four
 Right. Right.
 
 [00:18:58] Caller 2:  
-The people that get the blood drained out of them, they're not having any NDEs. The people that have the cardiac arrest that do the DMT that that that do the deep meditation, they report the experience. So that leads me to believe that that perhaps you know there's some proof or some some truth to the fact that the the brain is acts as a computer, and if you shut the computer down through this, you know, draining of the blood and freezing the body to something, your computer doesn't work.
+The people that get the blood drained out of them, they're not having any NDEs. The people that have the cardiac arrest that do the DMT that that that do the deep meditation, they report the experience. So that leads me to believe that that perhaps you know there's some proof or some some truth to the fact that the brain is acts as a computer, and if you shut the computer down through this, you know, draining of the blood and freezing the body to something, your computer doesn't work.
 
 [00:19:28] Art Bell:  
 Now now now wait a minute. I, I don't know that I agree. I mean, where is your research showing? I'm familiar, certainly familiar with the people you're talking about, but how do you back up what you're saying with regard to they have not had NDES? Once again, top of the hour, a physician on NDES, and let me go back now to my caller. And I again, sir, what I was asking was how can you really be sure? I haven't read the reports one way or the other. Have have you on people who have undergone the kind of operation you were talking about,
@@ -164,7 +164,7 @@ Yes.
 We were both having cardiac arrest at the same time.
 
 [00:23:13] Art Bell:  
-Well, yeah. They don't put on those paddles unless your heart has stopped or gone into a rhythm that is so deadly that you know you're you're going to be dead anyway.
+Well, yeah. They don't put on those paddles unless your heart has stopped or gone into a rhythm that is so deadly that you know you're going to be dead anyway.
 
 [00:23:23] Caller 3:  
 Well, mine had stopped for they said like 14 seconds, and I heard them talking later about her when they medevac both of us.
@@ -254,7 +254,7 @@ Promoting the program.
 It's called the Chronicles of the Ambassador. I'm sci-fi, but I've been an avid watcher of the weather, and I have a feeling that before all this really super bizarre stuff, which is already gets a little thicker, we'll probably see a little heavier UFO activity.
 
 [00:27:04] Art Bell:  
-You think that the the climate change, the environment, is connected to the presence of others?
+You think that the climate change, the environment, is connected to the presence of others?
 
 [00:27:12] Caller 5:  
 Yes, I do. It's a big scope. I think, and we're at an evolutionary peak in our souls out here too, on this planet.
@@ -401,7 +401,7 @@ Okay, so it's kind of like a reset. In other words, start from zero.
 No, Mother Earth is a living being, and she has to rebuild and reconstruct and transform her body, just as we all do. We cleanse ourselves when we become ill and toxic for different reasons.
 
 [00:34:41] Art Bell:  
-All right. All right. Well, we're we're drifting here. I appreciate your call, and I appreciate the insights. And certainly, what he said could occur. I mean, there's ample evidence that the the earth. There are many who believe that the earth has been populated, then depopulated, right down to the you know the size of bacteria or smaller. And then life again appearing, and it may well have come and gone many times. So that reset that he talked about talked about. Well, you never know. First time caller line, you're on the air. Good morning.
+All right. All right. Well, we're drifting here. I appreciate your call, and I appreciate the insights. And certainly, what he said could occur. I mean, there's ample evidence that the earth. There are many who believe that the earth has been populated, then depopulated, right down to the you know the size of bacteria or smaller. And then life again appearing, and it may well have come and gone many times. So that reset that he talked about talked about. Well, you never know. First time caller line, you're on the air. Good morning.
 
 [00:35:16] Caller 7 (Eric):  
 Yeah, Art. My name's Eric. I'm in East Missoula, Montana.
@@ -488,7 +488,7 @@ I mean, obviously, I'm not going to be able to nail down what it is, it was a li
 You haven't heard anything like that from anybody else.
 
 [00:37:39] Art Bell:  
-Well, of course, I've I've heard a million stories of lights that, you know, suddenly disappear. Lights that are UFOs, unidentified flying or floating objects, or something. I've heard a million of those stories, but to call me and ask me what is it?
+Well, of course, I've heard a million stories of lights that, you know, suddenly disappear. Lights that are UFOs, unidentified flying or floating objects, or something. I've heard a million of those stories, but to call me and ask me what is it?
 
 [00:37:57] Caller 7 (Eric):  
 Yeah.
@@ -794,7 +794,7 @@ But you have to also bear in mind that that's done in a very controlled setting,
 Again, that's incredible. That's amazing. So the whole premise then of that Flatliners movie, even though fiction really is, can be supported.
 
 [01:03:07] Sam Parnia:  
-I think the concept of the movie was certainly fascinating, and certainly what they were trying to do was, you know, the idea was supported. Exactly was supported because if you stop somebody's heart and then you you're looking to see what they're experiencing, and it gives you an idea of what we're all going to experience at the end of our lives when our hearts do stop.
+I think the concept of the movie was certainly fascinating, and certainly what they were trying to do was, you know, the idea was supported. Exactly was supported because if you stop somebody's heart and then you're looking to see what they're experiencing, and it gives you an idea of what we're all going to experience at the end of our lives when our hearts do stop.
 
 [01:03:25] Art Bell:  
 Wow. Okay. Now you mentioned that there was a history. Of course, Dr. Raymond Moody, I've interviewed many times, and you mentioned that kind of like Roswell was the beginning of flying saucer reporting. That the beginning of real reporting on this subject was Dr. Moody's book, but clearly, this would have had to have been going on for all of mankind's existence, right?
@@ -890,7 +890,7 @@ And that's interesting because they actually come back and tell us very specific
 How does a doctor react when a patient it tells them?
 
 [01:12:13] Sam Parnia:  
-Completely bemused. Completely bemused. I had one of my colleagues who actually said to me, pulled me aside one day, said, "Look, I haven't told anybody this because it's just completely shaken me, and I cannot explain it, and I've just decided not to think about it anymore." And he described this whole scenario of how he had been involved in the resuscitation of a 30-year-old man who had had a flatline on his heart monitor and who they had thought had died, and they had stopped resuscitation and essentially, eventually, managed to get him back. And it was a very long story. But this gentleman came back a week later from the intensive care unit, met this colleague of mine, and told him in exact detail what he had done, what he had said during this this event. And if I just want to sort of point this fact out, that these are very interesting because we can't simply write these off as being hallucinations or illusions, because
+Completely bemused. Completely bemused. I had one of my colleagues who actually said to me, pulled me aside one day, said, "Look, I haven't told anybody this because it's just completely shaken me, and I cannot explain it, and I've just decided not to think about it anymore." And he described this whole scenario of how he had been involved in the resuscitation of a 30-year-old man who had had a flatline on his heart monitor and who they had thought had died, and they had stopped resuscitation and essentially, eventually, managed to get him back. And it was a very long story. But this gentleman came back a week later from the intensive care unit, met this colleague of mine, and told him in exact detail what he had done, what he had said during this event. And if I just want to sort of point this fact out, that these are very interesting because we can't simply write these off as being hallucinations or illusions, because
 
 [01:13:08] Art Bell:  
 Of course
@@ -947,7 +947,7 @@ And the problem is that I don't know about the case you're referring to, but cer
 Well, then there's one other thing that I would have brought up in protest to that example that they gave, and that that is that if you are on a table and you're dying, or excuse me, you're dead, and you float up above the ceiling, probably the very last thing you'd be interested in would be some number or some design or anything of the sort. You're going to be probably riveted on the fact that, hey, that's me down there dying. That's where your attention is going to be.
 
 [01:19:20] Sam Parnia:  
-That's that's a very valid point. I mean, certainly I have studied hundreds of cases of people who have had out of body and near death experiences, and it's very variable. I mean, some of them will tell you that they were watching themselves, but also they were watching things around the room, and they were just really intrigued as to what was happening. That was such a unusual phenomenon for them to be up there at the ceiling looking down that they were looking around. And some of them were only looking at themselves, and some of them will tell you that actually I just went straight through the ceiling. I didn't even, you know, had a glance, and then I went. So that's why, really, in order for this to work, we would have to look at, you know, over a thousand, maybe 1,500 cardiac arrest survivors, and then to try and see really what people describe and see if they can identify these hidden images and targets.
+That's a very valid point. I mean, certainly I have studied hundreds of cases of people who have had out of body and near death experiences, and it's very variable. I mean, some of them will tell you that they were watching themselves, but also they were watching things around the room, and they were just really intrigued as to what was happening. That was such a unusual phenomenon for them to be up there at the ceiling looking down that they were looking around. And some of them were only looking at themselves, and some of them will tell you that actually I just went straight through the ceiling. I didn't even, you know, had a glance, and then I went. So that's why, really, in order for this to work, we would have to look at, you know, over a thousand, maybe 1,500 cardiac arrest survivors, and then to try and see really what people describe and see if they can identify these hidden images and targets.
 
 [01:20:10] Art Bell:  
 Well, doctor, with the importance of this question, I mean, I started out the program saying I think it's got to be the biggest question of all for mankind. There is no bigger question than this: Is it all over when it's over, or is there something else? So, why has there not been more study? Why does it take somebody like Dr. Moody or yourself, or you know, a very few others? In other words, there's so little study of the death process itself and NDEs. Why? Why? Why?
@@ -1025,7 +1025,7 @@ Well, it's very interesting. What this lady told me is that she was accompanied 
 Well, I can imagine that it seems somewhat unfair in a way that some people have the opportunity to know that that's coming and correct their life, and most of us, on the other hand, certainly do not, except for whatever natural feelings might arise. I have interviewed over the years, doctor, a few people who have said that they went to hell. In other words, perhaps they judged themselves not worthy of the good side, and they actually went to hell in an NDE. It's a very sensitive, very controversial topic. How many have you talked to who have said that?
 
 [01:30:42] Sam Parnia:  
-I've I've spoken to a few people who've said that, but I have to point something out to you about that. The majority of people who have near-death experiences have very pleasant experiences, or at least I can say that the dying process seems to be pleasant for the majority of people.
+I've spoken to a few people who've said that, but I have to point something out to you about that. The majority of people who have near-death experiences have very pleasant experiences, or at least I can say that the dying process seems to be pleasant for the majority of people.
 
 [01:30:57] Art Bell:  
 Yes,
@@ -1349,7 +1349,7 @@ All right. Well, do you have a question for my guest?
 Well, yes. What is the? Are you familiar with the fact that there's been some scientific writings from the early 1700s that speak of a spiritual body and natural body, and that the spiritual body is what goes on; the natural body, of course, stays here. And there's a spiritual mind, a natural mind, and it's rather it's rather
 
 [01:59:59] Art Bell:  
-All right. Well, a lot of people, like this man, do believe, doctor, that there's, there's the the mind or the brain, and then there is a separate spiritual or consciousness that you just spoke about. Is that your belief?
+All right. Well, a lot of people, like this man, do believe, doctor, that there's, there's the mind or the brain, and then there is a separate spiritual or consciousness that you just spoke about. Is that your belief?
 
 [02:00:17] Sam Parnia:  
 Well, you see, historically, there has been the concept that there is a soul, and if you look back to, you know, whether philosophical literature or religious literature, essentially it's a concept that it's something that gives us life and that remains after we die. No one could probably describe in detail exactly what the nature of this this is, but it's a concept that we have that goes back generations and many many years, and in science today, what we're trying to understand is what is consciousness. Again, what is it that gives us life, that gives us our thoughts and our personality and who we are? And it may be that we're all describing the same concept. It's just that we're calling it different things.
@@ -1652,7 +1652,7 @@ Because, as you know, I'm sure, you know, when we see something and we experienc
 So if two people see a UFO, it's real.
 
 [02:22:28] Sam Parnia:  
-It's real for them. That's all we can say. That's that's the point. You know, if if for example I say that I saw my mother, even that's real for me. It's difficult for anybody else to say whether it was really real or not. I just want to also point out that we're also limited in terms of understanding the reality of the world around us. We're very much limited by the apparatus that we have. In other words, the brain. Our brain is tuned to being able to take data and information in a 3D way. We know that there are more than three dimensions out in the universe. Science has shown that, but our brain, our computer, however you want to think of it, is limited in the way that it can take information, and so are all our senses. Our eyes can only see within a certain limited amount. Our ears are the same limited. So, what we do to compensate for that is we devise instruments, we build microscopes, we build telescopes to be able to see beyond what we can normally see with the naked eye.
+It's real for them. That's all we can say. That's the point. You know, if if for example I say that I saw my mother, even that's real for me. It's difficult for anybody else to say whether it was really real or not. I just want to also point out that we're also limited in terms of understanding the reality of the world around us. We're very much limited by the apparatus that we have. In other words, the brain. Our brain is tuned to being able to take data and information in a 3D way. We know that there are more than three dimensions out in the universe. Science has shown that, but our brain, our computer, however you want to think of it, is limited in the way that it can take information, and so are all our senses. Our eyes can only see within a certain limited amount. Our ears are the same limited. So, what we do to compensate for that is we devise instruments, we build microscopes, we build telescopes to be able to see beyond what we can normally see with the naked eye.
 
 [02:23:29] Art Bell:  
 Right.
@@ -1694,7 +1694,7 @@ I'm sure that in theory, of course, yes. The answer to that question is yes. Tha
 Well, I think that it may be, and it's probably worth investigation. But again, I understand your narrow field. Caller, I'm sorry. Anything else?
 
 [02:28:07] Caller 14 (Susan):  
-Yeah, I would just sort of like to comment on my own experience, and that's that. I do believe that consciousness exists in a place other, in addition to existing in the mind and being measurable in the mind. That it it's also felt in the seat of the soul, and that that's the part that we talk about that that continues on. My own personal experience is that you know I saw lots of things that you know family members that I knew were related to me but had no idea who they were in tunnels saw and you know had communication with my grandmother and something you know much greater than me behind her at the same time that forever changed my life. And when I listen to you know trying to approach it from a scientific point of view, and while I understand your guest is a clinician, what I'd like to tell you from my own personal experience is that I don't know that I could ever have understood it with my mind, but I certainly understand it with my soul.
+Yeah, I would just sort of like to comment on my own experience, and that's that. I do believe that consciousness exists in a place other, in addition to existing in the mind and being measurable in the mind. That it's also felt in the seat of the soul, and that that's the part that we talk about that that continues on. My own personal experience is that you know I saw lots of things that you know family members that I knew were related to me but had no idea who they were in tunnels saw and you know had communication with my grandmother and something you know much greater than me behind her at the same time that forever changed my life. And when I listen to you know trying to approach it from a scientific point of view, and while I understand your guest is a clinician, what I'd like to tell you from my own personal experience is that I don't know that I could ever have understood it with my mind, but I certainly understand it with my soul.
 
 [02:29:21] Art Bell:  
 I've got you. I've got you. And on that note, doctor, we're out of time. But boy, what a guest you have been! What happens when we die? Is the name of the book. You should go find it on Amazon or wherever you can find it. What happens when we die? By Doctor Sam Parnia, doctor. I want to thank you for being here. Just a terrific guest.

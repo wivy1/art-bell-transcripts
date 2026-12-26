@@ -2741,7 +2741,7 @@ Sure,
 People do talk about it.
 
 [02:30:04] Art Bell:  
-Well, we love our monsters, as I said earlier. We really like our monsters, and Americans like their monsters. And I must admit that I'm no different. I, I'm fascinated by monsters, and so we talk about monsters. And now, all of a sudden, in modern day America, figures along with everything else, we appear to have a monster.
+Well, we love our monsters, as I said earlier. We really like our monsters, and Americans like their monsters. And I must admit that I'm no different. I'm fascinated by monsters, and so we talk about monsters. And now, all of a sudden, in modern day America, figures along with everything else, we appear to have a monster.
 
 [02:30:44] Art Bell:  
 Now, hopefully, you heard the earlier part of the show and all that made sense to you. If not, well, west of the Rockies, you're on the air.

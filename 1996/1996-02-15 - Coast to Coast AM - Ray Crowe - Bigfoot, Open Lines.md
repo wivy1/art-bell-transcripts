@@ -33,7 +33,7 @@ And they took me out into the field, and right off the bat, I was finding things
 You mean they thought you thought they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
-Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
+Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
 
 [00:08:23] Art Bell:  
 Who chose? They chose the location, right?
@@ -634,7 +634,7 @@ I
 Talk to your guest tomorrow night and say, hey, you know, what's going on in Washington?
 
 [01:25:47] Art Bell:  
-Well, you can depend on it. And as I said, I spent 30 minutes. Imagine 30 minutes with the program manager of HAARP on on the phone, and I hit him with that and a lot more, and I was not pleased with the responses I got. And that's why Nick Begich, Dr. Begich is going to be here tomorrow night. So it's coming.
+Well, you can depend on it. And as I said, I spent 30 minutes. Imagine 30 minutes with the program manager of HAARP on the phone, and I hit him with that and a lot more, and I was not pleased with the responses I got. And that's why Nick Begich, Dr. Begich is going to be here tomorrow night. So it's coming.
 
 [01:26:09] Caller 4 (John):  
 So you're going to be talking to him about your conversation and different things Yes. Great, and what? And then
@@ -869,7 +869,7 @@ And I want to get on Charlie's case a little bit too, if I could.
 Oh, I'm always open for that.
 
 [01:43:06] Caller 8 (Duke):  
-First thing I want to say is that boy, you can really tell that that Pat has him scared. He's got all all the liberals scared, and I was actually informed probably about a week ago that this this news was going to come out this week by on a local talk show by one of our representatives down there in Washington.
+First thing I want to say is that boy, you can really tell that that Pat has him scared. He's got all all the liberals scared, and I was actually informed probably about a week ago that this news was going to come out this week by on a local talk show by one of our representatives down there in Washington.
 
 [01:43:24] Art Bell:  
 Look, I'm telling you, it's only the beginning. Oh, sure. Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.
@@ -1598,7 +1598,7 @@ Yeah.
 Is the FBI crawling all over that
 
 [02:24:45] Caller 19 (Dave):  
-Scene. Yeah, they're crawling all over everybody that's have anybody that had anything to do with any of the workers or anything. They've even interviewed me. So the only thing that they know for a fact is that two of the hydraulic level levers on on the main switching coming into the into the in the train yard had been tampered with, and that's confirmed. And they're also relating to the this is this is this is a second you know incident.
+Scene. Yeah, they're crawling all over everybody that's have anybody that had anything to do with any of the workers or anything. They've even interviewed me. So the only thing that they know for a fact is that two of the hydraulic level levers on the main switching coming into the into the in the train yard had been tampered with, and that's confirmed. And they're also relating to the this is this is this is a second you know incident.
 
 [02:25:19] Art Bell:  
 Well, second major one that's caught the press is
@@ -1610,7 +1610,7 @@ In the last two weeks, right? And this it has been confirmed that they're just t
 Sure.
 
 [02:25:59] Caller 19 (Dave):  
-And nobody really has a whole lot to to offer to it, but they're tearing it apart. They're really tearing it apart.
+And nobody really has a whole lot to offer to it, but they're tearing it apart. They're really tearing it apart.
 
 [02:26:09] Art Bell:  
 Well, I think it's horrendously sad.
@@ -1868,7 +1868,7 @@ It would be. The main point is I wanted to separate childbearing from living tog
 Well, I do, but that's the left. I do, but see, then that makes my point that the moment we begin moving off the road that we're on now, there is not going to be an end to it, but maybe there'll be an end to us.
 
 [02:39:28] Caller 22 (Mike):  
-Well, what what would be the? If I think it would add responsibility to to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
+Well, what what would be the? If I think it would add responsibility to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
 
 [02:39:59] Art Bell:  
 To them. Ah, I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
@@ -1910,7 +1910,7 @@ And it showed a clip of one of the mothers of two of the children that were kill
 Right.
 
 [02:41:49] Caller 23 (Cole):  
-And this mother and her father expressed some suspicion that they saw that morning before the bombing took place bomb squads in the area, ready, and I-I'd never seen that before. Well,
+And this mother and her father expressed some suspicion that they saw that morning before the bombing took place bomb squads in the area, ready, and I'd never seen that before. Well,
 
 [02:42:06] Art Bell:  
 Maybe you know, there's a lot of things here that we don't know about the Oklahoma bombing. There may have been some sort of warning issued up that we don't even know about, and if there was, you know, there's going to be a bomb or whatever is somebody would say. There are frequently things like that done before bombings. Maybe they were alerted.

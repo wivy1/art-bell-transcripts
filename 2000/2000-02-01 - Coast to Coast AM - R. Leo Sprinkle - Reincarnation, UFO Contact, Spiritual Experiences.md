@@ -401,7 +401,7 @@ Yeah, there was one time at a Halloween celebration here in Laramie, a couple wh
 That's right. It it has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about it.
 
 [00:47:28] R. Leo Sprinkle:  
-Yes, I've had that experience many times when I started talking about my my own UFO experiences with other researchers. Where they would say, " Oh, Leo, don't talk about that." So because you lose your credibility, and I think, well, which is more important, credibility or integrity? And I think that our whole society is going through that struggle now.
+Yes, I've had that experience many times when I started talking about my own UFO experiences with other researchers. Where they would say, " Oh, Leo, don't talk about that." So because you lose your credibility, and I think, well, which is more important, credibility or integrity? And I think that our whole society is going through that struggle now.
 
 [00:47:49] Art Bell:  
 Credibility or integrity? Yeah, I guess it really does. It really does come down to that, doesn't it? Yes,
@@ -446,7 +446,7 @@ Yes. Well, that alluded, of course, at the end to the concept of a federation of
 And wasn't it marvelous that the scientist came back only with her experience, and she didn't have any physical evidence?
 
 [00:51:04] Art Bell:  
-That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
+That's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
 
 [00:51:18] R. Leo Sprinkle:  
 That's incredible. Absolutely. And this is this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
@@ -990,7 +990,7 @@ Professor Kaku seems to be imbued with the concept that if we survive the discov
 Yeah, Carl Sagan and others talked about the possibility that an adolescent humanity can graduate to a higher level, so that we're less among ourselves, and less likely to take weapons out into space. And some people argue that if we do that, then we would be recognized as eligible for membership in the federation. My own personal view is that we're already members, just like a kid can be a member of a family, but all the relatives are hoping the kid will grow up and not get into too much trouble, and gradually become a productive and reasonable citizen in the community. And
 
 [01:43:59] Art Bell:  
-I, I'd be willing to bet you money, Doctor, that we already have weapons in space.
+I'd be willing to bet you money, Doctor, that we already have weapons in space.
 
 [01:44:04] R. Leo Sprinkle:  
 Yeah, yeah. And I, and I'm hoping that those who are dealing this will get the same kind of feeling that the astronauts do when they go into space. that they see, look back and see the wonder of the planet, and saying, you know, are we just about to destroy other beautiful planets? Ingo Swann in his book Penetration describes the seeing structures on the moon, and others have talked about structures on Mars. I suspect that there's a huge community, and I'm hoping that we'll become eligible for joining that community formally. And that's why I'm a health nut. I keep in shape. I want to be around to see if formal recognition, public announcement, actually occurs.

@@ -1022,7 +1022,7 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
+Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
 
 [01:33:51] Art Bell:  
 Do you know what he's talking about, Joyce?
@@ -1409,4 +1409,4 @@ Brother.
 This is not a positive thing to talk about in the military. I will warn you if you're active duty, do not go in and talk to your commander about it tomorrow morning. In fact.
 
 [01:56:38] Art Bell:  
-Or you're going to end up getting separated, Joyce. We're out of time. You, you've been wonderful, Joyce, staying awake with us this long, and we'll probably end up doing another show, Joyce. Thank you and good luck. Thank you. Godspeed. Take care. That's it. We'll be back with open lines. I'm Art Bell. And this is CBC.
+Or you're going to end up getting separated, Joyce. We're out of time. You've been wonderful, Joyce, staying awake with us this long, and we'll probably end up doing another show, Joyce. Thank you and good luck. Thank you. Godspeed. Take care. That's it. We'll be back with open lines. I'm Art Bell. And this is CBC.

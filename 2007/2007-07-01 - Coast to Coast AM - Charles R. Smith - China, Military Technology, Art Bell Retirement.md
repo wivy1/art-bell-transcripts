@@ -476,7 +476,7 @@ There's a very good possibility. We nearly did in '96. The there was an American
 I do recall, yes.
 
 [00:59:00] Charles R. Smith:  
-Right, we sent a carrier battle group. The Chinese mustered their nuclear submarines. There was a general alert. There were words exchanged. The reality of the situation is is that the the question becomes who's in charge here, and that's where we have this problem with the supplies to the Taliban. Is this a a decision that's being made at Chinese Army headquarters, or is it actually being?
+Right, we sent a carrier battle group. The Chinese mustered their nuclear submarines. There was a general alert. There were words exchanged. The reality of the situation is is that the question becomes who's in charge here, and that's where we have this problem with the supplies to the Taliban. Is this a decision that's being made at Chinese Army headquarters, or is it actually being?
 
 [00:59:29] Art Bell:  
 All right, Charles, tell you what, hold it right there. We'll be right back. We've got a break at the half hour point from the High Desert. I'm Art Bell. Ah, ABBA. Good evening, everybody. My guest is Charles R. Smith, and we're talking about China right now, what they're doing, selling weapons to the Taliban, and actually a lot more. We'll get to that. So Charles, back with us in a moment. Now here's another very serious question, Charles. Do you believe that China Is is selling weapons and materials to terrorists who are using them inside the United States or or will be?
@@ -719,7 +719,7 @@ No, actually, all it would do would be kill several hundred million Chinese usel
 Well, no. Well, no. The targeting we would do would be military first.
 
 [01:17:08] Charles R. Smith:  
-The the only deterrent right now, when you're looking at the Chinese government, is not will fry your cities with all your people in them is we will fry you, your pets, your family personally. We will take out your front yard. We'll take out your summer home. We'll take out your girlfriend as well.
+The only deterrent right now, when you're looking at the Chinese government, is not will fry your cities with all your people in them is we will fry you, your pets, your family personally. We will take out your front yard. We'll take out your summer home. We'll take out your girlfriend as well.
 
 [01:17:32] Art Bell:  
 What? Listen, if they if they if they were to set off a nuclear weapon, if the Chinese government set off a nuclear weapon in in in Los Angeles by whatever means, I can assure you, their infrastructure would be gone, their government would be gone, many of their important cities would be gone. It would be suicide, and I do not believe the Chinese are suicidal, Charles.
@@ -773,7 +773,7 @@ Right. If an American general made a similar statement, well, let's see that he 
 Listen, if if the Chinese attacked Los Angeles, I can assure you, Charles, there wouldn't be talk. There would be action, and it would it would decapitate the Chinese political establishment. It would decapitate and destroy the Chinese military. It would take out their infrastructure, and it would take out cities. It would be suicide.
 
 [01:22:27] Charles R. Smith:  
-Now let's put this into the the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon in low-altitude space, say over one of our carrier battle groups in the Pacific?
+Now let's put this into the actual context of where combat would take place. Would we, on the other hand, strike at one of their cities if they, say, detonated a nuclear weapon in low-altitude space, say over one of our carrier battle groups in the Pacific?
 
 [01:22:44] Art Bell:  
 Same deal.
@@ -782,7 +782,7 @@ Same deal.
 We
 
 [01:22:47] Art Bell:  
-Same deal. We'd we'd take out their infrastructure. We'd take out their military. We'd decapitate them.
+Same deal. We'd take out their infrastructure. We'd take out their military. We'd decapitate them.
 
 [01:22:53] Charles R. Smith:  
 The problem with doing that is again when we're looking at things like the DF-31. We help them design and build that by selling them advanced U.S. technology, radiation-hardened computer chip technology in the 1990s. If we retaliate to destroy mainland targets with nuclear weapons, they will be left with no alternative but to fire what they've got. Use it or lose it.
@@ -1019,7 +1019,7 @@ That's how you win.
 Okay.
 
 [01:45:38] Charles R. Smith:  
-We've been going unmanned for quite some time. Look at the the political differences, for example, during the Clinton administration, instead of sending manned pilots to attack targets, we sent cruise missiles. If something goes wrong, what do they capture? A piece of junk on the ground. Do they have a live pilot that they can parade around and hold captive?
+We've been going unmanned for quite some time. Look at the political differences, for example, during the Clinton administration, instead of sending manned pilots to attack targets, we sent cruise missiles. If something goes wrong, what do they capture? A piece of junk on the ground. Do they have a live pilot that they can parade around and hold captive?
 
 [01:46:04] Art Bell:  
 That's right.
@@ -1043,7 +1043,7 @@ Well, that's one of those little things that not a lot of people pay attention t
 Right. It is a very interesting concept. One question: How do we? How do we assure other countries around the world that you know what we're obviously launching in an ICBM trajectory is not a nuclear weapon aimed at them.
 
 [01:48:54] Charles R. Smith:  
-Two ways: one, their computers, if they see it, along with their radar, will probably know where the target is within the first 15 minutes. Because once you get to the the apex of the ballistic flight, it's pretty much a done deal. So they'll know: a, this isn't heading for downtown Moscow; two, they're not going to be coming from the regular ICBM sites. So you're not going to be seeing a thousand Minutemen climbing into the air.
+Two ways: one, their computers, if they see it, along with their radar, will probably know where the target is within the first 15 minutes. Because once you get to the apex of the ballistic flight, it's pretty much a done deal. So they'll know: a, this isn't heading for downtown Moscow; two, they're not going to be coming from the regular ICBM sites. So you're not going to be seeing a thousand Minutemen climbing into the air.
 
 [01:49:21] Art Bell:  
 You do you do see the concern there, though, right?
@@ -1079,7 +1079,7 @@ Well, in this case, he was looking at a. The Norwegians sent a sounding rocket u
 What a story!
 
 [01:51:11] Charles R. Smith:  
-The the flip to that is, if we're aiming one at the Taiwan Straits, or if we're aiming it at downtown Islamabad, or if we're aiming it in Afghanistan or Iraq or Iran, you're not likely to see the Chinese or the Russians do something.
+The flip to that is, if we're aiming one at the Taiwan Straits, or if we're aiming it at downtown Islamabad, or if we're aiming it in Afghanistan or Iraq or Iran, you're not likely to see the Chinese or the Russians do something.
 
 [01:51:33] Art Bell:  
 No.
@@ -1109,7 +1109,7 @@ Actually, if there is any answer to it, it's very highly classified. Keep in min
 Well, sure, but you don't you don't know the answer to it then.
 
 [01:55:22] Charles R. Smith:  
-No, I would suspect that there were some intercepts that were successful because we can see the results. I do know that there were some where we didn't even detect the incoming, and the results were terrible. When you look at Gulf II, on the other hand, the Patriot did perform. PAC-3 performed very nicely. In fact, it performed a little too good. In the case of one British Tornado and one F-18 Hornet, neither one was able to get away from a PAC-3 that was fired at them. So we had a little problem identifying our own guys in the region. The SM three, on the other hand, you know, it's different build, different designer. The Navy has been doing this for quite some time because they have to defend warships. So this is not something that's easy or you can do just overnight. You can build the missiles, but you got to train the guys. The the navy, on the other hand, sits out and fires these things all the time. They train their personnel twenty four seven when they're on it, so that's the whole different ball game. The U S. based interceptors, we've had an on and off success with them. They're better than nothing, frankly. I would rather have something in comparison to just sitting here going, "Give me one right in the face." You are going to see them based down in California. You are going to see them based in Alaska. There is a very good chance that we may end up seeing some of them based on in Guam. Right now, there's obviously a big controversy with Putin about basing a couple about ten or twelve of them out in Eastern Europe. And
+No, I would suspect that there were some intercepts that were successful because we can see the results. I do know that there were some where we didn't even detect the incoming, and the results were terrible. When you look at Gulf II, on the other hand, the Patriot did perform. PAC-3 performed very nicely. In fact, it performed a little too good. In the case of one British Tornado and one F-18 Hornet, neither one was able to get away from a PAC-3 that was fired at them. So we had a little problem identifying our own guys in the region. The SM three, on the other hand, you know, it's different build, different designer. The Navy has been doing this for quite some time because they have to defend warships. So this is not something that's easy or you can do just overnight. You can build the missiles, but you got to train the guys. The navy, on the other hand, sits out and fires these things all the time. They train their personnel twenty four seven when they're on it, so that's the whole different ball game. The U S. based interceptors, we've had an on and off success with them. They're better than nothing, frankly. I would rather have something in comparison to just sitting here going, "Give me one right in the face." You are going to see them based down in California. You are going to see them based in Alaska. There is a very good chance that we may end up seeing some of them based on in Guam. Right now, there's obviously a big controversy with Putin about basing a couple about ten or twelve of them out in Eastern Europe. And
 
 [01:57:13] Art Bell:  
 I'm glad you brought up Putin. Are we going to? Do you think we're going to come to political peace with Russia?
@@ -1496,7 +1496,7 @@ Yes, I do. `softwar.net`.
 S O F T W A, war, W A R dot net. Right.
 
 [02:29:58] Charles R. Smith:  
-Yeah. The the objective there is with information, you can do a lot more damage in many cases than with bombs.
+Yeah. The objective there is with information, you can do a lot more damage in many cases than with bombs.
 
 [02:30:06] Art Bell:  
 Well, that's true.

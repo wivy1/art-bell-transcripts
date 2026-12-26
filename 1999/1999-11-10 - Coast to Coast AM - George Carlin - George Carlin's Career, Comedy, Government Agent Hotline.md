@@ -7,7 +7,7 @@
 [00:00:23] Art Bell:  
 From the High Desert and the great American Southwest, I bid you all good evening and/or good morning, as the case may be, and welcome to another edition of whatever it is we do here at night. And it's nearly different every night. From the Tahitian and Hawaiian island chains in the west, ah, those islands to dream about. To the islands to dream about in the east, the Caribbean, the U.S. Virgin Islands. I'm going to get out there too. South into South America, north all the way to the pole, and worldwide, everywhere else in the world, on the internet, thanks to Broadcast.com, and of course the Intel Corporation for the amazing G2 program, or is it now G7? I may not even have the right one. Someone said it's G7 now. I don't know. I thought it was G2. Anyway, whatever it is, you can go to my website and download it for free. We've got a link where you can download it for free. Put it into your computer. Come back to my website. Click on streaming video, or watch the show, or whatever it is they've got up there, and you can actually watch the show and hear it at the same time. It is an amazing technology, and so between Broadcast.com and the Intel Corporation, why here we are live in almost TV. So, what the hell happened to the EgyptAir Flight 990?
 
-I thought it was a thrust reverser, and so did everybody else at first, because it's almost impossible to imagine what else could bring an airliner in 36 seconds from 33,000 feet to the sea. And I still don't understand. Short of a thrust reverser deploying in flight, what could do that? An explosion, maybe. Maybe. What did we learn today? The first sign of anything abnormal aboard that flight came when the autopilot disconnected, not long after the plane began what should have been a long period of cruise flight. In other words, they were up at altitude. This is the first bit of information from the plane's flight data recorder. NTSB Chairman Jim Hall said that eight seconds after the autopilot disconnected, the New York to Cairo flight begins what appears to be a controlled descent. That's controlled, from thirty-three thousand to about nineteen thousand feet, the recorder stopped shortly thereafter, and the final five to ten seconds of information — critical, of course — are being analyzed now. Ed Crawley, head of the aeronautics and astronautics department at the Massachusetts Institute of Technology, called such a descent extraordinary. He said, "You would not leave altitude unless you are told to do so, there is an air emergency, or whatever." That's basic piloting, he said. It means he had some kind of emergency that so distracted him, he didn't push the button on the control stick so he could talk to air traffic control. Barry Trotter, a former NTSB senior investigator and commercial airline pilot, said the cockpit crew could have had a rapid decompression problem that would cause a pilot to descend without air traffic control permission. Okay. That much I can buy. In pushing the plane down to a lower altitude so those aboard could breathe, the pilots maybe didn't get their masks on in time, causing them to pass out. At that point, he said, no one would have been flying the plane. Perhaps explaining why it suddenly lurched as it did for up for eight thousand feet and then went falling to sixteen thousand feet. He dashed speculation. The plane's initial plunge was caused by a problem with a thrust reverser. You would not have seen a controlled a descent in that situation. So, you know what? We don't know what the hell happened to this airplane, do we? We have no idea what happened. We're back to ground zero, and the flight data recorder, unless the last five seconds have the answer, has told us essentially nothing. The president has made a statement about Y2K. An interesting statement, actually, that banks, air travel, and other vital systems would sail into the new year. But his Y2K chief warned that up to half the country's 911 emergency services may be unprepared. Now, I have a little bit of a problem with what the president said, don't you? He said, "I am therefore confident the Y2K problem therefore will not put the savings or the safety of the American people at risk." Now, what do they mean by safety? They're saying only fifty percent of America's 911 systems are compliant. That's one half. Now, what do they mean by safety? What did the president mean by safety? If half of our 911 systems are not compliant and not ready, doesn't that have something to do with safety? Majority of the states are pretty much Y2K compliant, with some exceptions. Alabama, I think, is about fifty-two percent, and then there are a few in between. The majority are claiming compliance. Otherwise, my take on what's going to happen, and I'm I'm now giving it really I haven't before. I've begun to mention that I believe in the last couple of weeks. But I think there will not be anything dramatic, save perhaps power outages. You know, as the strike of midnight comes, the next thousand years begins. As I know, there's a lot of argument about that, but for the sake of the Y2K discussion, let's stay here for a moment. All right, stroke of midnight, year two thousand Y2K problem. A lot of embedded chips. There might be a power problem. Other than that, I don't think there's going to be a lot that's going to happen at the stroke of. However, I do think there's going to be widespread disruption in small and medium and a few large businesses. Economic disruption beginning on the first business day of the new thousand years. Now, why do I think that? Because I know of a number of small companies that have relatively large databases. I mean, hundreds of thousands of customers and that sort of thing, and I happen to know that a lot of the databases are not compliant, and they're not going to find out until somebody does some simple little operation, like a delete or adding a name or changing some field, when they go back to work, and then all of a sudden, computers are going to be down. That's what I think. With regard to what the president said, I think he's largely correct that most of the big stuff is going to work, but you know, the way they were saying it on CNN, I somewhat object to. In other words,
+I thought it was a thrust reverser, and so did everybody else at first, because it's almost impossible to imagine what else could bring an airliner in 36 seconds from 33,000 feet to the sea. And I still don't understand. Short of a thrust reverser deploying in flight, what could do that? An explosion, maybe. Maybe. What did we learn today? The first sign of anything abnormal aboard that flight came when the autopilot disconnected, not long after the plane began what should have been a long period of cruise flight. In other words, they were up at altitude. This is the first bit of information from the plane's flight data recorder. NTSB Chairman Jim Hall said that eight seconds after the autopilot disconnected, the New York to Cairo flight begins what appears to be a controlled descent. That's controlled, from thirty-three thousand to about nineteen thousand feet, the recorder stopped shortly thereafter, and the final five to ten seconds of information — critical, of course — are being analyzed now. Ed Crawley, head of the aeronautics and astronautics department at the Massachusetts Institute of Technology, called such a descent extraordinary. He said, "You would not leave altitude unless you are told to do so, there is an air emergency, or whatever." That's basic piloting, he said. It means he had some kind of emergency that so distracted him, he didn't push the button on the control stick so he could talk to air traffic control. Barry Trotter, a former NTSB senior investigator and commercial airline pilot, said the cockpit crew could have had a rapid decompression problem that would cause a pilot to descend without air traffic control permission. Okay. That much I can buy. In pushing the plane down to a lower altitude so those aboard could breathe, the pilots maybe didn't get their masks on in time, causing them to pass out. At that point, he said, no one would have been flying the plane. Perhaps explaining why it suddenly lurched as it did for up for eight thousand feet and then went falling to sixteen thousand feet. He dashed speculation. The plane's initial plunge was caused by a problem with a thrust reverser. You would not have seen a controlled a descent in that situation. So, you know what? We don't know what the hell happened to this airplane, do we? We have no idea what happened. We're back to ground zero, and the flight data recorder, unless the last five seconds have the answer, has told us essentially nothing. The president has made a statement about Y2K. An interesting statement, actually, that banks, air travel, and other vital systems would sail into the new year. But his Y2K chief warned that up to half the country's 911 emergency services may be unprepared. Now, I have a little bit of a problem with what the president said, don't you? He said, "I am therefore confident the Y2K problem therefore will not put the savings or the safety of the American people at risk." Now, what do they mean by safety? They're saying only fifty percent of America's 911 systems are compliant. That's one half. Now, what do they mean by safety? What did the president mean by safety? If half of our 911 systems are not compliant and not ready, doesn't that have something to do with safety? Majority of the states are pretty much Y2K compliant, with some exceptions. Alabama, I think, is about fifty-two percent, and then there are a few in between. The majority are claiming compliance. Otherwise, my take on what's going to happen, and I'm now giving it really I haven't before. I've begun to mention that I believe in the last couple of weeks. But I think there will not be anything dramatic, save perhaps power outages. You know, as the strike of midnight comes, the next thousand years begins. As I know, there's a lot of argument about that, but for the sake of the Y2K discussion, let's stay here for a moment. All right, stroke of midnight, year two thousand Y2K problem. A lot of embedded chips. There might be a power problem. Other than that, I don't think there's going to be a lot that's going to happen at the stroke of. However, I do think there's going to be widespread disruption in small and medium and a few large businesses. Economic disruption beginning on the first business day of the new thousand years. Now, why do I think that? Because I know of a number of small companies that have relatively large databases. I mean, hundreds of thousands of customers and that sort of thing, and I happen to know that a lot of the databases are not compliant, and they're not going to find out until somebody does some simple little operation, like a delete or adding a name or changing some field, when they go back to work, and then all of a sudden, computers are going to be down. That's what I think. With regard to what the president said, I think he's largely correct that most of the big stuff is going to work, but you know, the way they were saying it on CNN, I somewhat object to. In other words,
 
 [00:09:06] Art Bell:  
 well, you can stop storing food, and you can stop storing water, and worrying about this or that, because the president says it's going to be okay. He says we're going to be safe. And right away, when I have to read in the same story that half of the 911 systems are not ready, I wonder what do you suppose the president means by safety? If that's not in the category of safety, then what is? Interesting story from Time.com. It's all about sex. Will we still need to have sex in the 21st century? Shortly into the 21st century, they're saying no. We will not need to have sex. Yes, we no doubt will, for the pleasure aspect of it. Continue to engage in that oldest. What if that's the oldest human function?
@@ -121,7 +121,7 @@ Well, Bill Clinton-you know-I only want to talk about Bill Clinton. That's a who
 Don't you think, though? Listen, even though you're a trucker and you're out in the middle of nowhere and you're on a cell phone, don't you think they could track you down?
 
 [00:27:19] Caller 2:  
-Well, I'm sure they could if they really wanted to, but there's there's many of us that's got out.
+Well, I'm sure they could if they really wanted to, but there's many of us that's got out.
 
 [00:27:24] Art Bell:  
 Yeah, but speaking out this way about the one thing that could could have got you killed.
@@ -757,7 +757,7 @@ You do sound like a government agent.
 Well, Art, I certainly am, and I can indeed send you an email to authenticate. And I also, off the air, I can give you the exact name of my office, and you can call the published number, and that will indeed verify I am who I say I am.
 
 [01:07:51] Art Bell:  
-No, I'm, I'm believing it now. What about earlier today? I realize this may be above your head, but our president said basically that the savings and the safety of the American people with regard to Y2K are going to be okay, no problems, said he.
+No, I'm believing it now. What about earlier today? I realize this may be above your head, but our president said basically that the savings and the safety of the American people with regard to Y2K are going to be okay, no problems, said he.
 
 [01:08:11] Caller 7:  
 You know, I have no true knowledge. I just have my own opinion.
@@ -1042,7 +1042,7 @@ It's
 An ugly thought.
 
 [01:26:26] George Carlin:  
-And their bodies smell like it. I don't mean to be disgusting. I just mean that they have a kind of a body odor that's that's really I think more more noticeable.
+And their bodies smell like it. I don't mean to be disgusting. I just mean that they have a kind of a body odor that's really I think more more noticeable.
 
 [01:26:34] Art Bell:  
 Beefy.
@@ -1078,7 +1078,7 @@ Oh, sure. I was a class clown.
 Yeah.
 
 [01:27:51] George Carlin:  
-As they say, and in fact, I had an album by that title at one time that did very well for me. And yeah, my my attitude in school was that as long as I wasn't going to get an education, why should these other children get one? So
+As they say, and in fact, I had an album by that title at one time that did very well for me. And yeah, my attitude in school was that as long as I wasn't going to get an education, why should these other children get one? So
 
 [01:28:06] Art Bell:  
 I don't know if that was my attitude, but I did that too. I constantly asked irrelevant questions.
@@ -1225,7 +1225,7 @@ And I will cop out to that. I'm sure there's some flame burning dimly in me that
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
 
 [01:35:45] George Carlin:  
-Well, you know something? When you're stuck in local time, that is when your when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
+Well, you know something? When you're stuck in local time, that is when your when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
 
 [01:36:34] Art Bell:  
 So in other words, you look at current social behavior and it's not that much above caveman level.
@@ -1294,7 +1294,7 @@ Yeah.
 And and I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
 
 [01:40:23] Art Bell:  
-I know. Well, there's a problem with celebrity, and I've-I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
+I know. Well, there's a problem with celebrity, and I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
 
 [01:40:40] Art Bell:  
 So it's tough. It's really tough.
@@ -1480,7 +1480,7 @@ That's not bad.
 No,
 
 [01:50:32] George Carlin:  
-I just think it's, it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
+I just think it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
 
 [01:51:11] Art Bell:  
 Well, then you're about to be really happy, a happy camper, because I think between now and the spring of 2000,
@@ -1597,7 +1597,7 @@ They're going to get hammered.
 Yeah,
 
 [01:55:22] Art Bell:  
-I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and and she's she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's that's what I think. I think if things get out of balance,
+I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and and she's she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's what I think. I think if things get out of balance,
 
 [01:55:49] George Carlin:  
 Yeah,
@@ -2110,7 +2110,7 @@ I was gonna say drive. Yeah.
 Something that takes you over and says, This is it, buddy.
 
 [02:34:17] Art Bell:  
-It actually, it it's almost like it's a drive that's almost more than drive. It's madness almost.
+It actually, it's almost like it's a drive that's almost more than drive. It's madness almost.
 
 [02:34:24] George Carlin:  
 Yeah, I think it I think it has a lot to do with genetics. I mean, I honestly think they're finding out. Of course, the more they they map this human genome and start to isolate some of these genes, and some of it's oversimplified, I know, but I think they're finding. And I've always said that it's mostly genetic. There's a good amount of environmental. I mean, there's a lot of nurture, but boy, nature is really in charge.
@@ -2293,7 +2293,7 @@ That. I know it. Oh, and these stories are legion. I mean, the list is getting l
 Well, yeah, it is. And you know, I remember when I was young, and I'm not that that much younger than you are. I remember when the Federal Bureau of Investigation would come out, and they'd come on television. It'd be like, we've caught so and so. It was like the word of gold. I mean, the FBI came on, man, you believed every word they said. Today, if the FBI says something, you almost automatically disbelieve it.
 
 [02:40:57] George Carlin:  
-Absolutely, I think, and I think it is a good thing. There are people who decry this, you know that that this this loss of trust in our in our leaders in our government. Well, the record is there, and I think it's a good thing. And if it if it's going to require some bloodshed someday to get it right, because I honestly believe, you know what I like about assassination art, it shoots the hell out of those popularity polls. Those polls, he's up to seventy percent now. All of a sudden, bing, he's not even in the poll anymore. I'm not telling people to go out and do that, but I'm telling you when I see that, and we're way behind India. Even India has killed three Gandhis, and we've only killed two Kennedys.
+Absolutely, I think, and I think it is a good thing. There are people who decry this, you know that that this loss of trust in our in our leaders in our government. Well, the record is there, and I think it's a good thing. And if it if it's going to require some bloodshed someday to get it right, because I honestly believe, you know what I like about assassination art, it shoots the hell out of those popularity polls. Those polls, he's up to seventy percent now. All of a sudden, bing, he's not even in the poll anymore. I'm not telling people to go out and do that, but I'm telling you when I see that, and we're way behind India. Even India has killed three Gandhis, and we've only killed two Kennedys.
 
 [02:41:37] Art Bell:  
 Israel's been busy.
@@ -2422,7 +2422,7 @@ Well, you're very good at behaving yourself, aren't you? In other words, you can
 No,
 
 [02:46:29] George Carlin:  
-I did a show on H-I'm sorry, on PBS. I did 45 episodes. I followed. I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This this thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
+I did a show on H-I'm sorry, on PBS. I did 45 episodes. I followed. I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
 
 [02:47:20] Art Bell:  
 Oh, you obviously do.
@@ -2455,7 +2455,7 @@ Good night, my friend.
 Bye bye.
 
 [02:48:33] Art Bell:  
-That's that's George Carlin, as promised. Great guy from Bally's. Now I guess he can kind of wind down a little bit. You do that after a performance, you know the adrenaline is flowing, and there's no way that you're gonna go directly to sleep. So it's kind of like a racehorse. You've got to kind of walk it off, and that's what he just did. He kind of walked it off. Now maybe he'll get some sleep. Good night, George. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
+That's George Carlin, as promised. Great guy from Bally's. Now I guess he can kind of wind down a little bit. You do that after a performance, you know the adrenaline is flowing, and there's no way that you're gonna go directly to sleep. So it's kind of like a racehorse. You've got to kind of walk it off, and that's what he just did. He kind of walked it off. Now maybe he'll get some sleep. Good night, George. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [02:49:55] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2701,7 +2701,7 @@ Hi, Art.
 Hello.
 
 [03:06:02] Caller 15:  
-I just want this to say. I I used to like George Carlin, but after hearing his comments, he's he's whacked.
+I just want this to say. I I used to like George Carlin, but after hearing his comments, he's whacked.
 
 [03:06:13] Art Bell:  
 Think so?
@@ -2875,7 +2875,7 @@ Was there anything? Is there anything during your career with the NSA in the Far
 Well, the I was involved in several, well, actually two different wet ops, in one in Laos and another one in Vietnam in 1968.
 
 [03:19:54] Art Bell:  
-Yeah, I know there's, there's a lot of that.
+Yeah, I know there's a lot of that.
 
 [03:19:57] Caller 16:  
 The U.S. Marshal Service, though, what was interesting is basically I retired prematurely because I became a somewhat of a relic, I guess, an artifact, and a lot of it came to pass after the Ruby Ridge debacle and some of the things that happened. I was still with the Marshal Service when the Oklahoma City bombing occurred. A lot of the reasons that the Marshal Service, I think, decided to retire me, other than the fact that they wanted to put, once the Democrats had come into power, they wanted to replace the those in supervisory positions with their own people.
@@ -2988,7 +2988,7 @@ I mean. Oh, I love that. That's what I'm talking about-the way you play it. You 
 I mean, come on, this thing rocks. Is that a dynamic intro or what? Oh,
 
 [03:25:06] Caller 17:  
-That's that's great.
+That's great.
 
 [03:25:07] Art Bell:  
 Yeah, that
@@ -3003,7 +3003,7 @@ Oh, you are?
 Yes, I am.
 
 [03:25:20] Art Bell:  
-Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on on FM on ten meters.
+Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on FM on ten meters.
 
 [03:25:34] Caller 17:  
 Now the FM. Let's see, that's a that's a band. I've worked ten meters before, but I haven't really. I'm familiar with that area of the band. I've just never worked there.

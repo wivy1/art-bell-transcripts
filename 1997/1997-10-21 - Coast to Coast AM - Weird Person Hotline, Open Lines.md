@@ -3898,7 +3898,7 @@ I never said that.
 You thought it. In fact, you have a little list of running obsessed fans in your head. And when I called, I could hear you say that.
 
 [03:05:50] Art Bell:  
-Oh, see, you're you're imagining things now.
+Oh, see, you're imagining things now.
 
 [03:05:53] Caller 34 (Ten):  
 I am not.
@@ -4270,7 +4270,7 @@ what is he?
 He's sort of a self styled kind of guy.
 
 [03:13:05] Caller 36:  
-Oh well, he's he's doing well, I guess. He got my attention, especially when he talks about the factual and mathematical information on the pyramids. He's quite interesting. And also last Thanksgiving, I made a pilgrimage to Rachel, Nevada, Area 51.
+Oh well, he's doing well, I guess. He got my attention, especially when he talks about the factual and mathematical information on the pyramids. He's quite interesting. And also last Thanksgiving, I made a pilgrimage to Rachel, Nevada, Area 51.
 
 [03:13:18] Art Bell:  
 Oh yeah.

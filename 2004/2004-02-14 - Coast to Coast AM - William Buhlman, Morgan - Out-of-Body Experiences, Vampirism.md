@@ -7,7 +7,7 @@
 [00:00:29] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the cosmos. I'm Art Bell, and this is that program covering all those time zones called Coast to Coast AM Weekend Version. It's great to be here, an honor to be here, actually. And in a moment, we're going to do something that I've never done before. Yeah, I I just can't resist these things. So I have no idea what we're about to get into. I mean, but I get an email like this, and it's irresistible for me. Morgan sends me an email which says, "Yo, Art, I'm a blood-drinking, casket-sleeping vampire. It's more fun than you'd imagine. Vampirism has a deadly side as well. Want to talk about it?" Well, yes. I just love this kind of email, but you never really know what you're going to be getting into. You just never know. But I have never interviewed a vampire. I know Annie has, but not for me. This would be a first for me. I think. Anyway, so we'll do that here in a minute. I think.
 
-Looking around the world, it doesn't look too good as usual. Guerrillas overwhelmed an Iraqi police station west of Baghdad, meeting little resistance, and they went room to room, shooting police. In a bold, very well-organized assault, it killed 23 and freed dozens of prisoners. Moreover, you know the the poor police in Baghdad. They're trying to keep them employed. They're paying a good wage for police, but they're getting mowed down. And even at the good wage, you'd have to think twice, I'm sure. Democratic presidential frontrunner John Kerry does it here in Nevada and the District of Columbia, and he would appear well on his way to the nomination. President Bush is sagging in the poll numbers, and the Democrats are pounding away, unrelenting, and things are beginning to get pretty hot in the presidential race. So he's made some about faces: the the Iraq War intelligence, his own military service record in question, cooperation with the panel investigating the 9/11 attacks-I mean, just backwards on everything. So politics getting hot. Let's see. A Carnival Cruise Line ship returned from a five-day cruise to Mexico on Saturday with more than 300 people sick. There's been an awful lot of that going on with cruise lines. Have you noticed? Looks like this may be the norovirus they call it, spread through contaminated food, contact with infected people, poor hygiene, and the whole thing they say can be prevented by washing one's hands.
+Looking around the world, it doesn't look too good as usual. Guerrillas overwhelmed an Iraqi police station west of Baghdad, meeting little resistance, and they went room to room, shooting police. In a bold, very well-organized assault, it killed 23 and freed dozens of prisoners. Moreover, you know the poor police in Baghdad. They're trying to keep them employed. They're paying a good wage for police, but they're getting mowed down. And even at the good wage, you'd have to think twice, I'm sure. Democratic presidential frontrunner John Kerry does it here in Nevada and the District of Columbia, and he would appear well on his way to the nomination. President Bush is sagging in the poll numbers, and the Democrats are pounding away, unrelenting, and things are beginning to get pretty hot in the presidential race. So he's made some about faces: the the Iraq War intelligence, his own military service record in question, cooperation with the panel investigating the 9/11 attacks-I mean, just backwards on everything. So politics getting hot. Let's see. A Carnival Cruise Line ship returned from a five-day cruise to Mexico on Saturday with more than 300 people sick. There's been an awful lot of that going on with cruise lines. Have you noticed? Looks like this may be the norovirus they call it, spread through contaminated food, contact with infected people, poor hygiene, and the whole thing they say can be prevented by washing one's hands.
 
 In a moment, we will we will interview a vampire. By the way, next hour we're going to have William Buhlman here. We'll be talking about OBEs, out-of-body experiences, which are very real. Having had one myself, I know. Anyway, right now, though, right now here is somebody we will call, and I guess his associates call him Morgan. Morgan, welcome to the program.
 
@@ -1005,7 +1005,7 @@ You don't think there'd be, you know, pitchforks and fire and brimstone and all 
 No.
 
 [00:32:19] Art Bell:  
-Hi there. You. You. One more, Morgan. Very quickly. You're, you're on the air with Morgan. Hello.
+Hi there. You. You. One more, Morgan. Very quickly. You're on the air with Morgan. Hello.
 
 [00:32:24] Caller 5 (Kenny):  
 Hey. Hey. Hello, Morgan.
@@ -1104,7 +1104,7 @@ There are a few sometimes that do.
 So, and
 
 [00:34:10] Morgan:  
-We've we've read about those in the newspaper.
+We've read about those in the newspaper.
 
 They give us all a bad name.
 
@@ -1160,7 +1160,7 @@ Yes.
 Did he, like, tell you this, or did you just realize, holy smokes, Morgan's a vampire?
 
 [00:35:27] Caller 6 (Jason):  
-Well, you know he's he's disgusted with him, and I've seen his fangs, and I've seen the coffins by going and visiting my friends, and I've asked him stuff about it. It's kind of interesting, cool.
+Well, you know he's disgusted with him, and I've seen his fangs, and I've seen the coffins by going and visiting my friends, and I've asked him stuff about it. It's kind of interesting, cool.
 
 [00:35:38] Art Bell:  
 So you have no problem with it?
@@ -1318,7 +1318,7 @@ And we screen the blood.
 Okay, and this is a common thing, Art. It's been going on for centuries. I mean, vampirism is bigger than you think. Just go on the internet and you'll see what I mean.
 
 [00:39:11] Art Bell:  
-Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I, I'm blown away. And were you, were you the one who said you had a friend who's a werewolf? Well, really?
+Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I'm blown away. And were you, were you the one who said you had a friend who's a werewolf? Well, really?
 
 [00:39:25] Caller 9:  
 Yeah, they have what they call. Well, they have role playing groups all over the country, but a lot of these guys in the role playing groups are actually vampires and werewolves. They actually are. They're not just pretending. They really are.
@@ -1336,7 +1336,7 @@ Yes,
 Very much feel they become like a werewolf, and we will at times share blood with them.
 
 [00:40:04] Art Bell:  
-That's, that's scary. But caller, you're saying it's really right, huh?
+That's scary. But caller, you're saying it's really right, huh?
 
 [00:40:08] Caller 9:  
 I believe it because the guy knows a mathematician. I won't mention his name.
@@ -1926,7 +1926,7 @@ They're maintained and created by thought.
 Okay, well here's the big one for me. Then, are you saying that when we die, our consciousness, as we understand it now, remains intact?
 
 [01:18:46] William Buhlman:  
-More or less. I'm not saying that the ego, per se, but more the the core of our consciousness will continue.
+More or less. I'm not saying that the ego, per se, but more the core of our consciousness will continue.
 
 [01:18:56] Art Bell:  
 Huh?
@@ -2336,7 +2336,7 @@ Oh, it's been tremendous. I, matter of fact, I devoted an entire chapter just to
 Sure.
 
 [01:50:20] William Buhlman:  
-One of them that hits me particularly was a. It was a platoon that was ambushed, in the delta, and they were hit by a severe attack of mortars, and the entire platoon was decimated. And the bottom line was they were the, they were all. I think there was only three survivors, if I remember right, from this one story, out of this this company. And the the only reason the one survived is that he was knocked back from the blast of, and of course he received shrapnel.
+One of them that hits me particularly was a. It was a platoon that was ambushed, in the delta, and they were hit by a severe attack of mortars, and the entire platoon was decimated. And the bottom line was they were the, they were all. I think there was only three survivors, if I remember right, from this one story, out of this company. And the only reason the one survived is that he was knocked back from the blast of, and of course he received shrapnel.
 
 [01:50:58] Art Bell:  
 Right.
@@ -2737,7 +2737,7 @@ But it's the same kind of scenario. Your mind is interpreting that as a flying d
 Giving everybody a chance to have a proper little laugh. My best flying dream ever was in New York City, and it was I was on top of the Empire State Building, and somebody sprinkled me with pixie dust. Gosh, wasn't pixie dust? I don't know. They just tossed some dust on me like little sprinkles of something, and I was able to fly at will over New York City. It was the most fun I ever had in my whole life, just zipping around the high-rise buildings, I did that. So have your laugh, but that that was my my one of my flying dreams. I have some pretty good ones.
 
 [02:19:39] William Buhlman:  
-And you know that's very common. That's that's the type of thing that people, the jerk awake that you mentioned at the intro. You know that's what a lot of people, everybody out there listening probably has experienced at some time in their life, laying in their bed or laying on the couch taking a nap, and then suddenly you feel like you just fell out of the sky and fell on your sofa.
+And you know that's very common. That's the type of thing that people, the jerk awake that you mentioned at the intro. You know that's what a lot of people, everybody out there listening probably has experienced at some time in their life, laying in their bed or laying on the couch taking a nap, and then suddenly you feel like you just fell out of the sky and fell on your sofa.
 
 [02:20:00] Art Bell:  
 Yeah, that's right.
@@ -3082,7 +3082,7 @@ I mean the deep questions of life. If you want to meet your mother who has passe
 Is there any information that you can glean by doing this that would be material in a material sense useful to you on Earth?
 
 [02:35:41] William Buhlman:  
-I think there's a lot of different things that you remember. What we were talking about it being thoughts being the creative force that molds matter. You know the the very core of the old what is considered the magical arts is really about manipulating the energy that you can't see to mold it into physical reality.
+I think there's a lot of different things that you remember. What we were talking about it being thoughts being the creative force that molds matter. You know the very core of the old what is considered the magical arts is really about manipulating the energy that you can't see to mold it into physical reality.
 
 [02:36:00] Art Bell:  
 The guest I'm going to have tomorrow night. It's a pretty rough guy. He's Luciferian, but he's a remote viewer, and he claims that he can win lotteries and has won lotteries, William, using remote viewing, and so that's about as practical and.

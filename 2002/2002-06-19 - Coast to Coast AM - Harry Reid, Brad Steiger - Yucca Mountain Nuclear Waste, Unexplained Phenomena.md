@@ -194,7 +194,7 @@ All right, here from I presume home is the amazing Brad Steiger. Hi, Brad.
 Hello, Art. I appreciate that thunderclap every time you mention my name. I feel like I'm in Young Frankenstein.
 
 [00:24:05] Art Bell:  
-Well, in some ways, Brad. On my program, in the last few days, actually, that's that's how current all of this is. I've been getting these remarkable, incredible stories about people who have seen. I had a police officer send me a story that I read on Friday. He and his partner saw this ball of light first-a smaller ball that moved around. But you know, they had responded to an alarm that was going off in a building, and small ball moved around. They they thought how odd, oddest thing they had ever seen in their life, and they were sitting there still conversing, waiting for the alarm to reset, which they do finally, and this giant ball appears with what the officer described as a almost monkey-looking, like simian-looking being inside of it, and this thing was floating, and I read this story on the air, and then all of a sudden I started getting all these calls from people who have seen similar things that that are floating, some of them with what appear to be something or another inside them. There's the famous story about the ranch in Utah and what they once saw there, you know that that ranch that Bob Bigelow has, right, and you know they had scientists who watched a creature come out of what appeared to be sort of a hole that formed in midair. They did this with night vision equipment. What the hell do you suppose all this might be?
+Well, in some ways, Brad. On my program, in the last few days, actually, that's how current all of this is. I've been getting these remarkable, incredible stories about people who have seen. I had a police officer send me a story that I read on Friday. He and his partner saw this ball of light first-a smaller ball that moved around. But you know, they had responded to an alarm that was going off in a building, and small ball moved around. They they thought how odd, oddest thing they had ever seen in their life, and they were sitting there still conversing, waiting for the alarm to reset, which they do finally, and this giant ball appears with what the officer described as a almost monkey-looking, like simian-looking being inside of it, and this thing was floating, and I read this story on the air, and then all of a sudden I started getting all these calls from people who have seen similar things that that are floating, some of them with what appear to be something or another inside them. There's the famous story about the ranch in Utah and what they once saw there, you know that that ranch that Bob Bigelow has, right, and you know they had scientists who watched a creature come out of what appeared to be sort of a hole that formed in midair. They did this with night vision equipment. What the hell do you suppose all this might be?
 
 [00:25:46] Brad Steiger:  
 I don't know, but it certainly, as you say, these things go in waves because I certainly, in the last month or so, have been getting these reports and people, yeah, saying, "What is it? What is it?" I've you know I've had an encounter personally with these and had well one of my best-selling books is the result of an entity that came out of a greenish ball of light.
@@ -269,7 +269,7 @@ Oh, and the credentials of the people who have been sharing these stories with m
 Well, I know.
 
 [00:28:52] Brad Steiger:  
-I mean, again, you know, not that we're we're slighting anybody. Neither you nor I would do that. But I mean, I'm hearing from highly credentialed people, and they don't want their names known.
+I mean, again, you know, not that we're slighting anybody. Neither you nor I would do that. But I mean, I'm hearing from highly credentialed people, and they don't want their names known.
 
 [00:29:03] Art Bell:  
 I know.
@@ -311,7 +311,7 @@ Oh, for a minute, I thought you were reading one that I also received because it
 Oh,
 
 [00:34:32] Brad Steiger:  
-Now then we, you know, again. So much of this mystery is somehow reflecting the individual. That's not. That's not to say that this fine gentleman, you know, again, but he's in law enforcement. Maybe this is symbol of monkey business. You know, maybe that's what he expected to see. I mean, I think it's playing with us. I think it's giving us clues and showing archetypal images. This this police officer I'm referring to was going under a lot of stress and a crisis. Maybe he needed to see that. You know, there's a great mother who cares for him. You know, that particular image.
+Now then we, you know, again. So much of this mystery is somehow reflecting the individual. That's not. That's not to say that this fine gentleman, you know, again, but he's in law enforcement. Maybe this is symbol of monkey business. You know, maybe that's what he expected to see. I mean, I think it's playing with us. I think it's giving us clues and showing archetypal images. This police officer I'm referring to was going under a lot of stress and a crisis. Maybe he needed to see that. You know, there's a great mother who cares for him. You know, that particular image.
 
 [00:35:14] Art Bell:  
 Maybe.
@@ -758,7 +758,7 @@ Well, but again, certainly the creationists, with their discovery of the giant t
 That's right, and here's all the evidence. It goes back.
 
 [01:09:09] Brad Steiger:  
-Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's that's what they would be. So you have the physical and the material. You have the spiritual and the non-material. Does it make a difference if if you if you really destroys your faith? You know, then goodness me, you know, from my perspective, it doesn't, and it never has.
+Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material. You have the spiritual and the non-material. Does it make a difference if if you if you really destroys your faith? You know, then goodness me, you know, from my perspective, it doesn't, and it never has.
 
 [01:09:48] Art Bell:  
 All right, Brad. There are in today's world really tall people,
@@ -1187,7 +1187,7 @@ Yeah, yeah, yeah. And my, I remember my father explaining to me that you know th
 Not that it was just some abnormal growth, but that it was actually a residual tail. Yeah, yeah, right. Big difference there.
 
 [01:29:45] Brad Steiger:  
-That's that's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
+That's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
 
 [01:30:20] Art Bell:  
 My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena, we want to hear from you tonight. And it's kind of a continuation of last week when we were talking about this and or the Giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
@@ -1734,7 +1734,7 @@ Good morning, sir. Hi. I'm just fascinated by what you're talking about, and I b
 Where did you see this? Where were you?
 
 [01:54:32] Caller 6:  
-I'm in Gainesville, Georgia here, and this happened. And I live like out in a rural part, out on a chicken farm. Okay. And was coming home one night and saw a a small craft with red light blinking in the middle of it, and two white orbs, which looked like an airplane, off in the distance. And as I went down a hill, the craft went down the hill also. So when I got to the top of the hill, I stopped the automobile, and the craft stopped. And in the moonlight, I could see this.
+I'm in Gainesville, Georgia here, and this happened. And I live like out in a rural part, out on a chicken farm. Okay. And was coming home one night and saw a small craft with red light blinking in the middle of it, and two white orbs, which looked like an airplane, off in the distance. And as I went down a hill, the craft went down the hill also. So when I got to the top of the hill, I stopped the automobile, and the craft stopped. And in the moonlight, I could see this.
 
 [01:55:03] Brad Steiger:  
 Did you feel it was observing you?
@@ -1785,7 +1785,7 @@ Okay. Please, we're not going to have another break, unfortunately. Oh. So you c
 No, I can't.
 
 [01:57:14] Art Bell:  
-Oh, too bad. For everybody else, this this incredible magnetic wheel. This man took a hell of a picture of it, and we've got it on the website right now. Boy, technology is not all bad. East of the Rockies, you're on the air with Brad Steiger. Hello.
+Oh, too bad. For everybody else, this incredible magnetic wheel. This man took a hell of a picture of it, and we've got it on the website right now. Boy, technology is not all bad. East of the Rockies, you're on the air with Brad Steiger. Hello.
 
 [01:57:29] Caller 7:  
 Art.
@@ -2175,7 +2175,7 @@ So much potential here. North Dakota and Nevada are the geothermal of wind. And 
 How do we get there? How do we go there? You're right about Nevada, sun and wind. I've got wind generators here and solar panels here, and I power my house that way, Senator. But it's very expensive.
 
 [02:36:02] Harry Reid:  
-First of all, wind now has a tax credit, and it can compete with anything. We are doing great things, and all through the farms in the Midwest, they're putting windmills on their farms. The reason they're doing it, they're able to sell that power. But we're doing a good job. Wind is competitive because we in Congress have given them a tax credit, and they now can compete with natural gas and coal. Where we have not given them financial incentives is solar and geothermal. They're they're doing it on their own, so to speak. We need to also incentivize that because the cost of electricity is more than the actual cost at the power plant. It's what it does with people's health and what it does the environment generally, and that we have to get to having not less than 3% of our energy produced by renewables. But we've got to get it up to. We Senator Jeffords and I joined in legislation during the energy debate that we said by the year 2020, you would have to have 20%. I'm sorry, 2015. You have to have 20% of your energy produced with alternatives. That we lost that. We only got thirty nine votes on that. That's too bad. But we are. We did defeat an effort last Thursday to eliminate all alternative energy. So, under a new bill, we'll have 10% by that same time, rather than 20%.
+First of all, wind now has a tax credit, and it can compete with anything. We are doing great things, and all through the farms in the Midwest, they're putting windmills on their farms. The reason they're doing it, they're able to sell that power. But we're doing a good job. Wind is competitive because we in Congress have given them a tax credit, and they now can compete with natural gas and coal. Where we have not given them financial incentives is solar and geothermal. They're doing it on their own, so to speak. We need to also incentivize that because the cost of electricity is more than the actual cost at the power plant. It's what it does with people's health and what it does the environment generally, and that we have to get to having not less than 3% of our energy produced by renewables. But we've got to get it up to. We Senator Jeffords and I joined in legislation during the energy debate that we said by the year 2020, you would have to have 20%. I'm sorry, 2015. You have to have 20% of your energy produced with alternatives. That we lost that. We only got thirty nine votes on that. That's too bad. But we are. We did defeat an effort last Thursday to eliminate all alternative energy. So, under a new bill, we'll have 10% by that same time, rather than 20%.
 
 [02:37:23] Art Bell:  
 Well, I hope we can get there because it is a race, and if we lose it, some awful things are going to happen to our economy.
@@ -2211,7 +2211,7 @@ That's remarkable. I mean, that's absolutely remarkable that they could have tha
 $8 million in a little over, $30 million in three years.
 
 [02:40:20] Art Bell:  
-That's unimaginable power. That's that's some fight to have, isn't it?
+That's unimaginable power. That's some fight to have, isn't it?
 
 [02:40:24] Harry Reid:  
 Yes, it is. And so, so this is a very good message From the Art Bell show because you know you're always touting the underdog and here is an opportunity for people who are listening to this program tomorrow or the weekday to contact their senators wherever they might be.

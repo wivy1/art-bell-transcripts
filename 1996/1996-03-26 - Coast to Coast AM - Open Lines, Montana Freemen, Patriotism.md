@@ -144,7 +144,7 @@ In
 Sir.
 
 [00:27:46] Caller 3 (Stephen):  
-Well, Mr. Bell, I was wondering-is it if I'm being paranoid, or is it kind of unusual that somebody just-I don't know what their circumstances were-but somebody just thought up to flood the Grand Canyon and did it, or did they have studies to to really consider the ramifications on either end of it, or?
+Well, Mr. Bell, I was wondering-is it if I'm being paranoid, or is it kind of unusual that somebody just-I don't know what their circumstances were-but somebody just thought up to flood the Grand Canyon and did it, or did they have studies to really consider the ramifications on either end of it, or?
 
 [00:28:08] Art Bell:  
 Do you want a straight answer?
@@ -640,7 +640,7 @@ Now she said that she mentioned that in Slovakia, which is part of what used to 
 [00:56:42] Art Bell:  
 Yes. Yes. I I also saw that. Thank you very much. Latest on that, British Prime Minister John Major says he now will consider slaughtering some of Britain's cattle to ease fears of mad cow disease. So I knew he'd be eating those words. British officials had previously ruled out the idea, saying it was unnecessary. But an influential farmers' union sent the government a letter, called on it to restore public confidence in beef by taking steps to ensure that older cows do not enter the human food chain. In Brussels Tuesday, European Union veterinary officials reaffirmed their call for a ban on British beef exports. So I told you the prime minister there would be eating his words, and it looks like he's already begun the meal.
 
-And once again tonight, Vidian is up at the moment. If you want to check in, you're welcome to. Lately, I have taken to turning Vidian on, not 24 hours a day, but generally just when I'm on the air, because this, you know, this is an absolutely incredible, incredible technology. But I felt a little like a goldfish in a bowl, you know, so I don't leave it up 24 hours a day. It allows people to look in, in effect, on on my life, and I am astounded by how much they can see. I mean, I have people looking right into my other room beneath my pool table, watching my cats fight. I get reports of all kinds of things. It's really eerie, very eerie. So I've taken to putting putting this up just during my show because you know that my studio here is part of my home, and I found that I had to be too careful about wandering about in the house. If you follow me, particularly getting up and all of that. So I've taken to just putting video up during the times that I'm on the air. I hope you hope you understand. Don't mind having it there, so you can sit and watch me do the program. I enjoy that. Chris in Memphis is presently on watching me, so I very much enjoy it. But during other times of the day, for reasons of privacy, as the British would say, a bit of privacy, why we've extinguished Vidian during the day. East of the Rockies, you're on the air. Hello.
+And once again tonight, Vidian is up at the moment. If you want to check in, you're welcome to. Lately, I have taken to turning Vidian on, not 24 hours a day, but generally just when I'm on the air, because this, you know, this is an absolutely incredible, incredible technology. But I felt a little like a goldfish in a bowl, you know, so I don't leave it up 24 hours a day. It allows people to look in, in effect, on my life, and I am astounded by how much they can see. I mean, I have people looking right into my other room beneath my pool table, watching my cats fight. I get reports of all kinds of things. It's really eerie, very eerie. So I've taken to putting putting this up just during my show because you know that my studio here is part of my home, and I found that I had to be too careful about wandering about in the house. If you follow me, particularly getting up and all of that. So I've taken to just putting video up during the times that I'm on the air. I hope you hope you understand. Don't mind having it there, so you can sit and watch me do the program. I enjoy that. Chris in Memphis is presently on watching me, so I very much enjoy it. But during other times of the day, for reasons of privacy, as the British would say, a bit of privacy, why we've extinguished Vidian during the day. East of the Rockies, you're on the air. Hello.
 
 [00:59:38] Caller 10 (Tim):  
 Hello, Art.
@@ -1055,7 +1055,7 @@ And trying to arrange bond for one of the Freemen here, so they have written at 
 Okay, that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
 
 [01:23:47] Caller 15:  
-Well, that's what the check was. There was one of the of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to to post his bond here in this county.
+Well, that's what the check was. There was one of the of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to post his bond here in this county.
 
 [01:24:14] Art Bell:  
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
@@ -1076,7 +1076,7 @@ Right.
 That's not in the papers up here.
 
 [01:26:03] Art Bell:  
-Matter of fact, quite the opposite. I understand that this this group actually issued an arrest warrant or something for the head of the Montana militia.
+Matter of fact, quite the opposite. I understand that this group actually issued an arrest warrant or something for the head of the Montana militia.
 
 [01:26:11] Caller 15:  
 I have I have heard that too. I couldn't I couldn't give you any type of an official on that, but we we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
@@ -2576,7 +2576,7 @@ Yeah, I was. This is my name's Kevin. I'm from Magalia, California.
 Yes, Kevin.
 
 [02:35:31] Caller 27 (Kevin):  
-And I wanted to to say that first off, are are you a person who would advocate the replacing of a government based on law with one based on force and violence?
+And I wanted to say that first off, are are you a person who would advocate the replacing of a government based on law with one based on force and violence?
 
 [02:35:47] Art Bell:  
 No.

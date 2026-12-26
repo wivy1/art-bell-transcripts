@@ -3167,7 +3167,7 @@ And that's and you have to. The more vibration it creates, the more interdimensi
 Oh that's amazing.
 
 [02:59:40] Paul Coulbeck:  
-Yeah, to go on its own, it'll it'll it'll explode.
+Yeah, to go on its own, it'll explode.
 
 [02:59:43] Caller 15 (Daniel):  
 There's something really interesting I want to point out, and I and I won't take a lot of time, Art. I'm out in the desert, and I could lose you any time here. But my brother had an implant at the time, and he's never had that even looked at. But it in his leg, it's in his thigh, and I just thought, you know, that is really interesting. There's something that we really ought to look at, and that is to look at the implant he's got. Now he's seen it on X-ray, but we'll get a look at that. And I just want to commend your caller and the fellow who he is working with, and say good job, and thank you also. What you're doing on here tonight has given me a lot of information and a lot of help where I couldn't get it before, and I just want to say thanks to all three of you.
@@ -3530,7 +3530,7 @@ What I wanted to say is that we, after I received that, I started thinking about
 Oh yeah, yeah, I recall very well. Yes, of course. Wayne would come back and tell that story, and I'm sure he will.
 
 [03:23:41] Caller 20 (Bob):  
-Well, we transmitted with that, so I know this this magnetic stuff works. I mean, it's just a new science, basically,
+Well, we transmitted with that, so I know this magnetic stuff works. I mean, it's just a new science, basically,
 
 [03:23:51] Art Bell:  
 and well, or a very old science.
@@ -3782,7 +3782,7 @@ No, I hear this quite a bit, but I'm madly taking notes. I'm going to be checkin
 well. Listen, I yeah, please go ahead, but don't worry, I believe you, ma'am. To you, to you, does all of this have the ring of truth and logic to it?
 
 [03:32:56] Caller 22 (Julie):  
-Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a coo, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it something is true. There's
+Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a coo, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it something is true. There's
 
 [03:33:33] Art Bell:  
 And that's how you feel about this?

@@ -386,10 +386,10 @@ Oh, Wayne! Oh, Wayne!
 Absolutely.
 
 [00:50:44] Art Bell:  
-I, I'd like to see that proven to me.
+I'd like to see that proven to me.
 
 [00:50:46] Wayne Green:  
-Oh, it's very simple, but it, it's a different way of learning. Instead of setting up a lookup table in your mind, B equals da dida did,
+Oh, it's very simple, but it's a different way of learning. Instead of setting up a lookup table in your mind, B equals da dida did,
 
 [00:50:58] Art Bell:  
 Right?
@@ -950,7 +950,7 @@ And turned it into.
 That was a great band because in those days that was the only shortwave band where radio teletype was permitted.
 
 [01:25:08] Art Bell:  
-Yeah, it's it's really a shame that all this has happened because now, of course, when the sunspot cycle gets good, CBers hear each other all over the world, and it just makes it unusable for what it was intended. It really should have been up in VHF or UHF. All right, enough of that. The final question is: What is the price range for a basic setup to get started?
+Yeah, it's really a shame that all this has happened because now, of course, when the sunspot cycle gets good, CBers hear each other all over the world, and it just makes it unusable for what it was intended. It really should have been up in VHF or UHF. All right, enough of that. The final question is: What is the price range for a basic setup to get started?
 
 [01:25:30] Wayne Green:  
 Well, certainly, if you are going to operate on two meters, you can get something for around $200. It'll do a nice job.
@@ -1154,7 +1154,7 @@ Ah, sad. I wanted to.
 Have seen that with every new development.
 
 [01:34:11] Art Bell:  
-So in other words, the update is there's not a hell of a lot new. It's it's stuck. It's mired in the muck of inaction, right?
+So in other words, the update is there's not a hell of a lot new. It's stuck. It's mired in the muck of inaction, right?
 
 [01:34:18] Wayne Green:  
 Well, you know, you've seen that in the medical industry. This fellow, this Australian fellow, Marshall, came along and said ulcers are caused by a microbe, Helicobacter pylori,
@@ -1178,7 +1178,7 @@ But if they have their ulcer and it continues on, why you've got treatment after
 That's right.
 
 [01:34:57] Art Bell:  
-Yeah, I know. I'm pretty cynical about all of this myself. It's it's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. you know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast.
+Yeah, I know. I'm pretty cynical about all of this myself. It's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. you know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast.
 
 [01:35:42] Wayne Green:  
 Up here we have no snow. We this is the least snow, or I should say, no snow in history.
@@ -1550,7 +1550,7 @@ Just an oh, one of the things,
 Art, we should point out that if you have a little handy talkie, and how much does it cost?
 
 [01:52:34] Art Bell:  
-Well, I don't know what it is right now, but it's it's under a couple hundred bucks. It's maybe a hundred and fifty bucks, or I don't know.
+Well, I don't know what it is right now, but it's under a couple hundred bucks. It's maybe a hundred and fifty bucks, or I don't know.
 
 [01:52:42] Wayne Green:  
 When you travel, if you have one of those with you, you will never be lonely.

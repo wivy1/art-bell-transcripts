@@ -398,7 +398,7 @@ Well, I would tell you what, you're making a- This is a fact, not in evidence. O
 All right, I know. I know this.
 
 [00:57:45] Steven M. Greer:  
-So, this is the question: Is you know, you could put anyone in the Oval Office, and the question is, do they have the courage to stand up to these sort of interests? And that's what we haven't seen. And I, I'm not holding my breath that anyone from left, right, center, libertarian, a would have access, and b would have the courage to stand up to these folks. Now, could they? Technically, yes. There's enough actionable intelligence. Let me just use that word that we can provide that if they wanted to get into that system and demand, they could.
+So, this is the question: Is you know, you could put anyone in the Oval Office, and the question is, do they have the courage to stand up to these sort of interests? And that's what we haven't seen. And I'm not holding my breath that anyone from left, right, center, libertarian, a would have access, and b would have the courage to stand up to these folks. Now, could they? Technically, yes. There's enough actionable intelligence. Let me just use that word that we can provide that if they wanted to get into that system and demand, they could.
 
 [00:58:24] Art Bell:  
 Okay, well, all I'm saying is our potential political near future could be very different. I'm not saying that they would have the pass that they need, or that they would have the knowledge they would need. But some of what's offered looks a little different this time round.

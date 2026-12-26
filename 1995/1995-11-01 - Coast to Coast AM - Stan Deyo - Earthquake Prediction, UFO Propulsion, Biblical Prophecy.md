@@ -2262,7 +2262,7 @@ Oh well, Eastern Oregon is a very interesting place. We've been on the air there
 Oh yes, I've been listening quite a while.
 
 [01:58:15] Art Bell:  
-But you see, there's a total of 230 radio stations now. So, you know, in the scheme of things, unless I hold the line open for a certain area, it it's pretty big mix.
+But you see, there's a total of 230 radio stations now. So, you know, in the scheme of things, unless I hold the line open for a certain area, it's pretty big mix.
 
 [01:58:27] Caller 27:  
 Oh yes. Well, I know there's other people over here listening.
@@ -3078,7 +3078,7 @@ Yes, sir. Lane, conservative, Idaho. Pardon me if I pick out a fatal flaw to thi
 Sure, go ahead.
 
 [03:10:29] Caller 31 (Lane):  
-Why is the world, and particularly our own U.S. government so bent upon its self-preservation as to not allow this this information to be disseminated throughout the public to thwart an oncoming takeover of this planet? It doesn't make any sense to me why they would keep this under wraps and have all these people down as these aliens come down as far as abduction experiences concerned and have them shove all their little mister microphones up our.
+Why is the world, and particularly our own U.S. government so bent upon its self-preservation as to not allow this information to be disseminated throughout the public to thwart an oncoming takeover of this planet? It doesn't make any sense to me why they would keep this under wraps and have all these people down as these aliens come down as far as abduction experiences concerned and have them shove all their little mister microphones up our.
 
 [03:11:03] Art Bell:  
 Okay, we've got the idea. In other words, why keep it secret?
@@ -3126,7 +3126,7 @@ There must be something else going on. Now, the interesting thing about the prop
 It was Mr. Hoagland's contention that they are going to take the parties in secret, and this is, believe me, the talks have gone deep secret. They're going to take these guys down on a long elevator ride somewhere, and they're going to show them something that will basically blow their Bosnian minds. And they're going to say, "Look, guys, either you get it together or else." And Richard Hoagland was frankly hoping that, as the parties leave the peace talks, that cameras could get a good photograph of their faces, which he calculates will be somewhat pale and in shock. Well, we'll probably never see camera images like that. But is that what you imagine might occur?
 
 [03:17:58] Stan Deyo:  
-I suspect so, and I have no other reason other than just suspicion. Richard may have access to to more data on that, but look, it is it is highly unusual to have it at Wright Pat. I mean, I just can't I can't fathom that. There's got to be something more to it. They've got to be showing them hardware or something that will tell them, look, guys, you either behave or or else what's going to happen.
+I suspect so, and I have no other reason other than just suspicion. Richard may have access to more data on that, but look, it is it is highly unusual to have it at Wright Pat. I mean, I just can't I can't fathom that. There's got to be something more to it. They've got to be showing them hardware or something that will tell them, look, guys, you either behave or or else what's going to happen.
 
 [03:18:21] Art Bell:  
 That's right. It just seems so unlikely. You could think of Camp David. You could think of a million other places where they might take people like this and other atmospheres, where, as you say, it wouldn't be Spartan. It would be a level or two above that. I mean, just so many other places before Wright-Patterson that many of us are suspicious and.

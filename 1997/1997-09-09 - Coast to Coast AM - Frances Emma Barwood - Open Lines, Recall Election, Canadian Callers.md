@@ -2228,7 +2228,7 @@ Three times fast.
 Unique, you. I blew it.
 
 [02:13:47] Art Bell:  
-All right. Anyway, what's what's on your mind?
+All right. Anyway, what's on your mind?
 
 [02:13:50] Caller 27 (Mike):  
 Okay. Well, I just like to say that for one thing, I'm glad that I did get through, and it seems that you certainly have a great deal of respect and tolerance for Canadians.
@@ -2279,7 +2279,7 @@ That's right.
 And I understand that.
 
 [02:14:47] Caller 27 (Mike):  
-Yeah. Well, that's that's that's that's pretty good of you. But I hope you don't think that most of us up here in the north are, are like that anyway.
+Yeah. Well, that's pretty good of you. But I hope you don't think that most of us up here in the north are, are like that anyway.
 
 [02:14:57] Art Bell:  
 No, I don't think that.
@@ -2606,7 +2606,7 @@ All right, sir. On that note, off I go.
 Okay. Thanks a lot.
 
 [02:24:20] Art Bell:  
-Thank you very much. Yes, I've heard rumors about batteries or things that appear to be batteries. That's that's another thing. Other than imagining ETs, imagine there have been previous civilizations on Earth. Earth is a very strong, long-enduring thing. It's a planet. Yeah, it could be ruined. The atmosphere could be zapped. Whatever. But Earth will continue to be here. As I describe in my book, The Quickening, the only operative question is whether we will continue to be on it, and that's a far more sensitive, tenuous question than a profound question than whether the Earth will be here because I believe it will. We may have been here before, and before, and before. East of the Rockies, you're on the air. Hi.
+Thank you very much. Yes, I've heard rumors about batteries or things that appear to be batteries. That's another thing. Other than imagining ETs, imagine there have been previous civilizations on Earth. Earth is a very strong, long-enduring thing. It's a planet. Yeah, it could be ruined. The atmosphere could be zapped. Whatever. But Earth will continue to be here. As I describe in my book, The Quickening, the only operative question is whether we will continue to be on it, and that's a far more sensitive, tenuous question than a profound question than whether the Earth will be here because I believe it will. We may have been here before, and before, and before. East of the Rockies, you're on the air. Hi.
 
 [02:25:14] Caller 30 (Fred):  
 Hi, Art. This is Fred from McKeesport.
@@ -2927,7 +2927,7 @@ Well, I don't know if the Canadarm is going to be you know completely put out of
 Yeah, they're always doing that. They probably took your plans.
 
 [02:42:37] Caller 32:  
-I don't know, but this temperature thing, you know, it's it's it's really got me going because everybody's talking about when when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
+I don't know, but this temperature thing, you know, it's really got me going because everybody's talking about when when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
 
 [02:42:52] Art Bell:  
 no, I think no, I don't think that's right. I think it's cold and colder. In other words,

@@ -33,7 +33,7 @@ Yeah.
 Because I knew if it were that way, they would really be in bad shape up there.
 
 [00:09:57] Art Bell:  
-Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I, I've got a giant building up here, a racquetball court, which is you know like twenty some odd feet in the air. I've got a hundred foot tower out there. I was visualizing it, a sort of... You imagine what—
+Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like twenty some odd feet in the air. I've got a hundred foot tower out there. I was visualizing it, a sort of... You imagine what—
 
 [00:10:24] Jim Berkland:  
 Oh, sure. Well, the Anchorage Tower went down in the Good Friday earthquake in Alaska.
@@ -354,7 +354,7 @@ Right. Well, month it was. Oh, excuse me. This time we're in now. Yeah. Confused
 Yeah, you're saying the big one is around the end of December.
 
 [00:27:58] Jim Berkland:  
-Yes, the 22nd to the 29th of December. This this window is the 23rd to the 30th of October.
+Yes, the 22nd to the 29th of December. This window is the 23rd to the 30th of October.
 
 [00:28:04] Art Bell:  
 Here's my next question for you, Jim. Sorry to interrupt. There was a Mexican earthquake, a pretty big one.
@@ -453,7 +453,7 @@ too. We certainly may.
 Uh huh.
 
 [00:34:06] Art Bell:  
-So it's it's going to be an interesting time between now and I think the spring of two thousand. A very, very rock and roll—
+So it's going to be an interesting time between now and I think the spring of two thousand. A very, very rock and roll—
 
 [00:34:13] Jim Berkland:  
 No question about it in my mind.

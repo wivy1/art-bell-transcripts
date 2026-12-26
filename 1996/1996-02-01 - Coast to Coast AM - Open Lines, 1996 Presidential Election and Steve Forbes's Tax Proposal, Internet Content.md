@@ -547,7 +547,7 @@ Well, it worked.
 Positive. It worked tonight. Thank you.
 
 [00:38:16] Art Bell:  
-All right. Thank you, Metairie, Louisiana. Metairie, Louisiana, New Orleans. I would really, and I, I'm thinking hard about New Orleans at Mardi Gras. I've never ever seen. It's one of the things I have not seen is Mardi Gras. Would I enjoy it? Would it be worth making a trip down to New Orleans for? For that, well, some call it a pagan celebration. Actually, and with the few photographs and pictures and motion pictures I've seen of Mardi Gras, it is kind of pagan and appealing. Would I enjoy Mardi Gras? Ah, well, coming toward the top of the hour, more open line talk radio next.
+All right. Thank you, Metairie, Louisiana. Metairie, Louisiana, New Orleans. I would really, and I'm thinking hard about New Orleans at Mardi Gras. I've never ever seen. It's one of the things I have not seen is Mardi Gras. Would I enjoy it? Would it be worth making a trip down to New Orleans for? For that, well, some call it a pagan celebration. Actually, and with the few photographs and pictures and motion pictures I've seen of Mardi Gras, it is kind of pagan and appealing. Would I enjoy Mardi Gras? Ah, well, coming toward the top of the hour, more open line talk radio next.
 
 [00:39:34] Art Bell:  
 The big political news of the morning is Bob Dole's fading fast. Forbes is about nine points ahead in New Hampshire, catching up rapidly in Iowa, and. I feel sorry for Bob Dole, a man who has served his country well, a man who has devoted his life to public service, and most of it very good.
@@ -1892,7 +1892,7 @@ Yeah. Of course.
 I have some interesting figures.
 
 [01:38:56] Art Bell:  
-I'm putting you on hold now, and I will come back to you in a moment. Yeah, I mean, it seems very unfair without coming back with the numbers, to simply come on and say, “crooked.” At least that's my my take. All right, we will take a quick break and give this guy a chance to get his numbers.
+I'm putting you on hold now, and I will come back to you in a moment. Yeah, I mean, it seems very unfair without coming back with the numbers, to simply come on and say, “crooked.” At least that's my take. All right, we will take a quick break and give this guy a chance to get his numbers.
 
 Now back to the man with the numbers. All right,
 

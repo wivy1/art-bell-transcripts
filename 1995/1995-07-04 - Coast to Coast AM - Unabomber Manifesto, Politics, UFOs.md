@@ -462,7 +462,7 @@ Yes. Hello. Hello. Yeah, I'm calling from KSFO territory in Northern California,
 San Francisco?
 
 [01:01:32] Caller 7:  
-Yeah, I was just calling to point out that even though I'm certainly on the side of people in our area that need jobs and people that work for military bases, this notion of Dianne Feinstein and Barbara Boxer, yeah, you know, and Clinton, yes, engaging this this political shakiness over base closing.
+Yeah, I was just calling to point out that even though I'm certainly on the side of people in our area that need jobs and people that work for military bases, this notion of Dianne Feinstein and Barbara Boxer, yeah, you know, and Clinton, yes, engaging this political shakiness over base closing.
 
 [01:01:55] Art Bell:  
 Well, I heard Feinstein yesterday say, absolutely, absolutely, the president cannot win without California. Now he's between a rock and a very hard place, indeed. What does he do? Does he close McClellan, or does he, for the first time in all of history, tamper politically with the non-political base closing commission for his own hide. You know what I think? I think he loses either way. Yeah,
@@ -1857,7 +1857,7 @@ Oh, yes.
 I really don't think that he will, and that I think that American policy as a whole is seeing that as balance of power on the subcontinent. But what's an even scarier thing, as far as China goes, is the Spratly Islands.
 
 [03:02:33] Art Bell:  
-It is a - look. It is a - it's a very tough call. Yeah, I know they, they've actually almost come to blows over the Spratlys here recently.
+It is a - look. It is a - it's a very tough call. Yeah, I know they've actually almost come to blows over the Spratlys here recently.
 
 [03:02:41] Caller 26:  
 The Philippines has actually sent out what little bit of a navy that they have on alert now.
@@ -1887,7 +1887,7 @@ That's right.
 Our national security is going to be completely screwed if they start making moves into Southeast Asia.
 
 [03:04:24] Art Bell:  
-Well, that's exactly right. And so, what you try to do is you hold it, sir. You try to walk a fine line, and you try to prevent that by allowing them to, to expand dramatically economically, and you try and sort of keep them on that fine line and say, don't do this and don't do that, or you're going to ruin your chances economically. And you try to hope that will have an influence on them. I, I don't see what else you do. What would you do?
+Well, that's exactly right. And so, what you try to do is you hold it, sir. You try to walk a fine line, and you try to prevent that by allowing them to expand dramatically economically, and you try and sort of keep them on that fine line and say, don't do this and don't do that, or you're going to ruin your chances economically. And you try to hope that will have an influence on them. I, I don't see what else you do. What would you do?
 
 [03:04:55] Caller 26:  
 Well, goodness. I mean, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
@@ -2367,7 +2367,7 @@ Aren't computers wonderful?
 Yeah, well, that's my next step, and I've been listening to you really closely, but I had to save up for this, and well, I have to keep a certain amount of money, you know, in front of me.
 
 [03:33:55] Art Bell:  
-I, I hear you. All right, all right, sir. Thank you. I, I'll tell you. People who are confined as a result of an accident or a disability of some sort are these days able to make a living with a computer, and that will be more and more true as time goes on.
+I, I hear you. All right, all right, sir. Thank you. I'll tell you. People who are confined as a result of an accident or a disability of some sort are these days able to make a living with a computer, and that will be more and more true as time goes on.
 
 So, you know, Mister Unabomber and people like you, the information age is not just one side. The new science, the scientific advances, and the scientific world we live in is not all bad. It's a double-edged sword, like most things. Information and power and science and knowledge bring good and bring bad. It is only man that steers the knowledge one way or the other.
 

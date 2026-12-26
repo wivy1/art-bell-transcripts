@@ -175,7 +175,7 @@ I remembered the experiences. I remembered the light. I remembered the beings. I
 So I, you know, you know, I mean, I was not pleased at all the first time I saw the ship. Now you have to understand, even though I did do art, I did do a lot of work in what you might consider spiritual. My my reasons for going to India and my reasons for studying with the region the Tibetan lamas was only to integrate the things that were happening to me on a precognitive level. It wasn't like I thought I was going to be a Tibetan Buddhist or thought I was going to be a Hindu. It was merely a way to integrate and all in those cultures, the kinds of experiences I was having as a child and in my early adulthood were considered normal. Now, experiences where in our Western society, the kinds of experiences I was having were not acceptable. They they were schizophrenic, if you will. And so I I came back after studying with these people and and went to school and got my degrees and was very successful in the world. Have a beautiful daughter, is just about ready to graduate from college, and have a wonderful husband and became a successful citizen. Nobody knew I'd been to India. Nobody knew I did that stuff. That was that was mine. It was personal. It had nothing to do with anybody else.
 
 [00:10:37] Art Bell:  
-Well, I'm you know I'm sure I'm like everybody else. Yeah. I'm listening to you carefully, and it's just like when you meet somebody. You you're very articulate, and you're very you sound very normal to me. And I'm listening for any tinges of schizophrenic vibration, and I'm not getting that. You sound very very normal. Now you're not saying very normal things, but you sound very normal.
+Well, I'm you know I'm sure I'm like everybody else. Yeah. I'm listening to you carefully, and it's just like when you meet somebody. You're very articulate, and you're very you sound very normal to me. And I'm listening for any tinges of schizophrenic vibration, and I'm not getting that. You sound very very normal. Now you're not saying very normal things, but you sound very normal.
 
 [00:11:04] Joy Gilbert:  
 Thank you. Yes, I am very normal.
@@ -436,7 +436,7 @@ It's just it's just so so natural what's happening, and so the earth is changing
 You always manage to get just a step ahead of me, and that's exactly where I was going. Did they tell you? Did they show you? What do you know about earth changes?
 
 [00:29:59] Joy Gilbert:  
-Yes. What I know is that it's happening very rapidly right now. Yes, and that it will it will increase, and that the only thing that each of us can do can is to focus on ourselves. This this stuff about taking our energy into areas where we are constantly dealing with fighting with people or looking at the negative aspect of life is is serves no one and nothing. And the reality is that right now, I mean, according to these beings, they've asked me to share certain things with people.
+Yes. What I know is that it's happening very rapidly right now. Yes, and that it will it will increase, and that the only thing that each of us can do can is to focus on ourselves. This stuff about taking our energy into areas where we are constantly dealing with fighting with people or looking at the negative aspect of life is is serves no one and nothing. And the reality is that right now, I mean, according to these beings, they've asked me to share certain things with people.
 
 [00:30:35] Art Bell:  
 All right.
@@ -1100,7 +1100,7 @@ Well, I can assure you, I would go screaming into that gentle night.
 We'll see, Art. We'll see.
 
 [01:02:31] Caller 7 (Larry):  
-Well, I think that what Whitley Strieber said. A lot of his books, if you read his his earlier books, and they are very terror. He deals with a lot of fear, I think.
+Well, I think that what Whitley Strieber said. A lot of his books, if you read his earlier books, and they are very terror. He deals with a lot of fear, I think.
 
 [01:02:47] Art Bell:  
 Yes.

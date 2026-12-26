@@ -1699,7 +1699,7 @@ I don't deny, sir. Sir, I don't deny it. I'm utterly, utterly, utterly, absolute
 Yeah, why aren't they being made illegal then?
 
 [02:17:48] Art Bell:  
-Ah, they-they're in the process of it.
+Ah, they're in the process of it.
 
 [02:17:49] Caller 25:  
 No, they're keeping them out of the hands of kids. They're not doing anything about you smoking cigarettes.
@@ -1792,7 +1792,7 @@ Yeah, well, that's the thing with the Chechnya deal. The Muslim fanatics are rea
 Well, and it certainly it didn't work. I will bring it up with him next time. I think I did mention his name. was the only thing I saw actually scratched there on the Kremlin wall, half in jest. Yeah, it didn't work, of course, and now they're in the pains, and and I can't even tell you whether they're going to make it. I tend to think not. I I can hope that I'm wrong, but I think not. I I don't think they're going to make the transition. They're too far gone. We'll see. We'll see. West of the Rockies, you're on the air. Hello.
 
 [02:23:00] Caller 27:  
-Hi. Hi, Art Bell. You you're back.
+Hi. Hi, Art Bell. You're back.
 
 [02:23:03] Art Bell:  
 That's true.

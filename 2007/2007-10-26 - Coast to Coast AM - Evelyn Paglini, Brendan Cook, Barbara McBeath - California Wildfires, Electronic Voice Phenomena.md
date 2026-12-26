@@ -314,7 +314,7 @@ Yes, sir.
 I have a question for Ms. Paglini. My friend has a prototype electric car, and it makes static electricity, runs on water. That might have hurt a little bit for Bob Bamba saying Senator Bob Bamba talking about it. But in the future, do you see the electric car coming to light? Even though they're not passing it through any inspections and safety and all that, they're more like.
 
 [00:26:05] Art Bell:  
-All right. Well, that's that's an interesting question. Is certainly as the price of gasoline goes through the roof, we're going to have to eventually get something like that, but again, I'm not sure that Evelyn has focused on this particularly, or that's come to her. Evelyn,
+All right. Well, that's an interesting question. Is certainly as the price of gasoline goes through the roof, we're going to have to eventually get something like that, but again, I'm not sure that Evelyn has focused on this particularly, or that's come to her. Evelyn,
 
 [00:26:20] Evelyn Paglini:  
 No, it has not really come to me. I do know that we are going to naturally need alternative fuels and other ways of transportation, but no, I haven't.
@@ -1652,7 +1652,7 @@ About all I've concluded is that there is another side. That's it. That's, I mea
 Personalities, ages.
 
 [01:34:42] Brendan Cook:  
-There's just no. The only thing I can conclude is I believe you stay the same. So if you're nice, which most people are in life, once you pass on, you're the same way you are. You, you're friendly. You say hi. You know things like that. But every once in a while, you know, and this goes back to like the prison voices. Those voices seem to match the people that would have been in prison.
+There's just no. The only thing I can conclude is I believe you stay the same. So if you're nice, which most people are in life, once you pass on, you're the same way you are. You're friendly. You say hi. You know things like that. But every once in a while, you know, and this goes back to like the prison voices. Those voices seem to match the people that would have been in prison.
 
 [01:35:07] Art Bell:  
 That's true, which adds to the I don't know the truth of all this. All right, number 11, and again, still in the exchange, right?

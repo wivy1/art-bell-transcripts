@@ -1862,7 +1862,7 @@ Yes, sir.
 Yes, I have a question for you, Art, and a two-part question for your guest. The question for you, Art, is whatever became of the meteor or proposed meteor that landed possibly over Greenland, and then I will.
 
 [02:42:51] Art Bell:  
-Okay, I will have an update for you on that soon. They believe they have found the impact point, and they're talking about an equivalent of tens of thousands of kilotons of impact. So I, I'm on that story.
+Okay, I will have an update for you on that soon. They believe they have found the impact point, and they're talking about an equivalent of tens of thousands of kilotons of impact. So I'm on that story.
 
 [02:43:06] Caller 10 (Lapto):  
 Great. For you, Mr. Morton, I got a two part question. Do you believe extraterrestrial civilizations come and go from bases underneath the Earth's crust, and do you believe the human race are the result of their imperfections?

@@ -747,7 +747,7 @@ Oh, yes.
 And it would seem that those aliens that allowed themselves to become worshipped as gods and goddesses, maybe some of them couldn't prevent it, but others encouraged. Known better. And
 
 [00:58:18] Art Bell:  
-So, in effect, took advantage of the poor, savage human being and allowed us to to worship knowingly, building that that myth.
+So, in effect, took advantage of the poor, savage human being and allowed us to worship knowingly, building that that myth.
 
 [00:58:30] James W. Deardorff:  
 Yes, and at times helping to get religions going that soon went very far astray.
@@ -1358,7 +1358,7 @@ Hello there.
 Well, Jim, it's time that you came on Dreamland. Dreamland has made a full circle now. You let the cat out of the bag. Fantastic with your research on Billy Meier. And let's go a little step further. The books of Abraham, Moses, Mohammed, and Joseph Smith will also be rewritten. That will be a fact. And now, Jim, why don't you tell them the rest of the story about Jmmanuel, that he has already recycled? Are you aware of it?
 
 [01:37:47] James W. Deardorff:  
-I, I'm aware that he has probably had a different past lives and perhaps a future life or two between then and now. Is that what you mean?
+I'm aware that he has probably had a different past lives and perhaps a future life or two between then and now. Is that what you mean?
 
 [01:38:00] Art Bell:  
 I assume that is what he means. Yes. All right.

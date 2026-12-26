@@ -398,7 +398,7 @@ No, I understand.
 Yes.
 
 [00:55:05] Art Bell:  
-I don't listen, ma'am. I don't-I don't think you're a nut. I believe this, and and I thank you for the call. I listen, everybody. I do believe we have souls. I have always believed that, and I have my own belief in God. No matter who may think I'm the Antichrist, and I-I'm convinced we have souls. Human beings have souls. Now, there have been actual experiments. I wonder if you knew this, in which people at the moment of death have been measured, their weight carefully monitored, and at the very moment of death, there has been a detectable three-ounce change in their weight. People have variously tried to describe this as exhalation of gases and a lot of other things, but what I'm telling you is scientifically established fact. Now you can do with that what you want. You can believe it, you can disbelieve it, but it is true. Science has discovered there is an actual change in weight At the moment of death. So, a soul. Yes, I'm not surprised. Do I think you're a nut? No, I don't. First time caller line, you're on the air. Hello.
+I don't listen, ma'am. I don't-I don't think you're a nut. I believe this, and and I thank you for the call. I listen, everybody. I do believe we have souls. I have always believed that, and I have my own belief in God. No matter who may think I'm the Antichrist, and I'm convinced we have souls. Human beings have souls. Now, there have been actual experiments. I wonder if you knew this, in which people at the moment of death have been measured, their weight carefully monitored, and at the very moment of death, there has been a detectable three-ounce change in their weight. People have variously tried to describe this as exhalation of gases and a lot of other things, but what I'm telling you is scientifically established fact. Now you can do with that what you want. You can believe it, you can disbelieve it, but it is true. Science has discovered there is an actual change in weight At the moment of death. So, a soul. Yes, I'm not surprised. Do I think you're a nut? No, I don't. First time caller line, you're on the air. Hello.
 
 [00:56:29] Caller 8 (Jay):  
 Art.
@@ -856,7 +856,7 @@ That his message went out.
 Yep.
 
 [01:19:32] Caller 12 (Elizabeth):  
-But but my point, Art, is that if the paradigm is defective, you cannot change the paradigm by killing the people who are enrolled in that paradigm. I mean, for example, the assumptions that are stated on on his show all the time that human beings are destroying the planet, that science is evil, that technology is bad, that the world is overpopulated. None of those assumptions are true in the least.
+But but my point, Art, is that if the paradigm is defective, you cannot change the paradigm by killing the people who are enrolled in that paradigm. I mean, for example, the assumptions that are stated on his show all the time that human beings are destroying the planet, that science is evil, that technology is bad, that the world is overpopulated. None of those assumptions are true in the least.
 
 [01:19:55] Art Bell:  
 How do you know?
@@ -1795,7 +1795,7 @@ You'll find. It is. I mean, look. Take you know this this incredible technology 
 Huh.
 
 [01:57:15] Art Bell:  
-Well, what on on the one side, what a wonderful way for moms to keep in touch with their sons or daughters with a video telephone, right, from anywhere in the world to anywhere in the world over a regular phone line. That's the plus side. But a negative side might be consider what it would do for the nine hundred sex lines.
+Well, what on the one side, what a wonderful way for moms to keep in touch with their sons or daughters with a video telephone, right, from anywhere in the world to anywhere in the world over a regular phone line. That's the plus side. But a negative side might be consider what it would do for the nine hundred sex lines.
 
 [01:57:39] Caller 22 (D):  
 Yeah.

@@ -393,7 +393,7 @@ And as it turned out, this was very critical in an immediate relief of that part
 So, in other words, you helped her get back on the horse and ride again.
 
 [00:40:40] Bruce Goldberg:  
-Basically, I like to think of myself as not really solving people's problems or curing people, but simply training them to to do it themselves. And what I did with her was trained her to access literally her higher self, which we'll talk about. And she was able to overcome these issues, really mostly by herself, just needed a little what I call karmic tweak, as I call it. And and but that the effect upon me was dramatic in the sense that I said to myself, "Whoa, this is like the light bulb going over your head." Or-
+Basically, I like to think of myself as not really solving people's problems or curing people, but simply training them to do it themselves. And what I did with her was trained her to access literally her higher self, which we'll talk about. And she was able to overcome these issues, really mostly by herself, just needed a little what I call karmic tweak, as I call it. And and but that the effect upon me was dramatic in the sense that I said to myself, "Whoa, this is like the light bulb going over your head." Or-
 
 [00:41:05] Art Bell:  
 Exactly.
@@ -568,7 +568,7 @@ See, so therefore that gives again indirect but very substantial evidence. Anywa
 Other people might report being on the Himalaya mountaintops or whatever you feel comfortable is what you're given. But there is an in-between-life state where you are accessing what we call your higher self, which as you'll see is very important for the therapeutic components of what I do.
 
 [00:54:44] Art Bell:  
-All right, I, I've got to touch on it. Religion is going to mix into all of this for a lot of people, and so I would ask you: Is there any report that these people give of a review, a judgment of any sort, with regard to the life just lived?
+All right, I've got to touch on it. Religion is going to mix into all of this for a lot of people, and so I would ask you: Is there any report that these people give of a review, a judgment of any sort, with regard to the life just lived?
 
 [00:55:01] Bruce Goldberg:  
 You know, it's very interesting that that question has come up in the past, and I tell you, I have-I don't know anybody in the world that has the experience I have of doing over 30,000 regressions on 10,000 individual people in twenty years, and I have never had that. I've never had anybody ever report to me what you're calling the judgment or the judgment day, if you will. What they get is a very objective overview of what they've done, and not focusing in on their faults, but simply, okay, now this is what you've done, and this is what needs to be done, and this is what your options are. And what do you want to do?
@@ -660,7 +660,7 @@ Sure. As a matter of fact, in Past Lives, Future Lives, you understand, when I w
 Sure.
 
 [01:06:47] Bruce Goldberg:  
-So I had to wait until the new book. The Search for Grace has three appendices in the back. Appendix C has the actual self-analytic exercise, but Appendix A and B will give the complete background of how this therapy works. What we call transpersonal psychology. It will also tie in the space-time continuum in quantum physics. Yes. And it will give examples, diagrams, and it's very simply written so that you don't have to be a physicist or a scientist to to understand it. What we're saying here.
+So I had to wait until the new book. The Search for Grace has three appendices in the back. Appendix C has the actual self-analytic exercise, but Appendix A and B will give the complete background of how this therapy works. What we call transpersonal psychology. It will also tie in the space-time continuum in quantum physics. Yes. And it will give examples, diagrams, and it's very simply written so that you don't have to be a physicist or a scientist to understand it. What we're saying here.
 
 [01:07:14] Art Bell:  
 All right, hold it. We'll tackle this when we come back. We've got a bottom of the hour break right now. Dr. Bruce Goldberg is my guest. His book, his latest book, The Search for Grace, was recently a CBS movie. I hope you had an opportunity to see it. We will be opening the telephone lines and taking questions for Doctor Goldberg. So if you're of a mind to ask one, put your dialing finger up to the telephone and get going. Coming up shortly.
@@ -995,7 +995,7 @@ And have you had some experiences that that that have you had out-of-body experi
 No, no. Well, actually, there there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a different way.
 
 [01:36:27] Bruce Goldberg:  
-Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
+Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on their rooftop.
 
 [01:36:37] Caller 6 (Jennifer):  
 Yeah, I did hear that.

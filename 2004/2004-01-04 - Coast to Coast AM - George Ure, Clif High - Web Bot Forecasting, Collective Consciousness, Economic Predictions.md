@@ -176,7 +176,7 @@ This is before the Big Bang. We all believe in our own God. I call I call him th
 Yes.
 
 [00:13:52] Caller 2 (Russ):  
-When the Creator, when the Creator started, he he had a thought to create everything from nothing. Now you have to realize in in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This this energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
+When the Creator, when the Creator started, he he had a thought to create everything from nothing. Now you have to realize in in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
 
 [00:15:47] Art Bell:  
 Break up.
@@ -200,7 +200,7 @@ All right. This all and and I did speak to some people about this, but listening
 Dark energy, yes.
 
 [00:16:31] Caller 2 (Russ):  
-Okay, dark energy. But I did know, and and I did know about, you know, the the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
+Okay, dark energy. But I did know, and and I did know about, you know, the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
 
 [00:17:08] Art Bell:  
 We have very little time here. Okay,
@@ -215,7 +215,7 @@ All right, you're not going to get anywhere fast enough for us.
 No, wait, I will. I will. The matter presses up against the Earth as all the matter in space is pressing against all the planets. That is the gravity. It's the matter pressing on the Earth.
 
 [00:17:46] Art Bell:  
-Yeah, dark matter pressing. That's the same thing actually that Dr. Kaku may have said in a slightly different way, but yeah, that's that's right. And that may in fact be gravity. Gravity may be a push, not a pull. It's always been traditionally thought, of course, that we were, in essence, pulled to the ground by the mass of Earth, and that's in a way that's right. But it's also it may not be right. It may be a push, and it may be the dark matter that's pushing everything that's causing the expansion, which is his revelation or that which was imparted to him in some some sort of abduction. East of the Rockies, you're on the air. Hi.
+Yeah, dark matter pressing. That's the same thing actually that Dr. Kaku may have said in a slightly different way, but yeah, that's right. And that may in fact be gravity. Gravity may be a push, not a pull. It's always been traditionally thought, of course, that we were, in essence, pulled to the ground by the mass of Earth, and that's in a way that's right. But it's also it may not be right. It may be a push, and it may be the dark matter that's pushing everything that's causing the expansion, which is his revelation or that which was imparted to him in some some sort of abduction. East of the Rockies, you're on the air. Hi.
 
 [00:18:28] Caller 3:  
 Yeah, I would like to discuss psychic ability.
@@ -407,7 +407,7 @@ Well, that's right. Yes.
 And that there's nothing beyond the corporeal world.
 
 [00:27:57] Art Bell:  
-Yes, he's he's very adamant on that subject.
+Yes, he's very adamant on that subject.
 
 [00:27:59] Caller 6 (Patrick):  
 Yes. Well, I noticed in his books, for instance, just to give you a quick example, on the subject of glossolalia, he only devotes two small pages to it, and he dismisses it very easily. And this is a phenomenon that I witnessed firsthand, and I know that there is no earthly explanation for this. Are you familiar with that phenomenon?
@@ -557,7 +557,7 @@ Exactly what I mean.
 After all, I did was throwing my darn shoulder out of whack.
 
 [00:32:37] Art Bell:  
-That's that's really wild.
+That's really wild.
 
 [00:32:38] Caller 7:  
 It's almost it's all it was almost as bad as actually I think I almost dislocated my shoulder.
@@ -776,7 +776,7 @@ Hello. Hello. Yes. Hi. I had this is something completely different. this is mor
 Very quickly. Okay,
 
 [00:39:09] Caller 11:  
-I I always have this this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
+I I always have this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
 
 [00:39:25] Art Bell:  
 Everybody knows monsters are in closets.
@@ -827,7 +827,7 @@ I'd put a light by that mirror, and I gotta go. All right.
 Bye,
 
 [00:41:05] Art Bell:  
-Archie. Yeah, good good luck. Well, there it was, the the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
+Archie. Yeah, good good luck. Well, there it was, the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
 
 [00:42:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -944,7 +944,7 @@ I think of it more as a worm, Clif.
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
 
 [00:50:28] Art Bell:  
-Well, all right. Specifically, when you you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want I want to know what it's really looking for when it goes out there.
+Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
 Well, it's actually it's very complex, and and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
@@ -953,7 +953,7 @@ Well, it's actually it's very complex, and and I don't really need to get into t
 Yes,
 
 [00:51:05] Clif High:  
-And or we have a a series a lexicon of words that we're interested in seeing if they show up, and so for instance we might be interested in the word offshoring. See, originally I decided to develop this because I'd come across the sort of a duh moment when I noticed the link between emotionalism and what was happening with the stock market, and I thought if one could predict how people were likely to feel emotionally about a stock, one could predict whether it was likely to go up or down, independent of such things as fundamentals, earnings, etc.
+And or we have a series a lexicon of words that we're interested in seeing if they show up, and so for instance we might be interested in the word offshoring. See, originally I decided to develop this because I'd come across the sort of a duh moment when I noticed the link between emotionalism and what was happening with the stock market, and I thought if one could predict how people were likely to feel emotionally about a stock, one could predict whether it was likely to go up or down, independent of such things as fundamentals, earnings, etc.
 
 [00:51:41] Art Bell:  
 Fascinating. Fascinating.
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1040,7 +1040,7 @@ Really prone to noise,
 Of course.
 
 [00:56:53] George Ure:  
-And and that's why when we we do one of these runs, they they almost the the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But but in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
+And and that's why when we we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But but in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
 
 [00:57:17] Art Bell:  
 Now, whoo, what are we suggesting is occurring here, and how with these bots did you detect the Northeast power outage coming? That we're taking a big leap here.
@@ -1103,7 +1103,7 @@ When you have a big depression like the 30s, you you repudiate a lot of debt, an
 Yes.
 
 [01:00:28] George Ure:  
-And gets restructured, and and that's that got Clif thinking. Gee, there's there's more to this technology than picking the all time high of Microsoft within three weeks.
+And gets restructured, and and that's that got Clif thinking. Gee, there's more to this technology than picking the all time high of Microsoft within three weeks.
 
 [01:00:41] Art Bell:  
 Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, " Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
@@ -1124,7 +1124,7 @@ Scent of the sand or the strength of an oak roots deep in the ground. The wonder
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:15] Art Bell:  
-Well, all right, this is a certified ride for sure. I've got it. I finally got it. I know exactly the ground we're going down. You all know about the experiments done at Princeton, don't you? I think that mass consciousness may well be the most powerful force in the entire universe, and maybe that's sticking my neck out a little bit, but I do believe that, and I think Princeton is looking at the beginnings of that kind of with their own crystal set. In a way, they put out all these little things they call eggs, not bots, and these are computers spitting out random numbers at different geographic locations scattered around the world, reporting back to Big Mama at Princeton, and there they really have driven the chart right off the the graph, or the graph right off the chart every now and then by getting reports from these computers who suddenly, for some reason, begin not acting in such a random fashion, but suddenly acting with some coherence, and that coherence shows up as a spike on a graph reported by all these computers. And so, what is it sending these computers right off scale with not with the with the non-randomness? Well, it's the human mind, and it would seem to spike around large national events like 9/11. Just send it right off the chart. We actually have the chart; we could see it. And so, this to me was an amazing thing, followed up by some by a series of experiments that we did here on the air, one of them in conjunction with a show we did on what was going on at Princeton and elsewhere, and now come George comes George Ure and and Clif, and I think they've walked into exactly the same realm. They've just taken a different corridor to get there. They were sending out these well bots, they'll call them, into the web, and they were assigning numbers to words for emotional value. And their purpose in doing this was monetary gain. Let's be fair here. They were looking at predicting what would happen with the market. An admirable effort, I would say, but in doing so, they were successful in that. We'll ask about that, but certainly in the process itself, very very successful. And then they began to see more than they were asking for in terms of results. They began to see all kinds of spikes and strange things they could not explain, like the blips seen at Princeton. And they began to put it together. And to me, it looks like they're tapping into exactly the same, perhaps ultimately strong signal when we separate it from the noise. Maybe it is a very strong signal indeed, this mass consciousness thing. But right now, it looks like it's mixed in more than we would want with the noise, signal to noise. You always talk about that, right? Well, maybe they'll find ways to pull more of the signal from the noise, or maybe they will at Princeton. But all at once, I get exactly what we're talking about here. We have found a way through the giant complex web to tap into information that's from essentially the collective, because what is the web but nothing but a large collector of everything, right? That's what the web does. It collects information on virtually everything, including people who have written things and emotional things at that. And so these two gentlemen would appear to have walked into exactly the same beginning room that the Princeton people have. Fascinating. Perhaps the people at Princeton should be listening tonight. We will be. We'll be right back.
+Well, all right, this is a certified ride for sure. I've got it. I finally got it. I know exactly the ground we're going down. You all know about the experiments done at Princeton, don't you? I think that mass consciousness may well be the most powerful force in the entire universe, and maybe that's sticking my neck out a little bit, but I do believe that, and I think Princeton is looking at the beginnings of that kind of with their own crystal set. In a way, they put out all these little things they call eggs, not bots, and these are computers spitting out random numbers at different geographic locations scattered around the world, reporting back to Big Mama at Princeton, and there they really have driven the chart right off the graph, or the graph right off the chart every now and then by getting reports from these computers who suddenly, for some reason, begin not acting in such a random fashion, but suddenly acting with some coherence, and that coherence shows up as a spike on a graph reported by all these computers. And so, what is it sending these computers right off scale with not with the with the non-randomness? Well, it's the human mind, and it would seem to spike around large national events like 9/11. Just send it right off the chart. We actually have the chart; we could see it. And so, this to me was an amazing thing, followed up by some by a series of experiments that we did here on the air, one of them in conjunction with a show we did on what was going on at Princeton and elsewhere, and now come George comes George Ure and and Clif, and I think they've walked into exactly the same realm. They've just taken a different corridor to get there. They were sending out these well bots, they'll call them, into the web, and they were assigning numbers to words for emotional value. And their purpose in doing this was monetary gain. Let's be fair here. They were looking at predicting what would happen with the market. An admirable effort, I would say, but in doing so, they were successful in that. We'll ask about that, but certainly in the process itself, very very successful. And then they began to see more than they were asking for in terms of results. They began to see all kinds of spikes and strange things they could not explain, like the blips seen at Princeton. And they began to put it together. And to me, it looks like they're tapping into exactly the same, perhaps ultimately strong signal when we separate it from the noise. Maybe it is a very strong signal indeed, this mass consciousness thing. But right now, it looks like it's mixed in more than we would want with the noise, signal to noise. You always talk about that, right? Well, maybe they'll find ways to pull more of the signal from the noise, or maybe they will at Princeton. But all at once, I get exactly what we're talking about here. We have found a way through the giant complex web to tap into information that's from essentially the collective, because what is the web but nothing but a large collector of everything, right? That's what the web does. It collects information on virtually everything, including people who have written things and emotional things at that. And so these two gentlemen would appear to have walked into exactly the same beginning room that the Princeton people have. Fascinating. Perhaps the people at Princeton should be listening tonight. We will be. We'll be right back.
 
 [01:08:42] Art Bell:  
 Certainly, there is no greater single source of information, collective, current, contemporary human thought, no greater collection of it on the face of the earth, greater than on the internet. Wouldn't that be true?
@@ -1187,7 +1187,7 @@ Absolutely, yes.
 So my conclusion at the time was that well, there appears that we're going to have a military accident involving the money center of the United States. Because bear in mind, at the time, we were not modeling terrorism; I didn't even have the word included.
 
 [01:12:32] George Ure:  
-Yeah, in in fact, initially when I read the first web bot output, and and the paper is still up on my site, the the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this this stuff we were picking off the internet would take so long to materialize.
+Yeah, in in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
 
 [01:13:13] Art Bell:  
 I'm still not clear though, in simple language, how you came to either of the two conclusions that you just discussed based on the data that you described. To me, that's where the leap is, and I can't figure out how you made it. So how do you make it?
@@ -1283,13 +1283,13 @@ You know what? In in radio, there's a there's a very good analogy to the problem
 Yes,
 
 [01:19:07] George Ure:  
-That's that's where you've got pieces of information.
+That's where you've got pieces of information.
 
 [01:19:10] Art Bell:  
 That is a very good analogy. Spread spectrum is transmitting, perhaps sequentially, on many, many, many, many frequencies at once. So there's just a sort of a general rise in the noise floor if you can measure anything at all. If you happen to be listening on a scanner or something like that, I mean spread spectrum to the individual frequency is almost transparent. You you just don't even know it's there.
 
 [01:19:34] George Ure:  
-Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the the change in the noise as as a burst of spread goes by.
+Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as as a burst of spread goes by.
 
 [01:19:49] Art Bell:  
 Right.
@@ -1391,7 +1391,7 @@ Huh. Now it goes on from there, including interest. You know, some of the more i
 You know, in the manner that you just described what turned out to be the power outage, I would have expected a very similar output, if you will, from a remote viewer. I mean, in almost the same language, in fact. Not quite, but almost the same language.
 
 [01:29:33] George Ure:  
-Yeah, the the difference is they had $100 million or whatever.
+Yeah, the difference is they had $100 million or whatever.
 
 [01:29:37] Art Bell:  
 Well, I know.
@@ -1694,7 +1694,7 @@ You want me to tackle that one, Clif?
 Go right ahead.
 
 [01:45:43] George Ure:  
-Oh, it's real simple. I don't think so. The the psychic experience is usually an individual thing, at least when you when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
+Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
 
 [01:46:27] Art Bell:  
 Right.
@@ -1784,7 +1784,7 @@ It would be my opinion that you're just getting what's out there.
 Yeah,
 
 [01:51:07] George Ure:  
-Yeah, that's that's probably quite accurate.
+Yeah, that's probably quite accurate.
 
 [01:51:09] Art Bell:  
 Yeah, you're just getting what's out there, and you're all looking at the same thing. But you're doing it in so much more of a disciplined way. Where are you going to take? How are you going to go to the next level? Of
@@ -1919,13 +1919,13 @@ Correct? But at the same time, a lot of the resources and the computing power th
 Might that not be part of the of the shorter economic cycle, George?
 
 [02:00:15] George Ure:  
-Sure, sure, absolutely, absolutely. But but on the on on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the the decline of the dollar has picked up speed.
+Sure, sure, absolutely, absolutely. But but on the on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the decline of the dollar has picked up speed.
 
 [02:00:54] Art Bell:  
 It has.
 
 [02:00:54] George Ure:  
-I'm just just noticing, you know, you you had the thing from that gold group. We've had the price of gold trading just here in the the time your show's been on. We're only a buck twenty away from four twenty gold.
+I'm just just noticing, you know, you you had the thing from that gold group. We've had the price of gold trading just here in the time your show's been on. We're only a buck twenty away from four twenty gold.
 
 [02:01:09] Art Bell:  
 Wow.
@@ -1943,7 +1943,7 @@ You know, government looks at it and says, "Hey, this is a deep pocket for us, a
 Yeah, I frequently wonder how long, how much longer we've got the essential free ride on the internet. Do I sense it's about to come to a crashing halt?
 
 [02:02:04] George Ure:  
-Well, I don't think so because we haven't really had all of the the long wave economic depression markers.
+Well, I don't think so because we haven't really had all of the long wave economic depression markers.
 
 [02:02:11] Art Bell:  
 You got to be careful not to choke the baby in the cradle.
@@ -1994,7 +1994,7 @@ Unfortunately, to do that, we would have to have had the bots pretty much contin
 Yes,
 
 [02:10:35] George Ure:  
-Which is up on his website, and and one of the one of the things that's that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
+Which is up on his website, and and one of the one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
 I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than than what Princeton has demonstrated so far. Would that be fair?
@@ -2045,7 +2045,7 @@ Correct? But now also look at this. Let me be very specific, since we're getting
 And you are getting very specific.
 
 [02:15:17] Clif High:  
-No, no. I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
+No, no. I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
 
 [02:15:55] Art Bell:  
 George,
@@ -2225,7 +2225,7 @@ Okay. What ends up happening with web bots is is if we're running a web bot run 
 Bunch of discussions going on at places like Lymnopole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
 
 [02:33:20] George Ure:  
-And then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.
+And then we go out and sweep that same stuff. Then then then we end up getting this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.
 
 [02:33:36] Art Bell:  
 I see your problem, and your problem is just like Princeton's problem. They are scared to death for understandable reasons, of coming on the radio and talking about what they're doing for fear that it will affect the experiment, their ongoing experiments, and I do understand that concern and fear, and that's why you don't hear a lot from them. They really are concerned about that. For you, it was a feedback problem. For them, since they, you know, it's science. They, you know, they're trying to keep their results pure. So coming on there and talking about it to millions of people could potentially pollute it.

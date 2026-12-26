@@ -7,7 +7,7 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, and good afternoon across the globe, wherever you may be. It's open lines tonight. Anything goes, and I mean anything. Well, no bad language and only one call per show. Those are the rules. Otherwise, anything goes. Let me repeat that. No bad language and only one call per show. Other than that, there are no rules.
 
 [00:00:32] Art Bell:  
-Now, I am well. I'll get to my level of disappointment here in a minute, I guess. I wanted somebody, and I do want somebody right now. As a matter of fact, let me go ahead and get started on that. I want somebody who believes we are about to be crushed like bugs by Planet X. I am so disappointed. I put up a little Facebook post asking for somebody to call, and a few people called, but none of them were what I would call. I mean, I get emails here, folks. You wouldn't believe the emails I get. Art, oh my God, get somebody on about Planet X fast! It's coming. We're going to die. You know, that's what I want. but apparently they only email; they don't call. So I was thinking of setting up a little debate between a couple of you on Planet X and maybe a couple of other subjects. But we will get to that. I'm crushingly disappointed. "Well, maybe it's coming, Art." I got calls before the show. "It might be coming, Art." They did tell me one interesting thing that I don't know how I missed. Do you know the Vatican's telescope is called Lucifer? I had not heard that. I always heard the mountain was on. I never heard that the Vatican actually called their telescope Lucifer. Is that true? Really? Would they really call it Lucifer? That doesn't seem likely. That seems more likely. A I don't know. You know, an internet thing or something. I don't know. So out of money and relegated once again to the back of the pack, former governor Rick Perry of Texas said, "Okay, that's enough. I quit." Technically, what they say is I suspend my operations, but that's what it is. He's out, and so Perry is number one to go down, and they're going to be going down like bowling pins here shortly. Let's see. From NASA, we have received new pictures and Ceres has very very mysterious bright spots in it, and there's a lot more detail now, and they do look intriguingly a lot more like they're completely inexplicable, a lot more like, frankly, city lights viewed from space. Now, as you may or may not know, Richard C. Hoagland follows my program. He will be examining all these in detail, and I'm sure he's pretty convinced we're looking at L.A. there on Ceres. We've we've joked about that, but I don't think he's joking about that. So that'll be coming up after my show. My show is going to be I don't know what it's going to be. It's going to be open lines. Anything paranormal you want to talk about is fair game, but I really am looking for. Let let me give out a special line. If if if I can find one of those people who emails me and says stuff like Planet X is coming hard, hurry get somebody on. There's not much time left. It's going to crush us like bugs. Then call this number, area code five seven five two zero eight seven seven eight seven. And if I sufficiently believe you when you call, I will then put you on hold and I will get a person who does not believe we're going to be crushed like bugs, and we'll have a little bit of a debate and see how that goes. So again, the Planet X. We're all gonna die, people. Area code five seven five two zero eight seven seven eight seven. Have you seen the new Apple stuff? Was all unveiled, and I don't know. They have, you know, the Apple TV, all that stuff. interesting. I'm always looking for big changes in the basic phone itself, and it seemed like to me in the middle models, eh? You don't, you don't get that kind of change. Anyway, as I mentioned, open lines, completely open lines, and toward that end, I'll do my usual hated description of how to call the show with Skype. Okay, here it comes. We'll see how quickly I can do it. If you have any kind of smartphone, you can download Skype. It is free, and all you do is put it on your phone. Go to your toy store or whatever. Get Skype. Put it on. Once you've got it, it's so easy. You go to add a contact, not where you dial. That's I get a lot of people emailing saying I keep putting it in there and it wants numbers. No, not there. Add a contact. A little plus sign in the upper right hand corner usually, and you put our initials in. Midnight in the desert. M I T D. That's all you do. M I T D fifty one covers all of North America, so you put in MITD five one. And if you're outside of North America, you would. Oh, we're already getting a candidate here. Outside North America, the rest of the world is MITD five five, MITD five five. And after that, you don't have to connect to me. After that, you you'll find us in the contact list. You can press call, and you will indeed call us. Let me check out a candidate here for Planet X. Hello.
+Now, I am well. I'll get to my level of disappointment here in a minute, I guess. I wanted somebody, and I do want somebody right now. As a matter of fact, let me go ahead and get started on that. I want somebody who believes we are about to be crushed like bugs by Planet X. I am so disappointed. I put up a little Facebook post asking for somebody to call, and a few people called, but none of them were what I would call. I mean, I get emails here, folks. You wouldn't believe the emails I get. Art, oh my God, get somebody on about Planet X fast! It's coming. We're going to die. You know, that's what I want. but apparently they only email; they don't call. So I was thinking of setting up a little debate between a couple of you on Planet X and maybe a couple of other subjects. But we will get to that. I'm crushingly disappointed. "Well, maybe it's coming, Art." I got calls before the show. "It might be coming, Art." They did tell me one interesting thing that I don't know how I missed. Do you know the Vatican's telescope is called Lucifer? I had not heard that. I always heard the mountain was on. I never heard that the Vatican actually called their telescope Lucifer. Is that true? Really? Would they really call it Lucifer? That doesn't seem likely. That seems more likely. A I don't know. You know, an internet thing or something. I don't know. So out of money and relegated once again to the back of the pack, former governor Rick Perry of Texas said, "Okay, that's enough. I quit." Technically, what they say is I suspend my operations, but that's what it is. He's out, and so Perry is number one to go down, and they're going to be going down like bowling pins here shortly. Let's see. From NASA, we have received new pictures and Ceres has very very mysterious bright spots in it, and there's a lot more detail now, and they do look intriguingly a lot more like they're completely inexplicable, a lot more like, frankly, city lights viewed from space. Now, as you may or may not know, Richard C. Hoagland follows my program. He will be examining all these in detail, and I'm sure he's pretty convinced we're looking at L.A. there on Ceres. We've joked about that, but I don't think he's joking about that. So that'll be coming up after my show. My show is going to be I don't know what it's going to be. It's going to be open lines. Anything paranormal you want to talk about is fair game, but I really am looking for. Let let me give out a special line. If if if I can find one of those people who emails me and says stuff like Planet X is coming hard, hurry get somebody on. There's not much time left. It's going to crush us like bugs. Then call this number, area code five seven five two zero eight seven seven eight seven. And if I sufficiently believe you when you call, I will then put you on hold and I will get a person who does not believe we're going to be crushed like bugs, and we'll have a little bit of a debate and see how that goes. So again, the Planet X. We're all gonna die, people. Area code five seven five two zero eight seven seven eight seven. Have you seen the new Apple stuff? Was all unveiled, and I don't know. They have, you know, the Apple TV, all that stuff. interesting. I'm always looking for big changes in the basic phone itself, and it seemed like to me in the middle models, eh? You don't, you don't get that kind of change. Anyway, as I mentioned, open lines, completely open lines, and toward that end, I'll do my usual hated description of how to call the show with Skype. Okay, here it comes. We'll see how quickly I can do it. If you have any kind of smartphone, you can download Skype. It is free, and all you do is put it on your phone. Go to your toy store or whatever. Get Skype. Put it on. Once you've got it, it's so easy. You go to add a contact, not where you dial. That's I get a lot of people emailing saying I keep putting it in there and it wants numbers. No, not there. Add a contact. A little plus sign in the upper right hand corner usually, and you put our initials in. Midnight in the desert. M I T D. That's all you do. M I T D fifty one covers all of North America, so you put in MITD five one. And if you're outside of North America, you would. Oh, we're already getting a candidate here. Outside North America, the rest of the world is MITD five five, MITD five five. And after that, you don't have to connect to me. After that, you'll find us in the contact list. You can press call, and you will indeed call us. Let me check out a candidate here for Planet X. Hello.
 
 [00:06:21] Caller 1:  
 Hello.
@@ -198,7 +198,7 @@ Ronald.
 Yes, sir.
 
 [00:13:36] Art Bell:  
-Okay, Ronald. Lay out your case, Mike. Feel free to interrupt when he starts getting silly. We're going to die on the 23rd, so that's that's how many days from now? That's not many, huh?
+Okay, Ronald. Lay out your case, Mike. Feel free to interrupt when he starts getting silly. We're going to die on the 23rd, so that's how many days from now? That's not many, huh?
 
 [00:13:49] Caller 5 (Ronald):  
 No, not many. In fact, my wife and I have been researching this for many months now, and we are getting out of we're getting out of Los Angeles, California, and heading up towards Mount Shasta on the 13th because we believe the window. is going to be well. It's going to hit on the 23rd, and on about the 25th or 26th, the dust is going to settle, and then things will kind of be back to normal around the 28th. But the asteroid is supposed to hit Puerto Rico on the 23rd.
@@ -477,7 +477,7 @@ Yeah. My numbers from North Hollywood. That's where I started. Then I lived in t
 You know, okay. Well, I mean, you're dead anyway. You know, on the 23rd.
 
 [00:31:42] Caller 5 (Ronald):  
-Well, no, I'm going to be safe because I'm going to be underground. My wife and I and our dog and our cat. We are going to be underground. We've been planning for this for some time now. We've been actively receiving communication. We're we're working on getting in there and being received by the Telugians.
+Well, no, I'm going to be safe because I'm going to be underground. My wife and I and our dog and our cat. We are going to be underground. We've been planning for this for some time now. We've been actively receiving communication. We're working on getting in there and being received by the Telugians.
 
 [00:31:57] Caller 7 (Michelle):  
 I mean, the ground could close on you. I mean, you're not completely safe just because you're underground?
@@ -588,7 +588,7 @@ Well, no, but that doesn't prove anything. That just that that doesn't already.
 Well, it has already happened.
 
 [00:36:53] Art Bell:  
-Yeah, yeah, yeah. All right, Ronald, Ronald, Ronald, Ronald, Ronald. Thank you, and Michelle, thank you. I'm not sure where we're going with that. I'm not sure you can make a case, or should even try to make a case, that rocks have fallen previously, and therefore it is going to happen. I think he's still going to pack that car up and go. All right, we may do some other debates as the night goes on. I have endless topics that we could debate, but he-he's ready to move. You've got to give it to him. All right, let's-I don't know where to go. Here's somebody called Paranormal Radio calling. So let's see who they are. It's on Skype. Hello.
+Yeah, yeah, yeah. All right, Ronald, Ronald, Ronald, Ronald, Ronald. Thank you, and Michelle, thank you. I'm not sure where we're going with that. I'm not sure you can make a case, or should even try to make a case, that rocks have fallen previously, and therefore it is going to happen. I think he's still going to pack that car up and go. All right, we may do some other debates as the night goes on. I have endless topics that we could debate, but he's ready to move. You've got to give it to him. All right, let's-I don't know where to go. Here's somebody called Paranormal Radio calling. So let's see who they are. It's on Skype. Hello.
 
 [00:37:41] Caller 8:  
 Holy crap, Art! I just put on my headset. Can you hear me?
@@ -771,7 +771,7 @@ Well, I'm here to debate your person that you've got on there.
 Why you think you think we're about to get hit by Planet X?
 
 [00:42:48] Caller 10 (Cody):  
-I know we're we're in the passing of Planet X right now.
+I know we're in the passing of Planet X right now.
 
 [00:42:52] Art Bell:  
 Really? All right. First of all, turn off your radio or whatever it is you've got on. Extinguish your device. That's very well done. Thank you.
@@ -888,13 +888,13 @@ Tons and
 Just give me some of it.
 
 [00:46:00] Caller 10 (Cody):  
-You've you've given me evidence yesterday on your talk show through talk telling me about these Inuits that are living up in the north who have noticed for the last three years that the sun has changed positions. We've got the Vatican, the Pope, and Obama are claiming that climate change are is what's causing all these events to happen on the planet. Why would I'm not going to trust Obama who's standing there looking like it's a PR campaign on a glacier, telling me that global warming is being caused by humanity? When the Vatican has a telescope in Arizona
+You've given me evidence yesterday on your talk show through talk telling me about these Inuits that are living up in the north who have noticed for the last three years that the sun has changed positions. We've got the Vatican, the Pope, and Obama are claiming that climate change are is what's causing all these events to happen on the planet. Why would I'm not going to trust Obama who's standing there looking like it's a PR campaign on a glacier, telling me that global warming is being caused by humanity? When the Vatican has a telescope in Arizona
 
 [00:46:44] Art Bell:  
 Named Lucifer,
 
 [00:46:45] Caller 10 (Cody):  
-They had to fight very hard, named Lucifer, to build that they've they've had for over ten twenty years now. It's the biggest infrared telescope in the world. What are they looking for? Why they they're telling us that's our fault and it's global warming. They know something bigger is going on.
+They had to fight very hard, named Lucifer, to build that they've had for over ten twenty years now. It's the biggest infrared telescope in the world. What are they looking for? Why they they're telling us that's our fault and it's global warming. They know something bigger is going on.
 
 [00:47:03] Art Bell:  
 Do you honestly think it's good advice to tell people to go into a manhole when there could be when when when when there could be tsunamis coming over and you know the manhole would what fill up real quick?
@@ -1011,7 +1011,7 @@ I'm sorry. Next
 Thing, it's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this planet X?
 
 [00:51:42] Art Bell:  
-Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll you'll have to call it. I know it's stupid. It seems stupid to me too. But one day, one day, it may not be. One day, one of these things may happen. Of course, none of these people would be around to say "I told you so," or anything like that. No, unless they had the right manhole cover, I guess. Hello there, you're on the air.
+Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll have to call it. I know it's stupid. It seems stupid to me too. But one day, one day, it may not be. One day, one of these things may happen. Of course, none of these people would be around to say "I told you so," or anything like that. No, unless they had the right manhole cover, I guess. Hello there, you're on the air.
 
 [00:52:08] Caller 13:  
 Yes, can you hear me?
@@ -1143,7 +1143,7 @@ Okay, so I don't think you're a Satan worshiper, but you would say you would say
 I honestly, I have to go ahead and say that because
 
 [00:57:35] Art Bell:  
-Okay, all right, hold on then. All right, now I want somebody to debate that. I doubt that's going to be hard to find, but I want a good, lively debate. So we've got ourselves. In fact, let me lock that in right now. No, maybe not yet. We'll hold on to it. He's an absolute atheist. Anybody want to try and argue with an atheist? It's not easy. Let's sort of check the lines as we go. Atheist, just hang in there. We'll we'll find somebody for you. I guarantee. Hello there. You're on the air.
+Okay, all right, hold on then. All right, now I want somebody to debate that. I doubt that's going to be hard to find, but I want a good, lively debate. So we've got ourselves. In fact, let me lock that in right now. No, maybe not yet. We'll hold on to it. He's an absolute atheist. Anybody want to try and argue with an atheist? It's not easy. Let's sort of check the lines as we go. Atheist, just hang in there. We'll find somebody for you. I guarantee. Hello there. You're on the air.
 
 [00:58:10] Caller 16 (Johnny):  
 Hey, I just Johnny from PA. I don't particularly want to argue with the atheist. Not because I couldn't.
@@ -1191,7 +1191,7 @@ Well, Jonathan Cahn is talking about a massive global, a massive.
 I am asking what you believe.
 
 [00:59:44] Caller 16 (Johnny):  
-I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
+I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
 
 [01:00:13] Art Bell:  
 I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
@@ -1576,7 +1576,7 @@ I don't know. I'm waiting for JC Junior to call in or something.
 Yeah, JC. No, he's actually he's my son. No, you know
 
 [01:21:00] Art Bell:  
-I hate to say this, but I think JC may have passed on. Yeah, they're they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever her name is that he's he's off and they're searching for him. But I think he's
+I hate to say this, but I think JC may have passed on. Yeah, they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever her name is that he's off and they're searching for him. But I think he's
 
 [01:21:19] Caller 20:  
 Well. We've got the Sunday school teacher, and that's not me. So I understand,
@@ -1684,7 +1684,7 @@ So you're ten, like ten thousand feet up above Mexico City.
 I'm sorry.
 
 [01:25:27] Art Bell:  
-You're you're like on a mountain, 10,000 feet above Mexico City.
+You're like on a mountain, 10,000 feet above Mexico City.
 
 [01:25:31] Caller 22 (Stephen):  
 Well, no, Mexico City is between eight and nine thousand. It's almost 3,000 meters.
@@ -1696,7 +1696,7 @@ All right, so you're on a hill.
 No, Mexico City is that.
 
 [01:25:39] Art Bell:  
-I got that. You're you're on a hill in Mexico City.
+I got that. You're on a hill in Mexico City.
 
 [01:25:42] Caller 22 (Stephen):  
 Yeah, yeah, yeah. So you know, I think if something does slam, the probability that it will hit waters is great, only because of surface area, and tsunamis are a problem.
@@ -1864,7 +1864,7 @@ I'm a rational person.
 Okay, so you don't believe in the devil or God?
 
 [01:31:06] Caller 15 (Matt):  
-No, that's that's ridiculous.
+No, that's ridiculous.
 
 [01:31:07] Caller 23 (His Holiness Junior):  
 What is your Twitter name, Matt?
@@ -2092,7 +2092,7 @@ It's the best one. And well, I went past all the things, sat in the stall, did m
 That was it, huh?
 
 [01:38:43] Caller 24 (Marcy):  
-That's that's him.
+That's him.
 
 [01:38:44] Art Bell:  
 Can I ask you a question?
@@ -2242,7 +2242,7 @@ Well, Art, can you hear me?
 Oh yeah.
 
 [01:45:41] Caller 15 (Matt):  
-Okay. Well, about the Big Bang theory is, you know, I don't, you know, science is pretty accurate about what they are, but you're you're talking about this like caller is saying that oh, you don't have all the steps planned out, but that doesn't mean that science doesn't have an actual, really good idea about how it is. Just because they haven't landed every single rung of the ladder doesn't mean they actually have a ladder. Like, you know what I mean? Like, we can go ahead and like talk about this. If you want to talk about like proving absolutes in a scientific manner, you really can't. However, I believe my atheism goes like this: I'm a minute-to-minute atheist, like any reasonable atheist should be, because right now, at this very moment, I have no proof that I should believe in some sort of god or some sort of religion. Because, well, even on a scientific level, there hasn't really been any kind of evidence to state that.
+Okay. Well, about the Big Bang theory is, you know, I don't, you know, science is pretty accurate about what they are, but you're talking about this like caller is saying that oh, you don't have all the steps planned out, but that doesn't mean that science doesn't have an actual, really good idea about how it is. Just because they haven't landed every single rung of the ladder doesn't mean they actually have a ladder. Like, you know what I mean? Like, we can go ahead and like talk about this. If you want to talk about like proving absolutes in a scientific manner, you really can't. However, I believe my atheism goes like this: I'm a minute-to-minute atheist, like any reasonable atheist should be, because right now, at this very moment, I have no proof that I should believe in some sort of god or some sort of religion. Because, well, even on a scientific level, there hasn't really been any kind of evidence to state that.
 
 [01:46:42] Art Bell:  
 Okay, that's a fair comment. Why should he believe in God? Is what he's saying.

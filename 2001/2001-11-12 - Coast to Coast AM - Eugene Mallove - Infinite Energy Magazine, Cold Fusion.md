@@ -129,7 +129,7 @@ Excellent.
 Gorgeous area, by the way.
 
 [00:17:08] Caller 3 (Chris):  
-Yeah, it's really nice. It's coming up to the chilly season, but it's it's a nice place.
+Yeah, it's really nice. It's coming up to the chilly season, but it's a nice place.
 
 [00:17:13] George Noory:  
 Ah, nothing like those cold winters in Minneapolis. What's on your mind?
@@ -456,7 +456,7 @@ Oh, sure. But you had a Lee Iacocca there, who was able to come up and create, a
 Right. Well, how much did the shares go when they first came out? Was real cheap. You know, everybody kicks himself in the butt.
 
 [00:44:51] George Noory:  
-I think Chrysler was down to like four bucks a share, maybe something like that. Yeah. I'll tell you what. General Motors, though, I tell you what's what's encouraging is the automobile industry. They've got this. They've got this 0% financing. General Motors reported quarterly sales up 31% from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
+I think Chrysler was down to like four bucks a share, maybe something like that. Yeah. I'll tell you what. General Motors, though, I tell you what's encouraging is the automobile industry. They've got this. They've got this 0% financing. General Motors reported quarterly sales up 31% from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
 
 And if General Motors is indicative of the other automobile industries here in this country, then maybe, just maybe, we're going to pull out of it. Let's go to the wild card caller now. It'll be the last caller of the hour. Saskatoon, Jack. Welcome to Coast to Coast. Hi, Jack.
 
@@ -518,7 +518,7 @@ Well, it was quite a quite a story. We could spend a lot of time telling all the
 Everything is ironic these days, isn't it?
 
 [00:54:30] Eugene Mallove:  
-Yeah, that's that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, " Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water.
+Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, " Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water.
 
 [00:55:06] George Noory:  
 It's not the kind I'm drinking out of a bottle or anything like that.
@@ -598,7 +598,7 @@ Right?
 What is that called? What kind of water is that?
 
 [01:01:52] Eugene Mallove:  
-That's ordinary. That's that's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get 300 gallons of gasoline energy equivalent in terms of heat, not radiation.
+That's ordinary. That's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get 300 gallons of gasoline energy equivalent in terms of heat, not radiation.
 
 [01:03:02] George Noory:  
 That's incredible.
@@ -697,7 +697,7 @@ It's being researched all over the world. And by the way, even though official g
 Well, the Chinese will jump on this in a heartbeat, won't they?
 
 [01:10:16] Eugene Mallove:  
-They certainly will. So you know, it's it's it's really outrageous that we have to even 13 years almost after the discovery was announced, we have to be talking about it on a on a very fine radio program. But nonetheless, why should why we should be doing something about instead of just talking?
+They certainly will. So you know, it's really outrageous that we have to even 13 years almost after the discovery was announced, we have to be talking about it on a on a very fine radio program. But nonetheless, why should why we should be doing something about instead of just talking?
 
 [01:10:37] George Noory:  
 All right, stay with us, Doctor Eugene Mallove. We're talking about cold fusion, this infinite. I mean, when you look out into space and you say, My gosh, here's energy that will last. It's cheap. It's probably free in most cases, and we'll never run out of it. Except, no one's producing it. We'll talk more about it right here on Coast to Coast AM,
@@ -909,7 +909,7 @@ How much do you think the generator would cost?
 I think in the beginning they would cost less than ten thousand, and I think eventually they would cost probably less than or approximately what a current heating system.
 
 [01:33:36] George Noory:  
-Well, here's here's the thing, though. Americans might say, " Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
+Well, here's the thing, though. Americans might say, " Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
 
 [01:34:06] Eugene Mallove:  
 Oh, without question. No question at all. And not only that, you'd feel so good about it because you wouldn't have. We would. We would be energy independent of foreign sources.
@@ -1791,7 +1791,7 @@ Right at the stroke of high tide, yeah-you allow the pie plate to become awash i
 Yeah.
 
 [03:03:26] Caller 24 (Harvey):  
-So now it's it's it's sitting in the water like a boat,
+So now it's sitting in the water like a boat,
 
 [03:03:29] Eugene Mallove:  
 Yeah.
@@ -1832,7 +1832,7 @@ But yes, there is a lot of tidal energy, but you need a lot of coast probably fo
 Doctor, how come someone like Harvey couldn't take that idea and make a small fortune?
 
 [03:04:44] Eugene Mallove:  
-Well, I think it's-I don't know the full story of Harvey's experience with this invention, but whenever you have a new invention, let's say it works, like his does. I'm sure his thing probably works. It sounds reasonable. Use on a principle that we all understand, and there's no debate about the tides that can be used for energy. But to upset the apple cart, the existing structure, okay, of how we get electricity is something else. You got to find someone to put venture money in to let's say have a project, and then you'd have to have government approval to use this coast or that coast. So you'd you'd have a lot of problems.
+Well, I think it's-I don't know the full story of Harvey's experience with this invention, but whenever you have a new invention, let's say it works, like his does. I'm sure his thing probably works. It sounds reasonable. Use on a principle that we all understand, and there's no debate about the tides that can be used for energy. But to upset the apple cart, the existing structure, okay, of how we get electricity is something else. You got to find someone to put venture money in to let's say have a project, and then you'd have to have government approval to use this coast or that coast. So you'd have a lot of problems.
 
 I'm sure Harvey ran into those problems.
 
@@ -1924,7 +1924,7 @@ Well, there is going to be a time I predict where a shock like that is going to 
 As of right now, they still deny it.
 
 [03:08:57] Eugene Mallove:  
-Oh, of course they're denying it. That's the whole point. They're they're in complete denial, and they're arrogant SOBs. Okay, these guys at MIT, in particular, were the worst worst imaginable.
+Oh, of course they're denying it. That's the whole point. They're in complete denial, and they're arrogant SOBs. Okay, these guys at MIT, in particular, were the worst worst imaginable.
 
 [03:09:08] George Noory:  
 Don't hold back. Don't hold back at all. Just tell me how you feel. All right.

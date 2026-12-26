@@ -66,7 +66,7 @@ And as you head down the the Alaska Peninsula, there's the the Fox Island chain.
 I understand.
 
 [00:07:08] Charles Watson:  
-Yeah, no, it's pretty brutal weather out there, and most of these islands are volcanic islands in origin, and they spit and sputter every now and again. But the the earthquakes are what really take off. And
+Yeah, no, it's pretty brutal weather out there, and most of these islands are volcanic islands in origin, and they spit and sputter every now and again. But the earthquakes are what really take off. And
 
 [00:07:22] Art Bell:  
 How unusual is this?
@@ -90,7 +90,7 @@ Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are 
 Huh.
 
 [00:07:58] Charles Watson:  
-Yeah, these are. This is calculated on the length of the rupture of the the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
+Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
 
 [00:08:25] Art Bell:  
 Whew!
@@ -204,13 +204,13 @@ And so it's actually it's really seismically it's somewhat doing its normal thin
 Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
-Yeah, there was there was a creep meter, and creep meters are they measure the the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
+Yeah, there was there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
 Sure,
 
 [00:15:14] Charles Watson:  
-I mean a a centimeter surge really isn't a whole lot, but but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
+I mean a centimeter surge really isn't a whole lot, but but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
 
 [00:15:47] Art Bell:  
 That, that's nothing. People feel though, because
@@ -222,7 +222,7 @@ No, no, it's a real slow, perceptible process. But you talk to geologists, and t
 Huh? Would you say that that leads you to believe there might be seismic activity, or just the opposite-that there is movement, so it won't launch?
 
 [00:16:16] Charles Watson:  
-Well, personally, I-I look at that and I-I go, well, that's different than what happened before. It's something's changed. And the top USGS seismologists are saying that the the seismic shadow, which was which is kind of a an a strain when a strain shadow was placed from the Loma Prieta earthquake in eighty 1989.
+Well, personally, I-I look at that and I-I go, well, that's different than what happened before. It's something's changed. And the top USGS seismologists are saying that the seismic shadow, which was which is kind of a an a strain when a strain shadow was placed from the Loma Prieta earthquake in eighty 1989.
 
 [00:16:43] Art Bell:  
 Yes,
@@ -522,7 +522,7 @@ Yeah.
 There have been a lot of volcanoes that have come right up to the edge, aren't there?
 
 [00:32:11] Charles Watson:  
-Yeah. Yeah. It's been interesting following the news on on volcanoes. It's hard to get it, but it's every year it gets better and better as you know worldwide internet services get better. Recently, there's been a new program to get the Kamchatka volcanoes. These volcanoes are very active, and they're steaming and smoking all the time.
+Yeah. Yeah. It's been interesting following the news on volcanoes. It's hard to get it, but it's every year it gets better and better as you know worldwide internet services get better. Recently, there's been a new program to get the Kamchatka volcanoes. These volcanoes are very active, and they're steaming and smoking all the time.
 
 [00:32:33] Art Bell:  
 Huh?
@@ -546,7 +546,7 @@ And boom! And that's probably one of the most famous current earthquakes that sh
 I guess I want to ask this: Do you think there is some sort of direct connection, or do you think it's a causal relationship? In other words, earthquake goes, it causes a rupture or the beginning of something in in a volcano, or do you think there's some sort of direct connection with underground magma?
 
 [00:33:28] Charles Watson:  
-Well, it's kind of a symbiotic relationship. Sometimes the the volcano just gets active, and it produces earthquakes. Sometimes the earthquakes get strong. Other times, strong earthquakes cause the volcano to get active. You know, you remember the Mammoth Lakes thing, is that you can get swarms happening without really a lot of magma moving.
+Well, it's kind of a symbiotic relationship. Sometimes the volcano just gets active, and it produces earthquakes. Sometimes the earthquakes get strong. Other times, strong earthquakes cause the volcano to get active. You know, you remember the Mammoth Lakes thing, is that you can get swarms happening without really a lot of magma moving.
 
 [00:33:52] Art Bell:  
 Could there ever be such a thing as a geological a domino falling? In other words, could it ever really get going, and there would just be many, many severe things that would all set each other off in a ever increasing sort of cascade?
@@ -570,7 +570,7 @@ No, they call it cascade theory, and it's kind of like a zipper happening. Is th
 Yeah.
 
 [00:34:45] Charles Watson:  
-And this is what they kind of fear for the San Andreas. At some point of time, is that could it be possible that you get the the huge mega quake? And I attended a prominent seismological association meeting in St. Louis back in the spring, in which this was a major topic. And it was the first time I'd ever heard the top level seismologists discussing what they called M god awful, which is the the huge quake that that everybody kind of doesn't want to talk about.
+And this is what they kind of fear for the San Andreas. At some point of time, is that could it be possible that you get the huge mega quake? And I attended a prominent seismological association meeting in St. Louis back in the spring, in which this was a major topic. And it was the first time I'd ever heard the top level seismologists discussing what they called M god awful, which is the huge quake that that everybody kind of doesn't want to talk about.
 
 [00:35:16] Art Bell:  
 Yeah, doesn't want to talk about is right. But had what occurred in the Aleutians occurred in L.A., what would be going on today, just as a matter of interest?
@@ -606,13 +606,13 @@ They they have active creep in which they get you know a few dozen you know ones
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
 
 [00:38:12] Charles Watson:  
-Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a, a fax bulletin, and we can we can send those out to them and see if they like this. We also do email.
+Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a fax bulletin, and we can we can send those out to them and see if they like this. We also do email.
 
 [00:38:28] Art Bell:  
 All right.
 
 [00:38:29] Charles Watson:  
-They can go visit our our web page at `www.seismo-watch.com`, and they can leave me or our group a a message that they'd like to receive these these bulletins.
+They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a a message that they'd like to receive these these bulletins.
 
 [00:38:44] Art Bell:  
 All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
@@ -1480,10 +1480,10 @@ Yeah. Yeah. These white supremacist dudes. I'll tell you what. I don't know what
 Well, I don't know. I I can't, I can't figure out this whole movement. It just the whole movement doesn't make
 
 [01:28:53] Caller 13:  
-Sense. This this whole movement is is based on a false premise. Like
+Sense. This whole movement is is based on a false premise. Like
 
 [01:28:58] Art Bell:  
-And and you know what? It may be getting worse, sir. I mean this this black church burning thing. If it's not a conspiracy, then it's even worse.
+And and you know what? It may be getting worse, sir. I mean this black church burning thing. If it's not a conspiracy, then it's even worse.
 
 [01:29:05] Caller 13:  
 Well, you mentioned the other day. I was talking to your show. You mentioned Doctor Pierce.
@@ -1516,7 +1516,7 @@ Yes. Yes. Correct.
 Mm-hmm.
 
 [01:29:37] Caller 13:  
-You know, unfortunately, they they I think they kind of missed the point. They they spent so much emphasis on on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
+You know, unfortunately, they they I think they kind of missed the point. They they spent so much emphasis on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
 
 [01:30:07] Art Bell:  
 Well, the problem with it is, sir. Thank you. If you listen to Doctor Pierce, his delivery was literate, articulate, carefully presented, and just dangerous as hell because of all of the above. He is a brilliant man who, you know, I hesitate to use the word evil, but that much intelligence directed to what I consider to be an evil end is particularly chilling to me. And I would bet that a lot of the rest of you heard it exactly and feel exactly the same way. First-time caller line, you're on the air.
@@ -1705,7 +1705,7 @@ Because you do. I mean, I've decided a long time ago that what I want to do with
 To do well-that's good. Let's find someone like me to do it then.
 
 [01:38:54] Caller 16 (the Reverend):  
-Yeah, and I guess I've decided I want to try. You know, I'm-I'm my local cable access station. I put stuff on, so I think I'm going to start producing a show that deals with the same topics. And you know, who knows? I probably won't even begin to get the the level or the the guests that you get on, because I realize that you know it takes someone to be established as well as you are to get those kind of guests on. But you know, start small, cable access, and who knows? Maybe in you know five, ten, fifteen years, I'll get picked up by a network or or go on to, you know, syndication or...
+Yeah, and I guess I've decided I want to try. You know, I'm-I'm my local cable access station. I put stuff on, so I think I'm going to start producing a show that deals with the same topics. And you know, who knows? I probably won't even begin to get the level or the guests that you get on, because I realize that you know it takes someone to be established as well as you are to get those kind of guests on. But you know, start small, cable access, and who knows? Maybe in you know five, ten, fifteen years, I'll get picked up by a network or or go on to, you know, syndication or...
 
 [01:39:29] Art Bell:  
 Well, that's how I did it.
@@ -1747,7 +1747,7 @@ You bet.
 Take care.
 
 [01:40:07] Art Bell:  
-Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to begin to listen to people who think they, now that you you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
+Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
 [01:41:50] Unknown Speaker 5:  
 Only
@@ -1774,7 +1774,7 @@ Okay. My name is Ralph. I'm from Joshua Tree.
 Right. Yes.
 
 [01:43:47] Caller 17 (Ralph):  
-Okay, and I want to. You just mentioned something about the the earthquakes that we've been having. We had an earthquake here in Joshua Tree. If you're not, if you remember, about a 7.2 or so.
+Okay, and I want to. You just mentioned something about the earthquakes that we've been having. We had an earthquake here in Joshua Tree. If you're not, if you remember, about a 7.2 or so.
 
 [01:44:01] Art Bell:  
 I recall it. Yes.
@@ -1856,7 +1856,7 @@ Yeah, yeah.
 And you must have had similar thoughts and been troubled in a similar way. I mean, to imagine your dad was a Klan member might have been out doing some of this stuff.
 
 [01:50:12] Caller 18:  
-Thank God I didn't realize it until after he was dead. It didn't all come together for me until you know I was an adult. That's why I say probably. I'm not sure. I just remember as a small child, he took me with him a lot of times in the evening when he would go and get together with a bunch of his friends. And I remember some of the comments I heard and some of the attitudes, which were definitely very, very strongly racist, anti-black, very racist. And I remember you know a couple of things that that I was with him at. Nothing as obvious as a cross burning, of course. That looking back on it now, I think these must have been Klan Klan meetings, not you know the the hood and robe. kind of making a point thing, but you know, just getting together and chewing the fat kind of thing.
+Thank God I didn't realize it until after he was dead. It didn't all come together for me until you know I was an adult. That's why I say probably. I'm not sure. I just remember as a small child, he took me with him a lot of times in the evening when he would go and get together with a bunch of his friends. And I remember some of the comments I heard and some of the attitudes, which were definitely very, very strongly racist, anti-black, very racist. And I remember you know a couple of things that that I was with him at. Nothing as obvious as a cross burning, of course. That looking back on it now, I think these must have been Klan Klan meetings, not you know the hood and robe. kind of making a point thing, but you know, just getting together and chewing the fat kind of thing.
 
 [01:50:57] Art Bell:  
 No, I understand. And where where are you? What part of the South?
@@ -2141,7 +2141,7 @@ You're as crazy as he is. Well,
 I also I'm like you. I love violent weather. I was in a tornado in in Indiana, but 15 years ago.
 
 [02:05:28] Art Bell:  
-You know the the thing about tornadoes is you can run away from tornadoes.
+You know the thing about tornadoes is you can run away from tornadoes.
 
 [02:05:33] Caller 21:  
 Yes, that's true. You can, but you can't. I heard that. That's a good point.
@@ -2517,7 +2517,7 @@ I was listening to that.
 Did you put any money on Editor's?
 
 [02:19:41] Caller 27:  
-No, but I was trying to get through to to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
+No, but I was trying to get through to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
 
 [02:19:54] Art Bell:  
 Oh yes, indeed.
@@ -2532,7 +2532,7 @@ Yes.
 I was just wondering what what why you put that that lady Nancy on? She was so antagonistic. Why you would have brought actually called her to let her grind?
 
 [02:20:14] Art Bell:  
-Well, she's because she sent a fax, and she was grinding an axe, and I wanted to hear what happened would would happen when she ground her axe on on Miss Pepsi, and so I heard.
+Well, she's because she sent a fax, and she was grinding an axe, and I wanted to hear what happened would would happen when she ground her axe on Miss Pepsi, and so I heard.
 
 [02:20:27] Caller 27:  
 Yeah, she found some chinks in her armor, I'm afraid. But that was an interesting show. I liked Dr. Pepsi or Miss Pepsi, or it was very interesting. She was right a lot of the time, whether it's a science or not.
@@ -2888,7 +2888,7 @@ That's exactly right. So
 Far, as
 
 [02:39:35] Art Bell:  
-Nearly as I can tell, the the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. so I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
+Nearly as I can tell, the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. so I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
 
 [02:40:29] Caller 35 (Kevin):  
 Ah, I knew the thirteenth time would be a charm.
@@ -3161,7 +3161,7 @@ Well, that's probably correct.
 Yes, it is.
 
 [02:55:12] Caller 38 (Steve):  
-I would cite the the reason for that is they're more disciplined.
+I would cite the reason for that is they're more disciplined.
 
 [02:55:15] Art Bell:  
 They're more disciplined
@@ -3185,7 +3185,7 @@ Not necessarily.
 Well, then how can you claim superiority on the same basis over over blacks or chicanos or whatever?
 
 [02:55:30] Caller 38 (Steve):  
-Because the blacks are are in our culture they have the the same opportunities as the whites. However, they dramatically across the board score lower in in college level courses, pre graduate level courses. They've been through the educational system that's supposed to be fair and equitable. However, when they take the GRE or the GMAT or the LSAT or any of those other tests. On the average, they score dramatically less than the average white.
+Because the blacks are are in our culture they have the same opportunities as the whites. However, they dramatically across the board score lower in in college level courses, pre graduate level courses. They've been through the educational system that's supposed to be fair and equitable. However, when they take the GRE or the GMAT or the LSAT or any of those other tests. On the average, they score dramatically less than the average white.
 
 [02:56:03] Art Bell:  
 Do you understand that people with beliefs like yours are burning black churches?
@@ -3248,7 +3248,7 @@ Uh huh.
 I don't know what percentage I would put on
 
 [02:57:13] Art Bell:  
-That. Uh huh. All right. Well, thank you very much for the call. You are not exactly what I was looking for, but you're close. This is very interesting that somebody would embrace the concept that they are superior, and cite tests, intelligence tests that have been given, and then and then reject as bad testing when when confronted with the fact that Asians are outscoring whites, or simply attributed to what did he say? Discipline. Discipline. Well, is discipline then a measure of might, as in white is right, or Asian is right. Are we talking about discipline then, as a a measure of superiority? A first-time caller line. You're on the air.
+That. Uh huh. All right. Well, thank you very much for the call. You are not exactly what I was looking for, but you're close. This is very interesting that somebody would embrace the concept that they are superior, and cite tests, intelligence tests that have been given, and then and then reject as bad testing when when confronted with the fact that Asians are outscoring whites, or simply attributed to what did he say? Discipline. Discipline. Well, is discipline then a measure of might, as in white is right, or Asian is right. Are we talking about discipline then, as a measure of superiority? A first-time caller line. You're on the air.
 
 [02:58:24] Caller 39:  
 Art Bell.
@@ -3311,7 +3311,7 @@ Good. I was just calling to find to comment on the race issue.
 Yes.
 
 [02:59:04] Caller 40 (Steve):  
-The problem that I have with it, the the doctor that you had on a couple three weeks ago.
+The problem that I have with it, the doctor that you had on a couple three weeks ago.
 
 [02:59:09] Art Bell:  
 Yes.
@@ -3458,7 +3458,7 @@ Watson.
 [03:08:13] Art Bell:  
 Let's continue with this for a moment, shall we? The Kevorkian business-I'm no great fan of Kevorkians-that's for sure. And I don't think his way is the way. I think what he's doing is trying to create a debate. He certainly accomplished that. I do think that my life is my own. And toward the end, if I decided that I wasn't going to-well, look at our Medicare budget. Everybody's out there freaking out over Medicare right now. One third of the total, $200 billion yearly expenditure in Medicare is spent in the last 10 days of anybody's life. The last 10 days, keeping them awake, many times not even awake, not conscious, but alive, ticking, drawing like the chupacabra draws blood from a goat. The money from the family and the heirs and the estate, and keeping them alive for what? 
 
-Now, I think it should be a person's choice. You want to spend all your money to stay alive a few more days? That's fine. You go right ahead and do it. I might make a different choice, and I'm not even saying I would, but I would say, don't try and stand in my way, or you might be tread upon as you try, and certainly the government shouldn't. If I decide that I'm going to end my life because I'm in horrible mind wracking pain, or even if I decide that my life has lost its usefulness and I wish to end it, I know you might say I'm wrong, but I don't. I don't care. It's my life. It's not yours. It's not President Clinton's. It's not the the want to be President Dole's. It's my life for whatever that's worth, and I will make that decision. Simple as that. 
+Now, I think it should be a person's choice. You want to spend all your money to stay alive a few more days? That's fine. You go right ahead and do it. I might make a different choice, and I'm not even saying I would, but I would say, don't try and stand in my way, or you might be tread upon as you try, and certainly the government shouldn't. If I decide that I'm going to end my life because I'm in horrible mind wracking pain, or even if I decide that my life has lost its usefulness and I wish to end it, I know you might say I'm wrong, but I don't. I don't care. It's my life. It's not yours. It's not President Clinton's. It's not the want to be President Dole's. It's my life for whatever that's worth, and I will make that decision. Simple as that. 
 
 There's a lot of libertarian in me, conservative economically. to some degree, politically, but more of a libertarian. There's a lot of libertarian in me, and this is one area where it really comes out. Nobody stands in my way. Now, if they, if society wants to debate this and come up with a way for it to be done, that where there's safeguards in place, that's how it ought to be done, not Kevorkian's way. But what he is doing is promoting a debate, and I guess it's time we had one. West of the Rockies, you're on the air. Hi.
 
@@ -3469,7 +3469,7 @@ Hello. This is Edward in Salt Lake City.
 Hi.
 
 [03:10:52] Caller 43 (Edward):  
-Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take any calls that night with him, and then again to talk to your skinhead, I I have to come at that not to to avoid your last topic there, but you know I I have to come at the the white supremacist stuff from another angle because I was raised in that crap for quite a while.
+Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take any calls that night with him, and then again to talk to your skinhead, I I have to come at that not to avoid your last topic there, but you know I I have to come at the white supremacist stuff from another angle because I was raised in that crap for quite a while.
 
 [03:11:18] Art Bell:  
 Yeah,
@@ -3487,7 +3487,7 @@ Yes, and you know, having having seen my father involved, both as you know, he w
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
 
 [03:12:37] Caller 43 (Edward):  
-Yes, and you know what's what's bothered me greatly of late is the the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
+Yes, and you know what's what's bothered me greatly of late is the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
 
 [03:13:08] Art Bell:  
 Yeah.
@@ -3525,7 +3525,7 @@ And I just wanted to ask you, the guy with the demon seeds.
 Yes.
 
 [03:16:33] Caller 44 (Gary):  
-And did you say that you could grow meat off of the the plants themselves?
+And did you say that you could grow meat off of the plants themselves?
 
 [03:16:38] Art Bell:  
 That's what he claims. Yes.
@@ -3546,7 +3546,7 @@ That's important.
 Maybe both. Yeah, maybe both. I wonder how much money the government would give me, considering how big the plant would get, for not growing it.
 
 [03:16:55] Caller 44 (Gary):  
-Yeah. Yeah, that's a good point. And you know, the the drought in Texas.
+Yeah. Yeah, that's a good point. And you know, the drought in Texas.
 
 [03:17:00] Art Bell:  
 Yes.

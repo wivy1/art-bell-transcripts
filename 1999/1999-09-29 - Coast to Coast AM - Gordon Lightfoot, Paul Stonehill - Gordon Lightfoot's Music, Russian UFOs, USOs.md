@@ -661,7 +661,7 @@ And so he doesn't want what happened to Gorbachev to happen to him.
 No. He if Gorbachev's problem was that he did not have enough cajones, as they say in Spanish, to get rid of Yeltsin and the other two conspirators and keep the Soviet Union intact on the way to democracy through slow reforms.
 
 [00:49:14] Art Bell:  
-There were two things that amazed me about Russia. One was I was standing in Red Square, and we heard a big boom noise, and we were told after we left that that was an assassination attempt. A little bomb had gone off-and somebody thought they had blown up Yeltsin, but he was not where the bomb was. But we-we actually heard that in Red Square. Heard about that later. They tried to kill Yeltsin, so he's-he's got a lot of enemies there, I guess, huh?
+There were two things that amazed me about Russia. One was I was standing in Red Square, and we heard a big boom noise, and we were told after we left that that was an assassination attempt. A little bomb had gone off-and somebody thought they had blown up Yeltsin, but he was not where the bomb was. But we-we actually heard that in Red Square. Heard about that later. They tried to kill Yeltsin, so he's got a lot of enemies there, I guess, huh?
 
 [00:49:44] Paul Stonehill:  
 He's got a lot of enemies. But one thing I see: the more anarchy there is in Russia, the more behind-the-scenes control is being exercised.
@@ -864,7 +864,7 @@ And it's not a very safe situation. God only knows the effects of Chernobyl, oh,
 No, I know. Do you think that that accident modified Russian policy, nuclear policy, changed anything at all? I mean, here comes Y2K, for example, and the Russians have said they're going to wait and see what happens and then fix it. You know, if they see there's a problem, that that worries me.
 
 [01:06:53] Paul Stonehill:  
-I can tell you something. I spoke to a lady about four months ago. She just came over from Kamchatka, one of the Russia's faraway lands, and they had a powerful military unit stationed at Kamchatka. So I was telling her, look, I'm sure Russia will do something about Y2K, and she said, what are you talking about? I was at one. I quite often used to go to one of the military, you know, units. I brought over potatoes. I exchanged for other things there, and she says that whatever computers they have are stained with vodka stains and keyboards, and she said, "Paul, don't be naive. You know, nobody, you know, nobody cares. Nobody knows about it. People think how to survive, what to sell." You know. I, I'm sorry, but that's how it is.
+I can tell you something. I spoke to a lady about four months ago. She just came over from Kamchatka, one of the Russia's faraway lands, and they had a powerful military unit stationed at Kamchatka. So I was telling her, look, I'm sure Russia will do something about Y2K, and she said, what are you talking about? I was at one. I quite often used to go to one of the military, you know, units. I brought over potatoes. I exchanged for other things there, and she says that whatever computers they have are stained with vodka stains and keyboards, and she said, "Paul, don't be naive. You know, nobody, you know, nobody cares. Nobody knows about it. People think how to survive, what to sell." You know. I'm sorry, but that's how it is.
 
 [01:07:50] Art Bell:  
 And here, yeah, we're going to get the UFOs and the paranormal, but this is scaring me more. So, vodka stains on the computers and the keyboards, and well,

@@ -729,7 +729,7 @@ Yeah, they get up on Mount Olympus and they breathe the heady air up there and t
 I do believe.
 
 [01:18:22] Jack Anderson:  
-I don't think it's-I don't think that they're-they're managing the news, but the effect is the same.
+I don't think it's-I don't think that they're managing the news, but the effect is the same.
 
 [01:18:30] Art Bell:  
 It's not with malice; it's just with what they have become, and that process does not take very long, does it?
@@ -804,7 +804,7 @@ No, I listen. I understand that better than you know.
 That restricts our ability to do our job.
 
 [01:23:40] Art Bell:  
-There's there's only justice really if you can afford it. I mean that's somewhat sad, but ultimately, in many cases, true.
+There's only justice really if you can afford it. I mean that's somewhat sad, but ultimately, in many cases, true.
 
 [01:23:49] Jack Anderson:  
 I can't afford a million dollars to win the lawsuit. I don't have that kind of money. I'm just an individual, and let me tell you something: the big papers, they can't afford it. They don't like to lose a million bucks either.
@@ -903,7 +903,7 @@ I'm sure you have.
 You win, and it costs you money. That's all there is to it. But the trouble is, if your name is at stake, if your good name is at stake, you have no choice. As a man, you have sometimes no choice. You have to do what you have to do. Period. If you don't, you can't live with yourself.
 
 [01:28:24] Jack Anderson:  
-Oh, that's that's true.
+Oh, that's true.
 
 [01:28:27] Art Bell:  
 So, I don't know. It's like—
@@ -1122,7 +1122,7 @@ It's an impossible job, and I don't think that we do have.
 Yeah, I didn't. That
 
 [01:44:57] Jack Anderson:  
-they are moving in the right direction, I can tell you that they're they're doing the right thing. They we have some pretty good super secret groups, and I worry about them because they can work against the people of this country if they get too powerful. And yet we've got to have them because these super secret operators are infiltrating the terrorists. They're finding out what terrorists are coming here. They're keeping book on them. We have dozens, not dozens, hundreds.
+they are moving in the right direction, I can tell you that they're doing the right thing. They we have some pretty good super secret groups, and I worry about them because they can work against the people of this country if they get too powerful. And yet we've got to have them because these super secret operators are infiltrating the terrorists. They're finding out what terrorists are coming here. They're keeping book on them. We have dozens, not dozens, hundreds.
 
 [01:45:39] Art Bell:  
 I'd like to say so far so good, but you know that

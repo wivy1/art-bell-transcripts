@@ -1819,7 +1819,7 @@ I've seen Manaki. I've seen the market.
 Yeah, I presume referring to the stock markets. You know what I did, Art? I went out and I went out and got some gold this week after doing a day's reverse. I go, all right, that's it.
 
 [01:55:57] Art Bell:  
-Yeah, that's that's very interesting. That's very interesting.
+Yeah, that's very interesting. That's very interesting.
 
 [01:56:00] David John Oates:  
 Yeah, if nothing else, he certainly believes in this, and you know, and he has high congruity over the weather, the disease that is.

@@ -110,7 +110,7 @@ Well, it might, and it might come to that. I don't know. I just hope there is so
 Oh, I just think we got to do something about it before it gets too late.
 
 [00:07:15] Art Bell:  
-All right, sir. Thank you very much. There is a vote for going ahead and doing something. Mine would not be for that. My vote would be - my vote would be to, to wait. My vote was to wait at Waco, and we didn't. Here, there is more, not less, of a reason to wait. In Waco, there had been federal agents killed and Davidians killed. There were dead bodies. It was different. This is not Waco. There is no reason at this point to use deadly force. Now, if somebody in the compound slash farmhouse, whatever, if they're calling it a compound, it's, I suppose, in the sense that it's barricaded now and they've got stockpiles. It's compound in that sense. But if they were to begin shooting, then it would, you know, quickly become something else. Right now, there's no reason to turn a non presently anyway a non deadly situation into a deadly one. So I hope they don't.
+All right, sir. Thank you very much. There is a vote for going ahead and doing something. Mine would not be for that. My vote would be - my vote would be to wait. My vote was to wait at Waco, and we didn't. Here, there is more, not less, of a reason to wait. In Waco, there had been federal agents killed and Davidians killed. There were dead bodies. It was different. This is not Waco. There is no reason at this point to use deadly force. Now, if somebody in the compound slash farmhouse, whatever, if they're calling it a compound, it's, I suppose, in the sense that it's barricaded now and they've got stockpiles. It's compound in that sense. But if they were to begin shooting, then it would, you know, quickly become something else. Right now, there's no reason to turn a non presently anyway a non deadly situation into a deadly one. So I hope they don't.
 
 [00:11:24] Art Bell:  
 "Dear Art, I have several points to discuss. The police in Riverside, obviously, in my opinion, police brutality. Police have no business doing this to anyone. However, the illegal aliens put themselves in a bad situation by breaking the law. Latin Americans are trying to make this a race anti-immigrant issue. That's what I say. This is the equivalent of vultures picking over a dead corpse. These groups don't care about these individuals. They're only looking for an excuse to raise their lame banners and fly them." Well, I absolutely agree with you, and they can try to turn it into anything they want to, but it was a serious breach of the law, probably involving several felonies. It's not a race issue; it's a law issue. First time caller line, you're on the air. Hi.
@@ -1182,7 +1182,7 @@ Why isn't that just? Why isn't that just as true of white people?
 Yeah, I mean, I was trying to figure out
 
 [01:34:38] Art Bell:  
-Where have they got to go at two or three in the morning? I mean, why restrict such a statement to to black people or brown people or white people? We're all the same late at night.
+Where have they got to go at two or three in the morning? I mean, why restrict such a statement to black people or brown people or white people? We're all the same late at night.
 
 [01:34:45] Caller 18 (Charles):  
 Yeah, that's what I thought. But
@@ -1437,7 +1437,7 @@ You swear this is true?
 Yes.
 
 [01:40:00] Art Bell:  
-On on the bodies of all the gray gray skin, large eyed aliens.
+On the bodies of all the gray gray skin, large eyed aliens.
 
 [01:40:05] Caller 19 (Scott):  
 Well, I I don't believe in that actually.
@@ -1506,7 +1506,7 @@ Thank you very much. There's a man who claims he has created an anti-gravity cra
 East of the Rockies, you're on the air.
 
 [01:46:07] Caller 20:  
-Hi, hi. Hello there. I was listening to. I guess it may have been "Nightline" a while ago, and they were talking about this this man that they call him the Unabomber. I guess
+Hi, hi. Hello there. I was listening to. I guess it may have been "Nightline" a while ago, and they were talking about this man that they call him the Unabomber. I guess
 
 [01:46:21] Art Bell:  
 That's right.
@@ -1673,7 +1673,7 @@ And I wasn't aware that that there were going to be more than one of them. At an
 I, I might be, though. I mean, I you know who knows? Any of us might be, and would we even know it?
 
 [02:07:10] Caller 21 (Joe):  
-Well, according to to what I understand about the Antichrist, he's not going to be a really nice guy, but he's supposed to be pretty tricky too. So I don't know, maybe maybe one of us is. But but if we were, I think who whichever one of us was it would know. The other thing I wanted to say to you is that
+Well, according to what I understand about the Antichrist, he's not going to be a really nice guy, but he's supposed to be pretty tricky too. So I don't know, maybe maybe one of us is. But but if we were, I think who whichever one of us was it would know. The other thing I wanted to say to you is that
 
 [02:07:31] Art Bell:  
 Maybe so, but we wouldn't say it.
@@ -1685,7 +1685,7 @@ Probably not. On the subject of Christianity and and being a bad Christian or a 
 I'm a bad, bad, bad Christian.
 
 [02:07:43] Caller 21 (Joe):  
-Well, I'm not so sure. That may be true, but I don't know if it's necessarily a bad thing. There's a lot of a lot of talk in the Bible about the fact that that Christianity and religion and churches especially are for sinners, and then that's the place where you can go, and the Bible's the thing that you can read to to try to get get help.
+Well, I'm not so sure. That may be true, but I don't know if it's necessarily a bad thing. There's a lot of a lot of talk in the Bible about the fact that that Christianity and religion and churches especially are for sinners, and then that's the place where you can go, and the Bible's the thing that you can read to try to get get help.
 
 [02:08:06] Art Bell:  
 Well, that's the place for me then.
@@ -2195,7 +2195,7 @@ Okay. You said 60 feet of antenna, right?
 That's what I'd recommend if you can get it up. Yeah.
 
 [02:36:13] Caller 28 (Rod):  
-Yeah. Well, on on the top of a roof. What do you, what do you think about about a foot off the top of the roof or 2 feet or?
+Yeah. Well, on the top of a roof. What do you, what do you think about about a foot off the top of the roof or 2 feet or?
 
 [02:36:20] Art Bell:  
 Well, in general, the higher you can get, the better. But but anything at all is better than say a whip antenna. Yeah. If
@@ -2420,7 +2420,7 @@ I was the guy with the first audiobook sign there at the book signing.
 Yes, sir.
 
 [02:44:59] Caller 30 (Bill):  
-Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there. Okay, it's just a crying shame with the attention that it's getting. you know, this this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
+Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there. Okay, it's just a crying shame with the attention that it's getting. you know, this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
 
 [02:45:27] Art Bell:  
 Well, I would like to know how many times CNN has showed that particular the end part of that chase.

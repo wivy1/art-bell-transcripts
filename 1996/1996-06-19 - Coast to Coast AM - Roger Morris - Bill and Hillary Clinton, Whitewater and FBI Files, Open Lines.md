@@ -91,7 +91,7 @@ All right, let me ask you this. It's kind of a fun tough question. I've been say
 Well, I know there are predictions that he would resign or that he this would really be the end of his candidacy. I'm not so sure, frankly. The Clintons have a long history of battling these things out. Whenever she's been under fire, legal fire, fire for conflicts of interest or whatever, certainly in Arkansas and also in these first three and a half years in the White House, Clinton has rallied to her side. He stood behind her and beside her. He's been, I think, fairly brazen in in trying to weather these storms. I'm not at all certain that he would leave the battlefield. I think he might make a make a campaign issue out of it. Might try to say that that his wife was being persecuted because she was a woman or or for partisan reasons or whatever. The Clintons are not known for giving up, as you know. He he survived scandal in the 1992 campaign, and he's done so fairly successfully thus far in this administration.
 
 [00:19:46] Art Bell:  
-I know they said Ronald Reagan was a Teflon president. This this fellow has two coatings at least.
+I know they said Ronald Reagan was a Teflon president. This fellow has two coatings at least.
 
 [00:19:52] Roger Morris:  
 Well, I think he has at least nine lives, and I'm not sure we're seeing some of those being spent right now. But but this is a as a headline in a recent British publication put it. This is a hard dog to get off the porch.
@@ -111,7 +111,7 @@ Well, you know that's that's being that's being said in various radio programs a
 Right. Well, that's quite a statement. All right. Look, with what you know about the Clintons, will they have right along carefully covered their tracks to be able to have plausible deniability? Because that tells us where this might go or might not go.
 
 [00:23:06] Roger Morris:  
-Well, we know that the paper trail is is extremely difficult to follow. That the there are a lot of missing documents, a lot of shredded documents. That's been the pattern, of course, with this White House, the Rose firm, billing records, and all the rest that appear and disappear and appear again mysteriously. I think the Clintons have have tried to erase much of the record, but I think at the same time the special prosecutor has done an amazing job at reconstructing it. So if I were the if I were the the president's defense lawyers at this point, I'd be very worried about those documents that still exist.
+Well, we know that the paper trail is is extremely difficult to follow. That the there are a lot of missing documents, a lot of shredded documents. That's been the pattern, of course, with this White House, the Rose firm, billing records, and all the rest that appear and disappear and appear again mysteriously. I think the Clintons have have tried to erase much of the record, but I think at the same time the special prosecutor has done an amazing job at reconstructing it. So if I were the if I were the president's defense lawyers at this point, I'd be very worried about those documents that still exist.
 
 [00:23:41] Art Bell:  
 Under those circumstances, are you better off running again, or bowing out and hoping the spotlight fades and shifts elsewhere?
@@ -123,31 +123,31 @@ Well, if you if you were to resign from office, and especially with any agreemen
 A long fight. All right, I got a report earlier today. Have no idea whether it's true or not. It's another problem for the president. Of course, that involves Paula Jones, and I had a report that on ABC's Nightly News they said it might be settled. The settlement purportedly would include statements by Clinton that he did meet with Paula Jones, a retraction of his statement in the Spectator, and payment of Paula's legal expenses. Now, I'm not sure if this story has legs or not, but if it's true, would you be surprised?
 
 [00:25:04] Roger Morris:  
-I would be surprised. I think that's virtually an admission that that her charges were correct. If he if he agrees here to a kind of financial settlement, as you describe it, to pay her legal fees or whatever, and what amounts to to an apology to the remarks that he made to the American Spectator about her, you know, the Paula Jones case is is one of so many that that have haunted this president out of Arkansas, there are now over 20 women, as my book describes, who have come forward telling tales of having sexual encounters with with Bill Clinton. And I think the the Paula Jones case is a very sad one of exploitation and abuse of power. He was in that situation not because he was just any man, but he was there because he was the governor, the chief executive officer of the state. She was a state employee, and that happened again and again, as as my book describes.
+I would be surprised. I think that's virtually an admission that that her charges were correct. If he if he agrees here to a kind of financial settlement, as you describe it, to pay her legal fees or whatever, and what amounts to an apology to the remarks that he made to the American Spectator about her, you know, the Paula Jones case is is one of so many that that have haunted this president out of Arkansas, there are now over 20 women, as my book describes, who have come forward telling tales of having sexual encounters with with Bill Clinton. And I think the the Paula Jones case is a very sad one of exploitation and abuse of power. He was in that situation not because he was just any man, but he was there because he was the governor, the chief executive officer of the state. She was a state employee, and that happened again and again, as as my book describes.
 
 [00:25:57] Art Bell:  
 Again and again. Where are these other women, or do they just choose to keep it private?
 
 [00:26:03] Roger Morris:  
-Well, they they don't choose to keep it private. More than 20 of them have come forward and talked to the press. I describe that in my book. There have been women who have who have contemplated legal action. I think most of them have been intimidated by by the sheer expense and the difficulty of pursuing anything against against the sitting president. And they were, after all, consenting adults. They didn't all have have sexual harassment charges that they could bring, as in the Paula Jones case. This was simply a case of compulsive philandering, compulsive womanizing by a sitting politician, a very powerful and popular one. And lots of women, of course, simply chose to to keep that very much a secret.
+Well, they they don't choose to keep it private. More than 20 of them have come forward and talked to the press. I describe that in my book. There have been women who have who have contemplated legal action. I think most of them have been intimidated by by the sheer expense and the difficulty of pursuing anything against against the sitting president. And they were, after all, consenting adults. They didn't all have have sexual harassment charges that they could bring, as in the Paula Jones case. This was simply a case of compulsive philandering, compulsive womanizing by a sitting politician, a very powerful and popular one. And lots of women, of course, simply chose to keep that very much a secret.
 
 [00:26:44] Art Bell:  
 Well, and the country, by and large, seems to have decided to pretty much ignore it. You recall President Clinton and Hillary went on 60 Minutes in a campaign saving interview, really, that resulted in his election, in my opinion. Would you agree with that?
 
 [00:27:03] Roger Morris:  
-Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
+Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
 
 [00:28:11] Art Bell:  
 Roger, what do you know about the Clintons' personal relationship? You would think, through all of this and rumors of things with regard to the first lady, that it would be a troubled marriage. Is it?
 
 [00:28:24] Roger Morris:  
-Yes, it is. It's a it's an extraordinarily complex relationship, and my book really traces it from its beginning, from their meeting at Yale Law School, their courtship, the early years of the marriage, and on through the the years in the governorship in Little Rock. It's, I think, in many respects, one of the most fascinating relationships in the history of modern American politics. A mix of expediency and opportunism, certainly, and on one hand, on the other hand, I think genuine affection. He is is unimaginable in the White House without her. I think she was indispensable to his political career, and obviously he was very important to to her rise to power as well in this dual presidency. So that it's a very complicated love-hate relationship, not unlike a lot of marriages, except this one, of course, happens to be played out against the backdrop of national politics and enormous power.
+Yes, it is. It's a it's an extraordinarily complex relationship, and my book really traces it from its beginning, from their meeting at Yale Law School, their courtship, the early years of the marriage, and on through the years in the governorship in Little Rock. It's, I think, in many respects, one of the most fascinating relationships in the history of modern American politics. A mix of expediency and opportunism, certainly, and on one hand, on the other hand, I think genuine affection. He is is unimaginable in the White House without her. I think she was indispensable to his political career, and obviously he was very important to her rise to power as well in this dual presidency. So that it's a very complicated love-hate relationship, not unlike a lot of marriages, except this one, of course, happens to be played out against the backdrop of national politics and enormous power.
 
 [00:29:19] Art Bell:  
 Well, she's been very important, but she's also in many ways been a total disaster for him. I mean, if you look at the health care plan,
 
 [00:29:26] Roger Morris:  
-Absolutely. You know, that's a that's an often missed point. I think in the in the reporting about Hillary Rodham Clinton, she was so highly regarded, so much was expected of her. But the pattern, as my book shows, in Arkansas was that she was given responsibility like that, like the the health reform task force, again and again, and and it usually issued in failure and even in political disaster. She was by no means adept politically. She was often an embarrassment, but at the same time, she was a disciplining force, a stiffening factor for Bill Clinton, much more an adult, I would say, than than he was in in both their personal and in their political lives.
+Absolutely. You know, that's a that's an often missed point. I think in the in the reporting about Hillary Rodham Clinton, she was so highly regarded, so much was expected of her. But the pattern, as my book shows, in Arkansas was that she was given responsibility like that, like the health reform task force, again and again, and and it usually issued in failure and even in political disaster. She was by no means adept politically. She was often an embarrassment, but at the same time, she was a disciplining force, a stiffening factor for Bill Clinton, much more an adult, I would say, than than he was in in both their personal and in their political lives.
 
 [00:30:08] Art Bell:  
 Is there any turning back or covering up now for the president, or is it inevitable that perhaps shortly into the second term, as you predicted, all of this is going to come tumbling down?
@@ -203,19 +203,19 @@ When they draw those connections, when they see how corrupted the process has be
 It's that bad? We don't have in effect a democracy.
 
 [00:38:30] Roger Morris:  
-I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to to your hometown, Las Vegas, to to get massive support from the gambling industry and and others. There are special interests like that lining up to to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
+I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to your hometown, Las Vegas, to get massive support from the gambling industry and and others. There are special interests like that lining up to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
 
 [00:39:09] Art Bell:  
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.
 
 [00:39:19] Roger Morris:  
-Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and and I I know Bob Dole's people from whence he comes. I would hope that that that might be possible, but I wouldn't hold my breath.
+Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and and I I know Bob Dole's people from whence he comes. I would hope that that that might be possible, but I wouldn't hold my breath.
 
 [00:39:46] Art Bell:  
 The president, you don't think, at some point, would be tempted to sack the special prosecutor? Do you?
 
 [00:39:54] Roger Morris:  
-I think that would be an absolute disaster. He's got to remember vividly, as a young man, what happened at the Saturday Night Massacre in the in the Nixon administration. And of course, Hillary Rodham Clinton, as you know, worked for John Doar in the House impeachment committee. She knows the history of that crisis. Nothing would hasten the the fall of this White House any faster than that kind of arbitrary action.
+I think that would be an absolute disaster. He's got to remember vividly, as a young man, what happened at the Saturday Night Massacre in the in the Nixon administration. And of course, Hillary Rodham Clinton, as you know, worked for John Doar in the House impeachment committee. She knows the history of that crisis. Nothing would hasten the fall of this White House any faster than that kind of arbitrary action.
 
 [00:40:20] Art Bell:  
 Well, the early shots over the bow from White House sources is a little worrisome.
@@ -279,7 +279,7 @@ Great show again. I got a quick comment and a question for Mr. Morris.
 Sure.
 
 [00:46:17] Caller 1:  
-What you said earlier about the United States being a republic and not a democracy-that's very true. We were founded as a republic, and we won't really have a democracy till we have rule by simple majority. And as long as we have the the electoral college, of course, that's out. But the main reason I'm calling, the thing that I've always held most against Bill Clinton is a Vietnam theater veteran was not his protesting the war or even protesting in England, but the protesting he did in the Soviet Union. And I will bet you a week's pay that somewhere in a college newspaper or a cast newspaper or some KGB file, there's a picture of him waving a Vietcong flag or a hammer and sickle flag. And I just encourage people to find it. And I wonder why maybe no one's looked for it
+What you said earlier about the United States being a republic and not a democracy-that's very true. We were founded as a republic, and we won't really have a democracy till we have rule by simple majority. And as long as we have the electoral college, of course, that's out. But the main reason I'm calling, the thing that I've always held most against Bill Clinton is a Vietnam theater veteran was not his protesting the war or even protesting in England, but the protesting he did in the Soviet Union. And I will bet you a week's pay that somewhere in a college newspaper or a cast newspaper or some KGB file, there's a picture of him waving a Vietcong flag or a hammer and sickle flag. And I just encourage people to find it. And I wonder why maybe no one's looked for it
 
 [00:47:10] Art Bell:  
 Yet. All right. Well, I think if it was there, it would have by now been retrieved, wouldn't you, Roger?
@@ -354,13 +354,13 @@ Well, I... you know, some people from Arkansas say that. On the other hand, ther
 With what you know of Bill Clinton's personality, if he were faced with possible impeachment proceedings, as Nixon was, what would Mr. Clinton do?
 
 [00:54:35] Roger Morris:  
-Well, of course, if a president faces that prospect and and counts the the noses as he has to do, and discovers that he doesn't have the votes, then the better part of valor is is to resign, and I think Clinton would would probably take that course. But I think we're a long way from that. I think this president will will stand up and and fight these charges. Will will try to label them as as just as they said about the special prosecutor today. Try to label them as irresponsible partisanship and all the rest. I think he'll try to rely on something of the the public backlash against the Republican Congress, which we've seen in the last year or so. The the fear of losing benefits and entitlements and so on that that the Democrats are banking on in this election. I think there'd be a partisan dogfight, and I don't think Bill Clinton's going to go down quietly.
+Well, of course, if a president faces that prospect and and counts the noses as he has to do, and discovers that he doesn't have the votes, then the better part of valor is is to resign, and I think Clinton would would probably take that course. But I think we're a long way from that. I think this president will will stand up and and fight these charges. Will will try to label them as as just as they said about the special prosecutor today. Try to label them as irresponsible partisanship and all the rest. I think he'll try to rely on something of the public backlash against the Republican Congress, which we've seen in the last year or so. The the fear of losing benefits and entitlements and so on that that the Democrats are banking on in this election. I think there'd be a partisan dogfight, and I don't think Bill Clinton's going to go down quietly.
 
 [00:55:30] Art Bell:  
 Early on, there were a lot of criticisms from the right about Starr. A lot of people thought he wasn't doing his job. He is, though, isn't he?
 
 [00:55:37] Roger Morris:  
-I think he's a very methodical prosecutor, very professional. They've assembled these trials in a in a very deliberate way to unfold the story of what was happening in Arkansas. They're building prosecution on prosecution, conviction on conviction, and that has two purposes. One, of course, to make the the larger public case about what was happening there. But secondly, eventually, to to get some of these people to make their deals, make their bargains with with the prosecution in return for giving new evidence, perhaps evidence even against the president and the first lady.
+I think he's a very methodical prosecutor, very professional. They've assembled these trials in a in a very deliberate way to unfold the story of what was happening in Arkansas. They're building prosecution on prosecution, conviction on conviction, and that has two purposes. One, of course, to make the larger public case about what was happening there. But secondly, eventually, to get some of these people to make their deals, make their bargains with with the prosecution in return for giving new evidence, perhaps evidence even against the president and the first lady.
 
 [00:56:11] Art Bell:  
 Well, they're about halfway up that ladder now, aren't they?
@@ -386,7 +386,7 @@ But what is their objective after re-election?
 That's that. That is a good question. If President Clinton is reelected, The Republican Contract with America has been something of a sluggish disappointment, and some of the House could go Democrat. And you never know about Senate. In other words, he might have a clear shot at at least several years of unrestrained power. What do you think he would do?
 
 [00:57:25] Roger Morris:  
-Well, he hasn't done very much with his power in this first administration, although he's been fending off the ghosts of Whitewater and of Arkansas past. So we know what he's been preoccupied with for these last three and a half years. I think the power of the presidency is always extraordinary. He would, of course, have the possibility of other Supreme Court appointments, he he might well be able to to summon a better majority in the in the Congress. I don't think, frankly, the Democrats are going to win back both houses. They could they could win back the House and not the Senate. I don't see Clinton really pursuing any policy agenda in a second administration. I would see it as as just the exercise of the same kind of political power day to day, week to week, month to month that we've seen for the last three and a half years. 
+Well, he hasn't done very much with his power in this first administration, although he's been fending off the ghosts of Whitewater and of Arkansas past. So we know what he's been preoccupied with for these last three and a half years. I think the power of the presidency is always extraordinary. He would, of course, have the possibility of other Supreme Court appointments, he he might well be able to summon a better majority in the in the Congress. I don't think, frankly, the Democrats are going to win back both houses. They could they could win back the House and not the Senate. I don't see Clinton really pursuing any policy agenda in a second administration. I would see it as as just the exercise of the same kind of political power day to day, week to week, month to month that we've seen for the last three and a half years. 
 
 And of course, the the preparation for the year two thousand, when either Vice President Al Gore, his successor, would be the nominee, or as some think, an ambitious first lady might well make a bid if they survive this scandal into a second administration and survive that second four years. I'm not at all certain that Hillary Rodham Clinton wouldn't have ambitions of the presidency herself.
 
@@ -436,7 +436,7 @@ And let me comment on your new your new picture on your web page. It's great. It
 All right,
 
 [01:00:52] Caller 6 (Larry):  
-Roger. I would like to get back to you with the. You were talking about corruption. I'm in an organization. I'm an officer, and I found a fellow that had been embezzling several thousand dollars. And I went all through the fraternity to try and get this guy taken out. And someone came to me and they said, Larry, the the powers at be that keep us and let us do and accomplish the things that we do are the same powers to be that cover for their misty. Yep. And I mean, I'm at my wits' end with this. This guy is impenetrable.
+Roger. I would like to get back to you with the. You were talking about corruption. I'm in an organization. I'm an officer, and I found a fellow that had been embezzling several thousand dollars. And I went all through the fraternity to try and get this guy taken out. And someone came to me and they said, Larry, the powers at be that keep us and let us do and accomplish the things that we do are the same powers to be that cover for their misty. Yep. And I mean, I'm at my wits' end with this. This guy is impenetrable.
 
 [01:01:30] Art Bell:  
 Well, he's not going to be able to answer the personal question. We're going to take a quick break here, but when we get back, again we can return to the subject of corruption in general. Roger Morris, hold on. Roger Morris, Partners in Power, is his book, New York Times bestseller list with a bullet moving fast. It's all about the Clintons, and we'll continue with your questions right after this.
@@ -541,7 +541,7 @@ You say he has no foreign policy. It seems to me the Russians just went through 
 Well, I'm not sure. I'm not sure you... All right, I'm not sure you want to include Somalia. You're doing pretty well here, but there were problems certainly in Somalia that are traceable to this administration. But with respect to the other foreign policy matters you're talking about, yes, basically they have not been abysmal failures. Roger, have they? But is that luck? Is that because what he has done or what he has not done?
 
 [01:09:06] Roger Morris:  
-Well, I think those have been very conventional foreign policy issues that you're discussing. I don't think he's done anything out of the ordinary there, but but continue the policies of previous administrations, and none of those problems have gone away. The North Koreans have still got a proliferation problem with nuclear weapons. Chinese are still abusing human rights, and and the Taiwan issue has not been settled. Bosnia, as you well know, is still in turmoil, and Somalia still is. There's still starving people all over Africa. The larger economic problems in the in the world have not been solved at all. The the dollar is still in a very weak condition. I think that the the condition of the American economy is is precarious, despite all the upward trends here. I don't know any serious economist who who thinks that in the long run we're in good shape. 
+Well, I think those have been very conventional foreign policy issues that you're discussing. I don't think he's done anything out of the ordinary there, but but continue the policies of previous administrations, and none of those problems have gone away. The North Koreans have still got a proliferation problem with nuclear weapons. Chinese are still abusing human rights, and and the Taiwan issue has not been settled. Bosnia, as you well know, is still in turmoil, and Somalia still is. There's still starving people all over Africa. The larger economic problems in the in the world have not been solved at all. The dollar is still in a very weak condition. I think that the condition of the American economy is is precarious, despite all the upward trends here. I don't know any serious economist who who thinks that in the long run we're in good shape. 
 
 So I, you know, we we can debate Bill Clinton's policies as president. My point really was was very simple, which is that he hasn't had much time for better or for worse to devote to either domestic or foreign policy, because so much of the energy of this administration has been consumed by by Whitewater and by Paula Jones and by scandals of the Arkansas past. He would have had a lot more time and a lot more energy to devote if he hadn't had such a corrupt record in Arkansas.
 
@@ -587,13 +587,13 @@ Sure, but that's not criminal. And we have things that are that are being looked
 Right.
 
 [01:14:38] Caller 9:  
-And I'm just saying that what amazes me, and in fact, Roger, here's my compromise. I'll buy your book, but with as much as you're saying bad about the administration, whether you're independent or not, it's going to come down to two people, I think, Bob Dole and Bill Clinton. And Art, are you and and and Roger, are you going to to just go ahead and kind of throw up your hands and maybe vote for Bill Clinton just because we don't see a charismatic man in Bob Dole When we have an honorable man, even though we may not think he's real energetic and someone who, you know,
+And I'm just saying that what amazes me, and in fact, Roger, here's my compromise. I'll buy your book, but with as much as you're saying bad about the administration, whether you're independent or not, it's going to come down to two people, I think, Bob Dole and Bill Clinton. And Art, are you and and and Roger, are you going to just go ahead and kind of throw up your hands and maybe vote for Bill Clinton just because we don't see a charismatic man in Bob Dole When we have an honorable man, even though we may not think he's real energetic and someone who, you know,
 
 [01:15:08] Art Bell:  
 All right. I, I think we get the idea. It's a fair question, Roger. What about that?
 
 [01:15:12] Roger Morris:  
-Well, I I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of this system in so many ways. I think that's why we've got to to face up to the problem in both parties and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
+Well, I I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of this system in so many ways. I think that's why we've got to face up to the problem in both parties and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
 
 [01:15:48] Art Bell:  
 Roger, who do you like?
@@ -605,7 +605,7 @@ Who do I like in American politics?
 That's right.
 
 [01:15:53] Roger Morris:  
-You know, I think there are a handful of people who represent the kind of integrity that I'm that I'm talking about. Congressman Jim Leach, for example, who's chairman of the of the House Banking Committee, is a is a moderate Republican from Iowa. I think he's in the middle of this Whitewater controversy, much less conspicuous than Senator D'Amato on the Senate side, but but conducting a methodical and thorough and I think fair minded inquiry into into the Clinton's past in Arkansas. Jim Leach, I think, represents the the best of American politics. There are not very many like that on either side of the aisle, I think only only a handful of politicians, none of whom are are running for president.
+You know, I think there are a handful of people who represent the kind of integrity that I'm that I'm talking about. Congressman Jim Leach, for example, who's chairman of the of the House Banking Committee, is a is a moderate Republican from Iowa. I think he's in the middle of this Whitewater controversy, much less conspicuous than Senator D'Amato on the Senate side, but but conducting a methodical and thorough and I think fair minded inquiry into into the Clinton's past in Arkansas. Jim Leach, I think, represents the best of American politics. There are not very many like that on either side of the aisle, I think only only a handful of politicians, none of whom are are running for president.
 
 [01:16:34] Art Bell:  
 All right. Well, let me reach out to the other side. What do you think of Sam Nunn?
@@ -623,7 +623,7 @@ That's what I've run into. I think it's been too hot to handle. I think that a l
 And yet it it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. you don't have any suicidal tendencies, do you?
 
 [01:18:02] Roger Morris:  
-No, I, I don't. You know, in doing this book, I had people warn me in in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I, I guess I'm an old-fashioned patriot who still thinks that that you ought to be able to speak your mind in America. And I, I'm operating on that premise.
+No, I, I don't. You know, in doing this book, I had people warn me in in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I, I guess I'm an old-fashioned patriot who still thinks that that you ought to be able to speak your mind in America. And I'm operating on that premise.
 
 [01:18:24] Art Bell:  
 And you love life.
@@ -653,13 +653,13 @@ And in that, he's quoted as saying, "I need, I got to get some for my brother. H
 Yes, did he really?
 
 [01:18:52] Roger Morris:  
-Yes, that's a that's a police surveillance tape that was done locally in Arkansas by local law enforcement, part of the investigation of Roger Clinton in 1984, and part of a mountain of evidence about his involvement with the cocaine trade, his use of cocaine, and in this case, of course, part of a lot of testimony as the book points out of Bill Clinton's personal cocaine use. And you know, again, it's like the women. I was not concerned about the personal moral question here about what Bill Clinton was was doing in terms of drugs. I was concerned with the political issue of cover up, hypocrisy. He was supposedly leading the war on drugs in Arkansas at the time. He knew his brother was deeply involved. Lots of improprieties in the cover-up of and the the damage control of the Roger Clinton case, and lots of testimony from law enforcement and other sources that Bill Clinton himself not only used the drug but was in the presence of people who were dealing and using in in rather substantial amounts.
+Yes, that's a that's a police surveillance tape that was done locally in Arkansas by local law enforcement, part of the investigation of Roger Clinton in 1984, and part of a mountain of evidence about his involvement with the cocaine trade, his use of cocaine, and in this case, of course, part of a lot of testimony as the book points out of Bill Clinton's personal cocaine use. And you know, again, it's like the women. I was not concerned about the personal moral question here about what Bill Clinton was was doing in terms of drugs. I was concerned with the political issue of cover up, hypocrisy. He was supposedly leading the war on drugs in Arkansas at the time. He knew his brother was deeply involved. Lots of improprieties in the cover-up of and the damage control of the Roger Clinton case, and lots of testimony from law enforcement and other sources that Bill Clinton himself not only used the drug but was in the presence of people who were dealing and using in in rather substantial amounts.
 
 [01:19:53] Art Bell:  
 Well, listen to the likes of William Bennett, who will say that this administration has the very worst record on fighting drugs of any in all of his memory.
 
 [01:20:03] Roger Morris:  
-You know that's one of the most disturbing aspects that that the record in Arkansas was so shameful, so tolerant of massive crime. The the president was so linked to to drug dealers and to criminal elements there, and his administration in Washington has turned out to be, I think, very inept, very unenthusiastic about pursuing any of those law enforcement efforts. So I think it's a it's a very ominous record.
+You know that's one of the most disturbing aspects that that the record in Arkansas was so shameful, so tolerant of massive crime. The president was so linked to drug dealers and to criminal elements there, and his administration in Washington has turned out to be, I think, very inept, very unenthusiastic about pursuing any of those law enforcement efforts. So I think it's a it's a very ominous record.
 
 [01:20:31] Art Bell:  
 Years ago, the popular belief Roger was that the next Democrat president that we get, at that time thought, if we ever get one, would legalize marijuana or at least decriminalize it. This president could not do that, could he?
@@ -802,7 +802,7 @@ Ah, that's about fifty-fifty.
 About fifty-fifty now.
 
 [01:36:16] Caller 13 (Mark):  
-I'd say that you know, just me being out in the public because I'm only, I'm a 25-year-old male, and you know, I'm not around politicians very much. But yeah, it's pretty much we're going amuck down here because Bill Clinton has run us into an economical disaster hole down here. You know, taxes are it's unbelievable down here, Art. The cost of living is terrible. The unemployment rate is up. It's just pretty bad down here, man, the your guest, Mister Morris, said that he got kind of fault the media down here for not informing the public of Bill Clinton's previous runnings in the the governorship down here.
+I'd say that you know, just me being out in the public because I'm only, I'm a 25-year-old male, and you know, I'm not around politicians very much. But yeah, it's pretty much we're going amuck down here because Bill Clinton has run us into an economical disaster hole down here. You know, taxes are it's unbelievable down here, Art. The cost of living is terrible. The unemployment rate is up. It's just pretty bad down here, man, the your guest, Mister Morris, said that he got kind of fault the media down here for not informing the public of Bill Clinton's previous runnings in the governorship down here.
 
 [01:36:59] Art Bell:  
 Right,
@@ -1336,7 +1336,7 @@ Yeah. Well, I wish I got. Now I wish I'd have stayed overnight. But I yelled at 
 And
 
 [01:51:28] Caller 19:  
-I just kind of floated to to a cab, and got in a cab and went back to the ship. Now, for about three days after that, on the ship, Art, when I was walking on the deck, I felt like I wasn't touching the floor. You know,
+I just kind of floated to a cab, and got in a cab and went back to the ship. Now, for about three days after that, on the ship, Art, when I was walking on the deck, I felt like I wasn't touching the floor. You know,
 
 [01:51:42] Art Bell:  
 Maybe you weren't, and maybe you were levitating. Well, there you go. Boy, you talk about levitation, and here come the levitators. Just walked, just floated about 6 inches above that teak deck, huh? West of the Rockies, you're on the air. Hello.
@@ -1795,7 +1795,7 @@ And this is about this Major Dames.
 Oh yes. Oh yes.
 
 [02:04:13] Caller 27 (Dale):  
-Yes. I got to tell you, I've listened to you for a long time, and this this thing it scared me first, and then I went into kind of a panic, as they, you know, if this guy is right, you know, what are we going to do?
+Yes. I got to tell you, I've listened to you for a long time, and this thing it scared me first, and then I went into kind of a panic, as they, you know, if this guy is right, you know, what are we going to do?
 
 [02:04:27] Art Bell:  
 Well, I look. I don't see it that way. There's no reason to panic. I don't know whether he's right or wrong, but I, you know, do what I do, live it a day at a time. If we're all going to go away in a big gustle wind in a few years, then that's the way it is.
@@ -1819,7 +1819,7 @@ Yes.
 Okay. What he learned for the military, a lot of which he cannot talk about, but what the information he gave you came from private work.
 
 [02:05:36] Caller 27 (Dale):  
-Well, I understand that that didn't the the research that actually set this thing up came from.
+Well, I understand that that didn't the research that actually set this thing up came from.
 
 [02:05:44] Art Bell:  
 Well, yeah, but so what? I was a medic in the Air Force. If I had, as they were trying to get me to be, become a doctor's assistant when I got out of the Air Force, I got training in the Air Force, and I applied that then to a civilian position. There's nothing wrong with that.
@@ -1843,7 +1843,7 @@ Right? That's true. That's right. Well, what do you think about the idea of him 
 Well, I I don't I don't know. I guess I guess it would be appropriate.
 
 [02:06:48] Caller 27 (Dale):  
-Well, I think so. I mean, the the only thing that he's told us is vague reference to moving to Switzerland or going up north and digging a hole.
+Well, I think so. I mean, the only thing that he's told us is vague reference to moving to Switzerland or going up north and digging a hole.
 
 [02:06:56] Art Bell:  
 Well, are you going to go north and dig a hole?
@@ -1945,7 +1945,7 @@ Well, I love the way you cut on him, man. Well, he did real well with him.
 Oh yeah, it's almost too easy, actually.
 
 [02:09:26] Caller 28:  
-Yeah, I know it. And you know, like you were saying, he has been losing his composure and panicking, as you say, lately. Sure. With all the the new scandals that have been coming up in the administration, that reminds me of the Watergate days.
+Yeah, I know it. And you know, like you were saying, he has been losing his composure and panicking, as you say, lately. Sure. With all the new scandals that have been coming up in the administration, that reminds me of the Watergate days.
 
 [02:09:39] Art Bell:  
 Every day now, there's a new headline, a new scandal. I mean, we're going to have to have a book of scandal, just a directory to scandals here pretty soon.
@@ -2176,7 +2176,7 @@ Well, it's kind of like I don't understand how someone can be so fanatically par
 Well, it's because the world is full of all types, and he's one of them. Chuck's one of them. There are a whole group of them out there on the right and the left that are extremely focused on hatred of the other political party.
 
 [02:16:28] Caller 32:  
-But isn't there? I mean, isn't there a fine line between right and left? Isn't there a fine line between? I mean, I'm a young man who's very into politics, but I see, I see so much power from the lobby groups, from corporate America, that it really, it, it's unimportant who the president is. I mean,
+But isn't there? I mean, isn't there a fine line between right and left? Isn't there a fine line between? I mean, I'm a young man who's very into politics, but I see, I see so much power from the lobby groups, from corporate America, that it really, it's unimportant who the president is. I mean,
 
 [02:16:53] Art Bell:  
 I I tend to share that view, and it's just it's frustrating because. Maybe that's not always true, but in this election, much as I do in a lot of ways respect Bob Dole, at the presidential level, sir, there's just not going to be a lot of difference between Bob Dole and and Bill Clinton. I just I don't. On the other hand, Bill Clinton for me is so bad that Bob Dole, despite his shortcomings, looks good.
@@ -2427,7 +2427,7 @@ That's right, and these guys are stupid, you know? And let, I mean, let me tell 
 Yeah I I really thought those days had almost gone, but I guess maybe not in Portland.
 
 [02:30:03] Caller 35 (Blaze):  
-No, Portland is is a mecca of stupidity as far as I'm concerned. But I mean, there's a lot of nice people here too. Don't get me wrong, but there's a lot of stupidity from what I feel is just the the liberalism and the lack of sophistication up here. So,
+No, Portland is is a mecca of stupidity as far as I'm concerned. But I mean, there's a lot of nice people here too. Don't get me wrong, but there's a lot of stupidity from what I feel is just the liberalism and the lack of sophistication up here. So,
 
 [02:30:17] Art Bell:  
 Well, I really appreciate your call. Thank you. Thanks. And guys, remember what it is she says you're doing to yourself. How do you know when you've smoked too much marijuana. Well, you go to your doctor's office and he urges you to do a frequent self-examination. West of the Rockies, you're on the air. Hello.
@@ -2457,7 +2457,7 @@ Ah, not this one.
 Well, well, most do.
 
 [02:31:10] Caller 36 (Mitch, the Magic Christian):  
-Well, I, I'm not aware of that.
+Well, I'm not aware of that.
 
 [02:31:12] Art Bell:  
 Any, any extra, extra power of that sort comes from you know where.
@@ -2466,7 +2466,7 @@ Any, any extra, extra power of that sort comes from you know where.
 Well, there are mystical things that take place on both sides of the fence, and that was one of the things that I was going to ask you about tonight. A couple of calls that you had both in this show, I'd meant to talk to you about this before, but I always seem to get you know sidetracked by Mister Hoagland or Ed Dames or one of your other fantastic guests.
 
 [02:31:39] Caller 36 (Mitch, the Magic Christian):  
-Yes. On one call you had somebody asked you if you'd read the Bible, and you've been asked that I know many times, and your your response is usually generally the same, and that is yes, several times.
+Yes. On one call you had somebody asked you if you'd read the Bible, and you've been asked that I know many times, and your response is usually generally the same, and that is yes, several times.
 
 [02:31:48] Art Bell:  
 Yes, several times is correct.

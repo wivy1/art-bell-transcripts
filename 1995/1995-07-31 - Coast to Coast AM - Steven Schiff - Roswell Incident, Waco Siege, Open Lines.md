@@ -388,7 +388,7 @@ I really am. I really think we've taken it as far as we can take it. I would say
 And time after time, I saw the report. They came back and said no.
 
 [00:29:55] Steven Schiff:  
-It's my understanding by those who've studied this this incident far more than I have that, for example, the Central Intelligence Agency, which says in this report that they have no records on Roswell, was never point blank asked and responded in the past, and so that would be an accomplishment. As for example, the Federal Bureau of Investigation was asked point blank, "Do they have anything?" and and they have not. You know, they have their response, and there was essentially they say no, except that they did recognize the teletype I referred to a moment ago.
+It's my understanding by those who've studied this incident far more than I have that, for example, the Central Intelligence Agency, which says in this report that they have no records on Roswell, was never point blank asked and responded in the past, and so that would be an accomplishment. As for example, the Federal Bureau of Investigation was asked point blank, "Do they have anything?" and and they have not. You know, they have their response, and there was essentially they say no, except that they did recognize the teletype I referred to a moment ago.
 
 I think probably the the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
 
@@ -963,7 +963,7 @@ I was wondering, Congressman Schiff, if you saw the FBI agent today's testimony 
 Well, all right, that that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
 
 [01:16:51] Steven Schiff:  
-I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I I I think that's the preponderance of the evidence. I I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
+I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I I I think that's the preponderance of the evidence. I I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
 
 I think that that frankly the attorney general had risks under any possible decision that were made. My point about the memo was when you get that, do you throw it away or do you put your number two person in your department, who started this whole situation - now, they're not just bystanders - into touch with the Justice Department? I'm saying that the Treasury Secretary of the Treasury should have passed on the memo to the Attorney General. If the Attorney General wanted to then discount it in her responsibility to make a decision here, then that I think she had the authority to do it, but to just stop it.
 
@@ -1119,7 +1119,7 @@ Big big merger. Disney bought Cap Cities/ABC for $19 billion. Holy mackerel! It 
 
 A lot of rumors out there. Westinghouse wants CBS. You know, Ted Turner wants CBS. Westinghouse is said to be ready to offer about five billion in a bid, trying to get CBS, we'll see. The revolution is well underway.
 
-There is, in the background, the telecommunications bill winding its way through Congress, a threatened veto, I might add, now by the president. You think he'll really veto this? Billions of dollars are at stake. It, it's all about virtually a connection to all American homes. AT&T said they've got their whole company on the line. The bill would deregulate entire industries, cable, for example. It would allow all phone companies to compete in nearly every category with each other. It would allow networks like ABC to buy more stations, television and radio.
+There is, in the background, the telecommunications bill winding its way through Congress, a threatened veto, I might add, now by the president. You think he'll really veto this? Billions of dollars are at stake. It's all about virtually a connection to all American homes. AT&T said they've got their whole company on the line. The bill would deregulate entire industries, cable, for example. It would allow all phone companies to compete in nearly every category with each other. It would allow networks like ABC to buy more stations, television and radio.
 
 Now there are two views to take about what's going on about the merger, about the bill winding through Congress. One view would be that there'll be more choice, more competition, and that's good for you, that's good for me. That means we get more choice, competitive pressure increases, prices fall. That would be my view. Another would be that, oh no, America's communications is consolidating into the hands of a few very powerful people, who will now more than ever control the flow of information to all of us.
 
@@ -1503,7 +1503,7 @@ Hello. Actually, I'm calling on request. I have a, I have a near and dear friend
 I see.
 
 [02:04:46] Caller 12:  
-And I, I live in Westerly, Rhode Island, and I, I, I understand you have a radio show on 1300 now, and I, I, I'm up in the evening, of course, as I am right now.
+And I, I live in Westerly, Rhode Island, and I, I, I understand you have a radio show on 1300 now, and I'm up in the evening, of course, as I am right now.
 
 [02:04:57] Art Bell:  
 Actually, it's 1320 in, from Attleboro, Massachusetts, and I would imagine you'll be able to get that no problem. I would think so.
@@ -2302,7 +2302,7 @@ I don't think it's controversy anymore, sir. They're doing it.
 Well, yeah, they are.
 
 [02:44:26] Caller 23:  
-Well, I think they tried this back in the '80s during the Carter era, and they had hearings on this congressional hearing, and it was, if I'm not mistaken, it's already prohibited by federal law, and they were slapped on the wrist, and their funding cut cut to prevent them from doing this this dastardly deed.
+Well, I think they tried this back in the '80s during the Carter era, and they had hearings on this congressional hearing, and it was, if I'm not mistaken, it's already prohibited by federal law, and they were slapped on the wrist, and their funding cut cut to prevent them from doing this dastardly deed.
 
 [02:44:51] Art Bell:  
 All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure that it's a frightening that they would know there are millions and millions and millions of people who have purchased firearms, and having some sort of master list does not make me think that they're going to come marching about like a bunch of Nazis, collecting up the guns suddenly. We do live in an electronic age, and it does not scare me. I've filled them out, lots of them. I collect guns, and and so if they're going to go into a computer, I don't care. Let them know what I have. Doesn't bother me a bit. Maybe that's too cavalier an attitude, but it really doesn't. I mean, it is no great secret. They could find out any time, anyway, what I own. Big deal.

@@ -925,7 +925,7 @@ Skinned?
 Yeah, from head to toe, head to feet. So, I just wanted to say if anybody in Seattle knows anything about it, community society, that really freaks me out.
 
 [01:19:47] Art Bell:  
-Ah, thank you for the call. I, I, who would do a thing like that? Who would do a thing like? Well, you know, I understand that it is irrational, but there's been a little bit of that going on here. People cutting off cats' tails, that kind of thing, and I know that it's irrational because people call to say, "Well, they're just animals," and I know there are people out there killing people. But I tell you, if I caught somebody doing that to an animal, cutting its tail off, or killing or skinning a dog alive, or something like that, I'd probably go to jail because I'd probably do them in on the spot. I really think I would, and that's that's irrational because I know people call to say they're just animals. I don't understand how human beings can treat animals that way. To me, that's so sick that a person that sick doesn't belong walking around, just like the people that kill people, for no reason, they don't belong walking around on the street either. That's, for my taste, that's too much irreverence for life. West of the Rockies, you're on the air. Hello. All right.
+Ah, thank you for the call. I, I, who would do a thing like that? Who would do a thing like? Well, you know, I understand that it is irrational, but there's been a little bit of that going on here. People cutting off cats' tails, that kind of thing, and I know that it's irrational because people call to say, "Well, they're just animals," and I know there are people out there killing people. But I tell you, if I caught somebody doing that to an animal, cutting its tail off, or killing or skinning a dog alive, or something like that, I'd probably go to jail because I'd probably do them in on the spot. I really think I would, and that's irrational because I know people call to say they're just animals. I don't understand how human beings can treat animals that way. To me, that's so sick that a person that sick doesn't belong walking around, just like the people that kill people, for no reason, they don't belong walking around on the street either. That's, for my taste, that's too much irreverence for life. West of the Rockies, you're on the air. Hello. All right.
 
 [01:21:12] Art Bell:  
 Yes.
@@ -1059,7 +1059,7 @@ They just said because of the pills and to counteract the possibility or build u
 Lingering side effects that should cause you never to give blood again. I would have a lot of questions about that. I a lot of Gulf War vets were told the same thing.
 
 [01:25:11] Caller 14 (Craig):  
-Yeah, that's that's the question I've had, and like I said, over five years, I've requested my medical records numerous times, and I haven't been able to get them.
+Yeah, that's the question I've had, and like I said, over five years, I've requested my medical records numerous times, and I haven't been able to get them.
 
 [01:25:18] Art Bell:  
 Holy mackerel!
@@ -3612,7 +3612,7 @@ There would well, I'll amend that. I'll just have a have a take me over there, a
 All right. I see.
 
 [03:04:39] Caller 76:  
-If you're a finger eye for an eye, that'd be just the start, though. I didn't think we'd we'd close the American borders to all these illegal immigrants, and we start cracking down. And
+If you're a finger eye for an eye, that'd be just the start, though. I didn't think we'd close the American borders to all these illegal immigrants, and we start cracking down. And
 
 [03:04:49] Art Bell:  
 Americans are actually given the opportunity to be dictatorial, quite brutal.
@@ -3926,7 +3926,7 @@ Oh, he has. When?
 I don't remember the date. It was not that long ago. Why?
 
 [03:15:13] Caller 83:  
-Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a to a point. And I'm just wondering what your what your take on on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
+Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a to a point. And I'm just wondering what your what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
 
 [03:15:58] Art Bell:  
 That you mean that Ed's like P. T. Barnum?
@@ -4469,7 +4469,7 @@ How? What would you manipulate the DNA to produce?
 Well, you'd manipulate the DNA to produce something with a very almost non-functional brain.
 
 [03:36:35] Caller 87 (Tim):  
-Yeah, I can see that as a possibility. And that's that's something else again. You don't even have to have cloning. You could just take a zygote, a human zygote. You could manipulate the DNA. It wouldn't be anybody's twin, but you could do that now. You could start taking.
+Yeah, I can see that as a possibility. And that's something else again. You don't even have to have cloning. You could just take a zygote, a human zygote. You could manipulate the DNA. It wouldn't be anybody's twin, but you could do that now. You could start taking.
 
 [03:36:50] Art Bell:  
 Yeah, you could. But once we have started down this road, I guarantee you, all these things are open to be done, even if people won't talk about it.

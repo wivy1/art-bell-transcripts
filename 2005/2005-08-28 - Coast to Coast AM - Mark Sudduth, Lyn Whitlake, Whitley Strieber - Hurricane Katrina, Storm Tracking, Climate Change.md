@@ -1979,7 +1979,7 @@ Yeah. Okay.
 But collectively, see, we have a hard time with the concept that we are all sinners, and the fact is that God many times uses one instance of justice to spare many, many other people if we take heed.
 
 [02:47:36] Art Bell:  
-Sir, sir, I'm going to agree with you that there's none that walks without sin, not on the globe right now. But I, I'm not going to cozy up to the concept of this is because of our sin that this hurricane, this terrible tragedy, may be about to hit New Orleans and whatever other damage and death it produces because of something we did. Not, not in that way, anyhow. On the other hand, I also don't rule out what you're saying. I'm not a person of great faith. I'm sort of a Christian. I know I'll get a million emails. You can't be a sort of a Christian, but I still have difficulty with the concept that this is a very directly a result of any sin. That's me right now, anyway. First-time caller line, you're on the air. Hello.
+Sir, sir, I'm going to agree with you that there's none that walks without sin, not on the globe right now. But I'm not going to cozy up to the concept of this is because of our sin that this hurricane, this terrible tragedy, may be about to hit New Orleans and whatever other damage and death it produces because of something we did. Not, not in that way, anyhow. On the other hand, I also don't rule out what you're saying. I'm not a person of great faith. I'm sort of a Christian. I know I'll get a million emails. You can't be a sort of a Christian, but I still have difficulty with the concept that this is a very directly a result of any sin. That's me right now, anyway. First-time caller line, you're on the air. Hello.
 
 [02:48:33] Caller 11 (Brenda):  
 Hello.

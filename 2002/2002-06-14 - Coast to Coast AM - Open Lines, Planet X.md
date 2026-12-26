@@ -26,7 +26,7 @@ Now, what what I thought we would do tonight is the following: on number one, le
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [00:21:58] Art Bell:  
-Do we live in an upside down world or what? I mean, it's just not a safe place these days, is it? I mean, here we have ah certain people trying to kill us, you know, with atomic energy, radiation. Right? They're trying to kill us. They're going to explode a dirty bomb or a real atomic bomb or a suitcase bomb, or you know, it's going to be Captain Trips or who? Who the hell knows? These days we're threatened with everything, right? We really are, and and then we might kill ourselves with our own radiation, we're having earthquakes in the geologically safe place. They say they're going to store this stuff for tens of thousands of years, and then, of course, can transport across the whole U.S. And then Planet X. Now, of course, this this could certainly render relatively moot the entire nuclear question. Only good thing about Planet X: everybody'd suck it up for a while. If they came to believe that this planet was about to kill nine out of ten people on Earth, they'd they'd all suck it up pretty quickly, I suppose. And they'd have something to worry about more than America. We'd have plenty to worry about. And you know, that's my question again. I'm saying this again. I don't necessarily believe any of this is true, but I've had very interesting guests who think it certainly is true and is coming in 2003. That's soon. How would you spend if you knew it for sure your last three months? How would you spend that time? What would you do? And I'm trying to elicit. I want a really honest answer, if possible. Most people probably say, "Well, you know, I'd be with my family." Well, I would, and I'd probably be here too, talking that baby in. Do you believe this? All this Planet X stuff? Do you believe it? I don't know. You know, I get really articulate guests like Nancy Lieder, and and on those nights I worry when I read emails like I just read you. I worry, and so if it were true, I think it's. I just don't think they'd tell us. Number one, not until we found out on on our own, they wouldn't tell us. Look what it would do. No, they wouldn't tell us. I mean, they barely tell us about nuclear accidents. They wouldn't tell us about something of this magnitude. So, you know, you never know. Let me give you a couple of computer responses, okay? Victor in Memphis, Tennessee, says, "I think the whole Planet X stuff is a bunch of hooey." Maybe. That's one. Let's see. I William and oh Sean in Michigan says, "I would rape and pillage." Look out for Sean. Then there's William in Portland who says, "I think that our glorious leaders will deny Planet X right up to where they wave goodbye from the closing bunker doors to the underground bunkers that we paid for with our tax dollars." Clayton in Galena Park, Texas. Art, could Planet X be what the Catholic Church is keeping from us? Well, they do have an observatory. You know, they plowed through some environmental regulations to get one down in Arizona. They're they're in a hurry to look for something or another. And so we begin. First time caller line, you're on the air. Good evening or morning or something.
+Do we live in an upside down world or what? I mean, it's just not a safe place these days, is it? I mean, here we have ah certain people trying to kill us, you know, with atomic energy, radiation. Right? They're trying to kill us. They're going to explode a dirty bomb or a real atomic bomb or a suitcase bomb, or you know, it's going to be Captain Trips or who? Who the hell knows? These days we're threatened with everything, right? We really are, and and then we might kill ourselves with our own radiation, we're having earthquakes in the geologically safe place. They say they're going to store this stuff for tens of thousands of years, and then, of course, can transport across the whole U.S. And then Planet X. Now, of course, this this could certainly render relatively moot the entire nuclear question. Only good thing about Planet X: everybody'd suck it up for a while. If they came to believe that this planet was about to kill nine out of ten people on Earth, they'd all suck it up pretty quickly, I suppose. And they'd have something to worry about more than America. We'd have plenty to worry about. And you know, that's my question again. I'm saying this again. I don't necessarily believe any of this is true, but I've had very interesting guests who think it certainly is true and is coming in 2003. That's soon. How would you spend if you knew it for sure your last three months? How would you spend that time? What would you do? And I'm trying to elicit. I want a really honest answer, if possible. Most people probably say, "Well, you know, I'd be with my family." Well, I would, and I'd probably be here too, talking that baby in. Do you believe this? All this Planet X stuff? Do you believe it? I don't know. You know, I get really articulate guests like Nancy Lieder, and and on those nights I worry when I read emails like I just read you. I worry, and so if it were true, I think it's. I just don't think they'd tell us. Number one, not until we found out on on our own, they wouldn't tell us. Look what it would do. No, they wouldn't tell us. I mean, they barely tell us about nuclear accidents. They wouldn't tell us about something of this magnitude. So, you know, you never know. Let me give you a couple of computer responses, okay? Victor in Memphis, Tennessee, says, "I think the whole Planet X stuff is a bunch of hooey." Maybe. That's one. Let's see. I William and oh Sean in Michigan says, "I would rape and pillage." Look out for Sean. Then there's William in Portland who says, "I think that our glorious leaders will deny Planet X right up to where they wave goodbye from the closing bunker doors to the underground bunkers that we paid for with our tax dollars." Clayton in Galena Park, Texas. Art, could Planet X be what the Catholic Church is keeping from us? Well, they do have an observatory. You know, they plowed through some environmental regulations to get one down in Arizona. They're in a hurry to look for something or another. And so we begin. First time caller line, you're on the air. Good evening or morning or something.
 
 [00:25:33] Caller 1 (Sean):  
 Good morning, Hugh. How are you today?
@@ -101,7 +101,7 @@ You think he'd get religion?
 Well, without knowing him personally, I couldn't say that. But I think his survival instinct would kick in.
 
 [00:27:49] Art Bell:  
-All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd they'd get real active, and that's that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
+All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd get real active, and that's that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
 
 [00:28:34] Caller 2:  
 Good evening. How are you this evening?
@@ -125,7 +125,7 @@ But the bottom line, sir, is this would be one they couldn't do anything about. 
 Well, you're very correct, sir. I'll end it by saying that as the bunker doors close, like the one caller said, I'm sure they'll wave at us, and those who will find God, perhaps maybe they will. You know, this will be the great, the end times, as they call it.
 
 [00:30:08] Art Bell:  
-Yeah, they probably shout out the door. You know, we'll be back to help you. You know, those of you that are left, we'll be back to help you. Well, we'll let's see. We'll announce a new tax structure. Then, see ya. Boom. You know, about some things today, you got to chuckle a little bit. I mean, the condition of the world right now is so bad, so upside down, so messed up that you have to have a little bit of a sort of a a black sense of humor about it all-that's what makes it such a good topic, I think, tonight. Oh, east of the Rockies, you are on the air. Hello.
+Yeah, they probably shout out the door. You know, we'll be back to help you. You know, those of you that are left, we'll be back to help you. Well, we'll let's see. We'll announce a new tax structure. Then, see ya. Boom. You know, about some things today, you got to chuckle a little bit. I mean, the condition of the world right now is so bad, so upside down, so messed up that you have to have a little bit of a sort of a black sense of humor about it all-that's what makes it such a good topic, I think, tonight. Oh, east of the Rockies, you are on the air. Hello.
 
 [00:30:50] Caller 3 (Kathy):  
 Hi, Art. I love that one about them waving out the bunker doors. That's hilarious.
@@ -440,7 +440,7 @@ Exactly, and I think what the government did at that time, there was something a
 Well, what what a lot of people think when they think Y2K was a giant non event was that, sir, there were billions and billions of dollars spent on Y2K remedial action before the event, and so a lot of it didn't happen because they fixed it beforehand.
 
 [00:46:02] Caller 7 (Jim):  
-Right, but you know I was a follower of yours, Denny, and quite a few people that time too, and the the general consensus at that time, and I recall you going into quite in depth too, was that regardless of the amount of money spent, it wasn't a question you could throw money at it. There was only going to be a certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated to the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
+Right, but you know I was a follower of yours, Denny, and quite a few people that time too, and the general consensus at that time, and I recall you going into quite in depth too, was that regardless of the amount of money spent, it wasn't a question you could throw money at it. There was only going to be a certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated to the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
 
 [00:46:53] Art Bell:  
 Well, once you admitted it existed, that'd be some tough sell. But yeah, you'd try it, I guess.
@@ -644,7 +644,7 @@ That's right. You'd have to kill and kill fast.
 Yeah.
 
 [00:57:39] Caller 10:  
-Huh. Yeah. Exactly. I got it. That's that's my philosophy on that. Some would say that that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
+Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
 
 [00:58:08] Caller 10:  
 And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
@@ -767,7 +767,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Remember, folks, we're only talking about a scenario, but it is one that many people now believe-that being Planet X coming by Earth, killing virtually nine out of ten people and decimating the Earth. You know, twisting the Earth around. The sky would suddenly start turning and twisting, and oh my God, it would be incredible. Maybe all a bunch of bunk. And I'm getting a lot of responses. Oh my, am I getting a lot of responses? James in Cleveland, Ohio says, " Hey Art, as most Catholics are aware, the third message of the Lady of Fatima contained the date of the end of the world. The Pope at the time broke down in tears as he read the message. That's true. I believe that's. I believe that. I shouldn't say it's true. I should say I believe that. Certainly not what they gave out as the third secret, right? And then Julia in Jonestown says, ' If there is going to be many violent earthquakes, how many nuclear power plants planet wide do you think will melt down? What percentage?' Well, Julie, I'm going to stick with the numbers given, and I'm going to say probably about nine out of ten.
 
 [01:05:11] Art Bell:  
-Oh, this is interesting. PJ in San Antonio, Texas. Brace yourself, says Art. Don't forget, there'll be plenty of food around for those with iron stomachs. Human flesh. Yes, that's that's sick. I know, but if you're hungry enough, human burger. Anyone? Well, PJ, I don't know. I don't know. That I probably draw the line there. I think I would draw the line there. I would perish before I take a bite out of a forearm. You know, I really just don't think I'd do that. But you know, I wasn't on the mountain either. They were, and they did. Not all, but most. So I don't know. It's hard to know, you know, what the human would do in in conditions of that sort. Maybe anything. Maybe in today's world, you've got to almost believe that anyway, huh? First time caller line, you're on the air. Hello.
+Oh, this is interesting. PJ in San Antonio, Texas. Brace yourself, says Art. Don't forget, there'll be plenty of food around for those with iron stomachs. Human flesh. Yes, that's sick. I know, but if you're hungry enough, human burger. Anyone? Well, PJ, I don't know. I don't know. That I probably draw the line there. I think I would draw the line there. I would perish before I take a bite out of a forearm. You know, I really just don't think I'd do that. But you know, I wasn't on the mountain either. They were, and they did. Not all, but most. So I don't know. It's hard to know, you know, what the human would do in in conditions of that sort. Maybe anything. Maybe in today's world, you've got to almost believe that anyway, huh? First time caller line, you're on the air. Hello.
 
 [01:06:11] Caller 12:  
 Hello.
@@ -902,7 +902,7 @@ What would I do?
 Yeah.
 
 [01:10:34] Caller 13 (John):  
-Oh, that's a horrible thought. I've I've got a son on the way in a month, and I it's hard for me to fathom protect him. That's what I would do.
+Oh, that's a horrible thought. I've got a son on the way in a month, and I it's hard for me to fathom protect him. That's what I would do.
 
 [01:10:42] Art Bell:  
 Do the best you could protect you to protect your son. So if you if the answer was digging a big deep hole and going down there for a while, you'd do it.
@@ -1493,7 +1493,7 @@ Do you honestly think the United States, and we are supposed to be bigger
 At that point, there would be no United States to win or take all?
 
 [01:33:14] Art Bell:  
-Well, well, really. So, you think the the whole concept of our government, which is thought to be so good, would just go right out the door right away?
+Well, well, really. So, you think the whole concept of our government, which is thought to be so good, would just go right out the door right away?
 
 [01:33:23] Caller 22 (Steve):  
 Well, it's already doing that under peace time. So, what makes you think it wouldn't under a crisis? You know, I have a suggestion.
@@ -1541,7 +1541,7 @@ Right, they they have the information as far as all that is, but when they did a
 Yeah.
 
 [01:36:06] Caller 23 (Will):  
-And if you go on the NASA site where they list all the asteroids and stuff like that, they've assigned it a new number. huh. And as far as their, what is it? I bet it's number ten. No, I can't remember. I wrote it down somewhere. I've been researching this for a little while. Yeah. But like my wife and I, you know, we're we're going to do something. We're going to go and just in case and and find a safe place.
+And if you go on the NASA site where they list all the asteroids and stuff like that, they've assigned it a new number. huh. And as far as their, what is it? I bet it's number ten. No, I can't remember. I wrote it down somewhere. I've been researching this for a little while. Yeah. But like my wife and I, you know, we're going to do something. We're going to go and just in case and and find a safe place.
 
 [01:36:30] Art Bell:  
 Well, well, that yeah, but there's the problem when you're talking about you know when worlds collide, right? Which would be the safe place?
@@ -1672,7 +1672,7 @@ Well, there might be another message here.
 Yeah.
 
 [01:40:44] Caller 24 (David):  
-This was very interesting, and I didn't think about this until tonight, which might have something to do with Planet X. Who knows? That is that if says, well, look, you know, we just we realize that there's some earthquake activity here, and we really can't use this quake or the the cave anymore. So, in the great words of Kreskin, folks, the show is all over. You can all go home now. So, okay, the the press and the media excuse the cave. So the government says we're not going to use this. Forget the whole thing. now what are you going to do with the cave? Well, is there another reason for building a cave? Maybe it's a bunker.
+This was very interesting, and I didn't think about this until tonight, which might have something to do with Planet X. Who knows? That is that if says, well, look, you know, we just we realize that there's some earthquake activity here, and we really can't use this quake or the cave anymore. So, in the great words of Kreskin, folks, the show is all over. You can all go home now. So, okay, the press and the media excuse the cave. So the government says we're not going to use this. Forget the whole thing. now what are you going to do with the cave? Well, is there another reason for building a cave? Maybe it's a bunker.
 
 [01:41:21] Art Bell:  
 Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up up there, making new bunkers. Remember, I told you, and I told the audience, not only is there hum in Kokomo and Taos, but there's been hum here in the valley I live in, which felt that 4.4 earthquake on the west side this morning or yesterday morning now, supposedly at Yucca Mountain. So, yeah, I mean, who the hell knows what they're doing up there?
@@ -1741,7 +1741,7 @@ Right. I would think thighs would be good, perhaps. You know, if you had to go t
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:14] Art Bell:  
-It certainly is. We're talking about the end of the world scenario known as Planet X that all kinds of people are talking about right now. I mean, that's all it is on the lines is Planet X. Apparently, a lot of people are buying into this. I personally have not yet bought into it. However, you know enough so that I'm here talking about it. I mean, with the ABC story, with the Panama thing, with all the guests I've had talking about Planet X coming round the bend, folks. Two 2003, they say. So, so you know, I'm taking the opportunity to talk about what we'd all do if it really happened. I mean, you'd have three months solid notice at least, because the amateur astronomers would begin seeing it, and we'd have timetables. We'd know what was going to happen. And if it's the worst case scenario, as they describe, then I just thought tonight we would talk about that and have a conversation about what we would do, what you think the government would do, whether it would be actually announced, withheld, how the people would act, how you would personally act. Just sort of a general bull session about what if this really is true. And I want to remind everybody that it's just what if. This is a big what if. And of course. I would I would issue the the secret plans for Pahrump on KNYE. I would do that. See, we’d blow the roads, you know. We'd blow 160. We'd blow 372. We'd blow the road to the test site, and then that'd be it. Blow three roads, boom, boom, boom, and that's it. You're isolated. But you know, in Mars Attacks, you may recall Pahrump was destroyed anyway. So it'd probably hit us square on. You know, blow the roads. Nobody can get in from California, Vegas, or points north. But you know, still, we'd probably be toast. This whole area, every movie that's made, they destroy this part of Nevada, you know, or Las Vegas, always. So it's like I expected. Still, we'd issue. Speaking of, by the way, if you're in Southern Nevada anywhere, and you're a little bit of a DXer, I meant to say this. I wanted to remind myself to say this. See if you can hear KNYE. You know, point an antenna toward Pahrump if you're in Southern Nevada, and try it on either 95.1 megahertz or 100.1 megahertz. On any of those two frequencies, take your FM radio and see if you can hear anything on 95.1 megahertz. We love to get reports or 100.1 megahertz on the FM dial. See if you can hear anything, and if you can, fire me some email: artbell at mindspring dot com or artbell at aol dot com, and tell me what you hear. We just absolutely love getting signal reports. Besides, then, you know, you'd be able to get the secret information when I give it out. Directing Pahrumpians to salvation. Okay, stay right where you are, and when we come back, we will continue with Planet X. Well, all right. I just spoke with Keith Rowland, and so many people are fast blasting me. Where's that article? That ABC article on whatever it is that's out there, and ABC did, in fact, do an article on it, and so Keith is going to under what's new in just a few seconds. Go ahead and post it because I know all of a sudden there's going to be a lot of interest to read this article based on what we're talking about tonight. So if you'll wait a few minutes and go to my website `artbell.com` under what's new, the ABC article will be right there, and we'll leave it there for at least you know like 24 hours so that everybody listening tonight who wants to go and read about it will have a chance to. But even that certainly, even even though that article certainly suggests that at the location the people are talking about with regard to Planet X, there does seem to be something. Remember that doesn't mean the rest of the scenario is going to come true. it's just sort of a mainstream news underline to what people are presenting as a scenario they believe firmly. Obviously, is coming. I mean, if you heard Ms. Lieder the other night, she was extremely articulate, and you know, she made a lot of sense in a lot of ways. And I realize a lot of people say, "Oh, what a bunch of BS," and that there'll be attitudes like that right up until, "Whoa, that's bigger than the moon." Hey, Charlie, look at this first-time caller line. You're on the air. Hello.
+It certainly is. We're talking about the end of the world scenario known as Planet X that all kinds of people are talking about right now. I mean, that's all it is on the lines is Planet X. Apparently, a lot of people are buying into this. I personally have not yet bought into it. However, you know enough so that I'm here talking about it. I mean, with the ABC story, with the Panama thing, with all the guests I've had talking about Planet X coming round the bend, folks. Two 2003, they say. So, so you know, I'm taking the opportunity to talk about what we'd all do if it really happened. I mean, you'd have three months solid notice at least, because the amateur astronomers would begin seeing it, and we'd have timetables. We'd know what was going to happen. And if it's the worst case scenario, as they describe, then I just thought tonight we would talk about that and have a conversation about what we would do, what you think the government would do, whether it would be actually announced, withheld, how the people would act, how you would personally act. Just sort of a general bull session about what if this really is true. And I want to remind everybody that it's just what if. This is a big what if. And of course. I would I would issue the secret plans for Pahrump on KNYE. I would do that. See, we’d blow the roads, you know. We'd blow 160. We'd blow 372. We'd blow the road to the test site, and then that'd be it. Blow three roads, boom, boom, boom, and that's it. You're isolated. But you know, in Mars Attacks, you may recall Pahrump was destroyed anyway. So it'd probably hit us square on. You know, blow the roads. Nobody can get in from California, Vegas, or points north. But you know, still, we'd probably be toast. This whole area, every movie that's made, they destroy this part of Nevada, you know, or Las Vegas, always. So it's like I expected. Still, we'd issue. Speaking of, by the way, if you're in Southern Nevada anywhere, and you're a little bit of a DXer, I meant to say this. I wanted to remind myself to say this. See if you can hear KNYE. You know, point an antenna toward Pahrump if you're in Southern Nevada, and try it on either 95.1 megahertz or 100.1 megahertz. On any of those two frequencies, take your FM radio and see if you can hear anything on 95.1 megahertz. We love to get reports or 100.1 megahertz on the FM dial. See if you can hear anything, and if you can, fire me some email: artbell at mindspring dot com or artbell at aol dot com, and tell me what you hear. We just absolutely love getting signal reports. Besides, then, you know, you'd be able to get the secret information when I give it out. Directing Pahrumpians to salvation. Okay, stay right where you are, and when we come back, we will continue with Planet X. Well, all right. I just spoke with Keith Rowland, and so many people are fast blasting me. Where's that article? That ABC article on whatever it is that's out there, and ABC did, in fact, do an article on it, and so Keith is going to under what's new in just a few seconds. Go ahead and post it because I know all of a sudden there's going to be a lot of interest to read this article based on what we're talking about tonight. So if you'll wait a few minutes and go to my website `artbell.com` under what's new, the ABC article will be right there, and we'll leave it there for at least you know like 24 hours so that everybody listening tonight who wants to go and read about it will have a chance to. But even that certainly, even even though that article certainly suggests that at the location the people are talking about with regard to Planet X, there does seem to be something. Remember that doesn't mean the rest of the scenario is going to come true. it's just sort of a mainstream news underline to what people are presenting as a scenario they believe firmly. Obviously, is coming. I mean, if you heard Ms. Lieder the other night, she was extremely articulate, and you know, she made a lot of sense in a lot of ways. And I realize a lot of people say, "Oh, what a bunch of BS," and that there'll be attitudes like that right up until, "Whoa, that's bigger than the moon." Hey, Charlie, look at this first-time caller line. You're on the air. Hello.
 
 [01:50:05] Caller 25 (Mary):  
 Hi, Art.
@@ -2082,7 +2082,7 @@ You'd shoot them.
 Well, yeah, I mean, you would do that in war.
 
 [02:01:48] Art Bell:  
-Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
+Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
 
 [02:02:04] Caller 28 (Natalie):  
 And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
@@ -2100,7 +2100,7 @@ No soul.
 No soul. How can you go around killing people who have?
 
 [02:02:40] Art Bell:  
-Well, you know, you know what I think the the answer to that seems to be that today there are a lot of people running around who are soulless. I mean, truly, they don't appear to have souls.
+Well, you know, you know what I think the answer to that seems to be that today there are a lot of people running around who are soulless. I mean, truly, they don't appear to have souls.
 
 [02:02:53] Caller 28 (Natalie):  
 I agree.
@@ -2112,7 +2112,7 @@ I agree.
 So.
 
 [02:02:56] Caller 28 (Natalie):  
-You know, and that's pretty sad. That because there's like how many of us on on this planet?
+You know, and that's pretty sad. That because there's like how many of us on this planet?
 
 [02:03:02] Art Bell:  
 Six billion.
@@ -2211,7 +2211,7 @@ Well, I have 40 acres out in the Fernley area. Forty, forty acres. Yeah.
 Wow. So you could let a lot of people on, huh?
 
 [02:09:24] Caller 29 (Charlie):  
-Sure. Actually, it's up a hill too, but there's there's extinct volcanoes around. Hopefully, they don't go off. However.
+Sure. Actually, it's up a hill too, but there's extinct volcanoes around. Hopefully, they don't go off. However.
 
 [02:09:32] Art Bell:  
 Oh, that would ruin your 40 acres.
@@ -2283,7 +2283,7 @@ Well, I follow some of the predictions that a lot of your guests have been makin
 And of course, Nancy Lieder in the last few days. So we've had a number of guests on this subject. How do you think Bangkok would fare?
 
 [02:12:04] Caller 30 (Paul):  
-Yeah, like you're like you're mentioning, like like when Ed Dames was talking about the the shot from the bow or the flare from the sun. You know, I guess it would depend. Like maybe like one part of the world would get the. Of course, that that thing with the sun is different than a planet coming. But you know, of course, it's so crowded here. It's like L.A. Like everything's by car and.
+Yeah, like you're like you're mentioning, like like when Ed Dames was talking about the shot from the bow or the flare from the sun. You know, I guess it would depend. Like maybe like one part of the world would get the. Of course, that that thing with the sun is different than a planet coming. But you know, of course, it's so crowded here. It's like L.A. Like everything's by car and.
 
 [02:12:29] Art Bell:  
 Yeah, I'm curious. The last time I was there in Bangkok, the air was totally obnoxious. You you just could barely breathe the air in downtown Bangkok.
@@ -2430,7 +2430,7 @@ All right, sir. I appreciate the call.
 Take care.
 
 [02:17:20] Art Bell:  
-Yo, yo. See, there's there's some attitudes about all of this out there. This fellow just flat out told us it'd be better if nine out of ten are gone. Maybe ten out of ten. I didn't ask him that. East of the Rockies, you're on the air. Hello.
+Yo, yo. See, there's some attitudes about all of this out there. This fellow just flat out told us it'd be better if nine out of ten are gone. Maybe ten out of ten. I didn't ask him that. East of the Rockies, you're on the air. Hello.
 
 [02:17:34] Caller 32 (Frank):  
 Hey, all right. This is Frank from Selinsgrove.
@@ -2496,7 +2496,7 @@ And after they apprehended this animal, one of the psychology professors at the 
 Really, really.
 
 [02:19:51] Caller 33:  
-That's telling you that men are not raping because they realize that they'll they'll be scarring another human being for the rest of her life. They're only raping, I mean, not raping because they're afraid they'll have to go to jail.
+That's telling you that men are not raping because they realize that they'll be scarring another human being for the rest of her life. They're only raping, I mean, not raping because they're afraid they'll have to go to jail.
 
 [02:20:06] Art Bell:  
 Well, there is that. I mean, that does prevent a lot of crime, not just rape. I mean, otherwise, you know, more people would rob banks.
@@ -2609,7 +2609,7 @@ Okay, and
 Anyway, it would be kind of a moot point unless you were one of the 10%. And oh no, like a hurricane that turns around and hits Florida twice. You know, here it comes.
 
 [02:24:13] Caller 34 (Ray):  
-Right. The the thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.
+Right. The thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.
 
 [02:24:23] Art Bell:  
 That's right. And the Mayans stopped their calendar there for some reason, eh?
@@ -2783,7 +2783,7 @@ Me too. But two years later, Russia fell. Okay, well.
 Oh yeah, I know where you're going exactly, and I support what you're saying. I mean, it's part of this collective consciousness thing we're working on.
 
 [02:34:57] Caller 37:  
-Right, and the the phrases that I would like us to to do this, and you with 23 million listeners, to hold hands, to convert hatred to love, and greed to generosity.
+Right, and the phrases that I would like us to to do this, and you with 23 million listeners, to hold hands, to convert hatred to love, and greed to generosity.
 
 [02:35:12] Art Bell:  
 That'll have to take a lot of hands.
@@ -2879,7 +2879,7 @@ And
 David and Bullhead found you,
 
 [02:38:17] Caller 38 (Kathy):  
-Yeah, and the other thing I really liked what you said about the the comparison, the Captain Trips to Stephen King's The Stand.
+Yeah, and the other thing I really liked what you said about the comparison, the Captain Trips to Stephen King's The Stand.
 
 [02:38:26] Art Bell:  
 Yep.
@@ -3014,7 +3014,7 @@ Oh, I listen to you all the time, and I read every book I can.
 Okay. Well, then, having listened to the majority of the program, how can you be so hopeful?
 
 [02:43:28] Caller 40:  
-Well, I've been studying all this stuff for about 40 years. I'm somewhat of a person that has vision and perspective, and I believe that certain things have to prevail and certain things have to come up. And there's there's too much on the chalkboard yet, and the whole thing's not going to be over with Planet X. In fact, Planet X could be a diversion for Gog and Magog heading towards Israel.
+Well, I've been studying all this stuff for about 40 years. I'm somewhat of a person that has vision and perspective, and I believe that certain things have to prevail and certain things have to come up. And there's too much on the chalkboard yet, and the whole thing's not going to be over with Planet X. In fact, Planet X could be a diversion for Gog and Magog heading towards Israel.
 
 [02:43:58] Art Bell:  
 It could absolutely be. As in fact, in fact, in fact, if you will look at my website and read what Steven Greer has written, Planet X could even be in that category. It really could. I really suggest you go to my website and read what Steven Greer has written in light of the everything going around now about Planet X. It's called "Cosmic Deception: Let the Citizen Beware." And that certainly is yet another way of looking at either an alien invasion or the Planet X scenario. Either way, Wildcard Line, you're on the air. Good morning. Hello.

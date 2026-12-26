@@ -2185,7 +2185,7 @@ Yeah,
 I know. You know, it's like everybody stay calm. Which, in a way, I can see the dilemma of the government. They don't want to have a whole bunch of people get panicky because that's also another unknown. It's
 
 [03:17:09] Art Bell:  
-like they've got to scare people a little bit, and that's that's really hard to do. You gotta,
+like they've got to scare people a little bit, and that's really hard to do. You gotta,
 
 [03:17:14] John Hogue:  
 yeah. It's hard to find a balance between that. It's, I mean, it's the same problem I have with prophecy. I mean, at a certain point, it, you know, people get too scared and don't want to look at the positive ways to sort it all out. And yeah, it's a boy. It's going to be the most interesting New Year's.
@@ -2224,7 +2224,7 @@ Right.
 And especially with financial records, but you know, even then, it might be really a lot of disruption. But God, you know, we've been through some major wars and things in the last century, and when things got-I mean, the stock markets must have gone crazy when Pearl Harbor was bombed, and you know, certainly the British financial markets went crazy when they declared war against Hitler, and vice versa, the Nazis and all that, having their economies go a little crazy. But somehow, people in dangerous situations or when things get crazy, they get very creative. So I wouldn't be too surprised if Wall Street found a way, even if they got to crank it manually, to keep things going.
 
 [03:19:14] Caller 18:  
-And here we sit, two days left in September, and John, I read Stephane Paul's book in Baghdad a couple years ago to get him on the show. He was on the Dreamline, but I'm I'm from the from the group that believes that sept mois, as in S-E-P-T, mois for month, meant September, not seven as in July. But I guess I'm going to eat some serious crow here with my friends if nothing happens in the next few days.
+And here we sit, two days left in September, and John, I read Stephane Paul's book in Baghdad a couple years ago to get him on the show. He was on the Dreamline, but I'm from the from the group that believes that sept mois, as in S-E-P-T, mois for month, meant September, not seven as in July. But I guess I'm going to eat some serious crow here with my friends if nothing happens in the next few days.
 
 [03:19:40] John Hogue:  
 Yeah, I never subscribed to the September thing personally. I just figured it was a deadline because you know last time was predicted the Gregorian calendar taking over the Julian calendar, so it possibly dated it according to Gregorian and lobbed off those 10 days.
@@ -2293,7 +2293,7 @@ John, I had one quick question that occurred to me. It's pertaining to Nostradam
 Not just Richard C. Hoagland; there were a lot of people saw it.
 
 [03:24:10] John Hogue:  
-Well, you know that's another that's another scenario. King of Terror is not just global warming or something like that, but it could also be something something extraterrestrial. Then again, you got to got to also temper that with the thing we were talking about earlier about how Nostradamus might see something alien and get freaked out and see it as something terrible descending from the skies, and maybe you know alien things, things that are unknown to us, scares, and because of that, that Mars little hook at the end of that prophecy because Mars could equally be positive. It could be a breakthrough. It could be a spiritual rebirth, not just Mars, the god of war. It's it's the old classic hedging of the bets, which means which destiny are we going to choose?
+Well, you know that's another that's another scenario. King of Terror is not just global warming or something like that, but it could also be something something extraterrestrial. Then again, you got to got to also temper that with the thing we were talking about earlier about how Nostradamus might see something alien and get freaked out and see it as something terrible descending from the skies, and maybe you know alien things, things that are unknown to us, scares, and because of that, that Mars little hook at the end of that prophecy because Mars could equally be positive. It could be a breakthrough. It could be a spiritual rebirth, not just Mars, the god of war. It's the old classic hedging of the bets, which means which destiny are we going to choose?
 
 [03:25:01] Caller 19:  
 Right, right. Yeah, I was just I was just curious because you know I've listened to people's speculations prior to and after, and that sort of seemed to fit the time frame. And I was just wondering about that. Thanks.

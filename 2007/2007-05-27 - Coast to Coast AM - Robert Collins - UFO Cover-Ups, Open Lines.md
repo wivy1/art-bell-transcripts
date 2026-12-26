@@ -204,7 +204,7 @@ I'd like to tell you and the audience some interesting information that happened
 Okay.
 
 [00:22:07] Caller 5 (Tommy):  
-They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "50,000 years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
+They had me on the infamous steel table, running my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "50,000 years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
 
 [00:22:44] Art Bell:  
 That's a very good question. And how did they answer?
@@ -279,7 +279,7 @@ I really think you're onto something there.
 I think it's a good idea. Bugs, Bigfoot dilemma. Here's the solution: it's so simple. Bugs or someone he knows, Bugs is the guy that shot a couple of creatures. For anyone who's wondering who Bugs is, Bugs or someone he knows and trusts goes to the location where the two creatures are buried and gathers some hair and skin samples. Then he or you or whoever sends those samples to two independent labs for DNA analysis. When the reports come in that state unequivocally that the creatures are not of human origin, Bugs can then be relieved of his grief that he may have inadvertently shot some primitive humans. He'll also be free of the fear of retribution by the law. He can then exhume the carcasses and present them to the scientific community for further examination. If, on the outside chance, the creatures do prove to be human, then Bugs can stop wondering about it and make his peace. No harm.
 
 [00:27:00] Art Bell:  
-Again, again, I agree with you completely. The the hitch there, of course, is getting the people and the labs who would do the work, and I guess protect Bugs along the way. Now, his idea about the border was probably a good one. After all, the insurgents are pouring in across the borders. There's no question about it. I guess in some ways, and I've said this before, we're there now, and I'm not going to argue any more about the wisdom of going into Iraq in the first place or not. Fact is, we're there. So, what do we do? I guess we continue to fight those that want to kill us. But there's got to be an exit, exit, or pacification strategy, a workable one drawn up somewhere along the line. We just don't see it happening yet, and it's it certainly is a real puzzle. First time caller line, you're on the air. Hello, going once, going twice, gone. West of the Rockies. You're on the air.
+Again, again, I agree with you completely. The hitch there, of course, is getting the people and the labs who would do the work, and I guess protect Bugs along the way. Now, his idea about the border was probably a good one. After all, the insurgents are pouring in across the borders. There's no question about it. I guess in some ways, and I've said this before, we're there now, and I'm not going to argue any more about the wisdom of going into Iraq in the first place or not. Fact is, we're there. So, what do we do? I guess we continue to fight those that want to kill us. But there's got to be an exit, exit, or pacification strategy, a workable one drawn up somewhere along the line. We just don't see it happening yet, and it's it certainly is a real puzzle. First time caller line, you're on the air. Hello, going once, going twice, gone. West of the Rockies. You're on the air.
 
 [00:28:04] Caller 7:  
 Yes, good evening, Mister Bell. Thank you so much for taking my call. I do believe that that was very excellent. His suggestions about Bigfoot and how to exit Iraq. I do believe that if we went back to the way they were covering Vietnam and show each and every one of those coffins. Yeah, I know. Come back, and we'll say, "Oh no, we got to relive that nightmare." Myself, I'm retired Air Force, so I'm totally supporting those troops 100 because when I was nine years old, we were getting letters from a classmate's brother who was in the trenches in country, writing by burning the midnight oil and writing letters, and just we totally supported them. We loved that guy.
@@ -363,7 +363,7 @@ Yes.
 Well, this I'm serious. This is what I would do. I would put Bush, Cheney, the Israeli Ariel Sharon, his agents Wolfowitz, Richard Perle, and Feith in straitjackets. I would load them onto a cargo plane, fly them to Iraq, and push them out over Baghdad.
 
 [00:33:58] Art Bell:  
-This this whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the the straightjackets was kind of a macabre touch. First time caller line, you're on the air. Hello.
+This whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the straightjackets was kind of a macabre touch. First time caller line, you're on the air. Hello.
 
 [00:34:35] Caller 11 (Marcos):  
 Yes.
@@ -504,10 +504,10 @@ Let's stick with that one for just a moment. If you were to fire a salvo of miss
 Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of object, right? And these things used to back in the 50s, especially around Misawa, I understand that they used to just sit there and come in and just sit for hours and hours and just hover above the base.
 
 [00:44:58] Art Bell:  
-My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
+My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
-Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their their new weapon systems work would affect these these UFOs.
+Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these these UFOs.
 
 [00:46:00] Art Bell:  
 Remember, UFOs are not a threat to national security.
@@ -534,7 +534,7 @@ And those two stories, and then of course there's what
 Radiation testing?
 
 [00:47:15] Robert Collins:  
-Yeah, radiation to see to see how the the body parts respond to radiation.
+Yeah, radiation to see to see how the body parts respond to radiation.
 
 [00:47:20] Art Bell:  
 All right, so these were live apparent aliens or dead?
@@ -930,7 +930,7 @@ He, he doesn't tell me everything, but I learn enough things that you can get a 
 Uh-huh. The Aeronautical Systems Center (ASC) at Wright-Patt does what? They, they, they oversee, as you mentioned, the black programs, right?
 
 [01:06:06] Robert Collins:  
-Well, you, you've heard of Aurora, haven't you?
+Well, you've heard of Aurora, haven't you?
 
 [01:06:08] Art Bell:  
 Of course.
@@ -1371,7 +1371,7 @@ Correct. Well, what the scientists found out was that after the three days that 
 Well, I would think warmer, sir, if more sunlight was reaching Earth, which would be the presumed thing that would occur if contrails were not in the sky. Then you would think it would get warmer.
 
 [01:36:56] Caller 15:  
-Well, I think they were they were testing like the the smog and the the the jet fuel, I guess, from all the you know, like there's about four thousand jets in the air at one time.
+Well, I think they were they were testing like the smog and the jet fuel, I guess, from all the you know, like there's about four thousand jets in the air at one time.
 
 [01:37:07] Art Bell:  
 Oh, you bet, four or five thousand. Yes,
@@ -2106,7 +2106,7 @@ Oh sorry, can you hear me better now?
 Yes, you're going to have to speak up. A lot of static.
 
 [02:14:03] Caller 32:  
-Okay, well, you were asking for ideas about how to end, you know, what's going on in Iraq, and I had actually called last November so and you know, propose the the idea that you know the they the regime you know they don't really want to end the war. They want to create chaos as some sort of smokescreen to you know stay there, which is you know basically what you're saying about you know they want to keep the bases there and stuff.
+Okay, well, you were asking for ideas about how to end, you know, what's going on in Iraq, and I had actually called last November so and you know, propose the idea that you know the they the regime you know they don't really want to end the war. They want to create chaos as some sort of smokescreen to you know stay there, which is you know basically what you're saying about you know they want to keep the bases there and stuff.
 
 [02:14:31] Art Bell:  
 But

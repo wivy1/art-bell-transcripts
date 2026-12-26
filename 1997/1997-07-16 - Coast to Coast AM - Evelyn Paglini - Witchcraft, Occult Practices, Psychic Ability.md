@@ -1244,7 +1244,7 @@ I believe you. I'm saying all right for the sake of conversation, let us say it 
 Yes, because you did not put, quote unquote, a “magic spell.” What you did is you came from your heart and your emotions, and you sent that love, that longing, that desire, that feeling to the individual. You're not demanding, commanding, and telling.
 
 [02:12:08] Art Bell:  
-And so they're they're returning it naturally. But make no mistake about it: there it is possible to bind someone.
+And so they're returning it naturally. But make no mistake about it: there it is possible to bind someone.
 
 [02:12:15] Evelyn Paglini:  
 That's the dark side. Yes, knowledge is a double-edged sword, and yes, you can do that. But then you have to live with it, and you put your soul in jeopardy. Jeopardy-that's the temptation when you have power and knowledge.

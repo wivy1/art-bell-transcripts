@@ -299,7 +299,7 @@ Well, how would you feel though, if they came up with a genetic fix for mortalit
 I don't know. I think I'd have to think about that because if you didn't modify our mindset, living forever would be really terrible. You know, because if I know, I'm getting older, but I start looking at the kids and some of the stuff they're into, and like your computers and stuff, and I just don't want to get into that stuff.
 
 [00:33:34] Art Bell:  
-Yes, well, that's probably God's plan unfolding. In other words, I, I've had this old theory, sir, that by the time you get to be, you know, like 75, 85, 95, way somewhere way up there, you just you look around at the world and the state it's in, and you say, "God, take me! I'm ready out of here."
+Yes, well, that's probably God's plan unfolding. In other words, I've had this old theory, sir, that by the time you get to be, you know, like 75, 85, 95, way somewhere way up there, you just you look around at the world and the state it's in, and you say, "God, take me! I'm ready out of here."
 
 [00:33:54] Caller 4 (Tom):  
 Well, I don't want God to take me though.

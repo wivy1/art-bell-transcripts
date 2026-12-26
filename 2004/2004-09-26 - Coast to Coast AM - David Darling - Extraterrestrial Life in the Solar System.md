@@ -2290,7 +2290,7 @@ Good morning, sir. I would. I just had a quick question. Since relativity seems 
 [02:38:29] David Darling:  
 Well, yeah, special relativity does impose you can't actually you know start from zero and accelerate up to the speed of light. But general relativity, which is the other aspect of relativity, the theory of gravity, does actually provide short circuits in terms of things like wormholes. There are also ways of engineering space and time. There's something called the Alcubierre warp drive, which was devised by Mexican physicists, which allows you to create a space-time bubble, essentially deform space-time so you can you know travel through it. You're not actually traveling through it. You're traveling around it in a sense. So there are ways to short circuit without you know violating the speed limit, as it were.
 
-That's that's all mainstream stuff. It's not too much way out there.
+That's all mainstream stuff. It's not too much way out there.
 
 [02:39:16] Art Bell:  
 All right, east of the Rockies, you're on the air with Professor Darling. Hi.
@@ -2400,7 +2400,7 @@ Well, the question is if he has heard anything about any of those types of facil
 To a facility. All right. The question is about underground bases and facilities that may be around the world, for all we know. There's a lot of speculation, and probably some of it is true. The government probably takes underground those things it doesn't want seen.
 
 [02:45:30] David Darling:  
-Well, yeah, it's the obvious place to go, especially with the amount of surveillance. I mean, every every square foot of the the surface of the earth is now monitored regularly by satellites, and that's available to the public. You know, so
+Well, yeah, it's the obvious place to go, especially with the amount of surveillance. I mean, every every square foot of the surface of the earth is now monitored regularly by satellites, and that's available to the public. You know, so
 
 [02:45:43] Art Bell:  
 Exactly

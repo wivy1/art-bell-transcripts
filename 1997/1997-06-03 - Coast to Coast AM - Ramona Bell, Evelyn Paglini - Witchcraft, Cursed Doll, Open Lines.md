@@ -302,7 +302,7 @@ Right.
 That that is almost like a rule of nature. I think so. Yeah. Uh huh. And if they just keep quiet and don't make waves, they progress in the chain of advancement until they finally reach a position for which they are utterly not qualified.
 
 [00:38:11] Caller 1 (Jim):  
-Yeah. I had gone to schools. I had gone to schools and it sponsored by you know them and it didn't matter where you. I would always put my best effort into it, and other people would just kind of sit back and coast through it. Well, we both got the same pay. We both got promoted. I didn't, you know, get any extra recognition, and I, I'm just irritated, you know. I always put forth a good effort, and other people would just sit there and, like a bump on a log, and they just move right along, you know. And it just it was irritating. It was very frustrating for a conscientious person.
+Yeah. I had gone to schools. I had gone to schools and it sponsored by you know them and it didn't matter where you. I would always put my best effort into it, and other people would just kind of sit back and coast through it. Well, we both got the same pay. We both got promoted. I didn't, you know, get any extra recognition, and I'm just irritated, you know. I always put forth a good effort, and other people would just sit there and, like a bump on a log, and they just move right along, you know. And it just it was irritating. It was very frustrating for a conscientious person.
 
 [00:38:43] Art Bell:  
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?
@@ -947,7 +947,7 @@ most people most people, it seems like, when they first hear the program, they g
 I mean, this this is great because I have been listening to you for a year now, and you know, hearing you on other stations that you know you can get them, but they fade in.
 
 [01:32:06] Art Bell:  
-Well, then you're you're broken in. Then
+Well, then you're broken in. Then
 
 [01:32:08] Caller 8 (Michelle):  
 that's right.
@@ -1076,7 +1076,7 @@ good.
 Yeah. Everybody says that. Not only do do they say that, but they say they think it's a plot that that we somehow faded out at the most interesting parts. I get a lot of letters like that.
 
 [01:35:29] Caller 9:  
-Yeah, it does. It really does. Every once in a while, it's it's taken me three weeks to get this number so that I could call.
+Yeah, it does. It really does. Every once in a while, it's taken me three weeks to get this number so that I could call.
 
 [01:35:35] Art Bell:  
 Well, I'm glad you did, my friend, and good luck. Maybe we'll be coming to Pensacola soon.
@@ -1127,7 +1127,7 @@ Oh, it's all right.
 Well-
 
 [01:36:18] Art Bell:  
-No, no, I've I've got to leave the line. Call me after the hour. Thank you. See, that's that's hard to hold a line open when you've got so many affiliates. Now it really is hard to do, but I try. "Art, yes, I was able to see about four different shots of Ramona, but I was not able to see the cover of your book. There was a server error at the time. I guess everybody tried to see it at the same time. The camera's great idea. Hope you keep doing it." Bruce in Denver. All right, Bruce. I will hold up Mike the copy of my book again for you, okay? And hopefully this time you'll get it in good shape. Let's see. It's about to snap a picture here, so I will try and hold it up, and we'll see if you can get it. Two, one, zero, and it snaps and sends the picture. And I'll try and do that a couple more times. East of the Rockies, you're on the air. Good morning.
+No, no, I've I've got to leave the line. Call me after the hour. Thank you. See, that's hard to hold a line open when you've got so many affiliates. Now it really is hard to do, but I try. "Art, yes, I was able to see about four different shots of Ramona, but I was not able to see the cover of your book. There was a server error at the time. I guess everybody tried to see it at the same time. The camera's great idea. Hope you keep doing it." Bruce in Denver. All right, Bruce. I will hold up Mike the copy of my book again for you, okay? And hopefully this time you'll get it in good shape. Let's see. It's about to snap a picture here, so I will try and hold it up, and we'll see if you can get it. Two, one, zero, and it snaps and sends the picture. And I'll try and do that a couple more times. East of the Rockies, you're on the air. Good morning.
 
 [01:37:19] Caller 11:  
 Yes, hi. Good morning. Hi. I'm calling about your new radio show for the Orlando area.
@@ -1145,7 +1145,7 @@ A New Orlandian.
 Yes.
 
 [01:37:31] Art Bell:  
-Ah, well, cool. Ah, so you're you're actually in Orlando.
+Ah, well, cool. Ah, so you're actually in Orlando.
 
 [01:37:35] Caller 11:  
 I'm in Orlando, Florida.
@@ -1370,7 +1370,7 @@ Okay. One was about witches. You're not going to find any that aren't in the Wic
 No, it's not.
 
 [01:48:32] Caller 13:  
-Well, it's it's more of a title that is. It's like an initiation. In other words, if you want to be a witch, you go to the Wiccans. If you want to be a or a warlock, you would go to the Wiccans. Of course, that's the male gender of that.
+Well, it's more of a title that is. It's like an initiation. In other words, if you want to be a witch, you go to the Wiccans. If you want to be a or a warlock, you would go to the Wiccans. Of course, that's the male gender of that.
 
 [01:48:43] Art Bell:  
 I know, but I well, I hate at the.

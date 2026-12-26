@@ -1738,7 +1738,7 @@ Well, now listen, we want to be careful here. We don't. We don't want to identif
 Yeah, we don't
 
 [01:54:13] Art Bell:  
-Anybody specifically. So I'll I'll delete the reference to that. Sorry about that. But I mean, you've been that close, huh? And you would see somebody like you-they're always John going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
+Anybody specifically. So I'll delete the reference to that. Sorry about that. But I mean, you've been that close, huh? And you would see somebody like you-they're always John going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
 
 [01:54:38] John Hutchison:  
 Oh
@@ -1927,7 +1927,7 @@ Oh.
 Yeah, I know it's like bullets and missiles. I think,
 
 [02:02:18] Art Bell:  
-Boy, I'll tell you. And you're you're definitely going to be part of this, and you're working on that now.
+Boy, I'll tell you. And you're definitely going to be part of this, and you're working on that now.
 
 [02:02:22] John Hutchison:  
 Well, I not right now. It's been proposed to me.
@@ -2164,7 +2164,7 @@ Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola 
 He was ridiculed the same way too,
 
 [02:15:09] Caller 1:  
-Very much so. And and that that was my point. Even though that we've we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
+Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
 
 [02:15:57] John Hutchison:  
 Oh, with the
@@ -2586,7 +2586,7 @@ I don't think so.
 Is this about time travel?
 
 [02:28:15] Art Bell:  
-Oh yeah. Well, I really don't know the answer to that, John. It's about perhaps it's about time travel. It may simply be about the death of a a crazy kid. I I don't know. But yeah, I'll tell you the story because it's beginning to sound eerily, very much like what you're describing on the show tonight. Items disappearing, appearing older, that kind of thing. So I think we will dig into that briefly when we get back after the bottom of the hour. My guest is John Hutchison, and I'm sure that in your mind you're going to either classify him as a way out, nut that you just can't listen to, or could he be somebody who's unearthed something very old and still effective? I don't know. You make that call. We'll be right back.
+Oh yeah. Well, I really don't know the answer to that, John. It's about perhaps it's about time travel. It may simply be about the death of a crazy kid. I I don't know. But yeah, I'll tell you the story because it's beginning to sound eerily, very much like what you're describing on the show tonight. Items disappearing, appearing older, that kind of thing. So I think we will dig into that briefly when we get back after the bottom of the hour. My guest is John Hutchison, and I'm sure that in your mind you're going to either classify him as a way out, nut that you just can't listen to, or could he be somebody who's unearthed something very old and still effective? I don't know. You make that call. We'll be right back.
 
 [02:30:24] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
@@ -2595,7 +2595,7 @@ Premiere Radio Networks presents Coast to Coast AM with George Noory, and now fi
 George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. very curious. Do you invite more media attention? I mean, if after doing this program, for example, you you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
 
 [02:31:50] John Hutchison:  
-I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when it airs.
+I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when it airs.
 
 [02:32:05] Art Bell:  
 I hear sirens back there. They're not coming for you, are they?
@@ -2691,7 +2691,7 @@ Well,
 Trying to keep a sense of humor here myself.
 
 [02:36:12] Art Bell:  
-Well, I wasn't so much thinking of you, to be honest, as I as I was some others. But I'll I'll just let that go and move on here. Wildcard line, you're on the air with John Hutchison. Hello.
+Well, I wasn't so much thinking of you, to be honest, as I as I was some others. But I'll just let that go and move on here. Wildcard line, you're on the air with John Hutchison. Hello.
 
 [02:36:23] Caller 7:  
 Hi. How you doing?
@@ -2814,7 +2814,7 @@ Absolutely.
 I said, "He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
 
 [02:42:07] Caller 8 (Michael):  
-Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He, he's a very serious scientist, as you know. You've talked to him.
+Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He's a very serious scientist, as you know. You've talked to him.
 
 [02:42:17] Art Bell:  
 I've interviewed Dean, so of course I know.
@@ -2880,7 +2880,7 @@ Yeah, it's a device that sends out a low-frequency microwave that creates a heat
 I'm not doubting you. I just hadn't heard it. That's all. It's very interesting. And so, from that, you're saying what?
 
 [02:46:04] Caller 9:  
-I was just wondering if they were to take the the frequency bands that he's talking about, melt a tank in combat in a moment's notice. And I was wondering if he's exposed any living flesh, like mice or anything, to the field to see what the effect was.
+I was just wondering if they were to take the frequency bands that he's talking about, melt a tank in combat in a moment's notice. And I was wondering if he's exposed any living flesh, like mice or anything, to the field to see what the effect was.
 
 [02:46:18] Art Bell:  
 Yeah, it seems to me if they were to deploy a field like that, the one Mister Hutchison is telling us about tonight, why you'd end up with people in the fence, quite literally.

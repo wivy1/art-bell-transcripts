@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he he takes us into the lab and he he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he he takes us into the lab and he he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -230,7 +230,7 @@ So you're not one. And he says these are all forgeries. And so we went back to t
 Well, now wait a minute. They're all forgeries.
 
 [00:18:06] James Collier:  
-I mean, we went back to the the handwriting analyst to throw us off.
+I mean, we went back to the handwriting analyst to throw us off.
 
 [00:18:11] Art Bell:  
 Yeah. How how was it determined? Just because there were no messy marks, that determines it to be a forgery. How do you?
@@ -377,7 +377,7 @@ Well, the circuit court appointed an attorney because we kept taking it all to t
 Right.
 
 [00:24:44] James Collier:  
-And and a few other famous. His most recent one is he was Kathy Willett, the the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every ten minutes or something. I
+And and a few other famous. His most recent one is he was Kathy Willett, the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every ten minutes or something. I
 
 [00:25:04] Art Bell:  
 Remember that. Yeah, I remember that.
@@ -431,7 +431,7 @@ Right, that's happening.
 It's happening.
 
 [00:28:37] James Collier:  
-Yeah, that's why it's finally gotten to you because I mean the the book has been out two years.
+Yeah, that's why it's finally gotten to you because I mean the book has been out two years.
 
 [00:28:43] Art Bell:  
 I know.
@@ -464,7 +464,7 @@ You're on. You're on the air there right now. They're listening.
 Okay. Yeah. Great. And and they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
-James, you you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
+James, you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
 
 [00:30:16] James Collier:  
 All right, now let's get up one more step here to 1982, when the Republican National Committee put out a reward offer. It said, and it was in all the newspapers saying that we know there's election rigging in the United States. That's the RNC, and it said we'll give you 5 grand for every arrest and conviction you can get of people found tampering with the vote.
@@ -479,13 +479,13 @@ So we were told that the League of Women Voters were up in this bunker-like buil
 Why?
 
 [00:31:45] James Collier:  
-Okay, they sit around and have hole punching parties, and then when the the polls close at seven o'clock, and this is all on video. And I and and I finally got a video. I'm putting out within the last month. I finally got a video, and the footage that I describe, what I'm telling you right now, is described in the book. But it's also on this video. If people want to get it,
+Okay, they sit around and have hole punching parties, and then when the polls close at seven o'clock, and this is all on video. And I and and I finally got a video. I'm putting out within the last month. I finally got a video, and the footage that I describe, what I'm telling you right now, is described in the book. But it's also on this video. If people want to get it,
 
 [00:32:07] Art Bell:  
 What actually do you have on video?
 
 [00:32:10] James Collier:  
-All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County. So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
+All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County. So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
 
 [00:32:50] Art Bell:  
 Sure,
@@ -643,7 +643,7 @@ It absolutely is. Good morning, everybody. My guest is James Collier, James Coll
 I'm here.
 
 [00:43:18] Art Bell:  
-All right. Let's talk briefly about the the primaries.
+All right. Let's talk briefly about the primaries.
 
 [00:43:23] James Collier:  
 Well, wait. Let me just finish one thing there.
@@ -652,7 +652,7 @@ Well, wait. Let me just finish one thing there.
 All right.
 
 [00:43:26] James Collier:  
-The the tape that we got, we stole the Pat Robertson and his Seven Hundred Club, the Christian Broadcasting Network.
+The tape that we got, we stole the Pat Robertson and his Seven Hundred Club, the Christian Broadcasting Network.
 
 [00:43:33] Art Bell:  
 Oh, you did?
@@ -892,7 +892,7 @@ When everything is stored in the computer, then there's nothing for you to tangi
 Oh, sure.
 
 [00:59:02] Caller 1 (Tom):  
-And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
+And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
 
 [00:59:59] Art Bell:  
 I've got you. So I assume you could change
@@ -1015,7 +1015,7 @@ Great show, Erie, Pennsylvania.
 All right.
 
 [01:06:51] Caller 4:  
-Yep. Mr. Collier, now for my edification, this is why I'm calling in. I work a precinct for a candidate, and it was my job to hand out bills a distance away from the polling place. And then at the end, after the the polling was done, it was my job to go in and get the count. Now, the type of machine that everybody uses around here is the type where you pull down the levers and the screen goes behind you after you pull down the big lever.
+Yep. Mr. Collier, now for my edification, this is why I'm calling in. I work a precinct for a candidate, and it was my job to hand out bills a distance away from the polling place. And then at the end, after the polling was done, it was my job to go in and get the count. Now, the type of machine that everybody uses around here is the type where you pull down the levers and the screen goes behind you after you pull down the big lever.
 
 [01:07:27] James Collier:  
 Right.
@@ -1171,7 +1171,7 @@ Hello. Hi. Earlier in the interview, you talked about Pat Buchanan and said that
 Yeah, where are you, sir? St. Louis. St. Louis. All right. Yeah,
 
 [01:11:43] James Collier:  
-Missouri was the only state that had the the media did not report on Missouri's primary. Why? Who won that primary in Missouri? That's
+Missouri was the only state that had the media did not report on Missouri's primary. Why? Who won that primary in Missouri? That's
 
 [01:11:51] Art Bell:  
 True. They didn't.
@@ -1933,7 +1933,7 @@ Yeah.
 Yeah. You have.
 
 [01:38:24] James Collier:  
-Yeah. Mike Wallace. Believe me, the story of Mike Wallace is in the book in the the lead par. No, no, no. Paragraph in Gaeton Fonzi's story about Brian Ross is in there. He wrote that.
+Yeah. Mike Wallace. Believe me, the story of Mike Wallace is in the book in the lead par. No, no, no. Paragraph in Gaeton Fonzi's story about Brian Ross is in there. He wrote that.
 
 [01:38:34] Art Bell:  
 No, I'm asking whether you have Wallace on videotape or audiotape or any any recorded form saying that.
@@ -1989,7 +1989,7 @@ Like Queen Victoria, Victoria House Press, and the the book's 10 bucks and the t
 All right, good. All right,
 
 [01:42:38] James Collier:  
-Now let me let me tell you something. You know the the lady who called in who said it was a liberal conspiracy.
+Now let me let me tell you something. You know the lady who called in who said it was a liberal conspiracy.
 
 [01:42:43] Art Bell:  
 Yes.
@@ -2063,7 +2063,7 @@ I'm in Sacramento, California.
 Okay.
 
 [01:46:13] Caller 18:  
-And in our county, the way they did it was our voting place, our our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the the houses had grown. it was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
+And in our county, the way they did it was our voting place, our our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. it was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
 
 [01:46:48] James Collier:  
 Right,
@@ -2908,13 +2908,13 @@ In the Black Forest of Germany.
 Yes. In
 
 [02:34:17] Caller 32:  
-British Columbia, the the coastal Indians of British Columbia.
+British Columbia, the coastal Indians of British Columbia.
 
 [02:34:21] Art Bell:  
 Trying to tell me that Hansel and Gretel Hansel and Gretel made up, met up with Bigfoot.
 
 [02:34:27] Caller 32:  
-Well, it really sounds like it. the witch, she's the the witch of the woods, Dzunukwa, in the coast of British Columbia, Northwest Indians that have totem poles. They had statues of her. She really, except because you know, with black paint, she looked just like the you know those videos that have never been disproven of Sasquatch.
+Well, it really sounds like it. the witch, she's the witch of the woods, Dzunukwa, in the coast of British Columbia, Northwest Indians that have totem poles. They had statues of her. She really, except because you know, with black paint, she looked just like the you know those videos that have never been disproven of Sasquatch.
 
 [02:34:58] Art Bell:  
 You thinking she might have been Sasquatch's paramour?
@@ -3334,7 +3334,7 @@ Well, bless you. Hey, listen, you went a little crazy. Added to that forest stor
 Yes,
 
 [02:48:44] Caller 36:  
-I've been way out, far out on this too. Whenever there's a mountain that has a what do you call a a mountain has this explosion of and throws out all this.
+I've been way out, far out on this too. Whenever there's a mountain that has a what do you call a mountain has this explosion of and throws out all this.
 
 [02:48:53] Art Bell:  
 They're called volcanoes.
@@ -3442,7 +3442,7 @@ Yes, this is Port Townsend, Washington.
 Good.
 
 [02:52:41] Caller 39:  
-I'm a little upset. I've been walking around the last couple days. I, you, you said something about the bees and the the frogs.
+I'm a little upset. I've been walking around the last couple days. I, you, you said something about the bees and the frogs.
 
 [02:52:50] Art Bell:  
 90% of domestic honeybees are dead. All of the wild domestic honeybees are dead.
@@ -4034,7 +4034,7 @@ Mm-hmm. But it
 Put up several of those myself. But
 
 [03:13:58] Caller 47:  
-To keep the rabbits out, of course. And I looked up, and there was this this little kitty hanging over the barrier.
+To keep the rabbits out, of course. And I looked up, and there was this little kitty hanging over the barrier.
 
 [03:14:06] Art Bell:  
 Hanging over the barrier.

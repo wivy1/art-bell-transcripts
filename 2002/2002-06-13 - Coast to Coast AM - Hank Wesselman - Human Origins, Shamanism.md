@@ -774,7 +774,7 @@ I shouldn't be. I shouldn't be laughing at that, but
 I felt badly afterwards because he was emotionally very upset. I mean, kind of took his belief system apart.
 
 [00:49:58] Art Bell:  
-Well, you know, that's that's a very serious affair, ripping apart somebody's belief system.
+Well, you know, that's a very serious affair, ripping apart somebody's belief system.
 
 [00:50:02] Hank Wesselman:  
 Well, it just sort of happens. You know, if he hadn't sat down and laid his number on me before he even got off-
@@ -816,7 +816,7 @@ Of course, it all goes back to around a billion and a half now in terms of the l
 I just noted that you were near that six million year mark.
 
 [00:51:17] Hank Wesselman:  
-Well, the reason it's interesting is that the the biomolecular type people have revealed that in studying human DNA and comparing it to the DNA of chimpanzees, the DNA of monkeys, the DNA of guinea pigs, of zebras and giraffes and so forth and so on, they revealed about 30 years ago that human beings and the African apes are very very closely related. In fact, we share about 98.5% of our DNA, and in in studying things like hemoglobin and so forth and so on, it was possible to determine that humans and apes must have shared a common ancestor.
+Well, the reason it's interesting is that the biomolecular type people have revealed that in studying human DNA and comparing it to the DNA of chimpanzees, the DNA of monkeys, the DNA of guinea pigs, of zebras and giraffes and so forth and so on, they revealed about 30 years ago that human beings and the African apes are very very closely related. In fact, we share about 98.5% of our DNA, and in in studying things like hemoglobin and so forth and so on, it was possible to determine that humans and apes must have shared a common ancestor.
 
 [00:51:56] Art Bell:  
 Well, here's a question.
@@ -924,7 +924,7 @@ And this is one of the major major major discoveries of the century. This skelet
 Are we ever going- Yeah, I understand. I appreciate the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
 
 [00:56:22] Hank Wesselman:  
-I think we will. I think we will, and I think this this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.
+I think we will. I think we will, and I think this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.
 
 [00:56:42] Art Bell:  
 How much? How much time, Professor, does the missing link have to account for? How much time are we talking about when we talk about the missing link? How many years are missing?
@@ -948,7 +948,7 @@ While showing those physical features that reveal that it's moving towards somet
 How many? Well, how many years do you think?
 
 [00:57:19] Hank Wesselman:  
-Well, this this fossil creature seems to have lived between about six million years ago and about four and a half to four million years ago, when we get a more advanced form appearing, a form which Meave Leakey, Richard Leakey's wife, has found actually in Kenya, somewhat to the south of where we are.
+Well, this fossil creature seems to have lived between about six million years ago and about four and a half to four million years ago, when we get a more advanced form appearing, a form which Meave Leakey, Richard Leakey's wife, has found actually in Kenya, somewhat to the south of where we are.
 
 [00:57:42] Art Bell:  
 Right.
@@ -1190,7 +1190,7 @@ Oh, yes. But I'm talking about you know that training that we get in childhood.
 Yes. Oh, that's true. That's true.
 
 [01:13:06] Hank Wesselman:  
-You know, it's like your creationist who you had on last night. You know, that's a worldview that he was talking about that came into being about 3,000 years ago in the Middle East, and it came into into being among people who had a very, very small sense of geographic identity. I mean, you know, when you think about the Judean people, they were very much like goat herders or Bedouins in the desert, and they probably didn't travel more than about a hundred miles in any one direction their entire lives. So for them, living in the desert, you know, the Garden of Eden with water and trees and plants, this was, you know, the ideal state, you know. And this this myth of Genesis was their way of trying to explain the great mystery of existence in ways which was meaningful to them culturally, but which they really couldn't nail down scientifically. See, that worldview really doesn't serve us so well anymore. It's coming to under fire.
+You know, it's like your creationist who you had on last night. You know, that's a worldview that he was talking about that came into being about 3,000 years ago in the Middle East, and it came into into being among people who had a very, very small sense of geographic identity. I mean, you know, when you think about the Judean people, they were very much like goat herders or Bedouins in the desert, and they probably didn't travel more than about a hundred miles in any one direction their entire lives. So for them, living in the desert, you know, the Garden of Eden with water and trees and plants, this was, you know, the ideal state, you know. And this myth of Genesis was their way of trying to explain the great mystery of existence in ways which was meaningful to them culturally, but which they really couldn't nail down scientifically. See, that worldview really doesn't serve us so well anymore. It's coming to under fire.
 
 [01:14:02] Art Bell:  
 Well, that's why I made a little joke about one of God's days and six million of our years. You know, it still might all work together. I'm not sure. I don't deny a creative force there somewhere. I just, you know, I think it could be hand in hand with the process of evolution. I mean, God's hand could have said, "All right, lightning bolt, right there."
@@ -1271,7 +1271,7 @@ Now this may sound really square, but believe it or not, I have never taken the 
 The late Terence.
 
 [01:23:41] Hank Wesselman:  
-Yes. This this deals with this this evolutionary sleeper stuff. If I've got this right, and I believe I do, there are large numbers of us in society at large who have some kind of program on our inner hard drive. Our inner hard drive being our DNA, our genetic code,
+Yes. This this deals with this evolutionary sleeper stuff. If I've got this right, and I believe I do, there are large numbers of us in society at large who have some kind of program on our inner hard drive. Our inner hard drive being our DNA, our genetic code,
 
 [01:23:57] Art Bell:  
 Right?
@@ -1477,7 +1477,7 @@ It's like I was focused on both realities at the same time,
 Here and there. Yes.
 
 [01:30:32] Hank Wesselman:  
-And it was in this this dark forest at night that I had a direct encounter with what traditional tribal people would call a spirit. Now, nothing in my training in anthropology at Berkeley prepared me for this experience. It was really quite a mind-blowing experience.
+And it was in this dark forest at night that I had a direct encounter with what traditional tribal people would call a spirit. Now, nothing in my training in anthropology at Berkeley prepared me for this experience. It was really quite a mind-blowing experience.
 
 [01:30:49] Art Bell:  
 Can you describe it?
@@ -1519,7 +1519,7 @@ Now we're getting into the evolutionary sleepers. You see,
 I had a feeling it would jive.
 
 [01:33:53] Hank Wesselman:  
-Yeah. Well, this this first encounter is in the first chapter of my first book, Spiritwalker. It's the beginning of a very unusual story.
+Yeah. Well, this first encounter is in the first chapter of my first book, Spiritwalker. It's the beginning of a very unusual story.
 
 [01:34:00] Art Bell:  
 Oh my!
@@ -1546,7 +1546,7 @@ Uh huh.
 But those individuals who have experienced them, you know, whether through hallucinogens or through physiological or psychological or social techniques, they really stand before us as markers, as signposts, as prototypes in a way of what humankind may actually become when the whole population wakes up and makes the jump. And when I say making the jump, what I'm really talking about here is crossing an evolutionary threshold and becoming a new species.
 
 [01:35:17] Art Bell:  
-Yes. Well, here's an interesting question for you, Professor. Think about this. That's that's one evolutionary track that I think you're dead right about. But there is another underway as well, and there's a kind of a race going on right now. And you know, we have element 92. We have the atomic bomb. We have biological poisons that just could take everybody out. We have environmental erosion that could make it untenable for the human race to live on Earth if it keeps up. We have all these other negative things racing along, and it's like a race between that and what you're talking about. And you've got to wonder: Will we evolve and and and rise above it all first, or will we blow ourselves to smithereens first?
+Yes. Well, here's an interesting question for you, Professor. Think about this. That's one evolutionary track that I think you're dead right about. But there is another underway as well, and there's a kind of a race going on right now. And you know, we have element 92. We have the atomic bomb. We have biological poisons that just could take everybody out. We have environmental erosion that could make it untenable for the human race to live on Earth if it keeps up. We have all these other negative things racing along, and it's like a race between that and what you're talking about. And you've got to wonder: Will we evolve and and and rise above it all first, or will we blow ourselves to smithereens first?
 
 [01:36:10] Hank Wesselman:  
 That's a good question.
@@ -1594,7 +1594,7 @@ Really,
 This was being done without drugs. It was being done without hallucinogens, and this is what I think it's all about. I think it's really about the fact that we have this program, and we can double click it using various kind of mice, mice to double click the program. I suspect that this program has actually been there for a very long time, possibly as much as fifty thousand years, sixty thousand.
 
 [01:38:45] Art Bell:  
-That would make sense. If it's one of our abilities, it's just something dormant, and you've figured out how to awaken it. Hold on, Professor. We're at the bottom of the hour. Professor Hank Wesselman is my guest. A very interesting fellow indeed, with a lot to say, and we've got a lot of material to get through, and of course we'll get to your questions as well. Wasn't it Gordon-Michael Scallion in talking about the the children of the Blu-ray or something the other night? A lot of people talking about what's going on. This is Coast.
+That would make sense. If it's one of our abilities, it's just something dormant, and you've figured out how to awaken it. Hold on, Professor. We're at the bottom of the hour. Professor Hank Wesselman is my guest. A very interesting fellow indeed, with a lot to say, and we've got a lot of material to get through, and of course we'll get to your questions as well. Wasn't it Gordon-Michael Scallion in talking about the children of the Blu-ray or something the other night? A lot of people talking about what's going on. This is Coast.
 
 [01:40:34] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1603,7 +1603,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Professor Hank Wesselman is my guest. We're talking of many fascinating things, and you're certainly welcome to stay right where you are. I've got an interesting note from William in Portland, Oregon, and I've always believed in the altered states produced by music. I mean, there's absolutely no question about it. Music can produce an altered state, and William in Portland says, "I bet the Moody Blues hit that frequency in a lot of their songs. I could fly on that music just from the tones." so I agree with you. I absolutely agree with you. There are some songs that, at the right time, can take you to a completely different place. Stairway to Heaven, Zeppelin. Most things by the Moody Blues. Music in general, they can produce altered states, can't they, Professor?
 
 [01:42:06] Hank Wesselman:  
-They sure can. You know, they're they're part of a what could be really called a technology of transcendence or a technology of the sacred that was developed by the indigenous people probably tens of thousands of years ago.
+They sure can. You know, they're part of a what could be really called a technology of transcendence or a technology of the sacred that was developed by the indigenous people probably tens of thousands of years ago.
 
 [01:42:19] Art Bell:  
 How is how do you get evidence of that? In other words, how how do you know that indigenous people that long ago were it was were even aware of these altered states?
@@ -1690,7 +1690,7 @@ Interesting.
 It's a very symbolic way of expressing the self. You know, it implies some kind of neural rewiring in the brain. The brain didn't get bigger, but we were using the brain differently, so that you know I could draw a picture of an animal on a cave wall, and you'd recognize it because you would recognize that symbol. And this made was made possible by a kind of an associative thinking or an associative learning. This is something the Neanderthal people apparently couldn't do. It was a tremendous advance, and from that point onward, we really have behaviorally modern people who dominate the scene, and they replace the archaic types everywhere.
 
 [01:48:02] Art Bell:  
-Well, maybe you can comment then on the behavior being exhibited right now by the people who took those World Trade Center buildings down, destroyed the Pentagon, and by now, and in breaking news tonight, by the way, a U.S. a car bomb at the U.S. consulate in Pakistan. You know this this kind of modern behavior that is just a modern version of what you're what you're describing. I mean, so so how have we changed so much, or is it just by is sheer numbers? I mean, not as many doing it now as then, or what?
+Well, maybe you can comment then on the behavior being exhibited right now by the people who took those World Trade Center buildings down, destroyed the Pentagon, and by now, and in breaking news tonight, by the way, a U.S. a car bomb at the U.S. consulate in Pakistan. You know this kind of modern behavior that is just a modern version of what you're what you're describing. I mean, so so how have we changed so much, or is it just by is sheer numbers? I mean, not as many doing it now as then, or what?
 
 [01:48:38] Hank Wesselman:  
 Well, you know, it's interesting. You should ask that question. The last time we were on, I don't know if you remember, but I was scheduled to interview with you on the night of September the 11th.
@@ -1732,7 +1732,7 @@ Yeah, either that or kill them, because they'll try to kill us.
 Well, you know,
 
 [01:50:50] Art Bell:  
-I mean, I hate to be that brutal about it, but that that's kind of what it's going to come down to, Professor. It's happening right now. That's what happened with nine eleven, that's what happened with what's coming up. I mean, we're we're probably about to face a rash of suicide bombers, homicide bombers, whatever you want to call them here in the U.S. It's going to get worse and worse and worse and worse. So I suppose either we give them what they want, and you're suggesting they want basically what we have.
+I mean, I hate to be that brutal about it, but that that's kind of what it's going to come down to, Professor. It's happening right now. That's what happened with nine eleven, that's what happened with what's coming up. I mean, we're probably about to face a rash of suicide bombers, homicide bombers, whatever you want to call them here in the U.S. It's going to get worse and worse and worse and worse. So I suppose either we give them what they want, and you're suggesting they want basically what we have.
 
 [01:51:21] Hank Wesselman:  
 That's right.
@@ -1846,13 +1846,13 @@ Actually patriotic. Yes. Yes.
 And you know history reveals that players of the military game can kill men, women, and children with boundless enthusiasm. I mean,
 
 [01:57:25] Art Bell:  
-What's going on in the Middle East? I know, I know, but there's there's also this other piece of history that says says very strongly that those who don't protect themselves get dead. And I'm at the national level. I'm talking now at the national level. I mean, if you invite invasion, If you invite some enemy of yours to to come on in and take what's around, they're gonna do it.
+What's going on in the Middle East? I know, I know, but there's also this other piece of history that says says very strongly that those who don't protect themselves get dead. And I'm at the national level. I'm talking now at the national level. I mean, if you invite invasion, If you invite some enemy of yours to to come on in and take what's around, they're gonna do it.
 
 [01:57:56] Hank Wesselman:  
 That's it.
 
 [01:57:56] Art Bell:  
-Now, so so the the problem is we gotta still have this military established. We have to. We have to.
+Now, so so the problem is we gotta still have this military established. We have to. We have to.
 
 [01:58:04] Hank Wesselman:  
 Well, right now we do, but as you're pointing out, there's a kind of criminal element infusing most of these object games because they harm both the players as well as the society of which the players are a part. Now, what what gives me hope for the future are these meta games. We look at the meta games for a minute. You know, they're higher higher in that they're played for intangibles and they tend to be more subtle. Yet, even these games tend to express both a positive and a negative polarity. You know, people who play the art game, for example, are ideally searching for some kind of inner awareness that can be defined and expressed as beauty. And yet, as you know and I know, you know there are many artists who have no inner awareness at all, and they can only be proficient at imitating those who do have it. And others may become known for producing something that lacks beauty entirely, but is acceptable by virtue of being new or startling. The science game. I play the science game, and the science game ideally is involved with the search for knowledge and meaning. But you know, I look at my colleagues, and I have to say that there are a lot of them who are little more than technicians with advanced degrees, who, like many who play the art game, are primarily interested in status and fame, and of course, as all who play the science game discover sooner or later, projects that are truly original tend to be excluded by the array of committees that stand between the scientists and their funding and so forth.
@@ -1930,7 +1930,7 @@ Well, you know, I thought of him
 Because he's probably with you.
 
 [02:05:06] Hank Wesselman:  
-Yeah, you know, it it has been proposed that this this quantum hologram may tie the phenomenal universe of quantum, micro, macro, and cosmic-sized phenomena together, and that this hologram, this grid, may be the mechanism through which nature actually learns.
+Yeah, you know, it it has been proposed that this quantum hologram may tie the phenomenal universe of quantum, micro, macro, and cosmic-sized phenomena together, and that this hologram, this grid, may be the mechanism through which nature actually learns.
 
 [02:05:24] Art Bell:  
 All right,
@@ -2041,7 +2041,7 @@ It's great.
 Well,
 
 [02:10:08] Hank Wesselman:  
-On this particular day, I was very tired, and it was late in the day. And I remember looking across this this sort of willow flat, if I could call it that. In fact, that's what the name of this place is, Willow Flat. And I remember thinking to myself, Where did the prehistoric people? Where did the Native Americans live? And of course, my inner archaeologist clicks on. I start scanning the valley, and I saw it. I saw this wonderful mound that was close to the stream, perfect place for camp, you know. And as I'm,
+On this particular day, I was very tired, and it was late in the day. And I remember looking across this sort of willow flat, if I could call it that. In fact, that's what the name of this place is, Willow Flat. And I remember thinking to myself, Where did the prehistoric people? Where did the Native Americans live? And of course, my inner archaeologist clicks on. I start scanning the valley, and I saw it. I saw this wonderful mound that was close to the stream, perfect place for camp, you know. And as I'm,
 
 [02:10:35] Art Bell:  
 first-time callers, area code 775-727-1222,
@@ -2098,7 +2098,7 @@ Okay, Dr. Hank. Yep. I submit to you that isotope, radioactive isotope dating, i
 We've got much deeper range of time. See, the half-life of potassium-argon goes back to about a billion and a half years ago, whereas the half life of carbon-14 is only good for about fifty thousand years.
 
 [02:13:42] Caller 9:  
-But doctor, they're they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.
+But doctor, they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.
 
 It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night pointed out that there's a fossilized tree, and this is not the only case. But this tree goes over 20 million years of layers of sediment. Okay, and that he it just totally disproves, in my opinion, that we even had a Jurassic period, Neolithic, and all of that. How can how can you explain that, Doctor?
 
@@ -2394,7 +2394,7 @@ Yes. Yes. I've had people tell me that to know if the methods are are accurate o
 Well, geochronology. You know, we're getting into an area here which is extremely technical and very well known in the scientific world. There's an extensive literature. There's an extensive methodology now for doing geochronology, which is very sophisticated. lot of it, you know, if you're doing carbon-14 work, that was sort of the preliminary, the precursor to all of the very sophisticated dating techniques we have today, which are carried out in very powerful labs with grants and machinery and vacuum tubes and the whole thing. Part of the key is collecting the samples in the field and making sure that you get good samples from inside rocks from which have not been contaminated on the outside. And geologists are trained to do this. Geologists are very highly trained scientists.
 
 [02:38:02] Art Bell:  
-Yeah, but he's he's saying essentially what I said in the beginning too, and that is, without knowing the original composition, you're you are making some presumptions in these dating methods are. Are you not? I mean, you're forced to.
+Yeah, but he's saying essentially what I said in the beginning too, and that is, without knowing the original composition, you're you are making some presumptions in these dating methods are. Are you not? I mean, you're forced to.
 
 [02:38:20] Hank Wesselman:  
 Well, it's true to some extent, but at the same time, we sort of compare the geochronology of radiometric dating with what is already known from sites all over the world. I mean, you know, this is you know we're going into an area which is probably much more technical than most of your listeners would be interested in hearing. But allow me to assure you that this is an extremely exact science. It's as exact as physics. We're essentially talking about geophysics.

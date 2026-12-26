@@ -290,7 +290,7 @@ Yes.
 Now, again, asking you, would you, in other words, your personal preference? Would you see this as inevitable, or even something that you would want to happen?
 
 [00:36:37] William Pierce:  
-Want to happen? Well, I've always been a peaceful man. I, I've been sort of a scholar, a tinkerer, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
+Want to happen? Well, I've always been a peaceful man. I've been sort of a scholar, a tinkerer, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:37:12] Art Bell:  
 But while you suggest that about yourself, you're saying you will not practice what you in essence preach-that we must become.

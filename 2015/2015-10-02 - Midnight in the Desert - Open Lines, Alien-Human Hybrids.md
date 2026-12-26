@@ -1929,7 +1929,7 @@ Except that maybe she was trying to tell me, I'm not gone, and I wanted to tell 
 You bet.
 
 [01:32:59] Caller 23 (Barbara):  
-And I, I'm telling the truth, and believe me, I am as sane as you know can be.
+And I'm telling the truth, and believe me, I am as sane as you know can be.
 
 [01:33:05] Art Bell:  
 I believe you, and that's a heck of a story.

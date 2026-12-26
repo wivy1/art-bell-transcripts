@@ -254,7 +254,7 @@ How did you feel about television, Kevin?
 I think it's a wonderful medium and it's probably here to stay.
 
 [00:18:06] Art Bell:  
-I've got an interesting list before me, and this this question will go to both of you. This is a list compiled by MUFON down in Texas and Walt Andrus, I believe, and it is a list of UFO bodies or ET bodies allegedly in the possession of the U.S. government. And let me tell you, it's one long list: four at Roswell, twelve at Aztec, New Mexico, sixteen at Ely, Nevada, three at Albuquerque. I could go on and on and on. There's probably about twenty more listings here, totaling God knows how many bodies. I would say probably fifty or sixty bodies in totality. Do either one of you, or both of you, believe that there are bodies and that we are in possession of them?
+I've got an interesting list before me, and this question will go to both of you. This is a list compiled by MUFON down in Texas and Walt Andrus, I believe, and it is a list of UFO bodies or ET bodies allegedly in the possession of the U.S. government. And let me tell you, it's one long list: four at Roswell, twelve at Aztec, New Mexico, sixteen at Ely, Nevada, three at Albuquerque. I could go on and on and on. There's probably about twenty more listings here, totaling God knows how many bodies. I would say probably fifty or sixty bodies in totality. Do either one of you, or both of you, believe that there are bodies and that we are in possession of them?
 
 [00:19:03] René Barnett:  
 I believe that there were some bodies. However, as to that large number, I think I'm going to defer to the expert, Kevin, on that.
@@ -514,7 +514,7 @@ My understanding is they're still in the process of investigating it because it'
 I don't know about that.
 
 [00:46:15] Kevin Randle:  
-I was going to explain. Okay. The an object apparently either fell into the into Shag Harbour or dove into Shag Harbour to avoid something. The Canadian government attempted to find out what fell into it. They were Shag Harbor. They were accompanied by Americans, and there's even an indication that the Soviets were involved in some fashion, trying to get in there to look what was going on. Really? What's what's so important about this case is it happened in October of 1967. This is when the Condon Committee was out investigating UFOs for the United States Air Force. $550,000 of our tax money they're spending to investigate UFOs. Here is the perfect example of a case that could could produce very good physical evidence. The Condon Committee called up into Canada, made a couple of phone calls, thought that just some teenagers saw some lights in the sky and didn't follow up on it at all. And and Chris Styles and Don Ledger have spent a great deal of time following up and gathering documentation, realizing here was an opportunity for the Condon Committee to do exactly what they were supposed to be doing: a scientific analysis of a UFO sighting, and they just blew it off.
+I was going to explain. Okay. The an object apparently either fell into the into Shag Harbour or dove into Shag Harbour to avoid something. The Canadian government attempted to find out what fell into it. They were Shag Harbor. They were accompanied by Americans, and there's even an indication that the Soviets were involved in some fashion, trying to get in there to look what was going on. Really? What's so important about this case is it happened in October of 1967. This is when the Condon Committee was out investigating UFOs for the United States Air Force. $550,000 of our tax money they're spending to investigate UFOs. Here is the perfect example of a case that could could produce very good physical evidence. The Condon Committee called up into Canada, made a couple of phone calls, thought that just some teenagers saw some lights in the sky and didn't follow up on it at all. And and Chris Styles and Don Ledger have spent a great deal of time following up and gathering documentation, realizing here was an opportunity for the Condon Committee to do exactly what they were supposed to be doing: a scientific analysis of a UFO sighting, and they just blew it off.
 
 [00:47:27] Art Bell:  
 All right, whether it's the Condon Committee or Blue Book or any of the other investigations that have occurred, have there been, in your opinion, any really legitimate investigations conducted? And by that I mean by some official source, government or otherwise, whatever.
@@ -724,7 +724,7 @@ Doctor Jack Kasher had a series of what he called his proofs, proving that the o
 Oh, absolutely, yes. But the point is, after you used to be able to watch the NASA missions in real time, and people were downloading the signal and watching it on the NASA Select Channel. Exactly. After that piece of film was discovered, NASA decided to delay everything by two hours or four hours or whatever. Exactly. And the question has to be asked: Why? Why are you delaying the signals now? And the answer has got to be because somebody found something in one of those signals we didn't want the American public to know about.
 
 [01:11:20] Art Bell:  
-God, that's that's an incredible thought. I mean, to imagine that we have been lied to for so many years is just an amazing thought. And these people from NASA are so nice, and they explain things away. I'll read this letter later, and and they seem to have a reason for everything. But when you look at the overall picture, the face Europa, comet Hale-Bopp observations, all the rest of it, it's like they don't want to know, or that is maybe better said, they know and they don't want us to know.
+God, that's an incredible thought. I mean, to imagine that we have been lied to for so many years is just an amazing thought. And these people from NASA are so nice, and they explain things away. I'll read this letter later, and and they seem to have a reason for everything. But when you look at the overall picture, the face Europa, comet Hale-Bopp observations, all the rest of it, it's like they don't want to know, or that is maybe better said, they know and they don't want us to know.
 
 [01:11:51] Kevin Randle:  
 Well, let's look at the Condon Committee just one more time. We now have the documentation to prove the whole thing was a setup. We have a copy of the letter from the Air Force to Condon Committee, saying this is what we want you to find. The letter back to the Condon Committee says, "Thank you for telling us." And three days later, Condon is in New York, saying to a group of scientists, "My attitude is right now the Air Force ought to wash its hand of this whole thing. There's nothing to it, but I'm not supposed to come to that conclusion for another 18 months."
@@ -1237,13 +1237,13 @@ That has been pretty well ignored in the UFO literature.
 There's also a case in Michigan, a radar case. You know about that?
 
 [01:47:46] Kevin Randle:  
-There's there's a large number of radar cases.
+There's a large number of radar cases.
 
 [01:47:48] Art Bell:  
 I actually had the audio of that. It was incredibly compelling. I've still got it somewhere.
 
 [01:47:52] Kevin Randle:  
-And and see that's that's the thing. Arthur C. Clarke, for example, on his program " Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
+And and see that's the thing. Arthur C. Clarke, for example, on his program " Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
 
 [01:48:35] Art Bell:  
 Top three, top five.
@@ -1374,7 +1374,7 @@ Well, yeah, but you know you know what I I live in Pahrump, Nevada, and I tell t
 [01:54:25] Kevin Randle:  
 There you go. Every every morning.
 
-I think I think we are developing the next generation of military aircraft, and I'm not sure exactly what the capabilities are, and if it's not Aurora, they changed the code name on it. It doesn't mean it doesn't exist. They merely changed the code name, and that's that's one of the things that the Air Force did with their UFO investigation. They said, well, we had Project Sign, we closed it down. It doesn't exist anymore. And all they did was change the name to Project Grudge. Then they announced that Project Grudge had been closed down, and all they'd done was change the name to Project Blue Book.
+I think I think we are developing the next generation of military aircraft, and I'm not sure exactly what the capabilities are, and if it's not Aurora, they changed the code name on it. It doesn't mean it doesn't exist. They merely changed the code name, and that's one of the things that the Air Force did with their UFO investigation. They said, well, we had Project Sign, we closed it down. It doesn't exist anymore. And all they did was change the name to Project Grudge. Then they announced that Project Grudge had been closed down, and all they'd done was change the name to Project Blue Book.
 
 [01:54:55] Art Bell:  
 I never liked that name Grudge.

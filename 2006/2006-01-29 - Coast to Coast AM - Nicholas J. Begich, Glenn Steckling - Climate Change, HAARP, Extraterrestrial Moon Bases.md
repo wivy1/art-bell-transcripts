@@ -59,7 +59,7 @@ Well, that's toying with Mother Nature. There's no other way to put it.
 Absolutely, and there is huge, you know, huge risks involved. I mean, when you think about-and again, why? Why? You know, what's happening with this science is really important because, you know, you have a congressional committee right now in the House and one in the Senate being formulated. There's bills pending to formulate commissions to look at weather modification in terms of commercial and non-commercial applications.
 
 [00:10:48] Art Bell:  
-Well, you-you've spoken extensively with Dr. Eastlund. Has he admitted to you directly that there are, in quotes, huge risks?
+Well, you've spoken extensively with Dr. Eastlund. Has he admitted to you directly that there are, in quotes, huge risks?
 
 [00:11:00] Nicholas J. Begich:  
 Not to use those words, but he's indicated to me where the risks are. How about I can say it that way? And as a physicist, how big is a huge risk? You know, it's big when you know when you look at the potential downstream consequences of coupling a machine to the environment, so his you know his cautions to everyone is look when you're working in big science you can't do it in a closet.

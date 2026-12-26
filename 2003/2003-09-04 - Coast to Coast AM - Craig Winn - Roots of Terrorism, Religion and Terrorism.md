@@ -7,7 +7,7 @@
 [00:00:26] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's many time zones and geographic locations. I'm Art Bell, and filling in for George Noory. George, I want to thank you for allowing me the seat tonight, and of course, Premiere Radio. George takes a little break tonight, well deserved break. Night after night, I can tell you because I know it's a lot of work. Anyway, it's great to have the opportunity to jump into the seat where it rusts, along with me, and it's just great to be here. I can't, you know, me and radio, right? 
 
-Bell News, what's new with us? Let me see. Not much. Ramona and the four fur-packed felines continue to be just spiffy. Everything here is fine. That that is, except for the flooding. Now I'm sure a lot of you have seen the the pictures of Las Vegas inundated. We are 65 miles to the west of Las Vegas, and let me tell you, this summer has been a weather terror in the American Southwest. Well, actually, all over the world, not just the country, but the world. My little corner of it here in the Southwest part of the country, though. Oh my gosh, the storms we've had! You wouldn't believe the storms we've had. Every single day, thunderstorms rolling in. Now you've got to remember that I have this arrangement of radio towers here at the house. I have, you know, a hundred-foot radio tower with an antenna topping out around one ten. Then I have six more two-inch steel towers that go up seventy-five feet each. I mean, I'm like Ben Franklin holding onto a kite. Last night, a storm, you know, late storm, really a bad one too, came rolling in from the Southwest. I was on the air on ham radio time, and you know it starts, the static begins to get louder and louder and louder. Anyway, here comes this monster of a storm with lightning bolts everywhere, and with all of this, it's like I'm saying, "Here, lightning. Here, lightning." And it got so bad last night that I was standing in the living room with a fire extinguisher in my arms for a little while. I'm going, hon, we're going to get hit. There's no way it can miss it. We're going to get hit. It just can't miss us. Well, thankfully we did not get hit, but I really thought we were going to. So I thought it was the end of the world for a while. It really has been pretty bad, flash flooding, and a lot of real serious weather. 
+Bell News, what's new with us? Let me see. Not much. Ramona and the four fur-packed felines continue to be just spiffy. Everything here is fine. That that is, except for the flooding. Now I'm sure a lot of you have seen the pictures of Las Vegas inundated. We are 65 miles to the west of Las Vegas, and let me tell you, this summer has been a weather terror in the American Southwest. Well, actually, all over the world, not just the country, but the world. My little corner of it here in the Southwest part of the country, though. Oh my gosh, the storms we've had! You wouldn't believe the storms we've had. Every single day, thunderstorms rolling in. Now you've got to remember that I have this arrangement of radio towers here at the house. I have, you know, a hundred-foot radio tower with an antenna topping out around one ten. Then I have six more two-inch steel towers that go up seventy-five feet each. I mean, I'm like Ben Franklin holding onto a kite. Last night, a storm, you know, late storm, really a bad one too, came rolling in from the Southwest. I was on the air on ham radio time, and you know it starts, the static begins to get louder and louder and louder. Anyway, here comes this monster of a storm with lightning bolts everywhere, and with all of this, it's like I'm saying, "Here, lightning. Here, lightning." And it got so bad last night that I was standing in the living room with a fire extinguisher in my arms for a little while. I'm going, hon, we're going to get hit. There's no way it can miss it. We're going to get hit. It just can't miss us. Well, thankfully we did not get hit, but I really thought we were going to. So I thought it was the end of the world for a while. It really has been pretty bad, flash flooding, and a lot of real serious weather. 
 
 But radio, of course, continues to be the central focus of my little retired life, KNYE radio, the really FM radio station we own here that we dearly love. I tell you, it's great for a radio guy like me because if you have your own radio station, then all the stuff you know that you had to put up with earlier in your career from five million program directors and managers who always thought they knew exactly what was the right thing to do, and you knew it was wrong. You get to do it. You know, when you own the place, you get to do it. So we're having a lot of fun with that, and Ramona and myself have sort of split the workload, and we both take care of specific areas. She's very good at what she does, very very good. So you know, then ham radio takes up my life, of course, and radio really in any form at all, life in general here in the desert seems to be mysterious and reassuring. 
 
@@ -57,7 +57,7 @@ Yeah, Steve.
 I'd like to talk about the East Coast blackout and the Phoenix pipeline break and tie it all together with one word into a conspiracy theory.
 
 [00:25:52] Art Bell:  
-Yeah. In other words, you think you feel you can tie the the break in the gas line in Phoenix to the outage in on the East. Okay. Yeah, that'd be interesting. Go ahead. Let's hear it.
+Yeah. In other words, you think you feel you can tie the break in the gas line in Phoenix to the outage in on the East. Okay. Yeah, that'd be interesting. Go ahead. Let's hear it.
 
 [00:26:03] Caller 1 (Steve):  
 Okay. Dr. Sky was down here in Phoenix talking on the radio, and he pointed out that not only did the East Coast blackout, Canada blacked out, but simultaneously Along the 40 our 45th Northern latitude line, Spain blacked out, France blacked out, and the nation of Georgia also blacked out simultaneously.
@@ -123,7 +123,7 @@ Could be.
 Yeah. Well, that was that was from somebody that did an investigation on it. So I just wanted to pass that on to you.
 
 [00:30:17] Art Bell:  
-Well, I appreciate that. Thank you very much. I thought the the real story there, no matter how many debris fields there were, was that American citizens who are frequently maligned as not caring, American citizens who are frequently maligned as unpatriotic and uncaring and not willing to get involved, you know, allows allowing somebody to be raped without dialing nine one one. In this case, when they knew they were dead, and they did know they were dead. They made a group decision to take that airplane into the ground instead of allowing it to go and probably plow into the White House or wherever it was headed. So I thought that said a lot, a whole lot about Americans, any specific group of Americans, the Americans on that particular flight. It was an incredibly heroic act. Wildcard line, you're on the air. Hello.
+Well, I appreciate that. Thank you very much. I thought the real story there, no matter how many debris fields there were, was that American citizens who are frequently maligned as not caring, American citizens who are frequently maligned as unpatriotic and uncaring and not willing to get involved, you know, allows allowing somebody to be raped without dialing nine one one. In this case, when they knew they were dead, and they did know they were dead. They made a group decision to take that airplane into the ground instead of allowing it to go and probably plow into the White House or wherever it was headed. So I thought that said a lot, a whole lot about Americans, any specific group of Americans, the Americans on that particular flight. It was an incredibly heroic act. Wildcard line, you're on the air. Hello.
 
 [00:31:10] Caller 3 (Ken):  
 Hi, Art.
@@ -135,7 +135,7 @@ Hello.
 Oh, it's good to talk to you again. This is Ken. Tell your wife I said hi. The guy you met at the gas station in Searchlight.
 
 [00:31:19] Art Bell:  
-You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I, I may have been peeling the the various high velocity insect casualties off my windshield at the time.
+You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I, I may have been peeling the various high velocity insect casualties off my windshield at the time.
 
 [00:31:35] Caller 3 (Ken):  
 Yeah, that's correct. That was me. You could be a long haul trucker, man. You did good that night. Unfortunately, I beat you to the rest area and took your parking spot.
@@ -159,7 +159,7 @@ Well, it does have an unusual top to it, doesn't it?
 It really does.
 
 [00:32:38] Art Bell:  
-I, I, people stop me, you know, and they, people, in fact, have almost crashed into me trying to figure out what it is I've got on my roof. Of course, it's a gigantic antenna, but, but we've had almost several crashes. All right, sir. Thank you very, very much for the call and reminding me. I met that gentleman at a at a station where I was debugging the front of the the vehicle. Oh man, I'm telling you, blizzards of bugs, little tiny black bugs, great big juicy orange bugs. They came in every color, and they, you know, if you don't get them off right away, then they harden onto your windshield and onto the front of your RV to the point where you'll never get them off. Where it will take you at the very least hours to get them off. It is the worst part of long haul driving, in my opinion. East of the Rockies, you're on the air. Hello.
+I, I, people stop me, you know, and they, people, in fact, have almost crashed into me trying to figure out what it is I've got on my roof. Of course, it's a gigantic antenna, but, but we've had almost several crashes. All right, sir. Thank you very, very much for the call and reminding me. I met that gentleman at a at a station where I was debugging the front of the vehicle. Oh man, I'm telling you, blizzards of bugs, little tiny black bugs, great big juicy orange bugs. They came in every color, and they, you know, if you don't get them off right away, then they harden onto your windshield and onto the front of your RV to the point where you'll never get them off. Where it will take you at the very least hours to get them off. It is the worst part of long haul driving, in my opinion. East of the Rockies, you're on the air. Hello.
 
 [00:33:29] Caller 4:  
 Hello.
@@ -195,7 +195,7 @@ Tunguska. Yes.
 Yeah. So, do you think he had anything to do with that, with his experiment that he was working on?
 
 [00:34:36] Art Bell:  
-No. Thank you. Not to the best of my knowledge. No. Tunguska was a big old rock coming in, something like that. But Nikola Tesla, of course, is a fascinating individual, and I didn't really give you any updates on my antenna. I have this monstrous antenna out there, and since we last spoke, I decided well the ground out here wasn't very good. You know, we have we live in the desert, and gosh, in the desert we have what we call poufder, and it's not a very good ground. And so I went out and purchased 1,000 feet of this four foot wide mesh know, wire welded wire mesh, and then I put this wire all the way around 1,000 feet of the antenna, and I connected it to my water well, which goes down 160 feet into the water. I connected it to about 15 ground rods to my tower ground, to my radio station ground here, and everything. And so I've got this monstrous man-made grounding system underneath my antenna right now. And yesterday, after the storm, the afternoon storm yesterday had cleared away. I went out to do some work on my antenna, and I took a moment to, in doing so, I had to disconnect it from the special grounding arrangement I've I've put in there to, you know, to stop all this electricity that I don't want in here, that mysteriously appears on my antenna. Well, of course, in the process of doing that, I miscalculated as usual and got the wire between myself and ground, and I took one hell of a jolt. Oh my gracious, did I take a jolt? Now we had what I would call debris clouds overhead at the time. It wasn't an active storm or even anything electrical, just debris clouds. But that's all it took, and there was enough voltage on that antenna so that after I got myself up off the ground, after getting knocked on my keister, I held one side of the antenna near ground, and I got a good half-inch blue spark jumping to ground. And so, you know, Mr. Tesla may have been absolutely correct. There is an awful lot of something coming from somewhere, and as you know, when Nikola Tesla died, they rushed right in and took all his stuff and took it away, and they have sequestered it and done who knows what with it. But yeah, he thought he could pluck energy right from the from the air. West of the Rockies, you're on the air. Hello. Yes. Yes, sir. Hi.
+No. Thank you. Not to the best of my knowledge. No. Tunguska was a big old rock coming in, something like that. But Nikola Tesla, of course, is a fascinating individual, and I didn't really give you any updates on my antenna. I have this monstrous antenna out there, and since we last spoke, I decided well the ground out here wasn't very good. You know, we have we live in the desert, and gosh, in the desert we have what we call poufder, and it's not a very good ground. And so I went out and purchased 1,000 feet of this four foot wide mesh know, wire welded wire mesh, and then I put this wire all the way around 1,000 feet of the antenna, and I connected it to my water well, which goes down 160 feet into the water. I connected it to about 15 ground rods to my tower ground, to my radio station ground here, and everything. And so I've got this monstrous man-made grounding system underneath my antenna right now. And yesterday, after the storm, the afternoon storm yesterday had cleared away. I went out to do some work on my antenna, and I took a moment to, in doing so, I had to disconnect it from the special grounding arrangement I've put in there to, you know, to stop all this electricity that I don't want in here, that mysteriously appears on my antenna. Well, of course, in the process of doing that, I miscalculated as usual and got the wire between myself and ground, and I took one hell of a jolt. Oh my gracious, did I take a jolt? Now we had what I would call debris clouds overhead at the time. It wasn't an active storm or even anything electrical, just debris clouds. But that's all it took, and there was enough voltage on that antenna so that after I got myself up off the ground, after getting knocked on my keister, I held one side of the antenna near ground, and I got a good half-inch blue spark jumping to ground. And so, you know, Mr. Tesla may have been absolutely correct. There is an awful lot of something coming from somewhere, and as you know, when Nikola Tesla died, they rushed right in and took all his stuff and took it away, and they have sequestered it and done who knows what with it. But yeah, he thought he could pluck energy right from the from the air. West of the Rockies, you're on the air. Hello. Yes. Yes, sir. Hi.
 
 [00:37:11] Caller 5:  
 Hi.
@@ -347,7 +347,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [00:44:34] Art Bell:  
 George is taking the evening off, well deserved at that. Tomorrow night too, we'll do open lines. Don't forget if you have a suggestion for open lines tomorrow night, feel free to email it to me, and I will review it for possible use. That'd be `artbell@mindspring.com` or `artbell@aol.com`. All right, coming up in a moment, we're going to talk about the war. Now, as you know, I had very strong feelings about it before we did it, before we got involved. I couldn't figure out why we were about to have war. I still can't. So tonight we'll talk about that. 
 
-Craig Winn. This should be very interesting. Craig Winn graduated from the University of Southern California with business degrees in marketing and finance. He then built the Winn Company into one of the nation's leading marketing and sales firms. In the 1980s, Craig founded and built Dynasty, a hundred million dollar international lighting company. In the 90s, he founded Value America, building it into the world's second largest e-tailer. He became one of the era's vapor billionaires. In the process, I mean to ask him about that vapor billionaire. On the morning of September 11th, Winn teamed up with Kevin Power to expose the root cause of terror. They personally interviewed members of Al Qaeda, Hamas, Islamic Jihad, Fatah, Al-Aqsa Martyrs Brigade, Force 17, the Palestinian Authority, the Israeli Knesset, IDF, and American generals, as well as Israeli secret service agents in the Mossad and Shin Bet. In addition to these meetings, Mr. Winn has invested 4,000 hours studying Islam, has traveled to over 120 foreign countries. His book *Tea with Terrorists* was written to share what he and Mr. Power discovered in their journey. So, coming up in a moment, Craig Winn. Don't touch that dial. I want to make one thing very clear. You know, at the beginning of this program, we are going to talk without any question about Islam. Now, we're not going to talk about all Islamics. We're just not. We're going to talk about extreme Islamics, and there there's very large difference. And for those of you who don't get that difference, I guess you'll just have to complain and bitch and moan. But the fact of the matter is, we're going to be talking about people who basically want us dead. That's not all of Islam. that's a faction, a section, a portion of Islam. But indeed, it is a significant one from our point of view, since it is our lives they wish to extinguish. So we are going to talk about it, and I'm not going to be deterred from that. I understand there are certain sensitivities out there, and I'm just going to have to ask you to bear with them, because we're we're talking about a very very serious thing here. We're talking about people who want to kill us. That's pretty basic, isn't it? And they've already proven that. Craig Winn, I hope, can give us some insight into precisely why they want to kill us, and just how much of Islam we're talking about. In the meantime, here is Craig Winn. Craig, welcome to the program.
+Craig Winn. This should be very interesting. Craig Winn graduated from the University of Southern California with business degrees in marketing and finance. He then built the Winn Company into one of the nation's leading marketing and sales firms. In the 1980s, Craig founded and built Dynasty, a hundred million dollar international lighting company. In the 90s, he founded Value America, building it into the world's second largest e-tailer. He became one of the era's vapor billionaires. In the process, I mean to ask him about that vapor billionaire. On the morning of September 11th, Winn teamed up with Kevin Power to expose the root cause of terror. They personally interviewed members of Al Qaeda, Hamas, Islamic Jihad, Fatah, Al-Aqsa Martyrs Brigade, Force 17, the Palestinian Authority, the Israeli Knesset, IDF, and American generals, as well as Israeli secret service agents in the Mossad and Shin Bet. In addition to these meetings, Mr. Winn has invested 4,000 hours studying Islam, has traveled to over 120 foreign countries. His book *Tea with Terrorists* was written to share what he and Mr. Power discovered in their journey. So, coming up in a moment, Craig Winn. Don't touch that dial. I want to make one thing very clear. You know, at the beginning of this program, we are going to talk without any question about Islam. Now, we're not going to talk about all Islamics. We're just not. We're going to talk about extreme Islamics, and there there's very large difference. And for those of you who don't get that difference, I guess you'll just have to complain and bitch and moan. But the fact of the matter is, we're going to be talking about people who basically want us dead. That's not all of Islam. that's a faction, a section, a portion of Islam. But indeed, it is a significant one from our point of view, since it is our lives they wish to extinguish. So we are going to talk about it, and I'm not going to be deterred from that. I understand there are certain sensitivities out there, and I'm just going to have to ask you to bear with them, because we're talking about a very very serious thing here. We're talking about people who want to kill us. That's pretty basic, isn't it? And they've already proven that. Craig Winn, I hope, can give us some insight into precisely why they want to kill us, and just how much of Islam we're talking about. In the meantime, here is Craig Winn. Craig, welcome to the program.
 
 [00:47:58] Craig Winn:  
 Good evening, boy. It's my pleasure to be with you. You're the king of late night, and for you to be guest hosting the show that you built, it's really an honor to have you back.
@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -404,7 +404,7 @@ I. It is a view that I held prior. Really. And in fact, one of the the reasons t
 No,
 
 [00:52:28] Craig Winn:  
-I know. Particularly among people who have a vested interest in the in the game of deceit, and so I I have been an outspoken person on on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
+I know. Particularly among people who have a vested interest in the in the game of deceit, and so I I have been an outspoken person on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
 
 [00:52:48] Art Bell:  
 Well, I mean, what do you think is going to happen to America? We are certainly in the middle of a you know a great global change. The Chinese are rising quickly. The Chinese are doing now to the Japanese what the Japanese did to us. I mean, looking at the economic picture around the world right now, just before we get on off into this other subject, where do you think we're headed?
@@ -458,7 +458,7 @@ Okay, 10 days of meeting with all of these politicos. I had a singular agenda. I
 And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely? Palestinian Authority. Oh, okay.
 
 [00:57:09] Craig Winn:  
-Palestinian Authority, and but it had to be done in conjunction with the with the Israeli Mossad knowing about it, or there was no way to arrange the the meetings. So
+Palestinian Authority, and but it had to be done in conjunction with the with the Israeli Mossad knowing about it, or there was no way to arrange the meetings. So
 
 [00:57:21] Art Bell:  
 Well, usually when when the Mossad knows the location of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
@@ -515,10 +515,10 @@ And
 They're
 
 [01:01:02] Art Bell:  
-That's that's almost all of Israel.
+That's almost all of Israel.
 
 [01:01:04] Craig Winn:  
-That and they're they're pointed at me because they're expecting me.
+That and they're pointed at me because they're expecting me.
 
 [01:01:08] Art Bell:  
 Oh,
@@ -527,7 +527,7 @@ Oh,
 We drive for a better part of a half an hour.
 
 [01:01:11] Art Bell:  
-You're where? I mean, you're you're in Palestinian controlled territory. I assume.
+You're where? I mean, you're in Palestinian controlled territory. I assume.
 
 [01:01:15] Craig Winn:  
 Yes. Yeah. Once you cross the border, that's for the reason why the Mossad says, "Hey, we can't go with you. There is nothing."
@@ -593,7 +593,7 @@ Yes.
 And that reminds me of this. I mean, that that seems that way. They just want us dead. Well, how come?
 
 [01:07:22] Craig Winn:  
-Yes, and there's there are two very different answers depending on which group you ask. And since we're we're going to migrate to a discussion of Iraq. I'd like to to express the the difference depending if they are a religious terrorist or a political terrorist, and they are, they are different.
+Yes, and there's there are two very different answers depending on which group you ask. And since we're going to migrate to a discussion of Iraq. I'd like to to express the difference depending if they are a religious terrorist or a political terrorist, and they are, they are different.
 
 [01:07:40] Art Bell:  
 Okay.
@@ -704,7 +704,7 @@ Right. Did you know enough about Islam at that point to understand that you were
 I I did, and and unfortunately, my what I knew was that I was not hearing perversions in the the quotes. What I expected to hear was.
 
 [01:15:56] Art Bell:  
-Oh really? No, that's a very important point. You're, you're saying that what you were quoted is no perversion, meaning, and that said, in the American press, you always you hear that everywhere. There's an Islamic specialist on. They will say, well, this is all because of perversion of belief, and so there's a big difference from what you're saying. You're saying, oh no, no, no, no, it's not a perversion in belief. This is what was written.
+Oh really? No, that's a very important point. You're saying that what you were quoted is no perversion, meaning, and that said, in the American press, you always you hear that everywhere. There's an Islamic specialist on. They will say, well, this is all because of perversion of belief, and so there's a big difference from what you're saying. You're saying, oh no, no, no, no, it's not a perversion in belief. This is what was written.
 
 [01:16:20] Craig Winn:  
 There is no truth that I could convey to you and your audience more important than that one. I expected them to quote someone like Qutb, who's an Egyptian scholar who whose writings became the foundation for the Muslim Brotherhood, and was the first Islamist to do something that hadn't been done in many many centuries, which was to target non-Muslims, because the Wahhabis, for example, have always targeted good Muslims, have targeted bad Muslims, and so I expected them to quote the writings of Qutb, who's the kind of the Martin Luther of the modern Islamist jihadist movement, if you will. They did not do that. They quoted directly out of their scriptures, and they quoted them correctly. And not only did they quote them correctly. They didn't take them out of context, and they didn't cherry pick the bad ones from a sea of good ones. That's the single most important thing that I can tell you, and that is profound for many reasons. One of those reasons is that means that the president of the United States is lying to us. That means that he sent in troops to combat an enemy that he is denying the nature of. That means that the American media will propagate a lie to the American people, willfully, knowingly, and that means that we are being killed by people who believe that doing so is a service to their God.
@@ -980,7 +980,7 @@ They're mercenaries. They're doing it for the money.
 Yes,
 
 [01:40:26] Craig Winn:  
-And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a a a facility that's out in the middle of the desert versus trying trying to to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
+And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
 
 [01:40:57] Art Bell:  
 All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
@@ -998,7 +998,7 @@ It's directly from the the Fahd family.
 Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around.
 
 [01:41:36] Craig Winn:  
-You know what's amazing is the 28 pages that came out of the the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
+You know what's amazing is the 28 pages that came out of the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
 
 [01:41:55] Art Bell:  
 Well, then let's see what you're saying about this war. I I never did properly understand the reason for the war because, well, we still don't have the weapons of mass destruction but that aside, you'd have to prove that they intended to use them on us before I would think you'd risk American lives so that couldn't be the reason
@@ -1010,7 +1010,7 @@ Correct.
 Gee, what could be the reason? Well, maybe you just stated it you just you think we did the right thing and did it the wrong way or something no no no yeah but we do have control of the oil fields there right
 
 [01:42:25] Craig Winn:  
-We we do and and unfortunately we are not redirecting the the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to, to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
+We we do and and unfortunately we are not redirecting the the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to, to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
 
 [01:43:19] Art Bell:  
 It is,
@@ -1046,7 +1046,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 That is the number line up, everybody. They're a little different when I'm here, obviously, and I am Art Bell for George Noory. Good evening, Craig Winn is here. You know the one. The one thing I really would like to understand about this war is why we did it, and if there was no clear and present danger of those weapons being used against us, in fact, we might not even have them. We haven't found them yet. Then if it wasn't clear and present danger, what other reasons might we have for going to war? In other words, why did we do it?
 
 [01:48:38] Art Bell:  
-I'd really like to know the answer to that question. I have a feeling Craig will have it. We'll probe in a moment. Always seemed to me if we were going to go after a nation because of weapons of mass destruction, then how come we're not attacking North Korea? Huh? I mean, they're they're about to declare themselves a nuclear nation. They've been I don't know how many bombs they have, but a bunch. Iran, gee, they they might have some bombs. Syria's probably working on it. I mean, there's all kinds of nasty people around. Lots of reasons to invade countries, if that's the reason. So that it's like that can't be the reason either. So it's not clear and present danger. No weapons of mass destruction yet. I honest honestly, I want to understand why we had this war, Craig.
+I'd really like to know the answer to that question. I have a feeling Craig will have it. We'll probe in a moment. Always seemed to me if we were going to go after a nation because of weapons of mass destruction, then how come we're not attacking North Korea? Huh? I mean, they're about to declare themselves a nuclear nation. They've been I don't know how many bombs they have, but a bunch. Iran, gee, they they might have some bombs. Syria's probably working on it. I mean, there's all kinds of nasty people around. Lots of reasons to invade countries, if that's the reason. So that it's like that can't be the reason either. So it's not clear and present danger. No weapons of mass destruction yet. I honest honestly, I want to understand why we had this war, Craig.
 
 [01:49:30] Craig Winn:  
 Well, there are four reasons for using a nation's military. Three of them are just; one of them is not. We've talked about one of the just motivations. Can we talk about the other two just motivations before we talk about, in my opinion, why we actually went into Iraq, which is the fourth choice?
@@ -1070,7 +1070,7 @@ Well, sure,
 It's a real smart thing for us to go and attack the Japanese. Now we were attacked on 9/11, but that does not mean you go off and attack somebody who was not responsible for 9/11. Iraq was not responsible for nine eleven.
 
 [01:50:21] Craig Winn:  
-Okay, so that's the second reason. The the third reason is something that we as a nation have a tendency to lose sight of, and is the justification we're using here, but incorrectly, which is there are times when when a defenseless group of people are tyrannized to the point where millions are dying at the hands of some despot.
+Okay, so that's the second reason. The third reason is something that we as a nation have a tendency to lose sight of, and is the justification we're using here, but incorrectly, which is there are times when when a defenseless group of people are tyrannized to the point where millions are dying at the hands of some despot.
 
 [01:50:41] Art Bell:  
 Well, you know it happens all over the world. Look, it happened in Africa. It happened in Cambodia. We should have gone trooping into Cambodia if that's the case. When
@@ -1151,7 +1151,7 @@ Not this one.
 Well, we did spend a lot of money for defense, but unfortunately,
 
 [01:54:39] Craig Winn:  
-The reason why this one is not is that the nation now is is under the the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending 400 billion dollars in Iraq. 400 billion dollars in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
+The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending 400 billion dollars in Iraq. 400 billion dollars in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
 
 [01:55:22] Art Bell:  
 No, I mean the point.
@@ -1193,13 +1193,13 @@ In Vietnam, we were in a in a game we could not win. We by the way, we went into
 That's right.
 
 [01:57:13] Craig Winn:  
-That's that's how Congress approved Johnson sending in the troops. That did not occur. It was a lie. Just like it's a lie to say that this invading Iraq is a war on terrorism, because Saddam Hussein had nothing to do with 9/11. Nothing. Al Qaeda.
+That's how Congress approved Johnson sending in the troops. That did not occur. It was a lie. Just like it's a lie to say that this invading Iraq is a war on terrorism, because Saddam Hussein had nothing to do with 9/11. Nothing. Al Qaeda.
 
 [01:57:26] Art Bell:  
 So you mean that was a lie that wasn't justified by the falling dominoes?
 
 [01:57:29] Craig Winn:  
-It was an absolute lie. Matter of fact, Al Qaeda wasn't directly responsible for nine eleven. They were only indirectly responsible. nine eleven was conceived in the al-Quds Mosque in Hamburg, Germany. That's where it was conceived. That's where it was staffed, and that's where it was financed. Al Qaeda was only one of dozens of these fundamentalist Islamic organizations that took credit for it. So we did the wrong thing. In fact, when we went into Afghanistan to pound the Taliban and Al Qaeda, we were we did the worst possible thing we could we could I could even imagine. We pushed the the fundamentalist Islamists. These are the people that really know their Hadith and their Quran, know it like I do, but unfortunately haven't rejected it. We pushed them out of Afghanistan into Pakistan, where they are stronger today by every account. In fact, you see it on the news every day. They're stronger today than they ever were, and Pakistan is the only Islamic nation that currently has the atomic bomb. They're a one assassin's bullet from having a fission bomb, and they'll use it. Talk about dumb.
+It was an absolute lie. Matter of fact, Al Qaeda wasn't directly responsible for nine eleven. They were only indirectly responsible. nine eleven was conceived in the al-Quds Mosque in Hamburg, Germany. That's where it was conceived. That's where it was staffed, and that's where it was financed. Al Qaeda was only one of dozens of these fundamentalist Islamic organizations that took credit for it. So we did the wrong thing. In fact, when we went into Afghanistan to pound the Taliban and Al Qaeda, we were we did the worst possible thing we could we could I could even imagine. We pushed the fundamentalist Islamists. These are the people that really know their Hadith and their Quran, know it like I do, but unfortunately haven't rejected it. We pushed them out of Afghanistan into Pakistan, where they are stronger today by every account. In fact, you see it on the news every day. They're stronger today than they ever were, and Pakistan is the only Islamic nation that currently has the atomic bomb. They're a one assassin's bullet from having a fission bomb, and they'll use it. Talk about dumb.
 
 [01:58:36] Art Bell:  
 Is it your view that they will use it on us, and that that will happen?
@@ -1211,7 +1211,7 @@ Yes. In fact, when I talk with the Mossad, they they believe as I do that it's a
 Yeah, isn't a dirty bomb the most likely?
 
 [01:59:10] Craig Winn:  
-Well, the dirty bomb is the easiest, and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's, it's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
+Well, the dirty bomb is the easiest, and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
 
 [01:59:27] Art Bell:  
 Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, "Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
@@ -1229,7 +1229,7 @@ Refined, yes, into the fuel.
 If you have the science,
 
 [02:00:34] Craig Winn:  
-Yes, but but the the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. The shorter the half-life, the more lethal the material. Strontium-90, cobalt-60, are great examples. One has a five-year half-life. The other is a 25-year half-life. If you were to take a coffee can size container of those two ingredients, which are very easy to come by. In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
+Yes, but but the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. The shorter the half-life, the more lethal the material. Strontium-90, cobalt-60, are great examples. One has a five-year half-life. The other is a 25-year half-life. If you were to take a coffee can size container of those two ingredients, which are very easy to come by. In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
 
 [02:01:38] Art Bell:  
 Sure.
@@ -1262,13 +1262,13 @@ Device. Right, get it 200 feet in the air and then let it explode. It's over.
 Yeah, this is what Americans need to understand. Instead of listening to these people who say dirty bomb would be not would be a terrible event, but not a really horrible event, they're wrong, aren't they?
 
 [02:02:34] Craig Winn:  
-They are wrong. They're they're talking about ingredients that are used in medical research, and that's not what they're going to use. They're going to use the daughter products
+They are wrong. They're talking about ingredients that are used in medical research, and that's not what they're going to use. They're going to use the daughter products
 
 [02:02:43] Art Bell:  
 Sure.
 
 [02:02:45] Craig Winn:  
-Of nuclear power plants, and they're not going to steal it. Although it's easy to steal it from America, we've had 1,000 thefts in the last five years. They're going to steal it principally from the the refineries in places like Iran.
+Of nuclear power plants, and they're not going to steal it. Although it's easy to steal it from America, we've had 1,000 thefts in the last five years. They're going to steal it principally from the refineries in places like Iran.
 
 [02:02:58] Art Bell:  
 Well, there was once a day in the world when you could say to yourself nobody'd be crazy enough to do that because it'd be suicidal.
@@ -1283,7 +1283,7 @@ But those days are long gone.
 You know, Art, the reason that we had the nuclear standoff with the Russians, we called that MAD, didn't we? Mutually assured destruction.
 
 [02:03:13] Art Bell:  
-That's that's right.
+That's right.
 
 [02:03:13] Craig Winn:  
 You know the reason that MAD worked?
@@ -1304,7 +1304,7 @@ Thank you. There wasn't the Russians weren't. There was no part of communism tha
 Yes, correct. And by the way, maybe you can settle that for us. We once heard a number, a specific number, with regard to the virgins one would potentially acquire going as a martyr. What is that number?
 
 [02:03:44] Craig Winn:  
-Okay. The the first of all, it's what's become a a comic routine to talk about the the seventy two virgins.
+Okay. The the first of all, it's what's become a comic routine to talk about the the seventy two virgins.
 
 [02:03:50] Art Bell:  
 Yeah, it is.
@@ -1316,7 +1316,7 @@ It is, but no, no, no, no. It is not seventy two.
 It would seem so wasteful.
 
 [02:03:55] Craig Winn:  
-The the fact is that the Quran itself is is the place where the virgins are described. The in the Mecca surahs, Muhammad goes to great lengths to talk about how every martyr is going to get multiple virgins. He doesn't specify the number. Multiple virgins. They're perpetual virgins, by the way. They grow a new growth after they've been conquered, and that the rivers flow with wine. Now it's kind of interesting. Why would the reward in paradise be what Islam prohibits on earth?
+The fact is that the Quran itself is is the place where the virgins are described. The in the Mecca surahs, Muhammad goes to great lengths to talk about how every martyr is going to get multiple virgins. He doesn't specify the number. Multiple virgins. They're perpetual virgins, by the way. They grow a new growth after they've been conquered, and that the rivers flow with wine. Now it's kind of interesting. Why would the reward in paradise be what Islam prohibits on earth?
 
 [02:04:22] Art Bell:  
 Going to have to I'm going to have to consider the the phrase perpetual virgin anyway. That just doesn't seem to work.
@@ -1358,7 +1358,7 @@ Well, I think that Homeland Security is actually counterproductive. What Homelan
 But isn't that always the trade-off? Right. I mean, it's freedom for safety, right?
 
 [02:06:34] Craig Winn:  
-No. As a matter of fact, it should be exactly the the opposite.
+No. As a matter of fact, it should be exactly the opposite.
 
 [02:06:37] Art Bell:  
 Well, I know, but I'm saying...
@@ -1490,7 +1490,7 @@ Which when you do that, you always lose the high moral ground, and you manufactu
 Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you you believe that basically is utter nonsense.
 
 [02:16:49] Craig Winn:  
-No, I've I've asked the terrorists themselves why they kill us, and I've spent ten thousand hours researching the the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.
+No, I've asked the terrorists themselves why they kill us, and I've spent ten thousand hours researching the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.
 
 [02:17:01] Art Bell:  
 Appreciate that. East of the Rockies, you're on the air with Craig Winn. Good morning.
@@ -1544,7 +1544,7 @@ Yeah.
 Well, look.
 
 [02:19:19] Art Bell:  
-Well, that's important, caller. I mean, come on, that's important. You're you're suggesting something which I thought was interesting, but these people don't negotiate; they they kill.
+Well, that's important, caller. I mean, come on, that's important. You're suggesting something which I thought was interesting, but these people don't negotiate; they they kill.
 
 [02:19:27] Caller 9 (Michael):  
 They do negotiate. I I know friends who negotiate with them in this manner. Christian friends who do it this way, women who will not even wear sleeves on their dresses for their own husbands in the United States will go into Palestine dressing the way their women dress in order to be able to make a statement for peace for their Christian peace movement.
@@ -1583,7 +1583,7 @@ Yes. Now, also one of the things that's interesting is the Quran orders Muslims 
 So the religious summit idea is a non-starter.
 
 [02:22:21] Craig Winn:  
-It's a non-starter. Gotcha. The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the the drive, the control mechanism of the religion. It's kind of like a bad Nazi. And in fact,
+It's a non-starter. Gotcha. The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the drive, the control mechanism of the religion. It's kind of like a bad Nazi. And in fact,
 
 [02:22:37] Art Bell:  
 Actually, the participants probably would have a jihad declared against them.
@@ -1748,7 +1748,7 @@ I'm not a Muslim.
 Well, we all know they're going after both Muslim and non-Muslim. Well,
 
 [02:35:07] Craig Winn:  
-You know the the the bottom line is what I'm doing. I recognize puts my life at risk.
+You know the bottom line is what I'm doing. I recognize puts my life at risk.
 
 [02:35:14] Art Bell:  
 Exactly.
@@ -1811,7 +1811,7 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their their their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their their their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.
@@ -1847,7 +1847,7 @@ Yeah, I have no preconceived notions when I went over. I went over to find the t
 Craig, why should we not imagine that you were predisposed because of your own religious point of view?
 
 [02:39:05] Craig Winn:  
-Well, certainly. First, I'm not religious at all. I have a relationship with the with the Creator. That's that's really all that.
+Well, certainly. First, I'm not religious at all. I have a relationship with the with the Creator. That's really all that.
 
 [02:39:12] Art Bell:  
 Whatever it is,
@@ -1928,7 +1928,7 @@ What happens is that the that about two thirds of the Quran is based upon a twis
 So you don't you're not you're no friend of religion, huh?
 
 [02:42:18] Craig Winn:  
-No, I'm no friend of religion. I think religion has has done a lot to harm man. But you know, for the the atheist listening out there, the the religions of man, communism has killed more people in the last hundred years than any of the false religions have. I believe that the the Bible is is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
+No, I'm no friend of religion. I think religion has has done a lot to harm man. But you know, for the atheist listening out there, the religions of man, communism has killed more people in the last hundred years than any of the false religions have. I believe that the the Bible is is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
 
 [02:42:57] Art Bell:  
 Do you think all of this prophecy is accurate?
@@ -1973,7 +1973,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.
@@ -1982,7 +1982,7 @@ What is this fourth political reason you mentioned? My radio faded out while ago
 There was a real reason we went. Number four. You want to reiterate, Craig?
 
 [02:46:07] Craig Winn:  
-Yeah. Yes. The the fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
+Yeah. Yes. The fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
 
 [02:46:29] Art Bell:  
 All right. I want to give you a chance because we're at the end of the program to to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?

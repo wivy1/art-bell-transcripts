@@ -1058,7 +1058,7 @@ Exactly.
 Right. Exactly. That's going to be a war, and and you know, if you get the wrong parties involved in a war, then you've got a nuclear exchange, and then who knows, Peter?
 
 [01:15:45] Peter Ward:  
-Well, that's that's the horrifying point of view, and again, it was always the Cold War and just ideology that put us at risk between we and the Russians, which you and I suffered through all those forty, fifty years of Cold War. And it's funny now that it might be climate that puts us in the same sort of danger.
+Well, that's the horrifying point of view, and again, it was always the Cold War and just ideology that put us at risk between we and the Russians, which you and I suffered through all those forty, fifty years of Cold War. And it's funny now that it might be climate that puts us in the same sort of danger.
 
 [01:16:02] Art Bell:  
 Yeah. Well, I mean, your scenario assumed, then the rest of it seems quite probable, doesn't it?
@@ -1736,7 +1736,7 @@ Never see it coming. All of a sudden, you wake up and you have this destroyed ci
 I don't. Well, because you don't know who sent this, I'm trying to imagine that actually occurring. Because you don't know who fired the missile that you suspect, you couldn't just willy nilly dispatch a couple of ICBMs and destroy some of your most unfavorite people. Or could you?
 
 [02:02:12] Peter Ward:  
-Or could you? The pressure was certainly on to do something. If you're a leader who has to show decisiveness, we've been attacked. We've been attacked. I mean, that's that's what it would be. Do something quickly. Certainly, the military would go to full-scale alert, and then you always have a greater problem than a further accident. You know, it's going to be provocation. Somebody does something. Somebody does something, and so it is a dangerous scenario, and it is a totally natural scenario.
+Or could you? The pressure was certainly on to do something. If you're a leader who has to show decisiveness, we've been attacked. We've been attacked. I mean, that's what it would be. Do something quickly. Certainly, the military would go to full-scale alert, and then you always have a greater problem than a further accident. You know, it's going to be provocation. Somebody does something. Somebody does something, and so it is a dangerous scenario, and it is a totally natural scenario.
 
 [02:02:38] Art Bell:  
 Huh.
@@ -2375,7 +2375,7 @@ I don't think he's wrong at all.
 You can take this stuff and just put it into the existing trucks, the diesel trucks that are roaring across at a giant rate, not only here but in China as well, with no conversion whatsoever, just take this bio product, put it in the tank, and go. That's it. There's no magic beyond that. It'd be a boon for the farmers and a boon for us. I don't see why we don't do it.
 
 [02:44:28] Peter Ward:  
-Well, the reason we may not be, and I get, I don't know, but I'm, I'm curious as to what the emissions of that stuff will be. Again, we're regulated to the point now that we have to have highly refined gasoline, and this stuff just may not be refined to the point. You may actually have more emissions coming out of the.
+Well, the reason we may not be, and I get, I don't know, but I'm curious as to what the emissions of that stuff will be. Again, we're regulated to the point now that we have to have highly refined gasoline, and this stuff just may not be refined to the point. You may actually have more emissions coming out of the.
 
 [02:44:45] Art Bell:  
 I don't think that's true. I can't say.

@@ -946,7 +946,7 @@ Pretty politically incorrect, Curtis.
 Yeah, I'm wondering if our secondhand smoke-they're going to say-caused the frogs to do what they're doing now.
 
 [00:56:41] Art Bell:  
-No, you-you've hit it. They'll blame it on the smokers.
+No, you've hit it. They'll blame it on the smokers.
 
 [00:56:45] Caller 15 (Curtis):  
 The
@@ -2711,7 +2711,7 @@ Well, all right.
 I hope your wife is doing well. I'm asthmatic myself. I've lived with it all my life, but she'll make it.
 
 [02:17:41] Art Bell:  
-Ah, she'll make it, sir. Thank you. She's going through real hell right now. And it it it's kind of it kind of comes and goes. It it's really bad for a while, and then we think it's getting better, and then the attack comes back, and it's just horrible, horrible. East of the Rockies, you're on the air, hi. Hello there.
+Ah, she'll make it, sir. Thank you. She's going through real hell right now. And it it it's kind of it kind of comes and goes. It's really bad for a while, and then we think it's getting better, and then the attack comes back, and it's just horrible, horrible. East of the Rockies, you're on the air, hi. Hello there.
 
 [02:18:07] Caller 40:  
 Hello. Hello. Yes, Art?
@@ -2720,7 +2720,7 @@ Hello. Hello. Yes, Art?
 Yes, that's me. All right.
 
 [02:18:13] Caller 40:  
-All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. great show. Every time I listen to Ed Dames, I I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. but then this this thing with the biological stuff and the deformed babies and and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
+All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. great show. Every time I listen to Ed Dames, I I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. but then this thing with the biological stuff and the deformed babies and and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
 
 [02:18:55] Art Bell:  
 It was a reasonable scenario.
@@ -2749,7 +2749,7 @@ Going to
 Do what my conscience dictates, as I'm sure you are.
 
 [02:22:06] Caller 41 (Jack):  
-Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I oh me either. Okay, and I don't believe in everything that the Libertarian Party dictates. But get over your hang up on drugs. Get over your hang up on on immigrants.
+Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I oh me either. Okay, and I don't believe in everything that the Libertarian Party dictates. But get over your hang up on drugs. Get over your hang up on immigrants.
 
 [02:22:26] Art Bell:  
 Ah, sir. it's gonna. Don't tell me what to do.

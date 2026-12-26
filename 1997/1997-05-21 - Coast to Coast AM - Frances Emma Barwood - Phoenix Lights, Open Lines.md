@@ -104,7 +104,7 @@ I feel the same way, exactly the same way. And if it does, at least you've been 
 Well, let me tell you the rest of the story. Is I'm under attack of a recall. I didn't have anything to do with this thing, but it was because of a zoning case, and they accused the city of hiding things. And I said no, the city wouldn't do that. And you know, we when we voted on it, there was no opposition. And I really, I truly believe that. Until I was called as a witness for a group that was suing the city on another issue, and during the time I was giving a deposition, they had asked me a particular question, and I said, "Oh no, because we didn't know about that, you know, mid '95." And they put a letter in front of me that was from our mayor to the head of this company back four months before we voted on it, saying exactly where it was going to go and everything, and not CC to anybody. It was a personal letter, and they pulled it out of the you know the truth in open law, whatever it is, and I at that point, I was furious, and that was kind of the straw that broke the camel's back. I just felt, you know, that was extremely dishonest on the mayor's part. He could have said right at the beginning, "Well, yes, I knew about this ahead of time," but he didn't.
 
 [00:13:05] Art Bell:  
-So, in other words, you're under recall because you voted affirmatively without the knowledge of this this letter. Is that correct?
+So, in other words, you're under recall because you voted affirmatively without the knowledge of this letter. Is that correct?
 
 [00:13:16] Frances Emma Barwood:  
 That's correct.
@@ -140,7 +140,7 @@ That is correct. It's in our village core, right, uh, right north of me.
 Yeah, I see. I see. Well, so you've already got some pretty tough fights you're fighting.
 
 [00:14:59] Frances Emma Barwood:  
-Well, and there's there's a little bit more to that too. As some of the people that jumped onto this recall, are people that were angry at me for other reasons. I am very pro-gun for law-abiding citizens.
+Well, and there's a little bit more to that too. As some of the people that jumped onto this recall, are people that were angry at me for other reasons. I am very pro-gun for law-abiding citizens.
 
 [00:15:12] Art Bell:  
 So am I.
@@ -191,7 +191,7 @@ Right.
 And there's a lot of people that feel that you know we need more laws and we need government to protect us, and you know, and I feel just the opposite. People need to take responsibility for their own actions. So you know, I'm I am not shy, and it it causes me some grief from time to time. But I sleep well.
 
 [00:17:23] Art Bell:  
-I understand, and that's that's really what counts in the end. You've got to be able to sleep well, and I I feel exactly the same way. I would describe myself as a fiscal conservative, politically somewhat of a mixture, with an awful lot of libertarian thrown in.
+I understand, and that's really what counts in the end. You've got to be able to sleep well, and I I feel exactly the same way. I would describe myself as a fiscal conservative, politically somewhat of a mixture, with an awful lot of libertarian thrown in.
 
 [00:17:39] Frances Emma Barwood:  
 And that's kind of where I'm at, and that's what gets me in some trouble too.
@@ -1898,7 +1898,7 @@ Yeah.
 And conduct unbecoming an officer.
 
 [02:11:07] Art Bell:  
-Oh, that'll that'll get you bad conduct.
+Oh, that'll get you bad conduct.
 
 [02:11:10] Caller 16 (John):  
 And she also says that she has a child from a lieutenant. Actually, it's a major, major in the in the Air Force, who has her baby, and she's not being charged with adultery.
@@ -2468,7 +2468,7 @@ That's true. That's true.
 That's the most disgusting thing I've heard from you yet. I mean, this really tops it all.
 
 [02:40:36] Caller 25 (J.C.):  
-Well, of course they're your familiars. They're-they're used in witchcraft, and what they do is they go out and they enthrall people.
+Well, of course they're your familiars. They're used in witchcraft, and what they do is they go out and they enthrall people.
 
 [02:40:42] Art Bell:  
 Oh, so now you're saying that cats are evil? Is that right?
@@ -2543,7 +2543,7 @@ Take away our guns so they can send us in like just like it happened in Tiananme
 Anybody who shoots cats with a pellet gun ought to have the gun taken away.
 
 [02:42:54] Caller 25 (J.C.):  
-No, you see, you're the one who's who's behind the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
+No, you see, you're the one who's behind the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
 
 [02:43:04] Art Bell:  
 They are. I know.
@@ -2725,7 +2725,7 @@ All of these militia programs on the air.
 That's correct.
 
 [02:48:35] Caller 26 (Don):  
-And it's really, you know, not not that I subscribe to any of that, but it's it's really very interesting because that it's like that gives a person with their own ears a chance to hear a lot of the behind the scenes goings on.
+And it's really, you know, not not that I subscribe to any of that, but it's really very interesting because that it's like that gives a person with their own ears a chance to hear a lot of the behind the scenes goings on.
 
 [02:48:50] Art Bell:  
 Right. No, you are precisely correct. It is like a subculture, and a lot of it, frankly, is baloney. There's a lot of there's some germs of truth that are in there, but a lot of it's alarmist baloney as well. So it's a great mixture, and it's got its place, and its place is on shortwave. Right.
@@ -3022,7 +3022,7 @@ And
 I was just, you know, I was like, you know, it's the government. You know, a lot of these discs people are seeing in Mexico. You know, it's not far from from you know Area 51. You know, I think it's the big scam.
 
 [03:03:52] Art Bell:  
-Well, it's something, sir. I don't know what, but it's definitely something. It's not nothing. There's something really going on, and I, I'm getting a little frustrated with the whole thing. That's why I had this very nice city council member on from Phoenix earlier. People like that are not just doing this for attention. This woman is getting clobbered. She's asking legitimate questions about a craft that hovered above a major U.S. city with two million people in the area for a substantial amount of time, and they're laughing at her. That kind of makes me angry.
+Well, it's something, sir. I don't know what, but it's definitely something. It's not nothing. There's something really going on, and I'm getting a little frustrated with the whole thing. That's why I had this very nice city council member on from Phoenix earlier. People like that are not just doing this for attention. This woman is getting clobbered. She's asking legitimate questions about a craft that hovered above a major U.S. city with two million people in the area for a substantial amount of time, and they're laughing at her. That kind of makes me angry.
 
 [03:04:30] Caller 29 (Super Dave):  
 Right.
@@ -3252,7 +3252,7 @@ With telepathy.
 Mhm.
 
 [03:15:23] Art Bell:  
-And I, I've got this wild cat of mine called Comet, and Comet is still pretty much a wild thing. But I can sit calmly by Comet and meditate and try and communicate with him, and even without touching him, he will start purring.
+And I've got this wild cat of mine called Comet, and Comet is still pretty much a wild thing. But I can sit calmly by Comet and meditate and try and communicate with him, and even without touching him, he will start purring.
 
 [03:15:40] Caller 31:  
 Mhm.
@@ -3294,7 +3294,7 @@ No, you're the first one. but I would imagine if the planet had an aura, which I
 It is. It's not the normal waviness of it. You know how an aurora is, the waviness of the aurora.
 
 [03:17:42] Art Bell:  
-Life on on this planet, my dear, is becoming a little jagged.
+Life on this planet, my dear, is becoming a little jagged.
 
 [03:17:46] Caller 31:  
 Wavy.

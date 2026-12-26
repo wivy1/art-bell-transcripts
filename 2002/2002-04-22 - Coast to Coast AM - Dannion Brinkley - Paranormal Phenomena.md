@@ -199,7 +199,7 @@ Yeah, but I mean, no matter what happens to you, you begin to reflect on your li
 Well, when it all began, you're talking about a Type A personality, tough guy. I mean, and built his whole life on how much, how much he thought he could intimidate people, and his religion was, you know, whatever anybody hired me to do at that particular time in my life.
 
 [00:14:56] Art Bell:  
-That's that's a religion for some people.
+That's a religion for some people.
 
 [00:14:57] Dannion Brinkley:  
 Absolutely. You know, I think it's adrenaline rush, and it's that sense of whatever it is that makes you think you a man and all that kind of garbage.
@@ -540,7 +540,7 @@ My mindset was locking and loading. I was trying to find a position. Where was m
 So then you weren't viewing your own body, you weren't viewing the. No,
 
 [00:34:37] Dannion Brinkley:  
-I don't know where it was, blue-gray, dark, and it had this this tingling sensation like static electricity.
+I don't know where it was, blue-gray, dark, and it had this tingling sensation like static electricity.
 
 [00:34:43] Art Bell:  
 Was it like you were floating?
@@ -1752,7 +1752,7 @@ Eight eight two five five. East of the Rockies at 1-800-825-5033. First time cal
 Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, "Well, I guess you better come see me because I think this is it." And I did. I went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
 
 [02:05:08] Art Bell:  
-Tell you a couple things I know about Dannion Brinkley. All right. In the years that I've known Dan, and that's quite a few now, all he's been doing is hospice work. In other words, Dan has been spending all his time with people who are dying. That's what he's done ever since I've known him. Now, I guess there may have been an interim period. I don't know. We'll find out in a minute. But that's that's what he's done. He spent all his time with the dying. He goes to veterans who are dying. He goes to people who are dying from all walks of life, particularly veterans. But that's what he's done with all of his time. He's ignored a lot of worldly things, like the IRS. Right, Dan.
+Tell you a couple things I know about Dannion Brinkley. All right. In the years that I've known Dan, and that's quite a few now, all he's been doing is hospice work. In other words, Dan has been spending all his time with people who are dying. That's what he's done ever since I've known him. Now, I guess there may have been an interim period. I don't know. We'll find out in a minute. But that's what he's done. He spent all his time with the dying. He goes to veterans who are dying. He goes to people who are dying from all walks of life, particularly veterans. But that's what he's done with all of his time. He's ignored a lot of worldly things, like the IRS. Right, Dan.
 
 [02:06:01] Dannion Brinkley:  
 Yeah, they even finally got an answering machine, Art.
@@ -1839,7 +1839,7 @@ Oh, because John knows me. You know what? Everybody, what do you laugh for? Peop
 Wow.
 
 [02:13:04] Dannion Brinkley:  
-I mean, here it is. Here's here's all 260 pages filled out and ready. So.
+I mean, here it is. Here's all 260 pages filled out and ready. So.
 
 [02:13:10] Art Bell:  
 I know you're pursuing exactly what you were told to pursue. Yeah. I remember one day being with you, Dan, and a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, " Well, what the hell are they going to do to me? Kill me? I mean, kill me?"
@@ -2097,7 +2097,7 @@ Yeah, and you know what? I'll tell everybody in the audience. Being with you at 
 I do it to everybody, but I don't mean to, Art.
 
 [02:36:39] Art Bell:  
-It's, it's, it's like you can take Dannion.
+It's like you can take Dannion.
 
 [02:36:42] Dannion Brinkley:  
 Only

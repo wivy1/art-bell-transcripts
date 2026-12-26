@@ -62,7 +62,7 @@ Two of them reported a very barely audible hum. One of the police officers actua
 So, I'm sure you've done some calculations, or somebody did. How fast would it have been going?
 
 [00:07:47] Colm Kelleher:  
-That's that's in the thousands.
+That's in the thousands.
 
 [00:07:50] Art Bell:  
 The miles per hour.
@@ -70,7 +70,7 @@ The miles per hour.
 So from just loafing along at not a speed that aerodynamically would keep anything in the air to thousands of miles an hour in seconds.
 
 [00:08:01] Colm Kelleher:  
-That's that's right, and there was no no discernible increase or decrease in the lights, no no afterburn, no sound, nothing. It just, according to the police officer, it it appeared to be right beside him at one stage, and then the next time, next seconds, as he was talking on the on the walkie-talkie, it it was right across the sky. So he was just in mid-conversation when when they picked it up at the next. Oh
+That's right, and there was no no discernible increase or decrease in the lights, no no afterburn, no sound, nothing. It just, according to the police officer, it it appeared to be right beside him at one stage, and then the next time, next seconds, as he was talking on the on the walkie-talkie, it it was right across the sky. So he was just in mid-conversation when when they picked it up at the next. Oh
 
 [00:08:30] Art Bell:  
 Well, this is interesting because there is a kind of a mythology growing on the internet and everywhere about these triangular objects. I had my beautiful sighting, my almost third degree close encounter with mine. So I know they're up there. I have no question in my mind. I saw it. It was there. I could have thrown a rock at the damn thing. We've got them in our skies. People are saying, well, it's a blimp. You know that it's some sort of military blimp, but a blimp would not accelerate from floating speed to thousands of miles per hour instantly. Not any blimp I know of, anyway.
@@ -244,7 +244,7 @@ It acted exactly like something that seemed to be scanning the rancher or scanni
 Oh wow! This is not exactly the first report I've heard of small objects of this sort, but it's one of the first. I haven't heard a lot of this. Usually it's you know saucers or triangles, or but this is fairly new to even me, and I've heard a lot.
 
 [00:29:20] Colm Kelleher:  
-Yeah, well, the animals definitely reacted to it. It was it made them extremely nervous. And as I mentioned, this is an area that is host to multiple different types of craft. But this is the first time we've heard of something that's that's this small. That and as you mentioned, the usual types of craft we're talking about are either disc-shaped objects, dome shapes, or even cigar shapes.
+Yeah, well, the animals definitely reacted to it. It was it made them extremely nervous. And as I mentioned, this is an area that is host to multiple different types of craft. But this is the first time we've heard of something that's this small. That and as you mentioned, the usual types of craft we're talking about are either disc-shaped objects, dome shapes, or even cigar shapes.
 
 [00:29:48] Art Bell:  
 What we would describe as as a craft,
@@ -346,7 +346,7 @@ No.
 Well, that was another really very important case. I mean, trained observers who were just absolutely blown away, and I hear phones going like crazy in the background.
 
 [00:37:24] Colm Kelleher:  
-Well, that's that's the 24-hour hotline going.
+Well, that's the 24-hour hotline going.
 
 [00:37:27] Art Bell:  
 Yeah, going like crazy. All right, Colm, we will have you back on a regular basis to let us know what's going on. Those people that do report to you and become part of a big investigation, do they get special treatment in terms of when you found something out, going back to them and letting them know what you found?
@@ -1026,7 +1026,7 @@ All right, argument on your side again. By the way, you better go out and everyb
 Not not in all of my exploration of books on social and cultural anthropology, world religion. Nope. Here it's quote number twelve in my book. There is not a civilization known to us that did not have faith in God or gods.
 
 [01:29:21] Art Bell:  
-That's a strong argument. That's that's a terribly strong argument. And if God were the same God, why then the people down in the deep Amazon should be talking about Jesus and?
+That's a strong argument. That's a terribly strong argument. And if God were the same God, why then the people down in the deep Amazon should be talking about Jesus and?
 
 [01:29:34] Matthew Alper:  
 That's right. Why if there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
@@ -1140,7 +1140,7 @@ A misperception, an inherited misperception.
 All right.
 
 [01:41:22] Art Bell:  
-Matthew Alper is here with hard logic, and you know I would think that anybody who is a religious person, deeply religious, would not be afraid of what Matthew is saying. In fact, would read it, digest it, and come back at it with the same kind of logic that he expresses in his arguments. Those who are not afraid would do that. I realize that that that may cut out a large percentage of the population, but that's that's what I think people who are not afraid would do. Wouldn't you? Okay, Matthew Alper's book is called The God Part of the Brain, and if you are angry and you don't buy the book, then you're chicken. You know that's really what I think. I think that the real thinking people out there, the real people who would test what they think they believe, would read this book. You can get it now, finally, at `Amazon.com` and in you know the major bookstores and stuff like that. `Amazon.com` is a good deal because they give you 30% off, and you should buy quickly from them because I don't know how long they're going to be around. They're going to go broke given those kind of prices. You can also get my book, by the way, The Coming Global Superstorm in the same place at the same discount. That's Art Bell, me, and Whitley Strieber. That's another book you should read. Now I have a rule on my program. I've had it for 14 years of doing this program. People calling are not allowed to quote scripture. That's a hard, fast rule on this program. However, I'm the host of this program, and I can break it. And I have, on occasion, done so, and I'm about to do it again, for Matthew's sake. So, here it comes, Matthew. You ready?
+Matthew Alper is here with hard logic, and you know I would think that anybody who is a religious person, deeply religious, would not be afraid of what Matthew is saying. In fact, would read it, digest it, and come back at it with the same kind of logic that he expresses in his arguments. Those who are not afraid would do that. I realize that that that may cut out a large percentage of the population, but that's what I think people who are not afraid would do. Wouldn't you? Okay, Matthew Alper's book is called The God Part of the Brain, and if you are angry and you don't buy the book, then you're chicken. You know that's really what I think. I think that the real thinking people out there, the real people who would test what they think they believe, would read this book. You can get it now, finally, at `Amazon.com` and in you know the major bookstores and stuff like that. `Amazon.com` is a good deal because they give you 30% off, and you should buy quickly from them because I don't know how long they're going to be around. They're going to go broke given those kind of prices. You can also get my book, by the way, The Coming Global Superstorm in the same place at the same discount. That's Art Bell, me, and Whitley Strieber. That's another book you should read. Now I have a rule on my program. I've had it for 14 years of doing this program. People calling are not allowed to quote scripture. That's a hard, fast rule on this program. However, I'm the host of this program, and I can break it. And I have, on occasion, done so, and I'm about to do it again, for Matthew's sake. So, here it comes, Matthew. You ready?
 
 [01:43:25] Matthew Alper:  
 Teach me the word.
@@ -1248,7 +1248,7 @@ Would you add a chapter?
 What?
 
 [01:50:38] Art Bell:  
-No, that's that's a really serious, ethical. I add
+No, that's a really serious, ethical. I add
 
 [01:50:42] Matthew Alper:  
 A sequel.
@@ -1266,7 +1266,7 @@ Condemning
 The first book.
 
 [01:50:48] Art Bell:  
-All right. Here's another one. Art, your guest is full of it. He simply must not understand or ever heard of biblical prophecy. We're living it every day. Let me twist this around a little bit. Say, ask the obvious. I mean, there is the Bible. There are very ancient, well-documented scrolls that we can read that all indicate the man Jesus was here on Earth. Miracles occurred. This was reasonably well-documented. Yes, I know. Tell a line of people a secret, and it ends up different on the other end. But I mean, after all, there's there's a fair amount of support for the Bible. How do you deal with that question, Matthew?
+All right. Here's another one. Art, your guest is full of it. He simply must not understand or ever heard of biblical prophecy. We're living it every day. Let me twist this around a little bit. Say, ask the obvious. I mean, there is the Bible. There are very ancient, well-documented scrolls that we can read that all indicate the man Jesus was here on Earth. Miracles occurred. This was reasonably well-documented. Yes, I know. Tell a line of people a secret, and it ends up different on the other end. But I mean, after all, there's a fair amount of support for the Bible. How do you deal with that question, Matthew?
 
 [01:51:35] Matthew Alper:  
 Well, that that that's such an easy one to me. And first of all, when you say the Bible, it's a very presumptuous statement because it's presuming there's only one, and there's hundreds, there's thousands, and they've been around before the New Testament. I mean, there were people believing in a number of gods. There were civilizations created where they went to, you know, temple every day and prayed to a number of gods before there was a belief in a monotheistic god and b a holy Trinity with Jesus as its Messiah. So when we speak of the Bible, that's really just coming from the mindset of somebody who was raised in a Christian household and is convinced that the New Testament is the Bible and there is no other way. However, had that same person who wrote you that email or however or faxed you that letter been switched at birth and inadvertently raised as a Muslim, he'd send you that same fax, except he'd be preaching you the prophets of Muhammad and Allah, and he'd be telling you how can this person not accept the doctrine of Allah? Who is this man? Who is this infidel? So he's just he's just preaching his training, the way he was raised. That's that's religion is the cultural manifestation of the spiritual impulse, just like French is the linguistic you know manifest the cultural manifestation of one's linguistic impulse, or English or German or Russian, the same as you know Judaism, Christianity, Islam, Buddhism,
@@ -1569,7 +1569,7 @@ That the
 World is so complex that it can't be reduced. No, that's
 
 [02:14:00] Caller 2:  
-Not it. That's not it. Okay. Certain functions of a of a of a biological entity are need need certain like two or three at least, or maybe a thousand and of functioning things at one time to function, and therefore they could not have evolved. Each one of those things could not have evolved separately. That's the concept. Please, anybody on on the air who wants to really get into this, read Darwin's Black Box. Don't listen to this man.
+Not it. That's not it. Okay. Certain functions of a of a of a biological entity are need need certain like two or three at least, or maybe a thousand and of functioning things at one time to function, and therefore they could not have evolved. Each one of those things could not have evolved separately. That's the concept. Please, anybody on the air who wants to really get into this, read Darwin's Black Box. Don't listen to this man.
 
 [02:14:25] Art Bell:  
 All right. Well, how about both? I think this man makes a lot of sense, and I, for one, don't reject the concept that the thing that we regard as a miracle of complexity, all about us and within us, in fact, is not a product of evolution.

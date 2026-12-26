@@ -331,7 +331,7 @@ People aren't going to buy radio. The manufacturers aren't going to make special
 Well, they would if there was enough there and enough interest. They would.
 
 [00:19:14] Rodger Skinner:  
-That's debatable. That's that's really debatable.
+That's debatable. That's really debatable.
 
 [00:19:17] Art Bell:  
 Well,
@@ -1817,7 +1817,7 @@ Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about i
 [01:27:42] Pat Murphy:  
 I think I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.
 
-Now, there's there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for thirty, forty, fifty minutes. They're off the air. They're gone. So there's there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
+Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for thirty, forty, fifty minutes. They're off the air. They're gone. So there's there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
 
 [01:28:32] Art Bell:  
 That's well. There's some things I can't talk about. It can be done. Believe me, it can be done using channel single channel modulators and line amplifiers. And
@@ -2798,7 +2798,7 @@ Well, if it's from the top down, there's a good chance for it. Not for three kil
 I would say that would be the sticking point.
 
 [02:19:26] Art Bell:  
-Yeah. So it's it's sort of a shame that he hasn't broken that up into separate rulemaking possibilities. Anyway, I'll ask him about that. I've got several questions for you that are very relevant. Number one, please ask your guest Art how much radiated power can you generate now without a license?
+Yeah. So it's sort of a shame that he hasn't broken that up into separate rulemaking possibilities. Anyway, I'll ask him about that. I've got several questions for you that are very relevant. Number one, please ask your guest Art how much radiated power can you generate now without a license?
 
 [02:19:45] Pat Murphy:  
 Hundred milliwatts.
@@ -2995,7 +2995,7 @@ Yes,
 I see.
 
 [02:28:12] Pat Murphy:  
-Oh, there's even a Howard Stern Experience Station. There's a station called Voice of the Asylum, which is just complete lunacy. There's there's a station that keeps coming back every year, and no one. And I've been doing this for almost 20 years now, listening to pirates called the Crooked Man, and it's just a stream of consciousness that just makes you go, "What is this guy smoking?" But it's just funniest stuff I've ever heard.
+Oh, there's even a Howard Stern Experience Station. There's a station called Voice of the Asylum, which is just complete lunacy. There's a station that keeps coming back every year, and no one. And I've been doing this for almost 20 years now, listening to pirates called the Crooked Man, and it's just a stream of consciousness that just makes you go, "What is this guy smoking?" But it's just funniest stuff I've ever heard.
 
 [02:28:38] Art Bell:  
 Really,

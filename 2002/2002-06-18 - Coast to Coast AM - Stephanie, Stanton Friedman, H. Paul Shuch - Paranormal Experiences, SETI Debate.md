@@ -80,7 +80,7 @@ Yes,
 And so I just felt there was like an evil spirit in the statue, and then on a few other occasions, I was scared to death. So we just we threw it out, not in front of our building, but we walked a few blocks down. You know.
 
 [00:06:37] Art Bell:  
-All right, you're you're now 36 years old, huh?
+All right, you're now 36 years old, huh?
 
 [00:06:40] Stephanie:  
 Right.
@@ -742,7 +742,7 @@ Yeah, it's a very expensive. It's a $50,000 machine.
 Oh my God!
 
 [00:35:01] Caller 6:  
-Only certain of the you know physical therapy, sports injury offices have it. But find one of those, and I'm promising you, it'll it'll work a miracle for you. It helps for me.
+Only certain of the you know physical therapy, sports injury offices have it. But find one of those, and I'm promising you, it'll work a miracle for you. It helps for me.
 
 [00:35:12] Art Bell:  
 Appreciate the information, sir.
@@ -874,7 +874,7 @@ From falling
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:18] Art Bell:  
-It certainly is. This is going to be very interesting and engrossing, and it's a good thing because it will keep my mind off other things. You know, you would imagine, I kind of imagine that the SETI group and Dr. Stanton Friedman, who really is the father of what was discovered about Roswell, would have a whole lot in common, but not necessarily. They're they're both looking for life, but they really don't have a lot in common because one believes that life is here now and or has visited Earth, and the other thinks that we've got to be looking for it light years away. So they do have something in common, and yet they don't. So coming up in a moment, we will have a debate of sorts between Dr. Paul Shuch, also known as Dr. SETI, has been described as a cross between Tom Lehrer and Carl Sagan. Armed with a laptop computer and a classical guitar, he travels the world, making the search for life in space accessible to audiences as diverse as humanity itself. Since the formation of the nonprofit, membership supported SETI League in 1994. The doctor has served as its executive director, coordinating its science mission and delivering hundreds of SETI presentations to thousands of enthusiasts in dozens of countries on five continents and more than half the U.S. At college campuses, science centers, public lecture halls, and on TV and radio, Dr. SETI's unique mix of science and song seeks to educate as well as entertain. He compels the listener to contemplate a fundamental question, which has haunted humankind since we first realized that the points of light in the night-you know, those big points of light-are actually suns. Are we alone? that is a big question, isn't it? And then comes Stanton Friedman, who I'm sure is convinced we are not alone. He received his B.S. and M.S. degree in physics from the University of Chicago in 1955 and 1956, where Carl Sagan also was a classmate. See, they may have commonality there. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, and McDonnell Douglas on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission and fusion rockets, and nuclear power plants for space. Stan is the original civilian investigator on the Roswell incident. He co-authored *Crash at Corona*, and instigated the Unsolved Mysteries Roswell program. He was heavily involved in both the 1979 documentary UFOs Are Real, and the 1993 and 96 videos Flying Saucers Are Real. Stan has provided testimony to congressional hearings, appeared twice at the United Nations, pioneered many aspects of ufology, including Betty Hill's star map work, crashed saucers analysis, of the Delphos physical trace case, and challenges to the SETI. So coming up in just a moment, these two gentlemen head to head. All right, first, from way the heck up north and east comes Stanton Friedman. Stanton, are you there?
+It certainly is. This is going to be very interesting and engrossing, and it's a good thing because it will keep my mind off other things. You know, you would imagine, I kind of imagine that the SETI group and Dr. Stanton Friedman, who really is the father of what was discovered about Roswell, would have a whole lot in common, but not necessarily. They're both looking for life, but they really don't have a lot in common because one believes that life is here now and or has visited Earth, and the other thinks that we've got to be looking for it light years away. So they do have something in common, and yet they don't. So coming up in a moment, we will have a debate of sorts between Dr. Paul Shuch, also known as Dr. SETI, has been described as a cross between Tom Lehrer and Carl Sagan. Armed with a laptop computer and a classical guitar, he travels the world, making the search for life in space accessible to audiences as diverse as humanity itself. Since the formation of the nonprofit, membership supported SETI League in 1994. The doctor has served as its executive director, coordinating its science mission and delivering hundreds of SETI presentations to thousands of enthusiasts in dozens of countries on five continents and more than half the U.S. At college campuses, science centers, public lecture halls, and on TV and radio, Dr. SETI's unique mix of science and song seeks to educate as well as entertain. He compels the listener to contemplate a fundamental question, which has haunted humankind since we first realized that the points of light in the night-you know, those big points of light-are actually suns. Are we alone? that is a big question, isn't it? And then comes Stanton Friedman, who I'm sure is convinced we are not alone. He received his B.S. and M.S. degree in physics from the University of Chicago in 1955 and 1956, where Carl Sagan also was a classmate. See, they may have commonality there. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, and McDonnell Douglas on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission and fusion rockets, and nuclear power plants for space. Stan is the original civilian investigator on the Roswell incident. He co-authored *Crash at Corona*, and instigated the Unsolved Mysteries Roswell program. He was heavily involved in both the 1979 documentary UFOs Are Real, and the 1993 and 96 videos Flying Saucers Are Real. Stan has provided testimony to congressional hearings, appeared twice at the United Nations, pioneered many aspects of ufology, including Betty Hill's star map work, crashed saucers analysis, of the Delphos physical trace case, and challenges to the SETI. So coming up in just a moment, these two gentlemen head to head. All right, first, from way the heck up north and east comes Stanton Friedman. Stanton, are you there?
 
 [00:45:56] Stanton Friedman:  
 I'm here, Art.
@@ -940,7 +940,7 @@ Where do you disagree with them?
 For one thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for an eye blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5 cents per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
 
 [00:52:33] Art Bell:  
-That's that's a little interesting history about SETI, but it doesn't say where you disagree with him.
+That's a little interesting history about SETI, but it doesn't say where you disagree with him.
 
 [00:52:37] H. Paul Shuch:  
 Well, no, it does in a way because my organization is composed primarily of amateurs. The SETI Institute are very good scientists, and they have the training and the abilities, and also the mindset of professional radio astronomers.
@@ -1024,7 +1024,7 @@ But but Dr. What about his point that in another 50 years, in all likelihood, yo
 It's highly likely, Art, that the period of electromagnetic pollution that Earth is in right now is a very transitory period. No question about that.
 
 [00:59:34] Art Bell:  
-So then you you're not looking for a needle in a haystack. You're looking for a needle in a mountain of hay.
+So then you're not looking for a needle in a haystack. You're looking for a needle in a mountain of hay.
 
 [00:59:39] H. Paul Shuch:  
 Oh, that's a wonderful analogy. I like that very much. Sure. If you take any one civilization, the odds of it being at the electromagnetic communicative stage right now are slim. On the other hand, if you take enough billions of civilizations, and I think Stan and I both agree that the opportunity is very great for there to be billions of technological civilizations. Sure. If you take enough of them, all at different points along their developmental continuum,
@@ -1150,7 +1150,7 @@ You also said you haven't found anything yet.
 On the other hand, I will be the first to admit that governments lie. That's what governments do. That's what they're for. That's why we elect them. So certainly the possibility of cover-ups has occurred to us. One of the advantages that the SETI League has, being an international membership-supported nonprofit with 1,350 members in 62 countries, is if we do have any detections, with the level of cooperation and coordination between our members around the world through the internet and through amateur radio, it would be awfully hard for any one government to stifle our progress.
 
 [01:14:01] Stanton Friedman:  
-I would agree with that. They have stifled the progress with regard to ufology, and that's that's a key point here. And it's another one of my problems with General SETI, if you will, is that it ignores. the national security aspects of the reality of flying saucers, and there are very serious concerns. I mean, people act as if what we're talking about is a philosophical discussion. Isn't it exciting? There's other life out there. If they're coming here, what about their technology? How can we use it? Will our enemies learn to use their technology, alien technology, against us?
+I would agree with that. They have stifled the progress with regard to ufology, and that's a key point here. And it's another one of my problems with General SETI, if you will, is that it ignores. the national security aspects of the reality of flying saucers, and there are very serious concerns. I mean, people act as if what we're talking about is a philosophical discussion. Isn't it exciting? There's other life out there. If they're coming here, what about their technology? How can we use it? Will our enemies learn to use their technology, alien technology, against us?
 
 [01:14:38] Art Bell:  
 Stan,
@@ -1514,7 +1514,7 @@ Do you, Dr. Shuch, believe in God?
 I believe in a form of God. Now, I was raised Jewish, and I have a lot of trouble accepting the Old Testament God, the wrathful, vengeful God. My my vision of my supreme being is a little more gentle and a little bit more forgiving. But but
 
 [01:36:36] Art Bell:  
-So you're you're sort of a cherry picker then.
+So you're sort of a cherry picker then.
 
 [01:36:39] H. Paul Shuch:  
 Clearly, the universe has too much diversity not to have been developed through some sort of an orderly process.
@@ -1634,7 +1634,7 @@ Well, okay, in the spring. And I went back to try to find out. Well, where does 
 Well, no,
 
 [01:49:07] Stanton Friedman:  
-And we also, but we also found out, and here's here's the key thing, that those calculations were actually somewhat off. There are no residuals, as they say, differences between observation and measurement. The calculations weren't up to snuff, and we can do a much better job today. So, I am not at all convinced that there's a planet out there, and certainly not one that's going to bother us next year or the year after or anytime.
+And we also, but we also found out, and here's the key thing, that those calculations were actually somewhat off. There are no residuals, as they say, differences between observation and measurement. The calculations weren't up to snuff, and we can do a much better job today. So, I am not at all convinced that there's a planet out there, and certainly not one that's going to bother us next year or the year after or anytime.
 
 [01:49:36] Art Bell:  
 All right. Let me quickly read from abcnews dot com. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. This comes from two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long period comets that originate from an icy cloud of debris far, far beyond Pluto. "We were driven to this by rejecting everything else we could think of," according to the University of Louisiana physicist Daniel Whitmire.
@@ -1745,7 +1745,7 @@ Then, right. This is our intention. This is not the sort of thing we would want 
 And if our government were to come to you before all the emails went out, somehow they found out just before all the emails went out, and they came to you and they said, "Look, doctor, you've you've made a great find. This is something we've known about for years. This is an absolute national security issue. It's an issue for the security of the entire world. In fact, and we're asking you as a patriotic American to hold off."
 
 [01:56:46] H. Paul Shuch:  
-That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond.
+That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond.
 
 [01:57:05] Art Bell:  
 Well, all right.
@@ -1892,7 +1892,7 @@ Oh, absolutely. Ham radio is a training ground for all kinds of technological ca
 I have directly ham radio to thank for being here right now. If it wasn't for your ham radio, I wouldn't be here.
 
 [02:06:57] H. Paul Shuch:  
-And by the way, I'm looking at you, Art, on your webcam picture right now with that beautiful ham shack in the background. But I've got to compliment your Arecibo Observatory T-shirt. Now, next time I'm, I'm going to send you a SETI League shirt to wear next time I'm on your program.
+And by the way, I'm looking at you, Art, on your webcam picture right now with that beautiful ham shack in the background. But I've got to compliment your Arecibo Observatory T-shirt. Now, next time I'm going to send you a SETI League shirt to wear next time I'm on your program.
 
 [02:07:08] Art Bell:  
 Oh, send it. I'll wear it.
@@ -2012,10 +2012,10 @@ Okay, Stan, you probably let me reset everything once again. Hold on, let's see 
 Yeah, I'm here.
 
 [02:15:02] Art Bell:  
-Okay, you obviously heard the whole question. This is an amazing story, and I I don't know if you can address this this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in in launch condition, and and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
+Okay, you obviously heard the whole question. This is an amazing story, and I I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in in launch condition, and and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
 
 [02:15:45] Stanton Friedman:  
-I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
+I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
 
 [02:16:12] Art Bell:  
 It. But can you confirm the basics of what that caller said? That that in fact our ICBM sites were there were things hovering over them, and those ICBMs. That's a true story.
@@ -2036,7 +2036,7 @@ What about you, Doctor Shuch? Are you aware of these stories? Do you put them do
 Well, I have no direct knowledge of the extraterrestrial craft that are alleged. However, I do know that there have been times that we have gone to high alert and then stood down. I want to thank Bob for the question. For one thing, it shows us that there is intelligent life in Los Angeles.
 
 [02:17:38] H. Paul Shuch:  
-Now, in fact, the Soviet, the former Soviet Union, had a very strong SETI program. I know they have extremely high level of interest in these matters. But I think what the story tells us more important is about our own terrestrial communications capability. I'm not giving away any government secrets to say that I was in the 1960s in the Air Force in communications, and I did some work with the White House Communications Agency. So I'm no stranger to hotlines, and I can tell you that it's a great relief to me that when we reach a high alert state, there is communication between the heads of government, and more than once it has prevented war. No matter what had stimulated the the arming of the missiles, the fact is our leaders on both sides had the good sense to talk to each other, and I think that is our hope for the future: is to maintain good communication worldwide.
+Now, in fact, the Soviet, the former Soviet Union, had a very strong SETI program. I know they have extremely high level of interest in these matters. But I think what the story tells us more important is about our own terrestrial communications capability. I'm not giving away any government secrets to say that I was in the 1960s in the Air Force in communications, and I did some work with the White House Communications Agency. So I'm no stranger to hotlines, and I can tell you that it's a great relief to me that when we reach a high alert state, there is communication between the heads of government, and more than once it has prevented war. No matter what had stimulated the arming of the missiles, the fact is our leaders on both sides had the good sense to talk to each other, and I think that is our hope for the future: is to maintain good communication worldwide.
 
 [02:18:26] Art Bell:  
 All right, gentlemen. Here's another one for you. Since it's so hard to go to the phones, everybody, if you would just fast blast me the questions, and we'll do it that way. You can do that on my website. All right, Doctor Steven Greer of the Disclosure Project, CSETI,
@@ -2066,7 +2066,7 @@ Ronald Reagan several times said, "You know, if only if there were an alien pres
 George George Bush.
 
 [02:20:45] Stanton Friedman:  
-I don't think the planet looks upon George Bush as the the spokesman for planet Earth.
+I don't think the planet looks upon George Bush as the spokesman for planet Earth.
 
 [02:20:52] H. Paul Shuch:  
 Or even the son of a bush.
@@ -2075,7 +2075,7 @@ Or even the son of a bush.
 Well,
 
 [02:20:53] Art Bell:  
-I I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the the contractors for building space weapons for uniting the world, whatever?
+I I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
 Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
@@ -2111,7 +2111,7 @@ Hey, you two. Hold on, all right. We're at the bottom of the hour and we'll be r
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:09] Art Bell:  
-It is that nuclear physicist Stan Friedman and Dr. Paul Shuch are my guests, both very nice gentlemen, both actually more in agreement than disagreement on most points. Actually, at least that's a sort of my assessment, and that's just fine. We'll continue to sort of pummel them with interesting questions, if you will remain right where you are. Now, somebody sent me a picture of a really funny billboard. I thought it was funny anyway. That was in Canada, and the billboard had a picture of you know the Canadian maple leaf, and it said on it, "Canada leads the world in being just north of the United States." You know, a lot of Canadians took umbrage to that and said, "Well, they said a lot of things that I can't repeat here." I actually love Canada. In fact, I'm going to be traveling in Canada the first opportunity I get. I've traveled extensive. I love Canada, so I didn't mean anything nasty by it. Was just a, I thought it was funny. But you do lead. I'll tell you what, Stanton, I'm going to give you another shot at a plug here because not only do you lead us in being just north, but you you're going to be on a program that we're not going to get to see, right?
+It is that nuclear physicist Stan Friedman and Dr. Paul Shuch are my guests, both very nice gentlemen, both actually more in agreement than disagreement on most points. Actually, at least that's a sort of my assessment, and that's just fine. We'll continue to sort of pummel them with interesting questions, if you will remain right where you are. Now, somebody sent me a picture of a really funny billboard. I thought it was funny anyway. That was in Canada, and the billboard had a picture of you know the Canadian maple leaf, and it said on it, "Canada leads the world in being just north of the United States." You know, a lot of Canadians took umbrage to that and said, "Well, they said a lot of things that I can't repeat here." I actually love Canada. In fact, I'm going to be traveling in Canada the first opportunity I get. I've traveled extensive. I love Canada, so I didn't mean anything nasty by it. Was just a, I thought it was funny. But you do lead. I'll tell you what, Stanton, I'm going to give you another shot at a plug here because not only do you lead us in being just north, but you're going to be on a program that we're not going to get to see, right?
 
 [02:26:24] Stanton Friedman:  
 That's right, at least not for a while, if ever. There's a documentary tonight, Wednesday night, all across Canada on the Space Canadian Space Channel. It's seven o'clock Eastern, and up and down as you go east or west. It's called Stanton T. Friedman is real! Exclamation point! It's a documentary. It was shot in California in Roswell, here in beautiful Fredericton.
@@ -2198,7 +2198,7 @@ Yeah, sure.
 Now I've never been abducted, and I honestly don't know anyone who's been abducted, so I have to maintain a somewhat more healthy skepticism on the subject.
 
 [02:33:10] Stanton Friedman:  
-Well, I I haven't been abducted either, but I do know people who have been abducted, and it's not the the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On
+Well, I I haven't been abducted either, but I do know people who have been abducted, and it's not the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On
 
 [02:33:46] Art Bell:  
 What about? I've had a number of conversations with a very lovely lady named Betty Hill, and she just can't stay up late. She'll talk to me on the phone during the day and just talk and talk and talk. But trying to get her to stay up late to come on the show, I just can't seem to do it, Stan. I know you know her. Maybe you can. Maybe you can help out.
@@ -2252,7 +2252,7 @@ We haven't looked for planets around them either, as far as I know.
 Oh, we we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
 
 [02:36:48] H. Paul Shuch:  
-They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
+They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
 
 [02:37:15] Stanton Friedman:  
 Those are big planets. Smaller ones they haven't been able to detect yet.

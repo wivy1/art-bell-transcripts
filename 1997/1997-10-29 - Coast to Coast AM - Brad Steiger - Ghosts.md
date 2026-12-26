@@ -1262,7 +1262,7 @@ I was very aware, and it's interesting because when you're here, your thoughts a
 Mm-hmm.
 
 [02:16:44] Caller 4 (Jan):  
-When you're there, because you're not communicating with language or anything, and you're communicating with thought. Can you acknowledge the feeling because you, you're thinking and everything you're thinking, you're aware that that it's communicating.
+When you're there, because you're not communicating with language or anything, and you're communicating with thought. Can you acknowledge the feeling because you're thinking and everything you're thinking, you're aware that that it's communicating.
 
 [02:16:57] Brad Steiger:  
 Mm-hmm.

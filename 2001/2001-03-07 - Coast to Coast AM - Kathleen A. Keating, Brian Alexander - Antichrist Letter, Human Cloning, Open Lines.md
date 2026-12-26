@@ -3590,7 +3590,7 @@ Yeah.
 Then perhaps not.
 
 [02:56:10] Caller 34:  
-That's yeah. That's that's where I stand on it. I think more the metaphysical, not that you know, and nothing like somewhere in time where you know you lay down and go to sleep. Nothing like that.
+That's yeah. That's where I stand on it. I think more the metaphysical, not that you know, and nothing like somewhere in time where you know you lay down and go to sleep. Nothing like that.
 
 [02:56:21] Art Bell:  
 Why not? He did more than just lay down and go to sleep. He continually told himself he removed all artifacts from the present time.
@@ -3908,7 +3908,7 @@ Correct.
 What happened when you had no immune system? Weren't you the girl in the bubble?
 
 [03:10:27] Caller 37 (Donna):  
-Very much like that. They had a whole floor of people where you're in this room and it's filtered, and they have hardly any visitors. Everybody's got to come in if there's even a hint of illness. You wear a mask, and you're in there for about a month while they start to grow back your immune system. Give you white blood cell and red blood cell booster shots, and it's it's pretty miserable. You're just this bald little thing.
+Very much like that. They had a whole floor of people where you're in this room and it's filtered, and they have hardly any visitors. Everybody's got to come in if there's even a hint of illness. You wear a mask, and you're in there for about a month while they start to grow back your immune system. Give you white blood cell and red blood cell booster shots, and it's pretty miserable. You're just this bald little thing.
 
 [03:10:53] Art Bell:  
 I bet you thought you were a goner.
@@ -3983,7 +3983,7 @@ and it was it was a glow that they it was just like a glow seen up in the sky, a
 Oh please, yeah, you know we've got you've got a glow in the sky. They say it looks like a triangle. Now, does any of that sound like a meteorite? We've all seen meteorite meteorites fall, and they don't sit there and glow and look like triangles.
 
 [03:16:40] Caller 38:  
-They certainly don't. It's I suppose it's just as much of a cover up here as it is any other part of the world, and it's it's really good to know that there's a show that actually talks about it and gets the truth out.
+They certainly don't. It's I suppose it's just as much of a cover up here as it is any other part of the world, and it's really good to know that there's a show that actually talks about it and gets the truth out.
 
 [03:16:51] Art Bell:  
 Ah, well, that's what we try to do, and it's also kind of good to know that it goes on all around the world, including in New Zealand.

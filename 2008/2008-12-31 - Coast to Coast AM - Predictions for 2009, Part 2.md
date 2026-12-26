@@ -241,7 +241,7 @@ Okay. Well, great show tonight, even though it just started. But it is a great s
 Well, it could go straight downhill. You never know.
 
 [00:15:46] Caller 5:  
-Yeah. Well. Okay. I understand. Well, what I'm calling about is, I, I'll be very straightforward. I think what we are going to do sometime, either as early as February or as late as June, we're going to see the process over three days called the day of the great political smash, when all the exchanges of the world are going to come to a grinding halt.
+Yeah. Well. Okay. I understand. Well, what I'm calling about is, I'll be very straightforward. I think what we are going to do sometime, either as early as February or as late as June, we're going to see the process over three days called the day of the great political smash, when all the exchanges of the world are going to come to a grinding halt.
 
 [00:16:11] Art Bell:  
 Wait. Wait. The political smash.

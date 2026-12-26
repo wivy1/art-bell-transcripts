@@ -553,7 +553,7 @@ What that some child at that age would do.
 That's right.
 
 [00:32:28] Art Bell:  
-So I, I'm sure you get this kind of question all the time. But how could a merciful God allow this to occur to a child that young? How could this woman's will make that happen?
+So I'm sure you get this kind of question all the time. But how could a merciful God allow this to occur to a child that young? How could this woman's will make that happen?
 
 [00:32:45] Malachi Martin:  
 I have no answer to that. I do know it happens. I do know that there's full consent on the part of the child. I do know that they have a development of will and mind that frightens you when you come across it. You know you're in the presence of a tiny body, which is as developed as your will, your adult will, although not with the experience, and it's a very frightening thing.
@@ -2266,7 +2266,7 @@ Paducah, Kentucky.
 Right. And I tell them, well, you know, there's no real reason for this. These people must be possessed. You're probably the only person I could talk to that would agree with me. Do you think that at least a percentage of these people are actually possessed or obsessed, or is it just normal human evil?
 
 [02:02:07] Malachi Martin:  
-No, no, no. I, I'm convinced that in a case like the Paducah, it's a demonic origin.
+No, no, no. I'm convinced that in a case like the Paducah, it's a demonic origin.
 
 [02:02:18] Art Bell:  
 It was a prayer group. Yep. A prayer group, and this young fellow was warning people ahead of time that something horrible was going to happen. He actually warned them.

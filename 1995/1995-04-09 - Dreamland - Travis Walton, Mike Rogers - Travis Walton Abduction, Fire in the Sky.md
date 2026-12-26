@@ -1851,7 +1851,7 @@ Yeah.
 The movie did a lot for it too.
 
 [01:34:04] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:34:20] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened, all the rest of it.

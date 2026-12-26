@@ -2702,7 +2702,7 @@ See, that's why when it comes to some of these other organizations that claim to
 Mm-hmm.
 
 [02:04:04] Art Bell:  
-I, I'm frankly a little suspicious, and you, we all know what happened with the Solar Temple people.
+I'm frankly a little suspicious, and you, we all know what happened with the Solar Temple people.
 
 [02:04:11] Caller 21:  
 Oh my God! Absolutely.

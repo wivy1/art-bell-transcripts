@@ -770,7 +770,7 @@ Thank you very much, for the call.
 Sure, appreciate your show.
 
 [00:36:01] Art Bell:  
-Take care. I could tell you about a story about when I was a dispatcher in Monterey, and I was, you know, I've always been a lead foot. I, I'm a fast driver when I drive. Now lately, I've been driving a lot. I work at home. I have no reason to drive. My poor little car's sitting out there rotting. But you know, when I do drive, I've got kind of a lead foot. I admit it.
+Take care. I could tell you about a story about when I was a dispatcher in Monterey, and I was, you know, I've always been a lead foot. I'm a fast driver when I drive. Now lately, I've been driving a lot. I work at home. I have no reason to drive. My poor little car's sitting out there rotting. But you know, when I do drive, I've got kind of a lead foot. I admit it.
 
 And I was, I worked at the dispatch center in Monterey, and a unnamed policeman, I will not name him, he's probably still working, stopped me for doing probably about 30 miles over the speed limit. You know, I was really trucking. He started writing out the ticket, and I handed him my license, and he said, "Where do you work?" And I said, "Monterey Dispatch, 911." And he started uttering a line of a bad language that I could not possibly relate to you here on the radio, and he, you know, that basically said, "Why in the hell didn't you tell me that when I stopped you?"
 

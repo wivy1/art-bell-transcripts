@@ -59,7 +59,7 @@ Where at the end, where they ran the credits.
 Yes.
 
 [00:18:21] Art Bell:  
-You had to watch very carefully at the end where they ran the credits, because the the whole area out here near Pahrump was mentioned. Yeah, sure. This is this is where it occurred, sir. Now we never went to the moon. Never, never, never. Only in our minds, legends in space in our own minds. I'm Art Bell. We'll be right back.
+You had to watch very carefully at the end where they ran the credits, because the whole area out here near Pahrump was mentioned. Yeah, sure. This is this is where it occurred, sir. Now we never went to the moon. Never, never, never. Only in our minds, legends in space in our own minds. I'm Art Bell. We'll be right back.
 
 [00:19:31] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
@@ -493,13 +493,13 @@ Because I see the way the country is today, and I think
 You mean you consider it to be a cohesive, together country.
 
 [00:36:11] Caller 7 (Tim):  
-I think no. I think that back in the sixties and seventies, we actually were bringing the country together. We were desperately trying to bring it together. The young people, especially, they saw what was going wrong, and it was like their last great stand. And then they just kind of gave up and turned into the the baby boomer generation.
+I think no. I think that back in the sixties and seventies, we actually were bringing the country together. We were desperately trying to bring it together. The young people, especially, they saw what was going wrong, and it was like their last great stand. And then they just kind of gave up and turned into the baby boomer generation.
 
 [00:36:33] Art Bell:  
 Well, yeah. As compared to today, it was together then, even with all the protest. It was together. There were causes worth fighting for. Today, we seem. aimlessly lost, without major goals, except to get Friday and have a good weekend. And I don't know. Maybe it's my age showing.
 
 [00:36:56] Caller 7 (Tim):  
-And exactly, mine too. The the evening that I received my After Dark this month's issue, I was turning to it and tuning you in about the time the airplane had been shot down or bombed or whatever.
+And exactly, mine too. The evening that I received my After Dark this month's issue, I was turning to it and tuning you in about the time the airplane had been shot down or bombed or whatever.
 
 [00:37:13] Art Bell:  
 Yeah. Whatever. Yeah.
@@ -535,7 +535,7 @@ One ugly sucker. I also saw the crop circles on the internet.
 Oh,
 
 [00:37:43] Caller 7 (Tim):  
-You have. I faxed you last week about them. Everybody, it's strange. The the result, the the response I'm getting from people, they look at it. This is real incredible, but it's also familiar. They seem to have seen it somewhere, or it. It's like in the the movie The Third Kind.
+You have. I faxed you last week about them. Everybody, it's strange. The result, the response I'm getting from people, they look at it. This is real incredible, but it's also familiar. They seem to have seen it somewhere, or it. It's like in the movie The Third Kind.
 
 [00:38:07] Art Bell:  
 Close encounters.
@@ -988,7 +988,7 @@ Well, I guess he he hung himself up. That happens. People get nervous, you know,
 Hi.
 
 [01:09:04] Caller 14:  
-You were talking about, you know, the the airplane crash and and all that, and mentioning that not so long ago it would have been unthinkable to even speculate about domestic terrorism.
+You were talking about, you know, the airplane crash and and all that, and mentioning that not so long ago it would have been unthinkable to even speculate about domestic terrorism.
 
 [01:09:18] Caller 14:  
 Right.
@@ -1141,7 +1141,7 @@ Well, at least you didn't do it with your permanent ones.
 That's true. That's true.
 
 [01:14:09] Art Bell:  
-All right. Thank you. Yes, I think that one may qualify right up there with the the pack on the on the on the back of the Chevy. I should dig that out and read it to you. First time caller line. You're on the air. Hi.
+All right. Thank you. Yes, I think that one may qualify right up there with the pack on the on the on the back of the Chevy. I should dig that out and read it to you. First time caller line. You're on the air. Hi.
 
 [01:14:24] Caller 16:  
 Hi.
@@ -1207,7 +1207,7 @@ About. I just you know if you if you want to think conspiracy, think the reason 
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.
 
 [01:15:48] Art Bell:  
-I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
+I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
 
 [01:16:49] Caller 17:  
 Hi, Art. How you doing today? I'm calling from Reno.
@@ -1225,7 +1225,7 @@ Yeah, magnesium bismuth layered quarters.
 You got it.
 
 [01:17:04] Art Bell:  
-I think the the cost of that might be a little prohibitive for a quarter.
+I think the cost of that might be a little prohibitive for a quarter.
 
 [01:17:08] Caller 17:  
 Well, if they could even make them, maybe the U.S. Mint can make them.
@@ -1246,7 +1246,7 @@ Problem is, I guess, though, is if it if we can get those things to levitate whe
 You sort of jam it in, and it floats back out again. There you go.
 
 [01:17:43] Art Bell:  
-Now, now, it might be worth manufacturing. All right, you guys are all right. Thank you. Bye. Take care. A quarter you could put in a a soda machine that would levitate back out again. Somebody wrote me this after listening to Linda's report, aren't the bismuth magnesium zinc fragments you have are from the underside of an older model spacecraft? It was used to protect the belly of the ship when it was running its intergravitational engines in the atmosphere. Take a clue from the Levitron that you are advertising.
+Now, now, it might be worth manufacturing. All right, you guys are all right. Thank you. Bye. Take care. A quarter you could put in a soda machine that would levitate back out again. Somebody wrote me this after listening to Linda's report, aren't the bismuth magnesium zinc fragments you have are from the underside of an older model spacecraft? It was used to protect the belly of the ship when it was running its intergravitational engines in the atmosphere. Take a clue from the Levitron that you are advertising.
 
 It is true that we are advertising something called the Levitron on Dreamland. There is a photograph. It does. It does. It levitates. It's the damnedest thing you ever saw. It takes a, you know, you've got to learn how to do it. But you spin it, and then you just raise it on this plate, and then you remove the plate. And this thing sits there in midair, spinning. It is awesome. Absolutely awesome. And when I got it, I couldn't do it. I got so angry at it, I almost threw the metallic piece through a window. And my son spent about 20 minutes. How embarrassing. He spent about 20 minutes, and he levitated that sucker. And then after he did it once, he did it again and again and again and again. I couldn't believe my eyes. So that's when I called the people at Levitron. See, I had first called them. I said, "You guys are out of your mind. Everybody's going to be angry at me if I sell this, because they're not going to be able to do it." But, you know, trust a 15-year-old to come along and spend just a few minutes at it, and he had that sucker levitating and spinning and amazing as it does. It just sits there and spins in the air. It is unbelievable.
 
@@ -1844,7 +1844,7 @@ All right.
 Hey, keep in touch.
 
 [01:42:49] Art Bell:  
-You take care. Bye bye, Finland. I never can remember to give that number out. If you would like to reach us from any overseas place, you can do it like that man. Here's how you do it. It it's simple. It really is. All you do is call the AT&T operator for the country you're in, and get the AT&T USA direct number. There is a USA direct code, country code, or if you can't do that, call the AT&T operator, and then call our international toll free number, which is 800-893-0903. Let me give that again. 800-893-0903. And for you, it will be toll-free from anywhere in the whole world, as far as I know. We're the only ones who have a true toll-free international line. Again, that number: 800-893-0903. Wildcard line, you're on the air. Hi.
+You take care. Bye bye, Finland. I never can remember to give that number out. If you would like to reach us from any overseas place, you can do it like that man. Here's how you do it. It's simple. It really is. All you do is call the AT&T operator for the country you're in, and get the AT&T USA direct number. There is a USA direct code, country code, or if you can't do that, call the AT&T operator, and then call our international toll free number, which is 800-893-0903. Let me give that again. 800-893-0903. And for you, it will be toll-free from anywhere in the whole world, as far as I know. We're the only ones who have a true toll-free international line. Again, that number: 800-893-0903. Wildcard line, you're on the air. Hi.
 
 [01:44:06] Caller 25 (Michael):  
 Hi, I'm Michael, KEX.
@@ -2021,7 +2021,7 @@ Fascinated. I heard a Graham Hancock.
 Yes.
 
 [01:49:11] Caller 27 (Dylan):  
-And I thought that was just an incredible show. I just had this what if, what if the pyramid? Well, he kind of hinted on it a little bit. Was like a a giant puzzle that is slowly setting itself into place, and as it sets itself into place, it releases some sort of wisdom as it does naturally.
+And I thought that was just an incredible show. I just had this what if, what if the pyramid? Well, he kind of hinted on it a little bit. Was like a giant puzzle that is slowly setting itself into place, and as it sets itself into place, it releases some sort of wisdom as it does naturally.
 
 [01:49:38] Art Bell:  
 Well, I think that's exactly what Graham was suggesting, in his own way, that it is doing that. That that we are close to the time when we are supposed to acquire that knowledge. I'm not sure we're ready for it right now, but on the other hand, maybe we we need it to continue to survive.
@@ -2069,7 +2069,7 @@ Oh yeah.
 Oh yeah.
 
 [01:51:23] Caller 28 (Joel):  
-I just got a comment on on what I do 20 years from now or whatnot.
+I just got a comment on what I do 20 years from now or whatnot.
 
 [01:51:28] Art Bell:  
 No, no, everybody gets it so screwed up. The question is, what is it that you now know about life that you wish you knew 20 years ago?
@@ -2482,7 +2482,7 @@ I wanted to make a couple of comments in reference to the TWA crash and specific
 Yes,
 
 [02:06:05] Caller 33:  
-And I think he did a lot of positive things in supporting the families, but but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and and particularly, of course, you know the the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
+And I think he did a lot of positive things in supporting the families, but but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and and particularly, of course, you know the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
 
 [02:06:36] Art Bell:  
 The real, as a matter of fact, about 25% of those on that aircraft were TWA employees.
@@ -2574,7 +2574,7 @@ I I wasn't followed by the KGB or or whatever. And my are you going to be stayin
 No, I'm going to spend just a day in Moscow. I'm going to spend most of the time in St. Petersburg.
 
 [02:10:16] Caller 34 (Joe):  
-I I took a a hiatus up there. It was very nice. I've been to the Hermitage and took the tour bus, which was I I recommend against it. I recommend against it. Well,
+I I took a hiatus up there. It was very nice. I've been to the Hermitage and took the tour bus, which was I I recommend against it. I recommend against it. Well,
 
 [02:10:29] Art Bell:  
 I'm not going to take tour bus. I'm going to get a car.
@@ -2721,7 +2721,7 @@ Hello. Hey, do you think when you're on vacation you can post your what programs
 Do I think I can what?
 
 [02:17:55] Caller 38:  
-Post the the listing when you're on vacation. Oh,
+Post the listing when you're on vacation. Oh,
 
 [02:17:59] Art Bell:  
 You mean a listing of what what there's going to be? Yep. No, you know I thought about that and I could do it, but I'm not gonna. No. Because I want you guys to be surprised.
@@ -3312,7 +3312,7 @@ I think your show is great. I I really liked it. Courtney Brown interview on Fri
 Yes, that was good stuff.
 
 [02:42:30] Caller 46:  
-There was a a book written by Brad Steiger in 1965. There's
+There was a book written by Brad Steiger in 1965. There's
 
 [02:42:35] Art Bell:  
 Another guy I really like. I've had Brad on the air, and you will hear him while I'm on vacation.
@@ -3345,7 +3345,7 @@ Oh yeah, I and I've got the book.
 Okay, there you go.
 
 [02:43:35] Caller 46:  
-Is it a good book? I I just bought it, but my my wife's read it and said it's really good.
+Is it a good book? I I just bought it, but my wife's read it and said it's really good.
 
 [02:43:42] Art Bell:  
 All right.
@@ -3402,7 +3402,7 @@ True,
 And the illusion is time. The illusion is we don't see the equal, you know, like people think that somebody who gets away with literally gets away with murder got away with it. Well, they they don't. It's because the illusion of time is we don't see the reaction immediately, and therefore we assume that you can do things and not have to pay for them. But somewhere down the road, always something happens to somebody out of the blue, so to speak, and there it is. You know.
 
 [02:45:43] Art Bell:  
-So we should be all watching for O.J. Simpson to fall down a a flight of stairs.
+So we should be all watching for O.J. Simpson to fall down a flight of stairs.
 
 [02:45:48] Caller 46:  
 Well, quite quite possibly we might see something in this lifetime with O.J., but it doesn't have to be a single lifetime, you know.
@@ -3740,13 +3740,13 @@ When you get Major Dames on again, or that other gentleman that that does the re
 Yes,
 
 [03:00:06] Caller 51:  
-Ask them how you get out of the the real time timeline, and and get get so you can look back or forward. I can do it in real time sometimes.
+Ask them how you get out of the real time timeline, and and get get so you can look back or forward. I can do it in real time sometimes.
 
 [03:00:19] Art Bell:  
 Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I I don't know the discipline in doing that, but I it would be good to ask.
 
 [03:00:35] Caller 51:  
-Okay, because if if I choose the target real careful, I can I can make the the jump, but I haven't been able to figure out how to do it outside of real time.
+Okay, because if if I choose the target real careful, I can I can make the jump, but I haven't been able to figure out how to do it outside of real time.
 
 [03:00:47] Art Bell:  
 All right, good enough. Thank you. I will ask. Thank you. Take care. West of the Rockies, you're on the air. Hi.
@@ -3815,7 +3815,7 @@ Yeah, and if you can align all those magnets on both sides, you know, to to wher
 Right,
 
 [03:02:08] Caller 52 (Dan):  
-That you will levitate it. And I've done it a couple of times, but it it's very difficult.
+That you will levitate it. And I've done it a couple of times, but it's very difficult.
 
 [03:02:13] Art Bell:  
 It is. I. It is the eeriest thing in the whole world, folks. To sit there and watch this thing for minutes on end. I mean, without a fan, just for minutes on end, sitting there in midair, spinning about. Oh, I don't know, two or three inches above the base, just sitting in midair. You can pass your hand under it. You can pass anything under it you want. It's sitting there, levitating. It is magnetic levitation. We're advertising that on the weekend. For those of you that want the Levitron, one of these nights I had to run. Well, I guess I can't just run ads. But you listen on Dreamland. We're advertising Levitron on Dreamland. It's amazing. Wildcard line, you're on the air. Hi. Hi. Turn your turn your radio off.

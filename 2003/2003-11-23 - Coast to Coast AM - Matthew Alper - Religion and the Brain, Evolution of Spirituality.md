@@ -1039,7 +1039,7 @@ One represents a mortal threat to their very belief system, because if you're- i
 And so we have wars.
 
 [01:38:37] Matthew Alper:  
-And so we have wars. And as we've seen, you spoke of 9/11 more than a random generator being misfired. What's being misfired is this biological impulse in us that is going to destroy the Homo sapien. I believe more than any fear of a climatic change, or a meteorite hitting us, or a shift in tectonic plates, or even some plague. I believe the greatest threat to our species is the religious impulse in us, because it it's like wildfire, and it creates a fervor that makes groups hate other groups with such fervor that they will kill themselves in the name of their god just to kill the enemy.
+And so we have wars. And as we've seen, you spoke of 9/11 more than a random generator being misfired. What's being misfired is this biological impulse in us that is going to destroy the Homo sapien. I believe more than any fear of a climatic change, or a meteorite hitting us, or a shift in tectonic plates, or even some plague. I believe the greatest threat to our species is the religious impulse in us, because it's like wildfire, and it creates a fervor that makes groups hate other groups with such fervor that they will kill themselves in the name of their god just to kill the enemy.
 
 [01:39:21] Art Bell:  
 And if magically, that word again, the god part of the brain were to disappear or be known and rejected, religion generally would be rejected worldwide. It suddenly was accepted. What a crushing realization! Well, then, what would point our moral compass, Matthew? What would?

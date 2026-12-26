@@ -434,7 +434,7 @@ Yes, and you can see him twisted into his skull.
 Oh, you're right. I'm watching it right now. Twist, twist. Oh, oh no! Hey, give me an eye infection any day.
 
 [00:54:53] Neil Slade:  
-Yeah. So this needle-it looks like it's-it's in back of the eyeball and in the region of the amygdala.
+Yeah. So this needle-it looks like it's in back of the eyeball and in the region of the amygdala.
 
 [00:54:59] Art Bell:  
 Okay. Well, what made me think it was hooked up to a wire was he has a wire around his neck. What is that?
@@ -2156,7 +2156,7 @@ Yes.
 Ever since I have been, I don't have any help for the lady who was asking about the wicking, but I do have a question. Ever since I was a child, I've had an ability to. I can't fully explain what I'm doing, and I'm not sure what I'm doing, but I've had this ability, and I still have it to turn on and off some sort of energy. Is all I can describe it as. Like at any point in time, like right now, or when I'm talking, or when I'm walking, I can do this, and I just turn it on, and basically it feels sort of like there's an energy flowing all through my body. Is the best way I can describe it, and I'm wondering where does this lead to eventually? I'm not sure if this is relevant to tonight's discussion, or what steps can I take next to further this.
 
 [03:00:02] Neil Slade:  
-Well, it sounds like you you're feeling some life force energy moving through the body. The next step is what do you do with it? And again, this goes back to the couple callers ago who said who asked about projecting the energy. And so the it sounds to me as though you want to direct focus this energy that you're feeling to accomplish those things that you want to accomplish, whether it be contributing to society or helping other people or whatever it is. If you don't direct the energy and get it flowing out of you. Again, it's just like it's putting a stopper on the bottle. Nothing's going to come out. It's not going to do any good.
+Well, it sounds like you're feeling some life force energy moving through the body. The next step is what do you do with it? And again, this goes back to the couple callers ago who said who asked about projecting the energy. And so the it sounds to me as though you want to direct focus this energy that you're feeling to accomplish those things that you want to accomplish, whether it be contributing to society or helping other people or whatever it is. If you don't direct the energy and get it flowing out of you. Again, it's just like it's putting a stopper on the bottle. Nothing's going to come out. It's not going to do any good.
 
 [03:00:56] Caller 12:  
 Right.

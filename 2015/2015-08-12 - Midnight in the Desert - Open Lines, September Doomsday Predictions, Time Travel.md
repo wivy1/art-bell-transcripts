@@ -565,7 +565,7 @@ You, yeah, well, I'm.
 Thank God,
 
 [00:39:27] Caller 5:  
-Based on what I'm hearing, it it's all gone. You have to be very careful. Everybody tells on their neighbor. It's everything that we're scared of losing right now.
+Based on what I'm hearing, it's all gone. You have to be very careful. Everybody tells on their neighbor. It's everything that we're scared of losing right now.
 
 [00:39:39] Art Bell:  
 That's a pretty horrible future.
@@ -2103,7 +2103,7 @@ And we know we don't really want to, but we have to.
 Yes, I know the feeling. So you really, honestly have that too.
 
 [01:38:56] Caller 18 (Janice):  
-Oh, and it's not just me. I mean, I'll talk to-I'll just randomly talk to people that I've just met, and that's-that's like a constant thing. It feels like something's coming, whether it's some kind of economic collapse or an issue with the presidential race, something you know, something environmental, some kind of earthquake, pole shift.
+Oh, and it's not just me. I mean, I'll talk to-I'll just randomly talk to people that I've just met, and that's like a constant thing. It feels like something's coming, whether it's some kind of economic collapse or an issue with the presidential race, something you know, something environmental, some kind of earthquake, pole shift.
 
 [01:39:19] Art Bell:  
 All right, let me read. Let me read this to you. This is from somebody named Serap, okay. "Regarding September, lately I've been having the same recurring nightmare: buildings blowing up in major cities everywhere at the same time. Last night, the dream also included an exploding train in Grand Central Station. I hate sleeping these days."

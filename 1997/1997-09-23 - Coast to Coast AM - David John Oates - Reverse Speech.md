@@ -1826,7 +1826,7 @@ We did. We went on landline backup, digital landline backup. Right now, if I was
 Right.
 
 [01:53:20] Art Bell:  
-So I, I'm not sure.
+So I'm not sure.
 
 [01:53:22] David John Oates:  
 Okay. Well, they forced our battery. I just assumed it was a backup system.

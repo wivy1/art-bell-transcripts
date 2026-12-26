@@ -284,7 +284,7 @@ And I'm sure it must have been Mengele because that's where he wound up in Urugu
 Well, many of them, of course, did. And
 
 [00:27:03] Caller 5 (Greg):  
-I, I'm certain that he came over to work with the U.S. scientists on his twin research.
+I'm certain that he came over to work with the U.S. scientists on his twin research.
 
 [00:27:14] Art Bell:  
 Yes.
@@ -2459,7 +2459,7 @@ Have you ever?
 No, he's never done that. I've waited for the day, kind of.
 
 [02:48:09] Art Bell:  
-Well, I'm not saying. I'm look. I'm not saying that's not possible, but I, I've never heard of it. I've never heard of a person seeing somebody traveling in the ethereal plane or.
+Well, I'm not saying. I'm look. I'm not saying that's not possible, but I've never heard of it. I've never heard of a person seeing somebody traveling in the ethereal plane or.
 
 [02:48:21] Caller 32 (Molly):  
 Yeah.

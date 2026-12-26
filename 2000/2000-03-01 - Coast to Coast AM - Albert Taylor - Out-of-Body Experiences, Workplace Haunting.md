@@ -59,7 +59,7 @@ Now, feeling a little breeze or a coldness in a room is one thing. Getting shove
 Yeah, because I turned around, there was absolutely nothing there, and it was a hard shove that made me stumble in my walk.
 
 [00:19:54] Art Bell:  
-Oh, that's that's very bad.
+Oh, that's very bad.
 
 [00:19:57] Caller 1:  
 That's what I was thinking.
@@ -584,7 +584,7 @@ I'm with you all the way, buddy.
 Okay.
 
 [00:40:45] Art Bell:  
-All right. Thanks. And we'll we'll find a way to, you know, have that happen. A lot of cause members out there could consider what Fritz just said. You know, they would have a way to contact him right away. Thousands of cause members out there. So yeah, he's right. He really does deserve some help. And you know, doing what he does pro bono, with his own money, whatever he can scratch up as an attorney, that's quite a thing to do. Because otherwise, as an attorney, you could be-you know-as you well know, if you know attorneys, you could be making a lot of money. You could sure be making a lot of money. That's something he's doing, and he's doing it really for you. So I agree with Fritz that we should be supporting Peter Gersten and rock and roll. Let's let's see what happens. They're going to come back with something that's going to put them in the hole. You mark my words. They're going to have to come back, and they're going to say national security. Sorry. Or they're going to have to come back and say, " Ooh, we found a file. There does seem to be a file. Sorry about that. I don't. I can't wait to see what they come back with myself. So anyway, that's the end of the first hour, and in the next hour, coming up just in a moment, is going to be the man who will tell you about going outside your body and more. Albert Taylor of Soul Traveler fame is up next, and he's got a new book coming out called Soul Traveler Two: To Hell and Back. I have questions about that.
+All right. Thanks. And we'll find a way to, you know, have that happen. A lot of cause members out there could consider what Fritz just said. You know, they would have a way to contact him right away. Thousands of cause members out there. So yeah, he's right. He really does deserve some help. And you know, doing what he does pro bono, with his own money, whatever he can scratch up as an attorney, that's quite a thing to do. Because otherwise, as an attorney, you could be-you know-as you well know, if you know attorneys, you could be making a lot of money. You could sure be making a lot of money. That's something he's doing, and he's doing it really for you. So I agree with Fritz that we should be supporting Peter Gersten and rock and roll. Let's let's see what happens. They're going to come back with something that's going to put them in the hole. You mark my words. They're going to have to come back, and they're going to say national security. Sorry. Or they're going to have to come back and say, " Ooh, we found a file. There does seem to be a file. Sorry about that. I don't. I can't wait to see what they come back with myself. So anyway, that's the end of the first hour, and in the next hour, coming up just in a moment, is going to be the man who will tell you about going outside your body and more. Albert Taylor of Soul Traveler fame is up next, and he's got a new book coming out called Soul Traveler Two: To Hell and Back. I have questions about that.
 
 [00:45:37] Art Bell:  
 We're about to talk a little bit about getting out of your body, and I know it sounds crazy on the face of it, but it absolutely can be done. You really can do it. Will you believe it or not? You can do it. The reason I know that is I've done it once, briefly, shockingly, and suddenly, but I've done it myself. So it can be done. I know it can be done. The guy who wrote the book on it is Albert Taylor, Doctor Albert Taylor, and he'll be here in a minute. By the way, he's written a new book that's going to be a source of some discussion tonight. It's not out yet. Can't get it until 2001. I like that year, 2001. Soul Traveler II is going to be entitled, shockingly, to Hell and Back. To Hell and Back. Albert Taylor always maintained there is no such address. So I am shocked at the title of his new book. We'll ask about that and a lot more.
@@ -913,7 +913,7 @@ Right.
 And then relay that information to other satellites, which would begin tracking, and which would relay that information to actual like you know kinetic kill vehicles, you know particle beams. Well,
 
 [01:01:52] Art Bell:  
-people are really interested in these kinetic kill things and particle beams. You're you're telling us we had particle beam technology.
+people are really interested in these kinetic kill things and particle beams. You're telling us we had particle beam technology.
 
 [01:02:03] Albert Taylor:  
 Oh yeah.
@@ -1216,7 +1216,7 @@ maybe a one or two man vehicle
 better than the old tile technology on the shuttle.
 
 [01:14:43] Albert Taylor:  
-Oh yeah, even on the shuttle, they've they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early '90s and late '80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
+Oh yeah, even on the shuttle, they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early '90s and late '80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
 
 [01:15:29] Art Bell:  
 Well, the other okay. The other half of the contrail question is chemtrail. Do you think it possible that they are doing something of that sort? That in other words, that have you observed that the nature of contrails has changed? Of some of them.
@@ -1402,7 +1402,7 @@ Right.
 Right. Anyway, if if we had the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
 
 [01:26:28] Albert Taylor:  
-Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
+Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
 
 [01:27:10] Art Bell:  
 Like a slinky.
@@ -1722,7 +1722,7 @@ Oh, definitely, definitely, because you've let go of a lot of the things that re
 All of this sounds so nice, but I mean, what about football, beer, and sex?
 
 [01:49:16] Albert Taylor:  
-Well, see, that's that's a judgment call that they don't care about any of that stuff on the other side. Well, you know, I'm a member of the International Association of Near-Death—
+Well, see, that's a judgment call that they don't care about any of that stuff on the other side. Well, you know, I'm a member of the International Association of Near-Death—
 
 [01:49:24] Art Bell:  
 Well, then why would they call it heaven?
@@ -1791,7 +1791,7 @@ Oh, so do I.
 But
 
 [01:51:43] Art Bell:  
-That's that's why you and I are always arguing about this,
+That's why you and I are always arguing about this,
 
 [01:51:46] Albert Taylor:  
 Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
@@ -2609,7 +2609,7 @@ And I kind of laugh. You know, I was laughing along, but it was one of those hal
 Well, Al's best shot was making me part of it, which sobered me up. Yeah,
 
 [02:43:25] Caller 9:  
-Yeah. yeah. Actually, I mean, you've had past guests on before, like oh, I found the show with John Hogue really, really interesting because I'm not into Nostradamus or anything like that, but some of the things that two of you are revealing about your backgrounds, about his ex-Protestant background, and and it it was like I'm like, they understand, you know, it's like there's there's that nervousness, like you're an agnostic, you're in the middle ground, but you're just not sure what to believe, and instead of talking about like all kinds of Christian notions of like supernatural or satanic conspiracy theories, which we could talk about all night, because in fact, a lot of what Mr. Taylor was saying tonight, some of these New Agey type messages,
+Yeah. yeah. Actually, I mean, you've had past guests on before, like oh, I found the show with John Hogue really, really interesting because I'm not into Nostradamus or anything like that, but some of the things that two of you are revealing about your backgrounds, about his ex-Protestant background, and and it it was like I'm like, they understand, you know, it's like there's that nervousness, like you're an agnostic, you're in the middle ground, but you're just not sure what to believe, and instead of talking about like all kinds of Christian notions of like supernatural or satanic conspiracy theories, which we could talk about all night, because in fact, a lot of what Mr. Taylor was saying tonight, some of these New Agey type messages,
 
 [02:44:12] Art Bell:  
 Yeah,

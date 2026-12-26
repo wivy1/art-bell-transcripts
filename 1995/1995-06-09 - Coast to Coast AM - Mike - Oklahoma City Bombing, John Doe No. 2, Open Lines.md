@@ -155,7 +155,7 @@ Correct.
 All right.
 
 [00:15:57] Mike:  
-Second thing I'd like to to correct with you, as you'd mentioned, a an individual young lady that went on- on camera in disguise, where she had seen McVeigh and our John Doe number look-alike in a bar drinking beer.
+Second thing I'd like to correct with you, as you'd mentioned, a an individual young lady that went on- on camera in disguise, where she had seen McVeigh and our John Doe number look-alike in a bar drinking beer.
 
 [00:16:09] Art Bell:  
 Correct.
@@ -179,7 +179,7 @@ Right. She was from Southern California. She knows Hispanic. This gentleman kind
 So that's how they came up with the preliminary thought that this might be an Iraqi or an Iranian or Middle Eastern type.
 
 [00:17:00] Mike:  
-No, no, sir. Actually, it's not. Within minutes after the bombing, one of my investigators taped all the police radio traffic on scanners. Within minutes after the bombing, that was reported on on Channel Four. Also, they were looking for a brown Chevy pickup truck, tinted windows, bug shield.
+No, no, sir. Actually, it's not. Within minutes after the bombing, one of my investigators taped all the police radio traffic on scanners. Within minutes after the bombing, that was reported on Channel Four. Also, they were looking for a brown Chevy pickup truck, tinted windows, bug shield.
 
 [00:17:16] Art Bell:  
 Yes.
@@ -509,7 +509,7 @@ I am, sir. That's story of my life.
 I think. Yeah, I bet. What do they want us to know?
 
 [00:38:31] Mike:  
-Basically where we're going. Just something that, that needs to be- I need to, to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the moment we started talking to them, through the whole setup.
+Basically where we're going. Just something that, that needs to be- I need to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the moment we started talking to them, through the whole setup.
 
 [00:38:52] Art Bell:  
 So you've got videotape even of these witnesses doing the-
@@ -1457,7 +1457,7 @@ The first of all, I was wondering if Mike thought there was still possibly any s
 Anything on the date?
 
 [01:48:29] Mike:  
-You know, it's all I hear is coincidence. I mean, our investigation - the date has absolutely nothing to do with it. Whether it had been that day, Christmas Eve, it-it-it's tempting to take that date and assume that there's a reason for that date, and there might be, but-
+You know, it's all I hear is coincidence. I mean, our investigation - the date has absolutely nothing to do with it. Whether it had been that day, Christmas Eve, it's tempting to take that date and assume that there's a reason for that date, and there might be, but-
 
 [01:48:47] Art Bell:  
 But you don't know.
@@ -1580,7 +1580,7 @@ All right. Why hasn't the FBI moved, picked him up? Best guess.
 I don't know. I think the scope of the investigation is, is wider than just him. You know, when you think the last report was anywhere from three to five individuals.
 
 [01:57:33] Art Bell:  
-So in other words, they might be waiting for him to, to make contact and lead them further down the trail,
+So in other words, they might be waiting for him to make contact and lead them further down the trail,
 
 [01:57:42] Mike:  
 Or in their own investigation, possibly find you know the brains behind it, what have you, and go from there. That's all I can think on that.
@@ -1747,7 +1747,7 @@ Then it was kind of brought back into the picture when they originally- the medi
 We can tell you with the new eyewitness that came forward in fear and was scared, but what knew it was something she felt in her heart she had to do.
 
 [02:05:06] Art Bell:  
-Audience needs to know this is a new witness they're hearing about right now, one who was damn near hit by this brown pickup truck, and she saw the driver, and she has now ID'd that driver, identified that driver to, to Mike and to KFOR, as the suspect that all these other witnesses have confirmed is the suspect. Correct, Mike?
+Audience needs to know this is a new witness they're hearing about right now, one who was damn near hit by this brown pickup truck, and she saw the driver, and she has now ID'd that driver, identified that driver to Mike and to KFOR, as the suspect that all these other witnesses have confirmed is the suspect. Correct, Mike?
 
 [02:05:29] Mike:  
 Correct. And she came forward after the Wednesday- the initial airing on- where KFOR decided go ahead and put the, the pictures up, but mosaic the face out. She recognized him by hair and said that looks like the hair.
@@ -1764,7 +1764,7 @@ Well, in my surveillance video, I have a perfect left-side profile of this numbe
 Oh, almost the way, almost the way Alfred Hitchcock used to walk into the shadow of his own image.
 
 [02:06:48] Mike:  
-Right. Right, and, and he has offset ears- are, are odd on, on the composite. Is- it is an eerie, eerie likeness.
+Right. Right, and, and he has offset ears- are, are odd on the composite. Is- it is an eerie, eerie likeness.
 
 [02:06:56] Art Bell:  
 All right, and again for the audience, your presence with me this morning is because of the talk on this station, on this network, I should say, over the last couple of days, and the powers that be have consented in your being here. Correct?
@@ -2118,7 +2118,7 @@ You have a great show. Gary in San Diego, listening on KOGO.
 Yes, Gary.
 
 [02:29:10] Caller 22 (Gary):  
-I, I'm not convinced yet. As far as this quote, Arab accent, I do not believe that any layperson can be can distinguish between an Arab accent and.
+I'm not convinced yet. As far as this quote, Arab accent, I do not believe that any layperson can be can distinguish between an Arab accent and.
 
 [02:29:25] Art Bell:  
 Okay, then you again. You weren't listening closely because I said that that was in the original fax. But according to Mike, the private investigator we had on, it was a foreign language or foreign sounding, but not necessarily specifically identified as Arabic.
@@ -2320,7 +2320,7 @@ Yeah.
 I've always wondered why would he bomb a building in Oklahoma if he was retaliating against something to do with Branch Davidian, it seems like Dallas might be it more.
 
 [02:40:54] Art Bell:  
-Well, and you know what I would say, you know, and I, I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
+Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
 
 [02:41:54] Caller 26 (Steve):  
 Well, I don't I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering. It's
@@ -3174,7 +3174,7 @@ I just cut you off for a second to demonstrate there is a way. I mean, I can thr
 They would have to snip the borders. I mean, even if they went and confiscated hard drives all over the country.
 
 [03:23:12] Art Bell:  
-All right. Well, look, I've got to hold it at that point. My demonstration was it can be done. Whether it should be done, that's, of course, of a different color. I mean, there are going to be some rules. You can't use the internet to, to conspire to commit a crime any more than you can use telephones to conspire to commit a crime or anything else. So that much regulation is in order, of course.
+All right. Well, look, I've got to hold it at that point. My demonstration was it can be done. Whether it should be done, that's, of course, of a different color. I mean, there are going to be some rules. You can't use the internet to conspire to commit a crime any more than you can use telephones to conspire to commit a crime or anything else. So that much regulation is in order, of course.
 
 [03:23:35] Art Bell:  
 Wildcard line, you're on the air.

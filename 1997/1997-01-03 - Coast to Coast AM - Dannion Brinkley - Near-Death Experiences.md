@@ -2496,7 +2496,7 @@ Yes, sir?
 Dannion, there's a strange thing that's gone on in California and Arizona. They voted. The voters of those states voted an initiative to allow the medicinal use of marijuana for people who are terminal. Now, there's controversy about it going beyond that, but people who are terminal with AIDS or cancer to be able to use marijuana if it helps them. The federal government just came down like a ton of bricks on these states and said, "Uh-uh, we will come in and enforce the laws." What do you think about that?
 
 [03:34:29] Dannion Brinkley:  
-Well, I think it's the stupidest thing the federal government can do, because once again the government has decided, because it passed some laws in 1937 that says a natural weed that grows everywhere in the world that has no medicinal value up until 1937, from the beginning of time to 1937, this this product or this natural weed or plant, like every other plant or herb where most medicines come from, was used for certain things like glaucoma or blood pressure or nausea.
+Well, I think it's the stupidest thing the federal government can do, because once again the government has decided, because it passed some laws in 1937 that says a natural weed that grows everywhere in the world that has no medicinal value up until 1937, from the beginning of time to 1937, this product or this natural weed or plant, like every other plant or herb where most medicines come from, was used for certain things like glaucoma or blood pressure or nausea.
 
 [03:35:02] Art Bell:  
 Right?

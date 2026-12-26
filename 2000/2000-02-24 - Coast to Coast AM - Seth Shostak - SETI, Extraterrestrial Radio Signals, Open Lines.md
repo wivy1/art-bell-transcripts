@@ -524,7 +524,7 @@ Exactly right.
 A blue, or even almost purple, I would say.
 
 [00:43:57] Seth Shostak:  
-Exactly. Okay. Well, you you've got both views, so there's nothing more to be seen. And
+Exactly. Okay. Well, you've got both views, so there's nothing more to be seen. And
 
 [00:44:01] Art Bell:  
 So, in other words, this is amazing. It's amazing for me. I guess my audience has done it a lot because you know they've been watching me on the webcam for years, but I have never been able to sit and watch the person I'm interviewing. This is really cool.
@@ -542,7 +542,7 @@ Yeah, this person sitting behind me is Jill Tarter. And for anyone who saw the m
 Maybe ten times, fifteen times.
 
 [00:44:35] Seth Shostak:  
-Well, ten times. They should give you a bulk discount for that, Art. Yeah. But Jill is very much the person that the second character Ellie Arroway is based upon. In fact, she's she's showing her shirt. She's wearing a Contact shirt tonight. So when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
+Well, ten times. They should give you a bulk discount for that, Art. Yeah. But Jill is very much the person that the second character Ellie Arroway is based upon. In fact, she's showing her shirt. She's wearing a Contact shirt tonight. So when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
 
 [00:44:57] Art Bell:  
 There she is, huh?
@@ -695,7 +695,7 @@ But it's this telescope has been continually upgraded, and in fact, the dish now
 18 acres.
 
 [00:52:44] Art Bell:  
-Yep. Yep. That's that's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
+Yep. Yep. That's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
 
 [00:52:57] Seth Shostak:  
 Well, you should definitely do that. Actually, I I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
@@ -1013,7 +1013,7 @@ To look for the signal, because it's really impossible to prove that we're alone
 How much of what is to be surveyed has legitimately been surveyed? Can you attach a percentage to how much of again the only way I can phrase it is what could be surveyed has been surveyed?
 
 [01:13:23] Seth Shostak:  
-Well, it's a little tricky because it depends on how you know sensitive an experiment you want to do. Now, this particular experiment, Project Phoenix, does the most sensitive search of any of them. I mean, it's by far the most sensitive search ever been done. We've looked at 500 nearby stars, and you know that's that's a pretty impressive number until you consider that there are 500 billion stars in our galaxy. And by the way, there are 100 billion other galaxies.
+Well, it's a little tricky because it depends on how you know sensitive an experiment you want to do. Now, this particular experiment, Project Phoenix, does the most sensitive search of any of them. I mean, it's by far the most sensitive search ever been done. We've looked at 500 nearby stars, and you know that's a pretty impressive number until you consider that there are 500 billion stars in our galaxy. And by the way, there are 100 billion other galaxies.
 
 [01:13:48] Art Bell:  
 You've looked at 500 stars out of 500 billion.
@@ -1061,7 +1061,7 @@ Right. Well, yeah, there are several reasons why we don't transmit, but your fir
 Right.
 
 [01:16:36] Seth Shostak:  
-Before the last break, we were talking about the fact that this this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you if you will. Does have a transmitter, which is used as I mentioned for mapping things like asteroids.
+Before the last break, we were talking about the fact that this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you if you will. Does have a transmitter, which is used as I mentioned for mapping things like asteroids.
 
 [01:16:53] Art Bell:  
 Sure, sure.
@@ -1103,7 +1103,7 @@ Well, it's a long and fairly tedious story, so I'll just give you the three sent
 Very.
 
 [01:23:06] Seth Shostak:  
-Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come to the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to do a very simple SETI experiment where we looked at the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
+Well, then in 1980, I think it was either 80 or 81. This woman who was sitting behind me, Jill Tarter, happened to come to the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to do a very simple SETI experiment where we looked at the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
 
 [01:23:47] Art Bell:  
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
@@ -1169,7 +1169,7 @@ Yeah, you you would you catch them on rye bread and put mustard on
 Them.
 
 [01:25:53] Seth Shostak:  
-Anyhow, this thing was used for three minutes. This this transmitter was turned on and a message was beamed to a star cluster. That was in 1974.
+Anyhow, this thing was used for three minutes. This transmitter was turned on and a message was beamed to a star cluster. That was in 1974.
 
 [01:26:04] Art Bell:  
 Out of curiosity, what was the message?
@@ -1217,7 +1217,7 @@ Yeah, if that's the best they can do.
 Yeah, but I mean, just something as sort of a headline to grab you and say, "Yaho, artificial."
 
 [01:28:56] Seth Shostak:  
-Yeah, that's true. Now you might do that, but some people have thought about this actually. Are you know, it's maybe early days to worry about what language to use if you're talking to aliens. But some people have thought about it, and the suggestions range from things like you're discussing prime numbers, the value of pi, maybe you know some mathematics, or as in contact, where they kind of start with algebraic equations and you know work that up into a language. That's that's certainly one possibility. Maybe it works out. But personally, I think that the better thing to do would be just to send pictures, send a picture dictionary. You know, here's your word, and here's the picture that it refers to. And you know, you know, the pictures have to be pretty universal. But maybe you could build up a vocabulary that way, and then forget the pictures and just send the words, which would be a much more efficient way of doing things.
+Yeah, that's true. Now you might do that, but some people have thought about this actually. Are you know, it's maybe early days to worry about what language to use if you're talking to aliens. But some people have thought about it, and the suggestions range from things like you're discussing prime numbers, the value of pi, maybe you know some mathematics, or as in contact, where they kind of start with algebraic equations and you know work that up into a language. That's certainly one possibility. Maybe it works out. But personally, I think that the better thing to do would be just to send pictures, send a picture dictionary. You know, here's your word, and here's the picture that it refers to. And you know, you know, the pictures have to be pretty universal. But maybe you could build up a vocabulary that way, and then forget the pictures and just send the words, which would be a much more efficient way of doing things.
 
 [01:29:42] Art Bell:  
 All right. There are those that. What before I even get into that, this signal that was sent out, how far out is it now, and how far does it have to go, or has it already arrived at the target?
@@ -1235,7 +1235,7 @@ No, because probably for political reasons, it was aimed at a star cluster calle
 Twenty one thousand light-years away.
 
 [01:30:16] Seth Shostak:  
-You know, that's a heck of a distance. That's that's farther away. That's that's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
+You know, that's a heck of a distance. That's farther away. That's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
 
 [01:30:28] Art Bell:  
 Oh no!
@@ -1433,7 +1433,7 @@ But I know what it takes to get funding.
 Yeah. Now I hear you. What you're saying about 10 meters and it sounds like the band's dead, but in fact, all that's happening is everybody sitting around. I have to say, my own experience isn't quite the same. You know, if I get invited to a party and it sounds like it's going to be pretty dull, you know, I might suggest to my wife, "Well, I'll go to the party, but I'm not going to talk to anyone."
 
 [01:41:59] Seth Shostak:  
-And how often is it that you go to a party like that and nobody talks because they've all made this kind of deal? So, you know, it may be the case, but remember, unlike, unlike in in, Jill just passed me a note here. Wait a minute, transmitting makes no sense unless you're prepared to do it forever. Well, that's that's another point, but we'll get on that in a moment. I just think that there are probably lots of good reasons why you might want to transmit that we haven't even thought of.
+And how often is it that you go to a party like that and nobody talks because they've all made this kind of deal? So, you know, it may be the case, but remember, unlike, unlike in in, Jill just passed me a note here. Wait a minute, transmitting makes no sense unless you're prepared to do it forever. Well, that's another point, but we'll get on that in a moment. I just think that there are probably lots of good reasons why you might want to transmit that we haven't even thought of.
 
 [01:42:31] Art Bell:  
 May I please ask your partner's name again?
@@ -1451,7 +1451,7 @@ Jill Tarter.
 Okay, everybody, you can see Jill in the photograph with Seth, and actually the movie was modeled after contact was modeled after Jill. How long has Jill been doing this?
 
 [01:42:51] Seth Shostak:  
-Jill's been doing. How long have you been doing SETI, Jill? She's she's embarrassed to say twenty years. I think she's being modest there, but it's twenty five. It's going up.
+Jill's been doing. How long have you been doing SETI, Jill? She's embarrassed to say twenty years. I think she's being modest there, but it's twenty five. It's going up.
 
 [01:43:02] Art Bell:  
 Twenty five years.
@@ -1571,7 +1571,7 @@ Well, if it's Mr. Ed, maybe they'll just come down and take our horses and leave
 But anyway, the honest truth is, there could be signals. Certainly, radar pulsing, high output radar, would be detectable at sixty or fifty or forty light years out.
 
 [01:48:12] Seth Shostak:  
-It it's certainly detectable. It takes a pretty big antenna. Now I can give you a maybe a more interesting number. We obviously have no idea what sort of setup the aliens have. We you know since we haven't had contact with them, we can't ask them what sort of transmitter and antenna they're using, the way, way a ham would do.
+It's certainly detectable. It takes a pretty big antenna. Now I can give you a maybe a more interesting number. We obviously have no idea what sort of setup the aliens have. We you know since we haven't had contact with them, we can't ask them what sort of transmitter and antenna they're using, the way, way a ham would do.
 
 [01:48:29] Art Bell:  
 Right.
@@ -1586,10 +1586,10 @@ Okay.
 We would be able to pick up that signal with this system that you're looking at here, if their transmitter power is 10,000 watts. And 10,000 watts is probably less power than most of the stations that are carrying your program.
 
 [01:48:51] Art Bell:  
-That's right. You're exactly right. So that's that's within reason.
+That's right. You're exactly right. So that's within reason.
 
 [01:48:55] Seth Shostak:  
-It is within reason. That's that's why this experiment is interesting. In fact. Yeah. It's not so hard to send signals from one star to the next.
+It is within reason. That's why this experiment is interesting. In fact. Yeah. It's not so hard to send signals from one star to the next.
 
 [01:49:03] Art Bell:  
 All right. So then the criticism that what you're doing, is simply impossible, is not valid criticism, is it?
@@ -1901,7 +1901,7 @@ Well, part of the problem is that when you're only using one telescope, you see,
 That's right.
 
 [02:12:28] Seth Shostak:  
-Okay, so that's that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for twelve hours, waiting for it to come back up and continue looking at it.
+Okay, so that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for twelve hours, waiting for it to come back up and continue looking at it.
 
 [02:12:37] Art Bell:  
 So that happened.
@@ -2042,7 +2042,7 @@ So.
 So that that's the way you feature it would occur.
 
 [02:16:41] Seth Shostak:  
-I think what'll happen is, yeah, if you ask me how it's going to happen. Now, mind you, this is a personal opinion, so you know, take it for what it's worth. But it it it's clear to me that because it takes a long time to really confirm a signal, it's going to take you know, on the order of a couple of days, because that's the amount of time it takes to get somebody at another observatory to stop what they're doing and check it out, and then confirm it. And you've always got this problem that, you know, maybe for twelve hours a day you can't see the star system because the Earth is rotating and all that. So, it's going to take a few days before you're sure. And during those few days, you're going to get more and more confident that this is the big one.
+I think what'll happen is, yeah, if you ask me how it's going to happen. Now, mind you, this is a personal opinion, so you know, take it for what it's worth. But it's clear to me that because it takes a long time to really confirm a signal, it's going to take you know, on the order of a couple of days, because that's the amount of time it takes to get somebody at another observatory to stop what they're doing and check it out, and then confirm it. And you've always got this problem that, you know, maybe for twelve hours a day you can't see the star system because the Earth is rotating and all that. So, it's going to take a few days before you're sure. And during those few days, you're going to get more and more confident that this is the big one.
 
 [02:17:21] Art Bell:  
 All right. If I got my normal email message saying SETI's got a hit, and I called you in the middle of the night, and you weren't yet ready to talk about it, you had not yet confirmed it. Would you tell me, yes, we've got something. No, we haven't quite confirmed it, but we're all real excited. Or would you say, listen, Art, call me in a couple of days, or I'll call you, or something like that.
@@ -2246,7 +2246,7 @@ But these big things-if there really were such big alien objects, sort of cruisi
 Alien, as in, I'm not-they are there, Seth. It's not if I'm telling you they are there because I saw one. Okay. Now the only question is, to whom does it belong?
 
 [02:33:00] Seth Shostak:  
-Right. Well, exactly. That's that's the next point, and there I'm afraid you gotta you know attack that beard with Occam's razor again, and and just say, well, there are two possibilities. One is it's some sort of phenomenon that you know it's terrestrial. It's either some sort of aircraft that I don't know about, or it's some other phenomenon that I don't understand or don't know about, or it's the alien. And you know, the aliens are a pretty easy explanation because they're capable of anything, after all. But on the other hand, Occam's razor, which says you know take the simpler possibility first, suggests well you ought to consider all the possibilities here on Earth.
+Right. Well, exactly. That's the next point, and there I'm afraid you gotta you know attack that beard with Occam's razor again, and and just say, well, there are two possibilities. One is it's some sort of phenomenon that you know it's terrestrial. It's either some sort of aircraft that I don't know about, or it's some other phenomenon that I don't understand or don't know about, or it's the alien. And you know, the aliens are a pretty easy explanation because they're capable of anything, after all. But on the other hand, Occam's razor, which says you know take the simpler possibility first, suggests well you ought to consider all the possibilities here on Earth.
 
 [02:33:39] Art Bell:  
 And I am willing to do that. In fact, it it is demanded that you do that. Perhaps even as the first, most likely option. But the problem here is that if that's true, then again we have a really, really big secret that we're keeping really well.
@@ -2360,7 +2360,7 @@ That's it.
 All right. So, all donations, obviously, are welcome, right?
 
 [02:39:35] Seth Shostak:  
-That's that's for sure.
+That's for sure.
 
 [02:39:36] Art Bell:  
 I think the work you're doing is so important that if I you know I might put you in my will. I'm serious about that. It's that important. For all the arguments that I've given you, you know, if your if what you're doing turns out to be a success, Seth, then everything that mankind knows and thinks, and hopes and dreams, changes. It all it all becomes. There's some new reality. There's some. I think it would change the world. I think it would change socially the entire world and what we all believe. It's that big a deal. So you'll have my support, Seth. Listen. Are you good for one last hour?
@@ -2417,7 +2417,7 @@ So they have to, you know, they look at one patch of sky for a second or two, an
 That's right.
 
 [02:47:00] Seth Shostak:  
-So that's that's a big win. So they have all these data, and these data then are shipped back to Berkeley, and then the SETI home team, the team Art Bell, you know, they download some of this data, they crunch away, they find some signals. There have been millions of signals that have been found in this project so far, millions. Okay, those data, those signals that have been found, of course, are all being archived there back at Berkeley. Now, what do you do with them aside from filling up somebody's hard disk with them? Well, what they have to do is they have to wait until, by chance, the receiver here happens to run across that same patch of sky again.
+So that's a big win. So they have all these data, and these data then are shipped back to Berkeley, and then the SETI home team, the team Art Bell, you know, they download some of this data, they crunch away, they find some signals. There have been millions of signals that have been found in this project so far, millions. Okay, those data, those signals that have been found, of course, are all being archived there back at Berkeley. Now, what do you do with them aside from filling up somebody's hard disk with them? Well, what they have to do is they have to wait until, by chance, the receiver here happens to run across that same patch of sky again.
 
 [02:47:39] Art Bell:  
 So for the computer, it's a giant collation job.
@@ -2435,7 +2435,7 @@ And see if we find that signal again.
 Precisely.
 
 [02:47:54] Seth Shostak:  
-And so that's that's the way they have to check out signals. Now, clearly, if they were to find something that you know they found twice, maybe three times, you know, they might say that's so unusual.
+And so that's the way they have to check out signals. Now, clearly, if they were to find something that you know they found twice, maybe three times, you know, they might say that's so unusual.
 
 [02:48:05] Art Bell:  
 Better take a look, a hard look.
@@ -2459,7 +2459,7 @@ right? We would, we would, we would, of course, we could help them out there, an
 Yeah. So then you just never know, and that discoveries in science frequently come sort of in an offhand way, don't they?
 
 [02:48:40] Seth Shostak:  
-They do actually. That's that's really a good point, Art, and maybe that speaks to the name of their project, which is SERENDIP, rather tortured acronym actually that Jill Tarter thought up many years ago, and but the idea is to convey the fact that indeed very often discoveries will come out of left field, and that may be true in this in this particular research arena as well. You know, in the same sense that, for example, the cure for cancer might not come out of those projects that are designed to find the cure for cancer. It might come out of some basic study of how cells work, or the human genome project, or something like that.
+They do actually. That's really a good point, Art, and maybe that speaks to the name of their project, which is SERENDIP, rather tortured acronym actually that Jill Tarter thought up many years ago, and but the idea is to convey the fact that indeed very often discoveries will come out of left field, and that may be true in this in this particular research arena as well. You know, in the same sense that, for example, the cure for cancer might not come out of those projects that are designed to find the cure for cancer. It might come out of some basic study of how cells work, or the human genome project, or something like that.
 
 [02:49:16] Art Bell:  
 Absolutely correct. All right, let's try it then for a moment here. There are so many people want to talk to you, but I do want to ask. Obviously, if we got a signal, if it became public, then, you know, in my estimation, whether it was a close signal or one far away, either way, if we were certain about it, there are certain things socially that would begin to change. Don't you think?
@@ -2507,7 +2507,7 @@ So we build this much larger instrument. That might take a while. I mean, it mig
 But during that time, during that time, during that five years or however many years before you either decoded, demodulated, figured out what it was, the speculation, the talk, the thinking about contact would be unbelievable! I mean, it would, it would, it would rage through every church. It would rage through every every bit of politics and every bit of commentary that you'd be seeing on television, all the media. It would everything would go berserk.
 
 [02:52:18] Seth Shostak:  
-Yes, that's true, Art. But as Al Jolson said, you know, you ain't seen nothing yet. I mean, that's that's just the beginning, because sure, you have all the speculation, but you wouldn't know too much. All you know is that there's this signal coming in, and you know a few things about the signal to tell you stuff like how fast the alien planet is rotating. You know, a few things.
+Yes, that's true, Art. But as Al Jolson said, you know, you ain't seen nothing yet. I mean, that's just the beginning, because sure, you have all the speculation, but you wouldn't know too much. All you know is that there's this signal coming in, and you know a few things about the signal to tell you stuff like how fast the alien planet is rotating. You know, a few things.
 
 [02:52:39] Art Bell:  
 Sure.
@@ -2537,10 +2537,10 @@ Or, and of course, their message was build this machine.
 Yep.
 
 [02:53:09] Seth Shostak:  
-Kind of an interesting message. Or you don't figure it out. You know, it's it's sort of like picking up the, you know, a Neanderthal picking up somebody's modem. The Neanderthal will never figure that out. Okay, but you can imagine now that all these bits are coming in, and people are recording all these bits, and they're being spread around the world so that people can all work on them. Or, you know, if your scenario is correct, maybe they're not being spread around the world. But anyhow, there are all these bits coming in, and if you can figure them out, then things really change because now you're getting information from a very advanced civilization. It's not going to be like in the movies, where the civilization is always more or less at our level of understanding. They'll be way ahead of us. So then they, you know, they can tell you all sorts of interesting stuff, and you know, maybe you can short circuit 100,000 years of history or something. That's one possibility, and clearly that's an interesting one.
+Kind of an interesting message. Or you don't figure it out. You know, it's sort of like picking up the, you know, a Neanderthal picking up somebody's modem. The Neanderthal will never figure that out. Okay, but you can imagine now that all these bits are coming in, and people are recording all these bits, and they're being spread around the world so that people can all work on them. Or, you know, if your scenario is correct, maybe they're not being spread around the world. But anyhow, there are all these bits coming in, and if you can figure them out, then things really change because now you're getting information from a very advanced civilization. It's not going to be like in the movies, where the civilization is always more or less at our level of understanding. They'll be way ahead of us. So then they, you know, they can tell you all sorts of interesting stuff, and you know, maybe you can short circuit 100,000 years of history or something. That's one possibility, and clearly that's an interesting one.
 
 [02:54:00] Art Bell:  
-It's it's almost impossible to contemplate. And have there been any studies done on, you know, even just those first years when you really didn't know all that much? In a lot of ways, that might be a more a wilder time because everything's possible at that point, and how the institutions would react, and that's what makes me ask you all these questions about the one area where we disagree, because I think the guys had come in on you, but
+It's almost impossible to contemplate. And have there been any studies done on, you know, even just those first years when you really didn't know all that much? In a lot of ways, that might be a more a wilder time because everything's possible at that point, and how the institutions would react, and that's what makes me ask you all these questions about the one area where we disagree, because I think the guys had come in on you, but
 
 [02:54:35] Seth Shostak:  
 well,
@@ -2576,7 +2576,7 @@ Well, let me lay this on you. I interviewed a very bright man, Dr. Hugh Ross, fr
 Yeah. Well, you know, one must confess that that's often the reaction. I mean, of course, you saw that in the movie Contact again too. They build this machine that the aliens told them to build so that Jodie could take a ride, you know, some fanatic blows it up. But they build another machine. I, you know, I have to agree with you. I think that some people are going to be very made very uncomfortable about this. But these are bits, after all, that have come down. This is a message, and you just can't sort of blow it away. You can't blow it up. It's going to be all over the place. You're going to have copies of this thing. So that information is going to be here. That that barrel of books, as it were, is going to be duplicated all over the place, and you're just going to have to deal with it.
 
 [02:59:18] Art Bell:  
-Well, that's that's one way of laying it on them, I guess. You're just going to have to deal with it.
+Well, that's one way of laying it on them, I guess. You're just going to have to deal with it.
 
 [02:59:22] Seth Shostak:  
 And by the way, it isn't altogether an optimistic scenario, even in my mind. I mean, you made a point a little earlier in the show. You talked about a film in which, essentially, was the story of the South Sea Islanders. Actually, you know, the Europeans land on their shores.
@@ -2666,7 +2666,7 @@ or maybe a couple acres across. But if you're talking about really advanced civi
 You sure would.
 
 [03:07:31] Seth Shostak:  
-You know, several billion times as much energy as the Earth intercepts. So, what he was saying is that some advanced civilizations may have done something like this, and what we ought to look for is places where there's a lot of heat, a lot of infrared coming at us, but no visible star, because they've blocked the star with a big spherical shell. And you know, that's that's a legitimate idea, and people have actually looked for these things and found them. But you know, people have looked. So, another suggestion is why not look for really powerful interstellar rockets that are that are using matter-antimatter drive.
+You know, several billion times as much energy as the Earth intercepts. So, what he was saying is that some advanced civilizations may have done something like this, and what we ought to look for is places where there's a lot of heat, a lot of infrared coming at us, but no visible star, because they've blocked the star with a big spherical shell. And you know, that's a legitimate idea, and people have actually looked for these things and found them. But you know, people have looked. So, another suggestion is why not look for really powerful interstellar rockets that are that are using matter-antimatter drive.
 
 [03:08:05] Art Bell:  
 Yes.
@@ -2786,7 +2786,7 @@ how we're going to have to open a door. Try to learn how to open a door.
 Well, that's a perfectly reasonable question in a lot of ways. A lot of physicists right now are talking about the probability of at least ten dimensions. Now, I know that's out on the edge pretty far, but it's something that they're talking about. So, if there are other dimensions, then there could be conceivably other parallel worlds, even.
 
 [03:13:34] Seth Shostak:  
-Well, that's certainly possible. I think that in the discussions with Michio Kaku, for example, he might talk about string theory. That's that's kind of his thing.
+Well, that's certainly possible. I think that in the discussions with Michio Kaku, for example, he might talk about string theory. That's kind of his thing.
 
 [03:13:42] Art Bell:  
 Exactly. That yes, he's co-founder of the string theory, and doesn't the string theory, in essence, suggest that everything is in essence happening at once, but at different vibratory levels? So you never know. I mean, a signal. You see where I'm going?
@@ -2798,7 +2798,7 @@ Yeah, I do. But the string theory, for example, does postulate that maybe the un
 Yes, I do.
 
 [03:14:24] Seth Shostak:  
-Those other dimensions all wrapped up in those strings, where you can't really get at them. So it seems that the physics we know, and of course the physics we know is always only the physics we know. But that suggests that look, if you want to send information around, you're kind of limited to you know four dimensions. And not only that, but if you want to send it around inexpensively and quickly, then you're kind of limited to electromagnetic waves, which means light or radio. So, an answer to the caller: Yeah, it may be that there are some ways of communicating. I mean, this gets back to new physics that we're just unaware of, and that are being widely used. In a hundred years from now, this this approach may look kind of quaint. There's always that possibility, and would be you know naive to suggest otherwise. But on the other hand, you have to go with what you know.
+Those other dimensions all wrapped up in those strings, where you can't really get at them. So it seems that the physics we know, and of course the physics we know is always only the physics we know. But that suggests that look, if you want to send information around, you're kind of limited to you know four dimensions. And not only that, but if you want to send it around inexpensively and quickly, then you're kind of limited to electromagnetic waves, which means light or radio. So, an answer to the caller: Yeah, it may be that there are some ways of communicating. I mean, this gets back to new physics that we're just unaware of, and that are being widely used. In a hundred years from now, this approach may look kind of quaint. There's always that possibility, and would be you know naive to suggest otherwise. But on the other hand, you have to go with what you know.
 
 [03:15:17] Art Bell:  
 Yep.

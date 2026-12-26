@@ -1374,7 +1374,7 @@ Yeah.
 Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
 
 [02:28:32] Art Bell:  
-Well, that's that's subjective. Sure.
+Well, that's subjective. Sure.
 
 [02:28:35] Paul LaViolette:  
 Yeah. You only, I guess, become worried if you're attached to the physical reality. If you realize it's your true essence, your soul doesn't die. huh. You shouldn't be worried about anything. But we're not necessarily saying that this is going to be as severe as it was in the past. This next event that might be coming up. In fact, there's an indication that something could happen in the next few hundred years.
@@ -1386,7 +1386,7 @@ I think we're already beginning to feel kind of advance of Texas. Right. What ha
 say a few hundred years? I mean that doesn't rule out it might happen in five years from now.
 
 [02:29:12] Caller 4 (Quinton):  
-Okay. Well, thank you. That's that's what I wanted to say.
+Okay. Well, thank you. That's what I wanted to say.
 
 [02:29:15] Art Bell:  
 Actually, that's quite remarkable. I've this is rather unscientific, doctor, but I felt for some time now, as have many in my audience, that a large, unexplainable event is on the way, and it's not scientific. It's just a feeling. I wrote a book called *The Quickening* about the exponential changes in speeding up of things in social behavior, environmental problems, economic problems, political problems. Every aspect of human endeavor seems to be sort of speeding up, if you will, this was just from the point of view of a talk show host who watches the news every day. And I'm not a prophet. I do interview them, but I have this distinct feeling that something big, some big change, is on the way. And I wonder if through our genetic history,

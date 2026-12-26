@@ -1833,13 +1833,13 @@ and I have some additional information on problems they're having with genetical
 Yes,
 
 [02:22:05] Caller 19 (Arnie):  
-and these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
+and these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
 
 [02:23:10] Art Bell:  
 Mm. Mm-hmm.
 
 [02:23:30] Art Bell:  
-That's, that's correct, yeah.
+That's correct, yeah.
 
 [02:23:31] Caller 19 (Arnie):  
 And then, of course, what problems will that create? And that worries me even more. We've already have problems here in Canada with your guest earlier referred to cross pollination. One farmer's field next to another one, and the cross pollination going back and forth. And right there, that worries me. That you know, this thing could spread on its own. And if they're chemically resistant plants, how can we kill them other than plowing them down, and plowing the crop down with it?
@@ -2031,7 +2031,7 @@ Hi, Art. It's Eric. I'm calling from Winnipeg, Manitoba.
 Okay, let me get rid of the echo. I don't know why we've got all that echo. All right, Winnipeg, Manitoba. Yes, sir.
 
 [02:36:21] Caller 23 (Eric):  
-Yes. In response to your guest today, I wanted to call, but I couldn't get through. And I wanted to mention him that you know it's quite interesting the point that in nature the kind of thing that you find in the Terminator just doesn't exist in nature because nature always tries to produce a situation where it'll it'll propagate its own genetic material even more. So
+Yes. In response to your guest today, I wanted to call, but I couldn't get through. And I wanted to mention him that you know it's quite interesting the point that in nature the kind of thing that you find in the Terminator just doesn't exist in nature because nature always tries to produce a situation where it'll propagate its own genetic material even more. So
 
 [02:36:42] Art Bell:  
 that's right.
@@ -2265,7 +2265,7 @@ Perhaps.
 Yeah.
 
 [02:47:19] Caller 26 (Chris):  
-Incredible streak here. These last two days, Canadian guests, I presume. Yesterday and today, there's there's a person here in Edmonton, of course, subject to your criteria, who I'd love to have as a guest for you, but it talks about certain matters that pertain to your show in regards to high finance and other ulterior motives.
+Incredible streak here. These last two days, Canadian guests, I presume. Yesterday and today, there's a person here in Edmonton, of course, subject to your criteria, who I'd love to have as a guest for you, but it talks about certain matters that pertain to your show in regards to high finance and other ulterior motives.
 
 [02:47:40] Art Bell:  
 There's a lot of people in Canada. I'd be glad to consider your guest who seem to love this program. And then there's some guy out in Western Canada who writes for a newspaper that really hates my guts. And he keeps writing these columns, just lambasting me.

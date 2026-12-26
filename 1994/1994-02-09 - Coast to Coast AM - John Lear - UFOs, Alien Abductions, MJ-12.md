@@ -1029,7 +1029,7 @@ John, at one time, can you tell the story about element 115?
 [01:26:21] John Lear:  
 Yeah, element 115 is is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion.
 
-And what they do is they control this explosion to create heat, and also out of this this reaction they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
+And what they do is they control this explosion to create heat, and also out of this reaction they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
 [01:27:25] Art Bell:  
 At one time, and I you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
@@ -1079,7 +1079,7 @@ That sounds good.
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:29:31] John Lear:  
-Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their their shape, but you can't see their face. And that's prevalent.
+Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their shape, but you can't see their face. And that's prevalent.
 
 If you read John Mack's book, that's prevalent throughout all the abductions. Is they cannot see the face.
 

@@ -70,7 +70,7 @@ F S.
 Yes, is the is the from Seattle part one word or two?
 
 [00:23:39] Caller 1 (Brian):  
-B F S. Anyway, on to the the issue at hand. Yeah. There's this guy on Public Access Channel 29 in Seattle doing a show about Earth changes.
+B F S. Anyway, on to the issue at hand. Yeah. There's this guy on Public Access Channel 29 in Seattle doing a show about Earth changes.
 
 [00:23:51] Art Bell:  
 Really?
@@ -721,7 +721,7 @@ I beg your pardon, Ed.
 Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He he deserves his Ph.D.
 
 [00:47:12] Art Bell:  
-Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a a meeting, a slow meshing of the minds that was magical to listen to.
+Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
 
 [00:47:40] Caller 11 (Mitch):  
 Oh, it was, it was. There was something about that, though. It it was almost frustrating to me. Let me let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.
@@ -868,7 +868,7 @@ Oh, you certainly are. That's why I like it. You're cutting edge.
 But that's okay. You know, I mean, when I when we get them on the air, and we do them, people go, "There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
 
 [00:53:25] Caller 13 (Pete):  
-Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
+Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
 
 [00:53:44] Art Bell:  
 I'm yeah. I'm going to ask about that. I'm I I guess can they carbon date metal?
@@ -1794,7 +1794,7 @@ You know I really have not. I'm of course aware of it.
 Oh, okay. So they they have a quickening in there. Plus they said quickening also on interviews vampire.
 
 [01:39:45] Art Bell:  
-Oh yes, that's right. Well, it's been in many things, I guess, and I just finally sort of personally coined the term because I didn't have any better way to explain it. I just didn't have any better way to explain it, folks. What's going on? The really truly pathetic condition of society, children killing children, the the financial situation that we're all in right now, and where we're headed with that, the political situation, the way it has deteriorated. I finally just attached that name to it, and it seemed to kind of stick. Not that I was the first to use it because I wasn't. I'm sure it's me, you know, Highlander used it. I am told and others. Wildcard line, you're on the air. Good morning.
+Oh yes, that's right. Well, it's been in many things, I guess, and I just finally sort of personally coined the term because I didn't have any better way to explain it. I just didn't have any better way to explain it, folks. What's going on? The really truly pathetic condition of society, children killing children, the financial situation that we're all in right now, and where we're headed with that, the political situation, the way it has deteriorated. I finally just attached that name to it, and it seemed to kind of stick. Not that I was the first to use it because I wasn't. I'm sure it's me, you know, Highlander used it. I am told and others. Wildcard line, you're on the air. Good morning.
 
 [01:40:38] Caller 27 (Chuck):  
 Good morning.
@@ -1845,7 +1845,7 @@ If you had to choose between life and choice, what would you choose?
 I wouldn't make that choice because I would assume as long as I have life, I have choice.
 
 [01:41:42] Caller 27 (Chuck):  
-Aha. Well, that's it. The the point of it is that it's interesting the way that question is answered, depending on where one lives in the world.
+Aha. Well, that's it. The point of it is that it's interesting the way that question is answered, depending on where one lives in the world.
 
 [01:41:55] Art Bell:  
 Well, one lives in America. That's me, anyway. Yeah,
@@ -2034,7 +2034,7 @@ So I thought that that might be like evidence from history that it's not new, th
 Oh, it easily could. It could be something old, something modified. Something, you know. Who knows what it is? It was the banner headline in the Arizona Republic in Phoenix yesterday. For those who think it's not hitting the regular press, wrong. Oh, it is.
 
 [01:52:46] Caller 30 (Wendy):  
-I saw a news story on television, and they showed a picture of the the dead body they found that was supposedly drowned.
+I saw a news story on television, and they showed a picture of the dead body they found that was supposedly drowned.
 
 [01:52:53] Art Bell:  
 Yes.
@@ -2526,7 +2526,7 @@ Oh, that's a pretty good idea, huh?
 I thought so.
 
 [02:19:49] Art Bell:  
-Well, be doggone! All right, thank you very much for that, from Auckland, New Zealand, on our international line. So I've got to get one of those. Somebody has sent me an ad here, and I'd love to get one wired into the board here, so I could every now and then do a voice I wanted. That'd be cool. So I'm going to have to get one of those. You know me and gadgets. A dear art, I was shocked to hear that you were disappointed in the first half of the George Carlin cable special. Sounds like you have very strong views about abortion. I guess that would take away from the humor aspect. Too bad. I personally do not share the views either way, and enjoyed the whole sixty minutes. Well, I don't know. I guess I do have. Look, I don't. I'm not an extremist with regard to abortion, but I do think that it is the taking of life, and I do believe, if you want to know, that when when there is conception, that that is the beginning of a life. I believe that. I'm not crazed about it. I don't go marching in front of abortion clinics. That sort of thing. I believe in exceptions for the life of the mother, rape and incest. To me, it's insane to make some woman bear a child after she's been raped. Have we lost our minds? You know, it could destroy that woman forever, psychologically, absolutely destroy her. Or incest. Do we do we wish to birth impaired children, physically, mentally impaired children? No, no. So I believe in those exceptions, and I don't know an occasional exception. If a woman, look, if a woman gets pregnant, despite our best efforts, birth control, and all the rest of it, and bearing that child would harm her significantly psychologically, then you know, when it's a balance of a life versus a life. So, in other words, I do believe it's life, but I'm not crazed about it. But, but you know, the first half of any of the rest of you happen to see it, the Carlin special. George Carlin, I grew up with him, like a lot of you did, and when he was commenting on life in general, he was really funny. You know, our bodily processes, whatever. The guy was a riot. But in the first half of his new special running on HBO. He takes off on the the abortion question, and frankly, I found it. I just I didn't laugh. To me, it was in bad taste. Really, in bad taste. So that's the way I reacted to it. Maybe it was just my mood at the time, but I thought it was in bad taste. That's me. I mean, I can see that if you were pro-choice, it might be a riot. But I just I sort of sat there and I didn't feel like it was a riot at all. Just like I don't think eating cats is a riot either. Dear Art, regarding that jerk in Minneapolis who said that he ate cat twice. If he really did, no. If he really did, and they really do, they do serve cat there. Then let's hope for an outbreak of a specially nasty mad cat disease. Liberal Sue in Illinois. Well, I just can't imagine anybody eating a cat. Look, I know they're animals like any other animals, but they're animals that I love, and we all have our hangups, don't we? And I know that the Hindus would totally freak if you know if to eat a cow. Don't do that. But I love cats, and I would never, never, never, never eat a cat. Never. I don't even want to hear about it. East of the Rockies, you're on the air. Hello.
+Well, be doggone! All right, thank you very much for that, from Auckland, New Zealand, on our international line. So I've got to get one of those. Somebody has sent me an ad here, and I'd love to get one wired into the board here, so I could every now and then do a voice I wanted. That'd be cool. So I'm going to have to get one of those. You know me and gadgets. A dear art, I was shocked to hear that you were disappointed in the first half of the George Carlin cable special. Sounds like you have very strong views about abortion. I guess that would take away from the humor aspect. Too bad. I personally do not share the views either way, and enjoyed the whole sixty minutes. Well, I don't know. I guess I do have. Look, I don't. I'm not an extremist with regard to abortion, but I do think that it is the taking of life, and I do believe, if you want to know, that when when there is conception, that that is the beginning of a life. I believe that. I'm not crazed about it. I don't go marching in front of abortion clinics. That sort of thing. I believe in exceptions for the life of the mother, rape and incest. To me, it's insane to make some woman bear a child after she's been raped. Have we lost our minds? You know, it could destroy that woman forever, psychologically, absolutely destroy her. Or incest. Do we do we wish to birth impaired children, physically, mentally impaired children? No, no. So I believe in those exceptions, and I don't know an occasional exception. If a woman, look, if a woman gets pregnant, despite our best efforts, birth control, and all the rest of it, and bearing that child would harm her significantly psychologically, then you know, when it's a balance of a life versus a life. So, in other words, I do believe it's life, but I'm not crazed about it. But, but you know, the first half of any of the rest of you happen to see it, the Carlin special. George Carlin, I grew up with him, like a lot of you did, and when he was commenting on life in general, he was really funny. You know, our bodily processes, whatever. The guy was a riot. But in the first half of his new special running on HBO. He takes off on the abortion question, and frankly, I found it. I just I didn't laugh. To me, it was in bad taste. Really, in bad taste. So that's the way I reacted to it. Maybe it was just my mood at the time, but I thought it was in bad taste. That's me. I mean, I can see that if you were pro-choice, it might be a riot. But I just I sort of sat there and I didn't feel like it was a riot at all. Just like I don't think eating cats is a riot either. Dear Art, regarding that jerk in Minneapolis who said that he ate cat twice. If he really did, no. If he really did, and they really do, they do serve cat there. Then let's hope for an outbreak of a specially nasty mad cat disease. Liberal Sue in Illinois. Well, I just can't imagine anybody eating a cat. Look, I know they're animals like any other animals, but they're animals that I love, and we all have our hangups, don't we? And I know that the Hindus would totally freak if you know if to eat a cow. Don't do that. But I love cats, and I would never, never, never, never eat a cat. Never. I don't even want to hear about it. East of the Rockies, you're on the air. Hello.
 
 [02:24:03] Caller 37:  
 Hello, Art.
@@ -2589,7 +2589,7 @@ I have thought for some time that there have been has been like an increase in t
 Right.
 
 [02:26:04] Caller 37:  
-And I think that the the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth, and if you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and and you know just commit mayhem, you know, go nuts, get on drugs.
+And I think that the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth, and if you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and and you know just commit mayhem, you know, go nuts, get on drugs.
 
 [02:26:55] Art Bell:  
 No, we've got a lot of people doing all of the latter, don't we?
@@ -2712,7 +2712,7 @@ Out. That is what I'm hearing. Yes,
 Well, that's proof to the proof that what people were saying before that they were going to use the international dollar to prop up, or use the national dollar to prop up the international dollar. I believe.
 
 [02:32:48] Art Bell:  
-Well, I think, sir, what's actually going to happen is that there is going to be a devaluation. There has to be a devaluation. The only way we're ever going to handle the the debt, you know, and the interest on the debt, which will eventually take over every spare dollar we have, is clearly going to be a devaluation. That's where it's headed. It
+Well, I think, sir, what's actually going to happen is that there is going to be a devaluation. There has to be a devaluation. The only way we're ever going to handle the debt, you know, and the interest on the debt, which will eventually take over every spare dollar we have, is clearly going to be a devaluation. That's where it's headed. It
 
 [02:33:13] Caller 39 (Gary):  
 Seems like inflation makes the makes it worse. But anyway, I wanted to get to the Freemen and the way people seem to want to go in with some kind of a dynamic entry. First of all, I consider these people inconsiderate of the others of the innocents who are in there.

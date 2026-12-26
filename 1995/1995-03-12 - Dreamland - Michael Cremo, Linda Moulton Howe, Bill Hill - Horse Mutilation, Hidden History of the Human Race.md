@@ -1352,7 +1352,7 @@ Is this a talent once held, now only occasionally to rise to the surface, or is 
 [01:43:49] Michael Cremo:  
 It appears to be, if you look at the broad sweep of human history, even as it's recorded in in our history books, that these powers were apparently much more common in previous ages. And if you look towards the beings that are a little bit higher up in the higher cosmic hierarchy than human beings, they seem to have these powers to a degree that we can only imagine.
 
-So it would appear that now we are in a in a condition where these powers, which are natural on on one level, have become weakened, but they could be developed again.
+So it would appear that now we are in a in a condition where these powers, which are natural on one level, have become weakened, but they could be developed again.
 
 [01:44:36] Art Bell:  
 Okay. Wildcard line, you're on the air with Michael Cremo. Good evening.
@@ -1382,7 +1382,7 @@ Roy, I think all the living things on this planet have an extraterrestrial origi
 That means you're a little-
 
 [01:45:31] Michael Cremo:  
-So I think I think I think we've got to look off of this planet for the origin of all the species, whether we're talking about the mammals in the oceans or the ones walking around on, on the land. And I think there are all kinds of extraterrestrial contacts that have taken place.
+So I think I think I think we've got to look off of this planet for the origin of all the species, whether we're talking about the mammals in the oceans or the ones walking around on the land. And I think there are all kinds of extraterrestrial contacts that have taken place.
 
 [01:45:49] Art Bell:  
 Okay, let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?

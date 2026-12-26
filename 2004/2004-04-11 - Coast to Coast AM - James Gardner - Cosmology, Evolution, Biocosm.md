@@ -1082,7 +1082,7 @@ Yep.
 Is the what ability to vector with otherwise what would be germs genetic changes into the human being that could do all sorts of things, right?
 
 [01:24:01] James Gardner:  
-It's even more than that. It's the ability to take a fertilized egg and edit the the genome of that egg. For instance, if there were a gene in there that predisposed the infant toward Alzheimer's or toward Lou Gehrig disease.
+It's even more than that. It's the ability to take a fertilized egg and edit the genome of that egg. For instance, if there were a gene in there that predisposed the infant toward Alzheimer's or toward Lou Gehrig disease.
 
 [01:24:21] Art Bell:  
 Let's take a more interesting one. How about something that would genetically predispose that same infant to an IQ of say three or four times what we have right now?

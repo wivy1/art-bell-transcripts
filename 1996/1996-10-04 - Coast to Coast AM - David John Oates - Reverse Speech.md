@@ -2024,7 +2024,7 @@ Yeah,
 And
 
 [01:46:59] Art Bell:  
-Once you start to begin to believe this, you you're given real pause, and you begin to sit there and think, oh God, what does this mean? And what it means is really serious.
+Once you start to begin to believe this, you're given real pause, and you begin to sit there and think, oh God, what does this mean? And what it means is really serious.
 
 [01:47:11] David John Oates:  
 Very serious.

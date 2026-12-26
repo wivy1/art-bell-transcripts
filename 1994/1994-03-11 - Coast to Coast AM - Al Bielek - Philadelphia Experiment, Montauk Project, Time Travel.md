@@ -619,7 +619,7 @@ Incredible. Where where did you get that bit of twisted science?
 Oh, Art, I couldn't tell. I read so many things, you know, that go through me, and I can't always remember authors.
 
 [00:38:40] Art Bell:  
-Yeah, and I have a feeling that you cherry pick and kind of assign this this twisted science to meet up with your your thoughts about human perversion.
+Yeah, and I have a feeling that you cherry pick and kind of assign this twisted science to meet up with your thoughts about human perversion.
 
 [00:38:52] Caller 5:  
 Well, no, I take things and kind of hang them in a room and say, well, maybe, and I'll just kind of wait till something else comes along, and then I'll either either put it with it if it's you know kind of still iffy, but you know sooner or later something proves it out and it all fits together.

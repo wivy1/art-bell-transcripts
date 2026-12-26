@@ -1028,7 +1028,7 @@ So the deal
 Is that if you may not be, but
 
 [01:08:42] John A. Nolan:  
-I am, she may not. As a matter of fact, that's that's why she's sleeping upstairs.
+I am, she may not. As a matter of fact, that's why she's sleeping upstairs.
 
 [01:08:46] Art Bell:  
 These shows are archived.
@@ -1250,7 +1250,7 @@ But he could buy it from the Russians who have got everything for sale. So that'
 I agree. Holy, good Lord! That's I
 
 [01:18:28] John A. Nolan:  
-Mean, that's that's what these fellows have advised me is available, and I have no reason to disbelieve them because they provided this all. Oh,
+Mean, that's what these fellows have advised me is available, and I have no reason to disbelieve them because they provided this all. Oh,
 
 [01:18:38] Art Bell:  
 I have no reason to disbelieve it either. Other stuff.
@@ -1292,7 +1292,7 @@ And it's uncovering your competitors' top business secrets and protecting your o
 And protecting your own,
 
 [01:24:54] John A. Nolan:  
-Protecting your own, which is what I was alluding to earlier. That you know, companies have to take certain measures to protect themselves, and so do individuals. And individuals can follow the same format that's that's laid out in that whole third of the book on protecting themselves, developing the appropriate countermeasures to whatever it is that you see the people who are working against you are using. Say, for example, you got people going through your trash can looking for your for your credit card bills, right? Then obviously what you do is you start either burning them or shredding them. You don't put the things out in the trash can.
+Protecting your own, which is what I was alluding to earlier. That you know, companies have to take certain measures to protect themselves, and so do individuals. And individuals can follow the same format that's laid out in that whole third of the book on protecting themselves, developing the appropriate countermeasures to whatever it is that you see the people who are working against you are using. Say, for example, you got people going through your trash can looking for your for your credit card bills, right? Then obviously what you do is you start either burning them or shredding them. You don't put the things out in the trash can.
 
 [01:25:38] Art Bell:  
 I've always done that.
@@ -2060,7 +2060,7 @@ Yes. You know, this really is not a good thing. You know, maybe it does some goo
 Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
-Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
+Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
 
 [01:58:29] Art Bell:  
 Nineteen eighty actually was a pretty good date, wasn't it?
@@ -2143,7 +2143,7 @@ Yeah. Excuse me. Hello, Art.
 Hi.
 
 [02:00:51] Caller 12:  
-Okay. There's there's a show that was on about a month ago on the History Channel about the eyes from the sky looking down on us.
+Okay. There's a show that was on about a month ago on the History Channel about the eyes from the sky looking down on us.
 
 [02:01:04] Art Bell:  
 Yes.
@@ -2196,7 +2196,7 @@ Oh come on, you you must know.
 I don't know. Probably this is to you, I guess. I don't know.
 
 [02:01:52] Art Bell:  
-Yeah, right. Thanks. Blame it on me. You know that's not true. You know that if there's really helicopter, if they were devoting those kind of resources to really watching you, then you're a bad dude, or you you're a hated dude, or something really awful. I mean they wouldn't devote those kind of resources to you.
+Yeah, right. Thanks. Blame it on me. You know that's not true. You know that if there's really helicopter, if they were devoting those kind of resources to really watching you, then you're a bad dude, or you're a hated dude, or something really awful. I mean they wouldn't devote those kind of resources to you.
 
 [02:02:11] Caller 12:  
 Well, in actuality, I'm a I'm a disabled person, so.
@@ -2637,7 +2637,7 @@ You don't? No. Well, you better start checking up on it because it's in your sch
 Children and. Well, and what exactly are you talking about?
 
 [02:23:45] Caller 16:  
-Well, it's the same type of psychology that Adolf Hitler used in his rise to power. The more and more you check it out, the more you'll find out about it, and it's a psychological warfare type of thing. And I do think that the CIA is partly behind and it's being used on children in schools, and that's that's another method that Hitler used to brainwash the children. And you have to remember that it was the Nazis that was brought over here by the CIA and helped them set up their organization. And it's in other words, you've got
+Well, it's the same type of psychology that Adolf Hitler used in his rise to power. The more and more you check it out, the more you'll find out about it, and it's a psychological warfare type of thing. And I do think that the CIA is partly behind and it's being used on children in schools, and that's another method that Hitler used to brainwash the children. And you have to remember that it was the Nazis that was brought over here by the CIA and helped them set up their organization. And it's in other words, you've got
 
 [02:24:17] Art Bell:  
 Yeah, but we didn't we we didn't bring the Third Reich over here. We we brought scientists over here to help with our space program. Scientists,

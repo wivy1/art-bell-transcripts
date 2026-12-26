@@ -77,7 +77,7 @@ Yes.
 So you're. are you doing up there? I mean, why are you all so by yourself up there?
 
 [00:08:21] Witness X:  
-Oh, this is actually, it's I haven't lived in a town before. This little town here, I, I've lived up in the mountains and stuff most of my life, and
+Oh, this is actually, it's I haven't lived in a town before. This little town here, I've lived up in the mountains and stuff most of my life, and
 
 [00:08:33] Art Bell:  
 So you're an outdoor person,
@@ -188,7 +188,7 @@ All right. Human features, a hair. He he
 Looked he looked felt like a big ape, you know.
 
 [00:11:22] Witness X:  
-His hair was probably three to four inches long. It was a beautiful, beautiful hair. It was grayish brown color. I I haven't seen that color on on a another animal, you know, in the wild. I just.
+His hair was probably three to four inches long. It was a beautiful, beautiful hair. It was grayish brown color. I I haven't seen that color on a another animal, you know, in the wild. I just.
 
 [00:11:40] Art Bell:  
 Ah, right. Is was it exactly like an ape that we would see in the zoo, or were there differences?
@@ -311,7 +311,7 @@ Have you ever seen that commercial running on television? Where do you have TV?
 No, I don't.
 
 [00:16:59] Art Bell:  
-You don't have TV. Well, then you probably haven't seen it. It's a joke. It's where this this lady is being confronted with this giant black bear, and there's this guy giving advice, and he says, you know, all else fails, listen to me very quietly. Don't move. Walk up to the bear very quietly and box both his ears. Bad, bad advice. And I'm not telling you what to do, but I would be disinclined to pop off a flash bulb, for example, in front of a creature like that. But you do what you need to do.
+You don't have TV. Well, then you probably haven't seen it. It's a joke. It's where this lady is being confronted with this giant black bear, and there's this guy giving advice, and he says, you know, all else fails, listen to me very quietly. Don't move. Walk up to the bear very quietly and box both his ears. Bad, bad advice. And I'm not telling you what to do, but I would be disinclined to pop off a flash bulb, for example, in front of a creature like that. But you do what you need to do.
 
 [00:17:31] Witness X:  
 Well, I always thought before, if I ever run into one, you know, I'd try and communicate with it somehow or something like that. But I was just shaken so bad and everything, I just really panicked.
@@ -497,7 +497,7 @@ Well, you know, there's not a gazillion of these satellites around. They're you 
 Nor are they looking for mammals.
 
 [00:33:20] Matthew Moneymaker:  
-Exactly. They're not. I mean, they've got better things to do. I mean, at least in their opinion, national security. In their opinion, do that. And they, you know, and that's that's just with the satellites. But then you say you have the helicopters and all those things. You know, the systems that are on helicopters that could be employed are you know hundred thousand dollar you know FLIR systems that you know are typically found either in military choppers, or police helicopters, and occasionally a news chopper across the country. But you know, it'd be a hard sell trying to convince a police agency to use their very expensive helicopters to go out looking for a Bigfoot.
+Exactly. They're not. I mean, they've got better things to do. I mean, at least in their opinion, national security. In their opinion, do that. And they, you know, and that's just with the satellites. But then you say you have the helicopters and all those things. You know, the systems that are on helicopters that could be employed are you know hundred thousand dollar you know FLIR systems that you know are typically found either in military choppers, or police helicopters, and occasionally a news chopper across the country. But you know, it'd be a hard sell trying to convince a police agency to use their very expensive helicopters to go out looking for a Bigfoot.
 
 [00:34:01] Art Bell:  
 I mean, I would try. Let me give you an example. For example, in in Alaska, I was invited by the National Guard there to go for a ride in Black Hawk. And in the Black Hawk, they've got a heat signature kind of radar. It's the damnedest thing you ever saw. It can look down on an area, and if there is a heat signature above ambient temperature, it will produce an actual picture of what it is: human. It doesn't matter airplane, whatever would, you know, it kind of paints a picture based on the temperature differential. They have that ability in Black Hawk because I sat there and played with it. I know.
@@ -728,7 +728,7 @@ This
 Is is she still alive?
 
 [00:55:42] Lloyd Pye:  
-No, no, she's she's been dead for years now.
+No, no, she's been dead for years now.
 
 [00:55:44] Lloyd Pye:  
 So anyway, she she peels the dirt. She gathers her courage and she peels the dirt off the hand to see what the hand where the hand's coming from. And she finds a misshapen body, not just a misshapen hand, but a misshapen body, and is much smaller than the one lying on the ground, which itself was a small body. We've calculated it would have been about five feet tall. So she, and then of course it had a very misshapen head. So she recovered all the bones in a basket. She had told him apparently that she was going out to pick fruit or berries or something. So she had a large basket.
@@ -1130,7 +1130,7 @@ No, but I mean, if you walk into the front door of the Smithsonian or I don't kn
 I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a on a open and above board basis. And I, I don't think they would do that. I really don't.
 
 [01:22:56] Art Bell:  
-What do you imagine? I mean, I, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,
+What do you imagine? I mean, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,
 
 [01:23:08] Lloyd Pye:  
 Right, the hand
@@ -1565,7 +1565,7 @@ And close set.
 Yes.
 
 [02:02:18] Paula Gunn Allen:  
-To me, those I I think of those as Indian eyes. I know that we're supposed to have slanted eyes like Asians, but actually that's not true. Most Native people have round eyes, and only a few that live on the west coast up north have those more slanted Siberian type eyes. Anyway, these eyes look like that, and the only other thing I can say is, I look at that picture and I go, Oh good lord! Of course it's true. It's like every time I run into evidence that the old stories are not so-called legends made up by delusional primitives with nothing better to do. You know, Native people tend to be extremely pragmatic, and they're almost never trippy, and so I doubt that they make up anything. I've never met a fanciful Indian in my life, unless they were also poets. And so the chances are, if there's a story that's that's held on, it's factual. Anyway, I'm looking at these and going, there they are, and I'm not entirely certain some of those explanations Lloyd has given. He's given because of his background as as a Western person. There's a lot of things in the skull I'm noticing that are much more reasonable, explained in terms of our stories.
+To me, those I I think of those as Indian eyes. I know that we're supposed to have slanted eyes like Asians, but actually that's not true. Most Native people have round eyes, and only a few that live on the west coast up north have those more slanted Siberian type eyes. Anyway, these eyes look like that, and the only other thing I can say is, I look at that picture and I go, Oh good lord! Of course it's true. It's like every time I run into evidence that the old stories are not so-called legends made up by delusional primitives with nothing better to do. You know, Native people tend to be extremely pragmatic, and they're almost never trippy, and so I doubt that they make up anything. I've never met a fanciful Indian in my life, unless they were also poets. And so the chances are, if there's a story that's held on, it's factual. Anyway, I'm looking at these and going, there they are, and I'm not entirely certain some of those explanations Lloyd has given. He's given because of his background as as a Western person. There's a lot of things in the skull I'm noticing that are much more reasonable, explained in terms of our stories.
 
 [02:03:34] Art Bell:  
 And you're saying that these stories, these abduction impregnation birth stories,
@@ -1936,7 +1936,7 @@ Well, close interspecies, but I don't.
 Well, since you're since you're unfamiliar with the structure, the genetic structure of this being X, we'll call it, that the hypothesis said mated with a human being. How can you know it's not close?
 
 [02:31:25] Caller 1 (Calvin):  
-Well, I'm not saying I'm not saying it's impossible. I'm just saying that's that's the one big difficulty I'm having.
+Well, I'm not saying I'm not saying it's impossible. I'm just saying that's the one big difficulty I'm having.
 
 [02:31:30] Art Bell:  
 All right, yeah, but you seem to be. Where do I have to accept it?
@@ -2005,7 +2005,7 @@ It may be. I'm not I'm not saying that it's not. I'm not saying anything, and I'
 Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't I can't understand why you would turn up your nose at that.
 
 [02:40:25] Lloyd Pye:  
-Well, I'm again I'm not turning my nose up at it. We when I decided when we were talking to owners and I about how it was a policy we were going to follow with this. This was the policy that came out, and I would certainly have to clear any connection to NIDS or anyone else with them. And if you want to try to arrange something, I'll be happy to do that. But it had they have not been, nor any organization like that, has not been at the head of our list of people we wanted to contact about this. Huh? We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction. And you're
+Well, I'm again I'm not turning my nose up at it. We when I decided when we were talking to owners and I about how it was a policy we were going to follow with this. This was the policy that came out, and I would certainly have to clear any connection to NIDS or anyone else with them. And if you want to try to arrange something, I'll be happy to do that. But it had they have not been, nor any organization like that, has not been at the head of our list of people we wanted to contact about this. Huh? We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction. And you're
 
 [02:41:34] Art Bell:  
 Moving. Wait a minute, hold it. You're moving off the project.
@@ -2128,7 +2128,7 @@ I believe it was Aztec.
 Aztecs, white god, bearded, supposedly was stayed with the people for a certain length of time, taught them everything, left, said he'd come back, and so that when Cortés arrived, they assumed that was him, and so that's how that small band of men could come in and conquer that great nation because they assumed he was their god returning.
 
 [02:45:43] Caller 2 (John):  
-And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the the carving on the sarcophagus. Yes, and he's he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
+And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the the carving on the sarcophagus. Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
 
 [02:46:16] Art Bell:  
 Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.
@@ -2140,7 +2140,7 @@ Yes. Good morning.
 Good morning,
 
 [02:46:35] Caller 3 (Steve):  
-Art. Fine. Yeah. This is Steve from Windsor, Ontario, Canada, and I'm actually a first time caller, lucky enough to make it through on this line, I guess. Yes. The question that I have to ask is something that I asked Dr. David Jacobs and never really got an answer from him in a letter that I sent regarding a an alien alien abductions that I feel that my family's been going through. This this question here is regarding progeria children. Now, as we all know, these progeria children, they don't really have a hundred percent clue yet as to what is causing progeria in these children, and I've had this sort of a crazy hypothesis in my own head going around that because they age so fast, because the aliens, when they travel in these machines of theirs, their say life slows down, sort of, because as they attain the speed of light, things slow down. Now, what if if we were they say they were using their genetics,
+Art. Fine. Yeah. This is Steve from Windsor, Ontario, Canada, and I'm actually a first time caller, lucky enough to make it through on this line, I guess. Yes. The question that I have to ask is something that I asked Dr. David Jacobs and never really got an answer from him in a letter that I sent regarding a an alien alien abductions that I feel that my family's been going through. This question here is regarding progeria children. Now, as we all know, these progeria children, they don't really have a hundred percent clue yet as to what is causing progeria in these children, and I've had this sort of a crazy hypothesis in my own head going around that because they age so fast, because the aliens, when they travel in these machines of theirs, their say life slows down, sort of, because as they attain the speed of light, things slow down. Now, what if if we were they say they were using their genetics,
 
 [02:47:45] Art Bell:  
 Their lives slow down from our perspective? Yes,

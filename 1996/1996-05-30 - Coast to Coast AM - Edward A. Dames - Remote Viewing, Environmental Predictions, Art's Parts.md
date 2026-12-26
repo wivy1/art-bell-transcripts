@@ -71,7 +71,7 @@ I sometimes I can pick you up, and sometimes I can't because of mountains and di
 All right. Well, it's a Reuters story, so everybody knows the source. Malaysian fishermen hauled in a 7.5 meter, 25 foot skeleton of a creature they fear is a dragon. They say the skeleton appears to be like that of a dinosaur. It took them 30 minutes to get on the boat, and it's now being examined by experts. What the hell is going on?
 
 [00:16:50] Caller 1 (Jim):  
-Well, I I figure I talked to a bunch of friends that I know that's into what what's called magic and everything, and they believe that the universe is basically split up in areas where science rules and magic rules, and we're starting to enter into a period where magic is going to be the the rule.
+Well, I I figure I talked to a bunch of friends that I know that's into what what's called magic and everything, and they believe that the universe is basically split up in areas where science rules and magic rules, and we're starting to enter into a period where magic is going to be the rule.
 
 [00:17:12] Caller 1 (Jim):  
 Yeah.
@@ -125,7 +125,7 @@ That's the only thing I can.
 No, it came up, and I'm not an expert, but it came up nine nine nine nine aluminum, or what they call eleven hundred aluminum, pure aluminum, nothing is you know a thousand or a hundred percent, but it is as close as they can determine.
 
 [00:18:52] Caller 2 (Dave):  
-The only other thing I could suggest would be to try the tensile strength and the the actual strength of the aluminum itself.
+The only other thing I could suggest would be to try the tensile strength and the actual strength of the aluminum itself.
 
 [00:18:59] Art Bell:  
 Yeah, they're right. They're diving into all of that now and looking into the isotopes, whatever the heck that means. So
@@ -190,7 +190,7 @@ You know, and as long as they can have an identity with Jesus, they can somehow 
 Jesus was light-haired, blue-eyed, white skin. So there you are.
 
 [00:29:40] Caller 3 (Ali):  
-Yeah, that is. I mean, if you look at the Bible, it's not you know it's not correct. It's not in line with what the Bible says in Revelation about Jesus. But also, you know, it's interesting that Louis Farrakhan, who's somebody that we, you know, the you know the the man for the main group of Muslims don't we don't accept him at all. He's a liar about our religion, basically. But that's what they have, though. They believe in a man who manifested as God. You know, God manifested a man who was a black man, and so that's their-that's where they get their idea of black supremacy. So I think I would say this. I'd be bolder to say this: the idea of a man having some special link with God that the rest of humanity doesn't have might be one of the main things that's keeping racial supremacy alive.
+Yeah, that is. I mean, if you look at the Bible, it's not you know it's not correct. It's not in line with what the Bible says in Revelation about Jesus. But also, you know, it's interesting that Louis Farrakhan, who's somebody that we, you know, the you know the man for the main group of Muslims don't we don't accept him at all. He's a liar about our religion, basically. But that's what they have, though. They believe in a man who manifested as God. You know, God manifested a man who was a black man, and so that's their-that's where they get their idea of black supremacy. So I think I would say this. I'd be bolder to say this: the idea of a man having some special link with God that the rest of humanity doesn't have might be one of the main things that's keeping racial supremacy alive.
 
 [00:30:27] Art Bell:  
 No, I think you're dead on the money, and I thank you for the call. I think you're right on. It just might be. Why? I guess that's a natural thing. Maybe it's a natural thing that people begin to conclude that they are special. They are closer to God than others. Others, therefore, are somewhat godless. Therefore, their race, their connection to their God, is somehow more special. You see, I don't think of God that way. I just don't think of God that way. I don't. I don't think the God, my God, anyway, looks down at white people and says, "Oh, you're my special people," or black people, or any other people, essentially. Oh, you're my special people. You know, you're a notch up. That's not godly. God, I'm sure, doesn't see the color of skin. He sees the way we act here on earth. He sees all the rest of these things. That's my God. He's a kind of a fair guy. He's not. He's not a god of retribution. He doesn't strike down children just for the fun of it. He doesn't crash airliners just whimsically. It's not my God. You know, I think there's free will and free choice, and that's the kind of God that I have. It's a sort of a loose-I admit-a kind of a loose interpretation of the Creator, but it is mine. My God doesn't like one race better than another. How about your God? Christian identity, white supremacy, and Christian values. Give me a break. East of the Rockies, you're on the air. Hello.
@@ -348,7 +348,7 @@ Okay.
 All right. Speak up, sir. It's hard to hear you.
 
 [00:37:37] Caller 5:  
-Okay. You know that atoms have protons, neutrons, and electrons, and each of them has a specific weight. Who's to say that maybe on a another part of the galaxy or something like that, each of those protons, neutrons, and electrons has a little bit heavier weight, and perhaps that could make up the difference for the the heavy aluminum.
+Okay. You know that atoms have protons, neutrons, and electrons, and each of them has a specific weight. Who's to say that maybe on a another part of the galaxy or something like that, each of those protons, neutrons, and electrons has a little bit heavier weight, and perhaps that could make up the difference for the heavy aluminum.
 
 [00:38:07] Art Bell:  
 Well, maybe, maybe it could. But you've got to admit, it's beginning to get a little strange.
@@ -375,7 +375,7 @@ What if it was?
 What if it was?
 
 [00:38:54] Caller 5:  
-Well, with that kind of the the difference in weight, you know, you're already testing that it's you know pure aluminum.
+Well, with that kind of the difference in weight, you know, you're already testing that it's you know pure aluminum.
 
 [00:39:02] Art Bell:  
 Right. The first easy explanation would have been it could somehow, though unlikely, be aluminum on the outside, then alloy on the inside. But they have now confirmed, nah, no alloy on the inside. It's pure aluminum, and it's double the weight it ought to be.
@@ -516,7 +516,7 @@ Well, we have the company PSI TECH. In addition to our training and our high-lev
 Right.
 
 [01:05:17] Edward A. Dames:  
-We we began to to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the on the planet, and
+We we began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the on the planet, and
 
 [01:06:00] Art Bell:  
 I've seen I've seen stories about disappearing frogs.
@@ -528,19 +528,19 @@ Yeah,
 What's happening?
 
 [01:06:05] Edward A. Dames:  
-Our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing, first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to to be is is allegorically like the planet is administering its own antibiotics, antibiotics to take off or to take out something that is ailing its surface.
+Our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing, first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is is allegorically like the planet is administering its own antibiotics, antibiotics to take off or to take out something that is ailing its surface.
 
 [01:06:52] Art Bell:  
 Us.
 
 [01:06:53] Edward A. Dames:  
-Yeah, and ultraviolet's a good way of accelerating that. So you see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer, but this bovine AIDS will will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
+Yeah, and ultraviolet's a good way of accelerating that. So you see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer, but this bovine AIDS will will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
 
 [01:07:48] Art Bell:  
 So
 
 [01:07:48] Edward A. Dames:  
-Not something to look forward to, but sometimes you know the facts or that kind of a warning will serve to to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes. And we're looking at some other problems too: broken reactors. atomic reactors in the former East Bloc countries. The maintenance is not being pulled the way it used to be, so we're going to stress ourselves out radiation wise too from both ends. Ionizing radiation from above, that's because the ozone layer holes, and from below our own problems.
+Not something to look forward to, but sometimes you know the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes. And we're looking at some other problems too: broken reactors. atomic reactors in the former East Bloc countries. The maintenance is not being pulled the way it used to be, so we're going to stress ourselves out radiation wise too from both ends. Ionizing radiation from above, that's because the ozone layer holes, and from below our own problems.
 
 [01:08:32] Art Bell:  
 What about the climate? You know, arguably the hurricane season and now the tornado season have been horrible. I mean, absolutely horrible.
@@ -621,7 +621,7 @@ I've called it.
 You know, I'm just a talk host major, and I observe and I watch the news and I dissect the news and pick it apart for what's controversial and interesting. And I've done that for a dozen years, just doing this program alone. And I have come to call it the what I call it the quickening. I know that you've heard me say that, and that's all I can say, that things are changing and rapidly and at a very much accelerating pace. I don't know where it's going. I don't know where it's headed, but you apparently do, and it certainly is a grim outlook. No escape, huh?
 
 [01:19:02] Edward A. Dames:  
-No, there isn't. Doesn't appear to be an escape. We can't evolve as a race unless we survive. So that's one of the reasons. That's a predominant reason why PSI TECH is conducting this environmental study, to to attempt at least get survival information out on the streets, because we simply can't evolve as a race unless we survive. And so that's watch watch for despeciation and sterilization. Many many species will start to die out. Like all the the multitude of species of birds that you normally see from season to season, you'll see fewer and fewer species as the years go go by.
+No, there isn't. Doesn't appear to be an escape. We can't evolve as a race unless we survive. So that's one of the reasons. That's a predominant reason why PSI TECH is conducting this environmental study, to attempt at least get survival information out on the streets, because we simply can't evolve as a race unless we survive. And so that's watch watch for despeciation and sterilization. Many many species will start to die out. Like all the multitude of species of birds that you normally see from season to season, you'll see fewer and fewer species as the years go go by.
 
 [01:19:44] Art Bell:  
 What will Major Dames and Company do? What are you doing? Can you even tell us? I mean, you must, with the knowledge you have, you've got to be personally and from a corporate point of view, preparing yourself to survive.
@@ -726,7 +726,7 @@ It's got so much to offer. It's so detailed, and the graphics are just so excell
 I, I, all right. Well, you've talked me into it. I'll boot her up in the morning. Yes, I've got it. Thank you very much. That was very kind.
 
 [01:26:29] Caller 7:  
-Yeah, I, I told you I was going to send it. And also, I really enjoy the the updates on Comet. That little guy sounds like he's coming along pretty good there.
+Yeah, I, I told you I was going to send it. And also, I really enjoy the updates on Comet. That little guy sounds like he's coming along pretty good there.
 
 [01:26:37] Art Bell:  
 Comet, such a. you know, it's to the point now, and I'll give you a little update. I'll give you a Comet update. Thank you. Comet is my wild cat, and man, he really is wild. But he's coming around slowly but surely. You know what I've discovered? He loves steak. So when I have steak at night, yes, I eat steak. I save always a piece now, and I break it into shredded into little parts, you know, and I've got to chase him around a little while. But here's how far it's come. I mean, we're talking a cat that went, you know, five feet into the air when it came out of anesthetic. We're talking a cat that ran into a wall so hard that it bloodied his little head. This was just when he came out of anesthetic. Now it's to the point. I do it. I do it very carefully, folks. But I I put the little shredded steak pieces in my hand, and I go up and Comet goes, sniffs them a few times, and declares me to be okay. And I put them down in front of him, and I'm now able to pet him, and you have no idea. I mean, if you knew how wild this cat was, you would understand how far I've come. I can pet him, and he will sit there and eat the steak and purr. Now, I've never tried to hold him again. I'm not that dumb. Dumb once, dumb twice, maybe, but dumb three times, you know. No. So, I'm really making progress with Comet, and I can pet him and pet him and pet him, and he'll finally. He he turns around, you know, and he looks at my hand, which is petting him, and he looks at it like, " You are you out of your mind touching me? You know, he's got that look on his face. Have you lost your mind? Do you want to lose more of your precious skin, but he doesn't do anything. He doesn't bite me, and I'm operating under we shall not bite the hand that feeds us. And he has not bitten me. In fact, I pet him every day now, two or three times. He still tends to run away when he sees me because he's unsure. But now he's to the point where he'll run just a little ways, and he'll stop and he'll watch me intently. Oh, he watches me just like a hawk. But he lets me pet him, and he purrs. And so we're on the way. That's the comet update for today. That's my my cat that was so named for a lot of reasons. One of them being the comet Hyakutake was screeching overhead at the time. By the way, there was a story on that comet indicating that it has a very ancient origin. Ran yesterday on ABC Evening News. I wonder if anybody happened to catch that. Well, this is going to affect me now for the rest of the day. The unexpected Major Dames's report. I wonder how it settled in on you. Wildcard line, you're on the air. Hello.
@@ -744,7 +744,7 @@ Yeah, right. Let me just say that I wanted to thank that black college for keepi
 We're talking about a Supreme Court Justice of the United States.
 
 [01:30:12] Caller 8 (Charlie Liberal):  
-Well, he's a lowlife. Anyway, but I think I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
+Well, he's a lowlife. Anyway, but I think I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
 
 [01:30:47] Art Bell:  
 Boy, are you wrong! Boy, is it the other way around! Boy, boy, are blacks across America beginning to realize what total damn frauds liberals are?
@@ -809,7 +809,7 @@ Believe it.
 Let me turn. Do you think it's possible that the debris that you've got is not necessarily from, oh, how do you put it, from what we see in the stars in the physical universe, but the abnormalities are from another dimension?
 
 [01:38:54] Art Bell:  
-Yeah. You know how how am I going to answer this? I I don't know what I've got. It seems anomalous, very anomalous at this point. But I don't know where it's from. I have no idea. I'm going by the letter. I presume the man is telling me the story. His grandfather told him that it came from the Roswell team. And until I know otherwise, I will continue to to think that may be so. But another dimension. Sure, it could be another dimension.
+Yeah. You know how how am I going to answer this? I I don't know what I've got. It seems anomalous, very anomalous at this point. But I don't know where it's from. I have no idea. I'm going by the letter. I presume the man is telling me the story. His grandfather told him that it came from the Roswell team. And until I know otherwise, I will continue to think that may be so. But another dimension. Sure, it could be another dimension.
 
 [01:39:24] Caller 10:  
 Well, it seems to me that it doesn't matter what you get from any part of the universe, the galaxy, that it's going to weigh the same. And
@@ -827,7 +827,7 @@ Yes, sir.
 I was wondering. I've never heard anybody discussing astrology as it's called on your show. Do you have any feelings about it?
 
 [01:40:56] Art Bell:  
-Well, I, I, I'll tell you about it. I am number one. Generally, a believer in sun signs. In other words, I'm a Gemini. For what it's worth, and I absolutely have Gemini characteristics. And I have observed that other people generally also follow their sun sign characteristics. So I, I sort of believe in it. But what I don't like, and I have never done, because it stinks, is to have some astrologer on, and you know, you call up and give your date and your time of birth or whatever, and then they tell you about yourself. You know what I think of that?
+Well, I'll tell you about it. I am number one. Generally, a believer in sun signs. In other words, I'm a Gemini. For what it's worth, and I absolutely have Gemini characteristics. And I have observed that other people generally also follow their sun sign characteristics. So I, I sort of believe in it. But what I don't like, and I have never done, because it stinks, is to have some astrologer on, and you know, you call up and give your date and your time of birth or whatever, and then they tell you about yourself. You know what I think of that?
 
 [01:41:37] Caller 11:  
 No, on that on that line there. If you've ever noticed on those like infomercials for psychics,
@@ -875,7 +875,7 @@ Ah, I do not know the exact numbers, but it was registered, and then there was s
 Wow.
 
 [01:52:59] Caller 12 (Dorothy):  
-Let's see. Have you heard anything about the the mad cow disease? It was over in England.
+Let's see. Have you heard anything about the mad cow disease? It was over in England.
 
 [01:53:06] Art Bell:  
 Yes.
@@ -911,7 +911,7 @@ Yes, sir. I've known it for many years. It was coming in visions and visions and
 Well, that's that's what a lot of that's what a lot of people are going to say about us for even talking about this. Are you losing your minds? I hope not.
 
 [01:54:07] Caller 12 (Dorothy):  
-Well, I'm in California now. I came to to witness a real earthquake.
+Well, I'm in California now. I came to witness a real earthquake.
 
 Well, I've been dodging the storms.
 
@@ -1116,7 +1116,7 @@ Yes.
 So I I kind of admire what they did. Know in a lot of ways, especially in getting the zoologists to agree to say yeah yeah yeah 5 foot egg.
 
 [02:11:13] Caller 15:  
-Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with Lightning, Lightning Lynn, what what a program that was! I did miss the the guy tonight, the major.
+Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with Lightning, Lightning Lynn, what what a program that was! I did miss the guy tonight, the major.
 
 [02:11:30] Art Bell:  
 Well, it's as well.
@@ -1657,7 +1657,7 @@ I think I mentioned that the other night. I'm a I'm a nocturnal creative person.
 Well, maybe you can have some apocalyptic inspiration, and who knows?
 
 [02:40:43] Caller 24:  
-You know what? What I don't have any of these you know, feelings that this is something that I've known or or anything, and that's a little shocking to me because it's sort of just like right out of left field for me. And the guy sounded really serious and like he knows what he's talking about. But one thought that I had was I'm wondering all that the quickening, these children killing each other and stuff. If people do have a sense that this is coming and don't have any way to express it, could it be that it's sort of a a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of.
+You know what? What I don't have any of these you know, feelings that this is something that I've known or or anything, and that's a little shocking to me because it's sort of just like right out of left field for me. And the guy sounded really serious and like he knows what he's talking about. But one thought that I had was I'm wondering all that the quickening, these children killing each other and stuff. If people do have a sense that this is coming and don't have any way to express it, could it be that it's sort of a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of.
 
 [02:41:21] Art Bell:  
 Yes, but my reaction to it, even even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite. No,
@@ -1672,7 +1672,7 @@ What they're doing.
 Yeah, that's perfectly reasonable explanation. You betcha.
 
 [02:41:48] Caller 24:  
-Hey, I'm glad I got through to you tonight. I wanted to to tell you it sounded like you had the feces scared out of you last night, and I'm glad to hear that your wife is doing better, and I wish her well.
+Hey, I'm glad I got through to you tonight. I wanted to tell you it sounded like you had the feces scared out of you last night, and I'm glad to hear that your wife is doing better, and I wish her well.
 
 [02:42:00] Art Bell:  
 Thank you. Thank you. You're quite correct. I did. Scared the hell out of me. God, that's scary. Because we have a very special relationship, my wife and I. And if she wasn't here, I'm not altogether sure that I would want to be. If you follow me, so so yes, it did. It really scared me. And there really was good reason to be scared. It's one of those things where you would have had to have been there. You know, it Was close. Well, listen, we're about out of time. I need to give somebody the honors here. That's about all I got time for. Wild card line, hello.

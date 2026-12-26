@@ -572,7 +572,7 @@ And this person apparently, I could do this because this person is actually my g
 Really? You haven't told me any of this before.
 
 [01:01:43] Sean David Morton:  
-Well, I've actually put it in the newsletters, and you know, I don't go into details about it because it it's a very intense kind of story.
+Well, I've actually put it in the newsletters, and you know, I don't go into details about it because it's a very intense kind of story.
 
 [01:01:52] Art Bell:  
 Oh, so anyway, you were in the year 2094.
@@ -2192,7 +2192,7 @@ Think you? Oh, you don't think it'll drop? You don't think the military will unl
 No, I don't think so. I think with that kind of instability, you're going to get a rise right away.
 
 [02:52:44] Sean David Morton:  
-Yeah, I mean, the oil companies will certainly take advantage of it. So it's not-it's one of those kind of dumb predictions. But obviously, I've been wrong before. Obviously, it's-it's a real problem because of you know, I mean, we need Saudi Arabia, and they're playing three sides against the middle, and it's just-it's a we can't attack Saddam because we-they won't let us use our bases in Saudi Arabia to actually go.
+Yeah, I mean, the oil companies will certainly take advantage of it. So it's not-it's one of those kind of dumb predictions. But obviously, I've been wrong before. Obviously, it's a real problem because of you know, I mean, we need Saudi Arabia, and they're playing three sides against the middle, and it's just-it's a we can't attack Saddam because we-they won't let us use our bases in Saudi Arabia to actually go.
 
 [02:53:04] Art Bell:  
 I take it back. I don't know what the hell it's going to do in the morning. I've been wrong so many times in my predictions, either about the market, and you've been all right. That I'm sure as hell not going to try to predict oil. I take it back. Caller, anything else?

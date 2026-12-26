@@ -932,7 +932,7 @@ Naturally.
 And so I got a letter from one pilot, kind of like that. What did he call me? I forget. Anyway, I posted it on the internet. I can read you what I wrote. In spite of the angry tone of your letter to me, I've decided to answer you. I took the liberty of forwarding your letter to another commercial airline pilot. Here's his reply. Mind you, some of my best friends are Delta guys. Still, there are some. Every company has them who should have stayed in the military. If he isn't simply having a bad day, Tom might be one of these. A kinder, gentler soul would have pointed out. And then he goes into how everything I'm saying is true-that the air circulation and blah blah blah-and where the switches are and you know, he he just said he backs me up. So I I don't know what to say. I'm sorry that the man feels captain feels that way.
 
 [01:07:36] Art Bell:  
-Well, what does he care? He's sitting up there with good air, smoking a cigarette when he wants to. I can't get over that part. Here's here's somebody who wrote, I have flown to Lagos, Nigeria, twice in the last two years. Both times, without notification, I was sprayed upon arrival. You were talking about pesticide spraying.
+Well, what does he care? He's sitting up there with good air, smoking a cigarette when he wants to. I can't get over that part. Here's somebody who wrote, I have flown to Lagos, Nigeria, twice in the last two years. Both times, without notification, I was sprayed upon arrival. You were talking about pesticide spraying.
 
 [01:07:58] Diana Fairechild:  
 Yes.
@@ -1269,7 +1269,7 @@ Well, I you know I think that you want your pilots not to be incapacitated first
 Well, I don't argue that they got to get the airplane down if there's a problem. Yeah, that's fair. That's fair. But I mean, when you talk about the quality of cabin air for passengers, I've been doing a lot of flying, Captain, lately. And what's your attitude about what Diana is saying?
 
 [01:19:55] Caller 8:  
-I think that she's she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The the recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
+I think that she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The the recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
 
 [01:20:44] Art Bell:  
 Captain, do you get a bonus if you save fuel?
@@ -3273,13 +3273,13 @@ Well, you know, that's a cool idea and we'd go for it, but the way it stands as 
 Oh, he can't even get in now?
 
 [03:11:35] Art Bell:  
-No, no, no. It's it's all roped off. You know, all cordoned off now. There's military in there. Well,
+No, no, no. It's all roped off. You know, all cordoned off now. There's military in there. Well,
 
 [03:11:43] Caller 33:  
 he may never find out, but at least he got the attention to it he wanted.
 
 [03:11:45] Art Bell:  
-maybe that's exactly, you know, in a way, I felt guilty because I, I'm the one who called him, despite what everybody thinks. He may have sent me a fax, but I called the guy and put him on the air, and then all of this happened. So I feel.
+maybe that's exactly, you know, in a way, I felt guilty because I'm the one who called him, despite what everybody thinks. He may have sent me a fax, but I called the guy and put him on the air, and then all of this happened. So I feel.
 
 [03:12:00] Caller 33:  
 Well, you know, he was the one who sent you the fax, and so he chose to answer your call and go on there. Don't feel guilty over that one.
@@ -3306,7 +3306,7 @@ Just pick up the phone and call the local news office there and see if they've s
 Well, they're not. Look, that's a very, very. I do know a few things about the area. It's a very, very obscure, out of the way area. Okay.
 
 [03:12:57] Caller 34 (John):  
-Right, but there's there's newspaper reporters for that paper right there.
+Right, but there's newspaper reporters for that paper right there.
 
 [03:13:01] Art Bell:  
 Well, I would think, yeah, but you would have to actually dispatch them over to that specific area. And he said, you heard him on the air. If if TV reporters come to him, for example, he'll take them out there.
@@ -3336,7 +3336,7 @@ Well, yeah, we should be readily to find out if they're there or not. And then a
 that's what I told him. He called me over. Well, I called him actually over the weekend after he sent me his second fax, and he was really shaken. And I said, " Look, bud, I got you into this, maybe, but at this point, your best bet is to be public. Your safest place is to be public."
 
 [03:14:23] Caller 34 (John):  
-Yeah, that's that's that's his only hope there. And then the third thing is that I've heard of these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
+Yeah, that's his only hope there. And then the third thing is that I've heard of these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
 
 [03:14:58] Art Bell:  
 Yep.
@@ -3501,7 +3501,7 @@ I hear you.
 And quite simply, when I do get into town, sometimes I come home with a cold, mainly because I, you know, get around children or people or.
 
 [03:20:30] Art Bell:  
-Oh no, you're you're absolutely correct.
+Oh no, you're absolutely correct.
 
 [03:20:32] Caller 38:  
 And I'm just wondering, Art. I know you live out in the desert by yourself.

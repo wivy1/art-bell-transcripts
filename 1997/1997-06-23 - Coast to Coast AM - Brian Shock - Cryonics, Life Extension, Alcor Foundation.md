@@ -1440,7 +1440,7 @@ Really? The magazine shows here it goes for $4.50.
 Right. Well, you know we always overprint a bit, so I give those out for free.
 
 [02:13:04] Art Bell:  
-Oh well, be careful what you say. You're you're going to get a lot of response. So they get an information packet, a magazine which I've got right here, which is a pretty nice magazine. Now this has got to cost a lot of money to print. I mean, it's very well done with a lot of photographs and everything.
+Oh well, be careful what you say. You're going to get a lot of response. So they get an information packet, a magazine which I've got right here, which is a pretty nice magazine. Now this has got to cost a lot of money to print. I mean, it's very well done with a lot of photographs and everything.
 
 [02:13:22] Brian Shock:  
 Right. Well, we're very proud of it, and I am especially proud because I'm the editor of that magazine now. But by all means, I like to give this information out. We are a nonprofit foundation, and we're we are really in this to try and give as much back to the public as we can.
@@ -1491,7 +1491,7 @@ Think, huh?
 Why wouldn't it be a constant? Whether you die at ten or eighty, what's the difference? The process ought to be the same.
 
 [02:14:39] Caller 11:  
-What what my opinion is on that is that I think that that you hang around, you know, you're you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
+What what my opinion is on that is that I think that that you hang around, you know, you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
 
 [02:14:58] Art Bell:  
 Well, that's as good a guess I guess as anybody else's guess. The fact of the matter is, we don't know what happens when you die, and that's what Alcor Life Extension Foundation is all about. We don't know. We don't really know. All we have is like this last caller, lots of opinions. Some of us have faith. Some of us have religion. Some of us have doubts, but nobody really knows for sure because nobody has yet come back to tell us. So, that's I guess the basic premise of Alcor, isn't it?
@@ -1850,7 +1850,7 @@ you have nothing to lose.
 Then you're gone, right? Or if, on the other hand, you're not sure, and you're revived later, you win the bet.
 
 [02:34:31] Caller 18 (Matt):  
-Possibly, but this this question came out of a kind of a philosophical thing I asked some people, and it's kind of a favorite question that I like to ask: is that if through some means, like a near-death experience, you know for a fact that God exists and there is an afterlife?
+Possibly, but this question came out of a kind of a philosophical thing I asked some people, and it's kind of a favorite question that I like to ask: is that if through some means, like a near-death experience, you know for a fact that God exists and there is an afterlife?
 
 [02:34:46] Art Bell:  
 Yes.
@@ -2621,7 +2621,7 @@ Hi. I'm just wondering about if anybody, any of your patients or clients, have n
 All right, interesting question. I, it's an awful lot of money to be embalmed in that fancy way.
 
 [03:21:44] Brian Shock:  
-I, I'm really not aware of anyone who feels that way.
+I'm really not aware of anyone who feels that way.
 
 [03:21:50] Art Bell:  
 The Pharaoh syndrome.

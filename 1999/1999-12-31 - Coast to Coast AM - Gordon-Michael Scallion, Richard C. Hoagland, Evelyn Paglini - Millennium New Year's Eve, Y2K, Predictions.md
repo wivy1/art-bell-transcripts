@@ -101,7 +101,7 @@ Much later,
 Yeah.
 
 [00:19:22] Gordon-Michael Scallion:  
-Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. and so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's there's two major factors in releasing information. One is does it does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
+Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. and so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's two major factors in releasing information. One is does it does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
 
 [00:20:09] Art Bell:  
 Or even archaeological paradigm. You're absolutely right, and to punctuate what you just said, I asked Dr. Hawass when I was at Giza if he made a really major discovery, would we know about it? "Oh, yes," he said. "Right away?" "Oh, no," he said. He admitted that straight out. Yeah.
@@ -418,7 +418,7 @@ Rome. Everybody goes through this this this point. I mean, our nation is a relat
 It's amazing.
 
 [01:01:48] Gordon-Michael Scallion:  
-It was it was like you know seeing this this interconnectedness that that's possible shows us our potential. But even knowing all of that, there will be another cycle. Everything has a cycle, and it's a natural rhythmic cycle of the Earth.
+It was it was like you know seeing this interconnectedness that that's possible shows us our potential. But even knowing all of that, there will be another cycle. Everything has a cycle, and it's a natural rhythmic cycle of the Earth.
 
 [01:02:05] Art Bell:  
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
@@ -529,13 +529,13 @@ Well, that is not caused by global warming. I mean, I mean, it's just-it's just 
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
-That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new, a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this this planetary alignment that's coming up this spring,
+That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new, a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
 May fifth, two thousand.
 
 [01:13:33] Gordon-Michael Scallion:  
-To take hold somewhere around March. We start to see some of the effects. By April, it it's swinging pretty close. When we get into May, we're sitting there with a with with a grouping of planets. We've got Saturn, Jupiter, Venus, Mercury, Mars on one side of the sun, and then on the other side of the sun, we've got the Earth and Pluto. And so, all of those planets will affect not necessarily the Earth directly, but I believe they will affect the sun. So as we're hitting this solar cycle 23 peak, where the sun is really starting to go ballistic as part of its natural cycle, now you've got all these planets lining up, you know, adding their own energy.
+To take hold somewhere around March. We start to see some of the effects. By April, it's swinging pretty close. When we get into May, we're sitting there with a with with a grouping of planets. We've got Saturn, Jupiter, Venus, Mercury, Mars on one side of the sun, and then on the other side of the sun, we've got the Earth and Pluto. And so, all of those planets will affect not necessarily the Earth directly, but I believe they will affect the sun. So as we're hitting this solar cycle 23 peak, where the sun is really starting to go ballistic as part of its natural cycle, now you've got all these planets lining up, you know, adding their own energy.
 
 [01:14:24] Art Bell:  
 Boy, you know, I was about to jump on you and say, come on, the gravitational effect, even in that sort of alignment, could not affect Earth. But I've heard so many people speak on angular momentum and the effect of the planets on the sun that that really resonates.
@@ -625,7 +625,7 @@ So have I.
 And, so you know, but it wouldn't matter even if you had a couple of degrees.
 
 [01:22:54] Art Bell:  
-Well, what I've seen, what I've seen, what I've noted on the show, Gordon, is kind of a drift. It'll drift 7 degrees or so, and then it it'll come back.
+Well, what I've seen, what I've seen, what I've noted on the show, Gordon, is kind of a drift. It'll drift 7 degrees or so, and then it'll come back.
 
 [01:23:03] Gordon-Michael Scallion:  
 Mhm.
@@ -634,7 +634,7 @@ Mhm.
 And that's been going on in the last couple of years.
 
 [01:23:06] Gordon-Michael Scallion:  
-Yeah, in my in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
+Yeah, in my in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
 
 [01:24:23] Gordon-Michael Scallion:  
 We could see a shifting of seasons, for example. It could be that severe.
@@ -697,7 +697,7 @@ Yeah. We had to go. It had to be four of them. Four of them. Yeah. It it was lik
 And people say, well, you know, it never happened. Well, most of it happened actually.
 
 [01:31:27] Gordon-Michael Scallion:  
-Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much much less. There was a scenario that was active during ninety seven, ninety eight, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
+Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much much less. There was a scenario that was active during ninety seven, ninety eight, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
 
 [01:32:01] Art Bell:  
 Do you now think that scenario less likely or?
@@ -727,7 +727,7 @@ Yeah, as we get as you get closer to an event, you can get a roomful of intuitiv
 Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I do you leave it to everybody's gut feeling? What do you
 
 [01:34:21] Gordon-Michael Scallion:  
-Do? Well, you know, probably nobody has had as much feedback on on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was 20 years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
+Do? Well, you know, probably nobody has had as much feedback on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was 20 years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
 
 [01:34:53] Unknown Speaker 7:  
 Sure.
@@ -825,7 +825,7 @@ That's who we are. Welcome to the new millennium on the East Coast, and they're 
 Hello, where's your guy? All right, as you well know, because I've explained it to you over a period of time, I've been I've started to take some pretty serious alternative energy steps. Traditional alternative energy. I have a lot of solar panels up and wind generators and that sort of thing. But we're facing an interesting situation in in the very near future, the next forty years, the next two years aside, the next 40 years will see us run out of oil. So we've got to begin to move toward alternative energy in a really big way. I'm doing what I can right now, but that's all that's out there to be done at the moment. Gordon, what's coming in in the world of alternative energy?
 
 [01:49:54] Gordon-Michael Scallion:  
-A lot of the technology that's that's in the in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. but I I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the as the next instrument that would come out by the turn of the century.
+A lot of the technology that's in the in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. but I I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the as the next instrument that would come out by the turn of the century.
 
 [01:50:44] Art Bell:  
 The kind of fuel cells that we hear NASA talk about in the in the shuttles.
@@ -945,7 +945,7 @@ We probably will start hearing about Y two K problems and software. We'll start 
 You know, it's really it's really interesting, Gordon, that the mass media is reporting everything as hunky dory, which it is right now as midnight crosses these various time zones. But when they do go back to business on Monday, there's going to be a significant, I believe, amount of disruption. Not world ending, but a lot of companies are going to have a nasty surprise waiting for them.
 
 [01:59:41] Gordon-Michael Scallion:  
-There's going to, you know, I think we're going to see more of that in, you know, third world countries. You know, Russia put a lot of work on their defense system with U.S. assistance, and they also did it in their on their oil fields. We did the same thing in Saudi and other places, but you know those countries there's there's a lot of old technology, and I think that that's where you're going to see the disruptions, and then that in turn will eventually, which may take months, affect us and imports. You know, we may see these changes now. So Y two K is not over.
+There's going to, you know, I think we're going to see more of that in, you know, third world countries. You know, Russia put a lot of work on their defense system with U.S. assistance, and they also did it in their on their oil fields. We did the same thing in Saudi and other places, but you know those countries there's a lot of old technology, and I think that that's where you're going to see the disruptions, and then that in turn will eventually, which may take months, affect us and imports. You know, we may see these changes now. So Y two K is not over.
 
 [02:00:20] Art Bell:  
 Because everything's okay at midnight. Yeah, two thousand.
@@ -1049,7 +1049,7 @@ He mentions a couple of things. If it's possible, I would like to know more abou
 Right. All right. Well, let's see if we can press on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change?
 
 [02:11:34] Gordon-Michael Scallion:  
-No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever.
+No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever.
 
 [02:11:59] Art Bell:  
 Right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
@@ -1100,7 +1100,7 @@ I don't think we will go backwards. I think it's a natural process. One of the t
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they they have an understanding. There's a a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on on our path, we we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they they have an understanding. There's a a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and and so I feel like if we can really draw on that, then we will be following the right lead.
@@ -2655,7 +2655,7 @@ That's right. Yeah. No, that's exactly right.
 Oh yeah, and I got a prediction. I guess number fifty-four. It shall be. And it's sad, but I think we might see one, and sometime in January we'll probably see another school shooting. Just the way the trends have been going.
 
 [03:52:17] Art Bell:  
-Yeah. That's that's unfortunate, but I bet we're going to see a year of it too.
+Yeah. That's unfortunate, but I bet we're going to see a year of it too.
 
 [03:52:24] Caller 17 (Robert):  
 Yeah, and I think people sort of stopped talking about it while the Y2K was coming up here, but we'll be hearing about it again shortly, I'd imagine.
@@ -2853,7 +2853,7 @@ I'm in London, Ontario. My cousin just called me a while a while ago. Said the p
 Really?
 
 [03:57:38] Caller 21 (Dave):  
-Yeah. So that's, that's quite interesting.
+Yeah. So that's quite interesting.
 
 [03:57:42] Art Bell:  
 How? When did it go out, did he say?
@@ -3693,7 +3693,7 @@ And stuff. Yeah,
 Right. All right, Damien. Well, you never know. We just might meet.
 
 [04:26:34] Caller 30 (Damien):  
-That's that's true.
+That's true.
 
 [04:26:34] Art Bell:  
 You're not in New York City, are you?
@@ -4752,7 +4752,7 @@ Well, I would think Waikiki would be worse.
 No, because it's mostly tourists, and it's all there's so many police around.
 
 [04:59:16] Art Bell:  
-I see. So you you you're comfortable with the protection of all the police?
+I see. So you're comfortable with the protection of all the police?
 
 [04:59:20] Caller 40:  
 Well, I wasn't worried at home either, but it's nice to get away. Don't have a nice air-conditioned room, but it's just wild here. Just everyone's running around. There's fireworks everywhere.
@@ -5856,7 +5856,7 @@ I know that. And I'm going to take a
 Bit of a break, as we all will, and then we'll see what next week brings. It's going to be an interesting week this coming week. It may well be that a lot of what we didn't notice tonight we will notice next week.
 
 [05:59:22] Art Bell:  
-Actually, we want to hope not, but I know some of that is coming for small business, so it could be a bit of a bumpy ride as we all try to resume business next week. But that's that's still a long way away.
+Actually, we want to hope not, but I know some of that is coming for small business, so it could be a bit of a bumpy ride as we all try to resume business next week. But that's still a long way away.
 
 [05:59:48] Art Bell:  
 All right, here we go. The final segment and the millennium racing toward its final destination on Earth, Samoa. First-time caller line, you're on the air.
@@ -5934,7 +5934,7 @@ As far as we
 Know, that's true.
 
 [06:02:42] Art Bell:  
-Well, yeah, ripping its organs out on on need or request, you know, it's not going to go over real well with that person.
+Well, yeah, ripping its organs out on need or request, you know, it's not going to go over real well with that person.
 
 [06:02:50] Caller 51 (Chris):  
 I think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But-

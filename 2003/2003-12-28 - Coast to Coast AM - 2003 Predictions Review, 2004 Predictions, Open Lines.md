@@ -181,7 +181,7 @@ I hear it in your voice, man. I think sometime during the year-I don't know how 
 Well, I will write down any prediction that you want, but I'm telling you right now, I am extremely happy doing what I'm doing, and try and imagine yourself if you had the opportunity to have five days off and work two days? Would you do that?
 
 [00:13:32] Caller 3 (Dave):  
-Yeah, I would. But you know, I being it's a job that you like so much, and I think it's, it's engraved your knowledge every day. It's something you like so much. You know a lot about it.
+Yeah, I would. But you know, I being it's a job that you like so much, and I think it's engraved your knowledge every day. It's something you like so much. You know a lot about it.
 
 [00:13:48] Art Bell:  
 I don't like it, sir. It's my life.

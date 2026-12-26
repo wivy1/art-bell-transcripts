@@ -299,7 +299,7 @@ Yes, Kevin.
 You know, I was curious, Art. What year did that Siberian experiment supposedly take place?
 
 [00:39:25] Art Bell:  
-Ah, you know that was in the Reuters story, and I, I'm really sorry, but unless we dredge it up, and I, of course, I can do that. Keith, I'm sure, has it socked away. We brought it back numerous times, and we can find out.
+Ah, you know that was in the Reuters story, and I'm really sorry, but unless we dredge it up, and I, of course, I can do that. Keith, I'm sure, has it socked away. We brought it back numerous times, and we can find out.
 
 [00:39:38] Caller 7 (Kevin):  
 Oh, maybe just ballpark it.

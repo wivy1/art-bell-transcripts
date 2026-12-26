@@ -176,7 +176,7 @@ And so therefore, you're. This is like when people before they go to bed at nigh
 Know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
 
 [00:17:02] Bruce Goldberg:  
-But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because oh yeah, yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs. If that out of that, which is not enough to to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
+But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because oh yeah, yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs. If that out of that, which is not enough to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
 
 [00:17:25] Art Bell:  
 I'm a serious type A, as you are. And so that's you know that also contributes to it. And I
@@ -1213,7 +1213,7 @@ Well, first of all, the process of hypnosis is you can identify driving in your 
 Get all that?
 
 [01:45:34] Caller 10:  
-Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
+Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
 
 [01:46:12] Bruce Goldberg:  
 Well. Also, don't forget, social sciences as in behavioral sciences are really not really scientific because that you can't. They're not repeatable. They don't have the same fault rules that physics and chemistry and medicine and pharmacology do. So, but the point is that even when you take a really ultra hard no science like physics and let's say biology, if you will, it doesn't mean anything because if I'm not there to watch you dissect a frog when you were in high school, it never happened.

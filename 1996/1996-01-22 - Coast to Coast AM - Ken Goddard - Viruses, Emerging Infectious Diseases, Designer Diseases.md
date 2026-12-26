@@ -316,7 +316,7 @@ Oh, sure.
 People could just go into a lab and design their kids. How far along do you see that down the road? Or or
 
 [00:14:52] Ken Goddard:  
-Do we want to to open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
+Do we want to open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
 
 [00:15:06] Art Bell:  
 Really?
@@ -965,7 +965,7 @@ Yeah, it was a lung infection.
 Did I have it about right when I said it? Because I think I read it in a news release. It dissolved the lungs.
 
 [00:44:51] Caller 10 (Mark):  
-Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
+Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
 
 [00:45:52] Art Bell:  
 There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?" Well, it
@@ -1402,7 +1402,7 @@ Although keep in mind, we seem to be getting the we keep getting the new variati
 Uh huh. I mean, I flew. Everybody flies every day. We get plane after plane from Hong Kong and Tokyo and Bangkok and far eastern points, and so sure.
 
 [01:18:26] Ken Goddard:  
-Huh. Yeah, we we know that they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
+Huh. Yeah, we we know that they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
 
 [01:18:44] Art Bell:  
 One of those unending things. Yeah, it does. What factors would be at work, for example, in China? Is it hygiene? Is it the number of people? China, of course, is peopled. My understanding is a close interaction

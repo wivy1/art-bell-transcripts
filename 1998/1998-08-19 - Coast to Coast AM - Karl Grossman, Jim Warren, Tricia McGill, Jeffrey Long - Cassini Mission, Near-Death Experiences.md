@@ -2135,7 +2135,7 @@ Yep. Yep. So, but there, there's the Doctor Hyde.
 Do I call Hyde?
 
 [02:42:32] Art Bell:  
-You bet. There's that aspect to his personality to this day, and a lot of the public, you know, they don't see that. They don't see it on TV or on the radio. But I, I've discussed it with Dannion on the radio, and he immediately cops to it, and you know it's true.
+You bet. There's that aspect to his personality to this day, and a lot of the public, you know, they don't see that. They don't see it on TV or on the radio. But I've discussed it with Dannion on the radio, and he immediately cops to it, and you know it's true.
 
 [02:42:47] Tricia McGill:  
 Yeah, I do.

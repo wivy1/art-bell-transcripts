@@ -50,7 +50,7 @@ And it's a traditional recognition. It's a thought process. You probably think, 
 That's true.
 
 [00:05:16] Fred Bell:  
-Yeah, but what happens is the whole illusion of this this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
+Yeah, but what happens is the whole illusion of this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
 
 [00:06:30] Art Bell:  
 Okay, so let me boil this down. Yeah. We live in the now, the here and now, the physical plane.
@@ -146,7 +146,7 @@ Right? Right, and Kirlian photography, depending on When the body is made up of 
 All right. Do you have access to the internet, doctor?
 
 [00:12:18] Fred Bell:  
-Yeah, we do. We we even have paradynes even on on the internet. We're on the dot com paradyne.
+Yeah, we do. We we even have paradynes even on the internet. We're on the dot com paradyne.
 
 [00:12:25] Art Bell:  
 I'm sorry. W W W dot.
@@ -230,7 +230,7 @@ There's different octaves of the same thing. So it starts out on a magnetic leve
 I've got it.
 
 [00:14:10] Fred Bell:  
-Right. Right. So anyhow, that's that's the five senses. Then what happens is when you take an individual. If you had only one person in the world, only one individual living in the world, then that person would have no personality. But as soon as you bring two individuals together, you have interchange of the auras, the magnetic exchange between the two people, and now you have a personality.
+Right. Right. So anyhow, that's the five senses. Then what happens is when you take an individual. If you had only one person in the world, only one individual living in the world, then that person would have no personality. But as soon as you bring two individuals together, you have interchange of the auras, the magnetic exchange between the two people, and now you have a personality.
 
 [00:14:30] Art Bell:  
 One person would have no personality.
@@ -290,7 +290,7 @@ Okay, because you know the Egyptians were very big on this. I don't know if you 
 Well, I don't know what they were big on or not.
 
 [00:17:04] Fred Bell:  
-Well, they were big on on respecting the human body because the Egyptians knew. You know, one of the reasons they did the embalming ceremony with some of the higher kings. Well, the priests started doing it later, but they weren't basically in their society, authorized is to tell the world, you know, to preserve and respect the human, what the human body here on the physical plane. We, if you, if we didn't have any physical plane, we'd have a real problem incarnating here because everybody would be on the astral plane.
+Well, they were big on respecting the human body because the Egyptians knew. You know, one of the reasons they did the embalming ceremony with some of the higher kings. Well, the priests started doing it later, but they weren't basically in their society, authorized is to tell the world, you know, to preserve and respect the human, what the human body here on the physical plane. We, if you, if we didn't have any physical plane, we'd have a real problem incarnating here because everybody would be on the astral plane.
 
 [00:17:29] Art Bell:  
 Right.
@@ -1176,7 +1176,7 @@ People are experiencing a speeding up of energy, of time, of things happening.
 Right.
 
 [01:05:54] Caller 2 (Dan):  
-And there's there's a lot of consciousness, I think, that's being awakening, and I was just wondering what your views were on that, since you've already had an experience of that kind.
+And there's a lot of consciousness, I think, that's being awakening, and I was just wondering what your views were on that, since you've already had an experience of that kind.
 
 [01:06:05] Art Bell:  
 All right, I call it, Doctor, the quickening, a speeding up of events.
@@ -1290,7 +1290,7 @@ I had always kind of understood too that that consciousness is created by the ma
 All right, or or how are they seeing it? Might be a better way to put it. Well,
 
 [01:15:01] Fred Bell:  
-There's there's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
+There's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
 
 [01:15:39] Art Bell:  
 Native American remote viewing for battle purposes.
@@ -1335,7 +1335,7 @@ And and I was wondering if he could explain, you know, what propulsion he was ta
 All right.
 
 [01:17:20] Fred Bell:  
-Yeah. Well, there's there's several different ones. Some of some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed.
+Yeah. Well, there's several different ones. Some of some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed.
 
 [01:17:30] Art Bell:  
 Okay.
@@ -2257,7 +2257,7 @@ It was sure interesting. I don't know if it was the same thing I heard, but wow.
 Well, all right. Let's see if it is. He essentially said that God was a lonely entity, and that in that loneliness, he finally, in effect, blew himself up, creating all that is now, and the souls, and that we are, in essence, God parts.
 
 [02:07:05] Caller 15:  
-That's that's the way I got it.
+That's the way I got it.
 
 [02:07:07] Art Bell:  
 Yeah, yeah, I found it fascinating. Yeah, me
@@ -3133,7 +3133,7 @@ But there's a bunch of us get together on a pretty good coverage repeater in mid
 Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks. Yeah,
 
 [02:37:27] Caller 34 (Nick):  
-They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in in Eastern Tennessee. But I really enjoy your show. And like I said, there's there's a bunch of us out here, and you know, you're the topic of conversation during the break.
+They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in in Eastern Tennessee. But I really enjoy your show. And like I said, there's a bunch of us out here, and you know, you're the topic of conversation during the break.
 
 [02:37:57] Art Bell:  
 I thank you, my friend. Thank you very much for the call. Wildcard line, you're on the air. Hi.
@@ -4093,7 +4093,7 @@ It is, but I mean, has that sunk in? It's all going to be browns and grays.
 Browns, oh yeah,
 
 [03:14:31] Caller 56 (Rob):  
-That's that's depressing.
+That's depressing.
 
 [03:14:32] Art Bell:  
 I've got you.

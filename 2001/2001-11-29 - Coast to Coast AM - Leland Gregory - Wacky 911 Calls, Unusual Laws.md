@@ -1859,7 +1859,7 @@ For you, yeah, and for me. That's right. That is right. We're both doing okay. I
 Right.
 
 [01:42:10] Art Bell:  
-It, it's like trying to judge a book by its cover, and you just can't do it. A lot of times, there's really good stuff in there if you just listen.
+It's like trying to judge a book by its cover, and you just can't do it. A lot of times, there's really good stuff in there if you just listen.
 
 [01:42:18] Leland Gregory:  
 Mhm.

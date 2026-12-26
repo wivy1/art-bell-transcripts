@@ -322,7 +322,7 @@ This was one of my daily lessons.
 I would guess so.
 
 [00:41:39] Caller 4 (Rick):  
-I was just amazed that I made it in the house. I mean, I wasn't even wet. And as soon as I got into the house, I'm looking out my window to see what's going on, and then it started downpouring. But the thing that amazed me is you-you'd think that the tree would rip out of the ground after the ground was saturated from the wind.
+I was just amazed that I made it in the house. I mean, I wasn't even wet. And as soon as I got into the house, I'm looking out my window to see what's going on, and then it started downpouring. But the thing that amazed me is you'd think that the tree would rip out of the ground after the ground was saturated from the wind.
 
 [00:41:58] George Noory:  
 Sure.
@@ -482,7 +482,7 @@ Oh, it's a great. That entire region's out there is great.
 [00:46:56] Caller 7 (Michael):  
 Oh yeah. Anyways, I've been listening to the Coast to Coast show now for a couple years. My wife got me into it. Actually, you know, they have a lot of questions on some of these forms you fill out. If you have trouble sleeping, they should ask if you're a Coast to Coast listener. It would probably explain it. I had a question I wanted to ask you. I also wanted to elaborate a little bit on an out-of-body experience I had back when I was about 17.
 
-I joined the U.S. Navy and I went to boot camp out in Great Lakes. Now, when I flew out there, it was about 11 o'clock at night. It was only a couple-hour flight, but we'd been up all day and we're we're all drained. I had been in a holding thing, holding facility at a hotel for the whole day, so we got there. Needless to say, I was pretty much drained. And we took a bus. We flew into O'Hare Airport in Chicago, and the boot camp is about a good 30 miles outside the city, so it's a good long bus ride.
+I joined the U.S. Navy and I went to boot camp out in Great Lakes. Now, when I flew out there, it was about 11 o'clock at night. It was only a couple-hour flight, but we'd been up all day and we're all drained. I had been in a holding thing, holding facility at a hotel for the whole day, so we got there. Needless to say, I was pretty much drained. And we took a bus. We flew into O'Hare Airport in Chicago, and the boot camp is about a good 30 miles outside the city, so it's a good long bus ride.
 
 And it was a bunch of us, all civilians, going into boot camp. And it was probably around maybe one o'clock in the morning central by this time, so I had no idea of exactly the route I had taken into the place. Getting down to the end of basic training, right before the end, about maybe a week, week and a half before, they had a big saying in the service. I don't know if you were in the military.
 
@@ -866,7 +866,7 @@ What convinced you that you were not dealing with that?
 [01:48:19] Neale Donald Walsch:  
 The nature of the material itself, and the way I was feeling about it-the internal feeling that I had-and the clarity and the extraordinary insight and the applicability in my everyday life of the material that I was receiving. Although I must say, and this kind of shocks some people when I say this, I had lingering doubts. I continued to have lingering doubts throughout the entire seven-year process, and there were there was there never a time, to this very day, to this very moment that I'm talking with you now, that I don't have some lingering doubt about what I imagine myself or experience myself to be moving through as my reality.
 
-And you know what? I've come to really accept that doubt as a gift. I've I've I've been saying to people lately, you know what? The day that I have no doubt whatsoever is the day that I become dangerous.
+And you know what? I've come to really accept that doubt as a gift. I've been saying to people lately, you know what? The day that I have no doubt whatsoever is the day that I become dangerous.
 
 [01:49:25] George Noory:  
 Yeah, that could be.
@@ -945,7 +945,7 @@ It was the furthest thing from my mind. I can't even. First of all, I was astoni
 
 It never, of course, it never occurred to me that many people would buy the book in the first three weeks, and that ultimately, in the first year, over fifty thousand copies would be sold in the first 12 months, which made it an instant bestseller, and it wound up being on the bestseller list for over two and a half years. And every other book in the With God series has made the New York Times bestseller list as well.
 
-So, no, no, no one-no one can dream of such a thing. No one can plan such a thing. No one could even-I don't think-reasonably hope for such a thing. I mean, there are very few people who have had seven New York Times bestsellers in a period of seven years. That's-that's almost unheard of in the publishing business. And by the way, I don't say that arrogantly or boastfully, because the credit does not belong to me, and frankly, it doesn't even belong to my co-author.
+So, no, no, no one-no one can dream of such a thing. No one can plan such a thing. No one could even-I don't think-reasonably hope for such a thing. I mean, there are very few people who have had seven New York Times bestsellers in a period of seven years. That's almost unheard of in the publishing business. And by the way, I don't say that arrogantly or boastfully, because the credit does not belong to me, and frankly, it doesn't even belong to my co-author.
 
 It belongs to people, ordinary people, not unlike, I might add, the people who are listening to this radio program right now. That is, people who are brave enough to ask the unaskable questions, to consider the unconsiderable thoughts, to explore the unexplorable, to move-dare I say it-where no person has ever gone before.
 
@@ -1407,7 +1407,7 @@ First, I wanted to say that I've been studying religion for as long as I can rem
 And I wanted to ask if you're planning on printing the book in paperback anytime soon, because I see it as such an essential, such essential information to society. And I just think that everyone out there in the entire world needs to have this data. And I just wanted to know if you're going to print it in paperback, kind of similar to how the Bible's printed, just you know, very cheaply with that paper thin, you know, pages, just so that it could be distributed, you know, everywhere.
 
 [03:41:27] Neale Donald Walsch:  
-Well, you know, I don't have control over that. The book is owned by the Putnam Publishing Company, and they are continuing to sell it in hardcover, and will do so as long as it sells in the massive quantities that even now, six, seven years after its release, it sells in huge numbers. And I don't think that because Putnam quite properly is motivated by profit, they're they're selling it as hard covers. It can be purchased, by the way, in soft cover.
+Well, you know, I don't have control over that. The book is owned by the Putnam Publishing Company, and they are continuing to sell it in hardcover, and will do so as long as it sells in the massive quantities that even now, six, seven years after its release, it sells in huge numbers. And I don't think that because Putnam quite properly is motivated by profit, they're selling it as hard covers. It can be purchased, by the way, in soft cover.
 
 However, from Hodder and Stoughton in Great Britain, because it was published there originally in soft cover. So I always tell people, particularly prisons, because prisons want to buy this book. It's become a great, a popular book in prisons for people. Very rehabilitative, we're told by the wardens and by the spiritual counselors in those prisons. But you can't have a hardcover book in most prisons because they can be used as weapons.
 
@@ -1439,7 +1439,7 @@ But my coffee cup says, "Thou art that which thou seekest." So be still and know
 Thank you, Jake. As well said, Neale.
 
 [03:44:43] Neale Donald Walsch:  
-I profoundly agree, of course. And that's the message that people will find if they look at any of my books, or pick up you know my writings in magazines, or if they go to the website at cwg.org and see what's what's available there. Because or just go to Art's website and pick up the link there to my website. They'll find basically the same message that Jake has just delivered. If we only had six billion Jakes on the planet, our troubles would go away literally overnight.
+I profoundly agree, of course. And that's the message that people will find if they look at any of my books, or pick up you know my writings in magazines, or if they go to the website at cwg.org and see what's available there. Because or just go to Art's website and pick up the link there to my website. They'll find basically the same message that Jake has just delivered. If we only had six billion Jakes on the planet, our troubles would go away literally overnight.
 
 [03:45:14] George Noory:  
 What's your take of someone like an Osama bin Laden who obviously has got so much bitterness within himself?

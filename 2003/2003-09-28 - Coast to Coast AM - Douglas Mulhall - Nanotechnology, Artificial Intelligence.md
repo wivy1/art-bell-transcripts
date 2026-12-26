@@ -122,7 +122,7 @@ No.
 Well, it's supposed to have been a Pierce-Arrow that used to be a brand of car back in the 1900s and 1920s, and Tesla developed it. At I heard that it was still in existence in a in Santa Barbara in somebody's collection, and supposedly Tesla would drive around or have somebody drive him around, and you stop at a service station.
 
 [00:27:40] Art Bell:  
-Well, you know there are so many myths that surround Tesla. You know, it's hard to know what's real and what's not. I know he was certainly working in these areas, but did he really get to the point where he developed a free free energy? Is a very strong phrase. I mean, free energy, in other words, straight out of the air, and you're you know you're doing zero to sixty in five point four or something. That's that's incredible.
+Well, you know there are so many myths that surround Tesla. You know, it's hard to know what's real and what's not. I know he was certainly working in these areas, but did he really get to the point where he developed a free free energy? Is a very strong phrase. I mean, free energy, in other words, straight out of the air, and you're you know you're doing zero to sixty in five point four or something. That's incredible.
 
 [00:28:06] Caller 2:  
 That well, if it's still around, it you know somebody might call call up and say, I've got a free energy car. By the way,
@@ -164,7 +164,7 @@ They've never been able to duplicate it, and I think he was using a trick. I thi
 Well, perhaps what he was doing was he claimed, of course, to be able to transmit electricity through the air. So yeah, you're right. He could have been actually, in a sense, microwaving or its equivalent then energy from point A to point B to move the car. Yes.
 
 [00:29:53] Caller 3:  
-Yeah, because it did make any sense. He used vacuum tubes. If you if you type in a Google search, type in Tesla's electric car, and you'll you'll get something. But I was I was calling mainly because of your atmospheric electricity.
+Yeah, because it did make any sense. He used vacuum tubes. If you if you type in a Google search, type in Tesla's electric car, and you'll get something. But I was I was calling mainly because of your atmospheric electricity.
 
 [00:30:07] Art Bell:  
 Oh yes.
@@ -458,13 +458,13 @@ Now that was happening in two dimensions because you know they hadn't figured at
 How many atoms can you stack on top of each other before they fall over?
 
 [00:50:01] Douglas Mulhall:  
-Well, at this point, they're having trouble putting more than you know a few hundred on on top of each other.
+Well, at this point, they're having trouble putting more than you know a few hundred on top of each other.
 
 [00:50:08] Art Bell:  
 Well, that's pretty good.
 
 [00:50:09] Douglas Mulhall:  
-Yeah, and that's that's about you know a millionth the size of a hair. Yeah. but the the big advances, and this is thing this is something that most people don't understand and haven't been told, is that it's chemistry. It's putting chemicals together and having atoms and molecules move together in chemical combinations that are really bringing the big advances in nanotechnology today. So it's not physical manipulation; it's chemical manipulation.
+Yeah, and that's about you know a millionth the size of a hair. Yeah. but the big advances, and this is thing this is something that most people don't understand and haven't been told, is that it's chemistry. It's putting chemicals together and having atoms and molecules move together in chemical combinations that are really bringing the big advances in nanotechnology today. So it's not physical manipulation; it's chemical manipulation.
 
 [00:50:38] Art Bell:  
 Chemical manipulation. I can't contemplate that. Does that mean that you add some chemical solution and then things start marching about?
@@ -500,7 +500,7 @@ And because the surface tension of the water just he just won't sink into it.
 Yeah, CNN did a big story on that recently.
 
 [00:52:09] Douglas Mulhall:  
-Think of the opposite, where the water is sitting on the bug, and that's basically what happens. Oh, you've got these thousands and thousands of legs standing up, and they're they're so packed together that the both the surface tension and the chemical makeup of the liquid doesn't get through to the material. Now that's a simple representation, obviously.
+Think of the opposite, where the water is sitting on the bug, and that's basically what happens. Oh, you've got these thousands and thousands of legs standing up, and they're so packed together that the both the surface tension and the chemical makeup of the liquid doesn't get through to the material. Now that's a simple representation, obviously.
 
 [00:52:31] Art Bell:  
 How then does it otherwise change the a composition and make up and reaction of the material that, let's say, the couch is made out of? Otherwise, I mean, is there? Does it feel different when you sit on it? Does it react different?
@@ -524,7 +524,7 @@ You bet.
 A lot of people think this is just, you know, mostly science fiction and mostly in the future. But you're saying already beginning.
 
 [00:53:12] Douglas Mulhall:  
-Right now, keep in mind, and we'll get into this later, the second part, that the stuff that's coming is really going to be the revolution, and that's called molecular nanotechnology. But let's let's just stick with these applications for a minute, so people can see, you know, what's what's here. I just give you another example, which is kind of strange, but something called nano clay that is used in tennis balls. And what they've done is they've coated the inside of tennis balls with these nanoscale particles that prevent air from escaping. The reason the tennis balls lose their bounce is because air leaks out of them.
+Right now, keep in mind, and we'll get into this later, the second part, that the stuff that's coming is really going to be the revolution, and that's called molecular nanotechnology. But let's let's just stick with these applications for a minute, so people can see, you know, what's here. I just give you another example, which is kind of strange, but something called nano clay that is used in tennis balls. And what they've done is they've coated the inside of tennis balls with these nanoscale particles that prevent air from escaping. The reason the tennis balls lose their bounce is because air leaks out of them.
 
 [00:53:47] Art Bell:  
 Really?
@@ -590,13 +590,13 @@ He would have kicked you off his land.
 Absolutely. As
 
 [00:58:19] Douglas Mulhall:  
-Crazy. So the the point is that certain forecasts actually have come true, and other forecasts have been way off the mark. But I think it's more a question of time rather than whether or not they will occur.
+Crazy. So the point is that certain forecasts actually have come true, and other forecasts have been way off the mark. But I think it's more a question of time rather than whether or not they will occur.
 
 [00:58:33] Art Bell:  
 Well, with regard to nanotechnology, we can look at what was promised. I can recall talking to people like yourself a few years ago, and at that point, nanotechnology was the gleam in the eye of a person like yourself. And now we have practical application already, so it does look like this is taking off quick.
 
 [00:58:54] Douglas Mulhall:  
-The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
+The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
 
 [00:59:31] Art Bell:  
 Yes. Yes.
@@ -614,7 +614,7 @@ It becomes invisible. And in fact, today a number of cosmetics manufacturers hav
 Wow, already, huh? Yes. And then there's other invisibility on the horizon, so to speak, with nanotechnology. For example, I remember, perhaps it was you, with regard to windows. One day, I'm told, with nanotechnology manipulated the correct way, an entire wall of your house could simply be made to be invisible, thusly turning it into a wide expanse, beautiful view of the outdoors. But in fact, physically, in some manner, that wall remains there, stopping the wind and the weather and whatever all else. But but it just simply becomes invisible. Is that true?
 
 [01:00:47] Douglas Mulhall:  
-Yeah, that's called in the in the trade that's called utility fog, and it's basically a a substance that you can you can actually that you can walk through, but will stop the weather from coming in. And if you look at the primitive precursors of that, art is really interesting. You should say that. And you started off by asking about the hurricanes. Look at the hurricane-proof windows that are being developed now. It's really interesting. For example, here in Bahamas and in Florida also, you've got houses that now have these hurricane-proof windows that can take an impact of 200 miles per hour. Like that's a two by four flying at a window at 200 miles per hour. Now, these this is the beginning of nanostructured materials. These super strong materials. And two years ago, at the university, actually just just after I was on the show last time, at the University of Missouri, they invented something called aerogels that are a hundred times stronger than previous aerogels. Aerogels have been around for years, and you know a lot of people have have used them. But the problem is they've been too brittle, and so they haven't been good for manufacturing applications. Well, it turns out now that with nanoscale manipulation, they have managed to make aerogels super strong and super flexible, and these are now being incorporated into substances such as window panes. to make them super strong. Now, so this is the first primitive step in practically showing what it is that you're talking about. Except of course, what you're talking about is a whole lot more sophisticated and involves something that is known as molecular nano manufacturing.
+Yeah, that's called in the in the trade that's called utility fog, and it's basically a substance that you can you can actually that you can walk through, but will stop the weather from coming in. And if you look at the primitive precursors of that, art is really interesting. You should say that. And you started off by asking about the hurricanes. Look at the hurricane-proof windows that are being developed now. It's really interesting. For example, here in Bahamas and in Florida also, you've got houses that now have these hurricane-proof windows that can take an impact of 200 miles per hour. Like that's a two by four flying at a window at 200 miles per hour. Now, these this is the beginning of nanostructured materials. These super strong materials. And two years ago, at the university, actually just just after I was on the show last time, at the University of Missouri, they invented something called aerogels that are a hundred times stronger than previous aerogels. Aerogels have been around for years, and you know a lot of people have have used them. But the problem is they've been too brittle, and so they haven't been good for manufacturing applications. Well, it turns out now that with nanoscale manipulation, they have managed to make aerogels super strong and super flexible, and these are now being incorporated into substances such as window panes. to make them super strong. Now, so this is the first primitive step in practically showing what it is that you're talking about. Except of course, what you're talking about is a whole lot more sophisticated and involves something that is known as molecular nano manufacturing.
 
 [01:02:34] Art Bell:  
 And we'll get to that in a moment. Hold on a sec. We're at the bottom of the hour. Imagine this: an entire wall. You live up high on a hill, overlooking I don't know Los Angeles, some beautiful vista below. You wave your hand, and there it is. The whole wall is just plain gone, and you can see for miles and miles and miles.
@@ -686,7 +686,7 @@ Well, this stuff is is super light to its strength. It's basically a factor of t
 Wow!
 
 [01:10:51] Douglas Mulhall:  
-And so that's that's what makes it practical. But the interesting thing is that this guy, Brad Edwards, a scientist at Los Alamos, has has figured out that you can actually weave these carbon ribbons together in a very very thin strand and and attach Microscopic treads to them,
+And so that's what makes it practical. But the interesting thing is that this guy, Brad Edwards, a scientist at Los Alamos, has has figured out that you can actually weave these carbon ribbons together in a very very thin strand and and attach Microscopic treads to them,
 
 [01:11:16] Art Bell:  
 And then of course it's going to get that much stronger. Any weave automatically is going to become that much stronger.
@@ -728,7 +728,7 @@ That's correct. But you do, of course, have atmospheric friction, And you've got
 They've got that trouble now.
 
 [01:14:23] Douglas Mulhall:  
-That's right. And and the the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about thirty launches a year are being done from this space platform that moves around in the Pacific all the time. Right. So it's you know the prototype for doing something like that you know actually exists.
+That's right. And and the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about thirty launches a year are being done from this space platform that moves around in the Pacific all the time. Right. So it's you know the prototype for doing something like that you know actually exists.
 
 [01:14:56] Art Bell:  
 Huh. Well, then I guess the you know there's no well here's somebody who says it Stephen in Thornton California says hey Art please ponder it for me with your guests this question may seem a little out there but nanotechnology seems to be endless if a tennis ball can be lined with nano clay what about a submarine couldn't couldn't you take a such a submarine once outfitted and dive to unlimited depths
@@ -791,7 +791,7 @@ Oh, you know, I understand, Douglas, that when you talk about nanotechnology, yo
 Oh, there's no doubt about that. But here, you know, when you take the example of nanobacteria, the interesting thing is they found out how to kill it.
 
 [01:22:43] Art Bell:  
-Well, that's that's comforting, I think.
+Well, that's comforting, I think.
 
 [01:22:46] Douglas Mulhall:  
 Well, it was very comforting because, and they almost found out by accident. What happened was they poured a chemical known as EDTA, which people who are familiar with chelation therapy, for example, have heard of.
@@ -848,7 +848,7 @@ Absolutely.
 I see. Well, let's talk years. How many years from such development with nanotechnology might we be now?
 
 [01:28:02] Douglas Mulhall:  
-Well, to be honest with you, if we put some serious money into it, some of this stuff could be here right now. Because, as I mentioned earlier, the the aerogels that have been nanoengineered are with us today, and it's just a question of bringing them into industrial production. And these things can be applied to structures. The biggest problem that we face today with hurricanes and with earthquakes is that the construction industry has consistently, with some justification but not much, resisted the idea of putting extra cost into structures in order to make them resistant to these tremendous natural forces.
+Well, to be honest with you, if we put some serious money into it, some of this stuff could be here right now. Because, as I mentioned earlier, the aerogels that have been nanoengineered are with us today, and it's just a question of bringing them into industrial production. And these things can be applied to structures. The biggest problem that we face today with hurricanes and with earthquakes is that the construction industry has consistently, with some justification but not much, resisted the idea of putting extra cost into structures in order to make them resistant to these tremendous natural forces.
 
 [01:28:45] Art Bell:  
 You know, in behalf of those who work in carpentry and the various trades, you know, those people really would like to do as you have suggested. However, they are controlled by those who are building the tract houses, for example.
@@ -866,7 +866,7 @@ Yeah.
 You know exactly. Ordered to do what they.
 
 [01:29:05] Douglas Mulhall:  
-But you know, the interesting thing is art about that, and it's really a sidetrack to nanotechnology. But it's a little bit like you have this this ingrained idea that making these buildings stronger is going to cost a whole lot of extra money, and it's just not the case. And now, with these nanostructured materials, you're actually going to be able to do it very cheaply. And that is one of the early revolutions that nanostructured materials is going to bring. This stuff is cheap. It's cheap to manufacture, and that's the key thing. You're going to have cheap, super strong materials that allow us to do this. And really, it's just going to be a question of policy priority as to whether, for example, the Federal Emergency Management Agency ( FEMA) and local municipalities across the country get up to speed in terms of enabling this and enacting zoning requirements that get these technologies into place, so that we don't have to put up with this nonsense. For example, of having to evacuate every time we have a hurricane, or watching our buildings fall down around us every time we have an earthquake. So, your question about how long is this going to take to be implemented? We can do it now with some of this stuff. There's no question about it, especially in the area of strong materials.
+But you know, the interesting thing is art about that, and it's really a sidetrack to nanotechnology. But it's a little bit like you have this ingrained idea that making these buildings stronger is going to cost a whole lot of extra money, and it's just not the case. And now, with these nanostructured materials, you're actually going to be able to do it very cheaply. And that is one of the early revolutions that nanostructured materials is going to bring. This stuff is cheap. It's cheap to manufacture, and that's the key thing. You're going to have cheap, super strong materials that allow us to do this. And really, it's just going to be a question of policy priority as to whether, for example, the Federal Emergency Management Agency ( FEMA) and local municipalities across the country get up to speed in terms of enabling this and enacting zoning requirements that get these technologies into place, so that we don't have to put up with this nonsense. For example, of having to evacuate every time we have a hurricane, or watching our buildings fall down around us every time we have an earthquake. So, your question about how long is this going to take to be implemented? We can do it now with some of this stuff. There's no question about it, especially in the area of strong materials.
 
 [01:30:25] Art Bell:  
 All right. I I come from a time when I date myself. There were no computers, not really. I mean, the government had some monstrous things that took up entire walls that sort of computed. But then along came the VIC-20. You know, that was my first computer. Now we have the Pentium 4, and we're racing toward God knows what speed-wise, and our storage is increasing exponentially. I mean, it's just unbelievable what's happened with computers. And ahead, there's some kind of a brick wall. I know there is in terms of what they can do with the Pentium, for example. They're going to hit a wall. They've got to hit a wall. They can't keep doubling every 18 months, or maybe with nanotechnology they can.
@@ -926,7 +926,7 @@ Of heat and chemistry and pressure.
 Yeah. Yes, and so-
 
 [01:33:41] Douglas Mulhall:  
-And, and, but it's also a function of structure, and this is where we come back to this thing about nanotechnology being as much chemistry as it is physically manipulating things. So, basically, two different companies. And by the way, the Russians did it. It was the Russian military that developed the methodology, the chemical methodology for developing true diamonds. And what happened was an American general went across to Russia and got the rights. And there are now two different technologies. One is out of Florida, and the other is out of the northeast coast of the United States. And they're they're different technologies. One is already operating, and the other is operating at a much smaller level, but has much bigger promise make cheaper diamonds, and that's that's the one on the the northwest coast of the U S.
+And, and, but it's also a function of structure, and this is where we come back to this thing about nanotechnology being as much chemistry as it is physically manipulating things. So, basically, two different companies. And by the way, the Russians did it. It was the Russian military that developed the methodology, the chemical methodology for developing true diamonds. And what happened was an American general went across to Russia and got the rights. And there are now two different technologies. One is out of Florida, and the other is out of the northeast coast of the United States. And they're different technologies. One is already operating, and the other is operating at a much smaller level, but has much bigger promise make cheaper diamonds, and that's the one on the the northwest coast of the U S.
 
 [01:34:33] Art Bell:  
 Well, how are they doing this? You still haven't told me. I mean, not really. I mean, how are they doing this? What what method creates the diamond? What are you making it out of?
@@ -1058,7 +1058,7 @@ Oh, they've been around for a while. It's not unusual to to have a polymer that 
 Well, under some circumstances, everything will conduct, I suppose, to some small degree. But I take it here that you're talking about a high degree of conduction through plastic, right?
 
 [01:41:45] Douglas Mulhall:  
-Yeah, and and the new development has been this group of plastics called, and they call it organic electronics. And the advantage is just as you said that the the ability to conduct current much more efficiently than some of these earlier polymers could. Now, when you take these organic electronics and make them into a liquid that all plastics are before they become hard plastic,
+Yeah, and and the new development has been this group of plastics called, and they call it organic electronics. And the advantage is just as you said that the ability to conduct current much more efficiently than some of these earlier polymers could. Now, when you take these organic electronics and make them into a liquid that all plastics are before they become hard plastic,
 
 [01:42:14] Art Bell:  
 Right?
@@ -1094,7 +1094,7 @@ Because it's the software that makes all of that happen.
 Absolutely, the software, the writers of software in the world are going to be the new kings.
 
 [01:43:28] Douglas Mulhall:  
-Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of the freedom to make money it's going to become a human right to be able to have access.
+Absolutely, and that's why the whole issue that you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of the freedom to make money it's going to become a human right to be able to have access.
 
 [01:44:04] Art Bell:  
 And so, Douglas, what then is your position on that intellectual property issue when it when when it becomes so important that it's a a virtually a question of mankind's comfort or not, or existence or not, or whatever. When it gets to be that important, then what position do you take on the person that develops all of this and/or company?
@@ -1121,7 +1121,7 @@ Huh? And yeah, but
 The other product. There is a
 
 [01:45:11] Art Bell:  
-Hold on, hold on a sec, hold on a sec, Douglas. We're at a break point. You see, the open code part is okay, and it sounds really cool and one worldish. But you know, somebody worked their butt off to create that code that might save mankind's butt, and he's going to figure he ought to be able to make a penny or two on it, or even a whole lot of money, right? So we'll we'll tackle that aspect.
+Hold on, hold on a sec, hold on a sec, Douglas. We're at a break point. You see, the open code part is okay, and it sounds really cool and one worldish. But you know, somebody worked their butt off to create that code that might save mankind's butt, and he's going to figure he ought to be able to make a penny or two on it, or even a whole lot of money, right? So we'll tackle that aspect.
 
 [01:47:14] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -1148,7 +1148,7 @@ Yeah, and that's very much the way in which the internet runs today. There's a c
 Well, you know, okay. Well, let's make a right hand turn here. If it's that powerful, then one thing's for damn sure, and that is that our military is going to glom onto it really quickly, very quickly, and they're probably right in there experimenting along with the private sector science right now. And if an application comes along that's so important for the military, some new way to kill more people with less bang, you know, less dollar bang for the buck, or more bang for the buck, whatever it is, they're going to get this right away, and they're going to go after it right away. I'm sure you would agree.
 
 [01:53:26] Douglas Mulhall:  
-The the the basic driver behind most of the molecular nanotechnologies that are being built today is the Defense Advanced Research Projects Agency, which is the research arm of the Department of Defense, and it's coming your way in your state, Art, because in March of next year, DARPA is sponsoring a robotics race from Los Angeles to Las Vegas.
+The basic driver behind most of the molecular nanotechnologies that are being built today is the Defense Advanced Research Projects Agency, which is the research arm of the Department of Defense, and it's coming your way in your state, Art, because in March of next year, DARPA is sponsoring a robotics race from Los Angeles to Las Vegas.
 
 [01:53:57] Art Bell:  
 A robotics race.
@@ -1331,7 +1331,7 @@ Oh, it's all right. Do you ever read a book called the Forbin Project?
 I've heard of it, but I haven't read it.
 
 [02:13:37] Art Bell:  
-Forbin Project. Yeah, it's very interesting. It's turning the the nuclear retaliatory mechanism over to computers, and it with predictable results. And the computers get smarter and decide that they're going to tell mankind to disarm, and by God, we're going to disarm, or they're you know going to turn us into dust. Now, here, square this one with me, and I'm tracking where you're going. But I look at what we actually are doing in the world right now. For example, the Arctic is melting. There's going to be a new ocean up there in the Arctic because it's all melting, and then calving out down in the Antarctic, and the ozone hole bigger than ever, and all kinds of really weird stuff is going on right now that could have to do with man's hand. Now, if we create a machine that is ostensibly for the benefit of mankind, and it becomes significantly smarter than we are, and is not subject to the political whims that we all are about how things are going to be done or not done, then that machine, then conceivably, might decide we're not doing a good thing, and so the best thing for us would be blah blah blah. If you follow me, in other words, the idea that the spock-like logic, right?
+Forbin Project. Yeah, it's very interesting. It's turning the nuclear retaliatory mechanism over to computers, and it with predictable results. And the computers get smarter and decide that they're going to tell mankind to disarm, and by God, we're going to disarm, or they're you know going to turn us into dust. Now, here, square this one with me, and I'm tracking where you're going. But I look at what we actually are doing in the world right now. For example, the Arctic is melting. There's going to be a new ocean up there in the Arctic because it's all melting, and then calving out down in the Antarctic, and the ozone hole bigger than ever, and all kinds of really weird stuff is going on right now that could have to do with man's hand. Now, if we create a machine that is ostensibly for the benefit of mankind, and it becomes significantly smarter than we are, and is not subject to the political whims that we all are about how things are going to be done or not done, then that machine, then conceivably, might decide we're not doing a good thing, and so the best thing for us would be blah blah blah. If you follow me, in other words, the idea that the spock-like logic, right?
 
 [02:14:57] Douglas Mulhall:  
 The idea that a machine will start to make those types of decisions for humanity has been bandied around for quite some time. But you have to come back to this issue of: Are these machines going to evolve separately from us? Are they somehow suddenly going to become more intelligent than us, or are we going to begin to evolve into a different species that has the capability to cope with these super intelligent machines? And this has always been the fly in the ointment of the argument that machines are going to take over the world. This assumption that the human brain is always going to continue to evolve biologically while everything else evolves technologically just doesn't make sense.
@@ -1460,7 +1460,7 @@ Well, there are now there are roll-up LCD screens being developed that are flexi
 Well, I've heard the Air Force is already using this technology on airplanes. That you know, sometimes you look up and you hear the sound and you can't see the airplane. Well, guess what, folks? Sometimes you can't see it because it's just presenting sky to you.
 
 [02:21:40] Douglas Mulhall:  
-Yeah, and that's that's very high level computing as well because you need a very fast computer to interpret what is around you in the environment to to be able to actually televisualize it.
+Yeah, and that's very high level computing as well because you need a very fast computer to interpret what is around you in the environment to to be able to actually televisualize it.
 
 [02:21:50] Art Bell:  
 All right, caller, you have a part, you have part two here.
@@ -1532,7 +1532,7 @@ Printing human tissue. That's number one. But number two, you remember earlier, 
 Yes.
 
 [02:25:11] Douglas Mulhall:  
-Well, it's the same kind of calcium that you find in spinal cord growth that paralyzes people, in heart disease, in kidney stones, and gallstones. It's all the same type of calcium phosphate, and what they have found is that these nanobacteria generate this calcium phosphate that is found in all of these diseases. And what I didn't get to say earlier that I'll say now is that a treatment has been discovered for this and is available. And if you want to read more about it, go to `calcify.com` on the website. And we're about to publish a book about it. It's called " Has Heart Disease Been Cured?" But it also deals with a lot of these other calcification-related diseases. So there's two possibilities for spinal cord problems. The first one is this this nanobacterial problem that has a solution to it in the case of calcium buildups on the spine. And the second one is these new medical nanosized tools that are going to be able to replicate the type of tissue and nerve endings that have been destroyed during spinal cord injuries. So they're they're attacking it from two different directions.
+Well, it's the same kind of calcium that you find in spinal cord growth that paralyzes people, in heart disease, in kidney stones, and gallstones. It's all the same type of calcium phosphate, and what they have found is that these nanobacteria generate this calcium phosphate that is found in all of these diseases. And what I didn't get to say earlier that I'll say now is that a treatment has been discovered for this and is available. And if you want to read more about it, go to `calcify.com` on the website. And we're about to publish a book about it. It's called " Has Heart Disease Been Cured?" But it also deals with a lot of these other calcification-related diseases. So there's two possibilities for spinal cord problems. The first one is this nanobacterial problem that has a solution to it in the case of calcium buildups on the spine. And the second one is these new medical nanosized tools that are going to be able to replicate the type of tissue and nerve endings that have been destroyed during spinal cord injuries. So they're attacking it from two different directions.
 
 [02:26:27] Art Bell:  
 Let me jump way ahead here. I know medical science is working on it, so why not this aspect of science? Wouldn't it be true that ultimately nanotechnology, in application in medical areas, would virtually offer the human being immortality? In other words, once you can fix that which continues to, I don't know, age, lose cells, whatever it is, the aging process that eventually kills us. If you get control of everything, well then nothing kills you more or less, right?
@@ -1586,7 +1586,7 @@ Douglas?
 Well, the two things are elevator and NASA, which may not fit into the same sentence. But basically, they've already got it going in the sense that the feasibility studies have already been awarded. This scientist Edwards that I mentioned at the top of the show has been given a half a million dollar grant to go and determine how his Wright brothers version of the space elevator might in fact be developed. So the feasibility studies are already underway.
 
 [02:31:16] Art Bell:  
-The Wright brothers version. I assume you refer to just the the very first of whatever it's going to be, right?
+The Wright brothers version. I assume you refer to just the very first of whatever it's going to be, right?
 
 [02:31:23] Douglas Mulhall:  
 Yeah, get the thing off the ground.
@@ -1619,13 +1619,13 @@ Yeah, right.
 With what they're doing with what?
 
 [02:32:27] Caller 11 (Jim):  
-With overunity and motor generators, they're they're just doing miracles.
+With overunity and motor generators, they're just doing miracles.
 
 [02:32:32] Art Bell:  
 All right. Well, let's ask Douglas about that. I have great suspicion about what he just said. There have been spectacular claims in this country, Douglas, of overunity devices existing, you know, more output than input, that kind of thing, right? And inevitably, you can't break the black box open. They don't want you to see what they're doing, and so you can't exactly verify it. And I've certainly never seen one example of an over unity? Anything? Is there anything in nanotechnology that promises more out than in? In essence,
 
 [02:33:10] Douglas Mulhall:  
-If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.
+If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.
 
 [02:34:03] Art Bell:  
 Okay, fine. It gets very good, but it doesn't really get to and the illusion of more out than in is not what we need. We need the actual fact of it. But I see what you're saying. It's going to get that.
@@ -1763,7 +1763,7 @@ And his, you know, he felt that the cable would be very, very stable in orbit. T
 Well, it's a good thing we don't have anything like that. And that was before the technology that's being described tonight was even applied to the idea.
 
 [02:41:16] Douglas Mulhall:  
-There's, there's already been a book written about that. It's very famous science fiction trilogy: *Red Mars*, *Green Mars*, *Blue Mars*. And they talk about the space elevator being built on Mars and being sabotaged and wrapping itself around the planet.
+There's already been a book written about that. It's very famous science fiction trilogy: *Red Mars*, *Green Mars*, *Blue Mars*. And they talk about the space elevator being built on Mars and being sabotaged and wrapping itself around the planet.
 
 [02:41:34] Art Bell:  
 Yeah, I look at those kinds of scenarios. As it falls. Yeah, no doubt. Oh boy, first time caller line. You're on the air with Douglas Mulhall. Hi.
@@ -1778,7 +1778,7 @@ Hey, Tim.
 Glad to have you back. There's a. I've been writing, working on a science fiction story for some time, where it's all based on nanotechnology and kind of what that does to the future. And the theory I came up with for controlling it Was programming in a limited number of generations of these separate self-replicating units.
 
 [02:42:06] Art Bell:  
-In other words, that would be a a little safety margin thing you'd build into it.
+In other words, that would be a little safety margin thing you'd build into it.
 
 [02:42:12] Caller 17 (Tim):  
 Exactly, and I was wondering if see, of course, I haven't worked out the science of how to actually do that since this is all speculative. But that was my theory.
@@ -1793,7 +1793,7 @@ Well, that makes me feel really good.
 The whole phrase " fail safe" doesn't do much for me, but that's me again, and I just worry that these failsafes, these things that cannot go wrong, I just read so many stories about things that seem to go wrong. When scientists say it can't happen, but well, you know, darn it, darn it, it happened. I mean, look at look at Three Mile Island. You know, we can't have a nuclear.
 
 [02:43:13] Douglas Mulhall:  
-Yeah, I have to agree with you on that. I mean, I have to be clear that although I'm taking the role of the the positive guy here, actually, what I'm saying is not that I believe these are all wonderful technologies and we're not going to have any trouble with them because we are going to have trouble with them, and an example of that, again, that I refer to in my upcoming book, is that when these guys were looking for these nanobacteria, you know where they found them? They found them in fetal bovine serum that is used, yeah, that is used to manufacture vaccines. And what they found was,
+Yeah, I have to agree with you on that. I mean, I have to be clear that although I'm taking the role of the positive guy here, actually, what I'm saying is not that I believe these are all wonderful technologies and we're not going to have any trouble with them because we are going to have trouble with them, and an example of that, again, that I refer to in my upcoming book, is that when these guys were looking for these nanobacteria, you know where they found them? They found them in fetal bovine serum that is used, yeah, that is used to manufacture vaccines. And what they found was,
 
 [02:43:48] Art Bell:  
 Oh my God!
@@ -1850,7 +1850,7 @@ My position is that at this point it doesn't matter whether it's a hand of man o
 Right.
 
 [02:45:30] Art Bell:  
-That's how I look at it. Let's get past arguing about what's doing it. Let's just observe. Hey, it's happening. And now let's start doing something about it. That's my position. Listen, I do I do want to talk about your books because our program is ending. You've got two that are listed here: *Our Molecular Future* and *Has Heart Disease Been Cured?* I take it that you would recommend to a new listener who's been intrigued tonight by what you've said. There's plenty of intrigue, that's for sure. Would should they start with molecular future or the the heart disease book?
+That's how I look at it. Let's get past arguing about what's doing it. Let's just observe. Hey, it's happening. And now let's start doing something about it. That's my position. Listen, I do I do want to talk about your books because our program is ending. You've got two that are listed here: *Our Molecular Future* and *Has Heart Disease Been Cured?* I take it that you would recommend to a new listener who's been intrigued tonight by what you've said. There's plenty of intrigue, that's for sure. Would should they start with molecular future or the heart disease book?
 
 [02:46:08] Douglas Mulhall:  
 They are companion books, Art, and anyone who has a heart condition should definitely go straight to *Has Heart Disease Been Cured?*
@@ -1868,7 +1868,7 @@ All right, and *Our Molecular Future*. I guess it's a kind of a roadmap. What we
 That's why we have the website by the same name, which gives the updates on a lot of the material. And the thing is that the book has a very large number of websites listed in it. Extensive. We have 700 endnotes that have websites attached to them in the book, and so people can go through the book and then go to those websites to see the extension of the developments that have come out of that. And by the way, I might add that about a dozen of the items that we forecasted-not predicted, but forecasted-might occur have come to pass. So the book is actually proving itself.
 
 [02:47:27] Art Bell:  
-And so you're saying that the the batting average so so far is pretty doggone good, and every time one hits, I'm sure you make immediate note of that on your website.
+And so you're saying that the batting average so so far is pretty doggone good, and every time one hits, I'm sure you make immediate note of that on your website.
 
 [02:47:36] Douglas Mulhall:  
 That's exactly. If you go to the front page, you'll see that.

@@ -397,7 +397,7 @@ Well, not about that particular scar. She is- she's kind of a new recruit, so to
 I see.
 
 [00:35:57] Katharina Wilson:  
-She is still reading my book, which she's finding quite interesting, and so we're taking the questions slowly. She- she's about, oh, I think, a little over halfway through the book, so we'll get to that.
+She is still reading my book, which she's finding quite interesting, and so we're taking the questions slowly. She's about, oh, I think, a little over halfway through the book, so we'll get to that.
 
 [00:36:11] Art Bell:  
 Okay, how many- how many of your memories, Katharina, are now vivid?
@@ -490,7 +490,7 @@ And I would- you know, I've kind of- I guess I'm- maybe I'm speculating or I'm j
 I know.
 
 [00:45:40] Katharina Wilson:  
-Any way you look at that, that is not positive. So you know, we're having a lot of different types of activity, and I think we have different aliens with different agendas, and we need to to figure out, you know, as much as we can about all of them.
+Any way you look at that, that is not positive. So you know, we're having a lot of different types of activity, and I think we have different aliens with different agendas, and we need to figure out, you know, as much as we can about all of them.
 
 [00:45:54] Art Bell:  
 Well, I don't know. The animal mutilations may be- involve- may involve environmental research. Right. People have talked about that. Maybe it is not negative. I mean, we, after all, experiment ourselves on animals for the benefit of mankind. Medical research.
@@ -523,7 +523,7 @@ I am pretty confident in the conscious memories I have. I am pretty darn good at
 My hypnosis sessions with Dan Overlade revealed some new information, but not a lot, not very much at all. And we basically rehashed a lot of what I had already written down in my journal because I'd been, you know, I'd been keeping the journal, and it was important for me to document everything I remembered prior to going through hypnosis.
 
 [00:48:40] Art Bell:  
-All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
+All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
 
 [00:49:12] Katharina Wilson:  
 Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
@@ -593,7 +593,7 @@ I think it's possible. Yeah, I think it's probable. Probable. Probable. Yeah. Af
 I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
 
 [00:55:00] Katharina Wilson:  
-You know, they're the gray. A gray is not a gray- is a gray. There are different types of greys, and that's something that that I thought was very important to to put out. And so I have the four different illustrations of those beings in the book.
+You know, they're the gray. A gray is not a gray- is a gray. There are different types of greys, and that's something that that I thought was very important to put out. And so I have the four different illustrations of those beings in the book.
 
 And oh, probably the most unusual looking being was the praying mantis. Something I call a praying-mantis-type being with ebony skin, kind of a oh maybe an exoskeleton, but when she walked, she she kind of oh I guess her back was at about a 45-degree angle, and her she would kind of rock back and forth as her legs would move, and that was probably the most unusual type of being I saw.
 
@@ -643,7 +643,7 @@ Okay, so there it is. Two opinions. What about the physical exams?
 [00:58:58] Katharina Wilson:  
 The physical exams, I didn't find anything in the sinus cavity of my with with a CAT scan that was after an experience during you know during which I thought something had been removed from my sinus area, and Dan Overlade thought something had been put in. And the brain CAT scan was normal. There, there was there were no abnormalities with my brain.
 
-And incidentally, I had an MRI done last weekend, last week, last Friday, and I don't have the results back from that yet. But I have pursued some further investigation because of the migraine situation. I mean, I can't go in there for abductions, but I do have severe migraines, so I am able to to get them to look at my brain. So I'm, you know, hoping to to get the results back from that real soon.
+And incidentally, I had an MRI done last weekend, last week, last Friday, and I don't have the results back from that yet. But I have pursued some further investigation because of the migraine situation. I mean, I can't go in there for abductions, but I do have severe migraines, so I am able to get them to look at my brain. So I'm, you know, hoping to get the results back from that real soon.
 
 [00:59:48] Art Bell:  
 So far, though, so good. No, no abnormalities.
@@ -745,7 +745,7 @@ If you read that book, it makes you feel like, because Mary has said that when o
 All right, thank you. Katharina, what about that?
 
 [01:05:08] Katharina Wilson:  
-Oh yeah, I'd like to comment on that. That is a theory that is has been stated within the UFO community. I actually know an abductee here in Portland who has had experiences. Now, when I say when I mention an abductee, I know the person. I've known them for a while. It's not just somebody I talked to once or twice. I know them as a friend, and so I feel confident relaying this this information.
+Oh yeah, I'd like to comment on that. That is a theory that is has been stated within the UFO community. I actually know an abductee here in Portland who has had experiences. Now, when I say when I mention an abductee, I know the person. I've known them for a while. It's not just somebody I talked to once or twice. I know them as a friend, and so I feel confident relaying this information.
 
 She has had experiences during which she has seen, for example, seen the life force leave a child and go into another body, and she has been asked or encouraged to practice leaving her body to move into a new body that will be waiting for her when the time is right, and and she's told that when it is time for you to do this, you will know, and you will know how how to move from your old body into your new body.
 
@@ -832,7 +832,7 @@ And I have a question for Katharina. Is that how you say it?
 Yeah.
 
 [01:10:49] Caller 3 (Leonard):  
-Yeah. I've always wondered: is it possible, if you haven't ever met any of these alien peoples or anything like that, is it possible for you, if you have a desire to get in contact with them, to to contact them without them contacting you?
+Yeah. I've always wondered: is it possible, if you haven't ever met any of these alien peoples or anything like that, is it possible for you, if you have a desire to get in contact with them, to contact them without them contacting you?
 
 [01:11:06] Katharina Wilson:  
 Well, I certainly have had my moments where I wanted to relay information to them, and I I explained in my book, and I I know other abductees have explained that they can sense when the beings are nearby. Sometimes they don't get visited, but they know they're nearby, and there might be tuning into them, watching them, listening, or some kind of mental mental tuning into the abductee, like to maybe check on them.
@@ -1006,7 +1006,7 @@ Yeah.
 When?
 
 [01:21:17] Katharina Wilson:  
-I believe there is a- a particular being. I- my- my experiences. I believe it's a Type One Gray. I've described this this type of being as a mind prober, mind controller, and before I realized who they were, they would terrify me because their presence was just so very alien, so different from anything I've experienced. Once I realized who they were and what they look like, and that they weren't going to harm me, I was no longer afraid of them. And so when I felt that presence, you know, it didn't. I wasn't. I didn't fear it.
+I believe there is a- a particular being. I- my- my experiences. I believe it's a Type One Gray. I've described this type of being as a mind prober, mind controller, and before I realized who they were, they would terrify me because their presence was just so very alien, so different from anything I've experienced. Once I realized who they were and what they look like, and that they weren't going to harm me, I was no longer afraid of them. And so when I felt that presence, you know, it didn't. I wasn't. I didn't fear it.
 
 Now there is there is another time. The- the part of my experience is- when you read my book, you'll realize that the actual leaving my bed is the part that terrifies me the most because you are literally placed in a different space.
 
@@ -1110,7 +1110,7 @@ Hi, Art. Jim in St. Louis.
 Jim in St. Louis. Yes, hi, Jim.
 
 [01:29:04] Caller 6 (Jim):  
-Katharina, I've got a theory for you, and I'm going to run it by you, and I'd like for you to tell me what you think. I recently got done reading a book by George C. Andrews, in which there were at many different times and places, law enforcement officials were baffled by outbreaks of waves of like a child abductions, and I don't mean UFO-type thing. I mean they say that statistically there are just not enough clever kidnappers to to account for all of the massive numbers of people that are abducted and never come back worldwide. All the missing people.
+Katharina, I've got a theory for you, and I'm going to run it by you, and I'd like for you to tell me what you think. I recently got done reading a book by George C. Andrews, in which there were at many different times and places, law enforcement officials were baffled by outbreaks of waves of like a child abductions, and I don't mean UFO-type thing. I mean they say that statistically there are just not enough clever kidnappers to account for all of the massive numbers of people that are abducted and never come back worldwide. All the missing people.
 
 Do you have any opinion as to whether some of these many thousands and thousands of people that are gone or missing could be taken up and just never returned?
 
@@ -1277,7 +1277,7 @@ And how do I feel about it?
 Yes.
 
 [01:37:31] Katharina Wilson:  
-Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the the Tuskegee Institute, experimented on on black men.
+Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the the Tuskegee Institute, experimented on black men.
 
 [01:37:49] Art Bell:  
 That's right.
@@ -1541,7 +1541,7 @@ That would bring a person to tears.
 [01:55:13] Katharina Wilson:  
 He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
 
-I mean, and to know that you're missing hours out of your your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
+I mean, and to know that you're missing hours out of your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
 
 [01:55:53] Art Bell:  
 Interesting. Interestingly, Katharina, a lot of the best researchers in ufology for years and years researched and looked into sightings. They finally, most of them, became satisfied the sightings were real, the craft really were here. Now they have turned to people like you as the best avenue, they say, of continued research: abductees. Do you agree with that?
@@ -1579,7 +1579,7 @@ Oh, I I would say once a month, sometimes more. Maybe two or three months withou
 What have you tried to do to prevent it?
 
 [01:59:04] Katharina Wilson:  
-I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I I focus on on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
+I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I I focus on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
 
 You know, I don't lie in bed at night and say, "Okay, come get me. I'm in the mood." I don't do that. You know, that's not how it works. And I do want the truth, and you know, I don't know in the end what is really going to take place.
 
