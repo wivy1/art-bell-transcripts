@@ -2059,13 +2059,19 @@ It's burning it, and I can tell you, I can still feel it to this day. It was the
 Got it. And so, how did you get down?
 
 [01:58:22] Caller 23 (Pat):  
-Well, she comes running out and she's in she jumps in front and she starts swinging the knife everywhere. I mean she's just trying to swinging it out in the air and she's just attacking whatever it could be that's got me there, and she's making crosses and yeah. But my grandmother then she was probably sixty seventy years old and we knew her in the family as kind of a you know real religious woman even though might say a white witch or anything like that. And she was from Spain, so
+Well, she comes running out and she's in... She jumps in front and she starts swinging the knife everywhere. I mean, she's just trying to... swinging it out in the air, and she's just attacking whatever it could be that's got me there. And she's making crosses, and yeah. But my grandmother then, she was probably sixty, seventy years old, and we knew her in the family as kind of a, you know, real religious woman, even though might say a white witch or anything like that. And she was from Spain. Just a...
 
 [01:58:46] Art Bell:  
-She knew it was something invisible and evil
+So she knew, she knew...
+
+[01:58:48] Caller 23 (Pat):  
+She knew something.
+
+[01:58:48] Art Bell:  
+It was something invisible and evil, and she was after it.
 
 [01:58:50] Caller 23 (Pat):  
-And exactly
+Exactly.
 
 [01:58:51] Art Bell:  
 Got it.

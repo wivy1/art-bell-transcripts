@@ -1117,31 +1117,49 @@ Well, all right.
 Only comes back after he invents.
 
 [01:21:59] Art Bell:  
-Fine. Then when then movies where there is travel to the past prior to when any machine or anything has been invented to use, yeah, they're baloney.
+All right, fine. Then movies where there is travel to the past prior to when any machine or anything has been invented to use,
+
+[01:22:08] J. Richard Gott III:  
+Yeah. Yeah.
+
+[01:22:09] Art Bell:  
+They're baloney.
 
 [01:22:11] J. Richard Gott III:  
-Yeah.
+Yes.
 
 [01:22:12] Art Bell:  
-Therefore, paradox questions are baloney. To even
+Therefore, therefore,
+
+[01:22:14] J. Richard Gott III:  
+Yes.
+
+[01:22:14] Art Bell:  
+Paradox questions are baloney. To even...
 
 [01:22:16] J. Richard Gott III:  
-No, well, no, paradox questions are not baloney because if I go from the year 3002
+No! Well, no.
+
+[01:22:18] Art Bell:  
+No?
+
+[01:22:18] J. Richard Gott III:  
+Paradox questions are not baloney because if I go from the year 3002...
 
 [01:22:26] Art Bell:  
 Yes.
 
 [01:22:26] J. Richard Gott III:  
-Back to the year 3001
+Back to the year 3001...
 
 [01:22:29] Art Bell:  
-Yeah
+Yes.
 
 [01:22:29] J. Richard Gott III:  
 After I've created my time machine.
 
 [01:22:31] Art Bell:  
-Oh, you still got the possibility. Oh,
+Oh, you still got the possibility. Oh, I see.
 
 [01:22:33] J. Richard Gott III:  
 You could still kill yourself, or you could go from the year 3100 back to the year 3001, and then you could kill your grandmother as a young girl.
@@ -1471,13 +1489,43 @@ Right. Nevertheless, but there is that possibility, and it's always interesting 
 Well, we do show a tendency to be that way.
 
 [01:48:42] Art Bell:  
-Yeah,
+Yeah.
 
 [01:48:42] J. Richard Gott III:  
-I would say that you know the point of some of these papers that was written is that in other words we should take that question seriously when we get to an energy in our particle accelerators that it begins to exceed the energy that we've already seen in the cosmic ray particles then we would be in unknown territory and then we couldn't be sure that we might not be causing a catastrophic decay of the vacuum state which could destroy the Earth
+I would say that, you know, the point of some of these papers that was written is that, in other words, we should take that question seriously.
+
+[01:48:54] Art Bell:  
+Hmm!
+
+[01:48:54] J. Richard Gott III:  
+When we get to an energy in our particle accelerators...
+
+[01:48:59] Art Bell:  
+Mm-hmm.
+
+[01:48:59] J. Richard Gott III:  
+That it begins to exceed...
+
+[01:49:01] Art Bell:  
+Mm-hmm.
+
+[01:49:01] J. Richard Gott III:  
+The energy that we've already seen in the cosmic ray particles,
+
+[01:49:05] Art Bell:  
+Ah, yeah.
+
+[01:49:05] J. Richard Gott III:  
+Then we would be in unknown territory,
+
+[01:49:08] Art Bell:  
+Yeah.
+
+[01:49:08] J. Richard Gott III:  
+And then we couldn't be sure that we might not be causing a catastrophic decay of the vacuum state which could destroy the Earth, and...
 
 [01:49:17] Art Bell:  
-Yes, and why is it not reasonable to assume that if that does at some point become possible many many many many many civilizations push the button, and that's why they're not here anymore?
+Yes, and why is it not reasonable to assume that if that does at some point become possible, many, many, many, many, many civilizations push the button, and that's why they're not here anymore?
 
 [01:49:33] J. Richard Gott III:  
 Well, that's a I think that's a very interesting point. And let me discuss that on two different levels. If they'd done this catastrophic thing of making a bubble of low density vacuum that expanded, this would just keep on expanding.

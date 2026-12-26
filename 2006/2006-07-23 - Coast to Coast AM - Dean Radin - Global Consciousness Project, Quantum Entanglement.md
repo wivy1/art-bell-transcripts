@@ -375,19 +375,19 @@ Right. So the overall odds against chance, as of about last month, was 300,000 t
 Right.
 
 [00:55:23] Dean Radin:  
-Now we notice that because there's so many different kinds of events that we've looked at, everything from 9/11 to planned meditations to the funeral of Pope John Paul and so on large scale events that 51 of those events were what we call impulse events these are things like 911 and also earthquakes typically they're very unexpected things that happen suddenly in a moment in time
+Now we notice that because there's so many different kinds of events that we've looked at, everything from 9/11 to planned meditations to the funeral of Pope John Paul and so on, large-scale events, that 51 of those events were what we call impulse events. These are things like 9/11 and also earthquakes, typically. They're very unexpected things that happen suddenly in a moment in time.
 
 [00:55:50] Art Bell:  
-Right
+Right. Right.
 
 [00:55:50] Dean Radin:  
-When you go back and look at those 51 events what we saw first we just eyeballed it we saw that about two hours before the event there was a rise in the overall network meaning a change in order in the network about two hours before so we first noticed this most clearly with 911 but as we went back and look at these other impulse events we kept seeing it again and again, so we did an overall analysis of these 51 events, and there's very strong evidence that two hours before the events that the whole network begins to change.
+When you go back and look at those 51 events, what we saw first, we just eyeballed it. We saw that about two hours before the event, there was a rise in the overall network, meaning a change in order in the network about two hours before. So we first noticed this most clearly with 9/11, but as we went back and look at these other impulse events, we kept seeing it again and again. So we did an overall analysis of these 51 events, and there's very strong evidence that two hours before the event, that the whole network begins to change.
 
 [00:56:25] Art Bell:  
 Huh.
 
 [00:56:25] Dean Radin:  
-So then.
+So then...
 
 [00:56:26] Art Bell:  
 And is that pretty much of a constant in these 51 events, Dean? That just about two hours?

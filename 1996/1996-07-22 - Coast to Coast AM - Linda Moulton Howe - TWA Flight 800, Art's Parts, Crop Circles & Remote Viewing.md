@@ -3444,25 +3444,25 @@ Is it a good book? I just bought it, but my wife's read it and said it's really 
 All right.
 
 [02:43:43] Caller 46:  
-But I personally have had you know several experiences with this. I mean, I got started with that in my soul free book, and have been doing this for over 20 years, and have had many, many experiences myself. And
+But I personally have had, you know, several experiences with this. I mean, I got started with that "In My Soul I Am Free" book, and have been doing this for over 20 years, and have had many, many experiences myself. And...
 
 [02:44:01] Art Bell:  
-Well, maybe if I had only read that and perhaps taken some of these courses, I wouldn't have to be taking TWA to Scandinavia. I'd just you don't
+Well, maybe if I had only read that and perhaps taken some of these courses, I wouldn't have to be taking TWA to Scandinavia. I'd just, you know... zip up.
 
 [02:44:18] Caller 46:  
-Know. I think I think there's.
+I don't know. I think there's...
 
 [02:44:19] Art Bell:  
-I meant to say zip over. Zipping up is something. Yeah,
+I meant to say zip over. Zipping up is something else.
 
 [02:44:22] Caller 46:  
-Well, you know, what what what what you kind of keyed in on his talk was about morals or ethics of people doing getting into this and.
+Yeah. Well, you know, what you kind of keyed in on his talk was about morals or ethics of people doing, getting into this, and...
 
 [02:44:31] Art Bell:  
 It's a very important question.
 
 [02:44:32] Caller 46:  
-Yeah, and it seemed clear to me that that he was unaware of something that is a foundation of you know anything that that deals with the matter energy time and space you know and I guess in physics they call it action, reaction, or
+Yeah, and it seemed clear to me that he was unaware of something that is a foundation of, you know, anything that deals with the matter, energy, time and space, you know. And I guess in physics they call it action, reaction, or...
 
 [02:44:52] Art Bell:  
 Right.

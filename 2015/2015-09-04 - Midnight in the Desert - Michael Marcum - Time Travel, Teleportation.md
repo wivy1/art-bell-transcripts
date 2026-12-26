@@ -467,31 +467,31 @@ Yeah. Yeah. Basically, it was browning.
 Browning out the town.
 
 [00:28:02] Michael Marcum:  
-Yeah. Well, not the whole town. At first, I thought it was the whole town, but as many complaints I was hearing at work, it's like, hey, you got it, because I was basically all my coworkers were saying, hey, basically you got to be careful about that. My lights were going out, and that guy, and basically those guys lived like several blocks from me, so it wasn't like a local area. So
+Yeah. Well, not the whole town. At first, I thought it was the whole town, but as many complaints I was hearing at work, it's like, "Hey, you got it..." Because I was basically... all my coworkers were saying, "Hey, basically you got to be careful about that. My lights were going out." And that guy... and basically those guys lived like several blocks from me, so it wasn't like a local area. So...
 
 [00:28:21] Art Bell:  
 Yeah, those kind of power outages are really bad. The brownouts kind of can damage stuff.
 
 [00:28:26] Michael Marcum:  
-Yeah, it was like, well, the 120-volt outlets was dropping down to eighty or ninety, so
+Yeah, it was like, well, the 120-volt outlets was dropping down to eighty or ninety, so...
 
 [00:28:31] Art Bell:  
-That wasn't good.
+Oh, that's...
 
 [00:28:31] Michael Marcum:  
-And they were asked basically. The utility supervisor was going around town asking all the industrial people
+That wasn't good. And they were asked... Basically, the utility supervisor was going around town asking all the industrial people...
 
 [00:28:37] Art Bell:  
 What they were doing.
 
 [00:28:38] Michael Marcum:  
-Yeah, if they were doing any heavy welding or whatever. So
+Yeah, if they were doing any heavy welding or whatever. So...
 
 [00:28:41] Art Bell:  
 The power company would know sort of the general area from which this problem was emanating.
 
 [00:28:47] Michael Marcum:  
-Yeah, well, I mean, Stanberry is a small town at the time. If I remember right, it only had like twelve, maybe a thousand, not even a thousand people in it. So it's yeah, I don't even think they had a stoplight. So
+Yeah, well, I mean, Stanberry is a small town. At the time, if I remember right, it only had like twelve, maybe a thousand, not even a thousand people in it. So it's... yeah, I don't even think they had a stoplight. So...
 
 [00:29:00] Art Bell:  
 Certainly not after that experiment, anyway. All right, so Mike, what happened with this bigger ladder?
@@ -866,37 +866,43 @@ Each other, so...
 Okay, so you, two of these separated in a Jacob's-like ladder configuration, right?
 
 [00:50:45] Michael Marcum:  
-Yeah. And
+Yeah.
 
 [00:50:47] Art Bell:  
-Then these rotating magnetic fields. By now, you're using a lot of power.
+And then these rotating magnetic fields. By now, you're using a lot of power. Lot of power.
 
 [00:50:51] Michael Marcum:  
-Lot of power. Yeah, I mean, basically, I couldn't. I mean, the warehouse had, if I remember right, the red. The warehouse had 400 amp three three three phase 480 available, but even that wasn't couldn't do it all by itself. So, so
+Yeah, I mean, basically, I couldn't. I mean, the warehouse had, if I remember right, the red... The warehouse had 400 amp three-phase 480 available, but even that wasn't... couldn't do it all by itself. So... so...
 
 [00:51:08] Art Bell:  
-Didn't you at some point think? Look, I'm work. What I'm working with here is not just a little dangerous. It's kill me dead dangerous.
+Didn't you at some point think, "Look, what I'm working with here is not just a little dangerous. It's kill-me-dead dangerous"?
 
 [00:51:19] Michael Marcum:  
-Oh yeah, I mean it only takes
+Oh yeah, I mean, it only takes...
 
 [00:51:20] Art Bell:  
-One mistake
+One mistake.
 
 [00:51:21] Michael Marcum:  
-50 to 100 milliamps to kill you, and this is an amp. So
+A hundred milli... 50 to 100 milliamps to kill you, and...
+
+[00:51:23] Art Bell:  
+That's right.
+
+[00:51:23] Michael Marcum:  
+This is an amp. So...
 
 [00:51:25] Art Bell:  
-Yeah, that's right. And
+Yeah, that's right. And...
 
 [00:51:26] Michael Marcum:  
-It only takes maybe and with that kind of current, it only takes maybe a couple thousand volts to get that kind of current going flowing through you, and this is three million. Oh
+And it only takes maybe... And with that kind of current, it only takes maybe a couple thousand volts to get that kind of current going, flowing through you, and this is three million, so...
 
 [00:51:33] Art Bell:  
-Yeah, I think in the electric chair it's like 2,500 volts, something like that.
+Oh yeah, I think in the electric chair it's like 2,500 volts, something like that.
 
 [00:51:36] Michael Marcum:  
-Yeah,
+Yeah.
 
 [00:51:37] Art Bell:  
 This is three million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
@@ -1340,28 +1346,46 @@ You told me you went there. Yes.
 Yeah, yeah, well, yeah. Eventually, I made myself to the homeless shelter in Cincinnati, and well, every day you get a newspaper. They get a newspaper there, and it's like, wait a minute, this basically this is two thousand.
 
 [01:22:29] Art Bell:  
-So at this point, you've got to either figure, no, there's only one thing you can figure, and that that is that you in fact traveled in time, because otherwise the things I just talked about would have been true. You would have been shaggy. You would have been had giant long fingernails, and so you did travel in time. And I'm I'm. When did that hit you? That my God, I really did it.
+So at this point, you've got to either figure, no, there's only one thing you can figure, and that that is that you in fact traveled in time, because otherwise the things I just talked about would have been true. You would have been shaggy. You would have been had giant long fingernails, and so you did travel in time. And I'm- when did that hit you, that "My God, I really did it"?
 
 [01:22:57] Michael Marcum:  
-It took actually. I've seen that. Well, the time travel movies don't really, basically, they don't really depict it accurately, like the reactions of people when they realize they've done that. So I mean I was in shock for a while so
+It took- actually, I was in- when I seen that... Well, the time travel movies don't really- basically, they don't really depict it accurately, like the reactions of people when they realize they've done that. So, I mean, I was in shock for a while, so...
 
 [01:23:18] Art Bell:  
-Well you know movies need a little romance and drama and stuff like that so you have to expect they're going to mess with things but but it must have it dawned on you that my God I actually did it I traveled in time and then I guess so you began to establish yourself you got ID again. Did you get a job? Did you stay in the area?
+Well, you know, movies need a little romance and drama and stuff like that, so you have to expect they're going to mess with things.
+
+[01:23:27] Michael Marcum:  
+Yeah.
+
+[01:23:28] Art Bell:  
+But it must have- it dawned on you that, "My God, I actually did it. I traveled in time." And then I guess- so you began to establish yourself? You got ID again. Did you get a job? Did you stay in the area?
 
 [01:23:42] Michael Marcum:  
-Yeah I got I got a few had a few basically got a few temporary jobs eventually I got most of my memory back I mean there's still even today there's still holes in it so long story short I ended up taking a basically saving up getting a few temp jobs and saving up my money, and end up getting going back, basically catching a Greyhound back there. And
+Yeah, I got a few, had a few- basically got a few temporary jobs. Eventually I got most of my memory back. I mean, there's still- even today there's still holes in it.
+
+[01:23:52] Art Bell:  
+Really?
+
+[01:23:52] Michael Marcum:  
+So, long story short, I ended up taking a- basically saving up, getting a few temp jobs and saving up my money, and end up getting- going back, basically catching a Greyhound back there, and...
 
 [01:24:06] Art Bell:  
 So you take a Greyhound home. I'm sure you want to go back to the warehouse and see what's what, right?
 
 [01:24:12] Michael Marcum:  
-Yep, and go back there and basically the it's go back there and it's gone, basically everything. And
+Yep, and go back there and basically the- it's- go back there and it's gone, basically everything. And-
 
 [01:24:23] Art Bell:  
 You mean you don't mean the warehouse?
 
 [01:24:25] Michael Marcum:  
-Well, no, the warehouse. No, the warehouse. Keep in mind, okay. Basically, this was back in 2000, like 15 years ago. So I go back there and I mean the warehouse is there, but it's basically all my stuff inside's gone. So
+Well, no, the warehouse- no, the warehouse- keep in mind, okay. Basically, this was back in 2000, like 15 years ago.
+
+[01:24:33] Art Bell:  
+Right.
+
+[01:24:33] Michael Marcum:  
+So I go back there and, I mean, the warehouse is there, but it's basically all my stuff inside's gone. So...
 
 [01:24:39] Art Bell:  
 Gone. That's a lot of stuff to be gone.
@@ -1527,28 +1551,28 @@ Well, nobody did.
 Nobody did, as it turns out. But had they?
 
 [01:42:11] Michael Marcum:  
-If you check out, I mean, there's plenty of YouTube videos where everybody, I mean, they actually have suicide videos on YouTube.
+If you check out, I mean, there's plenty of YouTube videos where everybody, I mean, they actually have suicide videos on YouTube. And-
 
 [01:42:19] Art Bell:  
 Really?
 
 [01:42:19] Michael Marcum:  
-Yeah, I mean, yeah. If there's all, I mean, there's just about everything on YouTube. I mean, if you look hard enough, but there's all sorts of weird things on YouTube, including that stuff, and including some guys standing on top of electric trains, basically just reaching up and grabbing the 25,000 volts of power of the train, and when you do that, it zaps you like a bug. So
+Yeah, I mean, yeah. If you- there's all- I mean, there's just about everything on YouTube. I mean, if you look hard enough, but there's all sorts of weird things on YouTube, including that stuff, and including some guys standing on top of electric trains, basically just reaching up and grabbing the 25,000 volts of power of the train, and when you do that, it zaps you like a bug. So...
 
 [01:42:46] Art Bell:  
 That's right. All right. Somebody wants to know because there was a rumor, Mike, that you did an experiment with a cat. Is that true or not?
 
 [01:42:55] Michael Marcum:  
-No, I don't know where that came from. Probably somebody probably made that up due to lack of information. Because basically, after the first round of publicity, I just I more or less made up my mind. It's like, oh God, I can't stand being a celebrity. So
+No, I don't know where that came from. Probably somebody probably made that up due to lack of information. Because basically, after the first round of publicity, I just- I more or less made up my mind. It's like, "Oh God, I can't stand being a celebrity." So...
 
 [01:43:12] Art Bell:  
 Yeah, you don't. I know you don't seek out fame. I'm very well aware that you don't seek out fame, Mike. And so it's an honor to have you on the show. It really is.
 
 [01:43:24] Michael Marcum:  
-Well, yeah. No, not everybody. I mean, like like every even like every Hollywood actress or actor, actress, whatever. I mean, not all of them basically like the limelight. So I'm kind of like I kind of like I compare myself to Jodie Foster. I mean, I don't mind basically every now and then. But as far as people knocking on my door 24 seven, it's really I mean, it really it's to me it's disconcerting having having somebody I don't know run up to me and ask for my autographs. So
+Well, yeah. No, not everybody. I mean, like- like every- even like every Hollywood actress or actor, actress, whatever. I mean, not all of them basically like the limelight. So... I'm kind of like- I kind of like- I compare myself to Jodie Foster. I mean, I don't mind basically every now and then. But as far as people knocking on my door 24/7, it's really- I mean, it really- it's- to me it's disconcerting having somebody I don't know run up to me and ask for my autographs. So...
 
 [01:43:58] Art Bell:  
-I know the feeling. Go to restaurants and people want to anyway. Listen, Mike. People want to know if you were to do this again. I mean, let's think about it for a second. You could conceivably hopscotch into the future, again and again and again. Maybe you could figure out a way to do it with less trauma to your own person, and you know you would still be a young man in the year twenty, whatever you want.
+I know the feeling. Go to restaurants and people want to- anyway. Listen, Mike. People want to know if you were to do this again. I mean, let's think about it for a second. You could conceivably hopscotch into the future, again and again and again. Maybe you could figure out a way to do it with less trauma to your own person, and you know you would still be a young man in the year twenty, whatever you want.
 
 [01:44:30] Michael Marcum:  
 Yeah, I mean, like I said, the problem is it's a one-way trip. I mean, it's like the same thing as using relativity.
@@ -1629,13 +1653,13 @@ Energy. I can't do it. It can't be done.
 Yeah, he was asking if there's any way you can send back information.
 
 [01:47:06] Michael Marcum:  
-I haven't really looked into that. I mean, I've heard of basically. I've heard of other people basically like like this one guy supposedly made a TV that can see the like see the future or whatever, but they haven't figured out how to do that yet. So
+I haven't really looked into that. I mean, I've heard of- basically, I've heard of other people, basically, like- like this one guy supposedly made a TV that can see the- like, see the future or whatever, but they haven't figured out how to do that yet. So...
 
 [01:47:23] Art Bell:  
 What would really bother me is to lose you. I mean, really lose you. I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
 
 [01:47:37] Michael Marcum:  
-No, that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
+Well, that's the eventual goal anyway. So, I mean, it may or may not happen. Now there's this- I can't- I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So...
 
 [01:48:09] Art Bell:  
 You know, I've got to say that even going forward in hops, going forward in hops, and holding your youth at the same time-if you didn't have to end up with a headache, no idea, and in the middle of a field somewhere-would be pretty cool.
@@ -1950,25 +1974,37 @@ Yeah, well, if I yeah, if I can, if I can, I will.
 Hello there, you're on the air with Madman Marcum.
 
 [02:05:36] Caller 7:  
-Hi, I think the missing equipment in the warehouse part of your story is the weak link because it's easy to find out who owns a commercial building. We all know all you have to do is go to the local courthouse records department, sure, or a realtor or an attorney, and they will tell you the name of the owner of the warehouse, and you're much too brilliant, and you're not much, much too practical to have overlooked this because of losing all of your equipment and your notes. What's your explanation for this?
+Hi, I think the missing equipment in the warehouse part of your story is the weak link because it's easy to find out who owns a commercial building. We all know all you have to do is go to the local courthouse records department,
+
+[02:05:56] Art Bell:  
+Sure.
+
+[02:05:56] Caller 7:  
+Or a realtor or an attorney, and they will tell you the name of the owner of the warehouse, and you're much too brilliant, and you're not much, much too practical to have overlooked this because of losing all of your equipment and your notes. What's your explanation for this?
 
 [02:06:17] Art Bell:  
-And the video, I want the video too.
+Mm-hmm. And the video, I want the video too.
 
 [02:06:21] Michael Marcum:  
-Well, basically, like I said, as far as the video goes, all that disappeared with the equipment. But believe it or not, that didn't actually cross my mind. So, as far as like looking up the realtor or the building or whatever, so
+Well, basically, like I said, as far as the video goes, all that disappeared with the equipment.
+
+[02:06:27] Art Bell:  
+Right.
+
+[02:06:27] Michael Marcum:  
+But believe it or not, that didn't actually cross my mind. So, as far as like looking up the realtor or the building or whatever, so...
 
 [02:06:36] Art Bell:  
 Why not? I mean, I would think you would definitely, definitely want to know what happened to your stuff.
 
 [02:06:43] Michael Marcum:  
-Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like I said at first, I couldn't even remember. I didn't even have the brains to remember my own name. So
+Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like I said at first, I couldn't even remember. I didn't even have the brains to remember my own name. So...
 
 [02:06:56] Art Bell:  
-If well, I look. I know that the stuff was there. I know that and
+If- well, I- look, I know that the stuff was there. I know that.
 
 [02:07:01] Michael Marcum:  
-When I actually, well, yeah, when I actually went back there, I was I actually stayed there for a week. But yeah, believe it or not, the week I was there, I didn't actually think to go to the courthouse. To
+And when I actually- well, yeah, when I actually went back there, I was- I actually stayed there for a week. But yeah, believe it or not, the week I was there, I didn't actually think to go to the courthouse to-
 
 [02:07:11] Art Bell:  
 Do you mean that you stayed in the warehouse for a week when you went back?
@@ -2013,19 +2049,25 @@ Sure.
 One of them, or a question and a comment. One is that on the DARPA side of things, if they, I mean, if everything that we hear is, or even if half of what we hear is true, I would think that they wouldn't really need you. Honestly, I feel like to a certain extent, they'd probably be way beyond what you're doing, and their only interest would be to shut you up. If anything, they probably just figured, oh, he'll burn himself up, or do it wrong, or he won't remember, or we've already done that, so we don't care.
 
 [02:08:26] Art Bell:  
-Yeah, it's kind of a good point, Mike. If you've done this,
+Yeah, it's kind of a good point, Mike. If you've done this-
 
 [02:08:29] Michael Marcum:  
-That could be why they haven't knocked on my door. They already know more than I do. So there you
+Well, that- you know what, that could be why they haven't knocked on my door. They already-
+
+[02:08:33] Caller 8:  
+Yeah.
+
+[02:08:34] Michael Marcum:  
+They already know more than I do. So...
 
 [02:08:35] Art Bell:  
-Go.
+There you go.
 
 [02:08:36] Caller 8:  
-And the
+And the question I had was-
 
 [02:08:36] Michael Marcum:  
-Question I mean, I mean, they have billions of dollars to do stuff with. So
+And I mean, I mean, heck, they have billions of dollars to do stuff with. So...
 
 [02:08:40] Caller 8:  
 I didn't get to hear the whole show yet. I'll go back and listen to it when I'm because I'm subscribed. But you talked about the warehouse being empty. But did you have like a house that you were living in the town? Is was that still there? Was like your personal possessions and stuff still still there?
@@ -2061,13 +2103,13 @@ I imagine when you went back to the warehouse, I'm sure it was just a gigantic d
 Oh yeah, I mean...
 
 [02:09:54] Art Bell:  
-Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in you know the junkyard. I hate to say that, but
+Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in, you know, the junkyard. I hate to say that, but-
 
 [02:10:16] Michael Marcum:  
-Yeah, I mean while those electromagnets were yeah yeah probably they probably sold it for scrap and got quite a bit of money from it because there was a lot of copper in that. So I
+Yeah, I mean, while those electromagnets were- yeah, yeah, probably. They probably sold it for scrap and got quite a bit of money from it because there was a lot of copper in that. So...
 
 [02:10:26] Art Bell:  
-Know they rip up copper you know from radio antennas have radials. They rip that up and sell it as copper. It's horrible. What's going on, Daniel? Hello, Daniel, on Skype. You're on the air with Madman.
+God knows they rip up copper, you know, from- radio antennas have radials. They rip that up and sell it as copper. It's horrible what's going on. Daniel. Hello, Daniel, on Skype. You're on the air with Madman.
 
 [02:10:40] Caller 9 (Dimitri):  
 Hi guys.
@@ -2292,19 +2334,22 @@ You know, member of our time traveler club is what I mean.
 No, I'm not, Art.
 
 [02:27:50] Art Bell:  
-Oh goodness, you need to go back and hear the beginning of this program because we detailed everything and we can't go through it again. My
-
-[02:27:59] Michael Marcum:  
-My
+Oh goodness, you need to go back and hear the beginning of this program because we detailed everything and we can't go through it again.
 
 [02:27:59] Caller 13:  
-My fault.
+My, my, my fault. My fault.
 
 [02:28:00] Michael Marcum:  
-Yeah, if you go if you go to the I think if you go to YouTube, even the original 1995 interviews are on there. So
+Yeah, if you go to the- I think if you go to YouTube, even the original 1995 interviews are on there. So...
 
 [02:28:07] Art Bell:  
-That's right. Well, of course, the big experiment is not part of that.
+That's right.
+
+[02:28:09] Caller 13:  
+No problem.
+
+[02:28:09] Art Bell:  
+Well, of course, the big experiment is not part of that.
 
 [02:28:14] Michael Marcum:  
 Yeah, yeah, well, yeah, yeah. The early stuff. There was quite a bit happens from 1997 up till.
