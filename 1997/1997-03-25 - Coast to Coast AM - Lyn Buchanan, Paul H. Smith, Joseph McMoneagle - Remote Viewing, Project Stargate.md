@@ -314,10 +314,10 @@ That's right, the experimentation I've done, the experimentation I know, is comp
 Our president has done, from time to time, over the last several years, things that seem utterly uncharacteristic. Have any of you had anything to do with that?
 
 [00:42:05] Joseph McMoneagle:  
-Than with my
+Other than with my vote, no.
 
 [00:42:11] Art Bell:  
-Vote, no. All right. Without naming anybody, would one of you say, "Oh yes, I definitely, in my own mind, I believe that I definitely remotely influence somebody's action"?
+All right. Without naming anybody, would one of you say, "Oh yes, I definitely, in my own mind, I believe that I definitely remotely influence somebody's action"?
 
 [00:42:23] Lyn Buchanan:  
 Yes. This is what I was saying. I I've convinced myself that it does work. huh. However, let me again repeat that it was
@@ -1064,7 +1064,7 @@ That is possible, at least based on my sessions. Now I don't know what other vie
 Okay, you just came up with that particular piece of gear. What about O.J. Simpson? Anybody on that one?
 
 [02:04:10] Joseph McMoneagle:  
-No. No. I originally said, and I still stand by it, that while said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
+No. No. I originally said, and I still stand by it, that while O.J. may have said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
 
 [02:04:49] Art Bell:  
 All right, at the top of the hour here, I think you know it's getting late. It's getting toward five o'clock. What I would like to do, if I can, is probably let Joe and Paul go and hold on to Lyn to ask questions of the answering questions of the audience, if that's agreeable, or we can hold on to everybody.
@@ -1073,10 +1073,10 @@ All right, at the top of the hour here, I think you know it's getting late. It's
 Joe is coming out with a book. If we could get some information on that,
 
 [02:05:08] Art Bell:  
-Let's do it right now, Joe. Yes, I know you. You've already written one book, right? I
+Let's do it right now, Joe. Yes, I know you. You've already written one book, right?
 
 [02:05:14] Joseph McMoneagle:  
-Wrote a book called Mind Trek, Hampton Roads Publishing Company, 1993. It's recently been revised, and it's will probably hit the stands in ten ten days to two weeks. And I've added chapters on Stargate and some of the myths surrounding remote viewing, and it's a pretty good compendium compendium of information on remote viewing. I've also recently forwarded the following book to Mind Trek to my agent as of today or yesterday. I can't remember, and hopefully that will be seen on the shelves at some future date.
+I wrote a book called Mind Trek, Hampton Roads Publishing Company, 1993. It's recently been revised, and it's will probably hit the stands in ten ten days to two weeks. And I've added chapters on Stargate and some of the myths surrounding remote viewing, and it's a pretty good compendium compendium of information on remote viewing. I've also recently forwarded the following book to Mind Trek to my agent as of today or yesterday. I can't remember, and hopefully that will be seen on the shelves at some future date.
 
 [02:05:49] Art Bell:  
 How do people get your books?

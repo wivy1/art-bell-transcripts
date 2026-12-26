@@ -137,13 +137,22 @@ Right.
 Now that we're on the air, we are starting to get more attention, and Brent and I have had a few situations happen where we're not quite sure whether we're being scammed or whether we're being approached. And I think you would have to vote on the side of skepticism in those types of contacts, but let's let's just put it this way: our profile is rising, and with the rising profile comes some of that stuff. I've heard the Navy is not happy with the Navy being named, but I don't know that that's true.
 
 [00:15:58] Art Bell:  
-Well, U.S. Naval Intelligence, in fact, was very much involved, and so I could understand that perhaps they might be a little nervous about it. Sure. Listen, I interviewed Dr. Jesse Marcel Jr.
+Well, U.S. Naval Intelligence, in fact, was very much involved, and so I could understand that perhaps they might be a little nervous about it.
+
+[00:16:08] Bryce Zabel:  
+Sure.
+
+[00:16:09] Art Bell:  
+Listen, I interviewed Dr. Jesse Marcel Jr.
 
 [00:16:12] Bryce Zabel:  
-I saw that this week, didn't
+I saw that this week, didn't you?
 
 [00:16:13] Art Bell:  
-You? That well, last last week. Last week.
+That well, last last week.
+
+[00:16:16] Bryce Zabel:  
+Last week.
 
 [00:16:17] Art Bell:  
 And somebody on the internet's wondering whether you went and talked to Dr. Marcel or even Jesse Marcel before his death, and in getting any approval for the series or any help?
@@ -1928,16 +1937,22 @@ Well, what do you think it is?
 Well, I think there's some information here that isn't anywhere else, and what that deals with, and real quick, along with the lines of what Zecharia Sitchin talks about-the aliens that came here, that did genetic manipulation on primitive man to create Homo sapiens-there's another story that's also in the cuneiform clay tablets from Mesopotamia that deals with the tree of knowledge that man eats, and the gods don't want man to eat of this because it opens his eyes, and the one god Enki or Ea-he's the one that fed it to them. Now, this tree of knowledge is the Amanita muscaria mushroom, the same mushroom that is in all the other religions. So, this is something that this is really the heavy stuff when it comes to alien research and religious research. And real quick, one little one little tidbit about this information is that have you ever wondered why during Christmas you put a brightly colored package underneath a pine tree to give each other as a present for the representation of God's gift to man? The reason is is because the amanita muscaria grows exclusively under pine trees, coniferous trees, and during the rainy season you'll go up and you'll find it underneath the tree, and it's red and white, and it's a little package. Also, Easter is the same type of a thing.
 
 [01:58:59] Art Bell:  
-All right, sir, I appreciate it. It's going to get very sensitive for you, Bryce, when you get to the point where aliens meet God, and those kind of questions begin to manifest. How you
+All right, sir, I appreciate it. It's going to get very sensitive for you, Bryce, when you get to the point where aliens meet God, and those kind of questions begin to manifest.
+
+[01:59:08] Bryce Zabel:  
+Well, I'll tell you one thing.
+
+[01:59:09] Art Bell:  
+How you handle that?
 
 [01:59:09] Bryce Zabel:  
-Handle that? I don't have a specific response. Anything the caller just said, except that It is going to be clear and become clear to people watching our show that the framework that we're tying our show into is not a limited one that has to do only with our current day, but is going to expand into the future and into the past.
+I don't have a specific response. Anything the caller just said, except that It is going to be clear and become clear to people watching our show that the framework that we're tying our show into is not a limited one that has to do only with our current day, but is going to expand into the future and into the past.
 
 [01:59:33] Art Bell:  
-And into the past. All right. One more, if we can fit it in. First time caller line. You're on the air with Bryce Zabel. Hi. Hey,
+And into the past. All right. One more, if we can fit it in. First time caller line. You're on the air with Bryce Zabel. Hi.
 
 [01:59:40] Caller 19:  
-Art. How's it going?
+Hey, Art. How's it going?
 
 [01:59:41] Art Bell:  
 Okay. Where are you?
@@ -1976,22 +1991,22 @@ Fireball, yeah, green fireballs. What a lot of people have said. Well, no, it ma
 Orange fireball.
 
 [02:00:32] Art Bell:  
-Well, yeah, I know, but remember, you've got an atmosphere there in L.A. No,
+Well, yeah, I know, but remember, you've got an atmosphere there in L.A.
 
 [02:00:36] Caller 19:  
-Yeah, well, it was it was it was definitely something else.
+No, yeah, well, it was it was it was definitely something else.
 
 [02:00:39] Art Bell:  
-It was something else. You should
+It was something else, and
 
 [02:00:42] Caller 19:  
-You should open the lines up later on for
+You should, you should open the lines up later on for
 
 [02:00:44] Art Bell:  
-People that have
+Be assured.
 
 [02:00:44] Caller 19:  
-Seen
+People that have seen
 
 [02:00:45] Art Bell:  
 Be assured. I will.
@@ -3005,16 +3020,16 @@ Well, you've got a hell of a job on your hands.
 Well, we feel like you've come along physically quite well. Technologically, you are more advanced than you're able to handle. So our job is going to be to help you mentally unblock, to open your eyes to the evidence of the universe that has been blocked from you. We will now no longer be invisible. We will be with you, and.
 
 [02:46:21] Art Bell:  
-Will we be able to tell you from anybody else on
+Will we be able to tell you from anybody else on the street?
 
 [02:46:23] Caller 36 (Sasha):  
-The street? We will approach each person based on what we have guided that person along their own life. Well,
+We will approach each person based on what we have guided that person along their own life.
 
 [02:46:33] Art Bell:  
-All right, but again, if I were to see you, I will approach
+Well, all right, but again, if I were to see you in the physical
 
 [02:46:37] Caller 36 (Sasha):  
-You. You will know me because I will tell you who I am. But no one will know us unless we make ourselves known.
+I will approach you. You will know me because I will tell you who I am. But no one will know us unless we make ourselves known.
 
 [02:46:44] Art Bell:  
 Otherwise, you would be indistinguishable from human beings.
@@ -3410,16 +3425,22 @@ We're doing quite well on our own in that category.
 Well, I seen on your Earth Vision today, but the girl with the glass in her eyes.
 
 [02:56:42] Art Bell:  
-Oh, Earth Vision. You mean
+Oh, Earth Vision. You mean TV?
 
 [02:56:43] Caller 42:  
-TV? We do that all the time.
+Where we're from, we do that all the time.
 
 [02:56:45] Art Bell:  
 Yeah. Well, maybe. Reject. That's an alien trying to comment on a CNN story. No good. Wild card line. You're on the air.
 
 [02:56:59] Caller 43:  
-Hi, Art. Hello. I enjoyed hearing Bryce earlier this evening.
+Hi, Art.
+
+[02:57:00] Art Bell:  
+Hello.
+
+[02:57:01] Caller 43:  
+I enjoyed hearing Bryce earlier this evening.
 
 [02:57:03] Art Bell:  
 It was very interesting, wasn't it?
@@ -3923,16 +3944,16 @@ Now, how do we know that you come in peace?
 Well, for many years now, we've been sending messages to you in encrypted messages in configurations of many mathematical circles. And for now eight years now, your government has known and has decrypted these messages.
 
 [03:14:13] Art Bell:  
-Why just the government? You know, look. I've always wanted to ask about this. You're talking obviously about crop circles
+Why just the government? You know, look. I've always wanted to ask about this. You're talking obviously about crop circles.
 
 [03:14:20] Caller 51:  
-And the
+You may say that.
 
 [03:14:20] Art Bell:  
-Fractal nature of crop circles. Well, fine. Why not? Why not make it more plain? I mean, can't you guys lay out a little English in some of these fields?
+And the fractal nature of crop circles. Well, fine. Why not? Why not make it more plain? I mean, can't you guys lay out a little English in some of these fields?
 
 [03:14:29] Caller 51:  
-The answers are, are there was then the pyramids you you know in Giza, and it's very very distressful to us because many years now your government has not been notifying the public of these very important. And in fact, right now I'm receiving a message, and I must relay it to you.
+Well, the answers, Art, are there within the pyramids you you know in Giza, and it's very very distressful to us because many years now your government has not been notifying the public of these very important. And in fact, right now I'm receiving a message, and I must relay it to you.
 
 [03:14:48] Art Bell:  
 Go right ahead.

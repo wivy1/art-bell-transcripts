@@ -127,22 +127,22 @@ Well, thank you.
 I mean, I just want to let WSMB know that there's a lot of Art Bell fans out there.
 
 [00:29:36] Art Bell:  
-Well, well, there are, and we really love the
+Well, well, there are. I can tell you there are.
 
 [00:29:38] Caller 2:  
-Products that you push too.
+And we really love the products that you push too.
 
 [00:29:40] Art Bell:  
 Well, I can tell you, there's a lot of fans out there because in I had to get back on New Orleans just to stop the email and the faxes. I got literally thousands.
 
 [00:29:51] Caller 2:  
-That's great. Okay, Art. Well, I say, how about good buddy Airways? Good.
+That's great. Okay, Art. Well, I say, how about good buddy Airways?
 
 [00:29:56] Art Bell:  
-Our
+Good, good.
 
 [00:29:57] Caller 2:  
-Teddy bear Airways.
+Or Teddy bear Airways.
 
 [00:29:58] Art Bell:  
 Teddy bear. That sounds warm and fuzzy.
@@ -205,10 +205,10 @@ Oh, I don't know. I wouldn't go so far as to say that. That's idle speculation. 
 It is very.
 
 [00:31:43] Art Bell:  
-And what he just said about Flight 800 is very specific. So this gives you a thank you, a good example of what happens with remote viewer. You know, a lot of times people will call up, and they kind of want instant results from a remote viewer, as though it were a psychic on the radio giving you a reading. Hi, my name is John. I was born so and so. Well, John, I see great things ahead for you, and you're going to be getting a job. It doesn't work that way. Remote viewing Is a very serious discipline, which takes a long time, and projects are costly in terms of man hours and money. And what you're hearing here with regard to 800 finally is a is the result of a project they actually undertook. You know, somebody called up when we had Ed Dames on last time. I think it said, "Well, tell us about Flight 800." Well, we haven't done it as a project, and that has to be the answer to a lot of things, because doing any target as a project is a very serious undertaking. But this report certainly is very specific. West of the Rockies, you're on the air.
+And what he just said about Flight 800 is very specific. So this gives you a thank you, a good example of what happens with remote viewer. You know, a lot of times people will call up, and they kind of want instant results from a remote viewer, as though it were a psychic on the radio giving you a reading. Hi, my name is John. I was born so and so. Well, John, I see great things ahead for you, and you're going to be getting a job. It doesn't work that way. Remote viewing Is a very serious discipline, which takes a long time, and projects are costly in terms of man hours and money. And what you're hearing here with regard to 800 finally is a is the result of a project they actually undertook. You know, somebody called up when we had Ed Dames on last time. I think it said, "Well, tell us about Flight 800." Well, we haven't done it as a project, and that has to be the answer to a lot of things, because doing any target as a project is a very serious undertaking. But this report certainly is very specific. West of the Rockies, you're on the air. Hi.
 
 [00:32:55] Caller 4 (Pete):  
-Hi. Hi, Art. This is Pete in Portland.
+Hi, Art. This is Pete in Portland.
 
 [00:32:56] Art Bell:  
 Hello, Pete.
@@ -220,19 +220,19 @@ They got two things. One is about last night's Dreamland, and the other is the N
 All right, Doctor Brian O'Leary, first.
 
 [00:33:07] Caller 4 (Pete):  
-Okay, remember near the end of the show, you had a lady call in about her bad back and the magnets she used. Oh yes.
+Okay, remember near the end of the show, you had a lady call in about her bad back and the magnets she used.
 
 [00:33:13] Art Bell:  
-Oh yes.
+Oh yes. Oh yes.
 
 [00:33:14] Caller 4 (Pete):  
-I thought she was just talking through her hat
+I thought she was just talking through her hat until
 
 [00:33:16] Art Bell:  
-Until. No
+No, no.
 
 [00:33:17] Caller 4 (Pete):  
-No. Until today, I was listening to. I think it was Dr. Dean Edell, and he reported that researchers have given rats with spinal cord injuries doses of X rays, and this appears to defeat the body's blocking attempts-the thing in our bodies that prevent neurons from healing themselves and connecting.
+Until today, I was listening to. I think it was Dr. Dean Edell, and he reported that researchers have given rats with spinal cord injuries doses of X rays, and this appears to defeat the body's blocking attempts-the thing in our bodies that prevent neurons from healing themselves and connecting.
 
 [00:33:41] Art Bell:  
 Yeah, I saw some of the photographs. NBC ran some of the photographs of the rats, who had recovered partial use of their legs, it was fairly pathetic looking. But it is good research.
@@ -256,10 +256,10 @@ Oh, the Neanderthals.
 Yes.
 
 [00:34:08] Caller 4 (Pete):  
-Yeah. Apparently, what we're seeing here is two parallel species: the human beings, Homo sapiens, and the Neanderthals. We're not branching from the same trunk, as it were. We may have a common ancestor, though. The interesting thing is that that there
+Yeah. Apparently, what we're seeing here is two parallel species: the human beings, Homo sapiens, and the Neanderthals. We're not branching from the same trunk, as it were. We may have a common ancestor, though. The interesting thing is that that there is
 
 [00:34:26] Art Bell:  
-Is. Yeah, but I mean, we're talking about two
+Yeah, but I mean, we're talking about two
 
 [00:34:29] Caller 4 (Pete):  
 Sentient species existing on the Earth at the same time.
@@ -274,16 +274,22 @@ Yes, that's very interesting because Neanderthals-they created art, they worked 
 That's right.
 
 [00:34:44] Caller 4 (Pete):  
-So what happened to them? I
+So what happened to them?
 
 [00:34:45] Art Bell:  
-Don't know. Apparently the nose knows.
+I don't know. Apparently the nose knows.
 
 [00:34:48] Caller 4 (Pete):  
-Yeah.
+Yeah, I guess.
 
 [00:34:49] Art Bell:  
-Good night, Eric. Good night, sir. Appreciate the call. Very, very, very, very interesting indeed. I've got it here, and I'll read it again probably after the top of the hour. It's Reuters this hour. Neanderthal man not related to modern man at all. What a shock! East of the Rockies, you're on the air. Good morning.
+Mm-hmm.
+
+[00:34:49] Caller 4 (Pete):  
+Good night, Eric.
+
+[00:34:50] Art Bell:  
+Good night, sir. Appreciate the call. Very, very, very, very interesting indeed. I've got it here, and I'll read it again probably after the top of the hour. It's Reuters this hour. Neanderthal man not related to modern man at all. What a shock! East of the Rockies, you're on the air. Good morning.
 
 [00:35:28] Caller 5 (Frank):  
 Hello. Hello.
@@ -1429,13 +1435,13 @@ Right
 Arizona. That's
 
 [01:40:27] Caller 23 (Jerry):  
-Different. This is
+This is different. This is
 
 [01:40:28] Art Bell:  
-Under
+I see.
 
 [01:40:28] Caller 23 (Jerry):  
-The UN with the UNESCO,
+under the UN with the UNESCO,
 
 [01:40:30] Art Bell:  
 Yeah,
@@ -1856,11 +1862,26 @@ Let me ask you. Let me ask you what I think is the operative question right now,
 [02:03:51] Caller 28 (Roper):  
 I don't think the average person is, but I do think that certain people are ready.
 
+[02:03:56] Art Bell:  
+Uh-huh.
+
 [02:03:58] Art Bell:  
-Maybe you are. Maybe I am. I'm not even sure about me. I
+Maybe you are.
+
+[02:04:00] Caller 28 (Roper):  
+Well,
+
+[02:04:00] Art Bell:  
+Maybe I am. I'm not even sure about me.
 
 [02:04:03] Caller 28 (Roper):  
-Know there's a lot of mysteries in life. Metaphysics has been a passion of mine for a long time. As a matter of fact, I have written a letter to Brian O'Leary about some of my own history, which correlates with some of his. Oh, wasn't that a good? I read his three.
+I know there's a lot of mysteries in life. Metaphysics has been a passion of mine for a long time. As a matter of fact, I have written a letter to Brian O'Leary about some of my own history, which correlates with some of his.
+
+[02:04:18] Art Bell:  
+Oh, wasn't that a good
+
+[02:04:18] Caller 28 (Roper):  
+I read his three.
 
 [02:04:19] Art Bell:  
 Wasn't that a good interview?

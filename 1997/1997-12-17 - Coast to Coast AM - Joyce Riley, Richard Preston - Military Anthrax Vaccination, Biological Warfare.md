@@ -20,7 +20,13 @@ Good evening. You're going to have to get into that phone and yell at us because
 Thank you very much. Yes, the issue of anthrax I think is a little bit more significant than just well we think they might use it so therefore we're going to give it to all of our troops. We need to look at what are they doing. First of all, number one, we've got troops that are sick from the last war, at least 100 to 200 thousand of them. We know that they have not found the reason for that illness. We know that those troops are still out there suffering, and yet we're getting ready to administer something that may or may not even contribute to further illness.
 
 [00:05:10] Art Bell:  
-All right. The story on the street, Joyce, is that the anthrax inoculation, a series, what of a half dozen, something like that, that it is safe, that it has been used by veterinarians for years and years and years, or even decades, and that it's safe. Now, why should we argue with that?
+All right. The story on the street, Joyce, is that the anthrax inoculation, a series, what, of a half dozen, something like that?
+
+[00:05:18] Joyce Riley:  
+That's correct.
+
+[00:05:19] Art Bell:  
+That it is safe, that it has been used by veterinarians for years and years and years, or even decades, and that it's safe. Now, why should we argue with that?
 
 [00:05:33] Joyce Riley:  
 Well, because there's no evidence to prove that, and the government is so strong. I'm saying we've got to have evidence before we can even treat the Gulf War veterans. Well, now let's look at what the evidence is behind the anthrax vaccine.

@@ -2142,7 +2142,19 @@ Hello, Art. This is Bob from BC.
 Hi, Bob. BC Bob.
 
 [01:50:20] Caller 33 (Bob):  
-Right on. Hey, you know this number six six six? Yes. It need not always be taken pejoratively. I know. I think a lot of Christians and people know that.
+Right on. Hey, you know this number six six six?
+
+[01:50:23] Art Bell:  
+Yes.
+
+[01:50:23] Caller 33 (Bob):  
+It need not always be taken pejoratively.
+
+[01:50:27] Art Bell:  
+I know.
+
+[01:50:27] Caller 33 (Bob):  
+I don't think a lot of Christians and people know that, because-
 
 [01:50:30] Art Bell:  
 Well, what really bothered me about the caller was he had two examples of six six six, right?
@@ -3491,10 +3503,16 @@ Other people have done that.
 I can't remember where she calls from.
 
 [02:34:24] Art Bell:  
-Seems like it's Redding, maybe. I really? Yeah. In
+Seems like it's Redding, maybe. I-
+
+[02:34:29] Caller 51:  
+Really?
+
+[02:34:29] Art Bell:  
+Yeah, I-
 
 [02:34:30] Caller 51:  
-California?
+In California?
 
 [02:34:31] Art Bell:  
 I think that might be right.
@@ -3563,10 +3581,22 @@ Yep.
 He's probably listening to Alice's Restaurant Massacree or In-A-Gadda-Da-Vida.
 
 [02:35:52] Art Bell:  
-18 minutes, right, for In-A-Gadda-Da-Vida? Yeah. Well, that's a good thought. Thank you very much. They don't make long songs the way they used to. Remember Miss American Pie? That's another good one. During my years as a disc jockey, and I did have those years, see, there were a couple of good Beatles ones too. There were some really long songs during which you could perform all sorts of things. West of the Rockies, you're on the air, huh? Baba Booey. Baba Booey. Baba Booey to you. Is that it? That's the only problem with Howard Stern fans. Their general lexicon doesn't go beyond Baba Booey, and required to say more than that, they seem to get stuck. A wild card line, you're on the air.
+18 minutes, right, for In-A-Gadda-Da-Vida?
+
+[02:35:56] Caller 52 (Stephen):  
+Yeah.
+
+[02:35:56] Art Bell:  
+Mm-hmm. Well, that's a good thought. Thank you very much. They don't make long songs the way they used to. Remember Miss American Pie? That's another good one. During my years as a disc jockey, and I did have those years, see, there were a couple of good Beatles ones too. There were some really long songs during which you could perform all sorts of things. West of the Rockies, you're on the air, huh? Baba Booey. Baba Booey. Baba Booey to you. Is that it? That's the only problem with Howard Stern fans. Their general lexicon doesn't go beyond Baba Booey, and required to say more than that, they seem to get stuck. A wild card line, you're on the air.
 
 [02:36:56] Caller 53:  
-Hi, Art. Hello. Good morning. I've got a Karen Lee Bixman newsletter if you want to get her on your show. She's actually usually very informative, very very well versed and studied most of her subjects. I was surprised to see your name in her.
+Hi, Art.
+
+[02:36:56] Art Bell:  
+Hello.
+
+[02:36:57] Caller 53:  
+Good morning. I've got a Karen Lee Bixman newsletter if you want to get her on your show. She's actually usually very informative, very very well versed and studied most of her subjects. I was surprised to see your name in her.
 
 [02:37:12] Art Bell:  
 So I am in there, huh?

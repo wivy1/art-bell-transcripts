@@ -278,7 +278,7 @@ We still don't have a complete theory of these explosions, but it's obvious they
 What would be your best guess?
 
 [00:49:27] Tom Van Flandern:  
-In the case of planets, to give just an example out of many, for small planets, we know that conditions are very intense in the core of a planet. That pressures and temperatures are kinds of chemicals and drastically change the temperature and pressure, they can undergo a sudden change called a change of state. It's like what happens to water when you freeze it to ice. It's still H2O, but it's in a completely different chemical form.
+In the case of planets, to give just an example out of many, for small planets, we know that conditions are very intense in the core of a planet. That pressures and temperatures are very high. When you take various kinds of chemicals and drastically change the temperature and pressure, they can undergo a sudden change called a change of state. It's like what happens to water when you freeze it to ice. It's still H2O, but it's in a completely different chemical form.
 
 [00:50:03] Art Bell:  
 Right.
@@ -401,10 +401,10 @@ I know this is a very contentious issue with your colleagues. Are you beginning 
 Yes, well there are a lot of specific questions that arise. There is no one objection to the idea that has persisted over the years. Each objection that has been raised has been answered, and as a result, papers on the subject have passed peer review and are in the technical literature. Even though they always get a lot of criticism in the review process.
 
 [01:03:48] Art Bell:  
-Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that
+Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that atmosphere?
 
 [01:04:03] Tom Van Flandern:  
-Lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
+Well, to lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
 
 [01:04:37] Art Bell:  
 It is, but let us define big trouble. If we were hit by, say, an asteroid 5 miles wide made of very dense material, what would result be?
@@ -476,7 +476,7 @@ Ah, well, actually, we'll see in the second when I develop the line of evidence 
 Okay.
 
 [01:15:18] Tom Van Flandern:  
-But indeed there would have had to have been builders. On Mars today, the face, if it's supposed to have been built and looked like a face, doesn't really serve the purpose because it's not built right side up. It's tipped over at 31 degree angle. And if you wanted it to look like a face, why would you do that? It can't be seen from the Earth or any other planet because we're too far away, even with our biggest telescopes. It can't be seen from the ground on Mars. Who is this supposed to have been built for? And if the only place you can see it from is above Mars in orbit or on a passing spacecraft, if it's supposed to be viewed as a face from there, why wouldn't you put it on a conspicuous place like the equator of Mars, where you could see it from any approach direction, rather than at a random place like 41 degrees north latitude, where it is? Well, the answer to that suddenly popped out when we looked at the old position of the Mars pole, because lo and behold, we took the coordinates of the old pole as.
+But indeed there would have had to have been builders. And the interesting thing was, on Mars today, the face, if it's supposed to have been built and looked like a face, doesn't really serve the purpose because it's not built right side up. It's tipped over at 31 degree angle. And if you wanted it to look like a face, why would you do that? It can't be seen from the Earth or any other planet because we're too far away, even with our biggest telescopes. It can't be seen from the ground on Mars. Who is this supposed to have been built for? And if the only place you can see it from is above Mars in orbit or on a passing spacecraft, if it's supposed to be viewed as a face from there, why wouldn't you put it on a conspicuous place like the equator of Mars, where you could see it from any approach direction, rather than at a random place like 41 degrees north latitude, where it is? Well, the answer to that suddenly popped out when we looked at the old position of the Mars pole, because lo and behold, we took the coordinates of the old pole as.
 
 [01:16:29] Art Bell:  
 Oh my God! I know right where you're going. You're saying it was on the equator.
@@ -608,10 +608,10 @@ Yes, that's right.
 Now, so it is reasonable then to conclude that somebody might have come along with that kind of technology and made a DNA change to enable them to live, to live and breathe as it were, on a planet like ours.
 
 [01:31:00] Tom Van Flandern:  
-Yes, this is still conjectural, but it all would seem to follow reasonably given the circumstances that we imagine must have happened if there were intelligent beings on this
+Yes, this is still conjectural, but it all would seem to follow reasonably given the circumstances that we imagine must have happened if there were intelligent beings on this planet prior to the explosion.
 
 [01:31:15] Art Bell:  
-Going to? You're familiar with the Brookings report, of course.
+How is this going to- You're familiar with the Brookings report, of course.
 
 [01:31:26] Tom Van Flandern:  
 Yeah.
@@ -821,7 +821,13 @@ When we have a second unit of substance, conceptually, we just introduce it with
 Yes.
 
 [01:55:18] Tom Van Flandern:  
-There is now a difference that occurs because, while there are two units of substance and they're apart. Agree. Can't even know about each other's existence. But if they came into contact, they could. So there are two distinguishable conditions: apart and together. And so now suddenly we have the possibility of change in this universe-a distinguishable change that could occur conceptually. But if the if two units of substance are apart and then together and apart again and together again, you can't tell if the interval between contacts is a microsecond or a billion years or infinity. Basically, there's no scale against which to refer. Just as there wasn't any scale for distance, you can't tell if these things are large or small.
+There is now a difference that occurs because, while there are two units of substance and they're apart. Agree. Can't even know about each other's existence. But if they came into contact, they could. So there are two distinguishable conditions: apart and together. And so now suddenly we have the possibility of change in this universe-a distinguishable change that could occur conceptually. But if the if two units of substance are apart and then together and apart again and together again, you can't tell if the interval between contacts is a microsecond or a billion years or
+
+[01:56:09] Art Bell:  
+Yes.
+
+[01:56:10] Tom Van Flandern:  
+Infinity. Basically, there's no scale against which to refer. Just as there wasn't any scale for distance, you can't tell if these things are large or small.
 
 [01:56:20] Art Bell:  
 So you really, even though it's a different theory, you still have the same problem with origins that those who embrace the Big Bang do.

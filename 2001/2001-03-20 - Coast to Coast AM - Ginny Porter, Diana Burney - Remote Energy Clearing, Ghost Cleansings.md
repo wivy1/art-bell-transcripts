@@ -332,7 +332,19 @@ Well, and plus, they well-they probably have oil money on their mind. But then y
 You know, the power failure yesterday was right through a very important part of California, where they do a lot of chip work, where there are computers everywhere, Silicon Valley, and that's where the power went out. Do you have any idea what it does to a company in manufacturing to have the power suddenly just go out? It will eventually. Actually, it'll drive them out of the state eventually, and California will begin to lose yet more businesses. So-
 
 [00:31:35] Caller 6:  
-Exactly. Well, can I ask you one question? Yeah. When you say that it's really expensive, and I know the previous caller gave the estimate of how much it would have cost her to power her house. Yep. Is that just an initial like setup, like cost that it's that's expensive?
+Exactly. Well, can I ask you one question?
+
+[00:31:36] Art Bell:  
+Yeah.
+
+[00:31:37] Caller 6:  
+When you say that it's really expensive, and I know the previous caller gave the estimate of how much it would have cost her to power her house.
+
+[00:31:44] Art Bell:  
+Yep.
+
+[00:31:45] Caller 6:  
+Is that just an initial like setup, like cost that it's that's expensive?
 
 [00:31:50] Art Bell:  
 Oh yes, yes, yes, yes. That's exactly what it is.
@@ -2225,10 +2237,16 @@ As though something was leaving.
 Right, exactly.
 
 [02:16:47] Art Bell:  
-But see, all of this came to you why? Because you prayed and asked for a sign from God. So how do you reconcile that? Yeah. What kind of sign is that?
+But see, all of this came to you why? Because you prayed and asked for a sign from God. So how do you reconcile that?
+
+[02:16:56] Caller 14:  
+Yeah, that's-
+
+[02:16:56] Art Bell:  
+What kind of sign is that?
 
 [02:16:58] Caller 14:  
-Right. That's- I was hoping to ask those ladies the question. What-
+Right. That's- I was hoping to ask those ladies the question, what they-
 
 [02:17:02] Art Bell:  
 It kind of sounds to me like God said, "Okay, I'm going to paralyze you and have the dogs eat you."
@@ -2675,7 +2693,13 @@ Really?
 And you had a caller just not too long ago that was talking about Dayton, Ohio. I'm originally from Dayton, Ohio.
 
 [02:35:38] Art Bell:  
-Oh, he was the one talking about the wagon wheel, right? Yeah. You know, it occurred to me that he said that was in June or July.
+Oh, he was the one talking about the wagon wheel, right?
+
+[02:35:40] Caller 20:  
+Yeah, and-
+
+[02:35:40] Art Bell:  
+You know, it occurred to me that he said that was in June or July.
 
 [02:35:44] Caller 20:  
 Well,

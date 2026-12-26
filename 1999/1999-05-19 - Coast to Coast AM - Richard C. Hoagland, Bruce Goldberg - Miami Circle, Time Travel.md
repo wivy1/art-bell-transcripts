@@ -2135,10 +2135,16 @@ Yes.
 Have any of your time travelers said if they were sent back from the future to tell us any knowledge about them that are going to be coming?
 
 [02:01:44] Art Bell:  
-Well, crystal skulls-they are interesting. We've talked about them.
+All right, well, crystal skulls-they are interesting. We've talked about them.
 
 [02:01:47] Bruce Goldberg:  
-Yes, and we can't date those things, unfortunately. So we can't carbon date them like you can metal and other things. So it's hard to determine where they're from. They won't do that. A time traveler would not just sit there and just give you the information like briefing you at the Pentagon. The time travelers go into your dream levels. They'll stimulate you to figure it out yourself. It's like a Columbo episode here. They're really not just going to lay it on. That's why you know. I mean, one of the reasons why I guess one of the strongest points that people think I am a time traveler, I may or may not be, is because I definitely I do give a lot of information. But you notice most of the things I do, especially if you follow my career, is to help people to figure it out themselves.
+Yes, and we can't date those things, unfortunately. So we can't carbon date them like you can metal and other things. So it's hard to
+
+[02:01:51] Art Bell:  
+Correct.
+
+[02:01:52] Bruce Goldberg:  
+Determine where they're from. They won't do that. A time traveler would not just sit there and just give you the information like briefing you at the Pentagon. The time travelers go into your dream levels. They'll stimulate you to figure it out yourself. It's like a Columbo episode here. They're really not just going to lay it on. That's why you know. I mean, one of the reasons why I guess one of the strongest points that people think I am a time traveler, I may or may not be, is because I definitely I do give a lot of information. But you notice most of the things I do, especially if you follow my career, is to help people to figure it out themselves.
 
 [02:02:20] Art Bell:  
 Are there any rules associated with time travel that cannot be spoken of?

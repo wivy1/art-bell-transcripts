@@ -503,10 +503,10 @@ Oh, okay.
 It was. It seemed hot. I was having trouble breathing. I was struggling to catch my breath. I still had my jacket on. It was bunched up around my upper body, and when I looked down, there was an object across my chest.
 
 [00:35:02] Art Bell:  
-And what kind of object
+And what kind of object across your chest?
 
 [00:35:04] Travis Walton:  
-Across? Well, it was just a. I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back, huh, away from them.
+Well, it was just a. I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back, huh, away from them.
 
 [00:35:40] Art Bell:  
 Sure,

@@ -327,10 +327,10 @@ They've already proven that.
 Well, we're going to have to muster up enough knowledge and fortitude in order to prepare
 
 [00:27:33] Art Bell:  
-Recommendations for people. Forget governments. What
+Recommendations for people. Forget governments. What should
 
 [00:27:36] Evelyn Paglini:  
-Preparation? Get your communities going. Get your shelters going. Get your food personnel going. Get everything that is necessary for survival.
+Preparation. Get your communities going. Get your shelters going. Get your food personnel going. Get everything that is necessary for survival.
 
 [00:27:48] Art Bell:  
 So, put some food away, put some water away, put away the things you're going to need to live.
@@ -1367,16 +1367,28 @@ Absolutely.
 Yeah.
 
 [02:00:10] Richard C. Hoagland:  
-That's one of the tenets of the model. Now let's get back to bees for a second. The honeycomb is a tuned antenna. You, of all people, know what that is. Do you remember the Bell Lab experiment that won Wilson and Penzias the Nobel Prize for picking up the Big Bang background
+That's one of the tenets of the model. Now let's get back to bees for a second. The honeycomb is a tuned antenna. You, of all people, know what that is. Do you remember the Bell Lab experiment that won Wilson and Penzias the Nobel Prize for picking up the Big Bang background radiation?
 
 [02:00:27] Art Bell:  
-Radiation? Yes,
+Yes, the radiation, yes.
 
 [02:00:28] Richard C. Hoagland:  
-Radiation. Yes. That was that huge horn at Holmdel, New Jersey. The honeycombs are like little horn antennas, and depending upon the size, and we're talking here tenths of a millimeter difference between the big ones and the small ones. That tells us how tuned this background frequency is, and how little it takes to go from where they're happy to where they're disappeared, where they're gone.
+That was that huge horn at Holmdel, New Jersey.
+
+[02:00:32] Art Bell:  
+Mm-hmm.
+
+[02:00:33] Richard C. Hoagland:  
+The honeycombs are like little horn antennas, and depending upon the size, and we're talking here tenths of a millimeter difference between the big ones and the small ones. That tells us how tuned this background frequency is, and how little it takes to go from where they're happy to where they're disappeared, where they're gone.
 
 [02:00:54] Art Bell:  
-Right, right, right. But what bothers me, Richard? Right, but what bothers me is that for 200 years we've been doing this.
+Right, right.
+
+[02:00:55] Richard C. Hoagland:  
+And if we can, we can measure it.
+
+[02:00:55] Art Bell:  
+Right. But what bothers me, Richard? Right, but what bothers me is that for 200 years we've been doing this.
 
 [02:01:02] Richard C. Hoagland:  
 Because the physics didn't change.

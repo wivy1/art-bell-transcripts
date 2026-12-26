@@ -2490,14 +2490,14 @@ Aren't they one and the same usually?
 [01:59:05] Caller 34 (Nick):  
 Well, I am a great scholar in the past and dwell on the past and hope that the future holds great things for me and those who follow me.
 
-[01:59:22] Art Bell:  
-What do you consider to be great things?
+[01:59:18] Art Bell:  
+Mm-hmm. What do you consider to be great things?
 
 [01:59:26] Caller 34 (Nick):  
-What you
+What you see-
 
 [01:59:26] Art Bell:  
-See, define great things.
+Define great things.
 
 [01:59:28] Caller 34 (Nick):  
 You see, there needs to be opposition in all things. There could not be a God, without,
@@ -2578,7 +2578,19 @@ Would you like one more good one?
 Whatever you're willing to offer.
 
 [02:01:40] Caller 34 (Nick):  
-Well, at the Tower of Babel was one of my greatest times. I don't know if you've read the New or the Old Testament. The Tower of Babel in Iraq. Yeah. Yes. The Tower of Babel that was destroyed when the languages were confused. Do you know what I'm talking about?
+Well, at the Tower of Babel was one of my greatest times. I don't know if you've read the New or the Old Testament.
+
+[02:01:46] Art Bell:  
+The Tower of Babel in Iraq?
+
+[02:01:49] Caller 34 (Nick):  
+Yeah.
+
+[02:01:49] Art Bell:  
+Yes.
+
+[02:01:50] Caller 34 (Nick):  
+The Tower of Babel that was destroyed when the languages were confused. Do you know what I'm talking about?
 
 [02:01:56] Art Bell:  
 Yes, of course.
@@ -2587,6 +2599,12 @@ Yes, of course.
 Well, the Tower of Babel, man was all of one language, and I had great influence among the people, and they began to build a great project. This project they called a tower. It wasn't a large, tall building, but if you read the Scripture carefully, it says that anything that would be imaginable to the people, they would be able to accomplish. God had to destroy it. God had to destroy it, or man would be able to do it. That tower was not a tall, senseless building.
 
 [02:02:26] Art Bell:  
+Is there to be-
+
+[02:02:26] Caller 34 (Nick):  
+It was a time transformer.
+
+[02:02:28] Art Bell:  
 Yeah, I understand. Is there to be a final battle between good and you?
 
 [02:02:34] Caller 34 (Nick):  
@@ -4174,7 +4192,7 @@ Yes, it's there right now, and I think other people can see it, and that makes m
 Oh, you're not supposed to be on twice.
 
 [02:51:22] Caller 46:  
-Sorry, but this is you know.
+I'm sorry, but this is, you know.
 
 [02:51:23] Art Bell:  
 All right, well, all right. I've got to get off the line. You're not supposed to call twice. Think of all the people trying to get through. But if your message nevertheless made it through, so look at your Windows 95 screen and see if you all see a face there. It'd be there, right? First time caller line, you're on the air. Hello.

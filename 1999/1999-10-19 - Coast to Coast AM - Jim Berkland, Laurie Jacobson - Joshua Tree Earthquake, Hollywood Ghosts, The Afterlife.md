@@ -183,7 +183,25 @@ Oh yes,
 It was swaying 2 inches, way up here. So, and I the quake itself was felt in Modesto, in down in northern Mexico, and I had a call from Western Utah. Of course, it was felt in Phoenix and Las Vegas. Really shook them up in Las Vegas, and actually stopped the action there for all of five minutes.
 
 [00:16:26] Art Bell:  
-In Las Vegas? Yeah. Yes. Again, we were 65 miles, roughly, closer to it here. And you mentioned a plumb bob. In our living room, we have over our dining room table a light that hangs down. Oh, I don't know, maybe three and a half feet from the ceiling, and that thing-let me tell you-that thing was getting close to hitting the ceiling. Yeah, that's what was going on here. People can picture that in their minds.
+In Las Vegas?
+
+[00:16:27] Jim Berkland:  
+Yeah.
+
+[00:16:28] Art Bell:  
+Yes. Again, we were 65 miles, roughly, closer to it here. And you mentioned a plumb bob. In our living room, we have over our dining room table a light that hangs down. Oh, I don't know, maybe three and a half feet from the ceiling, and that thing-let me tell you-that thing was getting close to hitting the ceiling.
+
+[00:16:49] Jim Berkland:  
+Yeah.
+
+[00:16:50] Art Bell:  
+That's what was going on here.
+
+[00:16:51] Jim Berkland:  
+Yep.
+
+[00:16:52] Art Bell:  
+People can picture that in their minds.
 
 [00:16:54] Jim Berkland:  
 Yep, it's there's nothing quite like it. You'd hear about the old Mother Earth, you know, stable as a rock, solid as a rock.
@@ -1590,7 +1608,13 @@ Oh, here's one for you. Here's a horrible little thought. Do they remain ever wi
 You know, I've heard of spirits being seen occasionally near their graves, but
 
 [02:15:31] Art Bell:  
-Or morgues. How about morgues? Would you like to work in a morgue at night? Right. I mean, these are the very recently dead, refrigerated.
+Or morgues. How about morgues? How'd you like to work in a morgue at night?
+
+[02:15:34] Laurie Jacobson:  
+Oof.
+
+[02:15:35] Art Bell:  
+Right. I mean, these are the very recently dead, refrigerated.
 
 [02:15:40] Laurie Jacobson:  
 Yeah, it's not high on my list of jobs.
@@ -1707,13 +1731,19 @@ Over the years, I've had a chance to add various spiritual occurrences that happ
 I just bet it's real happy moment around your house when something like that happens.
 
 [02:22:54] Caller 4:  
-Little signals, little signals. Now, for Laurie, we all stand around looking at each other.
+Little signals, little signals. Now, for Laurie-
 
-[02:22:58] Art Bell:  
-Who's next?
+[02:22:57] Art Bell:  
+You all stand around looking at each other. Who's next?
 
 [02:22:59] Caller 4:  
-Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people went in the bar area. It was an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
+Who will it be? Yeah.
+
+[02:23:01] Art Bell:  
+Yeah.
+
+[02:23:02] Caller 4:  
+So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people went in the bar area. It was an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
 
 [02:23:21] Art Bell:  
 Tell you what, sir, can you hold that story? Otherwise, we won't do it justice. We'll be back right after the break, which is now. I'm Art Bell.

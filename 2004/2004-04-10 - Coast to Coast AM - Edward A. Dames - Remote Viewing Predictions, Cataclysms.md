@@ -890,7 +890,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 In any given show, whenever does with Ed Dames, there is always an appropriate place to play this particular piece of bumper music. In fact, you could use it probably in two or three places. Major Ed Dames is my guest. Warned, be warned, this is difficult, disturbing material. Cutting right to the heart of the matter, we're talking about a kill shot from the sun, which actually is a series of shots from the sun, perhaps much like the one in November, only Earth-bound. The result of which would be any number of things, including a couple of billion dead on Earth, the beginning of a wobble of the planet itself, 300 mile per hour winds. I mean, just all. So I'm getting a million computer questions. Some of them very relevant. Most people wanting to know about their area, but you know, some interesting questions like, Hey Ed, what about the U.S. sub fleet? You know, the Sea Boomers and Fast Attackers and all that sort of thing that we've got prowling the seas. What happens to those doing, you know, with 2,000-foot-high waves?
 
 [01:28:41] Edward A. Dames:  
-Well, they've got reactors in them, right? So we're still looking at reactors that aren't going to work anymore. They're going to end up many of the coastal reactors, whether it's the Monju breeder reactor in Japan or others, are going to end up the same depth under sea that that city off the coast of Cuba is that National Geographic is so interested in 2,200 feet in the water. That's still radiation. A lot of the clouds, though, will be in the air. I have to clarify one thing. It isn't the solar the kill shots themselves that kill, Art. It isn't that the direct rays that only shuts that takes out all our circuitry, our satellite circuitry, those kinds of things?
+Well, they've got reactors in them, right?
+
+[01:28:44] Art Bell:  
+That's right.
+
+[01:28:44] Edward A. Dames:  
+So we're still looking at reactors that aren't going to work anymore. They're going to end up many of the coastal reactors, whether it's the Monju breeder reactor in Japan or others, are going to end up the same depth under sea that that city off the coast of Cuba is that National Geographic is so interested in 2,200 feet in the water. That's still radiation. A lot of the clouds, though, will be in the air. I have to clarify one thing. It isn't the solar the kill shots themselves that kill, Art. It isn't that the direct rays that only shuts that takes out all our circuitry, our satellite circuitry, those kinds of things?
 
 [01:29:20] Art Bell:  
 Yes, it would do that.

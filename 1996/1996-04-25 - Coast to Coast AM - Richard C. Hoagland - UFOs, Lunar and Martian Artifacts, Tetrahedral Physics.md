@@ -395,19 +395,25 @@ About the part that says there are these large protrusions on the moon, These la
 Sure. That's why I want a mission back. That's why I want to see the originals in NASA's files. That's why I want Ed Mitchell to help me get to the original photographs, and Kerry Clark and the other experts on our team. You know, I have spent a lot of time, 13 years, trying to find the answer. I have not sat and pontificated and said, up until yesterday, I can't be wrong.
 
 [00:45:25] Art Bell:  
-Well, to be
+Well, it'd be interesting.
 
 [00:45:26] Richard C. Hoagland:  
-Interesting, Doctor Sagan has maintained he is emphatically infallible until one week ago.
+Doctor Sagan has maintained he is emphatically infallible
+
+[00:45:30] Art Bell:  
+I know.
+
+[00:45:30] Richard C. Hoagland:  
+until one week ago.
 
 [00:45:31] Art Bell:  
 I know.
 
 [00:45:32] Richard C. Hoagland:  
-He never said he could be wrong. I
+He never said he could be wrong on this.
 
 [00:45:34] Art Bell:  
-Know. I let how.
+I know. I, let... How could
 
 [00:45:35] Richard C. Hoagland:  
 And my question is, what has changed?

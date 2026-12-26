@@ -251,7 +251,7 @@ And welcome to the club.
 And crack. And all messed up. There are women who will give their sell their babies for crack. I mean, it is a really serious drug. What do you feel about that? I mean, once you separate marijuana from the rest,
 
 [00:33:31] Peter Gorman:  
-I mean, in my heart of hearts, I'm a parent, and I'm a parent of a 12 year old, a nine year old, a baby.
+That's the thing. I mean, in my heart of hearts, I'm a parent, and I'm a parent of a 12 year old, a nine year old, a baby.
 
 [00:33:38] Art Bell:  
 Yep.

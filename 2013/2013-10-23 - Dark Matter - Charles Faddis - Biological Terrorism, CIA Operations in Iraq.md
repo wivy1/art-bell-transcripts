@@ -110,7 +110,19 @@ I hear you, and that is the mentality. And now, a little while ago, you said the
 Well, you know, after as many years as I have spent in the intelligence business, I'm very hesitant to ever say I'm absolutely certain of anything. I'm like continuously surprised. To the best of my knowledge, to the best of my knowledge, that is true. That is legitimately true. Okay. But so, but from a you know, if we're talking from a terrorist standpoint, it's largely irrelevant. I mean, a terrorist is you know because a terrorist is not really looking to steal fully functional bombs that we keep on a shelf somewhere. All he really needs to do is acquire the agent, and then usually they're going to use. I mean, by agent, I mean you know the actual biological organism, the pathogen, and then he's going to use it in what we would consider to be an incredibly crude way, using some relatively simplistic approach, and it's not going to matter because people are going to be just as dead at the end of the day.
 
 [00:30:41] Art Bell:  
-Right. Question for you? Yes. I'm sorry. A question for you. If I note mentally a hesitation in your voice, or you very carefully qualify an answer, can I draw conclusions from that?
+All right.
+
+[00:30:42] Charles Faddis:  
+As they would.
+
+[00:30:42] Art Bell:  
+Question for you.
+
+[00:30:43] Charles Faddis:  
+Yeah.
+
+[00:30:43] Art Bell:  
+Yes, I'm sorry. A question for you. If I note mentally a hesitation in your voice, or you very carefully qualify an answer, can I draw conclusions from that?
 
 [00:30:58] Charles Faddis:  
 Well, one of the conclusions you can draw is before I ended up in the intelligence business, is that I was a trial lawyer, and so and so sometimes when we walk into sensitive territory, I will make sure that I am choosing my words very carefully so that my meaning is very precise.
@@ -359,13 +371,37 @@ Well, I mean, when I meant that when I said that, I meant in the sense there are
 Right. Well, then I want to okay. I want to ask this then. When you wrote your book, How much of your professional experience did you incorporate in it?
 
 [01:00:09] Charles Faddis:  
-A lot. I mean, that's that one of my objectives when I'm writing, as I said before, when I'm writing is to try to give people as much as I can a feel for what it is really like to be on the street, involved in this game, if I can use that that term. So, are there points at which I have to hold back? Yes. Are there specific, exact, precise techniques, what the CIA would call methods, that I do not incorporate, or I fuzz the picture slightly so that we don't give away too much trade secret. Yeah, 100%. There are also times, for instance, in regard to biological weapons. In this book, I know exactly how this could be done. I incorporate enough of that in this book to, I think, make it. I mean, most people that have read it tell me that it's so realistic that it's terrifying. I will tell you that I still obviously leave some steps out. I don't want to write a
+A lot. I mean, that's that one of my objectives when I'm writing, as I said before, when I'm writing is to try to give people as much as I can a feel for what it is really like to be on the street, involved in this game, if I can use that that term. So, are there points at which I have to hold back? Yes. Are there specific, exact, precise techniques, what the CIA would call methods, that I do not incorporate, or I fuzz the picture slightly so that we don't give away too much trade secret? Yeah, 100%.
+
+[01:00:48] Art Bell:  
+Okay.
+
+[01:00:48] Charles Faddis:  
+There are also times, for instance, in regard to biological weapons. In this book, I know exactly how this could be done. I incorporate enough of that in this book to, I think, make it. I mean, most people that have read it tell me that it's so realistic that it's terrifying. I will tell you that I still obviously leave some steps out. I don't want to write a-
 
 [01:01:13] Art Bell:  
-Primer.
+Mm-hmm.
 
-[01:01:15] Charles Faddis:  
-How to book? Yeah, exactly. How to go kill a million people? So I leave some steps out, but I don't think unless you're a real expert, you will understand that those steps are missing. It'll never occur to you that there are any steps
+[01:01:14] Charles Faddis:  
+I don't want to write a primer
+
+[01:01:15] Art Bell:  
+How-to book, yeah.
+
+[01:01:16] Charles Faddis:  
+Yeah, exactly.
+
+[01:01:17] Art Bell:  
+Right. Yeah.
+
+[01:01:17] Charles Faddis:  
+How to go kill a million people?
+
+[01:01:19] Art Bell:  
+Right.
+
+[01:01:19] Charles Faddis:  
+So I leave some steps out, but I don't think unless you're a real expert, you will understand that those steps are missing. It'll never occur to you that there are any steps
 
 [01:01:29] Art Bell:  
 Missing. Should there be a limit on what people are able to put on the internet? That's a that's going to be a tough question. I mean, people are telling you how to poison other people, telling you how to blow up other people, telling you how to make bombs, telling you how to you know perhaps even biological weapons or chemical weapons. Probably there's a formula on the internet. I would imagine this has made your job, or would have made your job if you were still there at the moment, infinitely more difficult, wouldn't it?
@@ -593,10 +629,10 @@ Searching for some good news. I just haven't found any yet.
 All right. Let's. I'll lighten it up by asking one of my favorite shows. Clearly is Homeland. I'm sure you watch it. You must watch it, right?
 
 [01:52:37] Charles Faddis:  
-I have watched some of it. I do not religiously watch it
+I have watched some of it. I do not religiously watch it now.
 
 [01:52:39] Art Bell:  
-Now. Oh, really? Okay. I was going to ask you. I mean, it deals a great deal with the CIA. And so I was going to ask you if it was realistic in that regard, or
+Ooh. Oh, really? Okay. I was going to ask you. I mean, it deals a great deal with the CIA. And so I was going to ask you if it was realistic in that regard, or
 
 [01:52:53] Charles Faddis:  
 Some of it's realistic. You know, look in any trade. I think when you're in the trade and somebody and then somebody writes about it or produces a show about it, there's all kinds of stuff that will drive you crazy as a person who's in the trade that probably does not matter at all to other people, right? I mean, if somebody puts together a program about your business and they're kind of going to blur together people that do three or four completely different jobs into one composite character, and that's
@@ -1043,13 +1079,13 @@ Wow, I had I believed that that entire operation was secret until just now. Now 
 Hi. You got to laugh once in a while.
 
 [03:08:58] Charles Faddis:  
-Not to my knowledge, but again, back to my earlier response. You know, I've been wrong before, so who
+Not to my knowledge, but again, back to my earlier response. You know, I've been wrong before, so who knows?
 
 [03:09:06] Art Bell:  
-Knows? Yes. Colorado brings David. Hi, David.
+Yes. Colorado brings David. Hi, David.
 
 [03:09:10] Caller 6 (David):  
-Hey, all. Welcome back there, and to your guest there. I'd like to thank personally for his service to this country. What I was wondering there is, he was talking about the possibility of a nuclear bomb being maybe stolen from Pakistan, something like that. But how dangerous? What kind of a danger we really over here in the continental United States? Because from my understanding, they have a very limited shelf life without maintenance to them. And you know, do they really have the ability to get it over here that quick?
+Hey, Art. Welcome back there, and to your guest there. I'd like to thank personally for his service to this country. What I was wondering there is, he was talking about the possibility of a nuclear bomb being maybe stolen from Pakistan, something like that. But how dangerous? What kind of a danger we really over here in the continental United States? Because from my understanding, they have a very limited shelf life without maintenance to them. And you know, do they really have the ability to get it over here that quick?
 
 [03:09:38] Charles Faddis:  
 Well, so if you're talking about a fully functional nuclear device, and you know, you kind of wanted to put it on the shelf and then be able to guarantee that that you can use it on a moment's notice. You know, at some undetermined time in the future, that turns into a pretty complicated engineering equation and requires all kinds of stuff. But basically, here's my thesis, and certainly what I've always said on this issue: as soon as a terrorist group acquires a nuclear weapon, they're going to use the nuclear weapon as fast as they can get it to anything that they consider to be a target that's worthy of the use of that weapon. They will take it to that target. It'll be largely opportunistic. So if they have a capacity to get it to the United States, they'll get it to the United States, and they'll pretty much get it to whatever city they just happen to be able to get it to, based on whatever random factors are at play. If not, they'll get it to Europe, or they'll get it to wherever. Speed of delivery? I mean, you know, the most likely way they do it, they're going to throw it in a container and put it on a cargo ship, and then it's going to steam into port in Long Beach, or it's going to steam into a port in Jersey, and I'm not even sure it'll ever be even offloaded. And by the way, there won't be any sophisticated arming mechanism. There'll just be a guy in there,
@@ -1151,13 +1187,19 @@ All right, Charles Faddis is my guest, and again, he's got a book that you're go
 Hi. Good evening, people. Thank you for the show. It's excellent tonight. With the recent passing of one of my favorite authors, Tom Clancy, I was wondering if Charles. Was familiar with his work, and he seemed to have a keen insight into the intelligence community, I just wondered if he could comment on that.
 
 [03:23:25] Charles Faddis:  
-Yeah, I think I mean obviously Tom Clancy is a great author, and one of the things he's known for is his research. I mean, he did his homework and talked to a lot of people, and he got pretty much everything right. So, I mean, that that realism that was that that apparent realism was
+Yeah, I think I mean obviously Tom Clancy is a great author, and one of the things he's known for is his research. I mean, he did his homework and talked to a lot of people, and he got pretty much everything right. So, I mean, that that realism that was that that apparent realism was accurate.
 
 [03:23:45] Art Bell:  
-Accurate. Tim in New Mexico, you're on the air. Hello. Oh
+Tim in New Mexico, you're on the air. Hello.
 
 [03:23:49] Caller 11 (Tim):  
-Yeah. How you doing, Art? Okay. I have a question for Charles in the Syria or in the Syria controversy right now that we're kind of watching. Is there any likely that Russia is going to take stance with Syria and turn against us if there was ever to a war to break out or conflict escalated into much higher tensions?
+Oh, yeah. How you doing, Art?
+
+[03:23:52] Art Bell:  
+Okay.
+
+[03:23:53] Caller 11 (Tim):  
+I have a question for Charles in the Syria or in the Syria controversy right now that we're kind of watching. Is there any likely that Russia is going to take stance with Syria and turn against us if there was ever to a war to break out or conflict escalated into much higher tensions?
 
 [03:24:14] Art Bell:  
 Very good question. Of course, that seemed to be averted with the recent talk, but it's a good question. If it had not been averted, Charles, and we had gone in unilaterally to Syria, what do you think would have happened?

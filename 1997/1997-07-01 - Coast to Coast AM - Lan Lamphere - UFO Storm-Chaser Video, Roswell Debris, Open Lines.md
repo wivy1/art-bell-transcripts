@@ -692,10 +692,22 @@ I'm calling about. I was listening to the NASA select broadcast of the news conf
 Well, actually, all I'm doing is reading the released news story by Reuters.
 
 [00:43:16] Caller 11 (Scott):  
-Well, it neglects to mention quite a bit of information. They went on to state that the dust condition would be no worse than that which you would see on a small day in Los Angeles. You'll have obscured long-range vision, but the close-up vision through the camera would be fine, like you were driving down the highway.
+Well, it neglects to mention quite a bit of information. They went on to state that the dust condition would be no worse than that which you would see on a smoggy day in Los Angeles. You'll have obscured long-range vision, but the close-up vision through the camera would be fine, like you were driving down the highway.
 
 [00:43:37] Art Bell:  
-Well, let me mention something to you, okay?  Okay. I just got a call from Richard Hoagland, who is now at a location here in the West, and he said that typically dust storms, big ones on Mars, reach speeds of about 300 miles per hour.
+Well, let me mention something to you, okay?
+
+[00:43:40] Caller 11 (Scott):  
+Pardon me?
+
+[00:43:40] Art Bell:  
+Let me mention something to you, okay?
+
+[00:43:43] Caller 11 (Scott):  
+Okay.
+
+[00:43:43] Art Bell:  
+I just got a call from Richard Hoagland, who is now at a location here in the West, and he said that typically dust storms, big ones on Mars, reach speeds of about 300 miles per hour.
 
 [00:43:58] Caller 11 (Scott):  
 Well, they also said that they've had this experience with this sort of phenomenon in the past with Viking.

@@ -2852,13 +2852,13 @@ Oh, I didn't know that.
 Yeah, she's said that of people who have criticized her. So you know, maybe it's karma.
 
 [02:56:34] Caller 37:  
-Well, you know, thinking about gun control and a
+Well, you know, thinking about gun control and, uh,
 
 [02:56:37] Art Bell:  
 Lot of
 
 [02:56:38] Caller 37:  
-Other, huh?
+Mother, huh?
 
 [02:56:39] Art Bell:  
 I was going to say a lot of people think I work for the government.
@@ -2870,9 +2870,18 @@ Oh well,
 CIA, you know.
 
 [02:56:43] Caller 37:  
-Well, whatever. You know, if you do, you're a blessing to the agency.
+Well, whatever.
 
-[02:56:50] Caller 37:  
+[02:56:45] Art Bell:  
+Mm-hmm.
+
+[02:56:45] Caller 37:  
+You know, if you do, you're a blessing to the agency.
+
+[02:56:50] Art Bell:  
+Hmm.
+
+[02:56:51] Caller 37:  
 So anyway, I was thinking about gun control, and my mother told me something I never forget. We was discussing. We was watching this Bill Donohue thing, and one of our sheriffs from Arizona is challenging the Brady Bill, and she said something to me. It really struck home. She said, you know, they gripe about the gun that fires the bullet, but not the finger, not the person with the finger pulls the trigger.
 
 [02:57:16] Art Bell:  

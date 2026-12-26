@@ -155,7 +155,7 @@ David, did they want you burned out, or did they want you dead?
 I don't know how to answer that question. They certainly wanted to stop reverse speech, and that was the intent of the fire. But if anyone knows me and knows Aussies, you know, you punch me, and I just come back fighting harder.
 
 [00:18:36] Art Bell:  
-All right, come back, you shall. In a moment, we'll take a break here at the bottom of the hour. You've always got to wonder about that. What were they trying in the structure at the time. I'm Art Bell, and this is CBC.
+All right, come back, you shall. In a moment, we'll take a break here at the bottom of the hour. You've always got to wonder about that. What were they trying to do? He was, after all, in the structure at the time. I'm Art Bell, and this is CBC.
 
 [00:19:04] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

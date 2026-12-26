@@ -3852,7 +3852,7 @@ I have no idea.
 Because goddesses don't smoke.
 
 [02:27:15] Art Bell:  
-That's right. You declared yourself to be a goddess.
+That's right. You declared yourself to be a goddess, didn't you?
 
 [02:27:18] Danielle:  
 That's right. You know why else I quit?

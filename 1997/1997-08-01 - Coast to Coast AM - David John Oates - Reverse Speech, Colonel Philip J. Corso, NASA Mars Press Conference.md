@@ -551,10 +551,28 @@ If you have any more children, let's get it in now. We've got about a minute or 
 Okay, this is an Australian example. It's two kids playing, and the one of the one child notices an inoculation mark on the other kid's arm and says, "Do you have an injection?". He has injection, but what to do? Much better. And backwards, she says, "I hated them. I hated them. I hated them." And that's a very clear example, you know, and just a natural reaction for a young child to have. I don't like these injections. Please don't give them to me.
 
 [00:41:56] Art Bell:  
-Of course, David. I've got to ask why this sort of ethereal sound? This, you know, you can take two tapes and you can phase them together, and you can get a sound that is very much approximates that. What do you think we've got going on
+Of course, David. I've got to ask why this sort of ethereal sound? This, you know, you can take two tapes and
+
+[00:42:06] David John Oates:  
+Yeah.
+
+[00:42:06] Art Bell:  
+you can phase them
+
+[00:42:08] David John Oates:  
+Yeah.
+
+[00:42:08] Art Bell:  
+together, and you can get a sound that is very much approximates that. What do you think we've got going on here?
 
 [00:42:12] David John Oates:  
-Here? Well, it's well, I have a theory only. Okay, it's only a theory, but see, I don't believe it's just one voice speaking. I believe it's many voices speaking. I part of my deeper theory of reverse speech is that consciousness is comprised of hundreds or thousands of different parts, and these different parts are all speaking in reverse. But and you've got three or four at once.
+Well, it's well, I have a theory only. Okay, it's only a theory, but see, I don't believe it's just one voice speaking. I believe it's many voices speaking. I part of my deeper theory of reverse speech is that consciousness is comprised of hundreds or thousands of different parts, and these different parts are all speaking in reverse.
+
+[00:42:34] Art Bell:  
+But
+
+[00:42:35] David John Oates:  
+And you've got three or four at once.
 
 [00:42:36] Art Bell:  
 But different with it. Okay, we'll have to pick this up after the top of the hour. We're coming to the top of the hour. Radio gives us the luxury of lots of time. We'll get to it all ahead. Colonel Corso and NASA, and from what I've told about NASA, well, all I can say is buckle in. I think I might want to hear a couple of Art's hits. Those things are good, aren't they?

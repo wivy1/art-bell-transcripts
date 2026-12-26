@@ -1150,7 +1150,13 @@ Colonel, how old are you now?
 82\.
 
 [02:47:51] Art Bell:  
-82\. Colonel, how many other people are there that you're aware of that could tell this story?
+82\. Colonel, how many other people are there that you're aware of
+
+[02:47:57] Philip J. Corso:  
+I can't tell you the number.
+
+[02:47:58] Art Bell:  
+That could tell this story?
 
 [02:48:00] Philip J. Corso:  
 Well, I can't tell you the number because I'm off track again. Because we had there was an agreement, even it's a code in motion pictures in the media. I think you know that we never reveal the source or reveal someone's name unless we get their permission.

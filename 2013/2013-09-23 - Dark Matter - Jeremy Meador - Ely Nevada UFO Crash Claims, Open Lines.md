@@ -449,7 +449,25 @@ And the one that was sighted in Utah-that was at about 10:30 in the morning, rig
 Yeah, the military from Hill Air Force Base actually reported that it was at 10:30 in the morning. Their time is when they had initially seen the thing on fire.
 
 [00:53:11] Art Bell:  
-Okay. Well, we may have had our own Roswell here. Is that? Yeah. Is that what you conclude after all your investigation? Do you conclude that what happened here in Nevada and Ely was, in fact, a Roswell for Nevada?
+Okay. Well,
+
+[00:53:13] Jeremy Meador:  
+But, um-
+
+[00:53:14] Art Bell:  
+We may have
+
+[00:53:15] Jeremy Meador:  
+So-
+
+[00:53:15] Art Bell:  
+Had our own Roswell here.
+
+[00:53:17] Jeremy Meador:  
+So, two UFO crash sites.
+
+[00:53:18] Art Bell:  
+Is that- Yeah. Is that what you conclude after all your investigation? Do you conclude that what happened here in Nevada and Ely was, in fact, a Roswell for Nevada?
 
 [00:53:33] Jeremy Meador:  
 Definitely. I have stories of alien bodies from the southern crash site, but the northern one, I don't have any stories of bodies up to there.
@@ -2234,16 +2252,22 @@ Well, what happened to me was when I was a kid, I used to go to bed at night and
 Wow! I've never heard that before. I've never heard it. So, so you were able to actually have a dream every night, and then the next day recognize that dream, and you could either go along with it or change something.
 
 [03:12:18] Caller 21:  
-Right? Yeah. Yeah.
+Right. Yeah. Yeah, and I even-
 
 [03:12:20] Art Bell:  
 How cool is that?
 
 [03:12:21] Caller 21:  
-Well, it was scary to me, but I even proved it one time to my parents. I got up that morning, and my father was religious about watching the morning news, and and I got up and early that morning, and was telling them about somebody had died, and they were bringing his coffin off the plane, and it had the American flag on it. Right,
+Well, it was scary to me, but I even proved it one time to my parents. I got up that morning, and my father was religious about watching the morning news,
+
+[03:12:33] Art Bell:  
+Uh-huh.
+
+[03:12:33] Caller 21:  
+And I got up early that morning, and was telling them about somebody had died, and they were bringing his coffin off the plane, and it had the American flag on it, and-
 
 [03:12:52] Art Bell:  
-Right.
+Right. Right.
 
 [03:12:52] Caller 21:  
 And I don't even remember who it was that died. It was a senator or something. And they, you know, as they were watching the news, hear it come on, and they started showing them all the events that I just told them about. And they, I remember them looking at each other and just in you know like, what do we probably

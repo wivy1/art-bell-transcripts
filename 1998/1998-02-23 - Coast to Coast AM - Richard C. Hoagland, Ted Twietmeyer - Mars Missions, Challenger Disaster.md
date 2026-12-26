@@ -647,7 +647,25 @@ John Holliman. John Holliman at CNN in Atlanta, area code four zero four, six ei
 Okay, this is something everybody can do.
 
 [00:39:44] Richard C. Hoagland:  
-It's not only something they can, it's something they should. Should I agree with you? You and I have done hundreds of hours, and there's a lot of critics and a lot of attacks that claim that I'm not being scientific, that we're making stuff up. The idea that you have the pivotal opportunity of once in a lifetime to test a theory that goes to the heart of the reason for the existence of NASA itself, the search for life anywhere out there, and you turn the camera off because you cannot look, to me is unconscionable.
+It's not only something they can, it's something they should.
+
+[00:39:47] Art Bell:  
+Should. I agree with you.
+
+[00:39:48] Richard C. Hoagland:  
+You and I have done hundreds of hours, and there's a lot of critics and a lot of attacks that claim that I'm not being scientific, that we're making stuff up. The idea that you have the pivotal opportunity of once in a lifetime to test a theory that goes to the heart of the reason for the existence of NASA itself,
+
+[00:40:07] Art Bell:  
+I agree.
+
+[00:40:07] Richard C. Hoagland:  
+The search for life anywhere out there,
+
+[00:40:10] Art Bell:  
+I agree.
+
+[00:40:11] Richard C. Hoagland:  
+And you turn the camera off because you cannot look, to me is unconscionable.
 
 [00:40:17] Art Bell:  
 It is. It is.
@@ -1514,10 +1532,13 @@ I'm not on my website tonight because my office is next door, but I check your w
 All right. Well, if you have a question for Richard,
 
 [02:01:05] Caller 1 (June):  
-Well, my question to Richard is, you know, I'm not real sophisticated on the UFO and all the rest of the alien whatever is out there outside of this planet. But I'm 55 now, and I have never seen a time, you know, when the government, the military, NASA, any of it, has ever been truthful with the people. Why should they be any different
+Well, my question to Richard is, you know, I'm not real sophisticated on the UFO and all the rest of the alien whatever is out there outside of this planet. But I'm 55 now, and I have never seen a time, you know, when the government, the military, NASA, any of it, has ever been truthful with the people. Why should they be any different now?
+
+[02:01:29] Art Bell:  
+Hmm.
 
 [02:01:29] Richard C. Hoagland:  
-Depends on whether we care enough. Remember Ben Franklin after the Constitutional Convention, 250 some years ago, when someone asked him, I believe it was a woman, and she said, "Mr. Franklin, what kind of a government do we have?" And he said, "Madam, a republic if you can keep it." The reason we're in this terrible predicament on all fronts, from Iraq to you know presidential problems to the congressional problems we all know about, to huge black budgets without accountability, to runaway military-industrial complex, which General Eisenhower, President Eisenhower warned us against 30 years ago,
+It all depends on whether we care enough. Remember Ben Franklin after the Constitutional Convention, 250 some years ago, when someone asked him, I believe it was a woman, and she said, "Mr. Franklin, what kind of a government do we have?" And he said, "Madam, a republic if you can keep it." The reason we're in this terrible predicament on all fronts, from Iraq to you know presidential problems to the congressional problems we all know about, to huge black budgets without accountability, to runaway military-industrial complex, which General Eisenhower, President Eisenhower warned us against 30 years ago,
 
 [02:02:09] Art Bell:  
 Sure did.

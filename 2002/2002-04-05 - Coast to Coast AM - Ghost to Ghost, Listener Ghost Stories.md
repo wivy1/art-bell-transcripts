@@ -1096,13 +1096,37 @@ That's the best way for me to describe this thing because your eyes will gradual
 That's correct.
 
 [01:43:52] Caller 9 (Mark):  
-And so I thought I see something really. It was like a black void. Is the best way I could describe it. Okay. It was no no no dimensions. It was just a black void. Yep. It was about where somebody's head would be. That high up on the door. And I remember squinting my eyes and opening them again and thinking, you know, what that What the heck is that?
+And so I thought I see something really. It was like a black void, is the best way I could describe it.
+
+[01:43:59] Art Bell:  
+Okay.
+
+[01:44:00] Caller 9 (Mark):  
+It was no, no, no dimensions. It was just a black void.
+
+[01:44:03] Art Bell:  
+Yep.
+
+[01:44:04] Caller 9 (Mark):  
+It was about where somebody's head would be. That high up on the door. And I remember squinting my eyes and opening them again and thinking, you know, what that What the heck is that?
 
 [01:44:16] Art Bell:  
 Sure.
 
 [01:44:16] Caller 9 (Mark):  
-And I'm looking, and it starts coming through a little bit more. And what it was this thing's head, okay. And it was it poked its head through just a little bit. And on the side of its head, I saw on the side of its head, I could see like again blacker than black wispy arms coming through, like the hands were being extended, and they were coming through the side, you know, from the side of the head. Oh. And the head comes in farther, and it looks around in the room, and I'm and the whole time I'm thinking, am I just you know, am I seeing things? Am I imagining this? Yeah. And the more and more I look at it, I'm getting scarier and scarier, and I it's taking on a form. And my sister's asleep, and I'm just I'm getting scared to death seeing this thing and it's and it finally comes through the door, floats through the door all the way. I could see it was smooth shaped, meaning it didn't look like it had wild hair or anything. It was completely black, but the head was round, like they like a mannequins would be. And I remember seeing arms and a torso. You know, I'm peeking through my covers. I got my covers probably like up to my nose at this point. You know, looking at this thing and the way I'll never forget the way it moved. It was like a burglar was like he would move like you if he was tiptoeing. He was it was very like almost stalking the room with his head crouched down and the arms were kind up in the air, and the arms there were really no hands. It just kind of ended in long tendrils.
+And I'm looking, and it starts coming through a little bit more. And what it was this thing's head, okay. And it was it poked its head through just a little bit. And on the side of its head, I saw on the side of its head, I could see like again blacker than black wispy arms coming through, like the hands were being extended, and they were coming through the side, you know, from the side of the head.
+
+[01:44:41] Art Bell:  
+Uh-huh.
+
+[01:44:41] Caller 9 (Mark):  
+And the head comes in farther, and it looks around in the room, and I'm and the whole time I'm thinking, am I just you know, am I seeing things? Am I imagining this?
+
+[01:44:50] Art Bell:  
+Yeah.
+
+[01:44:50] Caller 9 (Mark):  
+And the more and more I look at it, I'm getting scareder and scareder, and it's taking on a form. And my sister's asleep, and I'm just I'm getting scared to death seeing this thing and it's and it finally comes through the door, floats through the door all the way. I could see it was smooth shaped, meaning it didn't look like it had wild hair or anything. It was completely black, but the head was round, like they like a mannequins would be. And I remember seeing arms and a torso. You know, I'm peeking through my covers. I got my covers probably like up to my nose at this point. You know, looking at this thing and the way I'll never forget the way it moved. It was like a burglar was like he would move like you if he was tiptoeing. He was it was very like almost stalking the room with his head crouched down and the arms were kind up in the air, and the arms there were really no hands. It just kind of ended in long tendrils.
 
 [01:45:50] Art Bell:  
 Long tendrils. This sounds classically like a shadow person story.
@@ -2284,13 +2308,31 @@ I'll tell you. Get real quick to the point. I was with a friend, and to tell you
 Sure.
 
 [03:33:57] Caller 23:  
-And we're going up there. It's dark, and it's only moonlight. We go. We finally make it up to the top of the hill, and I tell my friend he's driving. I say, slow down. There's a guy up here. Look. And you're thinking, we're thinking, what the heck's the guy doing on top of this hill? You know, the hill no one's really supposed to be on. There's no one up there but trees. Right. And we slow down, and you know, we see one guy standing there, and we're both there, so it's two of us against one. So we're not scared to go up to the guy. So we drive up to it, and he pulls up to him, and I'm telling, I'm asking him, well, what's going on? What's he standing there for? Right. And his head's blocking the view of the guy standing there, and I look at him. His eyes are bugged out, and he's not talking to me. And I move forward to look around his head, and I swear to God, there's a guy standing there looking in the direction that we were heading, just frozen there. And I could see he's wearing clothes from the forties in a sort of transparent. I'm not kidding. It was bluish color, and I can see what scared me is I can see this damn tree through him. I'm like, oh my god!
+And we're going up there. It's dark, and it's only moonlight. We go. We finally make it up to the top of the hill, and I tell my friend he's driving. I say, slow down. There's a guy up here. Look. And you're thinking, we're thinking, what the heck's the guy doing on top of this hill? You know, the hill no one's really supposed to be on. There's no one up there but trees.
+
+[03:34:12] Art Bell:  
+Right.
+
+[03:34:13] Caller 23:  
+And we slow down, and you know, we see one guy standing there, and we're both there, so it's two of us against one. So we're not scared to go up to the guy. So we drive up to it, and he pulls up to him, and I'm telling, I'm asking him, well, what's going on? What's he standing there for?
+
+[03:34:27] Art Bell:  
+Right.
+
+[03:34:28] Caller 23:  
+And his head's blocking the view of the guy standing there, and I look at him. His eyes are bugged out, and he's not talking to me. And I move forward to look around his head, and I swear to God, there's a guy standing there looking in the direction that we were heading, just frozen there. And I could see he's wearing clothes from the forties in a sort of transparent. I'm not kidding. It was bluish color, and I can see what scared me is I can see this damn tree through him. I'm like, oh my god!
 
 [03:34:51] Art Bell:  
 You could see a tree through this.
 
 [03:34:55] Caller 23:  
-This person, I went. What didn't freak me out is the bluest haze it looked like. But you could see the definition of his clothes. I used to look at Sears catalogs, you know, the old ones like thirties and forties.
+This person, I went. What didn't freak me out is the bluish haze it looked like.
+
+[03:34:59] Art Bell:  
+Yeah.
+
+[03:34:59] Caller 23:  
+But you could see the definition of his clothes. I used to look at Sears catalogs, you know, the old ones like thirties and forties.
 
 [03:35:05] Art Bell:  
 Yes, yes.

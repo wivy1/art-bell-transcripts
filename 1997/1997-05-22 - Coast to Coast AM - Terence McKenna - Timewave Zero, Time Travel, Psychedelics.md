@@ -59,10 +59,22 @@ That's right, and a dramatic one.
 Yeah, and a dramatic one as well. That's right. All right. You have a theory about time. Time actually, Terence, is one of my favorite all-time topics. So before we launch into what you think about time, tell me what you think time is. In other words, is time our invention or is time a real thing that we? I mean, I realize we're measuring it, but in the cosmic scheme of things, is there really time?
 
 [00:05:55] Terence McKenna:  
-Yeah, I mean, you give me a perfect entree to launch into this thing. See, in the West, we have inherited from Newton what is called the idea of pure duration, which is simply that time is sort of a place where things are placed so that they don't all happen at once. In other words, it's viewed as qualityless. It's a it's an abstraction. In fact, I think when we carry out a complete analysis of time, what we're going to discover is that, like matter, time is composed of elemental, discrete types. You know, all matter, organic and inorganic, is composed of 104, 108 elements. There's argument. Time, on the other hand, is thought to be this featureless, qualityless medium. But in fact, as we experience it as living, feeling creatures, time has qualities. There are times where everything seems to go right, and everything seems to go wrong. That's true. That's so I.
+Yeah, I mean, you give me a perfect entree to launch into this thing. See, in the West, we have inherited from Newton what is called the idea of pure duration, which is simply that time is sort of a place where things are placed so that they don't all happen at once. In other words, it's viewed as qualityless. It's a it's an abstraction. In fact, I think when we carry out a complete analysis of time, what we're going to discover is that, like matter, time is composed of elemental, discrete types. You know, all matter, organic and inorganic, is composed of 104, 108 elements. There's argument. Time, on the other hand, is thought to be this featureless, qualityless medium. But in fact, as we experience it as living, feeling creatures, time has qualities. There are times where everything seems to go right, and everything seems to go wrong.
+
+[00:07:13] Art Bell:  
+That's true.
+
+[00:07:14] Terence McKenna:  
+And so I-
 
 [00:07:16] Art Bell:  
-Terence, that's absolutely true. I've wondered about that all my life. There are periods of time where, in effect, you can do no wrong, and other periods of time where you can do no right, no matter what you do.
+Terence, that's absolutely true. I've wondered about that all my life. There are periods of time where, in effect, you can do no wrong,
+
+[00:07:26] Terence McKenna:  
+That's right.
+
+[00:07:26] Art Bell:  
+And other periods of time where you can do no right, no matter what you do.
 
 [00:07:31] Terence McKenna:  
 Well, so in looking at this, I created a vocabulary. Actually, I borrowed it from Alfred North Whitehead. But I think I'm on to something, which science has missed, and it's this: it's that the universe, or a human life, or an empire, or an ecosystem, any large scale or small scale process can be looked upon as a kind of a dynamic struggle between two qualities, which I call habit and novelty, and I think they're pretty self explanatory.

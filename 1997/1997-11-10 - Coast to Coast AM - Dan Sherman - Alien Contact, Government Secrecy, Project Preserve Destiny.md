@@ -13,8 +13,8 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 [00:04:28] Dan Sherman:  
 Hi, Art. Thanks for having me.
 
-[00:04:31] Art Bell:  
-You know, what I just read about you and what you have done is pretty incredible stuff. You, you're telling us. Let me just ask you up front that I read this correctly. That you had direct contact with aliens. With regard to your time in the Air Force, you actually worked in a program in contact with aliens, right?
+[00:04:29] Art Bell:  
+You bet. Dan, this, you know, what I just read about you and what you have done is pretty incredible stuff. You, you're telling us. Let me just ask you up front that I read this correctly. That you had direct contact with aliens. With regard to your time in the Air Force, you actually worked in a program in contact with aliens, right?
 
 [00:04:59] Dan Sherman:  
 Yes, I did. It's called Project Preserve Destiny.
@@ -665,10 +665,16 @@ An example of the numbers?
 No, no, of the ideas.
 
 [00:58:13] Dan Sherman:  
-Well, I'm not exactly sure what you're asking. Of course, you know, an idea is a very ambiguous concept. You really can't explain an idea. The explanation of it is always in a language, correct? I mean, if I were
+Well, I'm not exactly sure what you're asking. Of course, you know, an idea is a very ambiguous concept. You really can't explain an idea. The explanation of it is always in a language, correct? I mean,
+
+[00:58:28] Art Bell:  
+Yes.
+
+[00:58:28] Dan Sherman:  
+If I were to express to you an idea-
 
 [00:58:29] Art Bell:  
-Words, yes.
+It would be in words, yes.
 
 [00:58:32] Dan Sherman:  
 Yes, they would be in words, whether that be in English or Mexican or whatever. You would describe it in a word or a language. My challenge all the time was to receive this intuitive communications and then translate that communication into the language of us, you know, the English language and put it into the screen. Now, I would receive.
@@ -2044,8 +2050,8 @@ And your guest with the HAARP information the other night, some of this sounds a
 [02:53:52] Dan Sherman:  
 Mhm. You know, people have brought up the HAARP issue, and I actually I wasn't even familiar with it until people started bringing it up in relation to what I experienced, you know, there are so many different projects in the military having to do with electromagnetic stuff, you know, weapons and sonar finders, so to speak, you know, electromagnetic searching type of technology. I mean, there's just a ton of stuff out there, and whether it's correlated with what I did in the gray project, I have absolutely no idea. Now, I can conjecture on the noise cancellation thing because I kind of saw the or discovered the relationship there, at least location wise. But other than that, I have no idea.
 
-[02:54:46] Art Bell:  
-What made you follow that van?
+[02:54:44] Art Bell:  
+All right. What made you follow that van?
 
 [02:54:48] Dan Sherman:  
 Oh, extreme curiosity. I mean, wouldn't you? I actually, I was exiting off of the highway there, going to the hotel, and I came up to the light, and I there was two lanes there, and I was turning right, and over on the left lane there was a van, and it was a white van, and I kind of it just right out of the corner of my eye, kind of I just noticed it, and I thought, and I looked at it again, I thought, you know, that looks an awful lot like, but no, it can't be. There's just no way. But I my eyes, you know, were looking at it, and I kind of went down to the, well, I found the bumper, and I saw the dent there. Oh yes, yes, yes. And I just completely freaked. I was like, "Wow, okay, I got to go follow this. I got to go follow it." And but then I start thinking, "Well, wait a minute. What if it's the captain's van?" And because there were no external markings or anything like that, it was just a white van. And I can't even remember what the license plates were. I think I was too excited about it. But so I kind of questioned. You know, we were sitting there at the stoplight and we weren't going, so I was kind of questioning. Well, should I follow it? Should I not? Should I follow? So I said, "Yeah, of course I'm going to follow it. I can't pass this up." So I followed it and I followed it to the company that I was telling you about earlier.

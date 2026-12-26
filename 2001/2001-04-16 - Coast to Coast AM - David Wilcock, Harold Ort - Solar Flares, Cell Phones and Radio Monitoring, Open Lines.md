@@ -836,7 +836,13 @@ I've seen them on the internet.
 On the internet.
 
 [00:56:43] Harold Ort:  
-I've seen. Yeah, I've seen. But again, remember, you'll also see in chat groups and news groups, you'll see things. And again, everything isn't always what it seems. Buyer beware. But yeah, they're out there. It's like a scanner. You can get a scanner from, you know, from Canada and elsewhere with cell frequencies included. I mean, that's a fact.
+I've seen. Yeah, I've seen. But again, remember, you'll also see in chat groups and news groups, you'll see things. And again, everything isn't always what it seems. Buyer beware. But yeah, they're there.
+
+[00:56:56] Art Bell:  
+That's true.
+
+[00:56:56] Harold Ort:  
+They're out there. It's like a scanner. You can get a scanner from, you know, from Canada and elsewhere with cell frequencies included. I mean, that's a fact.
 
 [00:57:04] Art Bell:  
 In other words,
@@ -1184,7 +1190,7 @@ Oh yeah.
 I mean, here we've got rolling blackouts in California. Yep. Maybe in New York this summer. God knows what's going to happen to California when people turn on the air conditioners in the summer. I mean, it is a mess. So I'm a big proponent of solar energy. What do you say about it?
 
 [01:14:54] Harold Ort:  
-Oh, I too, and I'm more so. The more folks I talk to, whether it's Siemens or Kyocera. Even the retailers, we have to start jumping on this bandwagon. And I don't want to get very political with Al Gore being right over George W. You know, and all this, but solar energy is really the way to go. It's relatively inexpensive. My understanding is for a typical suburban home, $35,000. I know that's a lot. There could be tax credits for this. You could outfit your entire home. You could be off of the grid for $30,000.
+Oh, I too, and I'm more so. The more folks I talk to, whether it's Siemens or Kyocera. Even the retailers, we have to start jumping on this bandwagon. And I don't want to get very political with Al Gore being right over George W. You know, and all this, but solar energy is really the way to go. It's relatively inexpensive. My understanding is for a typical suburban home, $30,000, $35,000. I know that's a lot. There could be tax credits for this. You could outfit your entire home. You could be off of the grid for $30,000.
 
 [01:15:31] Art Bell:  
 Yep. Actually, the state of California will pay half of it.
