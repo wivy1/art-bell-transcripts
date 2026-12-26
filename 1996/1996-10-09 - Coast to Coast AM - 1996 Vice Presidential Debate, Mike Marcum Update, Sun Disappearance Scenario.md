@@ -817,19 +817,19 @@ On the belly too?
 Well, he rolls over and sort of gives me his belly, but not. He hasn't gone over on his back yet and spread all fours and said, "Go ahead, get the belly," you know. But we're getting close.
 
 [01:11:46] Caller 12 (Claude):  
-Oh, he is gorgeous! I subscribe to your newsletter. My name is Claude. I'm calling from Lost Wages.
+Oh, he is gorgeous! I subscribe to your newsletter. My name is Claude. I'm calling from Las- uh, Lost Wages.
 
 [01:11:54] Art Bell:  
 Ah, oh, from Las Vegas.
 
 [01:11:56] Caller 12 (Claude):  
-Yes,
+Yes.
 
 [01:11:56] Art Bell:  
 Yes, yes, Claude. Well, I took that-that's a very recent photograph of Comet. And when we first got him, he was utterly emaciated, of course.
 
 [01:12:04] Caller 12 (Claude):  
-Right,
+Right. That's what you said.
 
 [01:12:04] Art Bell:  
 But we put a lot of weight on that little guy.

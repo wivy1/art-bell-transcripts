@@ -2486,28 +2486,49 @@ Yeah, but the last good example of that was World War II, and arguably, it's bee
 Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and spend their money and devote their time for no good reason. I mean, you know, it's money. It's money.
 
 [02:21:36] Art Bell:  
-Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but
+Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe-
+
+[02:21:43] Caller 35 (Leonard):  
+It sells, Art.
+
+[02:21:43] Art Bell:  
+It seems like money is at the bottom of most stuff, but-
 
 [02:21:46] Caller 35 (Leonard):  
-It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
+It sells, Art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the blood and guts that will have to be spilled as a result of that philosophy that he's expounding-
+
+[02:22:39] Art Bell:  
+I know.
+
+[02:22:40] Caller 35 (Leonard):  
+He'll change his mind. He'll have a different idea.
 
 [02:22:44] Art Bell:  
-Yeah,
+Yeah, only-
 
 [02:22:44] Caller 35 (Leonard):  
-Only. But it'll be too late.
+But it'll be too late.
 
 [02:22:45] Art Bell:  
-Yeah, that's what I was going to say. By then, it's going to be too late. Thank you very much for the call, sir. Way too late. East of the Rockies, you're on the Air.
+Yeah, that's what I was going to say. By then, it's going to be too late. Thank you very much for the call, sir. Way too late.
+
+[02:23:11] Art Bell:  
+East of the Rockies, you're on the air.
 
 [02:23:13] Caller 37 (Joe):  
-Hi, York.
+Hiya, Art.
 
 [02:23:14] Art Bell:  
 Hello.
 
 [02:23:14] Caller 37 (Joe):  
-Yes,
+Joe.
+
+[02:23:15] Art Bell:  
+Yes.
+
+[02:23:15] Caller 37 (Joe):  
+Joe.
 
 [02:23:15] Art Bell:  
 Yes, Joe. Yes.

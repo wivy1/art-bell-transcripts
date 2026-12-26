@@ -623,7 +623,19 @@ Doctor. How do we even get evidence of what goes on in an exorcism, for example,
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
 
-I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
+I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about-
+
+[00:42:45] Art Bell:  
+Mm.
+
+[00:42:45] James R. Lewis:  
+That, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual.
+
+[00:42:53] Art Bell:  
+Really?
+
+[00:42:54] James R. Lewis:  
+Really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
 
 [00:43:29] Art Bell:  
 All right. Ah, My mother's husband, my stepdad,
@@ -632,13 +644,19 @@ All right. Ah, My mother's husband, my stepdad,
 Yeah,
 
 [00:43:34] Art Bell:  
-Married for 30 years, died within the week.
+Marriage of 30 years, died within the week.
 
 [00:43:38] James R. Lewis:  
-Yeah,
+Yeah.
 
 [00:43:38] Art Bell:  
-Within this week. In fact she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
+Within this week. Perhaps she's listening right now.
+
+[00:43:40] James R. Lewis:  
+Yeah.
+
+[00:43:41] Art Bell:  
+And I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
 
 [00:43:50] James R. Lewis:  
 Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they're dead or shortly thereafter.

@@ -1168,16 +1168,16 @@ We talked then about the bioelectrifier, and I should imagine that because of th
 The results that I've heard and that I've seen have been absolutely. I haven't not heard of any failure yet. Let's put it that way. I've heard of a lot of successes, and I've heard of no failures.
 
 [01:14:12] Art Bell:  
-Successes meaning-
+Successes meaning people who are-
 
 [01:14:13] Wayne Green:  
-People meaning they are back to full health again.
+Meaning they- they are back to full health again.
 
 [01:14:17] Art Bell:  
-All right,
+All right.
 
 [01:14:18] Wayne Green:  
-T cells rebuilt.
+With their T cells rebuilt.
 
 [01:14:19] Art Bell:  
 All right, Bob Beck sent me one.
@@ -3305,22 +3305,31 @@ All right. So basically, then your argument is, if it's done properly, it's safe
 Absolutely. And the reason, well, like I said earlier, the reason why we use mercury as an amalgam, a metal mix, is that it is durable and it is strong. And if you have ceramic, plastic, epoxy, plastic fillings, you're going to be coming back more and more, and people don't want to go to the dentist more.
 
 [02:50:13] Art Bell:  
-Oh.
+Oh, that's the truth.
 
 [02:50:13] Caller 10:  
-You do something that will last.
+So you do something that will last.
+
+[02:50:15] Wayne Green:  
+Mm-hmm.
 
 [02:50:16] Art Bell:  
-All right, I appreciate the call, sir. Thank you. Now, Wayne, maybe he's right about that. I mean, if it's sealed, if it's done properly,
+All right, I appreciate the call, sir. Thank you. Now, Wayne-
+
+[02:50:19] Wayne Green:  
+Yeah.
+
+[02:50:19] Art Bell:  
+Maybe he's right about that. I mean, if it's sealed, if it's done properly-
 
 [02:50:23] Wayne Green:  
-I if he will read Meinig's book and then come on the phone and say that he disagrees with him, I'll be more convinced.
+I- if he will read Meinig's book and then come on the phone and say that he disagrees with him, I'll be more convinced.
 
 [02:50:32] Art Bell:  
-All right,
+All right.
 
 [02:50:32] Wayne Green:  
-I think he hasn't done his homework.
+But I think he hasn't done his homework.
 
 [02:50:34] Art Bell:  
 Okay, Wildcard Line, you're on the air. Hello.

@@ -1124,7 +1124,7 @@ Yes, sir.
 Before I go on to what I wanted to tell you about, something that happened to me recently. You mentioned that you are heard in South America, and I'm wondering if there's any way I can pick you up in Trinidad.
 
 [01:18:53] Art Bell:  
-Yes,
+Yes, uh-
 
 [01:18:53] Caller 10 (John):  
 Is that a shortwave station?
@@ -1136,7 +1136,10 @@ No, no, no, no, no. Try 1200 on the dial from San Antonio. It just goes firing d
 Okay, 1200 on the dial.
 
 [01:19:04] Art Bell:  
-Yes, sir. Give that a try.
+Yes, sir.
+
+[01:19:04] Caller 10 (John):  
+I'll give that a try.
 
 [01:19:05] Caller 10 (John):  
 Okay, the reason I'm calling you, I'm captain of a seismic survey vessel. We've been doing some seismic work off the east coast of Trinidad.

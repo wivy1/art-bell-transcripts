@@ -1302,19 +1302,31 @@ Okay, pardon. As far as joining parts together, I have no idea. The descriptions
 Maybe there's some way to chemically bond it. I don't know, but I've never heard anything about how parts were joined together.
 
 [01:39:02] Caller 14:  
-Don, I don't want to hold any other callers up, but I'll give you a hint.
+Don, I don't want to hold any other-
+
+[01:39:04] Don Berliner:  
+Yeah.
+
+[01:39:04] Caller 14:  
+Callers up, but I'll give you a hint.
 
 [01:39:06] Don Berliner:  
-Yeah,
+Yeah.
 
 [01:39:06] Caller 14:  
-How about optically?
+How about, uh, optically?
 
 [01:39:08] Don Berliner:  
 I don't know how that would work.
 
 [01:39:10] Caller 14:  
-It works good. The other thing is the other question I had is on when the government builds a new aircraft, what happens? They build a simulator alongside it, right?
+It works.
+
+[01:39:11] Don Berliner:  
+Good.
+
+[01:39:11] Caller 14:  
+The other thing is- the other question I had is on- when- if the government builds a new aircraft, what happens? They build a simulator alongside it, right?
 
 [01:39:21] Don Berliner:  
 Frequently.

@@ -622,28 +622,28 @@ Lay them out. What are they?
 Well, the trumpets, as we've been discussing them.
 
 [00:50:16] Art Bell:  
-Why no? But I said, "Well, the trumpets have begun to blow," and you said, "No, no, no, no."
+Well, I know, but you’re- I said, "Well, the trumpets have begun to blow," and you said, "No, no. Not yet."
 
 [00:50:20] Larry Wilson:  
-The trumpets have not yet begun to blow.
+No, no, the trumpets have not yet begun to blow.
 
 [00:50:22] Art Bell:  
-Well, then, okay, then what
+Well, then, okay, then what is-
 
 [00:50:24] Larry Wilson:  
-Is the asteroid impacts and the meteoric firestorm and the volcano eruptions that are predicted has not begun? Those events have not yet taken place. They are yet future in the near future, oncoming future,
+The asteroid impacts and the meteoric firestorm and the volcano eruptions that are predicted has not begun. No, those events have not yet taken place. They are yet future, in the near future- oncoming future.
 
 [00:50:38] Art Bell:  
 Prior to the comets.
 
 [00:50:40] Larry Wilson:  
-Yes,
+Yes.
 
 [00:50:41] Art Bell:  
-The very the very near future.
+The ver- the very near future.
 
 [00:50:43] Larry Wilson:  
-Yes,
+Yes.
 
 [00:50:44] Art Bell:  
 And what it was, okay, so this caller's point was almost, "Why worry? Be happy."

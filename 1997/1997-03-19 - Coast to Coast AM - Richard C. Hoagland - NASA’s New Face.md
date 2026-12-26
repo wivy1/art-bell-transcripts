@@ -215,13 +215,13 @@ Right.
 That delicate balance has gone on for literally millions, if not hundreds of millions of years, until a technological civilization at our point in time in the planet evolved to create chlorofluorohydrocarbons, which is a chemistry that easily produces a molecule that does not exist in nature. That when it is released into the air from air conditioners and spray cans and you know sprayed Teflon and Pam and you know hair sprays for people who want to keep their hair in place, it floats up in the atmosphere until it is broken apart by sunlight and releases primarily the chlorine, which then goes the rest of the way to the stratosphere troposphere boundary and busily attacks, viciously attacks, assiduously attacks the ozone by combining with it, reducing ozone back to oxygen and a chlorine and oxygen atom. I forget, you know, the chemistry term for that. The point is that the more chlorofluorohydrocarbons we produce through the industrial process, the more we have been eating away at the protective shielding layer that keeps all life present on this planet.
 
 [00:22:16] Art Bell:  
-All right,
+All right, hold, hold-
 
 [00:22:16] Richard C. Hoagland:  
-Hold and unscreened from mutations.
+And, and unscreened from muta- from mutations.
 
 [00:22:19] Art Bell:  
-All right, hold that thought. We'll pick up right there when we come back. All right, everybody, we're going to break here at the bottom of the hour. My guest is Richard C. Hoagland, advisor to NASA, science advisor to Walter Walter Cronkite, Daddy, and the winner of the Ingström Science Award. And tonight we will discuss many, many things. Stay right where you are.
+All right, hold that thought. We'll pick up right there when we come back. All right, everybody, we're going to break here at the bottom of the hour. My guest is Richard C. Hoagland, advisor to NASA, science advisor to Walter C.- uh, Walter Cronkite, Daddy, and the winner of the Ingström Science Award. And tonight we will discuss many, many things. Stay right where you are.
 
 [00:22:54] Unknown Speaker 2 (recording):  
 1500 KSTP.

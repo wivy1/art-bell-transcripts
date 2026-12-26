@@ -3431,13 +3431,13 @@ This is Curtis.
 Yes, Curtis.
 
 [02:14:20] Caller 45 (Curtis):  
-Nuclear bomb. That's a shame. If you think about how deep we were all talking, I get nervous on this one. Talking last night, we were all talking really deep about what he was about creating things.
+Nuclear bomb. That's a shame. If you think about how deep we were all talking- I get nervous on the phone. Talking last night, we were all talking really deep about what he was- about creating things.
 
 [02:14:34] Art Bell:  
-Yes,
+Yes.
 
 [02:14:35] Caller 45 (Curtis):  
-And all of that.
+And all of that. It's a shame-
 
 [02:14:36] Art Bell:  
 One of the things you could create would be a completely constructed nuclear bomb with weapons-grade plutonium in place. Think about that.

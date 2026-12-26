@@ -2885,7 +2885,13 @@ Depend on me having Harry Browne on again. I don't know. I'll have him on again.
 I just got the literature in the mail there from the party, and you know we need to encourage everybody to get involved.
 
 [04:06:18] Art Bell:  
-Yeah, I will always have Harry Browne on again. Okay. Have a good night, partner. You too. Take care. West of the Rockies, you're on the air. Good morning.
+Yeah, I will always have Harry Browne on again. Okay.
+
+[04:06:22] Caller 25 (Neil):  
+Have a good night, partner.
+
+[04:06:23] Art Bell:  
+You too. Take care. West of the Rockies, you're on the air. Good morning.
 
 [04:06:27] Caller 26:  
 Yeah, how you doing?
@@ -2894,16 +2900,22 @@ Yeah, how you doing?
 I'm doing fine.
 
 [04:06:29] Caller 26:  
-Yeah, I did actually like the great Gabriel last night was a little better than this purifier guy called in right now. Yeah, I thought the purifier was sort of rambling a bit. Yeah, but the horn that you played at the end of the end of their talk was well at the top of the hour, it kind of helped the Gabriel aspect.
+Yeah, I did actually like the great Gabriel last night was a little better than this purifier guy called in right now.
+
+[04:06:35] Art Bell:  
+Yeah, I thought the purifier was sort of rambling a bit.
+
+[04:06:40] Caller 26:  
+Yeah, but the horn that you played at the end of the end of their talk was well at the top of the hour, it kind of helped the Gabriel aspect.
 
 [04:06:47] Art Bell:  
 Well, I worked very hard on that horn.
 
 [04:06:51] Caller 26:  
-Yeah,
+Yeah, well-
 
 [04:06:51] Art Bell:  
-I'm not kidding. I searched long and hard to come up with what I thought would be Gabriel's horn, and that sounds just like I imagine Gabriel's horn will sound.
+I'm not- I'm not kidding. I searched long and hard to come up with what I thought would be Gabriel's horn, and that sounds just like I imagine Gabriel's horn will sound.
 
 [04:07:03] Caller 26:  
 Yeah, no, it kind of sounds like the Jesus Christ Superstar movie they play that horn in there.

@@ -2353,10 +2353,10 @@ Okay.
 Northwestern Pennsylvania, 15 miles from where the earthquake was.
 
 [04:26:39] Sean David Morton:  
-Yeah,
+Yeah, but I- I-
 
 [04:26:39] Caller 14:  
-But the other one would be Aspen, Colorado, in the Roaring Fork Valley.
+The other one- the other one would be Aspen, Colorado, in the Roaring Fork Valley.
 
 [04:26:43] Sean David Morton:  
 Mm-hmm.
@@ -2365,10 +2365,22 @@ Mm-hmm.
 And the other one would be Missoula, Montana, and the Deer Lodge Valley.
 
 [04:26:50] Sean David Morton:  
-Most of the major earth changes that are going to affect the United States, and when I say earth changes, it's partly political, but it's also part planetary, are going to hit the East Coast and the South first. It's my belief that the consciousness and stuff, and obviously psychics on the East Coast say California is going to fall in the ocean, and psychics on the West Coast say that, you know, the East Coast is going to fall into the ocean. But it's going to be, I mean, there's going to be some fracturing, some fairly bad quakes in the Pennsylvania, New York area.
+Most of the- most of the major earth changes that are going to affect the United States, and when I say earth changes, it's partly political, but it's also part planetary, are going to hit the East Coast and the South first.
+
+[04:27:09] Caller 14:  
+Mm-hmm.
+
+[04:27:10] Sean David Morton:  
+It's my belief that the consciousness and stuff, and obviously psychics on the East Coast say California is going to fall in the ocean, and psychics on the West Coast say that, you know, the East Coast is going to fall into the ocean. But it's going to be, I mean, there's going to be some fracturing, some fairly bad quakes in the Pennsylvania-
+
+[04:27:23] Caller 14:  
+Mm-hmm.
+
+[04:27:24] Sean David Morton:  
+New York area.
 
 [04:27:25] Caller 14:  
-Yeah,
+Yeah.
 
 [04:27:25] Sean David Morton:  
 Aspen is probably the safest and one of the better places. I think there's people with quite a prosperity consciousness there. I've always said that Colorado is going to be a very big deal.
@@ -2377,13 +2389,34 @@ Aspen is probably the safest and one of the better places. I think there's peopl
 That's where I'm calling from right now.
 
 [04:27:38] Sean David Morton:  
-Okay. Well, I'm giving a talk in Colorado. Actually, I'll be in Boulder, Colorado on November 7th. I'll be talking at the Boulder High School there, in the auditorium on November 7th. It's Saturday, November 7th. So I'll be in Boulder on November 7th.
+Okay. Well, I'm giving a talk in Colorado. Actually, I'll be in Boulder, Colorado on November 7th.
+
+[04:27:43] Caller 14:  
+Excellent.
+
+[04:27:43] Sean David Morton:  
+I'll be talking at the Boulder High School there, in the auditorium-
+
+[04:27:47] Caller 14:  
+Excellent.
+
+[04:27:47] Sean David Morton:  
+On November 7th. It's Saturday, November 7th. So I'll be-
+
+[04:27:49] Caller 14:  
+I'll- I'll be there.
+
+[04:27:50] Sean David Morton:  
+In Boulder on November 7th.
 
 [04:27:52] Caller 14:  
 I'll be there.
 
+[04:27:53] Art Bell:  
+Okay. Good.
+
 [04:27:53] Sean David Morton:  
-Good.
+Colorado Springs-
 
 [04:27:54] Caller 14:  
 What do you see in the way of government coming out of Montana? Missoula specifically.

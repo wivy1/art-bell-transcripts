@@ -888,30 +888,33 @@ No, it is.
 And it brings to mind the possibility that these men are under very elaborate constraints to report what they physically have seen, and what they're attempting to do in terms of pointing fingers at the Roswell incident is to open the back door, because that, in fact, is the more politically and psychologically vulnerable you know area. When you're dealing with real spacecraft and real aliens ostensibly crashing on real estate owned by the United States just a couple or three decades ago, that may be more of a trigger politically to get honesty in the system than basically claiming that there are photographs of alien ruins on the moon.
 
 [01:09:42] Art Bell:  
-All right,
+All right. Bear-
 
 [01:09:42] Richard C. Hoagland:  
-There's nobody home.
+Where there's nobody home.
 
 [01:09:43] Art Bell:  
-Bearing in mind, Richard, we've got a lot of new listeners. I know this is like throwing red meat to a pit bull, but could you please give us the short version of what hyperdimensional physics?
+Bearing in mind, Richard, we've got a lot of new listeners. I know this is like throwing red meat to a pit bull, but could you please give us the short version of what hyperdimensional-
 
-[01:09:54] Richard C. Hoagland:  
-Yeah, I know.
+[01:09:53] Richard C. Hoagland:  
+Oh, my-
 
-[01:09:56] Art Bell:  
-What there has to be a short version to this.
+[01:09:54] Art Bell:  
+Physics- yeah, I know. What- there has to be a short version to this.
 
 [01:09:58] Richard C. Hoagland:  
 There has to be.
 
 [01:09:59] Art Bell:  
-Yeah, there has to be hyperdimensional physics. That stumps a lot of people when they first hear it. They don't know what you're talking about.
+Yeah, there has to be. Hyperdimensional physics, that stumps a lot of people when they first hear it. They don't know what you're talking about.
 
 [01:10:05] Richard C. Hoagland:  
 Well, first of all, physics.
 
 [01:10:07] Art Bell:  
+All right.
+
+[01:10:07] Richard C. Hoagland:  
 What is physics?
 
 [01:10:08] Richard C. Hoagland:  

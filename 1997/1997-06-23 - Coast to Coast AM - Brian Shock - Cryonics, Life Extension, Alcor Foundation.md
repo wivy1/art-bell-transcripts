@@ -197,13 +197,25 @@ That's more or less true. Right now, of course, we're only allowed to work on pe
 Okay, how much of an advantage would that be?
 
 [00:31:44] Brian Shock:  
-It would be a great advantage. Right now, we have to be waiting there at a person's bedside, and we don't know what's going to happen. We don't know when we should have our equipment ready. It may be that a physician is out of the room or not in the hospital.
+It would be a great advantage. Right now, we have to be waiting there at a person's bedside, and we don't know when it's going to happen. We don't know when we should have our equipment ready. It may be that a physician is out of the room or-
+
+[00:31:55] Art Bell:  
+Mm-hmm.
+
+[00:31:56] Brian Shock:  
+Not in the hospital.
 
 [00:31:57] Art Bell:  
-Sure,
+Sure.
 
 [00:31:57] Brian Shock:  
-There can be a terrible delay there. So yeah.
+There can be a terrible delay there.
+
+[00:31:59] Art Bell:  
+So-
+
+[00:32:00] Brian Shock:  
+Yeah.
 
 [00:32:00] Art Bell:  
 So in other words, if I let's say I went to a doctor and I found out I had a brain tumor, and I had I don't know what do they tell you two or three months, six months to live, whatever, and if I were able to legally decide that I wanted to go into cryonic suspension now instead of waiting out the two or three months to die. My chances would be how good?
@@ -930,16 +942,16 @@ I don't know a great deal about that. Although, from what I can infer from the i
 Yes,
 
 [01:37:54] Brian Shock:  
-They are not conscious to any degree at all. As I said, in that condition, brain waves will stop. We know that fairly well, and so for all intents and purposes, there is no brain function, and so probably no conscious.
+They are not conscious to any degree at all. As I said, in that condition, brain waves will stop. We know that fairly well, and so for all intents and purposes, there is no brain function, and so probably no consciousness.
 
 [01:38:07] Art Bell:  
 To that, I respond, good.
 
 [01:38:10] Brian Shock:  
-Yeah,
+Yeah. I agree.
 
-[01:38:10] Art Bell:  
-I agree. One other horrid little thing that I've always wondered about. Maybe you can answer it. Probably you can't. In the old days of guillotines, when they would chop off somebody's head, again, you would suggest that function would stop immediately, or would there be some number of seconds of conscious thought, which sort of faded to black?
+[01:38:11] Art Bell:  
+One other horrid little thing that I've always wondered about. Maybe you can answer it. Probably you can't. In the old days of guillotines, when they would chop off somebody's head, again, you would suggest that function would stop immediately, or would there be some number of seconds of conscious thought, which sort of faded to black?
 
 [01:38:36] Brian Shock:  
 I have no idea. I would not speculate on that.

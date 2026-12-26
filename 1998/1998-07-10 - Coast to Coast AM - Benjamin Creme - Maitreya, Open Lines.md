@@ -2105,13 +2105,13 @@ Yeah.
 That's interesting. Well, I got no not much to say. I just enjoy the show, and we'll catch you later.
 
 [02:26:55] Art Bell:  
-All right, take care. If the gentleman from Amsterdam would be so kind as to call us back. It's toll free. That happens a lot of times. I'm not exactly sure why. You go into a period of silence during a break in an international call, and you get a disconnect for whatever reason. It may be they do that automatically on international calls. I don't know. Let's see. Oh, with regard to the cruise, here's somebody writing. This is the euthanasia cruise. "Good morning, Art. Hey, what's the big deal? I, like many others, will take my mother-in-law along with me. A good time for all out at sea. Dave in Chicago." I don't know, Dave. The whole idea of a euthanasia cruise. Do you think? Now I've been on a lot of cruises. Do you think that there would be the tooting of the boat's whistle and people would throw confetti and stuff when they leave? Even more confetti or no confetti? Or maybe they'd throw something else more appropriate. To anyway, west of the Rockies, you're on the air.
+All right, take care. If the gentleman from Amsterdam would be so kind as to call us back. It's toll free. That happens a lot of times. I'm not exactly sure why. You go into a period of silence during a break in an international call, and you get a disconnect for whatever reason. It may be they do that automatically on international calls. I don't know. Let's see. Oh, with regard to the cruise, here's somebody writing. This is the euthanasia cruise. "Good morning, Art. Hey, what's the big deal? I, like many others, will take my mother-in-law along with me. A good time for all out at sea. Dave in Chicago." I don't know, Dave. The whole idea of a euthanasia cruise. Do you think? Now I've been on a lot of cruises. Do you think that there would be the tooting of the boat's whistle and people would throw confetti and stuff when they leave? Even more confetti or no confetti? Or maybe they'd throw something else more appropriate. To anyway, west of the Rockies, you're on the air. Hello.
 
 [02:28:11] Caller 24 (Hans):  
 Yeah, Mr. Bell.
 
 [02:28:12] Art Bell:  
-Yes,
+Yes.
 
 [02:28:13] Caller 24 (Hans):  
 Hans in Seattle.

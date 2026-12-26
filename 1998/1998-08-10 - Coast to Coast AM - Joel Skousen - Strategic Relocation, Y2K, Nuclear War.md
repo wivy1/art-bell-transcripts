@@ -938,10 +938,10 @@ You think it's a trick, as you think Russia, and what was the Soviet Union, asid
 Even Erich Honecker in his memoir said that he was told to step down. There was no unilateral feeling of giving up power. This was not something that naturally occurred. He had orders from Moscow to allow the Leipzig riots to occur and to not to crack down. It orders from Moscow to step down.
 
 [01:17:41] Art Bell:  
-Okay,
+Okay. I'm-
 
 [01:17:42] Joel Skousen:  
-I'm with Ceausescu.
+Same thing with Ceausescu.
 
 [01:17:43] Art Bell:  
 Okay, I'm pressing you because this is no trivial matter you're talking about here. Now, here's somebody who sent me the following facts: Art Executive Order search of `whitehouse.gov` for documents relating to nuclear Executive Order search of `whitehouse.gov` for anything relating to nuclear launch on warning policies, and there only have been six such things. Document one: Executive order on weapons of mass destruction, number six two four eight. Number two: Executive order on federal information technology, twenty one zero one six. Number three: Executive order on mass destruction weapons proliferation, one three four two nine. Four: Executive order on NAFTA, one one three two six. Five: Executive order on China MFN, that's four two three eight. And six: Nuclear cooperation executive Order One Five Seven Eight. Is it any of those?

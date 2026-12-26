@@ -800,10 +800,28 @@ Okay, here's why I bring that up because a lot of abduction cases seem to report
 Well, that you're actually pointing out something that I point out when I teach. In order to reverse the effect of the decay in the DNA molecule, it requires the input of additional information. So yes, I would argue in theory that your contention there is correct. Whether that's really happening is an entirely different issue. But in order to correct the errors in the DNA molecule, chance will not do it. It takes biochemical expertise or know-how.
 
 [00:56:55] Art Bell:  
-Well, it's the key word is diversity. Now, even here on Earth, it has been my understanding that generally marriages, matings between different races has strengthened the DNA.
+Well, it's-
+
+[00:56:55] Mark Eastman:  
+To do that.
+
+[00:56:56] Art Bell:  
+The key word is diversity. Now-
+
+[00:56:58] Mark Eastman:  
+Yeah.
+
+[00:56:58] Art Bell:  
+Even here on Earth, it has been my understanding that generally marriages, matings between different races-
+
+[00:57:07] Mark Eastman:  
+Mm-hmm.
+
+[00:57:07] Art Bell:  
+Has strengthened the DNA. Is-
 
 [00:57:10] Mark Eastman:  
-Absolutely,
+Absolutely.
 
 [00:57:11] Art Bell:  
 That is correct.
@@ -979,25 +997,37 @@ And I've been through those documents, and I also been through all the debunking
 Well, you know, Stanton Friedman believes very much these are indeed authentic documents,
 
 [01:14:22] Chuck Missler:  
-And I am very impressed with Stan and the kind of and the approach of the approach that he took to his research. And I think that also it's interesting that the Vatican, in recent weeks, have a spokesman by the name of Balducci.
+And I am very impressed with Stan and the kind of- and the approach of his- the approach that he took to his research. And I think that also it's interesting that the Vatican, in recent weeks-
+
+[01:14:33] Art Bell:  
+Oh, yes.
+
+[01:14:33] Chuck Missler:  
+Have a spokesman by the name of Balducci.
 
 [01:14:35] Art Bell:  
-Right,
+That's right.
 
 [01:14:36] Chuck Missler:  
 He's appeared on Italian television five times at least that we know about.
 
 [01:14:39] Art Bell:  
-That's correct,
+That's correct.
 
 [01:14:40] Chuck Missler:  
-And asserting that they the Vatican and the Vatican have a research, I mean, a intelligence network probably second to none. He argues that the UFOs are very real. He made an interesting slip of the tongue, because in alluding to one of the scientists, he called him an MJ12 scientist.
+And in- and he- and aler- asserting that they, the Vatican- and the Vatican have a research, I mean, a intelligence network probably second to none. He argues that the UFOs are very real.
+
+[01:14:51] Art Bell:  
+Oh, yes.
+
+[01:14:51] Chuck Missler:  
+He made- he made an interesting slip of the tongue, because in alluding to one of the scientists, he called him an MJ12 scientist.
 
 [01:14:59] Art Bell:  
-He did.
+He did?
 
 [01:15:00] Chuck Missler:  
-Yes, he did, and that startled me.
+Yes, he did, and that startled me. I-
 
 [01:15:01] Art Bell:  
 Oh my! I missed that.
