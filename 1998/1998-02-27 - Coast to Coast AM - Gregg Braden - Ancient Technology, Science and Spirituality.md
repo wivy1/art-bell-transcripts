@@ -344,7 +344,7 @@ He thinks that we are 6,000 years old, not a year older. 6,000 years.
 You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly 6,000 years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back 35,000 years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only 8,000 years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
 
 [00:30:54] Art Bell:  
-Gregg, what social signs could you point to for me to substantiate that that this generation is going to be the one?
+Gregg, what social signs could you point to for me to substantiate that this generation is going to be the one?
 
 [00:31:06] Gregg Braden:  
 I'm looking at what I look at are patterns of energy, and we can look at those many different ways.
@@ -940,7 +940,7 @@ Okay.
 Is that those codes that we believed were possibly vestiges of something we no longer need appear, at least in some documented cases, to be dormant codes that may be awakened by choices that we make in terms of our response to the challenges of life. Maybe the magnetics of Earth declining are a challenge, or the breakdown of the ozone and high frequency ultraviolet light, and this is-it's relatively recently we've really begun to embrace the possibility that maybe we have a variable genetic code rather than a fixed code, and that variable code is what assures that we beat those odds that you just gave a little while ago of whether or not we survive this time in history and we survive these great changes.
 
 [01:03:43] Art Bell:  
-I would accept the premise that that there's a great deal of unused DNA. I accept the premise that we may change and adapt to what our planet is becoming. I can accept all of that, but what I would ask is, what scientific evidence do you have of actual genetic change?
+I would accept the premise that there's a great deal of unused DNA. I accept the premise that we may change and adapt to what our planet is becoming. I can accept all of that, but what I would ask is, what scientific evidence do you have of actual genetic change?
 
 [01:04:05] Gregg Braden:  
 We'll go back. I'm going to go back to 1995 because this is when, and '95 is relatively recent, and then we'll bring it up to even more current.

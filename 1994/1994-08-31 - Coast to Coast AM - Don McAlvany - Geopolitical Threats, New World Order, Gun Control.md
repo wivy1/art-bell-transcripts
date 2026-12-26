@@ -867,7 +867,7 @@ Well, I think on the on the medical, you know, the health bill and the crime bil
 The same way with health, if everyone is supposed to be guaranteed health benefits or whatever, that's just like all the doctors and the health providers are slaves or whatever. You know, they have to do it.
 
 [01:41:15] Art Bell:  
-All right, thank you. Well, Don, they've. I don't. You know there is the possibility that that our wonderful way of life, our entrepreneur way of life, can in effect be legislated or decreed out of business, huh?
+All right, thank you. Well, Don, they've. I don't. You know there is the possibility that our wonderful way of life, our entrepreneur way of life, can in effect be legislated or decreed out of business, huh?
 
 [01:41:29] Don McAlvany:  
 Out of existence. Absolutely. There are four little words. When I was growing up, there was a song in a movie called "Three Little Words." Say "I love you." Well, there's four little words to describe the whole agenda of the Clintonistas and this move towards a socialist police state to control the people. To control the people, they want to control every aspect of our lives. If they can control us medically, big quantum jump to controlling us. They can control health. They can say who can get medical care, who can't.

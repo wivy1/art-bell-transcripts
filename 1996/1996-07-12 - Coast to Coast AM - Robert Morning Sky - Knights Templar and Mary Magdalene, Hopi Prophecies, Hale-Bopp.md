@@ -1967,7 +1967,7 @@ Yeah.
 Well, that is actually a good direct question.
 
 [02:32:41] Robert Morning Sky:  
-Well, that's a good question in the sense that I suppose some people could personify them as that, and some people I think have tried. But I find nothing to suggest that that they're and satanic. I am assuming is either devil worship or reverence or practices of satanic ritual. I there is no evidence that that we have found that indicates that they're satanic at all.
+Well, that's a good question in the sense that I suppose some people could personify them as that, and some people I think have tried. But I find nothing to suggest that that they're and satanic. I am assuming is either devil worship or reverence or practices of satanic ritual. I there is no evidence that we have found that indicates that they're satanic at all.
 
 [02:33:03] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Morning Sky. Hi.

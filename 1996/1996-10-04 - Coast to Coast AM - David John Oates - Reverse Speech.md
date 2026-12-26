@@ -1486,7 +1486,7 @@ I skinned them all. I skinned them all.
 I skinned them all. I skinned them all.
 
 [01:17:57] David John Oates:  
-And that OJ just turn a tape recorder on next time because the truth that that we all speak is embedded backwards into the sounds of our speech. It's actually a very ironic example because the unconscious mind, already knowing that reverse speech exists and has always existed, has effectively set O O J up. If that makes sense.
+And that OJ just turn a tape recorder on next time because the truth that we all speak is embedded backwards into the sounds of our speech. It's actually a very ironic example because the unconscious mind, already knowing that reverse speech exists and has always existed, has effectively set O O J up. If that makes sense.
 
 [01:18:22] Art Bell:  
 Okay.

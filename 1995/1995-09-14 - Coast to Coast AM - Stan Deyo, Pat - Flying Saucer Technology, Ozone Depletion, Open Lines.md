@@ -1517,7 +1517,7 @@ Okay.
 All right, and there's no way the fluorocarbons are going to get up there. They may say they're there. I'd like for them to go up there and bring some back and show them, but I wouldn't believe them anyway because carbon's heavier than air. How would it get up there?
 
 [02:22:46] Art Bell:  
-Well, do you agree that that there is a reduction in progress?
+Well, do you agree that there is a reduction in progress?
 
 [02:22:55] Caller 20:  
 In progress.

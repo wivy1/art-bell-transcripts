@@ -836,7 +836,7 @@ You'd need about a half a million of that for life support and you know the crew
 Watching the Earth grow smaller and the Moon grow larger.
 
 [01:35:38] Gene Meyers:  
-Right, the same sort of thing. And then because there's no atmosphere on the Moon, when you did get into orbit around the Moon, you could drop down to just a few miles above the surface and really skim the mountain tops and look down in the craters. And it'd just be a stunning visual experience. Plus the partial gravity in the ring throughout the whole trip and the zero g in the center would you know Would add even more to it, and the you know you talked about some of the entertainment that would go on board the ring, on board the station itself. There would be some of that, but we think that that the passengers would be so struck by these by the visual sights that they would see having the Earth go beneath them and daylight and nighttime.
+Right, the same sort of thing. And then because there's no atmosphere on the Moon, when you did get into orbit around the Moon, you could drop down to just a few miles above the surface and really skim the mountain tops and look down in the craters. And it'd just be a stunning visual experience. Plus the partial gravity in the ring throughout the whole trip and the zero g in the center would you know Would add even more to it, and the you know you talked about some of the entertainment that would go on board the ring, on board the station itself. There would be some of that, but we think that the passengers would be so struck by these by the visual sights that they would see having the Earth go beneath them and daylight and nighttime.
 
 [01:36:23] Art Bell:  
 You described a special location where you would be literally surrounded by glass.

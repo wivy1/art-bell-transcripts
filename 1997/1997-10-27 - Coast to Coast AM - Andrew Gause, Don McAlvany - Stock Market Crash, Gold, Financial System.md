@@ -221,7 +221,7 @@ That's right. That's right, Art. That's the quickest way to get somebody to sell
 Yeah,
 
 [00:30:39] Andrew Gause:  
-And that's what I worry about as well. I think that that you're absolutely correct that the psychology is going to work in reverse of what they figured, rather than the investors sitting back and saying, "Well, you know, the things are going to cool off now, the market shut down," the opposite effect occurs. They go, "Oh my, I can't sell my stocks now. Well, what if I can't sell them tomorrow either?" And so, with that logic, they'll rush in and sell again. And now, as investors, we've been trained to buy on the dips. But I think anyone who steps into this protracted bear market and buys on the dips is going to absolutely have their head handed to them. Again, I really don't see the bottom on this for another 1,500 to 2,500 points.
+And that's what I worry about as well. I think that you're absolutely correct that the psychology is going to work in reverse of what they figured, rather than the investors sitting back and saying, "Well, you know, the things are going to cool off now, the market shut down," the opposite effect occurs. They go, "Oh my, I can't sell my stocks now. Well, what if I can't sell them tomorrow either?" And so, with that logic, they'll rush in and sell again. And now, as investors, we've been trained to buy on the dips. But I think anyone who steps into this protracted bear market and buys on the dips is going to absolutely have their head handed to them. Again, I really don't see the bottom on this for another 1,500 to 2,500 points.
 
 [00:31:16] Art Bell:  
 My God!

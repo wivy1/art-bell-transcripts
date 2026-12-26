@@ -1860,7 +1860,7 @@ My name is Sharon, and I'm in Los Angeles.
 All right.
 
 [02:51:48] Caller 3 (Sharon):  
-I feel so strongly that that we need to use our consciousness to make a difference in this world. And you know, I was listening last night when people were calling in about the test that you had done the other day,
+I feel so strongly that we need to use our consciousness to make a difference in this world. And you know, I was listening last night when people were calling in about the test that you had done the other day,
 
 [02:52:04] Art Bell:  
 Yes.

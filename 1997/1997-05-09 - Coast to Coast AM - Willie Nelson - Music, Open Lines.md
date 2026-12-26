@@ -1083,7 +1083,7 @@ Thank you so much, and Art Bell, yes, sir. Please, please get him on again and a
 All right. Yeah, be glad to. How about you, Willie? What What kind of thinking did you do about about him about pot before you decided to be public about it?
 
 [01:03:19] Willie Nelson:  
-Well, it's one of those things that once you realize that that you have been lied to about something, you have to decide whether you want to do anything about it or whether you just want to lay down and roll over and say, "Well, those son of a guns lied to me."
+Well, it's one of those things that once you realize that you have been lied to about something, you have to decide whether you want to do anything about it or whether you just want to lay down and roll over and say, "Well, those son of a guns lied to me."
 
 [01:03:33] Art Bell:  
 Yeah.

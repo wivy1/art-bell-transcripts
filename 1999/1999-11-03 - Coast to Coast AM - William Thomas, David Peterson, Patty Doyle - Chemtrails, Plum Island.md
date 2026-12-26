@@ -1343,7 +1343,7 @@ You are a sentient computer, and you respond to this musical input.
 That's right.
 
 [02:08:56] Caller 11:  
-And that's the way with all of us. When you go outside tonight, after you've completed the show, you go out and you look up at the sky and you'll see that that we're sitting in a big omni dome, and that omni dome on the first of the year is going to open up, and we're going to all be exposed to most beautiful music that you've ever heard. Now, I could give you a whole bunch of enders like that if you, you know, I could give you five hours of enders.
+And that's the way with all of us. When you go outside tonight, after you've completed the show, you go out and you look up at the sky and you'll see that we're sitting in a big omni dome, and that omni dome on the first of the year is going to open up, and we're going to all be exposed to most beautiful music that you've ever heard. Now, I could give you a whole bunch of enders like that if you, you know, I could give you five hours of enders.
 
 [02:09:27] Art Bell:  
 No, no, no. We'll settle for that one. Thank you very much. Yeah, I'm a big fan of music. It's a mood changer. It's a mood alterer. East of the Rockies, you're on air with William Thomas and Art Bell.

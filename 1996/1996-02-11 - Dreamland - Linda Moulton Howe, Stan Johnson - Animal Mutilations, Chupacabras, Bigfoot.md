@@ -1421,7 +1421,7 @@ Well, that's what the people are. I think out there are afraid to, really afraid
 Well, yes, people are afraid, perhaps, of the unknown, but we deal with that on a regular basis on this program. It's the meat and potatoes of this program.
 
 [01:05:52] Stan Johnson:  
-What I was trying to say is, why are these people going to pay my plane ticket and hotel room and everything to get me back there, and they know me. Jerry McLean knows me, and all of them people knows me. Why are they going to do that if they don't believe that that I am telling the truth?
+What I was trying to say is, why are these people going to pay my plane ticket and hotel room and everything to get me back there, and they know me. Jerry McLean knows me, and all of them people knows me. Why are they going to do that if they don't believe that I am telling the truth?
 
 [01:06:12] Art Bell:  
 Well, do you show people the records of the tests you've taken?

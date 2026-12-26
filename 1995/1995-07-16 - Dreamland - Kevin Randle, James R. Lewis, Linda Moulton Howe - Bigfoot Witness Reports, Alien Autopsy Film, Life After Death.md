@@ -687,7 +687,7 @@ Gosh, I'm trying. I don't believe. I believe that there was some sort of agreeme
 That's right.
 
 [00:47:00] James R. Lewis:  
-That he was to send to her, and so after he passed on, his wife went to all these various mediums and psychics, and again, if I remember correctly, none of them were able to satisfy her that that they were in communication with her husband, as of yet, right?
+That he was to send to her, and so after he passed on, his wife went to all these various mediums and psychics, and again, if I remember correctly, none of them were able to satisfy her that they were in communication with her husband, as of yet, right?
 
 So, but that that was the kind of experiment that a lot of spiritualists were interested in. There was, particularly the British, were very interested in trying to prove existence of life after death, and they made all kinds of agreements. Like after I die, whoever dies first, the other will try to do it, and will convince them by saying, "Let's this, that, and the other," and- And I don't know. I mean, I mean, they went on and did all kinds of experiments, and it just kind of seems like that movement just kind of faded out.
 

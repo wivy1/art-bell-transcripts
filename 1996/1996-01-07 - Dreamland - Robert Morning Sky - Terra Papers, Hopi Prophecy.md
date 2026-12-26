@@ -566,7 +566,7 @@ And all the people were blinded. And which that's the picture of it. They wanted
 All right, let me get your reaction to that, Robert. That is, of course, a devout Christian, and he is politely scolding you and me and all of us for even talking of such matters. How do you generally respond to people who approach you that way?
 
 [01:01:56] Robert Morning Sky:  
-With a great deal of respect, and again to this gentleman, I did not hear his name. I absolutely respect his position and his words, and what it is that he wishes to believe in. I have no problem with that. I can only hope that that I am accorded and that you are accorded the same privileges. The wonder of particularly this country is that it should be tolerant of all beliefs, and so I cannot begin to portray this gentleman's belief systems as inaccurate or wrong.
+With a great deal of respect, and again to this gentleman, I did not hear his name. I absolutely respect his position and his words, and what it is that he wishes to believe in. I have no problem with that. I can only hope that I am accorded and that you are accorded the same privileges. The wonder of particularly this country is that it should be tolerant of all beliefs, and so I cannot begin to portray this gentleman's belief systems as inaccurate or wrong.
 
 [01:02:31] Art Bell:  
 It's interesting, Robert. Our nation constitutionally absolutely respects all of these different belief systems and allows for them and protects them, as a matter of fact. But the individual religions don't, nor do they have to, and so they are very narrow and very structured. And if you are not within those particular bounds, you're not going to be respected. And he did it politely.

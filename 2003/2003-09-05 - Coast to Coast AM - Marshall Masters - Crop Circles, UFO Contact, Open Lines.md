@@ -110,7 +110,7 @@ Of course, yeah.
 Well, that didn't happen, and from the August 10th on, the crop circle season in England came to screeching halt.
 
 [00:08:42] Art Bell:  
-That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that that there has been some sort of contact between one of our governments and those laying down the crop circles? What are you imagining happened?
+That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that there has been some sort of contact between one of our governments and those laying down the crop circles? What are you imagining happened?
 
 [00:09:07] Marshall Masters:  
 Well, what I'm imagining happened was that there was a sequence building.

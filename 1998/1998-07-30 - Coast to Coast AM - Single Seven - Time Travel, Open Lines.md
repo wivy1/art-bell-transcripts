@@ -404,7 +404,7 @@ Mm-hmm.
 Is it possible that our government, in this time now, is aware of signals that are being sent?
 
 [00:23:15] Single Seven:  
-I wouldn't think so. They might be aware, but they might not know the origins or what they are right now. I wouldn't think that that the higher ups in the future would allow that the government would know, of course, because they would want to protect their own people.
+I wouldn't think so. They might be aware, but they might not know the origins or what they are right now. I wouldn't think that the higher ups in the future would allow that the government would know, of course, because they would want to protect their own people.
 
 [00:23:33] Art Bell:  
 Do you think that the MIM that our government is aware of the existence of the MIM?

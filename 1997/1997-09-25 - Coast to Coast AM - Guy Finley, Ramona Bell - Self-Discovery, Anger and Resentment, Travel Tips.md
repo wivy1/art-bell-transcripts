@@ -1083,7 +1083,7 @@ I'm saying that there, it is a kind of choice that's being made by our present n
 No point. No point. But where I differ with you, Guy, is that I say there is a constructive anger. There is a constructive anger.
 
 [01:26:15] Guy Finley:  
-Yeah. And I'm I guess what I'm saying is that at a certain point, Art, I think that that we can start recognizing that anything that is hurting us, burning us, that is a painful state like that, that it that it is in fact useless because, and again, I restate this, because it's misdirecting me. See, I'm angry because of
+Yeah. And I'm I guess what I'm saying is that at a certain point, Art, I think that we can start recognizing that anything that is hurting us, burning us, that is a painful state like that, that it that it is in fact useless because, and again, I restate this, because it's misdirecting me. See, I'm angry because of
 
 [01:26:43] Art Bell:  
 Yes, but a properly directed anger can cause you to grow, Guy.

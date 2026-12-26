@@ -161,7 +161,7 @@ Yep.
 Good. I have one question before we go to the telephones, and it is: We know about the abductions that, that people tell you about, and many others about, because they come back to tell us. But there are, in this country and others, many missing children, many missing adults, adults. Do you suppose, Doctor Mack, there are abductions where the person is not returned?
 
 [00:23:20] John Mack:  
-I don't think so. I just don't think that's the way it works. I mean, I, I don't, haven't studied that, but my sense is that, that those are more human, human kidnappings.
+I don't think so. I just don't think that's the way it works. I mean, I, I don't, haven't studied that, but my sense is that those are more human, human kidnappings.
 
 I mean, the, the. Because we, you know, with certain exceptions like the Travis Walton case, which was made into this movie, you know, what is it, Fire in the Sky? That right. That he was gone for five or six days, but usually it's a matter of two or three hours. You know, it's not, not a long phenomenon.
 
@@ -487,7 +487,7 @@ Mine is more like a statement. In the early '40s, Doctor Wilhelm Reich, a scient
 Now the government destroyed his life work, put the books away, put him in prison where Doctor Reich mysteriously died. Now today, with a global shrinking constantly, the information is exchanged faster than ever. We are on a higher level of understanding. Now, Doctor Mack, the ball is in your court. Run with it. The reward will be unimaginable. Do what Doctor Reich couldn't do.
 
 [00:49:42] John Mack:  
-Well, thank you. I mean, it's not as if there isn't an awful lot of what that-actually, what that interesting call gets us into is the whole question of what is the resistance in this culture to accepting that something important is going on. Mind you, that doesn't mean we understand it. That doesn't mean we know what these energies are or what these beings are or what their ultimate purpose is. But it seems to me that that it's worth looking at why this, so much controversy? Why, on the one hand, people deny it? Why they want to find anything but? What I mean, you know, you say, well, it's threatening, but but why is it threatening? And how is it threatening?
+Well, thank you. I mean, it's not as if there isn't an awful lot of what that-actually, what that interesting call gets us into is the whole question of what is the resistance in this culture to accepting that something important is going on. Mind you, that doesn't mean we understand it. That doesn't mean we know what these energies are or what these beings are or what their ultimate purpose is. But it seems to me that it's worth looking at why this, so much controversy? Why, on the one hand, people deny it? Why they want to find anything but? What I mean, you know, you say, well, it's threatening, but but why is it threatening? And how is it threatening?
 
 [00:50:27] Art Bell:  
 Well, the unknown is always threatening, always a little frightening.

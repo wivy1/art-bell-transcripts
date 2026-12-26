@@ -2680,7 +2680,7 @@ Well, you know that's-
 But I'm close.
 
 [03:13:07] Caller 38 (George):  
-It's part of the package, though. It's the same thing as what we're arguing or talking, discussing here. Is that you know my view generally is that that the two purposes for our government are to protect the individual from society, and also society from the individual.
+It's part of the package, though. It's the same thing as what we're arguing or talking, discussing here. Is that you know my view generally is that the two purposes for our government are to protect the individual from society, and also society from the individual.
 
 [03:13:28] Art Bell:  
 Yeah,

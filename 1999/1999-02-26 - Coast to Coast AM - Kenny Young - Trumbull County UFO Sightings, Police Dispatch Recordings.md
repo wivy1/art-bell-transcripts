@@ -425,7 +425,7 @@ Right.
 All right. How did you feel about giving it to NBC? Were you happy to do it? Looking forward to how it might change people's minds or affect their thinking on the subject, or what was your thinking about?
 
 [00:28:20] Kenny Young:  
-Yeah, I was kind of excited that that this case would receive maybe some attention. You know, of course, I didn't know of the Confirmation program, and you know of what the other content of the show would be.
+Yeah, I was kind of excited that this case would receive maybe some attention. You know, of course, I didn't know of the Confirmation program, and you know of what the other content of the show would be.
 
 [00:28:34] Art Bell:  
 Of course, you never do. Even if you're on the show, Kenny, I can tell you that rarely do you understand what the content is going to be until you see the final product. When you saw it, since you saw it, give us your opinion on Confirmation in general. I'd be very interested, since you were on it, since you were part of it. What did you think?

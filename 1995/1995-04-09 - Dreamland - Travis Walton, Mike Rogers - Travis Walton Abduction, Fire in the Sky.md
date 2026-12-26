@@ -534,7 +534,7 @@ And we had the one flashlight, but we walked up and down the ridge. We looked fo
 
 The only tracks we could find, which were barely visible in the pine needles, intermittently, a heel mark in the edge of the road that I saw before we got out of the truck, and you know, there was you could see the pine needles were disturbed there where Travis had fallen, where he had stood, and but that was the only sign of him. There was nothing else there, and there were no footprints in the road leading out.
 
-But, you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
+But, you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it was pretty unanimous feeling among us that he wouldn't have gotten up from where he lay, you know.
 
 [00:26:05] Art Bell:  
 So he had to be taken?

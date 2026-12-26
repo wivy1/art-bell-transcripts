@@ -464,7 +464,7 @@ Well, I'll tell you what: I've worked at several prisons where I have dealt with
 Well, the question is, I guess, why are we getting more of them, and we sure are. I mean, this kind of crime up 300% in the last decade alone-that's really serious.
 
 [00:40:09] Caller 10 (Tim):  
-Well, I as far as the kids go, I believe that that the part of it with the kids is that the fact that the parents are not disciplining them at all.
+Well, I as far as the kids go, I believe that the part of it with the kids is that the fact that the parents are not disciplining them at all.
 
 [00:40:21] Art Bell:  
 All right, sir, I've got to leave it there. I think it's the Guf, wasn't it called the Guf where the souls are kept? No soul, no conscience. Acts like this. Who knows? Could be. We'll be right back.

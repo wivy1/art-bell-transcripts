@@ -1062,7 +1062,7 @@ Well, it's affected by magnetics also.
 Okay. So that that this is picking up on the shift that is occurring at this point.
 
 [01:11:07] Krsanna Duran:  
-I think it is. I really do. And I and I as I said, I think that that our actual frequency, the actual frequency of the physical energy, is shifting, so that that our mental processes are occurring in a different frequency. And I don't mean that in an esoteric manner. I mean that in an absolute literal sense of the word. And people who don't understand that the process of thought and how their minds work and how thought is generated can panic. They can get very confused, and I think confusion is a big part of the phenomena when people don't understand what's going on.
+I think it is. I really do. And I and I as I said, I think that that our actual frequency, the actual frequency of the physical energy, is shifting, so that our mental processes are occurring in a different frequency. And I don't mean that in an esoteric manner. I mean that in an absolute literal sense of the word. And people who don't understand that the process of thought and how their minds work and how thought is generated can panic. They can get very confused, and I think confusion is a big part of the phenomena when people don't understand what's going on.
 
 [01:11:56] Art Bell:  
 I think the phenomenon itself actually causes a great deal of confusion.

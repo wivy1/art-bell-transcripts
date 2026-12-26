@@ -203,7 +203,7 @@ That's correct.
 So, you're saying people could live indefinitely.
 
 [00:17:57] Leonard G. Horowitz:  
-That's correct. I mean, there's right now there's about 13 of the gay community in San Francisco that have lived for more than 16, 17 years with the infect with the virus, with the infection, without having any symptoms. Likewise, there's about 8 of the hemophiliac population that get pumped full of a ton of viruses in the contaminated blood and blood clotting factors, and they still have been maintaining their health. See, it really depends on cofactors like lifestyle risks, like nutrition, like exercise, like emotional stability, like relationships, like your spirituality. If you believe in God and you have faith that that the Lord is with you and that you will be healthy and you have a purpose in life, and you have meaning in your life, and you're involved in helping others. Those are the major factors that boost the immune system, which is, you know, countered by the AIDS virus.
+That's correct. I mean, there's right now there's about 13 of the gay community in San Francisco that have lived for more than 16, 17 years with the infect with the virus, with the infection, without having any symptoms. Likewise, there's about 8 of the hemophiliac population that get pumped full of a ton of viruses in the contaminated blood and blood clotting factors, and they still have been maintaining their health. See, it really depends on cofactors like lifestyle risks, like nutrition, like exercise, like emotional stability, like relationships, like your spirituality. If you believe in God and you have faith that the Lord is with you and that you will be healthy and you have a purpose in life, and you have meaning in your life, and you're involved in helping others. Those are the major factors that boost the immune system, which is, you know, countered by the AIDS virus.
 
 [00:18:53] Art Bell:  
 Fascinating. How many people in America, for example, do you think now carry the AIDS virus and have no idea?
@@ -1014,7 +1014,7 @@ Yep, yep, yep. All right, doctor, is do you cover that in emerging viruses?
 Yeah, I go over all of the different viruses that were being developed and tested in all the labs in the special virus cancer program, and they were focusing the hepatitis research, as I mentioned, and I go over that in Northwest Uganda and New York City. That's where this was done, and of course, New York City is the hotbed of all this research because it's the home of the Rockefellers. It's the home of the New York City Blood Council. I mean, it's interesting that the fellow, the French fellow, who allowed 1,800 HIV tainted blood samples to go out for $20 million in France. He's doing time, but yet Laurance Rockefeller and his boys at the New York City Blood Bank, you know, they don't even get an honorable mention on the sixty Minutes episode the other day. It was the government, the you know, undefinable bureaucracy, the government that knew that the blood was tainted that allowed 10,000 hemophiliacs to get this virus. I mean, I cannot believe that people are not out in front of Chase Manhattan Bank in New York burning Rockefeller in effigy.
 
 [01:24:30] Art Bell:  
-You're really absolutely convinced that that he is actively involved in doing this. Are you convinced of that? I mean, is there is there absolutely
+You're really absolutely convinced that he is actively involved in doing this. Are you convinced of that? I mean, is there is there absolutely
 
 [01:24:39] Leonard G. Horowitz:  
 Certain

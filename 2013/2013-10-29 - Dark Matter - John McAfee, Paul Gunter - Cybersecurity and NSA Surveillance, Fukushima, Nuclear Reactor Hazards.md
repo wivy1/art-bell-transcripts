@@ -217,7 +217,7 @@ I'm sure he would have been, and it may not have been pleasant. And in spite of 
 Right. Okay. Let's see where to go with you now. There's so much. Well, you're working on something that, if it works, and if you're allowed to market it, would thwart agencies like the NSA and, as you mentioned, perhaps many others from spying on us. How far along are you?
 
 [00:23:13] John McAfee:  
-Well, we're pretty far along with the design, you mentioned something about will the U.S. allow me to make it? That's a very, very deep question right now. Keep in mind that that there are many rationales that the government uses for stopping progress. One is well, it could be used for ill will. It could be used by criminals. It could be used for negative purposes. But that's true because if it's that secret, then criminals could use it to pass criminal information. However, people use the telephone for the same thing. We don't get rid of telephones.
+Well, we're pretty far along with the design, you mentioned something about will the U.S. allow me to make it? That's a very, very deep question right now. Keep in mind that there are many rationales that the government uses for stopping progress. One is well, it could be used for ill will. It could be used by criminals. It could be used for negative purposes. But that's true because if it's that secret, then criminals could use it to pass criminal information. However, people use the telephone for the same thing. We don't get rid of telephones.
 
 [00:23:54] Art Bell:  
 Right.

@@ -1515,7 +1515,7 @@ Great. I moved up here. It's a great, a great time.
 Well, it depends on your point of view. Most people hold the view, a lot of geologists, that small earthquakes relieve pressure, and that when you have a long period of time that goes by, the pressure builds. In other words, between shifting tectonic plates, and so that a long period of inactivity is bad news.
 
 [01:33:14] Caller 20 (Rick):  
-Right? And I know you're very knowledgeable on earthquakes and stuff. Is it true that that the Hayward Fault is the one that we have to worry about up here, as opposed to the San Andreas, because the Hayward Fault runs apparently runs through major metropolitan areas? Are you familiar with that at all?
+Right? And I know you're very knowledgeable on earthquakes and stuff. Is it true that the Hayward Fault is the one that we have to worry about up here, as opposed to the San Andreas, because the Hayward Fault runs apparently runs through major metropolitan areas? Are you familiar with that at all?
 
 [01:33:32] Art Bell:  
 Yes, it- yes, I am, and yes, that is true.

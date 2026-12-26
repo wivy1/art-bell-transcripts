@@ -225,7 +225,7 @@ The two IV bottles are swinging back and forth, and these symbols now are just f
 You remember all this, Gordon, in such remarkable detail. Did you have to sit down and reconstruct this, or is this one of those things that, as it occurred, was being indelibly imprinted on your mind?
 
 [00:17:41] Gordon-Michael Scallion:  
-Yeah, I think if any experience in my life, this is the one that I have recalled so many times. It was it was it was like it was the closest thing that I've ever experienced to actually shock. And and I realized that later, you know, that the next day, the greatest thing I was fearful of is that that it wasn't phenomena. It wasn't that I was seeing phenomena that was bothering me as much as I felt that that my God, I really have lost it. This is this is what mental illness is like.
+Yeah, I think if any experience in my life, this is the one that I have recalled so many times. It was it was it was like it was the closest thing that I've ever experienced to actually shock. And and I realized that later, you know, that the next day, the greatest thing I was fearful of is that it wasn't phenomena. It wasn't that I was seeing phenomena that was bothering me as much as I felt that that my God, I really have lost it. This is this is what mental illness is like.
 
 [00:18:13] Art Bell:  
 No, all this seems so logical, and I would think exactly the same things. Sure, I'd think I was losing it, and after all, you'd lost your voice. They were asking you questions that meant they considered there was a psychological problem of some sort there, and so this would just add to that. Plus, it would frighten you terribly. So, there are the symbols.

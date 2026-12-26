@@ -788,7 +788,7 @@ All right, you've been you've had this out now for quite some time. How much ane
 I have not had. I don't recall anybody saying it hasn't done anything for them. The worst that happens is people say they feel a lot healthier. But anecdotally, as I said, I've had letters about cancer, quite a number of them, and that was an unexpected bonus. I believe that what's happening there is that the improvement of the immune system fights off the cancer, not the not the current in the blood itself. And we all know that the body is forming little cancers constantly, and unless we knock down the immune system, the immune system takes care of them. That's what it's there for. So by rebuilding it, we're able to reverse a lot of those. All right.
 
 [00:56:28] Art Bell:  
-There's also a pair of body evidence right now, Wayne, suggests that that there is a sort of a genetic trigger that when you get to a certain age, some little genetic switch gets thrown, and come what may, you are going to contract some form of
+There's also a pair of body evidence right now, Wayne, suggests that there is a sort of a genetic trigger that when you get to a certain age, some little genetic switch gets thrown, and come what may, you are going to contract some form of
 
 [00:56:47] Wayne Green:  
 Cancer. I don't think so. I think that again, it requires a weakened immune system, and of course, we're busy weakening that with Big Macs and fries and with aspartame and root canals and all kinds of things, we put poisons in our system, and we have stress, which knocks down the immune system, et cetera.

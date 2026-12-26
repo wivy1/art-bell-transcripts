@@ -1560,7 +1560,7 @@ Well, there has to be a press conference. I think. I think he's morally obligate
 Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
 
 [02:12:12] Whitley Strieber:  
-Well, I think I'll cross that bridge when I come to it. My inclination would be that that it would be, in a larger moral sense, necessary to do that.
+Well, I think I'll cross that bridge when I come to it. My inclination would be that it would be, in a larger moral sense, necessary to do that.
 
 [02:12:27] Art Bell:  
 I agree.

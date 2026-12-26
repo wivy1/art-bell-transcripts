@@ -88,7 +88,7 @@ Well, obviously, one of the things that we would need to verify is chain of cust
 All right, chain of custody meaning obviously where did this come from?
 
 [00:14:28] Colm Kelleher:  
-Where did it originate? What hands did it pass through? How long did different people hold it? And can people verify and corroborate that that the item originated in the place the alleged place?
+Where did it originate? What hands did it pass through? How long did different people hold it? And can people verify and corroborate that the item originated in the place the alleged place?
 
 [00:14:41] Art Bell:  
 Suppose though that for example Art Bell had something that was not manufactured on Earth. Period. Now again, keyword manufactured, not manufactured on Earth. Would that qualify?

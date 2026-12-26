@@ -542,7 +542,7 @@ All right. In order to answer a question like that, they say that history is the
 True.
 
 [00:58:10] Lindsey Williams:  
-Last month, four people died in Houston, Texas alone. Now, how fast did this spread? And now it is literally spread all over the world. No quarantine at this point would have stopped it. So, how do we think that that the same thing that happened in the past won't happen again? Now, of course, this has spread even further.
+Last month, four people died in Houston, Texas alone. Now, how fast did this spread? And now it is literally spread all over the world. No quarantine at this point would have stopped it. So, how do we think that the same thing that happened in the past won't happen again? Now, of course, this has spread even further.
 
 [00:58:31] Art Bell:  
 So we're, we're, we're not, not even smarter than a bug, huh?

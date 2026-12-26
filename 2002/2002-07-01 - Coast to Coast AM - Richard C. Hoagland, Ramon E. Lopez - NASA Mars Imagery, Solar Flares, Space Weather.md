@@ -1823,7 +1823,7 @@ All right, a couple of observations from me, Doctor. Again, I'm a ham operator, 
 Very interesting.
 
 [02:31:10] Art Bell:  
-Were you aware that that you could hear that kind of rise in noise level?
+Were you aware that you could hear that kind of rise in noise level?
 
 [02:31:14] Ramon E. Lopez:  
 No, but it doesn't surprise me when something goes off on the sun. The first thing that's going to happen is that the electromagnetic radiation will hit the Earth, X rays and the radio noise.

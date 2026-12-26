@@ -325,7 +325,7 @@ That's right. In fact, we talk about this subject at length. Our book came out i
 They talk about EMP research to stop automobiles, they talk about genetic soldiers and all kinds of things that they're beginning to get their fingers into. And I, I just, I have serious worries, doctor. For example, in a lot of medical experiments recently, we've been doing some genetic research of a baboon immune system. They tried to transplant that into a human being. They've got a rabbit virus going down in Australia, modeled after Ebola for rabbits, if you will, that now apparently has jumped species down there. We are in science right now, whether it's HAARP or genetic research or any other level, it seems to be of science, out on the very edge of absolutely not knowing what we're doing,
 
 [01:11:34] Nicholas J. Begich:  
-You know, and that's and that is our concern. I mean, the military is not in the business of promoting human health; they're in the business of defending the country. And we believe very strongly that that our country needs and other countries of the world do need a strong defense system.
+You know, and that's and that is our concern. I mean, the military is not in the business of promoting human health; they're in the business of defending the country. And we believe very strongly that our country needs and other countries of the world do need a strong defense system.
 
 [01:11:51] Art Bell:  
 Yes,

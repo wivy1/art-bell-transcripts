@@ -1748,7 +1748,7 @@ How is this resolved in heaven?
 How does it play out in heaven? Yeah.
 
 [02:13:40] Bruce Moen:  
-Well, in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to meet with each other, communicate with each other, and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
+Well, in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to meet with each other, communicate with each other, and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
 
 [02:14:28] Art Bell:  
 Sounds a little communal.

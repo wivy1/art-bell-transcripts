@@ -906,7 +906,7 @@ And I noticed that the other night, unfortunately, I missed your program. Profes
 Her. Oh, I didn't need.
 
 [01:15:34] Edward A. Dames:  
-I had been looking for Paula's address and phone number for months. She's a close friend of mine. I was surprised to see that that she was a guest on your show. Paula Gunn Allen, Professor Allen, was probably one of the best remote viewing graduates from my professional course.
+I had been looking for Paula's address and phone number for months. She's a close friend of mine. I was surprised to see that she was a guest on your show. Paula Gunn Allen, Professor Allen, was probably one of the best remote viewing graduates from my professional course.
 
 [01:15:52] Art Bell:  
 You're kidding! You're kidding!

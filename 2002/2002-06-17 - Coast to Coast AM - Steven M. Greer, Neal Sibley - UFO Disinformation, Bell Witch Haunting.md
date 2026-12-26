@@ -2165,7 +2165,7 @@ Yeah, and it’s strictly forbidden in the Bible.
 You know, they’re... Yeah, they're purporting to be loved ones and people that have died, you know, recently or in the past. But those are demons that this guy's communing with, and I guess you know people laugh at you if you say that and stuff, but no, that's the truth.
 
 [02:38:43] Neal Sibley:  
-It is the truth, and that is strictly forbidden in the Bible, and that is why because you will be deceived. And this thing demonstrated that that it had total knowledge. So this, to me, pretty well solves. Solve that.
+It is the truth, and that is strictly forbidden in the Bible, and that is why because you will be deceived. And this thing demonstrated that it had total knowledge. So this, to me, pretty well solves. Solve that.
 
 [02:39:02] Art Bell:  
 Yeah, West of the Rockies. You're on the air with Neal Sibley. Hello. Hello. Hi.

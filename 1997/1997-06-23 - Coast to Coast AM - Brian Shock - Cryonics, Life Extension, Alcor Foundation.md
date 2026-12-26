@@ -413,7 +413,7 @@ Well, yes, and I think so too. But as I said, one of the ways we deal with any s
 Especially in Arizona.
 
 [00:53:18] Brian Shock:  
-Yeah, exactly. So, how does anyone know that that we actually freeze people?
+Yeah, exactly. So, how does anyone know that we actually freeze people?
 
 [00:53:23] Art Bell:  
 And all right, how do they?
@@ -1038,7 +1038,7 @@ For Alcor. Well, it's kind of an interesting story. Alcor was started really for
 Sure.
 
 [01:43:19] Brian Shock:  
-So he said, "What could we do? We couldn't just take this chance away from my father. We had to do something." So they started their own organization. It's really amazing that that they would do that, and it really speaks well for their dedication. However, Fred's father hung on until about 1976, and they suspended him then. And it was probably one of the better suspensions done up to that time.
+So he said, "What could we do? We couldn't just take this chance away from my father. We had to do something." So they started their own organization. It's really amazing that they would do that, and it really speaks well for their dedication. However, Fred's father hung on until about 1976, and they suspended him then. And it was probably one of the better suspensions done up to that time.
 
 [01:43:48] Art Bell:  
 All right. Next question.
@@ -1491,7 +1491,7 @@ Think, huh?
 Why wouldn't it be a constant? Whether you die at ten or eighty, what's the difference? The process ought to be the same.
 
 [02:14:39] Caller 11:  
-What my opinion is on that is that I think that that you hang around, you know, you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
+What my opinion is on that is that I think that you hang around, you know, you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
 
 [02:14:58] Art Bell:  
 Well, that's as good a guess I guess as anybody else's guess. The fact of the matter is, we don't know what happens when you die, and that's what Alcor Life Extension Foundation is all about. We don't know. We don't really know. All we have is like this last caller, lots of opinions. Some of us have faith. Some of us have religion. Some of us have doubts, but nobody really knows for sure because nobody has yet come back to tell us. So, that's I guess the basic premise of Alcor, isn't it?

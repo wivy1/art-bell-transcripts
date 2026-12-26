@@ -336,7 +336,7 @@ Well, yeah. I mean, yeah, and it's very logical. Just like, for example, I don't
 Obviously, without a Satan, there wouldn't be a hell.
 
 [00:25:50] Bruce Goldberg:  
-Well, but you could. Oh, there are people who do feel that that you don't have to have a head honcho that you could still have demonic entities hanging around a certain area that people would refer to as hell.
+Well, but you could. Oh, there are people who do feel that you don't have to have a head honcho that you could still have demonic entities hanging around a certain area that people would refer to as hell.
 
 [00:25:58] Art Bell:  
 Well, I didn't say I believe that. I, but that is what you're saying, correct?

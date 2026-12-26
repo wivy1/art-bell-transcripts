@@ -50,7 +50,7 @@ Right.
 They're here in front of me. I don't. What is the fourth dimension?
 
 [00:09:00] Wendy Lockwood:  
-The fourth dimension is the plane. Well, you might. This is the way I explain dimensions to my students. You consider that that we have molecules in the material cosmos, and as the molecules increase in their speed in their rapidity, they raise an octave, and when they reach a certain octave, they move into another dimension.
+The fourth dimension is the plane. Well, you might. This is the way I explain dimensions to my students. You consider that we have molecules in the material cosmos, and as the molecules increase in their speed in their rapidity, they raise an octave, and when they reach a certain octave, they move into another dimension.
 
 [00:09:28] Art Bell:  
 When you say octave, do you mean a vibrational frequency? Is would it be like a vibrational frequency?

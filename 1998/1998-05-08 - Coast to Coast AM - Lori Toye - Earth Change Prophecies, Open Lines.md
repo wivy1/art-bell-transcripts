@@ -671,7 +671,7 @@ And I found that to be most interesting because I was thinking, you know, what i
 I remember that very vividly. There was a honest to God, and I shouldn't mix his name up with this. There was an extermination going on of these street children in South America, and for all I know, it may still be going on.
 
 [01:02:59] Lori Toye:  
-I haven't seen anything of late, but then that doesn't mean that it stopped. I was really shocked when I saw what I had seen, and it was another correlation that states the fact that that we're in for you know not only the earth changes but big changes in who we are as people and how we interact with each other.
+I haven't seen anything of late, but then that doesn't mean that it stopped. I was really shocked when I saw what I had seen, and it was another correlation that states the fact that we're in for you know not only the earth changes but big changes in who we are as people and how we interact with each other.
 
 [01:03:26] Art Bell:  
 Lori, there are a lot of people, Christians, fundamentalist Christians, who would come at you like a hundred miles an hour and say that you were tricked if in fact you had the visions that you say you had, you were tricked by evil entities. How do you know you weren't?

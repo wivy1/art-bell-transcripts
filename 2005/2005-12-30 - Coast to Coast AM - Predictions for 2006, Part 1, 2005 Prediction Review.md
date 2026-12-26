@@ -2389,7 +2389,7 @@ So, I don't know.
 You know, with all you know, with every you know, you got one faction that's you know with him, and the other faction that's against him, and you know they figure out you know either try and get rid of him or get him back type of thing.
 
 [01:44:45] Art Bell:  
-Got it. All right. Thank you. Yet another strange one. Who would imagine that that the courtroom, in essence, is stormed, and Saddam Hussein is either killed or escapes. First-time caller line. You're on the air. Hello.
+Got it. All right. Thank you. Yet another strange one. Who would imagine that the courtroom, in essence, is stormed, and Saddam Hussein is either killed or escapes. First-time caller line. You're on the air. Hello.
 
 [01:44:58] Caller 45 (Chris):  
 Yes. Hi.

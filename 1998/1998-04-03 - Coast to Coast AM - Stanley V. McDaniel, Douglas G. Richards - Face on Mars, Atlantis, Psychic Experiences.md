@@ -173,7 +173,7 @@ Just to explain what I'm talking about here, well, the trick of light and shadow
 Right.
 
 [00:17:58] Stanley V. McDaniel:  
-So if you were to say that the appearance of the face is an illusion, what you mean is is that some objects are lying around there that don't have any structural relationship to a face, but because of a particular sun angle at a particular instant in time, they throw shadows that happen to look like a face. And the minute the sun moves away from there, the illusion will be dispelled, and we'll see that that it's actually these other objects.
+So if you were to say that the appearance of the face is an illusion, what you mean is is that some objects are lying around there that don't have any structural relationship to a face, but because of a particular sun angle at a particular instant in time, they throw shadows that happen to look like a face. And the minute the sun moves away from there, the illusion will be dispelled, and we'll see that it's actually these other objects.
 
 [00:18:27] Art Bell:  
 All right, we're coming toward the bottom of the hour, but the thrust of the question was with regard to your very profound, deep suspicions about.

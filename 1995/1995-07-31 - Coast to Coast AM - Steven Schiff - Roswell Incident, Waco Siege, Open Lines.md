@@ -1080,7 +1080,7 @@ I trust. I trust. I should add this because one of the accusations has been, if 
 Either way, Congressman, most people I think would say, whether it was firearms or whether it was child molestation, nothing for 90 people or more to die for.
 
 [01:25:59] Steven Schiff:  
-Well, the issue is how did they handle the case when they got the case? And given the fact that that it's being stated that a lot had to be done for the benefit of the children, you have to ask: from the beginning raid to the final attempt to end the siege with tear gas, was this really done with the idea of protecting children? I mean, although there's all these claims
+Well, the issue is how did they handle the case when they got the case? And given the fact that it's being stated that a lot had to be done for the benefit of the children, you have to ask: from the beginning raid to the final attempt to end the siege with tear gas, was this really done with the idea of protecting children? I mean, although there's all these claims
 
 [01:26:28] Art Bell:  
 That what Janet Reno said, we're doing it for the children.

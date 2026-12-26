@@ -273,7 +273,7 @@ I'm afraid I don't have much to offer you, sir.
 All right.
 
 [00:31:16] Caller 3 (Charlie):  
-Well, that we're really concerned about the public and how they're being treated here. We understood that that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we perceive as a car crushing program or a vehicle confiscation program.
+Well, that we're really concerned about the public and how they're being treated here. We understood that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we perceive as a car crushing program or a vehicle confiscation program.
 
 [00:31:40] Art Bell:  
 Well, there are a lot of cars out there that ought to be crushed.

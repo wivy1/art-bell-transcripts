@@ -547,7 +547,7 @@ So it would seem. So then, your offer to defend him, I take it, is pro bono.
 I don't think it'll ever come to that. Whoever defends him, if he's indigent, will be paid by the court. That's the way it works in America.
 
 [00:33:07] Art Bell:  
-Mm-hmm. But let's say that that he chose to have an attorney other than one that was appointed by the court, and he said, "Douglas, I accept your offer." And for all I know, he can hear this now. Most of America can hear this now. So then, would you go defend him without fee?
+Mm-hmm. But let's say that he chose to have an attorney other than one that was appointed by the court, and he said, "Douglas, I accept your offer." And for all I know, he can hear this now. Most of America can hear this now. So then, would you go defend him without fee?
 
 [00:33:25] Douglas Palaschak:  
 I don't know if I can afford to defend him without a fee, but I would certainly consider it. I'm not saying that I wouldn't, on principle. I'm saying that I don't know if any of us can work afford to work without being paid. But I'm telling you, Art, it's not going to come to that. If you know, if they can't find an attorney who wants to take his case in Oklahoma. They may have to look out of Oklahoma City. And I'm telling you, if he can't afford an attorney, it will be paid for. That that choice that you're putting up before me never has to be made, unless you're just testing to see the seriousness of my conviction.

@@ -1112,7 +1112,7 @@ That's not in the papers up here.
 Matter of fact, quite the opposite. I understand that this group actually issued an arrest warrant or something for the head of the Montana militia.
 
 [01:26:11] Caller 15:  
-I have I have heard that too. I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
+I have I have heard that too. I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that we have in this county around Bozeman, Montana.
 
 [01:26:37] Art Bell:  
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?

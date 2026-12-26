@@ -845,7 +845,7 @@ Then elements are going to be similar throughout. Yes.
 Well-
 
 [01:39:46] Art Bell:  
-So, so could it be from another dimension? Yeah, sure. I- thanks for the call, sir. I don't know. How do you answer a question like that? You can't. I can't. I wouldn't even endeavor to do so. Look, I report to you as they come along as they occur, and that's all I can do. But I'm not going to make guesses that I'm not qualified to make. I'm barely even qualified to have this material. I'm not even very confident that that I should. You know, I'm not comfortable having it. I guess I had to put it that way. You have no idea. This is not the most comfortable thing in the world. Period. Not at all. On the first-time caller line, you're on the air.
+So, so could it be from another dimension? Yeah, sure. I- thanks for the call, sir. I don't know. How do you answer a question like that? You can't. I can't. I wouldn't even endeavor to do so. Look, I report to you as they come along as they occur, and that's all I can do. But I'm not going to make guesses that I'm not qualified to make. I'm barely even qualified to have this material. I'm not even very confident that I should. You know, I'm not comfortable having it. I guess I had to put it that way. You have no idea. This is not the most comfortable thing in the world. Period. Not at all. On the first-time caller line, you're on the air.
 
 [01:40:46] Caller 11:  
 Hi, I'm in Perris, California.

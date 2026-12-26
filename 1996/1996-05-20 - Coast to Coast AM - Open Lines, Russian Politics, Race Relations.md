@@ -1140,7 +1140,7 @@ Yeah,
 Would you run it or not?
 
 [01:16:25] Caller 20 (Patrick):  
-I think I would, but first of all, I think this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
+I think I would, but first of all, I think this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
 
 [01:16:47] Art Bell:  
 Yes, I am.
@@ -1575,7 +1575,7 @@ Well, if you- first of all, the scores for university admissions are a good indi
 Yeah, that's a good one. Why?
 
 [01:33:00] Caller 23 (Douglas):  
-There's another problem besides intelligence. Genetic behavior comprises many factors, but the Asians tend to be genetically predisposed to herd instinct, which means they tend to be communist, which means they're not individualist. One of the things that made this country great is individualism. In fact, the primacy of the individual is what distinguishes our government from many other governments. That is, although most governments say what is best for the group is what we shall have, in this country we say, well, it's good to do what's best for the group, but we're not going to cut out the individual. That's what makes the white race genetically better than Asians, who may score on the average higher on the SAT scores. But I submit that that they don't score on the average higher. What we see is that the higher scores are from Asians because they flood the market, and there's a bias because the brighter Asians come to this country. So it's a skewed distribution.
+There's another problem besides intelligence. Genetic behavior comprises many factors, but the Asians tend to be genetically predisposed to herd instinct, which means they tend to be communist, which means they're not individualist. One of the things that made this country great is individualism. In fact, the primacy of the individual is what distinguishes our government from many other governments. That is, although most governments say what is best for the group is what we shall have, in this country we say, well, it's good to do what's best for the group, but we're not going to cut out the individual. That's what makes the white race genetically better than Asians, who may score on the average higher on the SAT scores. But I submit that they don't score on the average higher. What we see is that the higher scores are from Asians because they flood the market, and there's a bias because the brighter Asians come to this country. So it's a skewed distribution.
 
 [01:34:14] Art Bell:  
 Caller,

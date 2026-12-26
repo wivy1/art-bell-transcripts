@@ -1871,7 +1871,7 @@ Ah, that's true.
 But see, there is this general case: the mind can do things that don't reduce to the brain, and if that means the mind is somehow different, it's not so inconceivable that it will survive death. Now, I'm not going to make that an absolute statement. I mean, who knows what physics will be like in 100 years? But in terms of trying to understand the mind, their qualities that we better study on their own terms now, instead of assuming the physicists will explain it for us someday.
 
 [02:55:19] Art Bell:  
-Do you think, Doctor, that if science were to prove that that our mind does survive physical death, versus proving scientifically that we do not survive in any fashion after death, which do you think would have a greater impact on society?
+Do you think, Doctor, that if science were to prove that our mind does survive physical death, versus proving scientifically that we do not survive in any fashion after death, which do you think would have a greater impact on society?
 
 [02:55:37] Charles T. Tart:  
 Well, they both have good impacts if we had strong impacts if we had really good evidence. I think if we proved that there was no survival, we'd get even more materialistic. You know, eat, drink, and be merry for tomorrow we die, and to hell with the other guy as long as we don't get caught. Yeah, it can go in that direction real easily. Whereas if we proved that there is life after death and that its qualities are affected by your life, then you know what you do in life is a preparation for death.

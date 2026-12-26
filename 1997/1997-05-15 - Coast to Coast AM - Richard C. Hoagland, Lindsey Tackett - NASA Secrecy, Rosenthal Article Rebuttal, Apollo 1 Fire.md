@@ -822,7 +822,7 @@ Are you beginning to see a web?
 Well, what I'm beginning to see is that you can't have it both ways, Richard. Richard, on the one hand, cannot be worth discussing or even the air he breathes, but on the other hand, be worth a national news article to try and tear him apart.
 
 [01:20:42] Lindsey Tackett:  
-That's right. This his article, and I had and I read it about four or five times in order to prepare for the interview to make sure that that I was going to be using some of the things that that he was saying in context. The man he has vehemence against Richard and against his work, and when he mentioned when I mentioned the astronauts, when we got into this topic of especially Dr. Mitchell and Gordon Cooper, he did not even know about Gordon Cooper and and astronaut O'Neill. I forgot his
+That's right. This his article, and I had and I read it about four or five times in order to prepare for the interview to make sure that I was going to be using some of the things that that he was saying in context. The man he has vehemence against Richard and against his work, and when he mentioned when I mentioned the astronauts, when we got into this topic of especially Dr. Mitchell and Gordon Cooper, he did not even know about Gordon Cooper and and astronaut O'Neill. I forgot his
 
 [01:21:12] Art Bell:  
 First name, but let let us say for a second that he told you the truth, which I don't believe regarding NASA's receiving only 100 faxes alone. But let's say,

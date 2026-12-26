@@ -560,7 +560,7 @@ I had instructions from the Mossad, which was don't do this.
 Well, yeah, but I mean, other than that,
 
 [01:01:31] Craig Winn:  
-No. They said, you know, if if you're convinced that you were you want to do this, all you're going to be able to go in with is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that that you are able to get out and that you get out before sunset.
+No. They said, you know, if if you're convinced that you were you want to do this, all you're going to be able to go in with is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that you are able to get out and that you get out before sunset.
 
 [01:01:53] Art Bell:  
 So, going through town, people pointing guns. Yeah,
@@ -2045,7 +2045,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that what you'll see is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that what you'll see is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.
