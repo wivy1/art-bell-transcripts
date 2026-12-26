@@ -2995,13 +2995,13 @@ You'd serve up some sort of eviction notice.
 Yeah.
 
 [02:37:45] Art Bell:  
-All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model three thousand two hundred rid pests are keep. In other words, the spirit could not leave with those ridpes still operative,
+All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model three thousand two hundred rid pests are keep. In other words, the spirit could not leave with those rid pests still operative,
 
 [02:38:09] Rodney:  
-Even
+Um...
 
 [02:38:10] Art Bell:  
-In the cat,
+Even in the cat.
 
 [02:38:11] Rodney:  
 Right? But there's a chance he could have also.
@@ -3013,16 +3013,16 @@ Well, except your temperature is still low,
 Right?
 
 [02:38:18] Art Bell:  
-So he obviously he didn't leave. He might be there voluntarily.
+So he obviously he didn't leave. He might be there voluntarily-
 
 [02:38:22] Rodney:  
 Well,
 
 [02:38:22] Art Bell:  
-I'm
+What I'm-
 
 [02:38:22] Rodney:  
-Sure he's there voluntarily. I'm just saying he could have, if that's what he wished to do.
+I'm sure he's there voluntarily. I'm just saying he could have, if that's what he wished to do.
 
 [02:38:27] Art Bell:  
 Or maybe maybe you're going to try and get him to go, and he isn't going to go. Have you thought about that one? In other words, you could turn off the red, the ridpes, and all the rest of it, and Everett would still be there forever.

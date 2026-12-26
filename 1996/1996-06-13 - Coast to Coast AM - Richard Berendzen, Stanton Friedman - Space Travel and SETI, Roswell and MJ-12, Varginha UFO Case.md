@@ -1914,16 +1914,40 @@ Yep.
 You must live right out at the edge there, where the fourth time zone.
 
 [02:58:33] Stanton Friedman:  
-It starts at the border between Maine and New Brunswick, and I often talk to people in the states. Tell them how many hours you can't be. I said, "Hey, there's a time zone, the Atlantic time zone. What do you want from me? It changes when you cross the
+It starts at the border between Maine and New Brunswick, and I often talk to people in the states. Tell them how many hours you can't be. I said, "Hey, there's a time zone, the Atlantic time zone. What do you want from me? It changes when you cross the border."
 
 [02:58:47] Art Bell:  
-Border." There you are. All right, here we go. On the first time caller line, you're on the air with Stanton Friedman. Hi.
+Well, there you are. All right, here we go. On the first time caller line, you're on the air with Stanton Friedman. Hi.
 
 [02:58:54] Caller 7 (Olaf):  
-Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding you were talking about Pappy earlier. I guess that was there was a show that was actually done on that called Baa Baa Black Sheep, and Pappy was actually no no no no that's probably different Pappy oh different Pappy okay my mistake yeah yeah I know who you're talking about buying Boyington I believe right right okay sorry different Pappy and the second thing I wanted to say was basically that I have heard in that in conjunction with work in the U.S. government this is just a rumor of course nothing can be proven that the Greys were working with the U.S. government do you know anything to that effect or have you heard things to that effect
+Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding- you were talking about Pappy earlier. I guess that was- there was a show that was actually done on that called Baa Baa Black Sheep, and Pappy was actually-
+
+[02:59:06] Stanton Friedman:  
+No, no, no, no. That's probably different Pappy.
+
+[02:59:09] Caller 7 (Olaf):  
+Oh, different Pappy. Okay, my mistake.
+
+[02:59:11] Stanton Friedman:  
+Yeah, yeah. I know who you're talking about.
+
+[02:59:12] Caller 7 (Olaf):  
+Okay.
+
+[02:59:13] Stanton Friedman:  
+Boyington, I believe.
+
+[02:59:14] Caller 7 (Olaf):  
+Right, right. Okay. Sorry, different Pappy.
+
+[02:59:16] Stanton Friedman:  
+Yeah.
+
+[02:59:17] Caller 7 (Olaf):  
+And the second thing I wanted to say was basically that I've heard that in conjunction with work in the U.S. government, this is just a rumor, of course, nothing can be proven, that the Greys were working with the U.S. government. Do you know anything to that effect, or have you heard things to that effect?
 
 [02:59:33] Stanton Friedman:  
-Such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, "Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
+Well, such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, "Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
 
 [03:00:23] Art Bell:  
 Oh, I remember that desk out in the middle of the desert. Yeah,

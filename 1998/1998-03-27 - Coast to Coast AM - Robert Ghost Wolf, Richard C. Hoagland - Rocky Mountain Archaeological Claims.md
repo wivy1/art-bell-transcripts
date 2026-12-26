@@ -1357,10 +1357,22 @@ I'm from Phoenix.
 Phoenix. All right. Well, you're on the air.
 
 [02:15:38] Caller 10:  
-Great. Mister Ghost Wolf said something about having a vision that he may have seen something underneath the Sphinx. Mm-hmm. Can you elaborate on that?
+Great. Mister Ghost Wolf said something about having a vision that he may have seen something underneath the Sphinx?
+
+[02:15:48] Robert Ghost Wolf:  
+Mm-hmm.
+
+[02:15:49] Caller 10:  
+Can you elaborate on that?
 
 [02:15:52] Robert Ghost Wolf:  
-What I saw and the way I work these things is I do what's called a double blind test. So I'll have someone or two people from different locations cue into what I'm doing, and you could call it remote vision. I believe it was the native people that taught the army how to do it, and since we've been doing it for at least 30,000 years, and what I saw inside was a chamber, and what I saw inside the chamber was what appeared to me to be a liquid crystal. The only way I can describe it, it was spherical in shape, and it was moving. It was like lights moving, like fluid light, and yet it definitely had crystalline qualities. And when I checked with my sister in South Dakota, she had confirmed the presence of this kind of energy. And I checked with Blackfoot friend up in Canada, and he had the same vision. I believe there's a term that I can't think of right now. Teturian crystal, which is a crystal, a liquid crystal. And I believe that they've they're experimenting with these things with NASA. I believe. Understand that I don't have documents in front of me to go here. Sure he has. Sure. And I also believe from the knowledge that I've gathered that this is some of the knowledge technology that they discovered in some of the ships that they've captured, like in Area 51 and Hangar 18, where they're working with this and they don't understand it. Well, the explanation is simple: this does exist. Alien ships do use this to create their ships and fly their ships. The ships are organic in nature. If you go into the Roswell ships, if you want to believe that happened, or you don't want to believe that happened, it's up to you. But if for those of us who believe it did happen, if you go in, there was like no fingerboards, there was no keyboards, there was no controls, there were just two slots for hands to go in. So what happens is that whoever's flying the ship literally merges their consciousness with the ship, and that's the nature of how these things are activated.
+What I saw and the way I work these things is I do what's called a double blind test. So I'll have someone or two people from different locations cue into what I'm doing, and you could call it remote vision. I believe it was the native people that taught the army how to do it, and since we've been doing it for at least 30,000 years, and what I saw inside was a chamber, and what I saw inside the chamber was what appeared to me to be a liquid crystal. The only way I can describe it, it was spherical in shape, and it was moving. It was like lights moving, like fluid light, and yet it definitely had crystalline qualities. And when I checked with my sister in South Dakota, she had confirmed the presence of this kind of energy. And I checked with Blackfoot friend up in Canada, and he had the same vision. I believe there's a term that I can't think of right now. Teturian crystal, which is a crystal, a liquid crystal. And I believe that they've- they're experimenting with these things with NASA, I believe. Understand that I don't have documents in front of me to go, "Here it is."
+
+[02:17:12] Art Bell:  
+Sure. Sure.
+
+[02:17:13] Robert Ghost Wolf:  
+And I also believe from the knowledge that I've gathered that this is some of the knowledge technology that they discovered in some of the ships that they've captured, like in Area 51 and Hangar 18, where they're working with this and they don't understand it. Well, the explanation is simple: this does exist. Alien ships do use this to create their ships and fly their ships. The ships are organic in nature. If you go into the Roswell ships, if you want to believe that happened, or you don't want to believe that happened, it's up to you. But if for those of us who believe it did happen, if you go in, there was like no fingerboards, there was no keyboards, there was no controls, there were just two slots for hands to go in. So what happens is that whoever's flying the ship literally merges their consciousness with the ship, and that's the nature of how these things are activated.
 
 [02:18:09] Art Bell:  
 All right, Robert, hold on a moment. We have to take a midway break here, and we'll get back to the phones. Once again, Robert Ghost Wolf, and first-time caller line. You're on the air. Where are you, please?

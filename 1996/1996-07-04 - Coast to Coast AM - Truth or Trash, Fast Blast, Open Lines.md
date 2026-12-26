@@ -3577,10 +3577,10 @@ Yeah.
 Do you still have the gold, or did you convert it and spend it?
 
 [02:28:49] Caller 95 (Seth):  
-Converted it and
+Converted it and saved it.
 
 [02:28:51] Art Bell:  
-saved it. Saved it. All right, man. What a story. Cool. Wildcard line. You're on the air. Seth’s gold story. What do you think?
+Saved it. All right, man. What a story. Cool. Wildcard line. You're on the air. Seth’s gold story. What do you think?
 
 [02:29:00] Caller 96:  
 Trash.
@@ -3601,10 +3601,10 @@ Well, I have to say, trash, because how many men who were bank robbers or bandit
 Well, what do you think about that, Seth?
 
 [02:29:24] Caller 95 (Seth):  
-I think what it appeared to me is that he had gone into a you know a cabin and he had you know I've spent a lot of time thinking about this and I figured that you know he knew he that he had been you know discovered people had found him and chased him and I figured what he did is he looked around he wanted to write you know he couldn't leave it laying on the table so he looked around
+I think what it appeared to me is that he had gone into a you know a cabin and he had you know I've spent a lot of time thinking about this and I figured that you know he knew he that he had been you know discovered people had found him and chased him, and I figured what he did is he looked around. He wanted to write a note. He couldn't leave it laying on the table, so he looked around-
 
 [02:29:44] Art Bell:  
-stuffed it in the book yeah I know but the question was, a lot of people then couldn't write.
+Stuffed it in the book. Yeah, I know, but the question was, a lot of people then couldn't write.
 
 [02:29:49] Caller 95 (Seth):  
 A lot of people could.

@@ -2114,10 +2114,16 @@ But a lot of it. But I wanted to comment on that program on Dateline NBC tonight
 In what sense?
 
 [01:59:31] Caller 25 (Ron):  
-In the sense that you know, all right now here I'm not trying to look I'm not trying to get any self pity here, but I'll tell you a little bit about myself. I had a car accident 18 years ago when I was in high school. It left me paralyzed from the waist down. Right I have since spent my entire life and every every penny I've ever earned searching for a healing. Okay, trying to get my legs back.
+In the sense that you know, all right now here I'm not trying to look I'm not trying to get any self pity here, but I'll tell you a little bit about myself. I had a car accident 18 years ago when I was in high school. It left me paralyzed from the waist down. Okay?
+
+[01:59:42] Art Bell:  
+Right, right.
+
+[01:59:43] Caller 25 (Ron):  
+I have since spent my entire life and every, every penny I've ever earned searching for a healing. Okay, trying to get my legs back. Okay?
 
 [01:59:51] Art Bell:  
-Of course, of course.
+Of course, of course. Yes.
 
 [01:59:53] Caller 25 (Ron):  
 Okay, so I've been to doctors in Russia. I've been to the holy sites, Lourdes, France, you know, Guadalupe, Mexico City.

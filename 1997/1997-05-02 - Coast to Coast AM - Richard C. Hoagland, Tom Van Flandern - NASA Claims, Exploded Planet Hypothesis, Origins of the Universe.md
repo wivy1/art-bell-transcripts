@@ -1898,13 +1898,13 @@ What what might make a difference is if Dan Goldin thought there was a really in
 Yes, yes.
 
 [02:26:40] Richard C. Hoagland:  
-Then politically, he would put more heat on Malin to make the real good effort.
+Then politically, he would put more heat on Malin to make the real good effort-
 
 [02:26:45] Art Bell:  
-Thank you. Make
+Thank you. That's-
 
 [02:26:45] Richard C. Hoagland:  
-Sure we got the data.
+Make sure we got the data.
 
 [02:26:46] Art Bell:  
 That's where I was trying to go. And so if we can, through a reasoned debate, get him to in effect say yes, there is a compelling scientific reason to go to Cydonia more than anywhere else on Mars, Then we get from A to B. Or he comes on here and he tells us why there is a compelling scientific reason to go somewhere else other than Cydonia.

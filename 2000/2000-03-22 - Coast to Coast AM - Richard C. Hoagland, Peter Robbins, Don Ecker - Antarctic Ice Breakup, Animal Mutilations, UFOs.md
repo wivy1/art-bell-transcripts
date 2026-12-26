@@ -164,7 +164,19 @@ I mean, there's got to be a justification for it.
 I would imagine public safety. You know, general public welfare, which means it's a big story. It's a big thing they're trying to cover up. So I hope Linda is there, and I hope she's safe and I hope we can track her down and you have her on tomorrow night.
 
 [00:11:18] Art Bell:  
-No, no, I don't. No, the minute that listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden I can't yeah that's right and I can't get hold of I can't get a hold of him. Kimball Lewis. Kimball Lewis. Kimball Lewis, and I can't get a hold of him, and that was the last message I got from Linda. She hasn't been available by phone. I think she's taken off to Oregon. I really do.
+No, no, I don't. No, the minute that listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden-
+
+[00:11:41] Richard C. Hoagland:  
+Kimball... right?
+
+[00:11:41] Art Bell:  
+I can't- yeah, that's right. And I can't- I can't get hold of- I can't get a hold of him. Kimball Lewis.
+
+[00:11:51] Richard C. Hoagland:  
+Kimball Lewis.
+
+[00:11:52] Art Bell:  
+Kimball Lewis, and I can't get a hold of him, and that was the last message I got from Linda. She hasn't been available by phone. I think she's taken off to Oregon. I really do.
 
 [00:12:02] Richard C. Hoagland:  
 Well, we know she's a curious person, and if I were her, I would probably do the same thing. I just hope she took her cell phone with her.

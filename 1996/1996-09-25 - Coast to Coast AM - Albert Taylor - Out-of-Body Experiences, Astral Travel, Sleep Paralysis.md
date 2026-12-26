@@ -2305,25 +2305,46 @@ Thank you. I have a question. I had an out-of-body experience about 10 years ago
 Well, I tried for about a year to have one, and you fall asleep 99% of the time.
 
 [03:20:36] Albert Taylor:  
-That's good. You were close.
+Mm-hmm. That's good. You were close.
 
 [03:20:38] Caller 10 (Don):  
-Oh yeah, and I finally achieved it. And after leaving my body, let me tell you, seeing your own body laying there is quite a shock. Yes, yes it is. I managed to stay out of my body, and I was attempting to travel somewhere else. I wanted to go to a different place to kind of prove to myself that I did it. And
+Oh yeah, and I finally achieved it. And after leaving my body, let me tell you, seeing your own body laying there is quite a shock.
 
-[03:20:59] Caller 10 (Don):  
-Another entity entered my space. This entity looked; it appeared to be my mother. It looked like my mother, and this entity was scolding me, you know, yelling at me, kind of a like what are you doing?
+[03:20:47] Art Bell:  
+Mm.
+
+[03:20:47] Albert Taylor:  
+Yes.
+
+[03:20:47] Caller 10 (Don):  
+But-
+
+[03:20:48] Albert Taylor:  
+Yes, it is.
+
+[03:20:48] Caller 10 (Don):  
+I managed to stay out of my body, and I was attempting to travel somewhere else. I wanted to go to a different place to-
+
+[03:20:55] Albert Taylor:  
+Uh-huh.
+
+[03:20:56] Caller 10 (Don):  
+To kind of prove to myself that I did it.
+
+[03:20:58] Albert Taylor:  
+Mm-hmm.
+
+[03:20:58] Caller 10 (Don):  
+And another entity entered my space. This entity looked; it appeared to be my mother. It looked like my mother, and this entity was scolding me, you know, yelling at me, kind of a like what are you doing?
 
 [03:21:15] Art Bell:  
 Really?
 
+[03:21:16] Albert Taylor:  
+Hmm.
+
 [03:21:16] Caller 10 (Don):  
-And I'm curious. Could... was that a guardian angel?
-
-[03:21:20] Art Bell:  
-Possibly.
-
-[03:21:21] Caller 10 (Don):  
-Was that a...
+And I'm curious. Could... was that a guardian angel, possibly? Was that a...
 
 [03:21:23] Albert Taylor:  
 Your mother is alive?

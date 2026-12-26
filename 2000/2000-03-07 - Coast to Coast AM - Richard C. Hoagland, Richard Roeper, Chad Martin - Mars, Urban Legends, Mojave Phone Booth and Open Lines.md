@@ -2118,16 +2118,28 @@ New Zealand.
 The very first call, I'm standing in the middle of the desert, looking at Joshua trees. A couple of cows walk by me. I'm talking to a lady in New Zealand about what she was asking me about the weather there. Why? Is it really in the desert? Is it real? A lot of overseas callers. I had a guy from Scotland call me and said he heard a rumor that it was in downtown Vegas and it was all a joke, and I told him no, and I explained to him it is real, and I sent him a picture of it. I got his address. I took a picture of me.
 
 [02:10:24] Art Bell:  
-Oh that's a good question, by the way. Are there pictures of it on your website
+Oh that's a good question, by the way. Are there pictures of it on your website?
 
 [02:10:28] Chad Martin:  
-Yes I have 27 pictures of my adventures out there. You do just over the millennium. Yes, I have a lot more I want to put up, but I've been busy at work. There's a lot.
+Yes, I have 27 pictures of my adventures out there.
+
+[02:10:31] Art Bell:  
+You do?
+
+[02:10:31] Chad Martin:  
+All just over the millennium, yes. I have a lot more I want to put up, but I've been busy at work. There's a lot- I have a video-
 
 [02:10:35] Art Bell:  
-Oh, so you so you do work then?
+Oh, so you- so you do work then?
 
 [02:10:37] Chad Martin:  
-Yes, I'm a subcontractor, so I can work when I want. I just contract myself out to various companies, and I see it allows me to do what I want.
+Yes, I'm a subcontractor, so I can work when I want. I just contract myself out to various companies, and-
+
+[02:10:44] Art Bell:  
+I see.
+
+[02:10:44] Chad Martin:  
+It allows me to do what I want.
 
 [02:10:47] Art Bell:  
 So, so you can then devote your spare time to your hobby.

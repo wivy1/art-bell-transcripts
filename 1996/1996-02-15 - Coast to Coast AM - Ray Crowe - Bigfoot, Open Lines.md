@@ -511,13 +511,25 @@ Yes, sir.
 I talked to you on a Fast Blast some time ago to ask if you ever had a station running in Florida, like Tampa or somewhere.
 
 [01:13:30] Art Bell:  
-Oh, we have a number of stations in Florida. Yes, the Tampa area. Yeah,
+Oh, we have a number of stations in Florida. Yes.
 
-[01:13:33] Caller 1:  
-We're yeah we're in Tampa. Oh, okay. And then
+[01:13:32] Caller 1:  
+The Tampa area?
+
+[01:13:33] Art Bell:  
+Yeah, we're heard in Tampa.
+
+[01:13:35] Caller 1:  
+Oh, okay. And then-
 
 [01:13:35] Art Bell:  
-Let me see. What Tampa W E N D. Okay. Seven sixty in Tampa, Florida.
+Let me see. What- Tampa, W E N D.
+
+[01:13:41] Caller 1:  
+Okay.
+
+[01:13:42] Art Bell:  
+Seven sixty in Tampa, Florida.
 
 [01:13:44] Caller 1:  
 I'll pass that along.
