@@ -656,7 +656,7 @@ Okay, may I ask how much change there was, and did it in fact coincide with your
 Yes, it completely. What he was looking for was what was happening in the heal. Let's say when we were running energy. Let's call it that. When we were running energy or sending healing on those 10-minute intervals, there was a definite change from the times we were not sending intention, and that's what he was looking at. He was comparing the two, and he found that when he, you know, scientists do all sorts of statistical analysis and they do, they look at bell curves and all sorts of things, and he found that there were real differences in the bell curves when we were sending intention versus when we were not sending intention.
 
 [00:53:51] Art Bell:  
-Wow. How long a period? How many ten-minute segments did you do?
+Wow. How long a period? How many 10-minute segments did you do?
 
 [00:53:57] Lynne McTaggart:  
 We did, I think, nine of them.

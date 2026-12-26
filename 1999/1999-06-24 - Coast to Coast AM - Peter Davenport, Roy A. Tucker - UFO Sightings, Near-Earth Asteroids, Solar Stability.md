@@ -645,7 +645,7 @@ Excuse me. Twelve, ten minutes after midnight. That is.
 Oh, okay.
 
 [00:36:02] Peter Davenport:  
-That is Central Daylight Time. That means that if we're talking about the same object that was seen over Nicholasville, Kentucky, that it traveled that distance from Nicholasville up to Idaho in two minutes or less. And it did not generate a sonic boom that has been reported to us in any event. That's pretty respectable, if it's the same object, and the other part of the story that I have not yet reported is that a gentleman down in the San Diego area, shortly after this incident, probably within twenty minutes or so, saw a very anomalous object. He called it a turbofan. I don't know what a turbofan is. It's a type of engine. It's not a type of craft, to the best of my knowledge.
+That is Central Daylight Time. That means that if we're talking about the same object that was seen over Nicholasville, Kentucky, that it traveled that distance from Nicholasville up to Idaho in two minutes or less. And it did not generate a sonic boom that has been reported to us in any event. That's pretty respectable, if it's the same object, and the other part of the story that I have not yet reported is that a gentleman down in the San Diego area, shortly after this incident, probably within 20 minutes or so, saw a very anomalous object. He called it a turbofan. I don't know what a turbofan is. It's a type of engine. It's not a type of craft, to the best of my knowledge.
 
 [00:36:52] Art Bell:  
 Right.

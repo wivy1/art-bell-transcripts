@@ -617,7 +617,7 @@ And the next pass is worse because it's hit another satellite or two by then, an
 Yeah, though there was some math being played with there in terms of the time it took the debris to circle the Earth and come back and hit things again.
 
 [01:02:13] Art Bell:  
-They were kind of sticking to ninety minutes, weren't they? But
+They were kind of sticking to 90 minutes, weren't they? But
 
 [01:02:17] William R. Forstchen:  
 Remember, the targets that were going to be hit are also moving in Earth orbit as well, at different points. But nevertheless, I love the movie, and I think it would help generate interest again in the space program.

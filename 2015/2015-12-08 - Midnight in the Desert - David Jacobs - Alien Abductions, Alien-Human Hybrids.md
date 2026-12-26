@@ -1306,7 +1306,7 @@ Sounds like it, though.
 Seemed out of this planet, you know. I had no other way of explaining it, but you know, your hubrid theory kind of fit in very nicely, you know.
 
 [02:19:24] Art Bell:  
-Yeah, it indeed does. All right, look again. I'm going to say this again. If there's any women out there who don't mind talking, and or healthcare workers who have seen these embryos disappear around the ten week mark, plus or minus a little bit. I sure would appreciate an email, `artbell@knye.com`. That's `artbell@knye.com`. Mark, you're on the air.
+Yeah, it indeed does. All right, look again. I'm going to say this again. If there's any women out there who don't mind talking, and or healthcare workers who have seen these embryos disappear around the 10 week mark, plus or minus a little bit. I sure would appreciate an email, `artbell@knye.com`. That's `artbell@knye.com`. Mark, you're on the air.
 
 [02:19:52] Caller 12 (Mark):  
 Howdy. One of my earliest memories I have as a young young child is a nightmare about gray aliens and whatnot, a face floating above my head. I think in a crib,

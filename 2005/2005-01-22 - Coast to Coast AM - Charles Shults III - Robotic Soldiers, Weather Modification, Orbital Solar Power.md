@@ -443,7 +443,7 @@ Have any been time travelers?
 Exactly.
 
 [00:34:21] Art Bell:  
-I'm. I'll tell you what, sir. I am actively considering that right now, not just with respect to Nostradamus, but with respect to the whole time question, and in legitimate circumstances, when we have evidence so strong, for example, the Princeton study, the conscious human consciousness study, it is so remarkable what's going on. It implies time travel because the registering of a large event can begin thirty minutes to two hours before the event itself happens. Now that implies some kind of precognitive time travel. That's what it implies. And were some of the very best, like Nostradamus, could they have been time travelers? I think so, sir. It's something we've got to consider.
+I'm. I'll tell you what, sir. I am actively considering that right now, not just with respect to Nostradamus, but with respect to the whole time question, and in legitimate circumstances, when we have evidence so strong, for example, the Princeton study, the conscious human consciousness study, it is so remarkable what's going on. It implies time travel because the registering of a large event can begin 30 minutes to two hours before the event itself happens. Now that implies some kind of precognitive time travel. That's what it implies. And were some of the very best, like Nostradamus, could they have been time travelers? I think so, sir. It's something we've got to consider.
 
 [00:35:16] Caller 6 (Gary):  
 Yeah, I mean, so many people, you know, have hit it right on the nose, and what's happening in the world today, and future events. You know, it seems to me that there may be some of that happening or has happened in the past that these people from the future that know what has happened to our planet,

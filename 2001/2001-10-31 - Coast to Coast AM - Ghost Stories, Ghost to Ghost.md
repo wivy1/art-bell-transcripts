@@ -283,7 +283,7 @@ So it's kind of strange. Well, anyway, he walked through the hallway, and there 
 Of course not.
 
 [00:16:05] Caller 3 (John):  
-So I get up and I follow him into my parents' bedroom. And when I had been in there for, I guess, about ten seconds or something, I felt a very real presence. The same kind of thing that I felt growing up, going to sleep in my room. That same kind of feeling that very hard to describe. But you know,
+So I get up and I follow him into my parents' bedroom. And when I had been in there for, I guess, about 10 seconds or something, I felt a very real presence. The same kind of thing that I felt growing up, going to sleep in my room. That same kind of feeling that very hard to describe. But you know,
 
 [00:16:23] Art Bell:  
 I know the feeling. No need to describe it. Right.

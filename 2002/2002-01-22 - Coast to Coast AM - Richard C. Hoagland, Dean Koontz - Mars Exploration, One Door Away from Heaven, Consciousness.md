@@ -1370,7 +1370,7 @@ I have thought for the longest time we're headed down a terrible path, a very da
 I'm so honored to have you here. You don't do a lot of appearances like this, and outside of the program that I do, I don't either. I shun them. I don't do television. I hate TV. I've turned down billions of things, it seems like, and I just somehow I've always felt that this is what I should be doing, not other things, and I've just turned them all down. And apparently, you're much the same way, in that you don't do the national book tours, and yet your books succeed anyway. That isn't what makes them.
 
 [03:10:31] Dean Koontz:  
-I've turned down all those morning shows that you're supposed to have to do. Yeah, and the TV I've done was basically I went on Tom Snyder a number of times when he was on the air, and that was because you could sit and talk for twenty or thirty minute segment, and it was like real people talking to each other.
+I've turned down all those morning shows that you're supposed to have to do. Yeah, and the TV I've done was basically I went on Tom Snyder a number of times when he was on the air, and that was because you could sit and talk for 20 or 30 minute segment, and it was like real people talking to each other.
 
 [03:10:49] Art Bell:  
 Kind of like this, same format. Yes, yeah, yeah. Tom Snyder was I've enjoyed him a lot. West of the Rockies, you're on the air with Dean Koontz. Not a lot of time. Hello.

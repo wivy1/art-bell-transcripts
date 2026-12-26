@@ -1109,7 +1109,7 @@ That's right.
 And then he was trying to step me through the process of trying to clean up the infection. So I kept this guy on the line going for a while, and then I had actually go to an appointment I had, but I actually recorded it, and I'm looking for it on my website where I posted. It's actually quite funny.
 
 [01:18:49] Art Bell:  
-Right, Paul did that, but after an hour and ten minutes, he told the guy, "Oh, I've got Apple." What happened is the guy called him back and called him every name in English that he could think of, and his family and everything else, and then every Indian curse word he could hurl at him, and I think called him twice. He was so angry. Oh
+Right, Paul did that, but after an hour and 10 minutes, he told the guy, "Oh, I've got Apple." What happened is the guy called him back and called him every name in English that he could think of, and his family and everything else, and then every Indian curse word he could hurl at him, and I think called him twice. He was so angry. Oh
 
 [01:19:15] Kevin Mitnick:  
 Well.

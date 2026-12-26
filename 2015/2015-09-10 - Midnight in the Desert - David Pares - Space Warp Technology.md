@@ -561,7 +561,7 @@ Well, it just means that the center of this thing was more compressed than than 
 Right.
 
 [00:57:35] David Pares:  
-We have ferrous material and non-ferrous material. It pulls the materials, whether makes no difference what it is, it will pull the material on the torsion bar towards the engine, so that's another indicator that the fabric of space is literally being torn, is being moved through solid objects, and being affected by something that's stationary. In this case, a torsion bar which is freely suspended. Now, some people will claim, "Oh, you're just electrifying the air." These experiments only run fifteen seconds at a time. There's no way you can energize or charge the air in that little amount of time.
+We have ferrous material and non-ferrous material. It pulls the materials, whether makes no difference what it is, it will pull the material on the torsion bar towards the engine, so that's another indicator that the fabric of space is literally being torn, is being moved through solid objects, and being affected by something that's stationary. In this case, a torsion bar which is freely suspended. Now, some people will claim, "Oh, you're just electrifying the air." These experiments only run 15 seconds at a time. There's no way you can energize or charge the air in that little amount of time.
 
 [00:58:18] Art Bell:  
 Right.

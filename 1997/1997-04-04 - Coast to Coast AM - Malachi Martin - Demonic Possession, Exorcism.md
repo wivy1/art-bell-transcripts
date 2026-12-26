@@ -1595,7 +1595,7 @@ I'll watch carefully.
 I think that something will take place. I don't know. I'm not a prophet.
 
 [02:26:30] Art Bell:  
-A week to ten days-that's a short call. Wildcard line, you're on the air with Father Martin. Hi.
+A week to 10 days-that's a short call. Wildcard line, you're on the air with Father Martin. Hi.
 
 [02:26:35] Caller 3:  
 Hi. Superb program this evening, Art. Thank you, Father Martin.

@@ -229,7 +229,7 @@ Well, we sat there. My friend said to me, he says, "You ain't gonna believe what
 I repeat, sir, why didn't you call?
 
 [00:25:34] Caller 6 (Steve):  
-We watched her for about ten minutes or something like that, and we left and called the police.
+We watched her for about 10 minutes or something like that, and we left and called the police.
 
 [00:25:40] Art Bell:  
 Ah, okay, good.

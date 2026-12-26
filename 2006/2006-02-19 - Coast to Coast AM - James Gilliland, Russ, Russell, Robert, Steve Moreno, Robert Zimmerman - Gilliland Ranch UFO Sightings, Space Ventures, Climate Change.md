@@ -419,7 +419,7 @@ Flabbergasted. Actually, I think that out of most was the. I guess, the gracing 
 But you apparently had a multitude of sightings.
 
 [00:26:23] Robert:  
-We did. There were, and you know, James is does have some type of an attunement to it. We would be standing there as a small group, and he would say, "There's something coming from the south." He'd turn to the south, and we'd look there, and sure enough, within a matter of you know thirty seconds to a minute, there would be something there, dimly seen, coming across the sky, traversing over the ranch.
+We did. There were, and you know, James is does have some type of an attunement to it. We would be standing there as a small group, and he would say, "There's something coming from the south." He'd turn to the south, and we'd look there, and sure enough, within a matter of you know 30 seconds to a minute, there would be something there, dimly seen, coming across the sky, traversing over the ranch.
 
 [00:26:44] Art Bell:  
 And there wouldn't be any way in your mind, in the world, that James could have perpetrated these things.

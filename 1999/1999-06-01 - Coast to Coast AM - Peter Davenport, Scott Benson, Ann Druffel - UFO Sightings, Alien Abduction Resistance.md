@@ -24,7 +24,7 @@ Thank you very much. Always a pleasure to be here. A lot going on. I'm delighted
 Really?
 
 [00:05:27] Peter Davenport:  
-During this hour, a lot has gone on, and I think because of that, just marvelous interview you had with Jose Escamilla. What was it about a week or ten days ago?
+During this hour, a lot has gone on, and I think because of that, just marvelous interview you had with Jose Escamilla. What was it about a week or 10 days ago?
 
 [00:05:39] Art Bell:  
 On rods.

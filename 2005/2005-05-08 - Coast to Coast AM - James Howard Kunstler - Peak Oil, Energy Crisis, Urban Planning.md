@@ -1407,7 +1407,7 @@ Yeah, they're still pretty super. I don't know. I happen to believe that our eco
 And that will be a well. Again, you're projecting the beginning of the really tough times in about three years. So, when do we begin withdrawing? Is there a way to foresee that?
 
 [02:25:12] James Howard Kunstler:  
-Oh, you know, I think that any reasonable person could look at the situation and say, "Well, we're probably not going to be-" You know, do we stay in Iraq for two years, two more years, four more years, six years? What seems really reasonable? And at what point we start exhausting our military and bankrupting our treasury in doing that? I think that you could come up with a range of time that most people could agree on. You know, probably something between, you know, the next twelve and forty-eight months. We're going to have to decide whether we stick around there.
+Oh, you know, I think that any reasonable person could look at the situation and say, "Well, we're probably not going to be-" You know, do we stay in Iraq for two years, two more years, four more years, six years? What seems really reasonable? And at what point we start exhausting our military and bankrupting our treasury in doing that? I think that you could come up with a range of time that most people could agree on. You know, probably something between, you know, the next 12 and 48 months. We're going to have to decide whether we stick around there.
 
 [02:25:48] Art Bell:  
 All right.

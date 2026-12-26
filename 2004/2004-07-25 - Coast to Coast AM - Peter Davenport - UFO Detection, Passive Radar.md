@@ -932,7 +932,7 @@ My presumption is it can. Again, I would like to emphasize for our audience that
 Okay, but what it is going to require, though, having the signal there is part of the battle. Being able to receive it's part of the battle. Being able to interpret what you get is most of the battle, and it's going to require some sort of very sophisticated software To begin to understand what we receive, how would you propose we acquire that?
 
 [01:53:20] Peter Davenport:  
-Yeah, well, in point of fact, it already exists. There are a number of passive radar systems that are in operation. Interestingly, one of the probably the more well known systems is within twenty minutes' walk of the National UFO Reporting Center. It's based at the University of Washington in the Electrical Engineering Department, and they use this system. They listen for a reflected signal that is transmitted on the east side of the Cascade Mountains. It reflects off the ionosphere, and they image the shape of the ionosphere using the reflected signal. So this system already exists.
+Yeah, well, in point of fact, it already exists. There are a number of passive radar systems that are in operation. Interestingly, one of the probably the more well known systems is within 20 minutes' walk of the National UFO Reporting Center. It's based at the University of Washington in the Electrical Engineering Department, and they use this system. They listen for a reflected signal that is transmitted on the east side of the Cascade Mountains. It reflects off the ionosphere, and they image the shape of the ionosphere using the reflected signal. So this system already exists.
 
 [01:54:02] Art Bell:  
 By the way, those would be some people you could call.

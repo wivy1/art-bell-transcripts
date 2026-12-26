@@ -788,7 +788,7 @@ Yes.
 [01:27:19] Caller 6 (Dorothy):  
 Excuse me. I have three things to discuss. Number one, approximately a year ago, July or August, New Lenox, Illinois. Man and his wife coming home. He is a scientist with a major government installation. It had started to rain. They had just come over a railroad track, and they saw blue lights following them. They thought it was a police car coming up on him, so he blew down. So he thought he was speeding, and it caught up with him and came into the car and went nowhere. It just lit up the car, but it was a big blue ball of light.
 
-Now it was raining. They came on to where I was. They said they had come directly there. The lights were off because there had been, more like an explosion or something that hit a power transformer. Now they thought they had come directly, which I wasn't more than four minutes away from where they were, but there was a good half hour to forty-five minute time lapse from the time that blue light was in their car to the time they got to the house.
+Now it was raining. They came on to where I was. They said they had come directly there. The lights were off because there had been, more like an explosion or something that hit a power transformer. Now they thought they had come directly, which I wasn't more than four minutes away from where they were, but there was a good half hour to 45 minute time lapse from the time that blue light was in their car to the time they got to the house.
 
 [01:28:28] Greg Long:  
 That's interesting.
@@ -804,7 +804,7 @@ There are accounts in the UFO literature of balls that do follow automobiles for
 The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
 
 [01:29:33] Caller 6 (Dorothy):  
-Well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to forty five minutes.
+Well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to 45 minutes.
 
 [01:29:43] Art Bell:  
 All right, all right. Thank you, Greg. Are there a lot of reports of disruptions of vehicles operation? In other words, engines stopping that sort of thing associated with the appearance of the balls?

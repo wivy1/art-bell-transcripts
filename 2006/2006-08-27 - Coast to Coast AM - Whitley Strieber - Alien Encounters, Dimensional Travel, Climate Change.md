@@ -210,7 +210,7 @@ Hi, my name is Mark from Cleveland, Ohio.
 Hello, Mark.
 
 [00:27:30] Caller 4 (Mark):  
-And I exist in it's it could be another dimension or a universe, like anywhere from a split second up to ten seconds in advance of the future. And one time, this was proven out amongst all the people who knew me at a local carnival. We had a gambling table, and I sat there for about a good three hours, telling people when to bet and when not to bet. And we took them to task. I mean, just wiped the table, and everybody was like, "How do you know? How do you know?" And it was a simple dice game, but it was.
+And I exist in it's it could be another dimension or a universe, like anywhere from a split second up to 10 seconds in advance of the future. And one time, this was proven out amongst all the people who knew me at a local carnival. We had a gambling table, and I sat there for about a good three hours, telling people when to bet and when not to bet. And we took them to task. I mean, just wiped the table, and everybody was like, "How do you know? How do you know?" And it was a simple dice game, but it was.
 
 [00:28:14] Art Bell:  
 So, what did you tell them when they said, "How do you know?" What did you say?

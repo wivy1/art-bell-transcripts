@@ -320,7 +320,7 @@ Yes, that's what Newsweek magazine said on March 28 in that article, "The End of
 That's true.
 
 [00:28:44] Lindsey Williams:  
-And as a result, we have created a medical disaster. Modern day medicine has created a holocaust, and it's only a matter of time until it comes in the back door. In fact, it's very interesting. I was sent by a doctor in Madison, Wisconsin. This just this week, the University of Wisconsin in Madison has added for the first time this this fall a course entitled "Infections That Do Not Respond." Would you believe? And you can take - it's a thirty hour course and AMA credit, and it's in the University of Madison in Wisconsin. Why? They know that we're on the verge of a disaster.
+And as a result, we have created a medical disaster. Modern day medicine has created a holocaust, and it's only a matter of time until it comes in the back door. In fact, it's very interesting. I was sent by a doctor in Madison, Wisconsin. This just this week, the University of Wisconsin in Madison has added for the first time this this fall a course entitled "Infections That Do Not Respond." Would you believe? And you can take - it's a 30 hour course and AMA credit, and it's in the University of Madison in Wisconsin. Why? They know that we're on the verge of a disaster.
 
 But people don't need to worry at all because there is something they can do if they will build that immune system. They don't have to worry about all of these things. Take responsibility for our own health. I have a five point that I urge people to do. Take responsibility for your health. We can't expect someone else to take care of us, like the doctors. Don't wait till the plague hits to build that immune system.
 

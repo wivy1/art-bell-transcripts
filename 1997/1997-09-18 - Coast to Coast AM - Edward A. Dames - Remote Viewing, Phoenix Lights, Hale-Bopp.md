@@ -35,7 +35,7 @@ Oh, that's good because I already got him on the bulletin board in the conspirac
 Joe Bob, I think.
 
 [00:23:12] Caller 1 (Ken):  
-Joe Bob, whatever it is, was a fake. I did a eight minute and thirty five second reversal on it. It was eight minutes and thirty five seconds. It was fake. He said such things as "I'm a fake," "I'm faking it," "I'm a fraud," and he said the term "sitting on a toilet." Yeah, he just said that way. Talk about the ground opening.
+Joe Bob, whatever it is, was a fake. I did a eight minute and 35 second reversal on it. It was eight minutes and 35 seconds. It was fake. He said such things as "I'm a fake," "I'm faking it," "I'm a fraud," and he said the term "sitting on a toilet." Yeah, he just said that way. Talk about the ground opening.
 
 [00:23:36] Art Bell:  
 Well, I said that was about a fifty-fifty shot at best.

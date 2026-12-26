@@ -1979,7 +1979,7 @@ Tampa, Florida.
 Okay.
 
 [03:15:05] Caller 16:  
-And my concern is the communications that's going to occur from there. If you're going to have these wealthy individuals, these Bill Gates, these Warren Buffetts, these Ken Roberts, that's who you are. If you're going to have them there for two weeks or thirty days, they're obviously going to want to communicate with their businesses back on the planet.
+And my concern is the communications that's going to occur from there. If you're going to have these wealthy individuals, these Bill Gates, these Warren Buffetts, these Ken Roberts, that's who you are. If you're going to have them there for two weeks or 30 days, they're obviously going to want to communicate with their businesses back on the planet.
 
 [03:15:25] Art Bell:  
 Sure.

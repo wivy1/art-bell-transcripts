@@ -1261,7 +1261,7 @@ Yeah.
 Anyway, Los Angeles.
 
 [01:25:27] Peter Davenport:  
-Yeah, let's go to Los Angeles, and I hope we have a few listeners down there tonight. Because just four days ago, there was a apparently, we have only one source on this, but apparently a very dramatic event. It was not a missile launch for reasons that will become evident to our listeners here very shortly. And this was a former LAPD officer who witnessed what you're about to hear. It's about a two minute and fifteen second cut. Art, it's a little bit longer than I like to play.
+Yeah, let's go to Los Angeles, and I hope we have a few listeners down there tonight. Because just four days ago, there was a apparently, we have only one source on this, but apparently a very dramatic event. It was not a missile launch for reasons that will become evident to our listeners here very shortly. And this was a former LAPD officer who witnessed what you're about to hear. It's about a two minute and 15 second cut. Art, it's a little bit longer than I like to play.
 
 [01:26:02] Art Bell:  
 No, that's right.

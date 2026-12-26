@@ -269,7 +269,7 @@ Well, the cameraman's version of this, as I understand it- now, this particular 
 Right.
 
 [00:13:01] Bob Shell:  
-When he paused between rolls of film, his rolls of film were about two minutes and forty seconds long.
+When he paused between rolls of film, his rolls of film were about two minutes and 40 seconds long.
 
 [00:13:08] Art Bell:  
 Right.

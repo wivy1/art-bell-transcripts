@@ -915,7 +915,7 @@ Embarrassed his government.
 Then was sorry that he helped you.
 
 [01:27:35] Peter Robbins:  
-Well, I think in retrospect he definitely was because it was an embarrassment to Her Majesty's government and to the Ministry of Defence. And the one quote that I'd like to read tonight, and we'll take all of twenty seconds, is from the back of our first edition. So you and your listeners can understand how he felt about our book when it came out.
+Well, I think in retrospect he definitely was because it was an embarrassment to Her Majesty's government and to the Ministry of Defence. And the one quote that I'd like to read tonight, and we'll take all of 20 seconds, is from the back of our first edition. So you and your listeners can understand how he felt about our book when it came out.
 
 [01:27:55] Art Bell:  
 Go ahead.

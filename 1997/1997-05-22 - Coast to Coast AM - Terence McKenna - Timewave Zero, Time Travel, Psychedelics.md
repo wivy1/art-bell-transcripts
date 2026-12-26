@@ -728,7 +728,7 @@ Are they one and the same in your view, or
 They may be? I thought that you know these DMT creatures. What are they? And the conservative position, since we know there are human beings, is they must be some kind of human being. But what kind? And the only answer I can come up with is souls. I mean, I resisted this, but is it possible that shamans have been using plants to peer into the great beyond, and that there is a kind of ecology of souls out there? When you ask the shaman, they say, "Well, you weren't listening. We told you we did it with ancestor magic." Say, "Oh, I get it. An ancestor. An ancestor is actually a dead person."
 
 [01:20:10] Art Bell:  
-Oh, absolutely, absolutely fascinating, Terence. Listen to me. We're at the top of the hour. Go take a ten or twelve minute break, and when we come back, we're going to talk about souls because I've got some recent, really incredible news about souls, and you're just the right guy to comment on that. And don't worry, folks, we will get the lines open. Terence, rest.
+Oh, absolutely, absolutely fascinating, Terence. Listen to me. We're at the top of the hour. Go take a 10 or 12 minute break, and when we come back, we're going to talk about souls because I've got some recent, really incredible news about souls, and you're just the right guy to comment on that. And don't worry, folks, we will get the lines open. Terence, rest.
 
 [01:20:32] Terence McKenna:  
 Okay.

@@ -41,7 +41,7 @@ Well, I'm delighted to be back on, Art. It's always a privilege and a pleasure t
 In other words, he wants to keep his job.
 
 [00:09:55] Peter Davenport:  
-He wants to keep his job, and you'll hear his comment right at the end of about a four-minute, fifteen-second cut that I'd like to play here in a little bit. Comment about how it's important that the lieutenant not be apprised of this. But in brief, Art, it appears to me that a law enforcement helicopter that was patrolling over South Bay, the South Bay part of Los Angeles, was not forced out of the air by a UFO. But after a UFO approached them, the pilot elected, it's my understanding, to go back to his headquarters and land his helicopter.
+He wants to keep his job, and you'll hear his comment right at the end of about a four-minute, 15-second cut that I'd like to play here in a little bit. Comment about how it's important that the lieutenant not be apprised of this. But in brief, Art, it appears to me that a law enforcement helicopter that was patrolling over South Bay, the South Bay part of Los Angeles, was not forced out of the air by a UFO. But after a UFO approached them, the pilot elected, it's my understanding, to go back to his headquarters and land his helicopter.
 
 [00:10:29] Art Bell:  
 I can understand that.

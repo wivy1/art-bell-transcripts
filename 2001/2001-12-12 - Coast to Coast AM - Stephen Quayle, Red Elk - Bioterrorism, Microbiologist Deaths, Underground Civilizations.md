@@ -368,7 +368,7 @@ And then a lot of the analysts they've had the talking head analysts said, well,
 Right?
 
 [00:37:30] Stephen Quayle:  
-And then the interesting thing that people need to understand is one of the Muslim advisors to Vladimir Putin made this statement just about a week to ten days ago. He said, and he's a Muslim. He said, "The clock is ticking. The torpedo is ready for the next event against the United States." That's a very scary statement. Clock is ticking.
+And then the interesting thing that people need to understand is one of the Muslim advisors to Vladimir Putin made this statement just about a week to 10 days ago. He said, and he's a Muslim. He said, "The clock is ticking. The torpedo is ready for the next event against the United States." That's a very scary statement. Clock is ticking.
 
 [00:37:53] Art Bell:  
 Torpedo is ready.

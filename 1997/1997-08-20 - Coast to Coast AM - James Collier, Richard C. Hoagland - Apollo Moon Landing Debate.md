@@ -1528,13 +1528,13 @@ The first two hours of this. No, that's correct. They did not.
 Okay, so let me in 30 seconds. I'm going to tell them this.
 
 [01:42:26] Art Bell:  
-Well, you can't. You don't have thirty seconds. You will when we come back. We're at the bottom of the hour. We spent a lot of time giving out numbers and information and stuff. All right. Right. So everybody hold tight, and we'll be right back. James Collier from New York, Richard C. Hoagland from an area near Albuquerque. Did we or did we not go to the moon? That's the question.
+Well, you can't. You don't have 30 seconds. You will when we come back. We're at the bottom of the hour. We spent a lot of time giving out numbers and information and stuff. All right. Right. So everybody hold tight, and we'll be right back. James Collier from New York, Richard C. Hoagland from an area near Albuquerque. Did we or did we not go to the moon? That's the question.
 
 [01:43:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:56] Art Bell:  
-Did we or did we not go to the moon? James Collier in New York. Richard C. Hoagland near Albuquerque. We'll get back to them in a moment. All right, back now to James Collier and Richard C. Hoagland. James, you wanted to do a thirty second recap. Let's hear that.
+Did we or did we not go to the moon? James Collier in New York. Richard C. Hoagland near Albuquerque. We'll get back to them in a moment. All right, back now to James Collier and Richard C. Hoagland. James, you wanted to do a 30 second recap. Let's hear that.
 
 [01:44:13] James Collier:  
 All right, for my friends in L.A. Basically, it's a debate between Richard and I, and I have a 90 minute videotape out called "Was It Only a Paper Moon," and I'm claiming that we did not go to the moon based on what I've discovered and put on this 90 minute tape, which we'll give you how to get in the next hour. And what we've established so far is that I claim that one of the reasons, if you'd have gone to the moon and taken a video camera and put it on an astronaut and tilted it up and said, "There's the Earth," I would have believed we went, but they never did it. Richard debated that. All right, let me
@@ -2282,7 +2282,7 @@ At a time.
 I know. I'm going to tell you. I when you get my video.
 
 [02:37:27] Richard C. Hoagland:  
-Remember the amount of money spent by Ron Howard on Apollo thirteen to film in tiny thirty second segments that footage in the so called Vomit Comet. We have literally hundreds of hours of zero gravity.
+Remember the amount of money spent by Ron Howard on Apollo thirteen to film in tiny 30 second segments that footage in the so called Vomit Comet. We have literally hundreds of hours of zero gravity.
 
 [02:37:42] James Collier:  
 I know. Well, get me right.

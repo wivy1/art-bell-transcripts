@@ -1775,7 +1775,7 @@ One of the things that we say when we set circle that we are standing in a place
 Sure.
 
 [01:38:52] Tish Owen:  
-There were so many battles fought, and there's so many dead people that are still not at rest. But one of my daughters went to school in Murfreesboro, which is down the road about 45 miles, forty-five minutes, and she was coming home. She'd only been there about a week or so. She was coming home. She was coming up the back road, and she called me and she said, "So, are you familiar with this Stones River Battlefield place?" And I said, "Well, yes, as a matter of fact, I am." And she said, "Oh my God, it's so haunted." And she has an affinity; she sees dead people, and so she's driving along the back road. It is dusk, and they're all waving at her. Okay, and I said, "Well, you have two choices: you can either a not come home that way, or b don't come home that way at dusk." So, there's your story.
+There were so many battles fought, and there's so many dead people that are still not at rest. But one of my daughters went to school in Murfreesboro, which is down the road about 45 miles, 45 minutes, and she was coming home. She'd only been there about a week or so. She was coming home. She was coming up the back road, and she called me and she said, "So, are you familiar with this Stones River Battlefield place?" And I said, "Well, yes, as a matter of fact, I am." And she said, "Oh my God, it's so haunted." And she has an affinity; she sees dead people, and so she's driving along the back road. It is dusk, and they're all waving at her. Okay, and I said, "Well, you have two choices: you can either a not come home that way, or b don't come home that way at dusk." So, there's your story.
 
 [01:39:41] Art Bell:  
 Are ghosts real?

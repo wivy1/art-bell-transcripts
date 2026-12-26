@@ -281,7 +281,7 @@ I must confess I was listening in on - during the first hour and I found that ob
 Well, a little bit, but perhaps not this much.
 
 [00:47:43] John C. Mankins:  
-Not 50 cents in ten days.
+Not 50 cents in 10 days.
 
 [00:47:45] Art Bell:  
 No.

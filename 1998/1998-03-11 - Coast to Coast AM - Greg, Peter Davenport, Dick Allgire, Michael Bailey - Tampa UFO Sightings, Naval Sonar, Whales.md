@@ -662,7 +662,7 @@ Yes.
 You've got a phone there, and if somebody sees something they don't understand, gets video, photographs, whatever. There is a number. What is it?
 
 [01:04:13] Peter Davenport:  
-The National UFO Reporting Hotline for UFO reports is area code 206-722-3000. And again, we're having to ask people to try to limit their calls from 8 a.m. to midnight. That's two workdays every twenty-four hour period.
+The National UFO Reporting Hotline for UFO reports is area code 206-722-3000. And again, we're having to ask people to try to limit their calls from 8 a.m. to midnight. That's two workdays every 24 hour period.
 
 [01:04:31] Art Bell:  
 Right,

@@ -54,7 +54,7 @@ Because that's kind of a good overview.
 All right. If you want a visual aid as we talk about this, do that and go ahead, Richard.
 
 [00:06:21] Richard C. Hoagland:  
-Well, all right. So we've got this extremely extensive analysis which at everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or ninety minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish. It's a
+Well, all right. So we've got this extremely extensive analysis which at everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or 90 minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish. It's a
 
 [00:06:49] Art Bell:  
 Big one.
