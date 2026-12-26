@@ -869,11 +869,8 @@ Yeah, I know.
 [01:04:37] Caller 11:  
 And you know something like that can explode and we're on you know eggshells so to speak right now and I God I hope to God that this doesn't happen but it's definitely possibility and also I wanted to ask you about Richard Beeman or Beeharts lawsuit or the Terry Reid's lawsuit against Beeharts do you know anything about that
 
-[01:04:59] Unknown Speaker 3:  
-Right
-
-[01:05:00] David Aikman:  
-Well in the case of the correction of the statement I believe you were saying that he had been incorrectly reported as saying he was God is that correct
+[01:04:59] David Aikman:  
+Right. Well, in the case of the correction of the statement, I believe you were saying that he had been incorrectly reported as saying he was God. Is that correct?
 
 [01:05:09] Art Bell:  
 Yes, that is what he was saying. We're going to have to hold the answer to that
@@ -917,7 +914,7 @@ Oh well, there was a bombshell. All right, fine. You go ahead and handle that, D
 [01:08:15] David Aikman:  
 Let me see if I can get that into a bucket of water without tripping up on the way.
 
-[01:08:20] Unknown Speaker 4:  
+[01:08:20] Art Bell:  
 Yeah.
 
 [01:08:21] David Aikman:  
@@ -3047,25 +3044,25 @@ Bothell, Washington.
 [03:03:09] Art Bell:  
 Bothell, Washington. And my other caller, where are you? Where are you? Oh no! No, this can't be happening. Let me see. Let me try it again here. Wait a minute. Let's try this. All right. Are you there?
 
-[03:03:26] Caller 44:  
+[03:03:26] Caller 48:  
 Yeah.
 
 [03:03:27] Art Bell:  
 All right. Do you want?
 
-[03:03:28] Caller 44:  
+[03:03:28] Caller 48:  
 I got disconnected, but I'm here now.
 
 [03:03:30] Art Bell:  
 You're here. And which side of this do you want to argue?
 
-[03:03:33] Caller 44:  
+[03:03:33] Caller 48:  
 Oh, I'm against Doc.
 
 [03:03:35] Art Bell:  
 You're against Doc. Well, it's not. It's okay. It's not Doc we've got, but we've got a fellow here in Bothell, Washington, who agrees with Doc. So both of you are on the air. Go ahead.
 
-[03:03:44] Caller 44:  
+[03:03:44] Caller 48:  
 Oh, okay. He's in for Doc.
 
 [03:03:46] Art Bell:  
@@ -3074,37 +3071,37 @@ Yeah,
 [03:03:46] Caller 47 (Nick the Radical):  
 I'm Nick the Radical.
 
-[03:03:49] Caller 44:  
+[03:03:49] Caller 48:  
 You're crazy. I'm so tired of you people.
 
 [03:03:55] Art Bell:  
 Turn your, ma'am. Turn your whoever's got the radio on. Turn it off.
 
-[03:04:01] Caller 44:  
+[03:04:01] Caller 48:  
 It's off. The radio's off. Go ahead. I want to hear you. Go ahead.
 
 [03:04:06] Caller 47 (Nick the Radical):  
 Well, you said I was crazy.
 
-[03:04:08] Caller 44:  
+[03:04:08] Caller 48:  
 Oh, go ahead.
 
 [03:04:09] Caller 47 (Nick the Radical):  
 I would like to give you a reasoned argument if you'll just stop and think about it for a moment.
 
-[03:04:16] Caller 44:  
+[03:04:16] Caller 48:  
 I'm willing to hear you. Go ahead.
 
 [03:04:17] Caller 47 (Nick the Radical):  
 What is your most precious right as an American citizen? If you'll answer that, I can go on.
 
-[03:04:23] Caller 44:  
+[03:04:23] Caller 48:  
 What is yours?
 
 [03:04:25] Caller 47 (Nick the Radical):  
 My right to vote.
 
-[03:04:26] Caller 44:  
+[03:04:26] Caller 48:  
 Telling me what my rights are?
 
 [03:04:27] Caller 47 (Nick the Radical):  
@@ -3112,67 +3109,70 @@ No, I asked you, and I believe that my most precious right, if you don't agree t
 
 The only reason is for a high crime or treason. That's my argument. Because if you
 
-[03:05:25] Caller 44:  
+[03:05:25] Caller 48:  
 Say, why was it wrong for Nixon to be pardoned, but okay for Rostenkowski? Why then, if that's what you're saying, you mean Ford? Why, why is it okay for him? This is what I'm saying. I'm tired of the contradictions. I'm tired of the people on your side telling us what we do. Everything we do is wrong, but then you turn around, you do it, and it's right.
 
 [03:05:47] Caller 47 (Nick the Radical):  
 No, I'm on the same side you are. If you'll stop and think about it,
 
-[03:05:51] Caller 44:  
+[03:05:51] Caller 48:  
 How can that be? I thought you were. I thought I was debating someone who was not on my side.
 
 [03:05:56] Caller 47 (Nick the Radical):  
 Well, I was. If I had been president, I would not have pardoned
 
-[03:06:02] Caller 44:  
+[03:06:02] Caller 48:  
 Richard Nixon was a president,
 
 [03:06:04] Caller 47 (Nick the Radical):  
 But he had that power to continue the government of the United States as a democracy. You've got to have the power.
 
-[03:06:12] Caller 44:  
+[03:06:12] Caller 48:  
 Yeah, we need to start being like a democracy and stop having the people on your side telling us what we're going to do, every move we're going to make, what we're going to eat, what we're going to drink, how we're going to live.
 
 [03:06:20] Caller 47 (Nick the Radical):  
 Well, forget me. Just go ahead and give your position.
 
-[03:06:23] Caller 44:  
+[03:06:23] Caller 48:  
 Well, I already gave it to you.
 
 [03:06:27] Caller 47 (Nick the Radical):  
 What? Why is it that you want an elected official to be pushed out of office by anybody but the people that voted that person in? If you believe that a legislator or an elected official should be pushed out of office because he drops his pants or because he steals a little bit of money, then the whole government is going to collapse because the people who are for term limits and the reactionary right wingers will push out everybody. Everybody's got their sins, huh?
 
-[03:06:59] Caller 44:  
+[03:06:59] Caller 48:  
 The right wingers.
 
 [03:07:01] Caller 47 (Nick the Radical):  
 The power to pardon goes back.
 
-[03:07:03] Caller 44:  
+[03:07:03] Caller 48:  
 That's what I thought. You'd go ahead.
 
 [03:07:04] Caller 47 (Nick the Radical):  
 You've got to understand history.
 
-[03:07:06] Caller 44:  
+[03:07:06] Caller 48:  
 Pop out and go with the right wingers, like your party does.
 
 [03:07:09] Caller 47 (Nick the Radical):  
 But that was a power that we learned from England when the king could have a legislator arrested in Parliament and be a dictator.
 
-[03:07:17] Caller 44:  
+[03:07:17] Caller 48:  
 What if Parliament has to do with the United States of America?
 
 [03:07:20] Caller 47 (Nick the Radical):  
 We've got to know our history to understand what's going on now.
 
+[03:07:23] Caller 48:  
+We do?
+
 [03:07:23] Art Bell:  
 Hey, listen, you two. I've got a break, but I'll hold you both over if you want to.
 
-[03:07:27] Unknown Speaker 5:  
+[03:07:27] Caller 48:  
 Fine.
 
-[03:07:28] Caller 44:  
+[03:07:28] Caller 47 (Nick the Radical):  
 Okay.
 
 [03:07:28] Art Bell:  
@@ -3184,169 +3184,169 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radi
 [03:08:12] Art Bell:  
 Good morning, welcome back, everybody. I'm Art Bell, and we've got a couple of debaters here. Subject: A possible pardon of Rostenkowski, and I actually just thought of one circumstance under which it might be okay. You know how people keep saying, well, he could only do it if it was his last day in office. Well, that'd make a pardon round about Monday or so okay, my way of thinking. But right now, back to my two callers. You're both back on the air again. Hello.
 
-[03:08:43] Caller 44:  
+[03:08:43] Caller 48:  
 Hello.
 
 [03:08:43] Caller 47 (Nick the Radical):  
 Hi. Well, his last day in office, Bush pardon the Contra conspirators. I want our other caller to know that I am not speaking for Rostenkowski or any of them. I think a lot of them are crooks. But if you think, if you just think a little further, do you really want to have a prosecutor or somebody drum out of office, somebody that you elected, unless they committed a high crime like Nixon did? Nixon would have been impeached. That's why he got out because he did commit a high crime. He tried to overturn the Constitution,
 
-[03:09:19] Caller 44:  
+[03:09:19] Caller 48:  
 But that's a different case. You know what? That's that's what. That's another thing that I'm so tired of. Of your side saying all these if if if if if. You know, it's like you people can read the future. If if if, well, this is going to happen. That's going to happen. If if if.
 
 [03:09:34] Caller 47 (Nick the Radical):  
 Well, don't you see that the frustration that you and a lot of Americans have right now?
 
-[03:09:39] Caller 44:  
+[03:09:39] Caller 48:  
 The frustration I have is your contradiction. Okay, what about Oliver North? What him? He he. Whatever he did, whatever was found out to be that he didn't do anything wrong.
 
 [03:09:51] Caller 47 (Nick the Radical):  
 No, that's not true at all.
 
-[03:09:52] Caller 44:  
+[03:09:52] Caller 48:  
 As Oliver North said, he was going to run for office.
 
 [03:09:55] Caller 47 (Nick the Radical):  
 Oh, he tried to overthrow the U.S. Constitution.
 
-[03:09:58] Caller 44:  
+[03:09:58] Caller 48:  
 It was ran across the news that this man did every single thing wrong that was allowed. I mean, you people convicted him.
 
 [03:10:06] Caller 47 (Nick the Radical):  
 He tried to overthrow the Constitution. He went against his own.
 
-[03:10:09] Caller 44:  
+[03:10:09] Caller 48:  
 Why was he not convicted of anything? The man was not convicted of any crime
 
 [03:10:17] Caller 47 (Nick the Radical):  
 Because a deal was struck. But that's a separate case.
 
-[03:10:21] Caller 44:  
+[03:10:21] Caller 48:  
 A deal was struck. And this man, you know darn well, this Rostenkowski, you know that what he did is wrong.
 
 [03:10:27] Caller 47 (Nick the Radical):  
 That doesn't mean he should be taken out of office. the people don't you believe the people are the boss? Don't you believe?
 
-[03:10:35] Caller 44:  
+[03:10:35] Caller 48:  
 You know he did something wrong. He should stay.
 
 [03:10:37] Caller 47 (Nick the Radical):  
 But the voters are the boss. Nobody else.
 
-[03:10:40] Caller 44:  
+[03:10:40] Caller 48:  
 That's right. The voters should leave him in. He did something wrong. You know that's what's America. Yeah, that's what the problem with America is. He did something wrong. Leave him in.
 
 [03:10:47] Caller 47 (Nick the Radical):  
 Was it a high crime or treason that he?
 
-[03:10:49] Caller 44:  
+[03:10:49] Caller 48:  
 Oh, oh! Now you're going to justify whether it was a bad crime or if it was a good crime.
 
 [03:10:54] Caller 47 (Nick the Radical):  
 If you elect the mayor, where are you from? Where are you? What town are you in?
 
-[03:10:58] Caller 44:  
+[03:10:58] Caller 48:  
 How?
 
 [03:10:58] Caller 47 (Nick the Radical):  
 What city are you in?
 
-[03:11:00] Caller 44:  
+[03:11:00] Caller 48:  
 What city?
 
 [03:11:01] Caller 47 (Nick the Radical):  
 Yes,
 
-[03:11:01] Caller 44:  
+[03:11:01] Caller 48:  
 I'm in Chandler, Arizona.
 
 [03:11:02] Caller 47 (Nick the Radical):  
 Okay, if you elected the mayor of your city and he did something wrong, like he went and parked illegally and got a traffic ticket,
 
-[03:11:10] Caller 44:  
+[03:11:10] Caller 48:  
 Because I won't vote for him again.
 
 [03:11:13] Caller 47 (Nick the Radical):  
 Well, let's say that it's somebody you did vote for, and he had an illegal parking ticket. He knew it was wrong, and he went and did it. Would you kick him out of office for that?
 
-[03:11:23] Caller 44:  
+[03:11:23] Caller 48:  
 That's right. That man has taken on public office. He knows darn well that he had better have a clean slate. And if you don't have one, don't run for office.
 
 [03:11:33] Caller 47 (Nick the Radical):  
 So you would kick out an elected official because he gets a parking ticket?
 
-[03:11:38] Caller 44:  
+[03:11:38] Caller 48:  
 That's right. I sure would. I don't want nobody in there who's got any bad record, any skeletons. If you can't go into public office without having skeletons, well then you should not be there. You should not go in there.
 
 [03:11:49] Caller 47 (Nick the Radical):  
 Does anybody lack a skeleton?
 
-[03:11:51] Caller 44:  
+[03:11:51] Caller 48:  
 Because you know, before you even run, you know they're going to take a scan of your life.
 
 [03:11:54] Caller 47 (Nick the Radical):  
 But that's exactly what democracy is.
 
-[03:11:56] Caller 44:  
+[03:11:56] Caller 48:  
 They just think that because he's Clinton's buddy, he's going to get off just like Clinton and Hillary and everybody else.
 
 [03:12:02] Caller 47 (Nick the Radical):  
 Well, then you couldn't serve.
 
-[03:12:02] Caller 44:  
+[03:12:02] Caller 48:  
 But Oliver North and Nixon and every other Republican. You tell me what you? Oh, you just I can't believe how you sit there and say that it's okay for your side, the people on your side. I'm on the side of it. It wasn't a bad crime, but it wasn't that bad of a crime. It was wrong.
 
 [03:12:23] Caller 47 (Nick the Radical):  
 I thought you said anything wrong, they should be kicked out.
 
-[03:12:27] Caller 44:  
+[03:12:27] Caller 48:  
 You
 
 [03:12:27] Caller 47 (Nick the Radical):  
 Even a parking ticket.
 
-[03:12:27] Caller 44:  
+[03:12:27] Caller 48:  
 You said any. You said well, was it a bad crime?
 
 [03:12:31] Art Bell:  
 All right, for the sake of the argument, draw the line. Look, for the sake of the argument, you two, let's look at what the allegations are. There are allegations of shadow employees involving just short of $500,000. I mean, if these are proven, these are not exactly, sir, misdemeanors, and yet you're still in favor of a pardon.
 
-[03:12:49] Caller 44:  
+[03:12:49] Caller 48:  
 Right.
 
 [03:12:49] Caller 47 (Nick the Radical):  
 I'm no. I'm saying this. Right. I'm saying that unless an elected official commits a high crime or treason, he should be only judged by the voters, nobody else. Because if you do anything less, why you're destroying the very Constitution of the United States.
 
-[03:13:05] Caller 44:  
+[03:13:05] Caller 48:  
 You're right to try to enforce on me someone that I don't want in there.
 
 [03:13:11] Caller 47 (Nick the Radical):  
 Okay, then vote him out.
 
-[03:13:13] Caller 44:  
+[03:13:13] Caller 48:  
 Well, thank God I didn't have to vote for him.
 
 [03:13:15] Caller 47 (Nick the Radical):  
 Contribute money to defeat him in the next election. See, if you compromise this one issue, that the people, the voters, are not the boss.
 
-[03:13:24] Caller 44:  
+[03:13:24] Caller 48:  
 Wait, wait a minute.
 
 [03:13:24] Caller 47 (Nick the Radical):  
 You're taking us down the road to a dictatorship.
 
-[03:13:26] Caller 44:  
+[03:13:26] Caller 48:  
 But neither was Oliver North, and you just said that he tried to overthrow the Constitution of the United States, and I mean, how could you sit there and say that, and then yet stand up and stick up for this man when you know darn well what he's done wrong?
 
 [03:13:41] Caller 47 (Nick the Radical):  
 Oliver North has the right to run for senator in that state, Virginia, wherever.
 
-[03:13:44] Caller 44:  
+[03:13:44] Caller 48:  
 Okay, yeah,
 
 [03:13:45] Caller 47 (Nick the Radical):  
 He has that right.
 
-[03:13:46] Caller 44:  
+[03:13:46] Caller 48:  
 People who have done things wrong, they should run for senator.
 
 [03:13:48] Caller 47 (Nick the Radical):  
@@ -3355,43 +3355,43 @@ He's putting himself up to the judgment of the voters, and he's got a lot of cou
 [03:13:53] Art Bell:  
 All right, you two, I've got to hold it there. We're out of time. Thank you both very much, and have a good morning. Well, that was a good one. We didn't get Doc back, but that was nevertheless a very, very good debate on the toll-free line. You're on the air. Good morning.
 
-[03:14:07] Caller 48:  
+[03:14:07] Caller 49:  
 Yes, Art.
 
 [03:14:08] Art Bell:  
 Hello.
 
-[03:14:09] Caller 48:  
+[03:14:09] Caller 49:  
 Do you remember that medical package that was delivered to Clinton in the?
 
 [03:14:13] Art Bell:  
 Yes, I do.
 
-[03:14:14] Caller 48:  
+[03:14:14] Caller 49:  
 And the doctor who said he would not allow it be passed through until he checked it out.
 
 [03:14:18] Art Bell:  
 Yes, I remember all that because of the supposedly because of the allergies. Yes,
 
-[03:14:22] Caller 48:  
+[03:14:22] Caller 49:  
 And the next day that doctor was out of there. Do you suppose that had to do with drug deal or drug usage or?
 
 [03:14:32] Art Bell:  
 Is this Larry Nichols?
 
-[03:14:33] Caller 48:  
+[03:14:33] Caller 49:  
 No.
 
 [03:14:34] Art Bell:  
 Oh no, it's not Larry Nichols. No, I wouldn't have any reason to believe that, Larry. And since I've got you on the phone, where's the proof?
 
-[03:14:43] Caller 48:  
+[03:14:43] Caller 49:  
 Where's the proof?
 
 [03:14:44] Art Bell:  
 Yes, you have proof that it was some sort of drug deal that you're talking about there.
 
-[03:14:48] Caller 48:  
+[03:14:48] Caller 49:  
 Oh, I was just suggesting.
 
 [03:14:50] Art Bell:  
@@ -3401,139 +3401,139 @@ Here's a fax. Dear Art, Pauline, Pauline, and I sent a fax last night, but it's 
 
 Yes, I don't know how to comment on that. I think that Jacqueline should be buried where she wanted to be buried, and I'm sure that's what's occurring. That I guess is my comment. On the toll-free line, you're on the air. Hello.
 
-[03:16:13] Caller 49 (Walter):  
+[03:16:13] Caller 50 (Walter):  
 Yeah. Hi, Art.
 
 [03:16:14] Art Bell:  
 Hello.
 
-[03:16:15] Caller 49 (Walter):  
+[03:16:15] Caller 50 (Walter):  
 My name's Walter from Hawaii.
 
 [03:16:17] Art Bell:  
 Hi, Walter. How's Hawaii this morning?
 
-[03:16:19] Caller 49 (Walter):  
+[03:16:19] Caller 50 (Walter):  
 Okay. I talked to you for the first time Monday, and I told you our group was instrumental in getting the Tenth Amendment.
 
 [03:16:29] Art Bell:  
 Oh, I recall. Yes, yes, yes.
 
-[03:16:31] Caller 49 (Walter):  
+[03:16:31] Caller 50 (Walter):  
 Yeah. One a person in our group sent that off to you. That document, the resolution. There.
 
 [03:16:39] Art Bell:  
 Great. Did you enjoy the interview this morning?
 
-[03:16:43] Caller 49 (Walter):  
+[03:16:43] Caller 50 (Walter):  
 Which one?
 
 [03:16:44] Art Bell:  
 Oh, you did not hear the interview. I take it with our Time magazine correspondent.
 
-[03:16:49] Caller 49 (Walter):  
+[03:16:49] Caller 50 (Walter):  
 No, no, I didn't. We'll hear it later on tonight. I guess.
 
 [03:16:52] Art Bell:  
 Oh, all right. You will enjoy it. Believe me.
 
-[03:16:55] Caller 49 (Walter):  
+[03:16:55] Caller 50 (Walter):  
 What I wanted to ask you about was. Now I know you don't. Well, early on, the first time I really heard you was with Linda Thompson on there, and I know you're not in favor of having the militia march in Washington, but the ultimatum, that document that she wrote.
 
 [03:17:16] Art Bell:  
 Yes,
 
-[03:17:17] Caller 49 (Walter):  
+[03:17:17] Caller 50 (Walter):  
 I was wondering what you thought of a couple of the issues that she stated in.
 
 [03:17:21] Art Bell:  
 Actually, I think she's almost right on with every issue. To be honest with you, there are all legitimate complaints. It is simply her conclusion and call for action I disagree with.
 
-[03:17:32] Caller 49 (Walter):  
+[03:17:32] Caller 50 (Walter):  
 Right. Well, what would you suggest? Like the couple, like the.
 
 [03:17:36] Art Bell:  
 Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First-time caller line, you're on the air. Good morning.
 
-[03:18:35] Caller 50:  
+[03:18:35] Caller 51:  
 Hi, Art. I was just wanted to comment about that guy. I was for Rostenkowski.
 
 [03:18:40] Art Bell:  
 Yes.
 
-[03:18:41] Caller 50:  
+[03:18:41] Caller 51:  
 I don't see how he could even think that guy should be pardoned after doing $500,000 in funds like that. That's crazy.
 
 [03:18:49] Art Bell:  
 Well, and that's not the only allegation. I mean, these are really big, serious allegations. And not only that caller, but Doc as well, thought was trying to make a case that he ought to be pardoned.
 
-[03:19:00] Caller 50:  
+[03:19:00] Caller 51:  
 Well, I was a Democrat, but I'm not now. I voted for that jerk in the White House, but I'm not going to vote for him no more.
 
 [03:19:08] Art Bell:  
 You've had it, huh?
 
-[03:19:09] Caller 50:  
+[03:19:09] Caller 51:  
 And I've had it. I'm an independent or a Republican, whoever who's ever better than he is.
 
 [03:19:14] Art Bell:  
 Anybody but Clinton.
 
-[03:19:16] Caller 50:  
+[03:19:16] Caller 51:  
 Anybody.
 
 [03:19:16] Art Bell:  
 Anybody but Clinton. All right. Thank you very much for the call. Wonder how many people are going to be like that come election day. ABC, they call it ABC. Anybody but Clinton. On the toll-free line, you're on the air. Good morning.
 
-[03:19:29] Caller 51 (Mike):  
+[03:19:29] Caller 52 (Mike):  
 Good morning, Art. This is Mike. Last time I called you was right after the election, and you had hung up on me.
 
 [03:19:38] Art Bell:  
 Why did I do that?
 
-[03:19:39] Caller 51 (Mike):  
+[03:19:39] Caller 52 (Mike):  
 Well, I had told you that if Mr. Clinton had got us involved in a war over in Bosnia or somewhere else, that I wouldn't no longer be willing to fight for this country.
 
 [03:19:51] Art Bell:  
 Oh.
 
-[03:19:51] Caller 51 (Mike):  
+[03:19:51] Caller 52 (Mike):  
 And I was wondering if you.
 
 [03:19:53] Art Bell:  
 Well, I think probably the conversation went like this. I probably said, "Look, it's going to be depend on the nature of the conflict, and you're not fighting for a president." And I'm telling you that again right now. If we got into a war, now there'd be some marginal ones, but Korea. Let's take a possible example, Korea, and you would say, "I'm not going to go fight for this president? Well, you wouldn't be fighting for this president. You'd be fighting for your country.
 
-[03:20:20] Caller 51 (Mike):  
+[03:20:20] Caller 52 (Mike):  
 Would we now, though? With the way the government has taken control and decided to throw out the Constitution, are we fighting for our country anymore, or we fighting for their government? It's not our government anymore.
 
 [03:20:34] Art Bell:  
 Well, if you feel that way, that means you've given up totally, and I suppose you might as well get the gun and join the crowd in September, eh?
 
-[03:20:41] Caller 51 (Mike):  
+[03:20:41] Caller 52 (Mike):  
 No, I went to the gun store the other day. Funny you mention that on Wednesday, and I bought five of their outlawed assault weapons.
 
 [03:20:52] Art Bell:  
 Did you?
 
-[03:20:52] Caller 51 (Mike):  
+[03:20:52] Caller 52 (Mike):  
 And they're very cheap. The SKS.
 
 [03:20:55] Art Bell:  
 So what are you going to do? You going to hunker down now and wait for the?
 
-[03:20:58] Caller 51 (Mike):  
+[03:20:58] Caller 52 (Mike):  
 No, I. They're put away, and I had mentioned though to the clerks at two of the gun stores I went to about the Linda Thompson thing to see if they had even heard of her, and apparently many people have. And from what they were telling me, there she has a whole lot of support.
 
 [03:21:15] Art Bell:  
 Well,
 
-[03:21:16] Caller 51 (Mike):  
+[03:21:16] Caller 52 (Mike):  
 I don't agree with her. I'm like you, to the extent that that would be futile. Marching there to Washington is just going to get
 
 [03:21:25] Art Bell:  
 That's why I'm keeping this topic alive because I think it's an incredibly horrendously dangerous thing that she's doing.
 
-[03:21:33] Caller 51 (Mike):  
+[03:21:33] Caller 52 (Mike):  
 Yes, it is, and it's very ignorant for an intelligent person to come up with something like that.
 
 [03:21:38] Art Bell:  
@@ -3543,103 +3543,103 @@ I might, in the case of Haiti, for example, agree with you, but look, if the Nor
 
 And I think you would be, ah, what's the right word? I want to be gentle if I can here, but I think you would be a very errant indeed to toss off an obligation to your country by saying this is Clinton's war and I'm not going to fight it. I just don't think that one would go down. First-time caller line, you're on the air.
 
-[03:23:13] Caller 52 (Ina):  
+[03:23:13] Caller 53 (Ina):  
 Hi, Art. This is Ina from Redding, California, KQMS.
 
 [03:23:16] Art Bell:  
 Hi, Ina.
 
-[03:23:17] Caller 52 (Ina):  
+[03:23:17] Caller 53 (Ina):  
 You asked a while back why Jackie Kennedy was so special.
 
 [03:23:20] Art Bell:  
 Yes.
 
-[03:23:21] Caller 52 (Ina):  
+[03:23:21] Caller 53 (Ina):  
 And I wanted to tell you why she's so special to me.
 
 [03:23:24] Art Bell:  
 Good.
 
-[03:23:25] Caller 52 (Ina):  
+[03:23:25] Caller 53 (Ina):  
 I was 15 years old when John Kennedy was assassinated, and I had never really suffered a personal loss through death. I'd been insulated from that.
 
 [03:23:35] Art Bell:  
 Sure.
 
-[03:23:35] Caller 52 (Ina):  
+[03:23:35] Caller 53 (Ina):  
 I'd never really known the finality of it, and I remember the feeling of literally not knowing what to do, not knowing how to handle this.
 
 [03:23:45] Art Bell:  
 Right.
 
-[03:23:46] Caller 52 (Ina):  
+[03:23:46] Caller 53 (Ina):  
 And the range of possibilities-you could go berserk, you could be enraged, you could do all those things-and watching the way she handled it got me personally through it, and I think a lot of other Americans felt the same way.
 
 [03:24:01] Art Bell:  
 Do you have any idea why they would take the remarks she made immediately after the assassination and not allow them to be released to the American public for half a century?
 
-[03:24:14] Caller 52 (Ina):  
+[03:24:14] Caller 53 (Ina):  
 Deeply fear that she just knew things that people that if they were exposed, I just couldn't be exposed. I mean, would put maybe her in danger, or I think she may have known things that we can't really imagine at this point.
 
 [03:24:34] Art Bell:  
 Well, now they're gone with her.
 
-[03:24:36] Caller 52 (Ina):  
+[03:24:36] Caller 53 (Ina):  
 That's pretty frightening. Yeah.
 
 [03:24:37] Art Bell:  
 Well, she was an incredible person, and we are very anti-royalty in America, but she sure was for American royalty,
 
-[03:24:46] Caller 52 (Ina):  
+[03:24:46] Caller 53 (Ina):  
 But it was there was that what impressed me was her composure through the whole thing that helped me. But subsequently, the way she lived her life under such intense public scrutiny,
 
 [03:24:57] Art Bell:  
 Yes,
 
-[03:24:57] Caller 52 (Ina):  
+[03:24:57] Caller 53 (Ina):  
 And never really you never really saw her make an embarrassing comment in public or appear in some manner that that belied her inner dignity, you know. And I think that was that she was special. Not just that she was the first lady; she was just a remarkable person.
 
 [03:25:13] Art Bell:  
 You answered it very well. Thank you.
 
-[03:25:17] Caller 52 (Ina):  
+[03:25:17] Caller 53 (Ina):  
 Well, thank you.
 
 [03:25:18] Art Bell:  
 Take care. Yes, very well indeed. That was a good call. Yeah, I feel the same way, and I thought I would just ask so that some of you could articulate that yourself, and we could talk about why she was and is so special. Now I guess forever, huh? The fact of Jacqueline Kennedy is now turned into the no doubt growing myth about Jacqueline Kennedy, based certainly in reality. So years and years and years from now, when she's talked about, you'll know the truth, won't you? But it is the thing. It is the kind of thing that myths come from and build from this moment, and so it's really something to think about. We are not. We're really in America, pretty much anti-royalty, a lot of anti-royalty sentiment, and yet she most closely, certainly, approximates royalty for America, doesn't she? On the toll-free line, you're on the air.
 
-[03:26:25] Caller 53:  
+[03:26:25] Caller 54:  
 Yeah, Art.
 
 [03:26:25] Art Bell:  
 Yes, sir.
 
-[03:26:26] Caller 53:  
+[03:26:26] Caller 54:  
 Yeah, I.
 
 [03:26:27] Art Bell:  
 Why do you have your radio on, sir?
 
-[03:26:29] Caller 53:  
+[03:26:29] Caller 54:  
 I shut it off.
 
 [03:26:30] Art Bell:  
 Thank you. Where are you?
 
-[03:26:32] Caller 53:  
+[03:26:32] Caller 54:  
 I'm in Phoenix, Arizona.
 
 [03:26:34] Art Bell:  
 All right.
 
-[03:26:35] Caller 53:  
+[03:26:35] Caller 54:  
 Yeah, I was listening to what you said about royalty, and that gets my ear up. I hate when Americans classify somebody like her. She was an all right gal, maybe, but we're not going with that overness in this country.
 
 [03:26:56] Art Bell:  
 No, it is true. It is true. We don't have royalty, but in the sense or the way you feel about royalty, a lot of Americans, believe me, sir, felt that she was pretty close.
 
-[03:27:07] Caller 53:  
+[03:27:07] Caller 54:  
 Well, I don't really believe that. You know, I think that's another thing of the press, and I think the stuff over on the other side of the pond there too is pretty crazy. I think the British are fed up.
 
 [03:27:23] Art Bell:  
