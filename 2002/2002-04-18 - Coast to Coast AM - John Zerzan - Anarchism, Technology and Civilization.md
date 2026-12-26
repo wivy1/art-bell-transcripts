@@ -853,8 +853,8 @@ Yeah, absolutely.
 [01:35:43] John Zerzan:  
 I don't know. It hasn't really come up.
 
-[01:35:47] Art Bell:  
-If you get another letter from him, mention to him, you're on a national radio show, and see how he takes it.
+[01:35:45] Art Bell:  
+Hmm. If you get another letter from him, mention to him, you're on a national radio show, and see how he takes it.
 
 [01:35:52] John Zerzan:  
 Okay. Okay.

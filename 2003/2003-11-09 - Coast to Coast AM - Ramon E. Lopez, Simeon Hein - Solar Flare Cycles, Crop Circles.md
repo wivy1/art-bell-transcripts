@@ -1704,7 +1704,19 @@ Fundamentalist researchers. That's interesting. An interesting phrase, I must sa
 Yes.
 
 [02:14:36] Art Bell:  
-All right. All right. Hold on a second, there, caller. And I tell you what I'm going to do. All right. Here. Well, you're off the air now. What's the number for Mr. Glickman? Yeah. Yeah. Yeah. Well. Yeah. Yeah. I know. I think I got it all. All right. All right. Thank you. Well. Okay. I'm. I'm. Listen. You're off the air. So yeah. You're right. I mean, I can't do this. We're on a talk show here, so I got to go. All right. Thank you very much. All right, so Dr. Hein, yes, you know what do you think? It actually might be. You know, this is a very this is a non. No, let's do it. This is a very non-trivial point. I mean, whether these things are man-made or not, right?
+All right. All right. Hold on a second, there, caller. And I tell you what I'm going to do. All right. Here. Well, you're off the air now. What's the number for Mr. Glickman? Yeah. Yeah. Yeah. Well. Yeah. Yeah. I know. I think I got it all. All right. All right. Thank you. Well. Okay. I'm. I'm. Listen. You're off the air. So yeah. You're right. I mean, I can't do this. We're on a talk show here, so I got to go. All right. Thank you very much. All right, so Dr. Hein?
+
+[02:15:11] Simeon Hein:  
+Yes.
+
+[02:15:12] Art Bell:  
+You know, what do you think? It actually might be. You know, this is a very- this is a non- no, let's do it.
+
+[02:15:20] Simeon Hein:  
+Yes.
+
+[02:15:20] Art Bell:  
+This is a very non-trivial point. I mean, whether these things are man-made or not, right?
 
 [02:15:25] Simeon Hein:  
 It's an important point, and of course, not everyone's going to agree with my point of view on it. Of course, not everyone has been out with the circle makers at night like I have, and other researchers have been out with the circle makers. And I think if you're scientific, at least you know we live in a modern era where we're open to looking at new types of data, right? Types of information. I think it's healthy to be open-minded. I didn't call my book Opening Minds for nothing. I think if you look at the evidence,

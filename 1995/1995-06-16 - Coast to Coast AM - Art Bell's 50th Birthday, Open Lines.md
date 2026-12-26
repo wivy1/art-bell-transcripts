@@ -80,7 +80,7 @@ I think it's a little late, though, isn't it?
 No, it's a little early actually. My birthday will be in about twenty- twenty-one and a half minutes. Assuming I make it.
 
 [00:25:02] Caller 1:  
-Well, I want to say thanks for the stimulating stimulating programs that you've had over the years. It's really got a lot of food for thought to it.
+Well, I want to say thanks for the stimulating programs that you've had over the years. It's really got a lot of food for thought to it.
 
 [00:25:11] Art Bell:  
 Well, that's what we're in the intellectual food business.
