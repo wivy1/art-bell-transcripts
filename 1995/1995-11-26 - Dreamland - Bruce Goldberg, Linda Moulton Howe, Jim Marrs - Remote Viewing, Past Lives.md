@@ -140,7 +140,7 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:14:05] Bruce Goldberg:  
-Oh, what we can do remote viewing would make a difference. But see, remote viewing is also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out-of-body experience. So really, every night we go to remote viewing when we go to sleep.
+Oh. Well, we can do remote viewing. Would make a difference. But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
 
 [00:14:30] Art Bell:  
 All right, I want to ask you a question.
@@ -182,7 +182,7 @@ Mm-hmm.
 Um, and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
 
 [00:15:29] Bruce Goldberg:  
-Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed 11 o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way to sleep. But your problem here is you're only getting what two or three hours of sleep.
+Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed 11 o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way for sleep. But your problem here is you're only getting what two or three hours of sleep.
 
 [00:15:52] Art Bell:  
 Well, that's right. Yes.
@@ -412,16 +412,46 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:43:54] Bruce Goldberg:  
-Oh, what we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens? The title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream, what we call dream level, which really is form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
+Oh. Well, we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream, what we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
 
 [00:44:20] Art Bell:  
-All right, I want to ask you a question. Sure. I have, because of the nature of the work I do, I do Dreamland Sunday nights. Then I do an all night show during the week.
+All right, I want to ask you a question.
+
+[00:44:22] Bruce Goldberg:  
+Sure.
+
+[00:44:23] Art Bell:  
+Um, I have, because of the nature of the work I do, I do Dreamland Sunday nights. Then I do an all night show during the week.
 
 [00:44:29] Bruce Goldberg:  
 Coast to Coast.
 
 [00:44:29] Art Bell:  
-That's right. All right. When I get off the air at 4:00 a.m. Pacific time on Coast, the adrenaline's pumping. You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night, and so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business. Right. I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares. Frankly, and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
+That's right. All right. When I get off the air at 4:00 a.m. Pacific time on Coast, the adrenaline's pumping.
+
+[00:44:36] Bruce Goldberg:  
+Mm-hmm.
+
+[00:44:37] Art Bell:  
+You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night.
+
+[00:44:42] Bruce Goldberg:  
+Right.
+
+[00:44:42] Art Bell:  
+And so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business.
+
+[00:44:55] Bruce Goldberg:  
+Right.
+
+[00:44:56] Art Bell:  
+I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares, frankly.
+
+[00:45:06] Bruce Goldberg:  
+Mm-hmm.
+
+[00:45:06] Art Bell:  
+Um, and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
 
 [00:45:19] Bruce Goldberg:  
 Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed 11 o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way for sleep. But your problem here is you're only getting what two or three hours of sleep.
