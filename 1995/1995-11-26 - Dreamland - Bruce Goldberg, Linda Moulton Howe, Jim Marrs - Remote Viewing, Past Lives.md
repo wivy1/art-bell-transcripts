@@ -140,7 +140,7 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:14:05] Bruce Goldberg:  
-Oh. Well, we can do remote viewing. Would make a difference. But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
+Oh. Well, we can do remote viewing. Would make a difference. But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth stage, phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
 
 [00:14:30] Art Bell:  
 All right, I want to ask you a question.
@@ -188,7 +188,13 @@ Well, also because of the latency. More importantly than that, yes, that's true.
 Well, that's right. Yes.
 
 [00:15:53] Bruce Goldberg:  
-Right. So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
+Right. So that's only at the most two complete sleep cycles. Actually, one and one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle-
+
+[00:16:02] Art Bell:  
+Mm-hmm.
+
+[00:16:02] Bruce Goldberg:  
+Not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:16:13] Art Bell:  
 No, that's true.
@@ -200,19 +206,49 @@ You're dealing with a lot of negative stuff.
 That's right.
 
 [00:16:15] Bruce Goldberg:  
-And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get old they get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be, you
+And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get old they get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the, um, any other things that you might be, you know-
 
 [00:16:50] Art Bell:  
-Know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
+Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and-
+
+[00:17:01] Bruce Goldberg:  
+Yeah.
+
+[00:17:02] Art Bell:  
+And sleep.
 
 [00:17:02] Bruce Goldberg:  
-But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because oh yeah, yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs. If that out of that, which is not enough to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
+But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because-
+
+[00:17:08] Art Bell:  
+Oh yes.
+
+[00:17:08] Bruce Goldberg:  
+Yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs. If that out of that, which is not enough to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
 
 [00:17:25] Art Bell:  
-I'm a serious type A, as you are. And so that's you know that also contributes to it. And I
+I'm a serious type A, as you are.
+
+[00:17:27] Bruce Goldberg:  
+Mm-hmm.
+
+[00:17:28] Art Bell:  
+And, um, so that's you know that also contributes to it. And I-
 
 [00:17:32] Bruce Goldberg:  
-But let me say, but you bring up a good point. Yes, I definitely no one's ever accused me of being other than a type A personality, and I will acknowledge that as I have publicly for twenty something years. However, this is the other fact here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste all the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep. Because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without having to be unconscious for most of the time and without having to have the full eight hours or seven hours that I would normally get.
+Well, but let me say, but you bring up a good point. Yes, I definitely no one's ever accused me of being other than a type A personality.
+
+[00:17:38] Art Bell:  
+That's right.
+
+[00:17:38] Bruce Goldberg:  
+And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste all the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep. Because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
+
+[00:18:20] Art Bell:  
+Hmm.
+
+[00:18:20] Bruce Goldberg:  
+Having to be unconscious for most of the time and without having to have the full eight hours or seven hours that I would normally get.
 
 [00:18:26] Art Bell:  
 How do you do that?
@@ -412,7 +448,7 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:43:54] Bruce Goldberg:  
-Oh. Well, we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream, what we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
+Oh. Well, we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth stage, phase of the five-stage sleep cycle is a dream, what we call dream level, which really is a form of an out-of-body experience. So really, every night we go remote viewing when we go to sleep.
 
 [00:44:20] Art Bell:  
 All right, I want to ask you a question.
@@ -457,10 +493,16 @@ Um, and then my sleep later in the day is just fine. Now, I take it that I'm in 
 Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed 11 o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way for sleep. But your problem here is you're only getting what two or three hours of sleep.
 
 [00:45:42] Art Bell:  
-Well, that's right. Yes. All right.
+Well, that's right. Yes.
 
-[00:45:44] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
+[00:45:43] Bruce Goldberg:  
+Right. So that's only at the most two complete sleep cycles. Actually, one and one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle-
+
+[00:45:53] Art Bell:  
+Mm-hmm.
+
+[00:45:53] Bruce Goldberg:  
+Not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:46:03] Art Bell:  
 No, that's true.
@@ -472,19 +514,49 @@ You're dealing with a lot of negative stuff.
 That's right.
 
 [00:46:06] Bruce Goldberg:  
-And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get older get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately, mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be,
+And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get old, they get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately, mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the, um, any other things that you might be, you know-
 
 [00:46:41] Art Bell:  
-You know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
+Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and-
+
+[00:46:51] Bruce Goldberg:  
+Yeah.
+
+[00:46:52] Art Bell:  
+And sleep.
 
 [00:46:53] Bruce Goldberg:  
-But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs if that out of that, which is not enough to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
+But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because-
+
+[00:46:58] Art Bell:  
+Oh yes.
+
+[00:46:59] Bruce Goldberg:  
+Yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs if that out of that, which is not enough to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
 
 [00:47:15] Art Bell:  
-I'm a serious Type A, as you are. And so that's you know that also contributes to it. And I but
+I'm a serious Type A, as you are.
+
+[00:47:18] Bruce Goldberg:  
+Mm-hmm.
+
+[00:47:19] Art Bell:  
+And, um, so that's you know that also contributes to it. And I-
 
 [00:47:23] Bruce Goldberg:  
-Let me say, but you bring up a good point. Yes, I definitely no one's ever accused me of being other than a Type A personality, and I will acknowledge that as I have publicly for twenty something years. However, this is the other fact here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flight, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self hypnosis experience for maybe about an hour and a half, which is equivalent to about six hours of sleep, because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without having to be unconscious for most of the time, and without having to have the full eight hours or seven hours that I would normally get.
+Well, but let me say, but you bring up a good point. Yes, I definitely no one's ever accused me of being other than a Type A personality.
+
+[00:47:28] Art Bell:  
+That's right.
+
+[00:47:29] Bruce Goldberg:  
+And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self-hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep, because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
+
+[00:48:11] Art Bell:  
+Hmm.
+
+[00:48:11] Bruce Goldberg:  
+Having to be unconscious for most of the time, and without having to have the full eight hours or seven hours that I would normally get.
 
 [00:48:17] Art Bell:  
 How do you do that?
