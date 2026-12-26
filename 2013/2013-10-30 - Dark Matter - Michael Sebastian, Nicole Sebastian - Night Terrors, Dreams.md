@@ -544,7 +544,7 @@ Yes, you can. You can. You can program it.
 Meaning, you could program the intent of your affections, and there she would be in your dream. Is that true?
 
 [01:07:32] Michael Sebastian:  
-You could, yes. All you do is really drift off, and we do it inadvertently or unintentionally every night. People go, "Man, I was dreaming about blah blah, whatever work, for example." And I'll say, "Well, what were you thinking about before you fell off to sleep?" And they go, "Well, I was thinking about what I needed to do tomorrow at work." Exactly. You just programmed your dream. Thereby, the same is true. If you want a sexual dream, you can visualize before you fall asleep. You can visualize whatever fantasy you have for whatever particular person, and at some point you're going to pick up that thread as you fall asleep and go there, and that's what you-that's what you bring back with you.
+You could, yes. All you do is really drift off, and we do it inadvertently or unintentionally every night. People go, "Man, I was dreaming about blah blah, whatever work, for example." And I'll say, "Well, what were you thinking about before you fell off to sleep?" And they go, "Well, I was thinking about what I needed to do tomorrow at work." Exactly. You just programmed your dream. Thereby, the same is true. If you want a sexual dream, you can visualize before you fall asleep. You can visualize whatever fantasy you have for whatever particular person, and at some point you're going to pick up that thread as you fall asleep and go there, and that's what you bring back with you.
 
 [01:08:21] Nicole Sebastian:  
 But I would recommend consent.

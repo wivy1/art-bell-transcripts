@@ -1760,7 +1760,7 @@ Oh, Milingo.
 Milingo
 
 [02:33:30] Malachi Martin:  
-Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. And he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
+Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. And he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
 
 [02:34:21] Malachi Martin:  
 Because the behaviour of Vatican Church men in Africa and in Rwanda has not been exemplary, Milingo was attacking that. He's a very honest man, man.

@@ -304,7 +304,7 @@ Ah, that's good. My question, or not my question, but my theory: we all are gett
 Yeah.
 
 [00:29:30] Caller 7:  
-I kind of like. I kind of like to use their own so-called evidence against them, and they always complain about the shadows going in different directions. Well, the other night, your buddy Mister Hoagland was on talking about the ancient glass structures on the moon. Let me run this theory by you. Say you got a very large glass or crystal structure, and then you got this big old bright sun out there, and the crystal structure is cut like into facets. Well, if the sun is coming through there, and when it hits those various facets, deflecting light,
+I kind of like to use their own so-called evidence against them, and they always complain about the shadows going in different directions. Well, the other night, your buddy Mister Hoagland was on talking about the ancient glass structures on the moon. Let me run this theory by you. Say you got a very large glass or crystal structure, and then you got this big old bright sun out there, and the crystal structure is cut like into facets. Well, if the sun is coming through there, and when it hits those various facets, deflecting light,
 
 [00:30:07] Art Bell:  
 It should produce a big rainbow effect.

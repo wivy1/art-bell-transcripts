@@ -625,7 +625,7 @@ Are some differences here. One is that one one real reason, strong reason, why w
 So you're sure?
 
 [01:17:26] Ed Dames:  
-Yeah, I am sure. Remember now, things have changed. We don't do wet operations in the government anymore. We may farm that. We may farm that out to other organizations.
+Yeah, I am sure. Remember now, things have changed. We don't do wet operations in the government anymore. We may farm that out to other organizations.
 
 [01:17:37] Art Bell:  
 I'm very glad you mentioned wet operations because another subject I covered with Ingo last night that you and I have talked about is remote influencing or psychokinesis. I don't know which word you want to use, remote influencing, I suppose. But we got right down to it last night, and I pinned down Ingo, and I said, Ingo, would it be possible to burst a blood vein in the head of that twerp over there in Iraq? And he said yes, it would.

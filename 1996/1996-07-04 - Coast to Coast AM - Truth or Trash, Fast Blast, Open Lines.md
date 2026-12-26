@@ -3517,7 +3517,7 @@ Yeah, okay.
 And it said, “My name's Jason McFarley. I was one of the people that was involved with the gold robbery. I'm shot, and I'm surrounded by, you know, the the people have found me.” Basically, is what it said. But he was in a cabin apparently, and he wrote this note and he shoved it in the back of the book and he said where he had hid the gold, and it was it was in a rock out in the forest, and it really intrigued me. And I live about I don't know about 200 miles from the location. What it said, and and when I got some time, I went up there and I looked around and it things you know had changed, but it described the place that he hid it in a rock, and I looked around and I looked around and I walked around.
 
 [02:27:18] Art Bell:  
-You must mean you must mean under a rock.
+You must mean under a rock.
 
 [02:27:20] Caller 93 (Seth):  
 Well, no, like a big rock, not like a.

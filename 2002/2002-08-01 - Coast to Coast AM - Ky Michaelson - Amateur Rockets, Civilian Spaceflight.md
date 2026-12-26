@@ -1300,7 +1300,7 @@ Yeah, sure
 Did.
 
 [01:35:20] Ky Michaelson:  
-Yeah, it sure did. Yeah, you know, probably the most dangerous part of making a motor itself is when you first when you put when you put the aluminum in because of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
+Yeah, it sure did. Yeah, you know, probably the most dangerous part of making a motor itself is when you first when you put the aluminum in because of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
 
 [01:36:04] Art Bell:  
 Now, how do you get permission to launch something of this magnitude?
@@ -1816,7 +1816,7 @@ I loved it.
 Do you consider it odd that number one, we've never gone back. Number two, we've never gone further. We've never, we haven't gone to Mars yet. We do a lot of talk out there, but we haven't gone. And we've never even gone back to the moon. It's like we did that and then stopped cold. Well,
 
 [02:05:25] Ky Michaelson:  
-You know, some I'll tell you what: when the Chinese, when the Chinese finally do that and they will go to the moon, yes, our balance of power is going to change really fast. I mean, this is how I feel personally, because I think that you know, from a technical standpoint, all the other countries are going to look at China and say, "Look what they did! They went to the moon."
+You know, some I'll tell you what: when the Chinese finally do that and they will go to the moon, yes, our balance of power is going to change really fast. I mean, this is how I feel personally, because I think that you know, from a technical standpoint, all the other countries are going to look at China and say, "Look what they did! They went to the moon."
 
 [02:05:46] Art Bell:  
 Well, look what they're doing. I've been watching Chinese launches. I've got the C band satellite here, and you can watch the. They're actually kind of comical if you ever watch a Chinese launch. The way their technicians act versus ours, but nevertheless, the Chinese are making really big strides in in launch in launching satellites, aren't they? In

@@ -1378,7 +1378,7 @@ Intriguing.
 Another one of Clinton's inner circle that we might find bones before anything else.
 
 [01:17:56] Caller 22:  
-Hey, have you checked your email lately? I sent you. I sent you an email about 20 minutes ago.
+Hey, have you checked your email lately? I sent you an email about 20 minutes ago.
 
 [01:18:01] Art Bell:  
 No, not that recently.

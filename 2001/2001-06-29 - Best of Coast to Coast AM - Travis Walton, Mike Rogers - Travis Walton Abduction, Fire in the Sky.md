@@ -3060,7 +3060,7 @@ Yes, indeed. My wife is an asthmatic, and that's exactly what sets in and worsen
 Yeah,
 
 [03:16:32] Art Bell:  
-And and they weren't they weren't strong. In other words, you were able you were able to give them a good push, and back he went.
+And and they weren't they weren't strong. In other words, you were able to give them a good push, and back he went.
 
 [03:16:38] Travis Walton:  
 Yeah, as weak as I was, you know, I was surprised at how easily they fell back. They were a little lighter than I expected, but they were physical. You know, it wasn't like in there was no dreamlike quality to this.

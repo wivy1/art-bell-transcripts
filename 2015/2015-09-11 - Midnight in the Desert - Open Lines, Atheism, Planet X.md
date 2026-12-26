@@ -1230,7 +1230,7 @@ Oh yes, I did. Is that you?
 Well, that is me. They call me Devil Britson on Twitter, but it's only because I lived in Iowa and growing up and not believing in God in Iowa, everybody just assumed you're some sort of Satan worshiper.
 
 [00:57:22] Art Bell:  
-Okay, so I don't think you're a Satan worshiper, but you would say you would say conclusively there is no God.
+Okay, so I don't think you're a Satan worshiper, but you would say conclusively there is no God.
 
 [00:57:31] Caller 15 (Matt):  
 I honestly, I have to go ahead and say that because

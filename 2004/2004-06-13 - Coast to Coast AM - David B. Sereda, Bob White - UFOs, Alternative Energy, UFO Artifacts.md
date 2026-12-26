@@ -176,7 +176,7 @@ Yes, exactly.
 Yeah. Okay. Exactly.
 
 [00:10:45] Art Bell:  
-Looking at it, my understanding is it's been tested to be. The word was aluminum in the story, or largely aluminum. But I, you know, just before we get to discussing that aspect of it, I'm looking at this, and it looks like. It looks like this thing has been subjected to a lot of heat.
+Looking at it, my understanding is it's been tested to be. The word was aluminum in the story, or largely aluminum. But I, you know, just before we get to discussing that aspect of it, I'm looking at this, and it looks like this thing has been subjected to a lot of heat.
 
 [00:11:06] Bob White:  
 Well, they agreed on that.

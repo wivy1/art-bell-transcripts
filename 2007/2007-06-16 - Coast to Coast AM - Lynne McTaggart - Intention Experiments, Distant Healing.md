@@ -983,7 +983,7 @@ Right, right, right. We can do that.
 Yeah, sounds great.
 
 [01:33:56] Art Bell:  
-What is this retro intention? You're talking about, you're talking about, I guess, going back. In other words, projecting intention into the past.
+What is this retro intention? You're talking about, I guess, going back. In other words, projecting intention into the past.
 
 [01:34:07] Lynne McTaggart:  
 Well, I thought this was the most. This is the most fascinating and troubling evidence that I've come across. Art and,

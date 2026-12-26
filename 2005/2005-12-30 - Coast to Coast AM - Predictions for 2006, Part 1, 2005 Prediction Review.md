@@ -136,7 +136,7 @@ Hi, Art. This is a fellow ham operator, David, in Wickenburg, Arizona.
 Yes, David.
 
 [00:16:43] Caller 3 (David):  
-Yeah, my prediction probably won't be too surprising to a lot of people, but with the hurricanes that we've had this last year, I think there's one coming in August, sometime in August of 2006. Okay. And I hate to say it, but I've been thinking about this really hard for a long time, and I think this-I think this one coming in August of 2006 will make Katrina look like a baby throwing a tantrum.
+Yeah, my prediction probably won't be too surprising to a lot of people, but with the hurricanes that we've had this last year, I think there's one coming in August, sometime in August of 2006. Okay. And I hate to say it, but I've been thinking about this really hard for a long time, and I think this one coming in August of 2006 will make Katrina look like a baby throwing a tantrum.
 
 [00:17:13] Art Bell:  
 Really?

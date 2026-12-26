@@ -1124,7 +1124,7 @@ That's the next appropriate design, and you know it's sensibly thought out. It j
 All right. Well, what about this? The environmentalists out there who are already going wacko over everything we're doing, driving around, and all the rest of it. They're going to go totally berserk. Even if it's not justified, the environmentalists are going to go berserk, and they're going to say, "We're going to destroy the entire world with this." Right?
 
 [01:54:57] Paul Moller:  
-There will be a certain amount that will. I think we can make some. We can make some of them happy, and the way we can do that is because our emissions level with our engine operating in the conditions is so low that at least that part of our operation can be defended. There's certainly going to be people that don't want something flying over their heads, but I'm afraid that they're going to have to live with it.
+There will be a certain amount that will. I think we can make some of them happy, and the way we can do that is because our emissions level with our engine operating in the conditions is so low that at least that part of our operation can be defended. There's certainly going to be people that don't want something flying over their heads, but I'm afraid that they're going to have to live with it.
 
 [01:55:20] Art Bell:  
 So you think you'd be able to make a pretty good case for the environmentalists versus the present automobile setup that we've got right now? Right?

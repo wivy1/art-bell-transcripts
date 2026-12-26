@@ -2534,7 +2534,7 @@ All right. Very good. Yeah, it seems like an awful lot of money to spend to set 
 Well, how else do you have transmutation of elements other than by that?
 
 [02:01:40] Art Bell:  
-Well, the answer is you don't, and you have said you have said that after the reaction process has been going on for a while, they look at the contents and they find what?
+Well, the answer is you don't, and you have said that after the reaction process has been going on for a while, they look at the contents and they find what?
 
 [02:01:51] Wayne Green:  
 They find many elements that were not there to start with.

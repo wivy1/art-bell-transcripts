@@ -180,7 +180,7 @@ Yes.
 Do you think that such a race war is likely, unlikely, probable, improbable? You, you, you did say you thought of your book as prophetic. Are we going to have a race war?
 
 [00:21:38] William Pierce:  
-Well, I believe we have a race war going on at a low level right now. This the the crime situation in this country has been, to a growing extent, a war of the black underclass against the white majority, and I see this situation is continuing to get worse. Now I don't believe that in the 1990s we will see we will see an open shooting, organized shooting war between the blacks and whites, and I don't know in detail how this conflict will develop in the future. All I could see back in the 1970s was that this conflict would grow, that it would intensify, and in fact I believe it has.
+Well, I believe we have a race war going on at a low level right now. This the the crime situation in this country has been, to a growing extent, a war of the black underclass against the white majority, and I see this situation is continuing to get worse. Now I don't believe that in the 1990s we will see an open shooting, organized shooting war between the blacks and whites, and I don't know in detail how this conflict will develop in the future. All I could see back in the 1970s was that this conflict would grow, that it would intensify, and in fact I believe it has.
 
 [00:22:27] Art Bell:  
 If you look at the of genetics, or is it not true that racial mixture produces a stronger genetic component?

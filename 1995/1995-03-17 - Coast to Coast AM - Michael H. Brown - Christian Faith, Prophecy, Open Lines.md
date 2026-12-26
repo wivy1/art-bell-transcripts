@@ -426,7 +426,7 @@ Like a disc that, not a UFO or anything, but just something that seemed to be sh
 And I think really the most impressive thing was just this feeling in your heart of peace. Here you are in the stony hinterlands of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
 [00:40:50] Art Bell:  
-When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you how do you answer it?
+When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you answer it?
 
 [00:40:56] Michael H. Brown:  
 Well, by going back again, I guess, and that's what I did three other times.

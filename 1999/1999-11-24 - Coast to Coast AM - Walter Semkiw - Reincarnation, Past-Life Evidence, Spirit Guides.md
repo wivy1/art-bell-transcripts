@@ -2306,7 +2306,7 @@ A couple of them, actually. First of all, I think we need a TG two to wise up an
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.
 
 [02:51:08] Caller 19 (Dave):  
-Yeah, I guess the other thing I was going to ask you is, how do you know which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
+Yeah, I guess the other thing I was going to ask you is, how do you know which line to pick up right away? Because I can't figure out the method to your madness when you do that.
 
 [02:51:16] Art Bell:  
 Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.

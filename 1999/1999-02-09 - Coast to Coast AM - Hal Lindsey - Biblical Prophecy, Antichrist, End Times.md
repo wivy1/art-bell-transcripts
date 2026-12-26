@@ -191,7 +191,7 @@ Well, yeah. You know, you always you know you have like a Indian leader, spiritu
 Yep, I'm working on the Dalai Lama.
 
 [00:27:46] Caller 3:  
-Well, why don't you try to bring on one of the one of the, uh, Assyrian priests, one of those that follow the Norse gods?
+Well, why don't you try to bring on one of the, uh, Assyrian priests, one of those that follow the Norse gods?
 
 [00:27:53] Art Bell:  
 Why not go straight for one of the gods?

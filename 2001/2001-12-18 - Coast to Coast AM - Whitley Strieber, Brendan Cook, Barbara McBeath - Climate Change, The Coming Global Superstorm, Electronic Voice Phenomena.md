@@ -1902,7 +1902,7 @@ But has it ever occurred to you that that old stereotype that most myths are, yo
 Yes.
 
 [02:17:57] Art Bell:  
-One more time. Oh, you saved the best for last. That one was really good. I might have to save that clip myself. Oh, jeez. All right. I want to get some. I want to get some questions from the audience in the last segment. So let's try and move on here. Number twenty one.
+One more time. Oh, you saved the best for last. That one was really good. I might have to save that clip myself. Oh, jeez. All right. I want to get some questions from the audience in the last segment. So let's try and move on here. Number twenty one.
 
 [02:18:45] Brendan Cook:  
 All right. Well, this was recorded by GIS member Jenny, and in this clip, this was in that same theater, and you'll hear Jenny say it's probably, and she's trying to point out where she had seen an orb on the infrared camera. Okay. She doesn't quite finish her sentence, but right after she says it's probably, you hear a young child say, "Stay with me."

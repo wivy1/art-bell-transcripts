@@ -2193,7 +2193,7 @@ You're one of a zillion. That's a positive thing. That's a positive. You know, h
 Again, it's your personality that would bore me. I blow my brains out.
 
 [02:09:11] Caller 9:  
-Well, it would only take you. It would only take you two or three Powerballs, and you'd be set for life, and you wouldn't-
+Well, it would only take you two or three Powerballs, and you'd be set for life, and you wouldn't-
 
 [02:09:17] Edward A. Dames:  
 We can't do the Powerballs. We can only do the pick threes.

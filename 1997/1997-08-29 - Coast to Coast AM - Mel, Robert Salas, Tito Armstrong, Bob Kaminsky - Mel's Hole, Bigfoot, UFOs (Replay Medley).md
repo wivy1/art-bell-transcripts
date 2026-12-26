@@ -3605,7 +3605,7 @@ In time, how close was the Echo Flight incident to what you experienced?
 They both happened the same morning.
 
 [03:01:26] Art Bell:  
-The same morning. Yes. After this was all over, and you got to debriefing, yes. What did they, what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
+The same morning. Yes. After this was all over, and you got to debriefing, yes. What did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [03:01:47] Robert Salas:  
 Yes, it was classified. The. By the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons, and that would not have, and that would not have been an exercise. I mean, we would not have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never, we never, we were never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.

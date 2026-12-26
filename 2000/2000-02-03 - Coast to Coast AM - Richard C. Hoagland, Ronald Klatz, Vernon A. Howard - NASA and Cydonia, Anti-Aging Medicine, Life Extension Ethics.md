@@ -797,7 +797,7 @@ But it's also a social revolution in every way you can imagine.
 Exactly, and I can tell you from personal experience, as a university teacher in what four countries, that our higher education system is not prepared to meet this new challenge, and you know, aside from all the things we've just mentioned, in other words, as credentialing institutions, what's it going to be like when you have someone who is 65 years old and is looking to pick up a PhD and become a professor of Romance languages after a career in accounting?
 
 [01:10:16] Art Bell:  
-Well, I see here that you co-founded and co-directed Harvard's Philosophy of Education Research Center in 1983. It also says it also says that you talk to graduates on life after college. I mean, wouldn't that change your speech?
+Well, I see here that you co-founded and co-directed Harvard's Philosophy of Education Research Center in 1983. It also says that you talk to graduates on life after college. I mean, wouldn't that change your speech?
 
 [01:10:31] Vernon A. Howard:  
 That's a very good point. But by the time I wrote that book, I had already become associated with the A4M, and so I wrote that book with something of the loom of a longer lifetime in mind, suggesting to graduates that they will have to think of renewing themselves. Not only does the marketplace nowadays demand this, but the dim prospects of conventional retirement and extended lifespan require them to reflect on the possibility of two and three careers and constantly renewing themselves.

@@ -259,7 +259,7 @@ Arkansas.
 Arkansas. Well, Arkansas might be a little difficult in terms of trying to care for the kitties. I certainly appreciate the offer, and I like your accent.
 
 [00:31:15] Caller 6:  
-I've been to the Philippines. I know where you. I know where you are, and I know what you're going through. And the southern part is a. It's a difficult area for America.
+I've been to the Philippines. I know where you are, and I know what you're going through. And the southern part is a. It's a difficult area for America.
 
 [00:31:33] Art Bell:  
 Yeah, southern Luzon. Don't

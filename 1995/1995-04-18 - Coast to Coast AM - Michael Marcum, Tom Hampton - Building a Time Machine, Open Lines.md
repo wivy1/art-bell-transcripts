@@ -3045,7 +3045,7 @@ Yeah, it's kind of sad because we never, you know, I never know what's going on 
 It's torture, I know.
 
 [02:13:24] Caller 24 (Mike):  
-Yeah, and I also wanted to mention, you know, if that - if your time traveler there ever does succeed, it'd be nice for if he could, if he could maybe throw a dollar bill through there to see what shape that comes back in.
+Yeah, and I also wanted to mention, you know, if that - if your time traveler there ever does succeed, it'd be nice for if he could maybe throw a dollar bill through there to see what shape that comes back in.
 
 [02:13:36] Art Bell:  
 Maybe, maybe a little tiny, tiny little $1 bill. Yeah. Had to be frightening. It was a hell of a story, wasn't it?

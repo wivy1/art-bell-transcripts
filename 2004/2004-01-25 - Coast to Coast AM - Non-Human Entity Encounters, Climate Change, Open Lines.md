@@ -1799,7 +1799,7 @@ I don't know how I did it, but I'll tell you. To this day, I still sleep the lig
 Well, but I'd be thinking I'm going to lose all my blood while I'm asleep, or something similar to that. I mean, I there's no way the average person in my mind could sleep after that. Oh, the horn thing's gone. Oh, good. Well, go to sleep now.
 
 [01:46:15] Caller 23 (Kyle):  
-I don't know how I did it. To pen my story, I did some. I did some short research on it, and I've identified this being as being called a sky watcher.
+I don't know how I did it. To pen my story, I did some short research on it, and I've identified this being as being called a sky watcher.
 
 [01:46:29] Art Bell:  
 A sky watcher.

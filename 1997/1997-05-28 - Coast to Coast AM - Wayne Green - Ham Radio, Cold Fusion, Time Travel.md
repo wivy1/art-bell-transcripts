@@ -2942,7 +2942,7 @@ That's right. Anyway, those viruses don't live once temperatures get above, say,
 Well, you're all set out there in the desert.
 
 [02:31:33] Art Bell:  
-Well, it's too arid. I've heard various schemes as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some. There has been some degree of success. I've read in a number of books, varying degrees. Doctor
+Well, it's too arid. I've heard various schemes as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some degree of success. I've read in a number of books, varying degrees. Doctor
 
 [02:31:57] Wayne Green:  
 Douglas has a wonderful book on that.

@@ -969,7 +969,7 @@ If I may,
 You may.
 
 [01:52:41] Caller 10 (the Sage):  
-I'll make this. I'll make this brief. The quickening is complete. We just almost decide now. We almost make a decision, and perhaps we'll talk again, Mr. Bell.
+I'll make this brief. The quickening is complete. We just almost decide now. We almost make a decision, and perhaps we'll talk again, Mr. Bell.
 
 [01:52:52] Art Bell:  
 All right. Take care. Well, all right. Fine. The quickening, in my opinion, is certainly not complete, and this process of acceleration that I described in that book is absolutely not complete. However, he points out we are maybe at a point of decision, and with that I agree. I think the decisions we make now, as we watch all of this occur, are critical indeed. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. You going to speak or not? No. Okay. Ciao. West of the Rockies, you're on the air. Good morning.

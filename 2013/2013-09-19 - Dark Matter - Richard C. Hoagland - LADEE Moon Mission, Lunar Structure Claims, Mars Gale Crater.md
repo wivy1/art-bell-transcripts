@@ -1350,7 +1350,7 @@ Well, we're getting there.
 We're so close, and that's why I'm looking at this mission back to the moon, and I'm saying there may be a contingent, a group that are going to blow the whistle, and they've set this up very carefully so that the bad guys don't know what the good guys inside are about to spring on them.
 
 [01:23:46] Art Bell:  
-All right, I'm going to give you. I'm going to give you this much, Richard. If they didn't want us to know, you know, about what was on Mars, and they didn't want us to know what was on the moon, and there was something of intense interest. There, they have the power for us not to know.
+All right, I'm going to give you this much, Richard. If they didn't want us to know, you know, about what was on Mars, and they didn't want us to know what was on the moon, and there was something of intense interest. There, they have the power for us not to know.
 
 [01:24:05] Richard C. Hoagland:  
 Totally.

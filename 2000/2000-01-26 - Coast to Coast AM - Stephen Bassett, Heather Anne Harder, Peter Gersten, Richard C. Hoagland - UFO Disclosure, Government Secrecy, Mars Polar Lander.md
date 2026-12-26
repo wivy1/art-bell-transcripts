@@ -653,7 +653,7 @@ I'm not. I'm not sure his pessimism was completely stated. Was it, Peter?
 Well, I'm not really pessimistic. I'm a little frustrated. I don't think it's too late.
 
 [01:14:33] Richard C. Hoagland:  
-Well, I don't think you. I don't think you need to be frustrated. Let me tell you why. There's only a few people, a handful, mainly inside the Beltway, who are called political junkies or policy wonks or whatever, who have been following the campaign up till this point. Most people are not plugged in, paying attention, give a damn or whatever, until after the Iowa caucus, which was this past Monday night.
+Well, I don't think you need to be frustrated. Let me tell you why. There's only a few people, a handful, mainly inside the Beltway, who are called political junkies or policy wonks or whatever, who have been following the campaign up till this point. Most people are not plugged in, paying attention, give a damn or whatever, until after the Iowa caucus, which was this past Monday night.
 
 Suddenly, a lot of people, particularly in New England, in the last week, particularly the national press corps at the grassroots level, meaning the rank and file, the normal beat reporters on the regular news shows, not just the political shows on Sunday. Those people are now plugged in. People are kind of looking for the first time. There is a large body politic that, for the first time, is kind of saying, "Oh, we got candidates in our midst, and I wonder what they think." So the election really began this week. The election cycle.
 

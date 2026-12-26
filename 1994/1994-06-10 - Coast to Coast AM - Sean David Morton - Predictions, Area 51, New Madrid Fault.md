@@ -1258,7 +1258,7 @@ If you want to call the hotline 310-217-7579, I could probably work them out.
 Tell me something. What is life like in a Tibetan monastery? Do you sit around what do you do? Do you meditate all the time?
 
 [01:52:33] Sean David Morton:  
-Well, it's a lot of work, actually. I mean, remember when I got there, I was very much a novice, so it was me sweeping the floors and doing the laundry, and I mean it was a it was a it was a great deal of work.
+Well, it's a lot of work, actually. I mean, remember when I got there, I was very much a novice, so it was me sweeping the floors and doing the laundry, and I mean it was a great deal of work.
 
 There were of course classes every day. Meditation was very, very strict. There were very specific things that we needed to learn about. The monastery was actually pretty well funded by Tangba, which was the city the little town at the bottom of the hill.
 

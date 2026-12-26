@@ -1002,7 +1002,7 @@ Well, Shirley MacLaine really wrote about, you know, driving in Peru with no han
 However, her writings really weren't dealing with light people so much as the classic out-of-body experience that she experienced in the Andes in South America, and basically what she was doing was reporting things that other people have reported. So there really isn't anything new or unusual about Shirley MacLaine's experience, except that it happened to Shirley MacLaine, the national film star.
 
 [01:24:18] Caller 7:  
-But you're not a skeptic about. You're not a skeptic about her writing.
+But you're not a skeptic about her writing.
 
 [01:24:20] Bruce Goldberg:  
 I'm not. I'm not a protagonist about her. She's not a scientist. She's entitled to her opinion. She can write anything she wants to. Basically, her books are nothing more than metaphysical diaries, basically, and she's entitled to it. I mean, she's not Kenneth Ring or Michael Sabom or Ray Moody. I can tell you that, and I don't respect some of the comments that she's made.

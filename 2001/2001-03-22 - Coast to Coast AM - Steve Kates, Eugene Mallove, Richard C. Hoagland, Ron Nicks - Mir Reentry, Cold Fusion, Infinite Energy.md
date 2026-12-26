@@ -650,7 +650,7 @@ All right, I'll give you two real simple answers.
 Thank you for that.
 
 [01:21:32] Eugene Mallove:  
-A, not enough money. B, some of our friends, okay, in cold fusion, didn't do the right things. Period. They screwed it up. In other words, with friends like these, we don't need enemies. I'll give you. I'll give you an example. One company. Let's not mention names. One company clearly had a wonderful process and had tremendous excess heat. No question about it. Appeared on Good Morning America and so forth. They had. They did get patents because they didn't use the awful cold fusion word. They had cells that Motorola tested.
+A, not enough money. B, some of our friends, okay, in cold fusion, didn't do the right things. Period. They screwed it up. In other words, with friends like these, we don't need enemies. I'll give you an example. One company. Let's not mention names. One company clearly had a wonderful process and had tremendous excess heat. No question about it. Appeared on Good Morning America and so forth. They had. They did get patents because they didn't use the awful cold fusion word. They had cells that Motorola tested.
 
 [01:22:04] Art Bell:  
 Was this the company? I love the clean energy. Clean energy channel. Was this the one that said they could take nuclear waste and clean it up?
