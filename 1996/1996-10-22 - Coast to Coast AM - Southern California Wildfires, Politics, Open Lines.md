@@ -1749,10 +1749,10 @@ Oh, okay. Just that. Did it strike you strange at all?
 Yes.
 
 [01:17:37] Caller 26 (John):  
-Yeah, because I thought I read something that occurred to another student in a different school that was either Tylenol or Advil or something like that, and they suspended that student too. They well, I think they found it in her locker, and I thought, well, I can imagine you know doing it if they found pot or heroin or something like that in there. But I
+Yeah, because I thought I read something that occurred to another student in a different school that was either Tylenol or Advil or something like that, and they suspended that student too. They well, I think they found it in her locker, and I thought, well, I can imagine you know doing it if they found pot or heroin or something like that in there. But-
 
 [01:17:59] Art Bell:  
-Know aspirin seems radical.
+I know. Aspirin seems radical.
 
 [01:18:01] Caller 26 (John):  
 Yeah.
@@ -2913,10 +2913,10 @@ Good.
 I cannot believe that the Australian government wants to destroy cats.
 
 [02:09:57] Art Bell:  
-Will they do all
+Well, they do. All of them.
 
 [02:09:58] Caller 43:  
-Of them? I'm a cat lover. There are some kids in our neighborhood that killed our cat. Who he was? He was great. His name was Lucifer.
+Oh, I'm a cat lover. There are some kids in our neighborhood that killed our cat. Who he was? He was great. His name was Lucifer.
 
 [02:10:08] Art Bell:  
 Lucifer, the cat.
@@ -2958,16 +2958,16 @@ Demon,
 And Lucifer. Who decides on the names for your cats?
 
 [02:10:52] Caller 43:  
-It's a combined effort. My daughter found this demon at the post office, and he has these really bug eyes. It looks like somebody scared the
+It's a combined effort. My daughter found this demon at the post office, and he has these really bugged eyes. It looks like somebody scared the, the-
 
 [02:11:02] Art Bell:  
-The
+Yeah, the heck-
 
 [02:11:03] Caller 43:  
-Inside of him. Yeah, the heck out of him.
+inside of him.
 
 [02:11:04] Art Bell:  
-You mean kind of like this?
+The heck out of him. You mean kind of like this?
 
 [02:11:08] Caller 43:  
 Real close.

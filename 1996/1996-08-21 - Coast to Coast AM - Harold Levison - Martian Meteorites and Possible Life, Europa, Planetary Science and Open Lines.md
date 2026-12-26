@@ -2803,22 +2803,40 @@ Yes.
 And so she's pretty sick right now.
 
 [03:29:54] Caller 28:  
-Yes, I was mentioning about the time when you guys had redid your driveway. She has asthma or something. And oh yes. Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
+Yes, I was mentioning about the time when you guys had redid your driveway. She has asthma or something, and-
+
+[03:30:00] Art Bell:  
+Oh yes.
+
+[03:30:01] Caller 28:  
+Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
 
 [03:30:21] Art Bell:  
 Yes,
 
 [03:30:21] Caller 28:  
-and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how how it is a very good country. You
+and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how how it is a very good country, you know.
 
 [03:30:35] Art Bell:  
-know. Well, when I went to the Far East about a little over a year ago now, I almost went to Saigon.
+Well, when I went to the Far East about a little over a year ago now, I almost went to Saigon.
 
 [03:30:41] Caller 28:  
-Huh.
+Uh-huh.
 
 [03:30:42] Art Bell:  
-I just I came that close. I mean, I was down in Bangkok, and it would have been a short little hop over to Saigon. Yeah. And I just I came that close, but I had very mixed emotions. I flew over Vietnam.
+I just I came that close. I mean, I was down in Bangkok, and it would have
+
+[03:30:46] Caller 28:  
+Yep.
+
+[03:30:46] Art Bell:  
+been a short little hop over to Saigon.
+
+[03:30:48] Caller 28:  
+Yep.
+
+[03:30:48] Art Bell:  
+And I just I came that close, but I had very mixed emotions. I flew over Vietnam.
 
 [03:30:53] Caller 28:  
 Huh.

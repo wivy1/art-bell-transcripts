@@ -940,10 +940,22 @@ All right. Here's a fax from somebody that I want to read, and then I want to fo
 See that that I haven't done as far as what I did see had to do with my life. And, you know, I belong to the International Association of Near-Death Studies, like I mentioned before, which is IANDS. And if you've read a lot of books by the people Betty Eadie, Kimberly Clark Sharp, Hushy Hanta, and a few other people, you'll read that a lot of people have near death and then come back psychic. And the out-of-body experiences I've had aren't quite like that. But see, what I notice is that a lot of these people dwell on doom and gloom, and they predict all these catastrophes and things like that. And me personally, I don't see any reason to tell a person that horrible things are going to happen unless you can do something about it. I'm not into predicting doom and gloom. I do say that we need to
 
 [01:34:04] Art Bell:  
-Straighten up. Yeah, but see, that sounds a little like you know, you know these things, and your attitude is, why tell people and put them put
+Yeah, but that, that-
+
+[01:34:05] Albert Taylor:  
+straighten up.
+
+[01:34:05] Art Bell:  
+Yeah, but see, that sounds a little like you know, you know these things, and your attitude is, why tell people and
 
 [01:34:20] Albert Taylor:  
-Them in a state of depression? I wouldn't say anything unless there was something you could do about it. It's like if I know you're going to die tomorrow, why would I tell you that Unless you could prevent it, otherwise I'm just going to instill fear, and you're going to have to live the next 24 hours in fear. Why would I do that to you? I wouldn't do that to you.
+Well, not quite that. I would say-
+
+[01:34:20] Art Bell:  
+put them, put them in a state of depression?
+
+[01:34:22] Albert Taylor:  
+I wouldn't say anything unless there was something you could do about it. It's like if I know you're going to die tomorrow, why would I tell you that Unless you could prevent it, otherwise I'm just going to instill fear, and you're going to have to live the next 24 hours in fear. Why would I do that to you? I wouldn't do that to you.
 
 [01:34:40] Art Bell:  
 Well, if I read between the lines of that answer, and I don't have to read too hard, I'm not sure I like what I hear. Well,

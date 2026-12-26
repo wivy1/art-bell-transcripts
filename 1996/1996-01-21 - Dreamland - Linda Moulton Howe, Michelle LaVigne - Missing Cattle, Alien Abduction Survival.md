@@ -1348,13 +1348,13 @@ Well, my husband isn't very pleased about it, to be honest with you. I mean, I d
 Well, exactly.
 
 [01:27:20] Michelle LaVigne:  
-And unfortunately, though, it is a fact of my life. It is something that has happened to me, and I wouldn't be surprised actually if it's something that may have happened to him because of his possibly having some sort of encounters per association. Have
+And unfortunately, though, it is a fact of my life. It is something that has happened to me, and I wouldn't be surprised actually if it's something that may have happened to him because of his possibly having some sort of encounters per association.
 
 [01:27:37] Art Bell:  
-You
+Have you, uh-
 
 [01:27:38] Michelle LaVigne:  
-Know that?
+But I just don't know that.
 
 [01:27:39] Art Bell:  
 Have you asked him?
@@ -1429,13 +1429,7 @@ You know, I get it. I get this a lot. A lot of that, sure.
 Yeah, I want to go. I want the experience. And now that we've added the sex to it, I imagine we're going to have. Well, anyway.
 
 [01:29:58] Michelle LaVigne:  
-But generally, I get it from 15-year-olds when I'm watching Star Trek. To
-
-[01:30:01] Art Bell:  
-Be honest
-
-[01:30:02] Michelle LaVigne:  
-With you, no, seriously. But I really don't know how to get to get somebody abducted. I mean, I never really gave it a lot of thought.
+But generally, I get it from 15-year-olds who want to play Star Trek. To be honest with you, no, seriously. But I really don't know how to get to get somebody abducted. I mean, I never really gave it a lot of thought.
 
 [01:30:11] Art Bell:  
 Well, I've always thought I'd run the other way.

@@ -708,10 +708,13 @@ Yeah, he sounds genuine.
 Yeah.
 
 [00:26:46] Caller 1 (David):  
-I
+Mm-hmm.
+
+[00:26:46] Morgan:  
+Well, I am.
 
 [00:26:46] Art Bell:  
-Am. He does to me too. All right. I very much appreciate your call and your question. Thank you.
+He does to me too. All right. I very much appreciate your call and your question. Thank you.
 
 [00:26:51] Caller 1 (David):  
 Thank you.
@@ -1417,13 +1420,10 @@ Thank you, and good morning.
 Yeah. Good morning. Truly. Only in America.
 
 [00:42:27] Art Bell:  
-Roll up and get the lost. In
-
-[00:42:28] Art Bell:  
-America,
+Roll up and get the lost.
 
 [00:42:36] Art Bell:  
-We'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, the middle of the night. This is Coast to Coast AM.
+In America, we'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, the middle of the night. This is Coast to Coast AM.
 
 [00:42:46] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know

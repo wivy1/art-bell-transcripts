@@ -1697,10 +1697,16 @@ And one obvious giant sign to any user would be that their computer starts sort 
 Right? Exactly. And then that brings you know us to the last thing, was the adware. SpyCop just looks for the really malicious keystroke loggers. But then you got the the all the advertising garbage that's out there, and that's where programs like Ad-Aware are pretty good at going through your registry and looking for any telltale signs of this type of stuff.
 
 [02:06:27] Art Bell:  
-This is very important, folks, because most of it, many of us, I shouldn't say most of us. I'm going to include myself in this group, though. I don't see how I could legitimately live and do the work I do without computers. I know the answer is I don't use the damn things. Well, that's not so easy in modern America, is it, Kevin? In
+This is very important, folks, because most of it, many of us, I shouldn't say most of us. I'm going to include myself in this group, though. I don't see how I could legitimately live and do the work I do without computers. I know the answer is I don't use the damn things. Well, that's not so easy in modern America, is it, Kevin?
 
 [02:06:50] Kevin Mitnick:  
-Fact, when I was doing my radio show at KFI, yes, at that time I wasn't allowed to use computers, and my show was about the internet, so this was hilarious. So my screener and my producer, they, they, I would have to go to the station in downtown L.A. and I'd have to work with them like for a few, you know, a few hours before the show to prepare. And they would go onto the internet, and I'd say, "Oh, go here, go there, go here, type this." You know, so I was basically like surfing the internet through proxy,
+In fact, when I was doing my radio show at KFI,
+
+[02:06:53] Art Bell:  
+Yes.
+
+[02:06:53] Kevin Mitnick:  
+at that time I wasn't allowed to use computers, and my show was about the internet, so this was hilarious. So my screener and my producer, they, they, I would have to go to the station in downtown L.A. and I'd have to work with them like for a few, you know, a few hours before the show to prepare. And they would go onto the internet, and I'd say, "Oh, go here, go there, go here, type this." You know, so I was basically like surfing the internet through proxy,
 
 [02:07:19] Art Bell:  
 Right?
@@ -1826,19 +1832,19 @@ No, no, I don't. The I know for a fact. I I definitely would be interested in th
 I see.
 
 [02:14:51] Kevin Mitnick:  
-I wouldn't even have to do
+So I wouldn't even have to do it.
 
 [02:14:52] Art Bell:  
-It. But I
+So-
 
 [02:14:53] Kevin Mitnick:  
-Went anyway. If I was the only one in the world that
+But I wouldn't anyway if I was the only one in the world that-
 
 [02:14:55] Art Bell:  
-You wouldn't lust to be the first or or the person known. I would be
+You wouldn't lust to be the first or or the person known for-
 
 [02:14:59] Kevin Mitnick:  
-Absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find out. But many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
+I would be absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find out. But many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
 
 [02:15:15] Art Bell:  
 How old are you now?
@@ -2096,13 +2102,7 @@ And then from there, that's where I got involved in hacking.
 Right? So how? I mean, I don't know if you're allowed to do this over the airwaves or not. But how do you hack?
 
 [02:24:50] Kevin Mitnick:  
-That'd be
-
-[02:24:51] Caller 10:  
-A
-
-[02:24:51] Kevin Mitnick:  
-Longer conversation.
+That'd be a longer conversation.
 
 [02:24:53] Caller 10:  
 Okay.
@@ -2318,13 +2318,13 @@ Hello. Hello. Yeah, I was calling actually about a topic that is sort of unique 
 Wow.
 
 [02:37:10] Kevin Mitnick:  
-Yeah, I know
+Yeah, I know a guy whose brother in Amsterdam was addicted to the online Sims game and actually went bankrupt
 
-[02:37:10] Caller 13:  
-A
+[02:37:17] Caller 13:  
+Mm-hmm.
 
-[02:37:10] Kevin Mitnick:  
-Guy whose brother in Amsterdam was addicted to the online Sims game and actually went bankrupt because he couldn't stop playing the game. Yeah.
+[02:37:17] Kevin Mitnick:  
+because he couldn't stop playing the game. Yeah.
 
 [02:37:20] Caller 13:  
 What's fascinating is there are people that actually pay their real money online to buy in-game virtual reality items that are rare in the game.

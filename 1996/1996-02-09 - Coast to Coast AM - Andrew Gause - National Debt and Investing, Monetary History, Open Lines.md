@@ -487,13 +487,13 @@ And that Andrew, do you have a place you can escape to from all those phones bec
 Yeah, I okay, I certainly can.
 
 [00:37:35] Art Bell:  
-I
+Um-
 
 [00:37:36] Andrew Gause:  
-Shouldn't have done that.
+I shouldn't have done that.
 
 [00:37:38] Art Bell:  
-Well, no, that's quite right. That's what we're here for, and I don't mind you doing that. Just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills. foil the counterfeiters, and in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
+Well, no, that's quite all right. That's what we're here for, and I don't mind you doing that. Just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills. foil the counterfeiters, and in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
 
 [00:38:19] Andrew Gause:  
 Well, actually, what happened was the East German secret service Stasi back in the eighties got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
@@ -2071,16 +2071,22 @@ I have not seen this yet.
 Oh,
 
 [02:11:00] Caller 24 (Steve):  
-You're in the middle of it all. I
+I'm right here in the middle of it all.
 
 [02:11:01] Art Bell:  
-Know. What do you think is going to happen? You're in Iowa. That's right. The capital of Iowa. That's right. So what do you think is going to happen?
+I know. What do you think is going to happen? You're in Iowa. That's-
+
+[02:11:04] Caller 24 (Steve):  
+Des Moines, the capital of Iowa, yeah.
+
+[02:11:05] Art Bell:  
+Yeah, that's, that's right. So what do you think is going to happen?
 
 [02:11:09] Caller 24 (Steve):  
-I think Dole will probably come out number one. Unfortunately, Buchanan a good number two. Number three is anybody's guess really right now. And do you think?
+I think Dole will probably come out number one. Unfortunately, Buchanan a good number two. Number three is anybody's guess really right now. And-
 
 [02:11:23] Art Bell:  
-And I was asking the audience about this earlier. Do you think that the Dole and Buchanan people will talk?
+Do you think- And I was asking the audience about this earlier. Do you think that the Dole and Buchanan people will talk?
 
 [02:11:31] Caller 24 (Steve):  
 I don't think so at all. No. No. You you might. You know, I was thinking about this all day. Would he talk to even Morry Taylor or Alan Keyes? Alan Keyes might have better luck getting some kind of job with Buchanan, but no, not Dole. And I think it was wrong for Dole to run for this in the first place. Who do you just stayed in the Senate?

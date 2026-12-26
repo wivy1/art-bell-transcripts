@@ -1790,25 +1790,31 @@ All right, he's never heard of it. That doesn't mean it didn't occur.
 No, that doesn't mean it didn't occur, but I'm not aware of it.
 
 [02:30:55] Art Bell:  
-If you just as a matter of interest, since you were in the Defense Intelligence Agency, if you had heard of it and you knew it still be classified, wouldn't you respond in the way you just did. No, I mean you would say, " Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words, no. I
+If you just as a matter of interest, since you were in the Defense Intelligence Agency, if you had heard of it and you knew it still be classified, wouldn't you respond in the way you just did?
+
+[02:31:09] Dale Graff:  
+No.
+
+[02:31:10] Art Bell:  
+No? I mean you would say, " Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words-
 
 [02:31:19] Dale Graff:  
-think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the ' 60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
+No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the ' 60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
 
 [02:31:41] Art Bell:  
 Well, as you well know, though, the U.S. military, the CIA, has admitted to using psychotropic drugs.
 
 [02:31:48] Dale Graff:  
-Yeah, but that was back in the ' 60s, before. That's
+Yeah, but that was back in the '60s, before all this-
 
 [02:31:51] Art Bell:  
-remember. That's what he just said.
+That's- Remember, that's what he just said.
 
 [02:31:53] Dale Graff:  
-Yeah, right. I'm not saying it didn't happen. It probably did. I just don't know about it, and I really don't think anything like that would have continued much into the 70s, if even that.
+Yeah, right. I'm not saying it didn't happen. It probably did. I just don't know about it, and I really don't think anything like that would have continued much into the 70s, if even that far.
 
 [02:32:01] Art Bell:  
-Four. Good enough. All right, Dale. Hold on. We are at the bottom of the hour. Time is definitely flying. My guest is Dale Graff. He is the man who coined the term Operation Stargate. He's got a book, and we'll tell you about it again. It's called Tracks in the Psychic Wilderness. It is available nationwide. You're going to see it at your bookstore. If not, we are going to get a phone number for you. So just hang in there.
+Good enough. All right, Dale. Hold on. We are at the bottom of the hour. Time is definitely flying. My guest is Dale Graff. He is the man who coined the term Operation Stargate. He's got a book, and we'll tell you about it again. It's called Tracks in the Psychic Wilderness. It is available nationwide. You're going to see it at your bookstore. If not, we are going to get a phone number for you. So just hang in there.
 
 [02:34:00] Art Bell:  
 This is Crystal, of course. Great to be with you. Dale Graff is my guest, and I'm on his website. And I, you know, it says Dale Graff, Dale E. Graff, facilitator and author, is a physicist. Now, I didn't know that until now, and a former director of Project Stargate, the government program that investigated remote viewing phenomena, and I must tell you that at the top of his website, he has one of the most beautiful photographs I've ever seen in my whole life. It's just a photograph of the clouds with the sun streaming through. You've got to see it. It's on his website. If you go to mine, he's going to take a lot of hits. I hope I hope it holds up. But if you go up to my website, www.artbel—www.artbell.com. Just scroll down to the guest area. Click on Dale's name. Boy, what a ride you're in for! Visually, it's worth the ride. Go take a look. Hey, Dale, who put your website together? It's beautiful.

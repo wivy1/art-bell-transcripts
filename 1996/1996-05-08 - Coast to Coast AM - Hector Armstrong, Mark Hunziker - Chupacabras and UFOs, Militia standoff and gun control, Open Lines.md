@@ -2456,13 +2456,22 @@ What the hell does?
 No, no, no. I want you to answer my questions, sir.
 
 [02:27:40] Caller 29 (Charlie):  
-What the hell does some sort of weird Baptist religion have to do with what? With
+What the hell does some sort of weird Baptist religion have to do with what? With democracy?
 
 [02:27:45] Caller 27 (Jay):  
-You're stereotyping me as a Baptist from the beginning, right?
+So you're stereotyping me as a Baptist from the beginning, right?
+
+[02:27:49] Caller 29 (Charlie):  
+Was-
 
 [02:27:49] Caller 27 (Jay):  
-Is that what you're going to call me as a Baptist? I don't know what religion you are. What religion are you? It sounds to me like there is a little bit of prejudice there.
+That's what you're going to call me, as a Baptist?
+
+[02:27:50] Caller 29 (Charlie):  
+Was Jefferson? I don't know what religion you are. What religion are you?
+
+[02:27:53] Caller 27 (Jay):  
+It sounds to me like there's a little bit of prejudice there.
 
 [02:27:56] Caller 29 (Charlie):  
 No, what was Jefferson? What religion was Thomas Jefferson?
@@ -2471,19 +2480,25 @@ No, what was Jefferson? What religion was Thomas Jefferson?
 What religion was Thomas Jefferson, sir?
 
 [02:28:03] Caller 29 (Charlie):  
-You
-
-[02:28:03] Caller 27 (Jay):  
-Know, you should
-
-[02:28:04] Caller 29 (Charlie):  
-Know. You
+You know, you should know. You're the genius!
 
 [02:28:05] Caller 27 (Jay):  
-Are the genius. You tell me. You you seem to be the genius. He wasn't a Bible.
+You tell me. You, you seem to be the genius.
 
-[02:28:08] Caller 29 (Charlie):  
-You tell me. What religion was Thomas Jefferson? He was. He was a deist. He wasn't a theist. Excuse me. He wasn't a. The theologian, extremist Christian. Was he a theologian? Did you know that?
+[02:28:07] Caller 29 (Charlie):  
+He wasn't a Bible- Let me tell you something. He wasn't a-
+
+[02:28:08] Caller 27 (Jay):  
+You know, you tell me. What religion was Thomas Jefferson?
+
+[02:28:09] Caller 29 (Charlie):  
+He was, he was a deist. He wasn't a theist, excuse me. He wasn't a Bible-thumping right-wing extremist Christian. Did you know that?
+
+[02:28:15] Caller 27 (Jay):  
+He was a theologian? Was he a theologian?
+
+[02:28:19] Caller 29 (Charlie):  
+Did you know that?
 
 [02:28:20] Caller 27 (Jay):  
 Was he a theologian?

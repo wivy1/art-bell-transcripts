@@ -647,10 +647,10 @@ How do we poke a hole in that? I mean, well,
 My suggestion is very simple, and it's NRA, and that doesn't stand for National Rifle Association. That stands for Never Reelect Anyone, and flush that stuff out of Congress down there, and just keep turning them over, so that they can't be bribed by the lobbyists to stop progress.
 
 [00:50:39] Art Bell:  
-What about getting a go to
+What about getting a-
 
 [00:50:41] Wayne Green:  
-The heart of it? Right.
+Go to the heart of it, Art.
 
 [00:50:42] Art Bell:  
 What about getting a larger scale demonstration at some point or in some place? Something that they cannot ignore.
@@ -1436,10 +1436,10 @@ So we never went to the moon.
 That's what this fellow claims, and as I say, I went, I opened the book, saying, "Oh, you know what a bunch of baloney this is going to be." He convinced me.
 
 [01:31:38] Art Bell:  
-I
+Uh-
 
 [01:31:39] Wayne Green:  
-Am not easy to convince.
+And I am not easy to convince.
 
 [01:31:40] Art Bell:  
 Well, either am I. So let me hear it. How? What? What is it in that book that convinced you?
@@ -2195,24 +2195,51 @@ My name is David, and I'm from Glendale, Arizona.
 Okay, David.
 
 [01:55:08] Caller 8 (David):  
-I just caught the part where he was talking about the moon mission, and I had a question concerning debunking it. As far as how did they explain the Why don't you read the book? Well, I might read it. But my question is, does the author of the book? No, I'd like to. All right, all right. My question is, how did they explain the picture of the Earth
+I just caught the part where he was talking about the moon mission, and I had a question concerning debunking it. As far as how did they explain the picture-
+
+[01:55:19] Wayne Green:  
+Why, why, why don't you read the book?
+
+[01:55:22] Caller 8 (David):  
+Well, I might, I might read it, but I just had a question-
+
+[01:55:24] Wayne Green:  
+Debunk, debunk with the author of the book.
+
+[01:55:26] Art Bell:  
+No-
+
+[01:55:26] Caller 8 (David):  
+I'd like to.
+
+[01:55:27] Art Bell:  
+All right.
+
+[01:55:27] Wayne Green:  
+Yeah.
+
+[01:55:28] Art Bell:  
+All right.
+
+[01:55:28] Caller 8 (David):  
+Okay. My question is, how did they explain the picture of the Earth from space?
 
 [01:55:32] Art Bell:  
-From space? Oh, it's a very good point. It's a very good point. They took a picture of Earth from space.
+Oh, it's a very good point. It's a very good point. They took a picture of Earth from space.
 
-[01:55:39] Caller 8 (David):  
+[01:55:39] Wayne Green:  
 Yeah.
 
 [01:55:40] Art Bell:  
 From the moon.
 
-[01:55:41] Caller 8 (David):  
+[01:55:41] Wayne Green:  
 And you're telling me that you do not think that any of our computer simulations could possibly do that, right?
 
 [01:55:49] Art Bell:  
 Ah, I wouldn't tell you that.
 
-[01:55:50] Caller 8 (David):  
+[01:55:50] Wayne Green:  
 Okay, don't tell me that.
 
 [01:55:51] Art Bell:  
@@ -2249,49 +2276,97 @@ Well, I have in my hot little hands the the original article from Pons and Fleis
 It's not chemical. No,
 
 [01:56:59] Caller 9:  
-It's not fusion because they need to be dead. Because if you got one watt of fusion power, you'd have ten to the ninth neutrons.
+It's not fusion because then you'd be dead. Because if you got one watt of fusion power, you'd have ten to the ninth neutrons.
 
 [01:57:05] Wayne Green:  
-Yes, I understand all of that, and we're covering that very thoroughly in Cold Fusion Magazine. Have you talked to Steve
+Yes, I understand all of that, and we're covering that very thoroughly in Cold Fusion Magazine.
 
 [01:57:11] Caller 9:  
-Jones at BYU? Yes, I have. And do you know the theory? And he has
+Have you talked to Steve Jones at BYU?
+
+[01:57:13] Wayne Green:  
+Yes, I have.
+
+[01:57:14] Caller 9:  
+And do you know the theory of-
 
 [01:57:16] Wayne Green:  
-Been debunked very thoroughly in my magazine.
+And he has been debunked very thoroughly in my magazine.
 
 [01:57:18] Caller 9:  
 Well, I don't think so because his theory is that.
 
 [01:57:23] Wayne Green:  
-Well, all of the other physicists think though
+Well, all of the other physicists think though, think so.
 
 [01:57:25] Caller 9:  
-Think so. Well, I think I don't think it's now at RPI. I don't think it works the way you say it does.
+Well, I think I don't think it's-
+
+[01:57:28] Wayne Green:  
+Now, at RPI-
+
+[01:57:29] Caller 9:  
+I don't think it works the way you say it does.
 
 [01:57:31] Wayne Green:  
-Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischmann's. No,
+Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischmann's.
 
-[01:57:39] Caller 9:  
-No, we weren't.
+[01:57:38] Caller 9:  
+No. No, we weren't.
 
 [01:57:40] Wayne Green:  
-You were not successful. No one was. Oh no!
+You were not successful.
+
+[01:57:41] Caller 9:  
+No one was.
+
+[01:57:42] Wayne Green:  
+Oh, oh no! Wait, what do you mean, no one?
 
 [01:57:43] Caller 9:  
-Wait, we need no one. Someone at Los Alamos that claimed they did, but no one was. It's all. Oh, a number of places did succeed. It's all smoke and mirrors. It's all smoke and mirrors. It is all smoke and mirrors. Yes, I know. I've heard that from John Huizinga, broadcaster. No, you would be dead if you had one watt of power from neutrons.
+There was someone at Los Alamos that claimed they did, but no one was. It's all-
+
+[01:57:48] Wayne Green:  
+Oh, a number of, a number of places did succeed.
+
+[01:57:51] Caller 9:  
+It's all smoke and mirrors.
+
+[01:57:51] Wayne Green:  
+A number of them.
+
+[01:57:52] Caller 9:  
+It's all smoke and mirrors. It is all smoke and mirrors.
+
+[01:57:56] Wayne Green:  
+Yes, I know. I've heard that from John Huizinga, Rochester.
+
+[01:57:58] Caller 9:  
+No, you would be dead if you had one watt of power from neutrons.
 
 [01:58:02] Art Bell:  
-All right, all right. Hold it, folks. Let's take this one at a time. He says, if you had one watt, that you would generate a tremendous
+All right, all right. Hold it, folks. Let's take this one at a time. He says, if you had one watt, that you would generate a tremendous-
 
-[01:58:11] Wayne Green:  
-Neutrons.
+[01:58:11] Caller 9:  
+Ten to the ninth neutrons.
 
 [01:58:12] Art Bell:  
-All right, and how do you? Okay, now pause. How do you answer that, Wayne?
+All right, and how do you-
+
+[01:58:13] Caller 9:  
+In fusion power.
+
+[01:58:13] Art Bell:  
+Oh, okay, now pause. How do you answer that, Wayne?
 
 [01:58:16] Wayne Green:  
-I say that it does not generate those neutrons. Do the calculations. Run the numbers. I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
+I say that it does not generate those neutrons.
+
+[01:58:21] Caller 9:  
+Do the calculations. Run the numbers.
+
+[01:58:23] Wayne Green:  
+I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
 
 [01:58:35] Art Bell:  
 Look, look, look! Caller, caller!
@@ -2666,22 +2741,22 @@ I also read a little bit of research that was done with some effect, Wayne. Peop
 Well, they've had a lot of deaths too, because if you heat it in a microwave and put it back in the body, it kills you.
 
 [02:13:32] Art Bell:  
-Oh. Well, I think it was just a thermal heating, not. Yeah, I hope
+Oh. Well, I think it was just a thermal heating, not necessarily-
 
 [02:13:37] Wayne Green:  
-So. Okay.
+Yeah, I hope so.
 
 [02:13:39] Art Bell:  
-Yes.
+Okay. East-
 
 [02:13:40] Wayne Green:  
 Yes, there's a book out by Dr. William Douglas
 
 [02:13:43] Art Bell:  
-On
+Yes.
 
 [02:13:43] Wayne Green:  
-Using ultraviolet for that, and that is one of the books on my list of books people are crazy if they don't read.
+on using ultraviolet for that, and that is one of the books on my list of books people are crazy if they don't read.
 
 [02:13:49] Art Bell:  
 All right, east of the Rockies, you're on the air with Wayne Green. Hi.
@@ -2729,22 +2804,22 @@ And I read his manifesto, and if you erase the fact that he's a cold-blooded kil
 Yeah.
 
 [02:14:58] Art Bell:  
-Do you read it?
+Did you read it?
 
 [02:14:59] Wayne Green:  
 Nope.
 
 [02:15:00] Art Bell:  
-No,
+No?
 
 [02:15:01] Wayne Green:  
-No.
+Nope.
 
 [02:15:01] Art Bell:  
-That
+It's-
 
 [02:15:02] Wayne Green:  
-Was in newspapers, and I'm sorry to report that I don't read any newspapers.
+That was in newspapers, and I'm sorry to report that I don't read any newspapers.
 
 [02:15:06] Art Bell:  
 You don't read newspapers?
@@ -4078,10 +4153,10 @@ Yes, sir.
 A lot of times you want to if if it's when it's real hot,
 
 [03:06:00] Art Bell:  
-The
+Mm-hmm.
 
 [03:06:01] Caller 34:  
-Transmission is pulling on the engine all the time. A lot of times, you want to shift it into neutral,
+The transmission is pulling on the engine all the time. A lot of times, you want to shift it into neutral,
 
 [03:06:06] Art Bell:  
 Right?
