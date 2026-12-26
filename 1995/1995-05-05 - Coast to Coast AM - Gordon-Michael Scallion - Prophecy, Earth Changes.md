@@ -1137,7 +1137,7 @@ Oh, Gordon, let me stop you. I have two reports that I'd like to run by you. One
 [01:46:50] Gordon-Michael Scallion:  
 Both of those things have we have watched it. We've seen it significantly or measurably in Greece, for example, in the harbors there. We know that there there are shifts, and what's actually happening is that the contour of the Earth is actually shifting. We're seeing a bulging. This magma displacement, the core displacement, is actually pushing land masses, and it's displacing water. So we I have been aware of that, but it's going to occur slowly at first.
 
-We're going to see, you know, this year we're going to see massive winds and massive flooding. Those are two things that we predicted for the year in January. A lot of wind, incredible amounts of wind and tornadoes, record-breaking this year, and those winds will will be, you know, throughout the eastern seaboard and out in the southwest, and we're seeing indications of that already.
+We're going to see, you know, this year we're going to see massive winds and massive flooding. Those are two things that we predicted for the year in January. A lot of wind, incredible amounts of wind and tornadoes, record-breaking this year, and those winds will be, you know, throughout the eastern seaboard and out in the southwest, and we're seeing indications of that already.
 
 We're going to see, as, as this- the St. Lawrence is going to become a major seaway, and this is this again occurs before the end of the century, so within the next five years, and perhaps earlier rather than later, and we're going to see the Great Lakes expanding significantly, so so that it forces water down through the Mississippi, and it will actually divide the United States between east and west. So-
 

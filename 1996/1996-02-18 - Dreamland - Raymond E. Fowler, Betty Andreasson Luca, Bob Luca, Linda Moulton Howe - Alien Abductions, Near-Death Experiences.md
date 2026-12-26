@@ -160,7 +160,7 @@ You describe in your book death, the experience of death as the ultimate abducti
 Would mean that death, in other words, would be the same as an OBE abduction, but you would stay where instead of being sent back. I mean, it would be the same thing as a an NDE, but it would be the you know the final abduction. If this is true, if those if if the human form is growing, what comes out of us when we have an out of the body experience, for example, if the human form produces a humanoid form that exists in another dimension, then that that essence, or whatever you want to call it, is taken in the OBE abduction, but it's very similar to what happens in the NDE experience. Now these people are sent back. We don't know what happens. You know, the people that don't come back, but the similarities are so striking between them, it would seem that there is a definite connection, no, between them, and that at death it would be similar to an OBE abduction, going through the same type of thing as an NDE, but you don't come back unless I say it would be the ultimate abduction.
 
 [00:30:34] Art Bell:  
-There are very many similarities, and what have you concluded, if anything, about the nature of death itself? Do do you remember the movie Flatliners?
+There are very many similarities, and what have you concluded, if anything, about the nature of death itself? Do you remember the movie Flatliners?
 
 [00:30:48] Raymond E. Fowler:  
 Yeah, I started to watch it one night on TV and I got interrupted and never saw the end of it.

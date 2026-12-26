@@ -680,7 +680,7 @@ Am I?
 Yeah.
 
 [00:53:21] Kevin Randle:  
-No, I think that our theory has always been that the people who, for example, were involved in the recovery and were sworn to secrets or whatever, when they talk, they're suddenly protected because if the government moves against them, it's a tacit admission that what they were saying was was true.
+No, I think that our theory has always been that the people who, for example, were involved in the recovery and were sworn to secrets or whatever, when they talk, they're suddenly protected because if the government moves against them, it's a tacit admission that what they were saying was true.
 
 [00:53:37] Caller 5 (Doug):  
 Uh-huh.

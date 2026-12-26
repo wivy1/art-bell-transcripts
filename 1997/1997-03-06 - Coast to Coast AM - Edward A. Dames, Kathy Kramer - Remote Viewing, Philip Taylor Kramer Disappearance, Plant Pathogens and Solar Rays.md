@@ -997,7 +997,7 @@ David Morehouse was with the remote viewing unit for about a year, little over a
 Okay.
 
 [01:46:48] Edward A. Dames:  
-And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been in trouble both in the military and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
+And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been in trouble both in the military and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
 
 [01:47:50] Art Bell:  
 All right, Buchanan, Courtney Brown, others, remote viewers are all at each other's throats.

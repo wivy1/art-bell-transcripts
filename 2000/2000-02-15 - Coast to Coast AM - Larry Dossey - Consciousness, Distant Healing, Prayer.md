@@ -1452,7 +1452,7 @@ Yes. I actually didn't hear you. I heard somebody talking to you.
 I see.
 
 [02:08:39] Caller 12:  
-And I was wondering, do you? Is that primarily where you hang out on ten meters during the day? Because I'm just a Tech Plus, and I one of the reasons I got into ham radio was was because of you. I heard you talking about it all the time, and I got interested and decided to give it a try.
+And I was wondering, do you? Is that primarily where you hang out on ten meters during the day? Because I'm just a Tech Plus, and I one of the reasons I got into ham radio was because of you. I heard you talking about it all the time, and I got interested and decided to give it a try.
 
 [02:08:56] Art Bell:  
 All right, well, let me answer the question for you on the air. Listen on the air. My gosh, that's a loud truck. Yes, I generally hang out on 29.6. I split my attention between 29.6 FM, narrowband FM, and 29.5. Now, 29.6 is a calling frequency, so I'm not on there a lot. But occasionally, I pop in there, and then generally go down to 29.5.

@@ -1110,7 +1110,7 @@ Traverse City, Michigan.
 Welcome to the show.
 
 [01:15:10] Caller 3:  
-I remember a Sunday morning episode with Charles Osgood about a lady was was documenting hot springs geysers. Yes,
+I remember a Sunday morning episode with Charles Osgood about a lady was documenting hot springs geysers. Yes,
 
 [01:15:22] Jim Berkland:  
 Yes, Olga Kolbeck up here in Kalispelka. I know her very well.

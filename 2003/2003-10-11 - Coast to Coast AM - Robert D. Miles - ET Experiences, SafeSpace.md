@@ -2303,7 +2303,7 @@ They have rank. So.
 So does the People's Republic of China and their army.
 
 [02:38:12] Art Bell:  
-Well said. Thank you very much. You see where that lady was was driving you, and I do too. It sounds, on the face of it, though we don't have a lot of details because you say you don't know what the social and government structure is like, but it really does sound like the kind of society that scares the hell out of people. You know, sort of a ruled, monolithic.
+Well said. Thank you very much. You see where that lady was driving you, and I do too. It sounds, on the face of it, though we don't have a lot of details because you say you don't know what the social and government structure is like, but it really does sound like the kind of society that scares the hell out of people. You know, sort of a ruled, monolithic.
 
 [02:38:39] Robert D. Miles:  
 No, I know.
@@ -2351,7 +2351,7 @@ Well, you know, one of the things that happens is that the money the money is ba
 Well, what do you mean? Somebody agrees to give it to you, or what?
 
 [02:40:27] Robert D. Miles:  
-Well, I mean, let's take a look at the way money is done now, money is basically just a credit on somebody's books, and currency and capital and all of those things are are flowed in the direction of things that need to be produced and generated.
+Well, I mean, let's take a look at the way money is done now, money is basically just a credit on somebody's books, and currency and capital and all of those things are flowed in the direction of things that need to be produced and generated.
 
 [02:40:45] Art Bell:  
 Yeah, like your ship.

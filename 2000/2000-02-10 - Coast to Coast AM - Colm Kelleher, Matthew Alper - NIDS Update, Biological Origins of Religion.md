@@ -94,7 +94,7 @@ Well, we have a problem with that. There's there really doesn't seem to be any l
 I understand. Even the Chicago Sun Times did one.
 
 [00:11:03] Colm Kelleher:  
-Yeah, and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was was the fact that these police officers were the eyewitnesses.
+Yeah, and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was the fact that these police officers were the eyewitnesses.
 
 [00:11:16] Art Bell:  
 However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues. Absolutely. Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.

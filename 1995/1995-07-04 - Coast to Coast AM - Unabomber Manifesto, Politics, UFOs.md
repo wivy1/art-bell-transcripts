@@ -1359,7 +1359,7 @@ Mother Earth makes sounds.
 Well, yeah, I knew they made sounds, but I didn't know that they had anything.
 
 [01:50:16] Art Bell:  
-Well, they don't officially sell it. I probably shouldn't have even mentioned it, but they've got it. As a matter of fact, I've got one here. The Earth makes very interesting sounds, almost embarrassing sounds, would would be how I'd phrase it. What do you think about that?
+Well, they don't officially sell it. I probably shouldn't have even mentioned it, but they've got it. As a matter of fact, I've got one here. The Earth makes very interesting sounds, almost embarrassing sounds, would be how I'd phrase it. What do you think about that?
 
 [01:50:37] Caller 19 (Dennis):  
 Well, I think that's very interesting, but and I will call C. Crane back and see if I can talk to someone who knows more.

@@ -2233,7 +2233,7 @@ In a global sense, yes.
 Yeah. Okay, west of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:50:07] Caller 20:  
-Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. You had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a strong survivor. It's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are are are learning technology like that, and I just wanted to know your views on that.
+Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. You had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a strong survivor. It's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are learning technology like that, and I just wanted to know your views on that.
 
 [02:50:55] Art Bell:  
 Well, I would think though it might thrive in ultraviolet, and I believe that's correct.

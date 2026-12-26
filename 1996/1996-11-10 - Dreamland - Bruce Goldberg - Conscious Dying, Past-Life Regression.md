@@ -432,7 +432,7 @@ Nobody's going to deny that. No scientist is going to deny that.
 Right, right.
 
 [00:31:34] Bruce Goldberg:  
-Now people say, oh well, you know, doctor, if you have a near death experience, you're just fantasizing some magical white light tunnel, and you've just read Ray Moody's book. If you have a hallucination, if you will, or a fantasy, guess what? You can't have a flat line. You understand? So the hallucination would spike the electroencephalogram. So we have documentation. Michael Sabom is one example of some of his research where people have actually read the dials on the machine, if you will, during the emergency room, and they have read dials which, of course, are are timed and collated so that if there was a reading of 120 over 80 and it was 8:45 p.m., they could know that, and you could check that with the medical records. When they made those readings, they were flat lines.
+Now people say, oh well, you know, doctor, if you have a near death experience, you're just fantasizing some magical white light tunnel, and you've just read Ray Moody's book. If you have a hallucination, if you will, or a fantasy, guess what? You can't have a flat line. You understand? So the hallucination would spike the electroencephalogram. So we have documentation. Michael Sabom is one example of some of his research where people have actually read the dials on the machine, if you will, during the emergency room, and they have read dials which, of course, are timed and collated so that if there was a reading of 120 over 80 and it was 8:45 p.m., they could know that, and you could check that with the medical records. When they made those readings, they were flat lines.
 
 [00:32:14] Art Bell:  
 Let me ask this.

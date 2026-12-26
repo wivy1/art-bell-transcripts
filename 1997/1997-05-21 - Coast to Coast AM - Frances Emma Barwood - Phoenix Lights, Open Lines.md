@@ -907,7 +907,7 @@ My name is Kurt.
 Yes, Kurt.
 
 [01:05:42] Caller 4 (Kurt):  
-Yeah, and I just was absolutely ecstatic to hear this discussion tonight because I saw this thing in the sky, and my first impression was was this was something totally unnatural. And when I say unnatural, unnatural in the sense that it did not appear to be hovering helicopters or flares or airplanes or anything of that sort. And my I was driving in my car at the time, and my impression was was that these lights are stationary, they're not moving in any direction, and they're equidistant apart. And my first impression was is this is indeed what might be classified as a UFO.
+Yeah, and I just was absolutely ecstatic to hear this discussion tonight because I saw this thing in the sky, and my first impression was was this was something totally unnatural. And when I say unnatural, unnatural in the sense that it did not appear to be hovering helicopters or flares or airplanes or anything of that sort. And my I was driving in my car at the time, and my impression was that these lights are stationary, they're not moving in any direction, and they're equidistant apart. And my first impression was is this is indeed what might be classified as a UFO.
 
 [01:06:31] Art Bell:  
 Sure.

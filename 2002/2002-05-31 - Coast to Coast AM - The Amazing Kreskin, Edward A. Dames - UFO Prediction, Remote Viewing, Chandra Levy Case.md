@@ -985,7 +985,7 @@ Until it happens, and then we, of course, the world will know what happened.
 Would Pakistan? Would we tell the world, or would Pakistan tell the world?
 
 [01:15:08] Edward A. Dames:  
-It would be. Everybody would know. The President Bush, of course, if this scenario played out, would would tell the rest of the world what he did.
+It would be. Everybody would know. The President Bush, of course, if this scenario played out, would tell the rest of the world what he did.
 
 [01:15:17] Art Bell:  
 Oh.

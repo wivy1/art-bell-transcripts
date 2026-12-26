@@ -1714,7 +1714,7 @@ Yes. And said, "It's time."
 So another part of the mystery, which I think goes, is probably quite separate from the UFO thing itself. Is somehow our major media or the intelligence agencies, however that whatever the dynamics are, this thing is a subject of some deliberate manipulation. Now, why is a huge question. I don't think anyone that I've heard has a decent conjecture, a reliable conjecture, even on what's really going on. But we do see ourselves being managed as a society. I think we're moving, we're being nudged, if you will, into a common acceptance of these things, and at the same time, being nudged towards globalism.
 
 [02:20:26] Art Bell:  
-Does does interdimensional travel in your ability allow for the possession of a human being?
+Does interdimensional travel in your ability allow for the possession of a human being?
 
 [02:20:32] Chuck Missler:  
 I think it does. I think again that's something we see clinically, and secondly, we also see it biblically, that these things are represent a danger. I think there is a gate of the will that can be lowered, and I think that people can find themselves entrapped into situations where they no longer are they're in bondage of some kind.
