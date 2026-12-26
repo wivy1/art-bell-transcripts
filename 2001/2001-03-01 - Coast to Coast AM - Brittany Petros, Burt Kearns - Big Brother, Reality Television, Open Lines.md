@@ -2158,7 +2158,7 @@ Yeah,
 Burt.
 
 [02:10:37] Burt Kearns:  
-Question one: Yes, the Truman Show was a bit prophetic, and again, when you look at people who have these internet cams where you can follow them around, you know, all day, unscripted, just following their lives, it's out there now, and that's what that's what's happening now. And yes, do I feel a twinge of guilt over what we have wrought? Yes, in television today.
+Question one: Yes, the Truman Show was a bit prophetic, and again, when you look at people who have these internet cams where you can follow them around, you know, all day, unscripted, just following their lives, it's out there now, and that's what's happening now. And yes, do I feel a twinge of guilt over what we have wrought? Yes, in television today.
 
 [02:10:59] Art Bell:  
 Yes.

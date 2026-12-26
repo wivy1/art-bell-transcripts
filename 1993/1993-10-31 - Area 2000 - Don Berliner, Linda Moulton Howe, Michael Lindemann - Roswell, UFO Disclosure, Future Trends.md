@@ -170,7 +170,7 @@ Now, if it were not very scary, very hostile kind of material, I would say yes, 
 Risky for the American public, risky for the aliens, risky for our government that would be seen to be lying for many years, or risky to all of them.
 
 [00:17:24] Michael Lindemann:  
-Now, I cannot speak at all for the aliens' position, but I can speak to the idea that the government that has tried so hard to keep this under wraps has always perceived grave political risk in saying anything really legitimate about this. I don't think those risks are substantially changed, although I think that I said with the containment of the secrecy absolutely breached, there there's a lot of effort to bring people along.
+Now, I cannot speak at all for the aliens' position, but I can speak to the idea that the government that has tried so hard to keep this under wraps has always perceived grave political risk in saying anything really legitimate about this. I don't think those risks are substantially changed, although I think that I said with the containment of the secrecy absolutely breached, there's a lot of effort to bring people along.
 
 The risk is that people won't handle it well, or that it will precipitate unpredictable changes. This confronts so many of our basic belief structures. We don't know what alien technology will do to our science. We just don't know. We certainly don't know what revelations of alien activity on this planet are going to do to our religious structures. And I have a feeling it's going to do something pretty horrendous. Not necessarily bad, but in the short run, it's going to look like a lot of cherished belief systems are being assaulted by something you know akin to.
 

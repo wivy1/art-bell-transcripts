@@ -2696,7 +2696,7 @@ I mean, I just can't excuse him at all.
 Ma'am, I am sad for us.
 
 [02:47:27] Caller 46:  
-There, there's a lot of things wrong, even in Oklahoma. So the people think Oklahoma's great. Is very fooled some way or totally uninformed. We had a little two-year-old boy. Well, let me start. More than that, we had a state legislator that passed whatever it is, you know, wanting to censor a G. Gordon Liddy's program.
+There's a lot of things wrong, even in Oklahoma. So the people think Oklahoma's great. Is very fooled some way or totally uninformed. We had a little two-year-old boy. Well, let me start. More than that, we had a state legislator that passed whatever it is, you know, wanting to censor a G. Gordon Liddy's program.
 
 [02:47:56] Art Bell:  
 Oh, actually, actually, I believe that passed unanimously in.

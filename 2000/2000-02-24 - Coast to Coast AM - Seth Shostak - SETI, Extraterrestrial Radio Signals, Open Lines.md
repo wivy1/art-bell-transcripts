@@ -1313,7 +1313,7 @@ We're not quite in the boondocks. We're near the edges of the city, as it were, 
 Right, but fewer though. Many, many fewer.
 
 [01:32:52] Seth Shostak:  
-Well, sure, but there there's still billions. So you know billions
+Well, sure, but there's still billions. So you know billions
 
 [01:32:55] Art Bell:  
 And billions

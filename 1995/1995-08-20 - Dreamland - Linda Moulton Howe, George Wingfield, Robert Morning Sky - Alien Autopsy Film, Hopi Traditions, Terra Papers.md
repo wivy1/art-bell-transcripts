@@ -547,7 +547,7 @@ Getting connected to the ground.
 All right, we're going to have to hold it there. I take it, Robert, you concur generally with that?
 
 [01:18:16] Robert Morning Sky:  
-Yes, and again, I do want to clarify that I do not in any way wish to portray that the creator of the universe is a female. Again, let me clarify: it is the creator of Earth and man that the Hopi say is a creator. The creator essence is given generally a masculine role, but in fact does have a female counterpart. There, there's a fine distinction in what I did say, but I do generally concur with what you have said. Absolutely, yes, sir.
+Yes, and again, I do want to clarify that I do not in any way wish to portray that the creator of the universe is a female. Again, let me clarify: it is the creator of Earth and man that the Hopi say is a creator. The creator essence is given generally a masculine role, but in fact does have a female counterpart. There's a fine distinction in what I did say, but I do generally concur with what you have said. Absolutely, yes, sir.
 
 [01:18:46] Art Bell:  
 All right. Maybe we can squeeze one quick one in. You're on the air with Robert Morning Sky. Where are you calling from, please?

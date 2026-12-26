@@ -1945,7 +1945,7 @@ My biggest question is, I mean, I do not doubt anything this man is saying, Stew
 Mm-hmm.
 
 [02:51:54] Caller 6:  
-I don't doubt anything that he's saying, but the one thing that- I'm studying metaphysics, and I'm really at the bottom of the ocean line of studying metaphysics with a philosopher and also priest here in Guntersville, Alabama, and the big question is that you know you have Nostradamus, which he was a man. Okay. I know we're all a part of God, that great divine spirit, right? But even in the Bible, and I- forgive me for not knowing the quote, it even says the angels don't know when the end's going to be. Now, here, here's these angelic forces. They're right next to the big man. You know what I'm talking about. But a part of me does believe what this man is saying, what Stewart's saying about all these, you know, prophecies coming to effect. My question is, has Nostradamus ever been wrong?
+I don't doubt anything that he's saying, but the one thing that- I'm studying metaphysics, and I'm really at the bottom of the ocean line of studying metaphysics with a philosopher and also priest here in Guntersville, Alabama, and the big question is that you know you have Nostradamus, which he was a man. Okay. I know we're all a part of God, that great divine spirit, right? But even in the Bible, and I- forgive me for not knowing the quote, it even says the angels don't know when the end's going to be. Now, here's these angelic forces. They're right next to the big man. You know what I'm talking about. But a part of me does believe what this man is saying, what Stewart's saying about all these, you know, prophecies coming to effect. My question is, has Nostradamus ever been wrong?
 
 [02:52:48] Stewart Best:  
 Oh, yes.

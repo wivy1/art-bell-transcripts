@@ -1082,7 +1082,7 @@ Exactly.
 These oil companies. Oh, they have a lot of power, Douglas. Lot of power.
 
 [01:32:58] Douglas Mulhall:  
-And here's the interesting thing, you know, for years and years there have been accusations leveled against the oil companies and the military, the military-industrial complex, for suppressing solar energy technology. But there, there've really been some serious technological problems. That
+And here's the interesting thing, you know, for years and years there have been accusations leveled against the oil companies and the military, the military-industrial complex, for suppressing solar energy technology. But there've really been some serious technological problems. That
 
 [01:33:14] Art Bell:  
 Would you say it would be fairer to say that the economics of it and the current state of the technology is what has suppressed it, not the oil companies? Because if it really was that good, my God, it would be used. That's all the.

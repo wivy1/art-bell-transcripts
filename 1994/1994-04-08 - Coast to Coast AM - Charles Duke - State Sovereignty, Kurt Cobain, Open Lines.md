@@ -1490,7 +1490,7 @@ Only the material that you get on the Patriot Network and what you hear from tal
 That's the way I'm beginning to feel about it. And of course, if there is something like that, it seems to me you're a prime candidate to be one of the first occupants.
 
 [01:58:28] Charles Duke:  
-Oh, I don't think they're going to do anything to me, you know. I'm just a little old state representative here in Colorado, and there's not a whole lot they can do to me. It's if I were them, you know, there, there's only like 2.1 million people under armed forces right now, and I would guess conservatively there are 25 to 50 million patriots ready to step forward to defend me. I think the odds are on my side.
+Oh, I don't think they're going to do anything to me, you know. I'm just a little old state representative here in Colorado, and there's not a whole lot they can do to me. It's if I were them, you know, there's only like 2.1 million people under armed forces right now, and I would guess conservatively there are 25 to 50 million patriots ready to step forward to defend me. I think the odds are on my side.
 
 [01:58:57] Art Bell:  
 All right, very good. I'm sure they are. And on the toll-free line, you're on the air with Representative Duke in Colorado. Hello.

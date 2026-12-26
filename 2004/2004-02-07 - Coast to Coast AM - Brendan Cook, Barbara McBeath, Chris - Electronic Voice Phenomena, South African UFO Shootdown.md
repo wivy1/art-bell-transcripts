@@ -2708,7 +2708,7 @@ Well, that could be. That could be also.
 In trying to figure this out, a few things ought to be apparent. I mean, is there any one place you'd say we get more EVP here than anywhere else?
 
 [02:40:18] Barbara McBeath:  
-Not really. There, there's locations that we've gone to where we haven't recorded EVP at all, even on follow-up investigations, but that hasn't happened too often.
+Not really. There's locations that we've gone to where we haven't recorded EVP at all, even on follow-up investigations, but that hasn't happened too often.
 
 [02:40:31] Art Bell:  
 Okay, wild card line. You're on the air with the GIS. Hi.

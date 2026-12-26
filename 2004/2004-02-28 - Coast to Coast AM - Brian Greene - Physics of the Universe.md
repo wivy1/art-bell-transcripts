@@ -123,7 +123,7 @@ Hey, Charlie.
 I had really two issues. Just a brief thought on the gay marriage, and then I did have a UFO experience from about 150 feet away. The gay marriage, if you take religion out of it all, and that's apparently what everybody wants to do. I believe, first of all, the Creator created everyone with the idea we have a test here on the planet, and the test is going to be strengths and weaknesses in all of us, and we all have to deal with them, and we have to deal with other people, and it's our test if we show people compassion, scorn, whatever it but I think the big hidden agenda, taking religion out of it all.
 
 [00:29:18] Art Bell:  
-Well, no, you can't. Now I just realized that the first two calls, you can't take religion out of this. That's what that's what's really behind it. I mean, listen to what those people said. I'm not going to argue with that. I mean, if it's their absolute belief that you know God would strike down the nation, strike down whatever.
+Well, no, you can't. Now I just realized that the first two calls, you can't take religion out of this. That's what's really behind it. I mean, listen to what those people said. I'm not going to argue with that. I mean, if it's their absolute belief that you know God would strike down the nation, strike down whatever.
 
 [00:29:37] Caller 3 (Charlie):  
 True,

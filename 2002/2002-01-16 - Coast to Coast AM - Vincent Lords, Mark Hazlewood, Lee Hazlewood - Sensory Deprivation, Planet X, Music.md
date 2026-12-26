@@ -212,7 +212,7 @@ Right. I mean, it crashes all the time. It.
 You think there's some way you could keep it going long enough to get me a photograph?
 
 [00:15:58] Vincent Lords:  
-There, there's actually a photograph on my website.
+There's actually a photograph on my website.
 
 [00:16:01] Art Bell:  
 On your website? Well, I didn't even know you had a website.

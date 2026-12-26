@@ -842,7 +842,7 @@ It comes and goes, doesn't it?
 Yes, it does. And so I'm wondering, is
 
 [00:52:29] Richard C. Hoagland:  
-No, the water on Mars is not only holding up, but there there's new news. I mean, this is like drip, drip, drip, okay,
+No, the water on Mars is not only holding up, but there's new news. I mean, this is like drip, drip, drip, okay,
 
 [00:52:35] Art Bell:  
 Okay,

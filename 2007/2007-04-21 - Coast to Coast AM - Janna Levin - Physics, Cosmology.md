@@ -49,7 +49,7 @@ And what about it?
 Oh, I haven't heard much on your radio station about it.
 
 [00:13:02] Art Bell:  
-I guess we haven't talked a whole lot about it. I appreciate the call, but there, there's no shortage of JFK assassination videos, books. I would say, what do you think? Where does the JFK assassination rate in the world's top ten conspiracies? In fact, it might be interesting to see a list of what people believe, the top ten conspiracies of the world are. I suppose 9/11 is definitely in the top ten, if not in the top three by now. That's very interesting. Kennedy would also certainly be in the top five. Maybe you could suggest some others. Wildcard line, you're on the air.
+I guess we haven't talked a whole lot about it. I appreciate the call, but there's no shortage of JFK assassination videos, books. I would say, what do you think? Where does the JFK assassination rate in the world's top ten conspiracies? In fact, it might be interesting to see a list of what people believe, the top ten conspiracies of the world are. I suppose 9/11 is definitely in the top ten, if not in the top three by now. That's very interesting. Kennedy would also certainly be in the top five. Maybe you could suggest some others. Wildcard line, you're on the air.
 
 [00:13:51] Caller 2:  
 Hi, Art. I want to bring up the alternate energy area for a minute. I have investigated the production of these transuranium elements, curium, americium, etc., and element 114 is it is valid what Bob Lazar is saying about the use of element 114, element 115. I called Dr. James Jost, who's the head of the UN agency on that's closely associated with this field, and he says that there's a blackout on that kind of information.

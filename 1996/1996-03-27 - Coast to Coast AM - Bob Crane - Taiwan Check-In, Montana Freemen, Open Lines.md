@@ -3053,7 +3053,7 @@ The reason that I think there is some voter fraud, especially in Arizona, is abo
 Yeah.
 
 [03:12:05] Caller 30:  
-Now that is a huge difference on the outcome, and there, there's all kinds.
+Now that is a huge difference on the outcome, and there's all kinds.
 
 [03:12:09] Art Bell:  
 With what percentage of the voting?

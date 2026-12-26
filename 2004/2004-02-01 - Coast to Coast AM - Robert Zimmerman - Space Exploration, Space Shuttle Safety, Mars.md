@@ -2462,7 +2462,7 @@ Yes. And they actually had to postpone a repair mission because they had to send
 That would be true for that spacecraft, but for another spacecraft, it could be a very, very different story. Could-
 
 [02:47:23] Robert Zimmerman:  
-That? Yes, actually, right. So, yeah, but you have to once again balance it. This is an issue that needs to be watched. I'm not trying to downplay it. It's just it it's not as if you know you stand out there and you're going to be splattered like rain hitting you. It's not. I don't think the problem is that serious, but it is something that has to be taken seriously. And it's only in the recent years that they have finally.
+That? Yes, actually, right. So, yeah, but you have to once again balance it. This is an issue that needs to be watched. I'm not trying to downplay it. It's just it's not as if you know you stand out there and you're going to be splattered like rain hitting you. It's not. I don't think the problem is that serious, but it is something that has to be taken seriously. And it's only in the recent years that they have finally.
 
 [02:47:46] Art Bell:  
 Look, I'll talk to you about something that has to be taken seriously. The program is ending, so you've got a couple of books, and you've been a real trooper. Plug the hell out of your books. I mean, have at it. What should be? You've got several, right? So, what's your-

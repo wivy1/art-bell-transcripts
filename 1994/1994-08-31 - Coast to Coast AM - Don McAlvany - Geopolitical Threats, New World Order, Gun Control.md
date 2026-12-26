@@ -150,7 +150,7 @@ They understand America will be largely disarmed. We are being disarmed. The Cli
 Much, how much is the process accelerating with Clinton?
 
 [00:19:15] Don McAlvany:  
-Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But you understand there, there's not as much difference between a George Bush and a Bill Clinton as people would suppose. They both were socialists. They both were liberals. They both were members of Trilateral Commission, the Council on Foreign Relations, the Bilderbergers, and the Club of Rome, they're both globalists. They, like Gorbachev and Yeltsin and whoever follows, take orders from people that are far above them, and so this thing really begins to accelerate under George Bush, who believed, of course, in his New World Order, which he talked about hundreds of times.
+Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But you understand there's not as much difference between a George Bush and a Bill Clinton as people would suppose. They both were socialists. They both were liberals. They both were members of Trilateral Commission, the Council on Foreign Relations, the Bilderbergers, and the Club of Rome, they're both globalists. They, like Gorbachev and Yeltsin and whoever follows, take orders from people that are far above them, and so this thing really begins to accelerate under George Bush, who believed, of course, in his New World Order, which he talked about hundreds of times.
 
 [00:19:50] Art Bell:  
 Yes.

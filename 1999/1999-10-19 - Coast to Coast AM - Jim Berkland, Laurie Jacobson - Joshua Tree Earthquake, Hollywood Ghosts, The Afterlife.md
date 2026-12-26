@@ -2778,7 +2778,7 @@ Okay, so I'm Niagara Mist when I call.
 All right.
 
 [03:25:15] Caller 20 (Niagara Mist):  
-Now the second suggestion. Okay, now though I don't have a printed degree in learning how to be a dream technician, I have a psychic degree in inventing how to be a dream technician. So if you if you're concerned about my credentials, if you will have me on as a lucid dream adventurer instead of instructor, very much like the guy with Mel's Hole, he wasn't required to be an expert, you know.
+Now the second suggestion. Okay, now though I don't have a printed degree in learning how to be a dream technician, I have a psychic degree in inventing how to be a dream technician. So if you're concerned about my credentials, if you will have me on as a lucid dream adventurer instead of instructor, very much like the guy with Mel's Hole, he wasn't required to be an expert, you know.
 
 [03:25:42] Art Bell:  
 No, he wasn't. But you know, dreaming-that's kind of a different trip. I mean, thank you, but we all dream. Lucid or otherwise, we all dream, and so there are experts in dream technology. But I'm not sure that I would make a big show out of somebody who's had a lot of dreams coming on to tell us about their dreams, where that would make a big show. But you know me; I'll consider anything. It's just my off-the-hip reaction. West of the Rockies, you're on the air.

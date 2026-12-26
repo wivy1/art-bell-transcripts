@@ -464,7 +464,7 @@ A couple of different questions. Of course, Hale-Bopp, dying to know any details
 All right, we can tackle both those. I've seen a recent new picture of Hale-Bopp. Very interesting. A kind of a double image. Very strange. It's circulating up on the net. Hale-Bopp is kind of a mysterious item, and it's going to come quite close. Is there anything you know about it?
 
 [00:43:33] Edward A. Dames:  
-Yeah, it looks like it'll miss us. We've done some work in with our in training with our advanced students, and although we have not subjected Hale-Bopp to anything that would be called a remote viewing project, it it's a miss, but it's quite spectacular in the night sky.
+Yeah, it looks like it'll miss us. We've done some work in with our in training with our advanced students, and although we have not subjected Hale-Bopp to anything that would be called a remote viewing project, it's a miss, but it's quite spectacular in the night sky.
 
 [00:43:49] Art Bell:  
 Mm-hmm.

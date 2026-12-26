@@ -152,7 +152,7 @@ And it's not just a matter of masking the pain in that setting. The studies from
 Remarkable.
 
 [00:12:03] T. Stuart Meloy:  
-Yeah, it's pretty neat. There, there's some application for headaches that involve the back of the head, occipital headaches.
+Yeah, it's pretty neat. There's some application for headaches that involve the back of the head, occipital headaches.
 
 [00:12:10] Art Bell:  
 Uh huh. But aside from that,

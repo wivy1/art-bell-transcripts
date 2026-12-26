@@ -2523,7 +2523,7 @@ Yeah. Yeah.
 And
 
 [02:17:30] Richard C. Hoagland:  
-But remember, the astronauts deliberately were sent to land in the dull places, where there's nothing much you can see. Now this is very complicated, and again, without the photographs, it's hard to, it it's hard to do this for folks who are listening on the radio, which again is why you need to see the videos, you need to see the tapes, you need to see the photographs.
+But remember, the astronauts deliberately were sent to land in the dull places, where there's nothing much you can see. Now this is very complicated, and again, without the photographs, it's hard to, it's hard to do this for folks who are listening on the radio, which again is why you need to see the videos, you need to see the tapes, you need to see the photographs.
 
 [02:17:47] Art Bell:  
 Right.

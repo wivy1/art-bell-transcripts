@@ -1376,7 +1376,7 @@ Really awful. I don't know what to say about it. I just know that something some
 Oh yeah.
 
 [01:38:57] Art Bell:  
-How how's the community there reacting to it all?
+How's the community there reacting to it all?
 
 [01:39:00] Caller 7 (Jake):  
 It's unbelievable. Myself, it's just like it's like a dream. I can't believe it happened in my small town, Moses Lake. You know, I mean, who heard of Moses Lake before today?

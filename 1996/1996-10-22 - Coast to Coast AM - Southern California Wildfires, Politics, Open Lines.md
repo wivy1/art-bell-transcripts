@@ -1836,7 +1836,7 @@ I know. Aspirin seems radical.
 Yeah.
 
 [01:18:02] Art Bell:  
-But on the other hand, there there's a reason for the rule. Thank you for the call. It does sound a little rough, but suppose the other student had had some sort of allergy to that medicine. Then there would have been a real problem. There would have been a real problem, and I suppose that's why they have the rule. A little bit strict, yes, but probably proper. And they wanted the school nurse to dispense any medicine. West of the Rockies, you're on the air. Hi.
+But on the other hand, there's a reason for the rule. Thank you for the call. It does sound a little rough, but suppose the other student had had some sort of allergy to that medicine. Then there would have been a real problem. There would have been a real problem, and I suppose that's why they have the rule. A little bit strict, yes, but probably proper. And they wanted the school nurse to dispense any medicine. West of the Rockies, you're on the air. Hi.
 
 [01:18:35] Caller 27:  
 Oh, Mr. Bell.

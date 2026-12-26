@@ -2094,7 +2094,7 @@ Oh, in old times, yes. Actually, we're in the suburbs, really.
 Yeah, and I was going to say, so the possibility that life exists has already been proven. It's just a matter of, you know, discovery, I guess.
 
 [02:52:00] Art Bell:  
-Well, that would be my view, but these two scientists think that there there's a good chance there is not life anywhere. And to be honest and fair, you've got to say they could be right because, of course, we have not yet made official, underline official contact with any other race from any other place. So they have a right to that hypothetical point of view. I just, I, I don't think it's very logical, but they have a right to it. First-time caller line, you're on the air. Hi. Hello. Yes, turn your radio off, please.
+Well, that would be my view, but these two scientists think that there's a good chance there is not life anywhere. And to be honest and fair, you've got to say they could be right because, of course, we have not yet made official, underline official contact with any other race from any other place. So they have a right to that hypothetical point of view. I just, I, I don't think it's very logical, but they have a right to it. First-time caller line, you're on the air. Hi. Hello. Yes, turn your radio off, please.
 
 [02:52:40] Caller 18 (Richard):  
 Okay.

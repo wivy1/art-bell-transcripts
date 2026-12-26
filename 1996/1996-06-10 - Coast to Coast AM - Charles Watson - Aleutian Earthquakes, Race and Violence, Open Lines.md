@@ -609,7 +609,7 @@ They have active creep in which they get you know a few dozen you know ones, two
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
 
 [00:38:12] Charles Watson:  
-Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a fax bulletin, and we can send those out to them and see if they like this. We also do email.
+Yeah, if they'd like to get a fax, they can call us at 1-800-852-2960 and request a fax bulletin, and we can send those out to them and see if they like this. We also do email.
 
 [00:38:28] Art Bell:  
 All right.

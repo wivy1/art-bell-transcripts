@@ -2294,7 +2294,7 @@ Yes, they were. And there again, this is what he recalls in the beginning. And i
 A lot of women who have been abducted have been shown what seems to be, or they are told, are their offspring, their children.
 
 [03:09:57] Derrel Sims:  
-This is true. I can comment to that and tell you some rather remarkable things. My prediction, as I did with the implant business, I'm going to tell you some predictions I think we're going to find in this arena when we finally get our act together. First of all, you're going to find, and I have one lady that has agreed to go through the entire process because she claims she's getting impregnated every year. Well, the problem is she has her tubes tied and has been checked by a gynecologist, and there, there's no problem, but she still gets pregnant every year, and then that fetus disappears in the first trimester,
+This is true. I can comment to that and tell you some rather remarkable things. My prediction, as I did with the implant business, I'm going to tell you some predictions I think we're going to find in this arena when we finally get our act together. First of all, you're going to find, and I have one lady that has agreed to go through the entire process because she claims she's getting impregnated every year. Well, the problem is she has her tubes tied and has been checked by a gynecologist, and there's no problem, but she still gets pregnant every year, and then that fetus disappears in the first trimester,
 
 [03:10:33] Art Bell:  
 Right?

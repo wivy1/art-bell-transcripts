@@ -116,7 +116,7 @@ Not very many people have actually.
 Oh.
 
 [00:23:33] Jeremy Meador:  
-Let's see where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered some of the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there, there's plenty to talk about here.
+Let's see where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered some of the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there's plenty to talk about here.
 
 [00:24:17] Art Bell:  
 For those who don't know, how big a town is Ely today?

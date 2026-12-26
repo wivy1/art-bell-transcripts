@@ -179,7 +179,7 @@ But it was like a sheriff from three counties away that.
 What was the manner of the mutilation?
 
 [00:26:55] Caller 3 (Laura):  
-An eyeball was extracted. A cheat, was completely removed all the way down back by the backbone. A sheet was removed, and then it was the same. Like the genitalia was like they were trying to get to the ovary. The sheriff that looked at it, he's seen three in one month, and he kept lifting up the leg, you know, which they thought was kind of weird. But there, there's like an incision, not an incision, but like an injection in that particular area. And when they lifted the skin, there was bruising under that area, and it was green wherever there was like a particular injection or something.
+An eyeball was extracted. A cheat, was completely removed all the way down back by the backbone. A sheet was removed, and then it was the same. Like the genitalia was like they were trying to get to the ovary. The sheriff that looked at it, he's seen three in one month, and he kept lifting up the leg, you know, which they thought was kind of weird. But there's like an incision, not an incision, but like an injection in that particular area. And when they lifted the skin, there was bruising under that area, and it was green wherever there was like a particular injection or something.
 
 [00:27:36] Art Bell:  
 Holy! It was green.
@@ -641,7 +641,7 @@ Happy place.
 That's right. And so, then, if you're a ghost, are you, for example, required to hang around your old decaying physical body?
 
 [00:48:41] Brendan Cook:  
-You know, there, there's a lot of theories on why a lot of I'm trying to think of the word here. A lot of ghosts would manifest in graveyards. There's a lot of theories of why they would, but I tend to go along with one theory that would suggest that their religion in life claimed that at a certain time God would come back and there'd be paradise on earth, but they had to stay by their body up until that point, and that might be why they have to stay in a cemetery where their body's at, or a mausoleum, or wherever it's at.
+You know, there's a lot of theories on why a lot of I'm trying to think of the word here. A lot of ghosts would manifest in graveyards. There's a lot of theories of why they would, but I tend to go along with one theory that would suggest that their religion in life claimed that at a certain time God would come back and there'd be paradise on earth, but they had to stay by their body up until that point, and that might be why they have to stay in a cemetery where their body's at, or a mausoleum, or wherever it's at.
 
 [00:49:23] Art Bell:  
 I know, but half the people these days are cremated. What about those folks?

@@ -2479,7 +2479,7 @@ Oh, chief is. It's real. That's the difficulty about it. It is real. And I know 
 So do I.
 
 [03:49:58] Malachi Martin:  
-Yeah. But not for me. Thank you very much. I I'm a coward. I run. I really do. Art. I have nothing to do with it. I want to stay with the devils, not with the angels.
+Yeah. But not for me. Thank you very much. I'm a coward. I run. I really do. Art. I have nothing to do with it. I want to stay with the devils, not with the angels.
 
 [03:50:09] Art Bell:  
 You know, cir circling back. You again. I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal.

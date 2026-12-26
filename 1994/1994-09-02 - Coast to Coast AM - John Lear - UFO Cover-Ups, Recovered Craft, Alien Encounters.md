@@ -2953,7 +2953,7 @@ Yeah.
 You want to talk about that?
 
 [02:59:27] John Lear:  
-Sure. What what's there to talk about?
+Sure. What's there to talk about?
 
 [02:59:29] Art Bell:  
 You, you transported or were about to transport some material to Iran.

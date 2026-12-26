@@ -3249,7 +3249,7 @@ Yeah. So Ted Turner stands to lose a lot of money with his CNN, and then probabl
 But what about NBC and ABC and CBS?
 
 [02:53:01] Caller 48:  
-Well, like there, there's also probably ex President Carter and Andrew Young have tremendous pull too. Yeah.
+Well, like there's also probably ex President Carter and Andrew Young have tremendous pull too. Yeah.
 
 [02:53:09] Art Bell:  
 So you think they're

@@ -2108,7 +2108,7 @@ Which has gotten a lot of publicity.
 That one I've heard about. They've done some television on that one.
 
 [02:42:29] John A. Keel:  
-But there, there's at least one in every state.
+But there's at least one in every state.
 
 [02:42:33] Art Bell:  
 Really,

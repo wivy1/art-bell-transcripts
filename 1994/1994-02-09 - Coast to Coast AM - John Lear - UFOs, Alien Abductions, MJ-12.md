@@ -597,7 +597,7 @@ I've got to admit something to you, John. I have since I started doing the Area 
 
 And as I've interviewed you over the years, an awful lot of what they have had to say sets off big time alarm bells in my head. I you know a lot of what you said originally, John. I too thought you were maybe a little cracked.
 
-But as I've talked to these big people, John, it it's echo after echo after echo of things that you've told me over the years, and it's all beginning to kind of come together, and it's a very discomforting feeling for me because I'm beginning to sort of lean toward the side of oh you know maybe all this is true.
+But as I've talked to these big people, John, it's echo after echo after echo of things that you've told me over the years, and it's all beginning to kind of come together, and it's a very discomforting feeling for me because I'm beginning to sort of lean toward the side of oh you know maybe all this is true.
 
 [01:00:20] John Lear:  
 Yeah, very well could be. It it doesn't take a rocket scientist to figure out some of this stuff.
@@ -1956,7 +1956,7 @@ Yeah.
 You want to talk about that?
 
 [02:02:31] John Lear:  
-Sure. What what's there to talk about?
+Sure. What's there to talk about?
 
 [02:02:33] Art Bell:  
 Ah, you transported or were about to transport some material to Iran.

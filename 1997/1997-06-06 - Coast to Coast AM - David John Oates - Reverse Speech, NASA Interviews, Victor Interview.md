@@ -1487,7 +1487,7 @@ We're almost done on NASA. Let me just. Do we have time for a couple more?
 Yeah, sure.
 
 [01:57:52] David John Oates:  
-Yeah, okay. Here, here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
+Yeah, okay. Here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
 
 [01:58:09] Don Savage (recording):  
 Is this a natural change, a climactic change, or is this something that that we're doing to the planet? We just don't know. And it does help to understand how planets change and our two nearest neighbors, Venus and Mars.

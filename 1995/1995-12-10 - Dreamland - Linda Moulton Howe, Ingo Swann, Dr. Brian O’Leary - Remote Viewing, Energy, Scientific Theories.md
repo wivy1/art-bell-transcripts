@@ -345,7 +345,7 @@ All right, doctor, I'm going to have to ask you to hold it right there. We've go
 E now, and Doctor Brian O'Leary, Doctor, can you tell us anything at all about this comet, this Hale-Bopp?
 
 [00:33:44] Dr. Brian O'Leary:  
-Well, no, Art. I wish I could. It sounds like our some of our questions are mismatched, but that's okay. But I can make some recommendations of people for you to interview about that. You see, what happens to me is is that if I focus on an area like free energy or zero point energy or the UFO question or the face on Mars, right? I really focus on it for quite a while, and then I I'm not as aware of all the breaking
+Well, no, Art. I wish I could. It sounds like our some of our questions are mismatched, but that's okay. But I can make some recommendations of people for you to interview about that. You see, what happens to me is is that if I focus on an area like free energy or zero point energy or the UFO question or the face on Mars, right? I really focus on it for quite a while, and then I'm not as aware of all the breaking
 
 [00:34:10] Art Bell:  
 Stories. All right, well that one's breaking. There's a big one out there beyond the orbit of Jupiter, and it's going to miss us by quite a bit, 1 to 1.5 AU somewhere in there. But it's a big one. I thought I would ask. Let us then go back to what you do talk about. I've got a fax here from Phoenix, Arizona. Please ask Dr. O'Leary what he thinks of Hoagland's Mars mission work, the face on Mars, the monuments of Mars.
