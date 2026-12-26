@@ -2162,13 +2162,13 @@ Caller, caller, you know from personal knowledge that Ed's scenario is sound.
 Yes. And as a kind of a follow-up, I don't know if anybody is aware that we had it all published here at in Omaha in one of the newspapers that on 9/11 the United States Air Force was sitting there doing an exercise to load all nuclear weapons on the planes and gas them up, and they were all sitting on the runways when they heard about the two towers going down. That's a very as well as all of the nuclear weapons on the missiles. We were going through a regular exercise here, and the whole world could have been in a real big tangle if somebody had decided to use all that stuff. All
 
 [02:29:17] Art Bell:  
-Right. Well, I appreciate your call. Thank you very much. Actually, this may be one of the few times that that you've been able to come on my show, at least at the beginning of the show, and give what amount to comforting words to people.
+Right. Well, I appreciate your call. Thank you very much. Actually, this may be one of the few times, Ed, that you've been able to come on my show, at least at the beginning of the show, and give what amount to comforting words to people.
 
 [02:29:33] Edward A. Dames:  
-It's probably be the last time, but I'm glad I could accommodate your listeners at least for once. Yeah,
+It's probably be the last time, but I'm glad I could accommodate your listeners at least for once.
 
 [02:29:39] Art Bell:  
-That's very nice. And yes, I would like to know what that creature is that I've got a picture of on the website. I'd very much like to know. And if you want another project, there are various MPEG videos of really, really, really good UFO sightings, and I'd sure love to know what they are. So, if you want to fool around with all of that a little bit, I'd actually very much appreciate it, Ed. Okay,
+Yeah, that's very nice. And yes, I would like to know what that creature is that I've got a picture of on the website. I'd very much like to know. And if you want another project, there are various MPEG videos of really, really, really good UFO sightings, and I'd sure love to know what they are. So, if you want to fool around with all of that a little bit, I'd actually very much appreciate it, Ed. Okay,
 
 [02:30:07] Edward A. Dames:  
 We'll take a look. Again, these are advanced student sessions, and they're perfect targets for advanced students. We work normal stuff, but we also work the fun stuff too.

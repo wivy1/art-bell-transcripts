@@ -1289,7 +1289,25 @@ Wait a minute. Let's get it straight. She sent a fax and asked me to keep a line
 Right. Would there be a noise reducer for a cellular phone?
 
 [02:37:55] Art Bell:  
-Absolutely. In other words, if you had an external microphone plugged into a cellular, which you would do, because you wouldn't want to have to hold a cellular phone while you were flying an airplane. Look, I'm not saying that what happened is real. I'm just saying that if you had an external mic hooked up to a cellular, it and it was a noise canceling mic, you would not hear engine noise. I see. That's that's where I was. I was lost. Well, you'd want to have hands off. In other words, you wouldn't have to be trying to hold on to a cellular phone while you were trying to fly a plane. Absolutely. Yeah. Absolutely. So I, you know, I look. I'm not saying it's real. Who the hell knows?
+Absolutely. In other words, if you had an external microphone plugged into a cellular, which you would do, because you wouldn't want to have to hold a cellular phone while you were flying an airplane. Look, I'm not saying that what happened is real. I'm just saying that if you had an external mic hooked up to a cellular, it and it was a noise canceling mic, you would not hear engine noise.
+
+[02:38:17] Caller 12 (Dennis):  
+I see. That's- that's where I was. I- I was lost.
+
+[02:38:22] Art Bell:  
+Well, you'd want to have hands off. In other words, you wouldn't have to be trying to hold on to a cellular phone while you were trying to fly a plane.
+
+[02:38:29] Caller 12 (Dennis):  
+Absolutely.
+
+[02:38:29] Art Bell:  
+Yeah.
+
+[02:38:30] Caller 12 (Dennis):  
+Absolutely.
+
+[02:38:30] Art Bell:  
+So I, you know, I look. I'm not saying it's real. Who the hell knows?
 
 [02:38:34] Caller 12 (Dennis):  
 Well, I just figured it was a batter day April Fool's joke.

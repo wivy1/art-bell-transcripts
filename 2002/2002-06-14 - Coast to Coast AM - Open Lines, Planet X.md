@@ -1897,7 +1897,13 @@ Is that me?
 That's you.
 
 [01:56:08] Caller 26:  
-Oh gosh! It's him. It's him, Stephen. He's here. Hey. You're on the air. No kidding. I listen to 710 out of Kansas City. AM.
+Oh gosh! It's him. It's him, Stephen. He's here. Hey.
+
+[01:56:13] Unknown Speaker 3:  
+You're on the air.
+
+[01:56:14] Caller 26:  
+No kidding. I listen to 710 out of Kansas City. AM.
 
 [01:56:19] Art Bell:  
 KCMO, yeah.
