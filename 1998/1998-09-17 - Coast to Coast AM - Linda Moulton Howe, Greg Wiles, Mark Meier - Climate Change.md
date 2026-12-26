@@ -80,7 +80,10 @@ And let us also not forget the 75-square-mile chunk of the Antarctic that broke 
 But there is some good news about the poles, and I'll be discussing that also.
 
 [00:04:21] Art Bell:  
-All right, good. So it's a good news, bad news kind of night. You better listen closely now. It has to do with what's going on up north, and you might say, "What does that have to do with me?" Well, I'll let Linda answer that. Linda, somebody, say, down in Jersey City or in San Diego, might say, "Ah, so who cares if it gets warm up north?"
+All right, good. So it's a good news, bad news kind of night.
+
+[00:04:26] Art Bell:  
+You better listen closely now. It has to do with what's going on up north, and you might say, "What does that have to do with me?" Well, I'll let Linda answer that. Linda, somebody, say, down in Jersey City or in San Diego, might say, "Ah, so who cares if it gets warm up north?"
 
 [00:04:47] Linda Moulton Howe:  
 If they live near a coastline, they want to hear the scientists that I'm going to be interviewing.
@@ -133,7 +136,7 @@ Mm-hmm.
 [00:08:09] Greg Wiles (recording):  
 So what that would suggest is that you know, perhaps the warming may continue.
 
-[00:08:14] Linda Moulton Howe:  
+[00:08:16] Linda Moulton Howe:  
 Another major consequence of all the glacial melt on land is runoff into the oceans, and that means sea levels are rising millimeter by millimeter, centimeter by centimeter. Another scientist who studies sea level changes related to ice melt is Dr. Mike Meier, whose Ph.D. is in geophysics, glaciology. Dr. Meier works at the Institute for Arctic and Alpine Research at the University of Colorado in Boulder. I ask him to first comment about politicians and media commentators who still debunk global warming. Dr. Meier.
 
 [00:08:53] Mark Meier (recording):  

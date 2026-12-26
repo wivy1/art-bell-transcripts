@@ -89,7 +89,13 @@ You know what? Joe Nickell and CSICOP. The difference between us and let's say S
 Yes.
 
 [00:06:44] Robert Kiviat:  
-I would have to say that I find some flaw in the overall skeptical, almost negative stand of a Skeptical Inquirer. I am not that, and anyone who suggests that simply has not followed my work. The reality is the Bigfoot film has remained mysterious up until this broadcast. Finally, someone has stepped forward who worked at the film company who eventually marketed this film, and the obvious connections of could this company have somehow been behind the actual staging of the film should have been raised 30 years ago by journalists.
+I would have to say that I find some flaw in the overall skeptical, almost negative stand of a Skeptical Inquirer. I am not that, and anyone who suggests that simply has not followed my work. The reality is the Bigfoot film has remained mysterious up until this broadcast. Finally, someone has stepped forward who worked at the film company who eventually marketed this film, and the obvious connections of could this company have somehow been behind the actual staging of the film should have been raised 30 years ago
+
+[00:07:23] Art Bell:  
+Right.
+
+[00:07:23] Robert Kiviat:  
+By journalists.
 
 [00:07:23] Art Bell:  
 Right, sure. The company that marketed the film you've got to imagine could have had some connection to it if it was a hoax.
@@ -128,7 +134,7 @@ Oh, there's a whole- For example, Corso.
 Name someone Steven Greer has brought to the table of the UFO research community. And by the way, Art, you got to understand something. When you talk about the paranormal beat, you're talking to a guy who studies this.
 
 [00:08:10] Art Bell:  
-Okay, sure. How about-
+Okay, sure. How about Colonel-
 
 [00:08:11] Robert Kiviat:  
 Let's talk about Steve. If you want to talk about Steven Greer and CSETI, and you want to talk about credibility, and you want to compare a CSETI witness who may or may not talk to a congressional panel-
@@ -158,7 +164,13 @@ Right.
 And he does deal with it. But you have to see the nature of the interview, Art, and so does the viewer to really say, what about the denial? What about the denial of how he denies it? And why don't we look at the issue of means, opportunity, and motive? Forgetting this one individual in the suit, could the company literally have been that company? And what's the likelihood that they would have had the means and opportunity? And this guy was in the suit.
 
 [00:09:27] Art Bell:  
-All right, but even given means, opportunity, or even motive, you're still basing your conclusions on hearsay.
+All right, even-
+
+[00:09:28] Robert Kiviat:  
+Again-
+
+[00:09:28] Art Bell:  
+But even given means, opportunity, or even motive, you're still basing your conclusions on hearsay.
 
 [00:09:35] Robert Kiviat:  
 And what will we be left with? We can bring Bob Gimlin, who is a witness to the event, which I've done more than once already. And then we didn't do it in this show because I think it's been pretty much done. I think you only have one other person, Roger himself. Unfortunately,
@@ -254,7 +266,19 @@ And Kal Korff is interviewed ostensibly, and I would say mostly for the Billy Me
 Is one of them a film taken from inside a vehicle?
 
 [00:13:58] Robert Kiviat:  
-No. One of them is known as the famous Yeti footage that started to appear around the world in 1996. Again, no known photographer, no known point of origin, no provenance. Again, Art. And there's another one allegedly shot. I'm going to say roughly in the Ohio area. We're not going to even get near. Can I prove it's Michigan? Can I prove it's Ohio? I don't know the provenance on that film. It looks like a Bigfoot lost in the woods. It's very, very. It is interesting in many ways. Sometimes even scary, and other times humorous. It's a very funny, interesting moment in terms of seeing how the Patterson film seems to have created a cottage industry, if you will of Bigfoot videos and films. So again, it does indeed show us all. I think that you have to be very careful when you see films as evidence of something scientific. We don't know if you could actually call this scientific evidence what we're revealing in our show on Bigfoot, but I will say this: forensically, it would be added to an evidentiary base. Let's say at a trial, if you were trying to, like, let's say it's just hypothetical, put the Patterson film's authenticity on the stand, and that may be coming an issue, maybe down the road with the alien autopsy. I don't know, but there are people who feel right now that there are some parallels between things like the Patterson film and the alien autopsy.
+No. One of them is known as the famous Yeti footage that started to appear around the world in 1996.
+
+[00:14:05] Art Bell:  
+Hmm.
+
+[00:14:06] Robert Kiviat:  
+Again, no known photographer, no known point of origin, no provenance. Again, Art.
+
+[00:14:14] Art Bell:  
+Hmm.
+
+[00:14:14] Robert Kiviat:  
+And there's another one allegedly shot. I'm going to say roughly in the Ohio area. We're not going to even get near. Can I prove it's Michigan? Can I prove it's Ohio? I don't know the provenance on that film. It looks like a Bigfoot lost in the woods. It's very, very. It is interesting in many ways. Sometimes even scary, and other times humorous. It's a very funny, interesting moment in terms of seeing how the Patterson film seems to have created a cottage industry, if you will of Bigfoot videos and films. So again, it does indeed show us all. I think that you have to be very careful when you see films as evidence of something scientific. We don't know if you could actually call this scientific evidence what we're revealing in our show on Bigfoot, but I will say this: forensically, it would be added to an evidentiary base. Let's say at a trial, if you were trying to, like, let's say it's just hypothetical, put the Patterson film's authenticity on the stand, and that may be coming an issue, maybe down the road with the alien autopsy. I don't know, but there are people who feel right now that there are some parallels between things like the Patterson film and the alien autopsy.
 
 [00:15:31] Art Bell:  
 Well, all right, what do you think about all of the sightings of Bigfoot? Before we leave that, I mean, there have been literally thousands of sightings.
@@ -290,7 +314,13 @@ I don't at all. In fact, I think some of the natural assumption is going to be t
 Oh yeah.
 
 [00:16:46] Robert Kiviat:  
-And hey, he's tracking Bigfoot. Why not? If you have a film camera with you and a horse, maybe you'll be the one to capture Bigfoot. Well, why on film? Why not? I can buy that. On the other hand, it's also a little interesting that a guy who says, "I'm tracking Bigfoot, I'm going to find Bigfoot," finds Bigfoot. Well, you know, hey, look, it's a great story. So we think we have added something very major to the Bigfoot in space. But by no means are we saying that the Bigfoot myth around other places around the world that have their own Bigfoot legends
+And hey, he's tracking Bigfoot. Why not? If you have a film camera with you and a horse, maybe you'll be the one to capture Bigfoot. Well, why on film? Why not? I can buy that. On the other hand, it's also a little interesting that a guy who says, "I'm tracking Bigfoot, I'm going to find Bigfoot," finds Bigfoot.
+
+[00:17:07] Art Bell:  
+Mm-hmm.
+
+[00:17:07] Robert Kiviat:  
+Well, you know, hey, look, it's a great story. So we think we have added something very major to the Bigfoot in space. But by no means are we saying that the Bigfoot myth around other places around the world that have their own Bigfoot legends
 
 [00:17:22] Art Bell:  
 May not be so.
@@ -332,7 +362,7 @@ I'm not going to do the defending of Kal Korff. I think he could probably do his
 Well, he does that a lot. I mean, he will admit, well, maybe this is true or that is true, but basically, and then he launches into a what can only be termed a total anti-paranormal mode.
 
 [00:18:32] Robert Kiviat:  
-But I will say this: there are very few people - in his defense, There are very few people, not that he needs any, by the way, but very few people who have the tenacity to at least stay on cases, travel to other countries, do his best to try to track down some information and talk to people, take names, you know, as it were, you know. And I'll tell you, we need a little more of that field investigation in the paranormal investigation.
+But I will say this: there are very few people - in his defense, there are very few people, not that he needs any, by the way, but very few people who have the tenacity to at least stay on cases, travel to other countries, do his best to try to track down some information and talk to people, take names, you know, as it were, you know. And I'll tell you, we need a little more of that field investigation in the paranormal investigation.
 
 [00:18:58] Art Bell:  
 I agree. I agree.

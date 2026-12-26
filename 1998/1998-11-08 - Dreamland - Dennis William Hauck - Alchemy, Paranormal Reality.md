@@ -18,7 +18,13 @@ Nevertheless, the coffin did reach England (I might add, causing some misfortune
 And finally, the authorities had the mummy carried down to the basement, figuring it couldn't do any harm down there. Well, within a week, one of the helpers was seriously ill, and the supervisor of that move was found unaccountably dead at his desk. By now, the media. A journalist photographer took a picture of the mummy case. When he developed it, the painting of the coffin was of a horrifying human face. The photographer was said to have gone home, locked his bedroom door, and shot himself. Soon thereafter, the museum sold that mummy to a private collector. After continual misfortune and death, the owner banished it to the attic. A well-known authority on the occult, Madame Helena Blavatsky, I believe it is, visited the premises. Upon entry, she was seized with a shivering fit, and searched the house for the source of a, quote, "evil influence of incredible intensity," end quote. She finally came to the attic and found our princess. "Can you exorcise this evil spirit?" said the owner. She said, "There is no such thing as exorcism. Evil remains evil forever. Nothing can be done about it, and I implore you to get rid of this evil as soon as possible." But no British museum would even take the mummy. The fact that almost 20 people had met with misfortune, disaster, or death from handling the casket in barely 10 years was well known now worldwide. Eventually, a hard-headed American archaeologist, of course, who dismissed the happening as quirks of circumstance, probably a CSICOP guy, paid a very handsome price indeed for the mummy and arranged for its removal to New York. In April of 1912, the new owner escorted his treasure aboard a sparkling new White Star liner, just about to make its maiden voyage to New York. And of course, on the night of April 14th, amid scenes of unprecedented horror, the Princess of Amen-Ra, accompanied by 1,500 passengers, to their deaths at the bottom of the Atlantic. The name of that ship was the Titanic. Had you heard that, Dennis?
 
 [00:06:36] Dennis William Hauck:  
-I'd heard the legend of the Princess. Yeah, but not carried into modern times. That's very interesting. Very good.
+I'd heard the legend of the Princess. Yeah, but not carried into modern times.
+
+[00:06:42] Art Bell:  
+Mm-hmm.
+
+[00:06:42] Dennis William Hauck:  
+That's very interesting. Very good.
 
 [00:06:44] Art Bell:  
 It kind of- when you told me the story of the painting, it brought this story to mind.
@@ -233,7 +239,7 @@ I really do want to talk about out-of-body experiences. It was the doggonedest t
 [00:19:32] Unknown Speaker 1 (recording):  
 Art Bell has returned to your radio.
 
-[00:19:34] Ross Mitchell (recording):  
+[00:20:08] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [00:20:39] Art Bell:  
@@ -270,7 +276,13 @@ Just that the connection with some of the near-death experiences, and traditiona
 The only way we can really prove it is if somebody is able to actually communicate from the other side. Somebody who's died and stayed dead has communicated with this side. Can you cite any examples that you know of that actually occurring?
 
 [00:25:01] Dennis William Hauck:  
-Well, Harry Houdini certainly tried and said he was going to try, and believers, you know, many met many times on Halloween to try and communicate with him, but apparently he didn't succeed. I do have a case I was working on recently about a gangland murder. It was a 19-year-old boy who was killed in his home, sitting watching TV. They came in with a gun and killed him, and his ghost came back to his brother, who, you know, reported that- his brother is the one who reported to his mother, and that's what got us in there. And we talked with him, and he said his brother's ghost was saying that he had information that could convict who killed him. The information was in the computer, so we looked, and having some expertise in computers, I did find some files in there, but they were under a password, and I couldn't break them. It was like a six-digit password, and that's as far as it went until the ghost appeared again to his brother and gave him the password.
+Well, Harry Houdini certainly tried and said he was going to try, and believers, you know, many met many times on Halloween to try and communicate with him, but apparently he didn't succeed. I do have a case I was working on recently about a gangland murder. It was a 19-year-old boy who was killed in his home, sitting watching TV. They came in with a gun and killed him, and his ghost came back to his brother,
+
+[00:25:30] Art Bell:  
+Oh.
+
+[00:25:31] Dennis William Hauck:  
+Who, you know, reported that- his brother is the one who reported to his mother, and that's what got us in there. And we talked with him, and he said his brother's ghost was saying that he had information that could convict who killed him. The information was in the computer, so we looked, and having some expertise in computers, I did find some files in there, but they were under a password, and I couldn't break them. It was like a six-digit password, and that's as far as it went until the ghost appeared again to his brother and gave him the password.
 
 [00:26:01] Art Bell:  
 Oh my, really?
