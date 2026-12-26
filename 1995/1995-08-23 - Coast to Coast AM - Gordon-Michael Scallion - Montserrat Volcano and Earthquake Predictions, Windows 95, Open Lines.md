@@ -151,19 +151,25 @@ Hey, man, St. Louis. You were talking about like healing power for the lady with
 Ma'am.
 
 [00:30:50] Caller 3:  
-A lot.
+A lot. What?
 
 [00:30:51] Art Bell:  
-What? Where do you think Gordon-Michael Scallion's power comes from?
+Where do you think Gordon-Michael Scallion's power comes from?
 
 [00:30:55] Caller 3:  
-Gordon-Michael Scallion.
+Gordon-Michael Scallion?
 
 [00:30:57] Art Bell:  
 Mm-hmm.
 
 [00:30:58] Caller 3:  
-Only Gordon knows that one. Mm. I don't know. I don't know enough about Gordon's abilities, but I do know that God allows us to take our next breath. He it's in His hands whether we live or die, and in fact.
+Only Gordon knows that one.
+
+[00:31:00] Art Bell:  
+Mm.
+
+[00:31:00] Caller 3:  
+I don't know. I don't know enough about Gordon's abilities, but I do know that God allows us to take our next breath. He it's in His hands whether we live or die, and in fact.
 
 [00:31:16] Art Bell:  
 Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, "Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? 10%, 15% at best. 10% is what I think I've heard of our brain. Well, what is that other 90% there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.

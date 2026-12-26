@@ -1097,7 +1097,25 @@ And those long periods, you can look back historically, geologically, and in fac
 Yes, I know.
 
 [01:20:02] Richard C. Hoagland:  
-I mean, we're talking 200, 240 mile an hour winds. I know. Never before observed. I know. Well, the standard model says, oh, it's greenhouse gases. The hyperdimensional model says, no, there's more energy in the total system, ducting from higher dimensions into three-dimensional reality, and this energy has to go someplace, and it's going to go into momentum of storms, into volcanic activity, et cetera, et cetera. Now, what's the test of the model? Remember the volcano that Jaime Maussan was talking about over and over again Monday night.
+I mean, we're talking 200, 240 mile an hour winds.
+
+[01:20:05] Art Bell:  
+I know.
+
+[01:20:06] Richard C. Hoagland:  
+Never before observed.
+
+[01:20:07] Art Bell:  
+I know.
+
+[01:20:07] Richard C. Hoagland:  
+Well, the standard model says, oh, it's greenhouse gases. The hyperdimensional model says, no, there's more energy in the total system, ducting from higher dimensions into three-dimensional reality, and this energy has to go someplace, and it's going to go into momentum of storms, into volcanic activity, et cetera, et cetera. Now, what's the test of the model? Remember the volcano that Jaime Maussan was talking about-
+
+[01:20:33] Art Bell:  
+Yeah, re-
+
+[01:20:33] Richard C. Hoagland:  
+Over and over again Monday night.
 
 [01:20:34] Art Bell:  
 Repeatability.

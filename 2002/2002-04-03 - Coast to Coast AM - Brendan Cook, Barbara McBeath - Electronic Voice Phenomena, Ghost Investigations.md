@@ -1736,13 +1736,13 @@ Listen.
 All right, so that's- Well.
 
 [02:16:57] Barbara McBeath:  
-This place is really.
+This place is really-
 
 [02:16:59] Art Bell:  
-Now we can draw.
+Now we can draw a g-
 
 [02:17:00] Barbara McBeath:  
-Active place.
+An active place.
 
 [02:17:01] Art Bell:  
 Yeah, we can draw a good conclusion from this, and that is that there's a sense of humor on the other side. Right?

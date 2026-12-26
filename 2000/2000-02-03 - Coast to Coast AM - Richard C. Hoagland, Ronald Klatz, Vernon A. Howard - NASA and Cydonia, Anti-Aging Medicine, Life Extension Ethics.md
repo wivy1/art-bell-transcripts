@@ -1968,7 +1968,13 @@ Really?
 Oh yes, and he went strong until age 16.
 
 [02:51:17] Art Bell:  
-Until when finally got him?
+Until si-
+
+[02:51:17] Ronald Klatz:  
+Uh, and, uh-
+
+[02:51:18] Art Bell:  
+What finally got him?
 
 [02:51:19] Ronald Klatz:  
 Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti-aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about 116 years.

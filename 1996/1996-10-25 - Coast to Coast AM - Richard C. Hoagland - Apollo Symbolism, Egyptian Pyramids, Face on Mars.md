@@ -1442,10 +1442,10 @@ What?
 It is an equilateral triangle. It is the two-dimensional form of the three D tetrahedron circumscribed within the sphere, and it means in the Egyptian translation a doorway. And as I said at the UN, how did the Egyptians know? Because the doorway metaphorically is the gate, the doorway between hyper-dimensional dimensions.
 
 [01:42:50] Art Bell:  
-You think they were engaging in an ancient ceremonial something toast moment achievements.
+You think they were engaging in an ancient ceremonial something, toast, moment, achievements?
 
 [01:43:03] Richard C. Hoagland:  
-Well, I know they were engaged in the ceremony because they admit that. It's speculation as to which ceremony to whom, but if you know anything of your Roman Catholicism, it traces back to Isis, it traces back to Egypt. It's all one. It's all one art. We've got them.
+Well, I know they were engaged in a ceremony because they admit that. It's speculation as to which ceremony to whom, but if you know anything of your Roman Catholicism, it traces back to Isis, it traces back to Egypt. It's all one. It's all one, Art. We've got them.
 
 [01:43:24] Art Bell:  
 Well, but what have we got? I mean, we I clearly see where you've taken me to this point, Richard. What have we got? Is what is the next step?

@@ -819,11 +819,14 @@ Yes.
 [02:08:08] Caller 9:  
 Oh, it's me calling you from Youngstown. It's great to hear your voice again. You're part of the reason I used to-
 
-[02:08:15] Art Bell:  
-It's great to be heard, sir. We've got a slight time delay because I am on the other side of the world. It's great to be heard.
+[02:08:13] Art Bell:  
+Well, it's great to-
 
-[02:08:20] Caller 9:  
-Thank you.
+[02:08:15] Caller 9:  
+What's that?
+
+[02:08:15] Art Bell:  
+It's great to be heard, sir. We've got a slight time delay because I am on the other side of the world. It's great to be heard. Thank you.
 
 [02:08:21] Caller 9:  
 Well, I'm not a physicist or anything like that, but I was kind of following along with your guest earlier, and it's a very interesting take. And the lady caller also had a very eloquent way of putting things. I kind of have to agree with her with consciousness and all that. And my take on this entire thing is perhaps because we only can view things from a three-dimensional plane that you know we don't have an entire grasp on everything, and perhaps there isn't a beginning and an end as far as the universe is concerned. You know, maybe it's just always been in existence. I mean, that's just a thought. I could be wrong, but-

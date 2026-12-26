@@ -1489,10 +1489,16 @@ Apparently, sufficiently.
 Yes.
 
 [01:40:37] Art Bell:  
-And you have been about since 1927. Yes. How old were you in 1927? I was
+And you have been about since 1927.
 
-[01:40:45] Caller 18 (Peter):  
-25\.
+[01:40:42] Caller 18 (Peter):  
+Yes.
+
+[01:40:42] Art Bell:  
+How old were you in 1927?
+
+[01:40:44] Caller 18 (Peter):  
+I was 25.
 
 [01:40:45] Art Bell:  
 25\. And has the process of aging within you ceased?
