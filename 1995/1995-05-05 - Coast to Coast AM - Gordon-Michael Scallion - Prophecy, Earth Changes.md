@@ -317,24 +317,24 @@ But I don't know. You know, I've thought, "Is this a discarnate spirit that came
 Well, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
 
 [00:26:14] Gordon-Michael Scallion:  
-I don't think so. Think if I was going to conjure up anything, it might be a you know a destructive thing for me would be you know I'd be out sailing and I hit a bad storm, which you know I I did I did sail through a tropical storm once with hurricane velocity winds and I know what that was like. That might be you know something that would sure
+I don't think so. I think if I was going to conjure up anything, it might be a- you know, a destructful thing for me would be, you know, I'd be out sailing and I hit a bad storm, which, you know, I did- I did sail through a- through a tropical storm once with hurricane velocity winds, and I know what that was like. That might be, you know, something that would-
 
 [00:26:33] Art Bell:  
-Terrifying
+Sure.
 
 [00:26:33] Gordon-Michael Scallion:  
-For me. But at this stage, my total interest was in sailing and in business. It had nothing- I had no interest in anything else. I mean that wasn't part of my mindset.
+Terrifying for me. But at this stage, my total interest was in sailing and in business. It had nothing- I had no interest in anything else. I mean that wasn't part of my mindset.
 
 [00:26:46] Art Bell:  
 All right. Well, I guess the next thing is you were shown these things, so you would be sitting there asking yourself, like the guy in the movie Oh, God!, "Why me? Why me?" What conclusions have you come to there? In other words, George Burns, I think it was, kept asking, "Why me? Why would God pick me to bring a message?" Why would anybody, an entity, or even something that's been activated in you? Why you, Gordon?
 
 [00:27:14] Gordon-Michael Scallion:  
-At that time, and for several years after that time, a couple of years after that, that was never part of my thought process. My thought process at that time and thereafter had more to do with what was wrong in my life. You know what? What I was not seeing this as prophetic visions. Everything I saw scared me because the next day, when they came to wake me up in the morning and have my test, my voice came back to normal. It was back to normal.
+At that time, and for several years after that time, a couple of years after that, that was never part of my thought process. My thought process at that time and thereafter had more to do with what was wrong in my life. You know, what- I was not seeing this as prophetic vision. Everything I saw scared me because the next day, when they came to wake me up in the morning and have my test, my voice came back to normal. It was back to normal.
 
-And then it started. You know, well, you need to see this doctor. You know, and the doctor was the going through the questions. You know, do you have any mental illness in your family? Are you depressed? And
+And then it started. You know, "Well, you need to see this doctor." You know, and the doctor was going through the questions, you know, "Do you have any mental illness in your family?" Are you depressed? And-
 
 [00:27:55] Art Bell:  
-You hate your father?
+D'you hate your father?
 
 [00:27:56] Gordon-Michael Scallion:  
 Yeah, and all that. So the whole thing was that I was really back in- and I also remember because my childhood until probably age of 14 or 15, like many people, was very strong Catholicism. You know, Mass was a daily experience for me, and religious instructions Monday through Friday was a normal thing for me. And so the only thing I could imagine was that this was something-
@@ -1420,13 +1420,13 @@ Wow!
 [02:11:24] Gordon-Michael Scallion:  
 It- last three- In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that I felt that other people might recall it through their subconscious mind.
 
-But it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't. Has
+But it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't.
 
 [02:11:58] Art Bell:  
-A time
+As a time-
 
 [02:11:58] Gordon-Michael Scallion:  
-And then, and and the cataclysm occurred, a major cataclysm similar to what we're going through right now occurred. And part of the reason of building that structure was to foretell things that were going to happen
+And then, and the cataclysm occurred, a major cataclysm similar to what we're going through right now occurred. And part of the reason of building that structure was to foretell things that were going to happen
 
 [02:12:12] Art Bell:  
 Uh-huh.

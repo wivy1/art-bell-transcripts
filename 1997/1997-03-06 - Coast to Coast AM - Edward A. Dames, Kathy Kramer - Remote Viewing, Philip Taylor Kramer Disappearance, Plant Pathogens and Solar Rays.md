@@ -1965,10 +1965,16 @@ Oh, that's interesting.
 It sure as heck is. Anyway, continue.
 
 [02:51:24] Caller 15 (Charlotte):  
-Well, I just was sort of interested in the part that he was talking of the discontinuity that's coming up.
+Well, I just was sort of interested in the part that he was talking of the discontinuality that's coming up. And-
 
 [02:51:33] Art Bell:  
-The dis discontinuity, he said. Yes, huh?
+The dis- discontinuity, he said.
+
+[02:51:35] Caller 15 (Charlotte):  
+Right.
+
+[02:51:35] Art Bell:  
+Yes, uh-huh.
 
 [02:51:36] Caller 15 (Charlotte):  
 And I personally believe that it could probably have a lot to do with us coming out of our cave of the material realm and opening up to the awareness of a mathematical concepts of the whole universe of knowledge and becoming more of a spiritually-

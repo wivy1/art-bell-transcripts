@@ -710,7 +710,13 @@ To reverse certain forms of it today, but in the future, I believe we're going t
 You know, this is probably a stupid question, but there have been stories and fiction throughout, you know, all of mankind's ability to write about such things, of magic elixirs, of things that people may have once discovered, of people who may have lived much longer than they let on, that sort of thing, that there might be a secret thing that people in Hollywood who can afford it consume. I don't know, you know, a million rumors out there.
 
 [01:15:19] Ronald Klatz:  
-Well I think they're talking I think the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of parallels with research in human growth hormone
+Well, I think they're ta- I think the movie that talked about that was Death Becomes Her, and they were talking about a magic elixir, and-
+
+[01:15:28] Art Bell:  
+Yes.
+
+[01:15:28] Ronald Klatz:  
+That had an awful lot of- an awful lot of parallels with research in human growth hormone.
 
 [01:15:33] Art Bell:  
 Oh, did it really?
@@ -2103,10 +2109,22 @@ It's advertised. It's Madison Avenue.
 The graying out years. West of the Rockies, you're on the air with Doctor Ronald Klatz. Hello.
 
 [02:37:05] Caller 10:  
-Hello. Hello. Hi. I have a question about if people can live so long. What about overpopulation?
+Hello?
+
+[02:37:06] Art Bell:  
+Hello.
+
+[02:37:07] Caller 10:  
+Hi. I had a question about- if people can live so long, what about overpopulation?
 
 [02:37:13] Art Bell:  
-Well, you see that that that's one I asked already, too. Yeah, let's tackle that for a second, Doctor. Yeah. I mean, he's right. If you achieve your goals, even say out to 300 years. Oh my God! At 300 years.
+Well, you see, that's one I asked earlier, too. Yeah, let's tackle that for a second, Doctor.
+
+[02:37:19] Ronald Klatz:  
+Yeah.
+
+[02:37:19] Art Bell:  
+I mean, he's right. If you achieve your goals, even say out to 300 years. Oh my God! At 300 years.
 
 [02:37:27] Ronald Klatz:  
 Well, the planet will- you know, the carrying capacity of the planet, we don't know what it is. You know, some of the better thinkers have said 10, 12, 15 billion people.
@@ -2133,7 +2151,7 @@ Even though you're living longer, people have less children, and so-
 Maybe so. The situation, though, would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.
 
 [02:38:29] Ronald Klatz:  
-Society will change. I mean, imagine that you had to plan your life like I did when I was 15. When I was 15, I had to decide where I was going to graduate school, where I was going to college, where I was going to medical school, where I was going to do, who I was going to marry.
+Well, society will change. I mean, imagine that you had to plan your life like I did when I was 15. When I was 15, I had to decide where I was going to graduate school, where I was going to college, where I was going to medical school, where I was going to do, who I was going to marry.
 
 [02:38:43] Art Bell:  
 Doctor, trust me, you're unusual. Most 15-year-olds, you ask, hey, what do you want to be when you grow up? I don't know.
