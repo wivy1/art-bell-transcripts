@@ -167,13 +167,13 @@ Yes, they are.
 Why?
 
 [00:19:14] Emmanuel McLittle:  
-I think they're getting worse because we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
+I think they're getting worse because we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and in that state of mind,
 
 [00:20:59] Art Bell:  
-All right, this
+All right, this is-
 
 [00:20:59] Emmanuel McLittle:  
-Is it possible to know what the right amount of payback is?
+is it possible to know what the right amount of payback is? It is-
 
 [00:21:03] Art Bell:  
 All right, we will talk about reparations and payback and that kind of thing when we come back in just a moment. Emmanuel McLittle is my guest. There'll be more.
@@ -470,13 +470,19 @@ Yes.
 And you don't see anything except we're the same color and we sound similar. You don't seem to hear that it's two diametrically opposed hearts, minds, and souls, which you don't seem to attribute.
 
 [00:53:06] Art Bell:  
-Okay. Does Does Louis Farrakhan also believe that the I
+Okay. Does Louis Farrakhan also believe that the-
 
 [00:53:10] Emmanuel McLittle:  
-Have no idea what's inside of his mind.
+I have no idea what's inside of his mind.
 
 [00:53:13] Art Bell:  
-Well, but I'm sure you've heard him speak.
+Well, but I'm-
+
+[00:53:13] Emmanuel McLittle:  
+He has a mind.
+
+[00:53:14] Art Bell:  
+I'm sure you've heard him speak.
 
 [00:53:15] Emmanuel McLittle:  
 Yes.
@@ -494,13 +500,13 @@ That's right.
 There are many, many intelligent people who see quite clearly that it is healthy for black children to have parents who look like them. There is something wrong when men and women of the same race take years to sort through some of the physical things that impede men from loving women's soul. It is compounded when the races are also different. Because I tell you quite honestly, from having sat in the room with hundreds of couples, mixed couples generally are extremely more sexual, and there is a lot of psychological sex embodied in the decision in the decision to interracially marry. And sex is already a problem between men and women, because as fast as he can, a man has to learn for himself, for his wife, and for his children to learn to love his wife's soul and not her body. And any honest woman, I agree, will tell you that.
 
 [00:54:41] Art Bell:  
-No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That you
+No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That, you know-
 
 [00:55:16] Emmanuel McLittle:  
-Know, one again.
+Wrong, wrong again.
 
 [00:55:18] Art Bell:  
-No, wait, wait. Well, let me finish, Emanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
+No, wait, wait. Well, let me finish, Emmanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
 
 [00:55:42] Emmanuel McLittle:  
 What you call irreconcilable differences is usually men who are not ready to realize that the reasons that he decided to marry this particular woman was in frequently too many of the wrong reasons, and she was looking for love in the wrong place and discovered earlier than him that this wasn't it. And love is absent. So irreconcilable difference is a shallow way of describing what really takes place in the conflict between men and women. She wants genuine love.
@@ -886,25 +892,43 @@ What did I say was conservative?
 Well, you named. I'm
 
 [01:17:59] Emmanuel McLittle:  
-uh... Thomas Sowell is an economist, a brilliant economist. Okay. Walter Williams is a brilliant professor at George Mason University. Clarence Thomas is a Supreme Court justice, quite quite adept at the law and the Constitution,
+uh... Thomas Sowell is an economist, a brilliant economist.
+
+[01:18:03] Art Bell:  
+Okay.
+
+[01:18:03] Emmanuel McLittle:  
+Walter Williams is a brilliant professor at George Mason University.
+
+[01:18:07] Art Bell:  
+Okay.
+
+[01:18:07] Emmanuel McLittle:  
+Clarence Thomas is a Supreme Court justice, quite quite adept at the law and the Constitution,
 
 [01:18:14] Art Bell:  
-And quite conservative politically.
+And quite conservative politically, arguably.
 
 [01:18:16] Emmanuel McLittle:  
-Yeah, I don't
+No, I don't know what you call him. I see him as brilliant.
 
 [01:18:19] Art Bell:  
-Know what you call him. I see him as brilliant. Okay. Well, there can be free thinkers. I'm a conservative politically, but there can be free thinkers on both sides, I believe, in both ideologies and extremes in both ideologies.
+Okay. Well, there can be free thinkers. I'm a conservative politically, but there can be free thinkers on both sides, I believe, in both ideologies and extremes in both ideologies.
 
 [01:18:33] Emmanuel McLittle:  
-You consider yourself conservative. You have problems with blacks who don't live in the ghetto.
+You consider yourself conservative? You have problems with blacks who don't live in the ghetto.
 
 [01:18:39] Art Bell:  
-I do. No, no. That when did I say that?
+I do? No, no.
+
+[01:18:40] Emmanuel McLittle:  
+Appear to.
+
+[01:18:41] Art Bell:  
+That- when did I say that?
 
 [01:18:43] Emmanuel McLittle:  
-You you you
+You appear to.
 
 [01:18:45] Art Bell:  
 When did I? No,

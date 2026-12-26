@@ -645,13 +645,13 @@ And that is, what if? Well, let me preface this. I had read a story a number of 
 Well, I must admit, if the image of Christ were to suddenly appear in the heavens, it would it would get to me too.
 
 [00:55:15] Caller 11 (Ann):  
-Really.
+Really? And-
 
 [00:55:16] Art Bell:  
-Sure. We
+Sure.
 
 [00:55:17] Caller 11 (Ann):  
-Have that.
+We have that-
 
 [00:55:17] Art Bell:  
 I can be impressed. I mean, that wouldn't that impress you?
@@ -723,10 +723,10 @@ Well, I see your point. You're probably right. It's just I'm probably prejudiced
 You probably are.
 
 [00:58:36] Caller 12 (Brian):  
-Yeah, I
+Yeah, I'm surrounded by-
 
 [00:58:37] Art Bell:  
-Mean, I mean, everybody has a right to be angry about this.
+I mean, I mean, everybody has a right to be angry about this.
 
 [00:58:40] Caller 12 (Brian):  
 Yeah.
@@ -1070,10 +1070,10 @@ I just thought that was interesting. That hasn't been an aspect of the study tha
 Do you think I'll ask you, as I did the other gentleman, that remote viewing extended could be remote control?
 
 [01:15:58] Caller 18:  
-I don't think so. I mean, I think there's enough question right now as to whether this really exists from a phenomenological standpoint. So, I think if you want to talk about remote control, there's enough propaganda. You look at the propaganda we did during World War II, or even during the Gulf War. There's already kinds of remote control through dropping leaflets over somebody, stuff like that. That
+I don't think so. I mean, I think there's enough question right now as to whether this really exists from a phenomenological standpoint. So, I think if you want to talk about remote control, there's enough propaganda. You look at the propaganda we did during World War II, or even during the Gulf War. There's already kinds of remote control through dropping leaflets over somebody, stuff like that. That-
 
 [01:16:23] Art Bell:  
-Is not exactly what I meant.
+That is not exactly what I meant.
 
 [01:16:25] Caller 18:  
 Okay,
@@ -1435,10 +1435,10 @@ Hi, Mr. Bell. This is Billy in Modesto, California.
 Yes, sir.
 
 [01:47:49] Caller 26 (Billy):  
-You know, it just cracks me up hearing someone like Brando talking about changing the genetics or whatever he was talking about. I mean, a guy like that, he's got so much money. He's like one of the happiest guys in the world. You know, if we were to go and change his genetics and then. Well, now he's
+You know, it just cracks me up hearing someone like Brando talking about changing the genetics or whatever he was talking about. I mean, a guy like that, he's got so much money. He's like one of the happiest guys in the world. You know, if we were to go and change his genetics and then steal his money.
 
 [01:48:08] Art Bell:  
-Had a rather troubled family.
+Well, now he's had a rather troubled family.
 
 [01:48:11] Caller 26 (Billy):  
 Yeah, I mean, obviously, with his family, I mean, he's completely out of balance with the rest of the normal people in the world. It's just like, you know, it just typifies the people, you know, like him to be making these kind of statements. It's just, it's ridiculous.
@@ -1536,10 +1536,10 @@ Hello,
 Rochester, New York.
 
 [01:51:39] Art Bell:  
-Yes, sir. W H A
+Yes, sir.
 
 [01:51:40] Caller 28:  
-M.
+W H A M.
 
 [01:51:41] Art Bell:  
 Uh huh. This must be another Howard Stern plug.
@@ -1557,13 +1557,13 @@ All right. Well, two things. Let's get the Howard Stern out of the way, and you 
 Leader, they'd be taken to Howard, right?
 
 [01:51:57] Caller 28:  
-Well, what do you think that the green guys
+Well, what do you think that the green guys would make out of-
 
 [01:51:59] Art Bell:  
-Would probably probably screen by Robin, though?
+Probably screened by Robin, though.
 
 [01:52:02] Caller 28:  
-What would do? What do you think they'd think about Bongo Fiesta, though? Art?
+What do you think they'd think about Bongo Fiesta, though? Art?
 
 [01:52:07] Art Bell:  
 Yes.
@@ -1572,43 +1572,49 @@ Yes.
 Okay.
 
 [01:52:07] Art Bell:  
-I thought you hung up. I heard it anyway.
+I thought you hung up. I heard it.
+
+[01:52:08] Caller 28:  
+No, sir. Anyway,
+
+[01:52:09] Art Bell:  
+I heard a click and-
 
 [01:52:10] Caller 28:  
 Here's the serious thing, though.
 
 [01:52:11] Art Bell:  
-Yeah. I
+Yes.
 
 [01:52:11] Caller 28:  
-Mean, this isn't serious, but I just wanted to call up to agree with you about the movie Seven. Oh,
+I mean, this isn't serious, but I just wanted to call up to agree with you about the movie Seven.
 
 [01:52:16] Art Bell:  
-What a movie!
+Oh, God, what a movie!
 
 [01:52:17] Caller 28:  
-And it's just a great movie.
+And it's just a great movie?
 
 [01:52:18] Art Bell:  
-And now I
+And listen.
 
 [01:52:18] Caller 28:  
-Saw it in the theater.
+Now I saw it in the theater, and-
 
 [01:52:19] Art Bell:  
 You know who you're talking to? You're talking to a guy who's got a copy of the original script.
 
 [01:52:24] Caller 28:  
-I know. I heard Lucky Man.
+I know. I heard. Lucky man.
 
 [01:52:26] Art Bell:  
 Oh man!
 
 [01:52:26] Caller 28:  
-But I mean, imagine seeing in the theater, dark. You can't hit the pause button like you did. I mean,
+But I mean, imagine seeing in the theater, dark. You can't hit the pause button like you did three times. You know?
 
 [01:52:33] Art Bell:  
-It was was it or was it not that intense?
+I mean, was it or was it not that intense?
 
 [01:52:37] Caller 28:  
 And wasn't it great how they don't? I mean, We can't say it for the people who haven't seen it, but that they do not cop out at the end.
@@ -1617,31 +1623,55 @@ And wasn't it great how they don't? I mean, We can't say it for the people who h
 Yes.
 
 [01:52:43] Caller 28:  
-You know, I kept waiting. Yes,
+You know, I kept waiting for the Hollywood-
 
 [01:52:44] Art Bell:  
-I. I couldn't agree more. I couldn't agree more. I was sitting there saying, "Oh, please don't cop out." You know, during those last few seconds, and then they didn't. And that's all we can say.
+Yes, I- oh, I couldn't agree more.
+
+[01:52:47] Caller 28:  
+Yep.
+
+[01:52:47] Art Bell:  
+I couldn't agree more. I was sitting there saying, "Oh, please don't cop out."
+
+[01:52:51] Caller 28:  
+Yeah.
+
+[01:52:51] Art Bell:  
+You know, during those last few seconds, and then they didn't.
+
+[01:52:54] Caller 28:  
+They-
+
+[01:52:54] Art Bell:  
+And that's all we can say.
 
 [01:52:55] Caller 28:  
-Excellent,
+Excellent.
 
 [01:52:56] Art Bell:  
-Art.
+All right.
 
 [01:52:57] Caller 28:  
-I do have to say though,
+But, Art, I do have to say though,
 
 [01:52:58] Art Bell:  
-You
+Yes.
 
 [01:52:58] Caller 28:  
-Did redeem yourself with saying the seven review because I totally disagree with Waterworld. That movie was horrible. Oh,
+You did redeem yourself with saying the Seven review because I totally disagree with Waterworld. That movie was horrible.
 
 [01:53:05] Art Bell:  
-It was not horrible. It was not.
+Really? Oh, it was not.
 
 [01:53:06] Caller 28:  
-Last one. I'll let you go. Did you see Braveheart?
+Horrible.
+
+[01:53:06] Art Bell:  
+It was not.
+
+[01:53:06] Caller 28:  
+Last one and I'll let you go. Did you see Braveheart?
 
 [01:53:10] Art Bell:  
 Yes.
@@ -2817,22 +2847,28 @@ Hi, John.
 Actually, what I have is a request.
 
 [02:51:57] Art Bell:  
-Okay. I
+Okay.
 
 [02:51:58] Caller 49 (John):  
-Was wondering if you could play both of your Bigfoot yells so I could get them on tape.
+I was wondering if you could play both of your Bigfoot yells so I could get them on tape.
 
 [02:52:02] Art Bell:  
-Oh. Well, I only usually do that when we have a Bigfoot story to go with it. Now, in a couple of weeks, I'm going to have a bigfoot guy on. Huh. That will be probably when I will do it.
+Oh. Well, I only usually do that when we have a Bigfoot story to go with it. Now, in a couple of weeks, I'm going to have a Bigfoot guy on.
+
+[02:52:14] Caller 49 (John):  
+Uh-huh.
+
+[02:52:15] Art Bell:  
+That will be probably when I will do it.
 
 [02:52:19] Caller 49 (John):  
-I in a couple of weeks, huh?
+In a couple of weeks, huh?
 
 [02:52:21] Art Bell:  
 Well, yeah, we've got to ration these.
 
 [02:52:25] Caller 49 (John):  
-Huh. Is it going to be on a Dreamland?
+Uh-huh. Is it going to be on a Dreamland?
 
 [02:52:27] Art Bell:  
 Ah, yes, it is.
@@ -3309,28 +3345,22 @@ Well, it's actually it's kind of a temporary thing, and it's a voluntary type si
 Yes.
 
 [03:11:59] Caller 55 (Marilyn):  
-it makes you less aggressive.
+that it makes you less aggressive.
 
 [03:11:59] Art Bell:  
-You know what I think's happened to us all.
+You know what I think's happened to us all?
 
 [03:12:01] Caller 55 (Marilyn):  
-What
+What?
 
 [03:12:02] Art Bell:  
-We got our wisdom teeth pulled. It's
+We got our wisdom teeth pulled.
 
 [03:12:07] Caller 55 (Marilyn):  
 Kind of like Comet's claws, huh?
 
 [03:12:09] Art Bell:  
-Yeah, kind of like Comet's claws.
-
-[03:12:11] Caller 55 (Marilyn):  
-I
-
-[03:12:12] Art Bell:  
-Should have had his teeth blunted at the same time.
+Yeah, kind of like Comet's claws. I should have had his teeth blunted at the same time.
 
 [03:12:15] Caller 55 (Marilyn):  
 But I tried this. I tried it on myself, and it worked.
@@ -3351,10 +3381,22 @@ I just was a lot more. I was just less aggressive. I mean, if somebody crossed m
 Somebody bumps into the back of your car. Hey.
 
 [03:12:40] Caller 55 (Marilyn):  
-Otherwise, you want to be a jerk? Be a jerk. You know. That's right. I'm. I've got other things to
+Otherwise, you want to be a jerk?
+
+[03:12:41] Art Bell:  
+It's all right. It's cool.
+
+[03:12:42] Caller 55 (Marilyn):  
+Be a jerk. You know.
+
+[03:12:43] Art Bell:  
+Yeah, that's right.
+
+[03:12:43] Caller 55 (Marilyn):  
+I've got other things to do.
 
 [03:12:46] Art Bell:  
-Do.
+Mm-hmm.
 
 [03:12:46] Caller 55 (Marilyn):  
 You know, I've got more. You know, I picked my fights. Let's put it that way.

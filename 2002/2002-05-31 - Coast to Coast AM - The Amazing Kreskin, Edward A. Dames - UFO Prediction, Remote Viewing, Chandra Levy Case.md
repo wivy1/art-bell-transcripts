@@ -586,16 +586,16 @@ I'm aware you do that, but you did you took it on anyway.
 We took it we took it on and fast and furious. And that the project was interrupted by 9/11, we quickly shifted our focus to whoever funded the attack on the World Trade Center, and we passed that to Special Operations Command. But we didn't resume the Levy case. Now, when we left off, as I mentioned before on your show, for a professional remote viewer, it only it takes less than an hour, far less than an hour, to determine if someone is dead or alive. That's easy to do in our work. We we we knew immediately as a team that she was dead.
 
 [00:45:35] Art Bell:  
-Yeah, you
+Yeah, you said that.
 
 [00:45:36] Edward A. Dames:  
-Said that. So now now we when we when we take on a job like this, it's do we go for the body or do first, or do we go for the killer or the killers first? Which one do we do? And in this case, we thought that we could help the D.C. Police Department chief. You
+So now, when we take on a job like this, it's do we go for the body or do first, or do we go for the killer or the killers first? Which one do we do? And in this case, we thought that we could help the D.C. Police Department, Chief Ramsey.
 
 [00:45:56] Art Bell:  
-Mean with regard to the location of the body, right?
+You mean with regard to the location of the body, right?
 
 [00:45:58] Edward A. Dames:  
-Yeah. Yes.
+Yeah. Yes. Location-
 
 [00:45:59] Art Bell:  
 Once you've got corpus delicti there, once you've got the corpse, then then you can either go for the location or for the person who committed the crime.
@@ -607,13 +607,13 @@ Correct. Once we understand that a person is dead and we know that we're dealing
 Okay.
 
 [00:46:29] Edward A. Dames:  
-And in this particular case, Shani Levy, you know, we felt that providing the DC police information on the killer, on going into that in detail in a moment, would be better than providing information on the body because it takes us so long to locate a body. I'll have more to say about that with regard to our on the ground in Oregon in a week after next.
+And in this particular case, Chandra Levy, you know, we felt that providing the DC police information on the killer, I'll go into that in detail in a moment, would be better than providing information on the body because it takes us so long to locate a body. I'll have more to say about that with regard to our on the ground in Oregon in a week after next.
 
 [00:46:55] Art Bell:  
-Okay, but are you saying that with regard to the location of her body? Now there's some interesting circumstances. I'm sure you're well aware with regard to how, in heaven's name, they could have missed her body going over that park again and again and again with dogs that were designed to look for human remains. You know, and they can detect a dead human body very very easily. They when they searched, they didn't find her there many times. Now that's suspicious to the point where the Washington D.C. police chief suggested one possibility would be that the body was moved. So we're
+Okay, but are you saying that with regard to the location of her body? Now there's some interesting circumstances. I'm sure you're well aware with regard to how, in heaven's name, they could have missed her body going over that park again and again and again with dogs that were designed to look for human remains. You know, and they can detect a dead human body very very easily. They when they searched, they didn't find her there many times. Now that's suspicious to the point where the Washington D.C. police chief suggested one possibility would be that the body was moved. So-
 
 [00:47:31] Edward A. Dames:  
-Not sure. It it it may have been. It the data that I had from my team and myself indicated that her body was in the Potomac.
+I'm not- we're not sure, Art. It may have been. The data that I had from my team and myself indicated that her body was in the Potomac.
 
 [00:47:42] Art Bell:  
 I got you.
@@ -655,25 +655,37 @@ The next week, and then it's more it's a more difficult problem. But here's the 
 That's true.
 
 [00:51:22] Edward A. Dames:  
-And then down in Tri City, we've been looking for another missing child who we say is has was murdered. Looking for her body for quite a while. We have all the remote viewing data we can possibly get. So I have a four man. I'm leading a four man Sandman team. These are top guns. They're all except for one instructor level remote viewers, and they know what they're doing. We can remote view right on site. We don't have to sit back in an office somewhere if we if some if we need extra information. We'll be working with the police in two two towns up there, and actually to pinpoint in one case a murderer we say is a murderer who killed two girls, and we're walking the police onto the site where we're saying the murderer placed the bodies. By the way, we're also going to stop in and make a courtesy visit to Premiere Networks with Alan Corbin. Spend a little bit of time with him and your
+And then down in Tri City, we've been looking for another missing child who we say is has was murdered. Looking for her body for quite a while. We have all the remote viewing data we can possibly get. So I have a four man. I'm leading a four man Sandman team. These are top guns. They're all except for one instructor level remote viewers, and they know what they're doing. We can remote view right on site. We don't have to sit back in an office somewhere if we if some if we need extra information. We'll be working with the police in two two towns up there, and actually to pinpoint in one case a murderer we say is a murderer who killed two girls, and we're walking the police onto the site where we're saying the murderer placed the bodies. By the way, we're also going to stop in and make a courtesy visit to Premiere Networks with Alan Corbin. Spend a little bit of time with him and your crew.
 
 [00:52:22] Art Bell:  
-Crew. Corbeth,
+That's Alan Corbeth. Yes.
 
 [00:52:23] Edward A. Dames:  
-Your crew up there in Medford.
+Corbeth, your crew up there in Medford.
 
 [00:52:25] Art Bell:  
 Well, good. You should certainly enjoy that. I how much difference or a degree of difficulty is there between locating a dead body and a living person?
 
 [00:52:35] Edward A. Dames:  
-Oh, the bodies are terribly difficult. Why? For instance, if we were involved and we are not, it's all all of our work is public service, and in the Chandler Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
+Oh, the bodies are terribly difficult.
+
+[00:52:38] Art Bell:  
+Why? Why?
+
+[00:52:39] Edward A. Dames:  
+For instance, if we were involved and we are not, it's all all of our work is public service, and in the Chandra Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
 
 [00:52:54] Art Bell:  
 Why is it so much harder?
 
 [00:52:56] Edward A. Dames:  
-Because most of the time we're dealing with a body that is in a homogeneous terrain. Killers usually put the bodies somewhere in water, swamp, desert, somewhere where there are very that there it's off the beaten path, far from the matting crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of John Delevy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100 proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
+Because most of the time we're dealing with a body that is in a homogeneous terrain. Killers usually put the bodies somewhere in water, swamp, desert, somewhere where there are very that there it's off the beaten path.
+
+[00:53:14] Art Bell:  
+Mm.
+
+[00:53:15] Edward A. Dames:  
+Far from the madding crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of Chandra Levy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100% proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
 
 [00:54:30] Art Bell:  
 If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park?
@@ -745,13 +757,19 @@ The reason that some of the most expensive of those black programs were develope
 Yes.
 
 [01:02:02] Edward A. Dames:  
-That's our nation's Sunday punch, and it was developed for just for not exactly this kind of a situation, but for the following, so that anybody who didn't like us anywhere in the world who had an ICBM. that ICBM could be stopped before it reached America because once a missile goes ballistic, that is, you know, there's a boost phase for an
+That's our nation's Sunday punch, and it was developed for just for not exactly this kind of a situation, but for the following, so that anybody who didn't like us anywhere in the world who had an ICBM,
+
+[01:02:15] Art Bell:  
+Yep.
+
+[01:02:16] Edward A. Dames:  
+that ICBM could be stopped before it reached America because once a missile goes ballistic, that is, you know, there's a boost phase for an ICBM.
 
 [01:02:26] Art Bell:  
-ICBM. Correct.
+Correct.
 
 [01:02:26] Edward A. Dames:  
-It goes up and and then the engine shuts off, the Earth turns underneath it, and it comes down just like a rock.
+It goes up and then the engine shuts off, the Earth turns underneath it, and it comes down just like a rock.
 
 [01:02:31] Art Bell:  
 That's right. Yes.
@@ -790,28 +808,46 @@ By all means.
 We're going to have to choose sides on this one. India and Pakistan both want to be the superpower in South Asia. They can only be one, right? And it's going to be India. So, what I think would happen is the following: We have deep space platforms and other intelligence gathering systems that can see a missile being readied in a silo.
 
 [01:03:56] Art Bell:  
-I believe that yes.
+I believe that, yes.
 
 [01:03:56] Edward A. Dames:  
-Yes, very. Or a missile being transported on a tail transporter erector launcher.
+Yes, very easy. Or a missile being transported on a TEL, a transporter erector launcher.
 
 [01:04:03] Art Bell:  
-Yeah, I
+Yeah, I believe-
 
 [01:04:03] Edward A. Dames:  
-Believe. You know those things that you pull behind you and they crank up like little kids' toys that they stand straight up.
+You know those things that you pull behind you
+
+[01:04:06] Art Bell:  
+Yep.
+
+[01:04:06] Edward A. Dames:  
+and they crank up like little kids' toys that
 
 [01:04:08] Art Bell:  
-I believe all that.
+Sure.
+
+[01:04:08] Edward A. Dames:  
+they stand straight up.
+
+[01:04:08] Art Bell:  
+I believe all that, yeah.
 
 [01:04:09] Edward A. Dames:  
-Yeah. Okay. All right. What we would do, and I'm sure that Rumsfeld has either approached the Indian government, the Pakistani government, with the following: I think that he probably has. Again, following along this hypothesis, is that we will tell Indians and possibly the Pakistanis that there will be no war because this is what we're going to do. We're going to take out every Pakistani missile before it gets off the ground. With the weapons that American tax dollars have so much American tax dollars have spent to do just that. But what for different scenarios? One, a rogue government or splinter groups or Russia or China. But this time in an unexpected scenario, because we're not going to allow that slugfest to happen. Obviously, the level of insanity if that did happen would would sure is terrible. So what we would do, we would choose sides. India would be the winner by default. They will be the superpower. To superpower, you need nuclear weapons, right? And there can only be one superpower in South Asia. India has coveted that role. The badge of a superpower is nuclear weapons.
+Okay. All right. What we would do, and I'm sure that Rumsfeld has either approached the Indian government, the Pakistani government, with the following: I think that he probably has. Again, following along this hypothesis, is that we will tell Indians and possibly the Pakistanis that there will be no war because this is what we're going to do. We're going to take out every Pakistani missile before it gets off the ground. With the weapons that American tax dollars have so much American tax dollars have spent to do just that. But what for different scenarios? One, a rogue government or splinter groups or Russia or China. But this time in an unexpected scenario, because we're not going to allow that slugfest to happen. Obviously, the level of insanity if that did happen would would sure is terrible. So what we would do, we would choose sides. India would be the winner by default. They will be the superpower. To superpower, you need nuclear weapons, right? And there can only be one superpower in South Asia. India has coveted that role. The badge of a superpower is nuclear weapons.
 
 [01:05:26] Art Bell:  
 And then to India would go Kashmir by default.
 
 [01:05:29] Edward A. Dames:  
-Not necessarily. See, we're not eliminating in this scenario, this hypothetical scenario, conventional weapons, just nuclear weapons. Right. India would be very happy that now Pakistan has lost all its its. If this is a chessboard, you just lost your queen.
+Not necessarily. See, we're not eliminating in this scenario, this hypothetical scenario, conventional weapons, just nuclear weapons.
+
+[01:05:40] Art Bell:  
+Right.
+
+[01:05:41] Edward A. Dames:  
+India would be very happy that now Pakistan has lost all its- you know, if this is a chessboard, you just lost your queen.
 
 [01:05:47] Art Bell:  
 Well, yeah, I understand, but that's what I'm
@@ -823,10 +859,10 @@ Saying, Art, is that this is just we are just not going to
 Allow. How flat out, Ed? How sure are you we actually have that capability. Just a
 
 [01:06:01] Edward A. Dames:  
-Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a so we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset. Well, let me ask
+Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a slugfest. So we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset, but-
 
 [01:06:55] Art Bell:  
-You this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
+Well, let me ask you this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
 
 [01:07:43] Edward A. Dames:  
 It's that could very well happen, Art.
@@ -835,10 +871,10 @@ It's that could very well happen, Art.
 Oh, really?
 
 [01:07:47] Edward A. Dames:  
-Mm-hmm. Could very well happen, but it's whatever happens, that it happens. What what cannot happen is a nuclear slugfest, and it's not going to
+Mm-hmm. Could very well happen, but it's whatever happens, that it happens. What cannot happen is a nuclear slugfest, and it's not going to happen.
 
-[01:07:57] Art Bell:  
-Happen. And let's see, how can I ask you about this? You have great confidence in your scenario.
+[01:07:59] Art Bell:  
+And let's see, how can I ask you about this? You have great confidence in your scenario?
 
 [01:08:10] Edward A. Dames:  
 Not great confidence, but
@@ -847,16 +883,28 @@ Not great confidence, but
 Not great.
 
 [01:08:13] Edward A. Dames:  
-But I. know, you think it could it could work. Put it this way: I'm pretty cocksure of myself, but I don't have great confidence. How's that?
+But I, you know-
+
+[01:08:16] Art Bell:  
+You think it could, it could work out that way?
+
+[01:08:18] Edward A. Dames:  
+Let's put it this way: I'm pretty cocksure of myself, but I don't have great confidence. How's that?
 
 [01:08:25] Art Bell:  
 Leaves me worried. I mean, I look at what's going on over there right now, and
 
 [01:08:30] Edward A. Dames:  
-All right, we're not going to allow it. It can't happen. That's just too. That's too damaging to the world, to the planet, and we have we now have the situation is very different than the Cuban crisis. Very different indeed. We now have the wherewithal, you know, to stop that from happening. To see it beginning to happen, are and and and to stop it in place. You know that we can see it happening. You know that we can see a missile being readied. Sure. The signals intelligence, all the intelligence systems. Well, let
+Art, we're not going to allow it. It can't happen. That's just too. That's too damaging to the world, to the planet, and we have we now have the situation is very different than the Cuban crisis. Very different indeed. We now have the wherewithal, you know, to stop that from happening. To see it beginning to happen, Art, and to stop it in place. You know that we can see it happening. You know that we can see a missile being readied.
+
+[01:08:56] Art Bell:  
+Sure.
+
+[01:08:56] Edward A. Dames:  
+The signals intelligence, all the intelligence systems.
 
 [01:09:00] Art Bell:  
-Me ask you this, Ed. What what do you think would drive the State Department and other countries, allies of ours like Great Britain, to tell their citizens to get out? I mean, how far does it go to get to that point?
+Well, let me ask you this, Ed. What do you think would drive the State Department and other countries, allies of ours like Great Britain, to tell their citizens to get out? I mean, how far does it go to get to that point?
 
 [01:09:16] Edward A. Dames:  
 As far as it's gone now, we were pretty. I think our government's pretty sure that the level of insanity there, especially with the Pakistanis, is enough that this may this the unthinkable may just happen.
@@ -1366,13 +1414,13 @@ Yeah,
 For several days that would erase everything.
 
 [01:44:10] Edward A. Dames:  
-Well, it wouldn't be all over the planet, but it would be in great regions of the planet, of course, and how about
+Well, it wouldn't be all over the planet, but it would be in great regions of the planet, of course, and-
 
 [01:44:16] Art Bell:  
-The U.S.?
+How about the U.S.?
 
 [01:44:17] Edward A. Dames:  
-I don't. I don't. You know, we haven't looked at the specific areas of in terms of survival, survivability, and all of that. You have to have fresh water, though, because water would be contaminated. So you need water supplies. Any type of fallout shelter would be great. the The government of Switzerland is in good shape, theoretically, because their entire population can fit into to civil defense shelters that are fully stocked. So.
+I don't. I don't. You know, we haven't looked at the specific areas of in terms of survival, survivability, and all of that. You have to have fresh water, though, because water would be contaminated. So you need water supplies. Any type of fallout shelter would be great. The government of Switzerland is in good shape, theoretically, because their entire population can fit into civil defense shelters that are fully stocked. So.
 
 [01:44:43] Art Bell:  
 And they would hold up, assuming they were in a reasonable area.
@@ -1402,16 +1450,16 @@ Yeah, it's early. As early
 Early as 2003, and there will be. But you're saying three months warning. You think you think the public would be aware three months beforehand?
 
 [01:45:54] Edward A. Dames:  
-I think I think that astronomers worldwide, including amateurs, would see this thing and know that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is. That's very
+I think I think that astronomers worldwide, including amateurs, would see this thing and know that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is-
 
 [01:46:09] Art Bell:  
-Interesting because I asked everybody about that, and they all seemed to indicate they thought there would be some sort of warning, but they didn't know how much.
+That's very interesting because I asked everybody about that, and they all seemed to indicate they thought there would be some sort of warning, but they didn't know how much.
 
 [01:46:17] Edward A. Dames:  
 Yeah, my guess is three months from the time it's spotted in the around the orbit of Pluto to the time it gets to the inner planets, and that's moving really fast.
 
 [01:46:26] Art Bell:  
-Well, that's going to make some talk radio, Ed. Not three months.
+Well, that's going to make some talk radio, Ed. That three months?
 
 [01:46:30] Edward A. Dames:  
 Yeah, it's going to make a lot. It's dicey. It's dicey because you know lots of people are going to start wondering, well, how close is this coming? You know, what are the effects going to be, and all that. Well, as remote viewers, we see the effects. The one good thing

@@ -2702,16 +2702,10 @@ I have a point of order here.
 A jet airplane.
 
 [02:04:22] Art Bell:  
-Well, the
+Well, is-
 
 [02:04:23] Caller 35:  
-Point of order I'm
-
-[02:04:24] Art Bell:  
-Talking about is what happened in the Pensacola incident, right?
-
-[02:04:30] Caller 35:  
-Those two people-
+The point of order I'm talking about is what happened in the Pensacola incident, right? Where those two people-
 
 [02:04:30] Art Bell:  
 You mean when Pensacola was destroyed?
@@ -2720,7 +2714,13 @@ You mean when Pensacola was destroyed?
 No, no, no.
 
 [02:04:33] Art Bell:  
-Well, come on, this is not a joke. What are you talking about?
+No?
+
+[02:04:33] Caller 35:  
+Come on, this is not a joke.
+
+[02:04:36] Art Bell:  
+What are you talking about, then?
 
 [02:04:37] Caller 35:  
 I'm talking about what happened over the weekend.

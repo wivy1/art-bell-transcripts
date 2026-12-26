@@ -394,16 +394,22 @@ A battle begins. If he is skillful, he can be fooled. He can be deceived.
 Have you been?
 
 [00:22:59] Malachi Martin:  
-No, no, but I've been. I've assisted exorcisms when I was younger, where the person was battled and deceived and out, out, out with it, out with it, and I knew it, but I wasn't in charge, and you don't interfere.
+No, no, but I've been. I've assisted exorcisms when I was younger, where the person was baffled and deceived and outwitted, outwitted, and I knew it, but I wasn't in charge, and you don't interfere.
 
 [00:23:16] Art Bell:  
-Outwitted. Interesting term.
+Outwitted.
+
+[00:23:17] Malachi Martin:  
+Yeah, outwitted. That's right.
+
+[00:23:18] Art Bell:  
+It's an interesting term.
 
 [00:23:19] Malachi Martin:  
-In other
+It-
 
 [00:23:21] Art Bell:  
-Words, the strength of your faith alone, even if you have absolute faith, might not be enough. You could still be outwitted.
+In other words, the strength of your faith alone, even if you have absolute faith, might not be enough. You could still be outwitted.
 
 [00:23:30] Malachi Martin:  
 That's exactly it. You've got it. That's exactly it. You can be outwitted by a cleverer mind and a quicker intellect and a more resourceful intellect, and above all, a much more ruthless intellect, which also is probably acquainted with you, the exorcist, to a certain extent, and therefore knows your weaknesses and knows what to tap to evoke false judgments.

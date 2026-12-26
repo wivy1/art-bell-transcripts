@@ -473,13 +473,13 @@ Wow.
 So, what do you guys do with that one? The old scissors in the ear dream.
 
 [00:58:21] Lauri Quinn Loewenberg:  
-Well, the first thing when you get a dream like that is to look at it literally. Is it pointing to an actual hearing problems, and in your case, it very well may have been.
+Well, the first thing when you get a dream like that is to look at it literally. Is it pointing to an actual hearing problem? And in your case, it very well may have been.
 
 [00:58:33] Art Bell:  
-But I've
+Uh, you know-
 
 [00:58:34] Lauri Quinn Loewenberg:  
-Been telling you to go to the doctor.
+Could have been telling you to go to the doctor.
 
 [00:58:36] Katia Romanoff:  
 Many, many dream scholars do theorize that, and Carl Jung himself believed that the dreaming state was to point out areas in our physical health that need work. Cancer patients, heart disease. Many studies have been done showing that you'll dream that you're being shot in the legs repeatedly, and then the person goes to the hospital, goes to the specialist, and finds out they have cancer in the legs. So the first thing to do is to check the literal interpretation. But of course, I'm seeing the symbolic interpretation here, which is what, who, or what are you not listening to? There's something you're not hearing in your life.
