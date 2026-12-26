@@ -266,7 +266,7 @@ Oh, that's really interesting. Well, that was a self-serving term. You know, the
 Ah, interesting. Peter, hold on. Bottom of the hour. We'll be right back. Peter Gersten, our nation's only UFO attorney, is here, and we'll delve into this a little further. The spirit of FOIA. I like that. The spirit. I wonder what the spirit of FOIA really is. I'm Art Bell, and we'll be right back.
 
 [00:20:34] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:21:05] Art Bell:  
 Indeed, it is. Good morning, everybody. Peter Gersten is my guest, and we're talking about the summary dismissal of the case that Peter had trying to find out about triangles with regard to what the Department of Defense might or might not know. In a moment, we'll get back to that, and we'll try and define what we mean by a search. All right, back now to Peter Gersten. Peter, are you there?

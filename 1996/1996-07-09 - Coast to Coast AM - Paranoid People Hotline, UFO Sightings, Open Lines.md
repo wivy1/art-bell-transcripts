@@ -1723,7 +1723,7 @@ All right.
 Well, hey, hopefully I can get through again sometime.
 
 [01:24:53] Art Bell:  
-All right. Well, keep trying. Thank you. All right. Ah, bye. All right. You're on the air, coast to coast AM with Art Bell. Hi.
+All right. Well, keep trying. Thank you. All right. Ah, bye. All right. You're on the air, Coast to Coast AM with Art Bell. Hi.
 
 [01:25:01] Caller 25:  
 Good morning, Art. How are you doing?

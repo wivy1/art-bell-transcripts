@@ -2220,7 +2220,7 @@ You don't?
 Or put out of the country. But I think there's a definite problem.
 
 [02:08:44] Art Bell:  
-Well, there's a problem, certainly with crime. Yes, there's no question about it. But again, so that we don't mix this up, I don't think that was the kind of attitude KCMO meant. They meant talk with attitude. Well, we'll just keep moving. You're on the air, coast to coast AM with Art Bell. Good morning.
+Well, there's a problem, certainly with crime. Yes, there's no question about it. But again, so that we don't mix this up, I don't think that was the kind of attitude KCMO meant. They meant talk with attitude. Well, we'll just keep moving. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [02:09:08] Caller 33:  
 Hi, Art. I'm calling to see what your fax number is.

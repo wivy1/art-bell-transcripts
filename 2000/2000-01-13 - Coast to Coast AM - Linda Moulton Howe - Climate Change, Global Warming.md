@@ -1965,7 +1965,7 @@ They covered it as they were saying it was the new stealth, but the picture was 
 All right, thank you. Well, it's stealth, all right. It doesn't make any noise. It doesn't fly. It's capable of actually floating. If that's the new stealth, then boy, we've really got ourselves a craft. I'll tell you. That's some kind of craft. East of the Rockies, you're on the air.
 
 [02:39:29] Caller 22 (John):  
-Yeah, hi, Art. This is John from New York, listening on WPHT, Philadelphia. Yes, sir. Yeah, shame on WABC for the tyranny of their call screeners Monday night. I was the second to last caller when you were on Sean Hannity's show. Yeah. And those people were so desperate to get anti-art bell callers on the air, it was nauseating. Another quick word about the jumbotron at Number One Times Square. I take the ABC network coverage, and they might have deleted the NBC logo.
+Yeah, hi, Art. This is John from New York, listening on WPHT, Philadelphia. Yes, sir. Yeah, shame on WABC for the tyranny of their call screeners Monday night. I was the second to last caller when you were on Sean Hannity's show. Yeah. And those people were so desperate to get anti-Art Bell callers on the air, it was nauseating. Another quick word about the jumbotron at Number One Times Square. I take the ABC network coverage, and they might have deleted the NBC logo.
 
 [02:39:59] Art Bell:  
 No, no, no, no, no. Wait a minute. Wait a minute. Hold it. It was CBS that did it.

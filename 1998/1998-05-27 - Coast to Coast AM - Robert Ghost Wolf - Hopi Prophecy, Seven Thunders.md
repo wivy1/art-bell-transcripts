@@ -524,7 +524,7 @@ Well, that gives us the rest of us hope. How long are you going to be there?
 Till Sunday. I'm here with my wife and my child, so.
 
 [00:36:21] Art Bell:  
-Well, please say hello to both of them. And again, you now go down in the record books of coast to coast AM as the first call from Jamaica.
+Well, please say hello to both of them. And again, you now go down in the record books of Coast to Coast AM as the first call from Jamaica.
 
 [00:36:31] Caller 6:  
 I had to figure out some way of getting through.

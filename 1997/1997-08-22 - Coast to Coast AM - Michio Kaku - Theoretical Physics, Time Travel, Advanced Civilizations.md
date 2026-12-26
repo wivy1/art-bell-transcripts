@@ -521,7 +521,7 @@ Yes.
 And that his father and mother says, "Well, we never had any children. Who are you?" You know, and you say, "Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
 
 [01:04:13] Ross Mitchell (recording):  
-Now, from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
+Now, from the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:04:20] Art Bell:  
 What doctor is a pulsar?
@@ -864,7 +864,7 @@ Can we apply that to the Cassini launch? Those numbers?
 I think so. The Titan IV is going to be the booster rocket for the Cassini mission on October 6, and they're going to be a lot of people crossing their fingers and making sure they got a full tank of gasoline when that thing goes up over Cocoa Beach, because if that thing blows up, then it has a propensity to do so. One in twenty have blown up in the past. Then they're going to take their car and hit the interstates and get the hell out of there.
 
 [01:42:54] Ross Mitchell (recording):  
-From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
+From the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:43:01] Art Bell:  
 What right do they have to take that chance without our input?

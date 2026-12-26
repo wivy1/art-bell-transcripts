@@ -842,7 +842,7 @@ The benefits, of course, come in many different parts of your life. I find peopl
 All right. On that note, we'll lay it down for the news here at the top of the hour, and come back and lay heavily on the phones when we do. From an area near Dreamland, this is Dreamland.
 
 [01:12:19] Ross Mitchell (recording):  
-From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:12:50] Art Bell:  
 Now again, here I am. My guest is Doctor Chet Snow, a doctorate in sociology and history. Not bad, huh? And he espouses, teaches past life regression, future life progression. It's all very interesting, and we're beginning to sort of get a meld now into prophecy, which I find very interesting in view of what near term prophecy seems to be saying. 

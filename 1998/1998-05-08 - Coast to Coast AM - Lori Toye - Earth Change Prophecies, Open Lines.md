@@ -1940,7 +1940,7 @@ Well, not real bad.
 Kingdom of Nye.
 
 [02:39:28] Caller 16:  
-Well, if you can have the kingdom of Nye, why couldn't we have the kingdom of Sumner?
+Well, if you can have the Kingdom of Nye, why couldn't we have the kingdom of Sumner?
 
 [02:39:31] Art Bell:  
 Well, you can.

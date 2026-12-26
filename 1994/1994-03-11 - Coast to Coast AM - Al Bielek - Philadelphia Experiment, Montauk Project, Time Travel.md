@@ -1133,7 +1133,7 @@ No, we knew the whole story theoretically because it was not a classified projec
 Ah, I'll tell you what we're going to do. We're coming up to a newscast here, so what I'm going to do is go ahead and pause for the news at the top of the hour. There will be a number of other stations at that point that will join us coming out of the top of the hour, and we will have Al Bielek from Atlanta, Georgia, tell us exactly what occurred with the real Philadelphia Experiment when they mounted all of this equipment, the RF equipment, the magnetics, both that were rotating and creating some some sort of incredible field on the first ship and tried the Philadelphia Experiment. So that's what we'll do when we come back right after the news at the top of the hour. Fascinating stuff. One of the last men alive to be able to tell the story. His name is Al Bielek, and he'll be back.
 
 [01:22:06] Ross Mitchell (recording):  
-From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:22:15] Art Bell:  
 Well, good morning. Yes, this is it. Al Bielek is here. He's all the way out in Atlanta, Georgia, but that doesn't make any difference. Time and space, we just zip right through it. To satellites to come to you, and he's got quite a story to tell. It is the story of the Philadelphia Experiment, an effort to get an entire ship to disappear, which they did. And we're about to get that story in a second. We've up until this point had a lot of technical details about how it was accomplished, how it was researched, who worked on it, and all the rest of that.
@@ -1530,7 +1530,7 @@ Okay.
 All right. What a story, huh? This is Al Bielek. You're listening to. He's with us from Atlanta, Georgia. Al Bielek was part of the Philadelphia experiment, and yes, we will open the telephone lines. So get ready for more from the high desert.
 
 [01:56:46] Ross Mitchell (recording):  
-From the kingdom of Nye, you're hearing coast to coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:57:07] Art Bell:  
 It absolutely is. I'm Art Bell. Thank you, Ross Mitchell of KOH. We've got Al Bielek on the line with an incredible story, and I'm going to start out this hour with the fax that I just received. And if you have a fax or question for Al Bielek, you're welcome to fax it in, and shortly you'll be able to call it in. My fax number is area code 702-727-8499 702-727-8499.

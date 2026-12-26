@@ -2491,7 +2491,7 @@ For that one, myself.
 You know, it's just the same thing. All the stuff's all coming out again. Well, telepathic medicine is kind of.
 
 [02:25:19] Art Bell:  
-Yes, indeed. Hold on, one. You're on the air coast to coast AM with John Hutchison and Art Bell. Top of the morning to you. Where are you, please?
+Yes, indeed. Hold on, one. You're on the air Coast to Coast AM with John Hutchison and Art Bell. Top of the morning to you. Where are you, please?
 
 [02:25:27] Caller 4 (Jeff):  
 Me.

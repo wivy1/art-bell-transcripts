@@ -1649,7 +1649,7 @@ I hate to break your breaking story, but I had that on TWA stationery four days 
 Right. Well, she knew personally this gentleman, and he basically his quote was was that they're going to have to eat it.
 
 [01:50:51] Art Bell:  
-Well, that remains to be seen. I I think that's also not going to be a culinary possibility for anybody. Nobody's going to be able to eat this. Okay. No way. If this is a cover-up and it leaks, which it inevitably will, it's going to be utterly inedible. Believe me. Good morning. You're on the air, coast to coast AM with Art Bell. Where are you calling from, please?
+Well, that remains to be seen. I I think that's also not going to be a culinary possibility for anybody. Nobody's going to be able to eat this. Okay. No way. If this is a cover-up and it leaks, which it inevitably will, it's going to be utterly inedible. Believe me. Good morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [01:51:20] Caller 35 (Edwin):  
 Seattle, Washington.

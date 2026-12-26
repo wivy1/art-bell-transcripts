@@ -1876,7 +1876,7 @@ Yeah, I I don't I don't.
 Well, if you've got one, just look at it and see. It's a little international code down in the lower right hand corner.
 
 [01:54:03] Art Bell:  
-Well, I'll save up and take a look. Sorry, I had not heard that. From Arkansas, I got a pretty neat letter from Arkansas yesterday, and I meant to bring that out here. I think I've got it in the other room. I'll go and fetch it here in the next break. But it is a pretty neat letter from somebody in Arkansas who was has just was absolutely amazed that nobody ever bothered to ask him or anybody else seemingly in Arkansas about Bill Clinton before we took him on nationally. You're on the air, coast to coast AM with Art Bell. Where are you calling from, please?
+Well, I'll save up and take a look. Sorry, I had not heard that. From Arkansas, I got a pretty neat letter from Arkansas yesterday, and I meant to bring that out here. I think I've got it in the other room. I'll go and fetch it here in the next break. But it is a pretty neat letter from somebody in Arkansas who was has just was absolutely amazed that nobody ever bothered to ask him or anybody else seemingly in Arkansas about Bill Clinton before we took him on nationally. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [01:55:23] Caller 32 (Richard):  
 Hi, this is Richard from Portland.

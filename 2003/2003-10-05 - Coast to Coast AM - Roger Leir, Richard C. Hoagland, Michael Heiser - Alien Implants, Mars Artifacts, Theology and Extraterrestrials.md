@@ -2599,7 +2599,7 @@ Okay,
 Even for me,
 
 [02:29:20] Art Bell:  
-Richard. You know you're a cool cat, but I'm not sure there's any feline in you at all. So Mike like that anyway. If you look at the face, of course, it's half humanoid and half, well, feline. Actually, kind of feline. And so if there's a direct line, there ought to be a little bit of in us somewhere, right? From the high desert in the nighttime. This is coast to coast AM.
+Richard. You know you're a cool cat, but I'm not sure there's any feline in you at all. So Mike like that anyway. If you look at the face, of course, it's half humanoid and half, well, feline. Actually, kind of feline. And so if there's a direct line, there ought to be a little bit of in us somewhere, right? From the high desert in the nighttime. This is Coast to Coast AM.
 
 [02:30:46] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

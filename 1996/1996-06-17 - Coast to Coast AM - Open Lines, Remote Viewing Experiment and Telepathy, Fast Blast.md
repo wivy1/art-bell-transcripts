@@ -357,7 +357,7 @@ Hillary, Well, Hillary is indeed the one that's going to be the target of all of
 And then maybe weeks later, we get the old Jerry Ford, and there was no deal beforehand.
 
 [00:34:17] Art Bell:  
-Yeah, that's exactly right. All right, thank you. Oh boy. Good morning. You're on the air, coast to coast AM with Art Bell. Where are you calling from, please?
+Yeah, that's exactly right. All right, thank you. Oh boy. Good morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [00:34:30] Caller 5 (Brent):  
 Hi, this is Brent up in Washington.
@@ -1409,7 +1409,7 @@ No, you started out. I I don't I don't no you didn't get it. I don't want to say
 Yeah.
 
 [01:12:34] Art Bell:  
-All right, all right. Thank you. That's not it. No, that's not it. So again, I can't sort of I really can't say warm, cold. I don't want to give hints. I want this to be a real thing. Hey, Art, want to hear something scary? I always do. My friend's dog was bitten on the tail by a snake. It immediately made the dog ill. His tail swelled to about three times the normal size in the space of a few hours. We killed the snake and took both to the vet. The vet said that it was the second case he had seen this month alone. The snake has no official name yet, but it's been identified as a crossbreed between our native breed of rattlesnake and our native breed of bull snake, which, by the way, are natural enemies. He said the halfbreed's venom was nearly half again as powerful as the original rattlers. Step lightly out there, wearing boots. a in Boise. You're on the air, coast to coast AM with Art Bell. Hi,
+All right, all right. Thank you. That's not it. No, that's not it. So again, I can't sort of I really can't say warm, cold. I don't want to give hints. I want this to be a real thing. Hey, Art, want to hear something scary? I always do. My friend's dog was bitten on the tail by a snake. It immediately made the dog ill. His tail swelled to about three times the normal size in the space of a few hours. We killed the snake and took both to the vet. The vet said that it was the second case he had seen this month alone. The snake has no official name yet, but it's been identified as a crossbreed between our native breed of rattlesnake and our native breed of bull snake, which, by the way, are natural enemies. He said the halfbreed's venom was nearly half again as powerful as the original rattlers. Step lightly out there, wearing boots. a in Boise. You're on the air, Coast to Coast AM with Art Bell. Hi,
 
 [01:13:36] Caller 18 (Salim):  
 Art Bell.

@@ -1991,7 +1991,7 @@ I do too. And if it happened, would you believe where it was coming from? How wo
 Well, you have a very good point there. Actually, if it happened, somebody would say it was anonymous.
 
 [02:21:49] R. Scott Lemriel:  
-Probably, so it has to be more. It has to be more than just some communication through the world wide web or TV channels. There has to be something that goes beyond what people see that will convince them. Yeah, because if they see that and hear that, how are they going to trust that? Where's the proof of that?
+Probably, so it has to be more. It has to be more than just some communication through the World Wide Web or TV channels. There has to be something that goes beyond what people see that will convince them. Yeah, because if they see that and hear that, how are they going to trust that? Where's the proof of that?
 
 [02:22:08] Art Bell:  
 All right. Well, you have a point there, but, you know, if there was a worldwide something, I'm sure we'd blame it on everything, and we'd have conspiracy theories about it. Yeah. Okay. There'd be all that.

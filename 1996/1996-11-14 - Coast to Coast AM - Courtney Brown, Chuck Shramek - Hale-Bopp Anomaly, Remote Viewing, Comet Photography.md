@@ -1271,7 +1271,7 @@ Exactly,
 Doctor. We're at the bottom of the hour, so we will continue with this second report, cooperating the first one. We get back. Stay right where you are. Doctor Courtney Brown, professor, is my guest. I'm Art Bell, and this is CBC. We're going to break at the bottom of the hour and be right back. You might want to wake your friends up. Tell them what's going on. Stay right where you are.
 
 [02:15:27] Ross Mitchell (recording):  
-And from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
+And from the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:15:56] Art Bell:  
 Well, you know, I guess I would observe at this moment, and I'm about to get out of the good doctor's way and just let him tell us what's in the second report. But I would observe, from a talk show host's point of view, that whether or not what we're hearing tonight turns out to be as we imagine it may be, it is a momentous event indeed. We are get going to as a result of what we have done already. We're going to get an opportunity to observe a very interesting collective human reaction to this information, and perhaps the most interesting observation since the War of the Worlds, and this is sort of a separate observation of a talk show host who is interested in the way the public reacts to this sort of thing. So no matter what happens, there is enough information out there right now that it's going to be an interesting study. Dr. Brown?
@@ -1657,7 +1657,7 @@ Middle name.
 All right. It's time to get a little reaction. Again, order copies of this program when you're able to get through. It's 1-800-917-4278, and we will be right back.
 
 [02:53:34] Ross Mitchell (recording):  
-From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
+From the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:53:41] Art Bell:  
 All right, here is an important question, Doctor. How can you be 100% sure that you're not receiving back what they, in quotes, want you and your team to receive in terms of a massive deception? How do you know this could not be a Trojan horse?

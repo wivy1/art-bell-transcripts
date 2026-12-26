@@ -1073,7 +1073,7 @@ In a Los Angeles suburb, police say a postal worker with an otherwise spotless r
 Ed Dorchuk.
 
 [01:19:42] Ross Mitchell (recording):  
-From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:20:13] Art Bell:  
 Here I am, and back to Elaine Stevens in just a moment, and a question from St. Thomas, all the way out in the Virgin Isle, U.S. Virgin Islands. 

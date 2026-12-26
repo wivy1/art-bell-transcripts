@@ -1568,7 +1568,7 @@ As a human being.
 As a human being,
 
 [01:55:42] Art Bell:  
-Not just an ATM. Yeah. Yeah. All right. You're on the air, coast to coast AM with Patrick Combs. Where are you, please? No, you're not west of the Rockies. You're on the air with Patrick Combs. Hello.
+Not just an ATM. Yeah. Yeah. All right. You're on the air, Coast to Coast AM with Patrick Combs. Where are you, please? No, you're not west of the Rockies. You're on the air with Patrick Combs. Hello.
 
 [01:55:56] Caller 15:  
 Hello.

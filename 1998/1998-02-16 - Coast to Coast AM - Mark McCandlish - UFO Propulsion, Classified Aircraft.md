@@ -95,7 +95,7 @@ Well, the answer to that question is yes. But I don't think that what you saw wa
 All right, hold that thought, and we'll pick up on it after the bottom of the hour, which is what it is right now. I'm Art Bell. This is Coast to Coast AM.
 
 [00:22:27] Ross Mitchell:  
-From the kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:23:05] Art Bell:  
 Once again, here I am. After reading that, I went into the other room, and my wife wanted to know where were our suicide pills. Everybody knows anybody involved in the deep kind of black ops operations that obviously I must be. Gotta have suicide pills, right? That's part of the kit. Then there should be three little black pills for our kiddies. In the medicine cabinet, hon. Well, all right, back now to Mark McCandlish, and again, the craft I saw, Mark. To me, you know, it was quite clear because there was nearly a full moon. It is, of course, difficult to judge distance and size, but this sucker was close, and when I say close, I mean almost throw a rock at it. Close, it really blocked out all the stars and the moon as it came over. That kind of deal.

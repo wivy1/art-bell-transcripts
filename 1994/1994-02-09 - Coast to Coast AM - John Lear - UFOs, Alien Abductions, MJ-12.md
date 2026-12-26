@@ -1310,7 +1310,7 @@ Whereas things only exist that travel faster than speed of light, and so we came
 Now, whoever made that, that's God.
 
 [01:39:09] Art Bell:  
-Whoever made that, that's God. Okay, well I hope that serves as an answer to his question. You're on the air, coast to coast AM with John Lear. Where are you calling from, please?
+Whoever made that, that's God. Okay, well I hope that serves as an answer to his question. You're on the air, Coast to Coast AM with John Lear. Where are you calling from, please?
 
 [01:39:19] Caller 15:  
 Calling from Youngstown, Ohio.
@@ -1379,7 +1379,7 @@ Right, but he talked way back then about spaceships.
 Yeah.
 
 [01:41:29] Art Bell:  
-All right, all right, Bob. Thank you very much for the call. We appreciate it. I guess not not enough knowledge to really be commenting about it. You're on the air, coast to coast AM with John Lear. Good morning. Where are you calling from, please?
+All right, all right, Bob. Thank you very much for the call. We appreciate it. I guess not not enough knowledge to really be commenting about it. You're on the air, Coast to Coast AM with John Lear. Good morning. Where are you calling from, please?
 
 [01:41:40] Caller 17 (Tim):  
 This is Tim from KSD in St. Louis.

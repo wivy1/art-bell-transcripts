@@ -1922,7 +1922,7 @@ And it is actually me in the back room.
 You know, you got that one right on the money. I'm Art Bell, and this is Coast.
 
 [02:01:35] Art Bell:  
-Where the evil winds are forecast to blow later in the kingdom of Nye. They're going to tell us we're going to have 60 mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right. It was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
+Where the evil winds are forecast to blow later in the Kingdom of Nye. They're going to tell us we're going to have 60 mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right. It was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
 
 [02:02:12] Caller 17:  
 Yeah, that's right, yeah.

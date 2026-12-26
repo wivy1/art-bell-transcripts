@@ -1288,7 +1288,7 @@ I believe we're in a hologram. Yes, I believe it's all just a hologram. It's jus
 All right, hold it right there. Grant Cameron is my guest. We're talking about abductees. Pretty, actually, very serious stuff. Not pretty serious, very serious. From the high desert, in the great American Southwest, I'm Art Bell.
 
 [02:02:50] Ross Mitchell (recording):  
-Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:04] Art Bell:  
 All right, Grant Cameron is here, and I've got a wormhole message from Duncan, all the way in New Zealand. Really, Art, has Grant ever spoken with former Canadian Defence Minister Paul Hellyer regarding his call for world governments to disclose the ET existence to the public?

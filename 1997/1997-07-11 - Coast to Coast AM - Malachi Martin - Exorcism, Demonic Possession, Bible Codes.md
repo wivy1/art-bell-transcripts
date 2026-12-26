@@ -806,7 +806,7 @@ You know, and then a lot of people see who are not acquainted with the phenomeno
 Father, hold on. We're at the top of the hour. Stand by. We'll be back. Father Malachi Martin is my guest.
 
 [01:19:42] Ross Mitchell (recording):  
-Now, from the Kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
+Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:19:50] Art Bell:  
 Well, once again, here I am. You recognize this bumper? It's “Black Magic,” Santana. Remember, the opposite is what we've got. Father Malachi Martin from Manhattan is my guest, and we're about to open the lines. I think I've asked enough, and I promise to turn this night basically over to you. And for the remainder of the program, that is exactly what I'm going to do. I expect a wide range of questions. I have only one more for the good father, and then it becomes your turn. All right. In a moment, we are going to open the phone lines.

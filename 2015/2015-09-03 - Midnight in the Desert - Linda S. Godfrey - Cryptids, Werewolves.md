@@ -872,7 +872,7 @@ Okay.
 All right. Good. We'll be back.
 
 [01:32:20] Ross Mitchell (recording):  
-Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:32:35] Art Bell:  
 Linda Godfrey is here, and we are talking about creatures. And we've got a lady, Abby, on the phone, who was driving along at how many miles an hour, Abby? When this happened, can you tell me?

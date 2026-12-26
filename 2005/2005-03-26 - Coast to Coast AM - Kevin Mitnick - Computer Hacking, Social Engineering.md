@@ -1046,7 +1046,7 @@ But I did do what I'm going to tell you.
 I bet they're all checking checking their Ethernet ports right now for little notes.
 
 [01:24:30] Kevin Mitnick:  
-Little notes, property of premier security, right? So listen to this. Imagine you're in the you know you're in the elevator, into the restroom, and you find a CD, you know, like in a red jewel case, and it has the logo of Premiere Radio networks on there, you look at it. You found it on the elevator. Someone must have dropped it, and it says "extremely proprietary and confidential payroll salary history second quarter two thousand five." Right?
+Little notes, property of premier security, right? So listen to this. Imagine you're in the you know you're in the elevator, into the restroom, and you find a CD, you know, like in a red jewel case, and it has the logo of Premiere Radio Networks on there, you look at it. You found it on the elevator. Someone must have dropped it, and it says "extremely proprietary and confidential payroll salary history second quarter two thousand five." Right?
 
 [01:24:58] Art Bell:  
 Yeah.

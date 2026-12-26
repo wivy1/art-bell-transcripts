@@ -95,7 +95,7 @@ Yes, I wish you would, sir. But you have no location here.
 The answer to that is a clear yes. I'm going to do that.
 
 [00:18:23] Caller 2:  
-Very good. Yes. Well, thank you very much for that. And I enjoy your shows from day to day. And it's like, why don't you come on more often? Does this coast to coast AM do they let you do things that are not necessarily, shall we say, politically correct?
+Very good. Yes. Well, thank you very much for that. And I enjoy your shows from day to day. And it's like, why don't you come on more often? Does this Coast to Coast AM do they let you do things that are not necessarily, shall we say, politically correct?
 
 [00:18:46] Art Bell:  
 Well, of course, yeah, yeah. I can do anything I want. Whoever told you anything different?

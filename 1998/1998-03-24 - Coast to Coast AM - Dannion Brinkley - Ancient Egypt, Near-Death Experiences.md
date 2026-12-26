@@ -419,7 +419,7 @@ You got it.
 Yeah, I know. Dannion, hold on. We're at the top of the hour, as I promised. When we come back, I'm going to open the phone lines, and you can ask Dannion anything you like. Dannion Brinkley is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM, the talk station, AM 1500 KSTP.
 
 [00:38:32] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at one five zero three three, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is coast to coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at one five zero three three, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:39:30] Art Bell:  
 Once again, here I am in this hour. I'm going to turn Dannion Brinkley over to you. So if you have a question for Dannion, come now, folks. We'll get him back on the air in a moment. All right, now back to Dannion Brinkley in Washington D.C. of all places.

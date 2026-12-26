@@ -5228,7 +5228,7 @@ Hello. My name is Bell. blah blah blah blah blah blah blah blah blah blah.
 First-time caller line, your turn. Wildcard line, can you improve on those last two calls?
 
 [03:23:35] Caller 272:  
-Yeah, nine out of ten doctors agree that art Bell is the number one cause of insomnia in America.
+Yeah, nine out of ten doctors agree that Art Bell is the number one cause of insomnia in America.
 
 [03:23:41] Art Bell:  
 Well, that's kind. Anyway, east of the Rockies, you're on the air.

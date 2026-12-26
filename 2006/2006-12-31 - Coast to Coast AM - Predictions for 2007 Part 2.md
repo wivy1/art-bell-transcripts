@@ -616,7 +616,7 @@ Can I ask you a question?
 Sure.
 
 [00:44:13] Caller 14:  
-I'm revealing my ignorance, but what is the kingdom? The kingdom of Nye.
+I'm revealing my ignorance, but what is the kingdom? The Kingdom of Nye.
 
 [00:44:17] Art Bell:  
 It is Nye County, Nevada.

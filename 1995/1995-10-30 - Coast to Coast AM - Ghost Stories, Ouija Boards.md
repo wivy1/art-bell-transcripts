@@ -2962,7 +2962,7 @@ Okay.
 All right. Stay right there, in Cheyenne, where it's beginning to get cold. Would that be cold as in universal, or would that be cold as in cold spots? We'll be right back.
 
 [02:53:14] Ross Mitchell (recording):  
-We continue with your calls to the Kingdom of Nye and coast to coast AM with Art Bell. Now here again is Art.
+We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:53:27] Art Bell:  
 Hey there, it's Halloween. Have I freaked you out yet? Have they? Well, stay tuned. From the high desert, where the moon hangs by about half, it's kind of eerie out there right now. This is Coast to Coast. Now, Ghost to Ghost AM. And now back to our ghostly young lady. And you're back on the air again. Hello.

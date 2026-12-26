@@ -2010,7 +2010,7 @@ Christian attorneys alarmed by the proposal feel the EEOC is unnecessarily broad
 It means that if you talk to somebody about religion at work, you could be dubbed a religious harasser, and you could actually get in trouble. So they're taking comment on that right now. If you have any, this would be one good place to make it. We'll be back.
 
 [02:28:07] Ross Mitchell (recording):  
-To talk with Art Bell, first time callers dial 702-727-1222, 702-727-1222. This is coast to coast AM on the CBC Radio Network.
+To talk with Art Bell, first time callers dial 702-727-1222, 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:42] Art Bell:  
 Absolutely, it is. Hi, everybody. Welcome to the best talk radio in the nighttime, growing all across America, leaps and bounds. Glad it is. Not surprised that it is. It ought to, and this is the way talk radio ought to be. Just open. You never know what's coming next. Like this line, on the wild card line. You're on the air. Hello.
