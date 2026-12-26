@@ -8,16 +8,46 @@
 By coming up here in a moment is PsiTech Major Ed Dames. Major Ed Dames worked in the U.S. government project, secret black project, to remote view. It was a 20-year government project, and Major Dames was in it for a substantial amount amount of time, actually. And they called him during his tenure tenure there. They called him Doctor Doom eventually, because of some of the things that he began to report to his superiors. Now, Doctor Ed Dames, Major Ed Dames comes to us tonight on the heels of two really, really big hits, two big hits. One, EgyptAir Flight 990. He said there was an altercation in the cockpit. There was a man involved. That Flight 990 was killed. Remember that. Next week, there it was in the headlines. Then, of course, the Egyptian government got involved, and you just don't hear a lot about it anymore, do you? Have you noticed that? Have you noticed the news blackout on Flight 990 news? Well, it's political, folks. The Egyptian government doesn't like it. So he hit that one dead on. I mean, dead on. You may recall that he predicted on the last program the loss of the second Mars probe, the Mars Polar Lander. Said he said would be lost, and I'll be damned if it's not gone. As we know, yesterday's program with Richard Hoagland and of course the news from NASA, they have given up. It's lost in space, maybe, according to NASA. So that same Major Edames is coming up in a few moments. Where we're going to go tonight, I have no idea. But with this kind of record, close in record, you know, predicting these close. I shouldn't say predicting because it's not prediction. Remote viewing is not prediction. It is viewing an event, past, present, or future. But with the short term, I mean, you got to give it to the guy. The short-term predictions. Damn it! There I go again. The short-term visions that'll work that have come to pass so quickly, where you have your neck so far out that it can be chopped off if you're wrong very quickly. With that kind of prediction, see?
 
 [00:02:55] Art Bell:  
-That's not prediction. With that kind of viewing. under his immediate belts, you're going to want to be listening tonight to see what he has to say. Now, I want to give you my normal warning, and that is, they don't call him Doctor Doom for nothing. We're entering a tumultuous time toward the millennium. Things, stuff is going to happen, and you're going to be hearing about some of it tonight. Visions. Now, it's going to scare the hell out of a lot of you, and if you have children in the room, obviously get them out. If this sort of thing disturbs you and and it makes fixes it so you cannot sleep, then tune out. There are lots of places you can go across the radio dial where you'll hear friendly little. and fuzzy things that'll help you to sleep. This tonight will not be one of those places. That is my standard warning. Please observe it. Coming to us from the safe Hawaiian Islands, he has viewed that fact. Is Major Ed Dames, Sytex Major Ed Dames, who is a remote viewer. The company of Sytex does have remote viewing training tapes. If you decide you would like to do this, we will tell you as the program progresses how you can get those. But here he is. Hey Ed, hello. Aloha. Ah, aloha. How do you like the islands, Ed. Maui is a paradise. Yeah, it is. I already knew that before I got here. Yeah, I beg you. Did I tell you I once worked on Maui? Yes, you did. It is the Haleakala. That's right. It is, in fact, a paradise. There's no question about it. The only reservation that I have about paradise is that it's unrelenting. In other words, it is so beautiful, so warm, so consistently perfect temperature-wise that it can almost get you down. I mean, don't you ever long for a good old blizzard or a you know maybe a big windstorm or I don't know.
+That's not prediction. With that kind of viewing. under his immediate belts, you're going to want to be listening tonight to see what he has to say. Now, I want to give you my normal warning, and that is, they don't call him Doctor Doom for nothing. We're entering a tumultuous time toward the millennium. Things, stuff is going to happen, and you're going to be hearing about some of it tonight. Visions. Now, it's going to scare the hell out of a lot of you, and if you have children in the room, obviously get them out. If this sort of thing disturbs you and and it makes fixes it so you cannot sleep, then tune out. There are lots of places you can go across the radio dial where you'll hear friendly little. and fuzzy things that'll help you to sleep. This tonight will not be one of those places. That is my standard warning. Please observe it. Coming to us from the safe Hawaiian Islands, he has viewed that fact. Is Major Ed Dames, PsiTech's Major Ed Dames, who is a remote viewer. The company of PsiTech does have remote viewing training tapes. If you decide you would like to do this, we will tell you as the program progresses how you can get those. But here he is. Hey Ed, hello.
+
+[00:04:26] Edward A. Dames:  
+Aloha, Art.
+
+[00:04:27] Art Bell:  
+Ah, aloha. How do you like the islands, Ed?
+
+[00:04:31] Edward A. Dames:  
+Maui is a paradise.
+
+[00:04:33] Art Bell:  
+Yeah, it is.
+
+[00:04:34] Edward A. Dames:  
+But I already knew that before I got here.
+
+[00:04:36] Art Bell:  
+Yeah, I bet you- Did I tell you I once worked on Maui?
+
+[00:04:40] Edward A. Dames:  
+Yes, you did.
+
+[00:04:40] Art Bell:  
+It is a-
+
+[00:04:41] Edward A. Dames:  
+Slopes of Haleakala.
+
+[00:04:42] Art Bell:  
+That's right. It is, in fact, a paradise. There's no question about it. The only reservation that I have about paradise is that it's unrelenting. In other words, it is so beautiful, so warm, so consistently perfect temperature-wise that it can almost get you down. I mean, don't you ever long for a good old blizzard or a you know maybe a big windstorm or I don't know.
 
 [00:05:12] Edward A. Dames:  
 Yes. Yes, you can get island fever.
 
 [00:05:14] Art Bell:  
-Yeah, exactly. mean, it really is paradise, unrelenting paradise. Yeah, it is.
+Yeah, exactly. I mean, it really is paradise, unrelenting paradise.
 
-[00:05:20] Edward A. Dames:  
-It's a tough job, but somebody's got to do it.
+[00:05:19] Edward A. Dames:  
+Yeah, it is. It's a tough job, but somebody's got to do it.
 
 [00:05:22] Art Bell:  
 Well, that's right. So there you are. All right, gee, I don't even know where to begin. The last time you were on, the big news was Flight 990.

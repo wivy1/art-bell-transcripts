@@ -1640,10 +1640,10 @@ Two stitches later, I was very scared-not of the stitches, but of course the fac
 Did you have this during puberty?
 
 [02:43:12] Caller 12 (Anna):  
-I actually had it during six years old.
+I actually had it during six years old, so.
 
 [02:43:14] Pat Fregia:  
-So six years old.
+Six years old.
 
 [02:43:15] Caller 12 (Anna):  
 Mm-hmm.
@@ -1658,10 +1658,16 @@ And I'd known that I'd had them before, but that was the first concrete one.
 How many times? How frequently do your dreams come true?
 
 [02:43:27] Caller 12 (Anna):  
-I'd say was it 60% frequency that they have something to do with real life. Not exactly as physical as that, but sometimes I dream that something's going to happen as a change in my life, and it does.
+I'd say with a 60% frequency that they have something to do with real life. Not exactly as physical as that, but sometimes I dream that something's going to happen as a change in my life, and it does.
 
 [02:43:40] Art Bell:  
-Does it happen frequently enough that if you were to dream of a plane crash and you were planning, I'd be afraid. And you were planning a plane trip, would you actually cancel it?
+Does it happen frequently enough that if you were to dream of a plane crash and you were planning a-
+
+[02:43:45] Caller 12 (Anna):  
+I'd be afraid.
+
+[02:43:46] Art Bell:  
+And you were planning a plane trip, would you actually cancel it?
 
 [02:43:51] Caller 12 (Anna):  
 Well, you know, I believe that we are destined to die when we're going to die, and if I lived my life by fear, it obviously I wouldn't live my life very well.

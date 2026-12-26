@@ -305,16 +305,16 @@ Yeah, I know. There's some your words fairly grim news. Is that the way you?
 Very grim. Far less than sanguine. I would say.
 
 [00:35:48] Art Bell:  
-All right. When you get a client, somebody who comes to you is paying money to get a job done. Can you or do you guarantee them 100% accuracy. Yes,
+All right. When you get a client, somebody who comes to you is paying money to get a job done. Can you or do you guarantee them 100% accuracy?
 
 [00:36:03] Ed Dames:  
-We do.
+Yes, we do.
 
 [00:36:03] Art Bell:  
-Or your money back, that kind of thing. That's
+Or your money back, that kind of thing?
 
 [00:36:05] Ed Dames:  
-Correct. You were asking about the types of targets I like. In a training environment, we do a lot of fun projects. For instance, you'll see on our website in the in ensuing weeks, our work on the so-called alien autopsy, and we'll show you how that was faked, how a water was pumped using aquarium aquarium pumps into a sack, and how it was kept the turgor pressure was kept up, and how the that's why there's no sound on the film because you'd hear the pump in the background, and those kinds of things. Those are
+That's correct. You were asking about the types of targets I like. In a training environment, we do a lot of fun projects. For instance, you'll see on our website in the in ensuing weeks, our work on the so-called alien autopsy, and we'll show you how that was faked, how a water was pumped using aquarium aquarium pumps into a sack, and how it was kept the turgor pressure was kept up, and how the that's why there's no sound on the film because you'd hear the pump in the background, and those kinds of things. Those are
 
 [00:36:39] Art Bell:  
 Really

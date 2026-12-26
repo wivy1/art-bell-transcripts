@@ -2294,19 +2294,22 @@ I don't have to go first. You know my position.
 Well, yeah, your position is the well. You know what? Let me put it this way. Would you say that the act in Oklahoma was that an act of terrorism in your opinion?
 
 [02:23:28] Caller 27 (Jay):  
-I think that was an act of terrorism.
-
-[02:23:30] Caller 27 (Jay):  
-Yes, sir, I do.
+I think that was an act of terrorism. Yes, sir, I do.
 
 [02:23:31] Caller 29 (Charlie):  
-Huh. Well, then why wouldn't you say this is? Why would you? Wouldn't you say what you're endorsing is an act of terrorism?
+Uh-huh. Well, then why wouldn't you say this is? Why would you? Wouldn't you say what you're endorsing is an act of terrorism?
 
 [02:23:37] Caller 27 (Jay):  
 I'm being violated by the government, sir.
 
 [02:23:40] Caller 29 (Charlie):  
-You're being violated by the government. Yes, sir. Do you understand that when you talk about the people who work for the government, I work for the government. I work for the.
+You're being violated by the government.
+
+[02:23:43] Caller 27 (Jay):  
+Yes, sir.
+
+[02:23:43] Caller 29 (Charlie):  
+Do you understand that when you talk about the people who work for the government, I work for the government? I work for the-
 
 [02:23:49] Caller 27 (Jay):  
 Sir, what I understand is that I understand that every person in this in the United States of America is allowed to own whatever kind of firearm they want to own.
