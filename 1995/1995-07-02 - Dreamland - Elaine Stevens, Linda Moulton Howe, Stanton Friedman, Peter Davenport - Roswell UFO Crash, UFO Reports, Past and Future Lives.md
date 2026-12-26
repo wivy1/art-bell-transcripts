@@ -1492,7 +1492,7 @@ Very good movie. I was going to talk about this past life regression. I've done 
 Oh, you know, here we go. Now, see, this is a perfect example of what I was just talking about: an African chief, not, not, not one of the tribe, but the chief with 300 wives. Yeah. Now, to me, this sounds more like fantasy than it does a real past life.
 
 [01:40:25] Caller 6:  
-Could I say one thing though, Arthur? I had seen this a year before when I was out in California, and I went to a man in Bombay, and I, I never said anything to this man before. He was a Hindu, yeah, and he said exactly the same thing. That that was the interesting part of this.
+Could I say one thing though, Arthur? I had seen this a year before when I was out in California, and I went to a man in Bombay, and I never said anything to this man before. He was a Hindu, yeah, and he said exactly the same thing. That that was the interesting part of this.
 
 [01:40:39] Art Bell:  
 That is interesting.

@@ -212,7 +212,7 @@ Well, there's a limit to allowing. They let things go so far, and they know that
 All right. Do you know any of those ways? Do you know anything they're doing?
 
 [00:25:39] James Gilliland:  
-Oh, they're doing many things. I think I sent you an article about Chernobyl, where one of the ships flew over Chernobyl and and beamed a ray down right on right on the reactor that was melting down, and all the Geiger counters and everything went way down after that happened. So that's one experience they've been doing, mitigating a lot of the pollution here. They're assisting us in certain ways, but that the more they work and try to assist us, that we actually put ten times more out. So
+Oh, they're doing many things. I think I sent you an article about Chernobyl, where one of the ships flew over Chernobyl and beamed a ray down right on right on the reactor that was melting down, and all the Geiger counters and everything went way down after that happened. So that's one experience they've been doing, mitigating a lot of the pollution here. They're assisting us in certain ways, but that the more they work and try to assist us, that we actually put ten times more out. So
 
 [00:26:08] Art Bell:  
 I didn't have time to go into it tonight, but I've got an article here on Chernobyl, and incredibly, not only are trees and plants returning, but animals and wildlife is in fact abundant because they've chosen, of course, not to build for the most part in that area. There are a few really hardcore cases that remain around Chernobyl, but for the most part, it's going back to the wild. And I really mean the area around Chernobyl has gone back to the wild with trees, plants, and animals. It's amazing.
@@ -530,7 +530,7 @@ Doing a you know so many people have cell phones now, Bart, that I would say 70%
 That's right. You think about that, Art. All the different services available and how those manufacturers and providers have to cut those fees down to the bone. Many of them go under, and I think that's why you're not seeing the bandwidth you'd like to see.
 
 [00:56:09] Art Bell:  
-I suppose, but you know, I for one would be willing to pay extra for a good connection, and I, I really think, Bart, that a lot of people would.
+I suppose, but you know, I for one would be willing to pay extra for a good connection, and I really think, Bart, that a lot of people would.
 
 [00:56:22] Bart Kosko:  
 Yeah, I think we'll get back to that premium service at some point, but I don't see it right now. Everything's headed towards the disposable, more inexpensive, have more cell phones than ever. Again, cheaper cell phone service. On the other hand, you have to admit, Art, it's quite reasonable the fee structure in cell phones now versus what it was say five years ago.
@@ -1180,7 +1180,7 @@ Yeah, as a fuzzy theorist, I get to use fuzzy terms like more than, or some woul
 Well, I guess what I'm saying is, an awful lot of cases become second degree instead of first degree because it's very difficult to prove. You know, you can talk about time elements. Oh, he had time to go and get his gun or something like that. But if they could really look at the brain, and maybe they wouldn't need an implant, Bart. It may be that that information remains stored in the brain. Well, if if they get access to it,
 
 [02:04:26] Bart Kosko:  
-That that could be, Art. But I think that's a little tougher sell that you get out of the memory trace. Let me also point out, though, many cases you what's called mitigate down. Here's an example where you fully intend to kill someone, and and do so is it murder? Well, what if it's the old case of finding catching your wife with another man? There you've got not just an aggravating circumstance, but adequate provocation. So you're going to have a kind of voluntary manslaughter. You know, there's a lot of factors like that. You would still have the intent, but that wouldn't be the key issue. It would be how upset you were. Did you have adequate time to cool off? Maybe you could get evidence on that too, and other objective factors outside of your brain.
+That that could be, Art. But I think that's a little tougher sell that you get out of the memory trace. Let me also point out, though, many cases you what's called mitigate down. Here's an example where you fully intend to kill someone, and do so is it murder? Well, what if it's the old case of finding catching your wife with another man? There you've got not just an aggravating circumstance, but adequate provocation. So you're going to have a kind of voluntary manslaughter. You know, there's a lot of factors like that. You would still have the intent, but that wouldn't be the key issue. It would be how upset you were. Did you have adequate time to cool off? Maybe you could get evidence on that too, and other objective factors outside of your brain.
 
 [02:05:05] Art Bell:  
 And then of course there's the question of even if the technical aspect becomes possible, doesn't that walk right into the Fourth Amendment? I mean, how can there be any more intrusive? And even the Fifth Amendment-that is to say, implicating yourself.

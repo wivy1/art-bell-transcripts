@@ -63,7 +63,7 @@ Yes, sir. And I'm an over-the-road truck driver. I don't get to listen to you ve
 That would have been a physicist.
 
 [00:22:55] Caller 1:  
-A physicist. Yes, sir. And if if you could be so kind as to describe it to me, I've talked to a couple of people and they've never heard of it before. And I understand Toyota is the one that's involved in it now.
+A physicist. Yes, sir. And if you could be so kind as to describe it to me, I've talked to a couple of people and they've never heard of it before. And I understand Toyota is the one that's involved in it now.
 
 [00:23:12] Art Bell:  
 I recall a guest. I have so many on. I'm sorry, but I recall a guest, yes, saying that I believe it was Wayne. As a matter of fact, I think it was Wayne Green who said that Toyota is doing a lot of research into cold fusion right now. Yes, uh huh.

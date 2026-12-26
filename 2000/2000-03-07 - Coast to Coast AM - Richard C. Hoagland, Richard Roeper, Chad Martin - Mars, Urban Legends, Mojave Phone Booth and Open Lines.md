@@ -57,7 +57,7 @@ Yeah, they're going to love this. All right, so it's Disney which uses Touchston
 Yep.
 
 [00:06:03] Art Bell:  
-All right. Huh. So here comes Mission to Mars and and the man behind it, De Palma.
+All right. Huh. So here comes Mission to Mars and the man behind it, De Palma.
 
 [00:06:12] Richard C. Hoagland:  
 Brian De Palma. Brian De Palma. Eminent director, you know, who's done all kinds of extraordinary, award winning, great films of our time, a giant in the field, as they say, but has never done a quote science fiction film, and maybe he hasn't done one now.
@@ -350,7 +350,7 @@ Yep. The Green Beret picture.
 Yeah, of course. Well, that was nothing but almost propaganda, really.
 
 [00:23:46] Richard C. Hoagland:  
-Well, and and they used to shoot on bases. They used to shoot, you know, I remember Jimmy Stewart on the B-52, the Strategic Air Command. I mean, all of these films. You have a major studio like Disney.
+Well, and they used to shoot on bases. They used to shoot, you know, I remember Jimmy Stewart on the B-52, the Strategic Air Command. I mean, all of these films. You have a major studio like Disney.
 
 [00:23:58] Art Bell:  
 Hueys at your disposal. I mean, whatever.
@@ -1166,7 +1166,7 @@ I think you see it very briefly, and apparently, you know, as you well know, the
 Did how did it make it to the final print then?
 
 [01:22:24] Richard Roeper:  
-Well, you know, sloppiness. Somebody did it there, and and really, people didn't notice it when the movie played in theaters. It was only when the movie was on video, and
+Well, you know, sloppiness. Somebody did it there, and really, people didn't notice it when the movie played in theaters. It was only when the movie was on video, and
 
 [01:22:33] Art Bell:  
 People could still frame it.
@@ -1565,7 +1565,7 @@ Then picked up, and they they they issue the apocalyptic story, and then they di
 Yeah, suddenly they're out of the car. Oh yeah, there's a lot of stories about that. Yeah, it's been. I just wonder if Richard's heard anything like that.
 
 [01:44:29] Richard Roeper:  
-I have, and and you know, in various neighborhoods, they give the ghost different names, and you know, sometimes refer to it as the vanishing hitchhiker. And yeah, again, you know, that's a tough one to really call an urban legend because I believe that things like that can absolutely happen. And I think you know, is it possible? Yeah, can you can any of us ever prove that it happened? No. And the only other thing is that it seems to have happened in so many different towns that you got to believe that in many cases it's just a local piece of folklore. It didn't really happen.
+I have, and you know, in various neighborhoods, they give the ghost different names, and you know, sometimes refer to it as the vanishing hitchhiker. And yeah, again, you know, that's a tough one to really call an urban legend because I believe that things like that can absolutely happen. And I think you know, is it possible? Yeah, can you can any of us ever prove that it happened? No. And the only other thing is that it seems to have happened in so many different towns that you got to believe that in many cases it's just a local piece of folklore. It didn't really happen.
 
 [01:44:58] Caller 3:  
 Yeah. Okay. Thanks.
@@ -1923,7 +1923,7 @@ What? Why?
 Gee, a million ways. Why do people call from all over the world? How do they even know to call this phone booth in the middle of nowhere?
 
 [02:01:42] Chad Martin:  
-I'm not really sure how fast, or I don't understand the how fast the phenomenon swept up, but it's only been recently starting to be appearing in magazines. I'll be out there camping, Art, for instance, and and one day I'll I have to take the phone off the hook at night to sleep, and I can't sleep.
+I'm not really sure how fast, or I don't understand the how fast the phenomenon swept up, but it's only been recently starting to be appearing in magazines. I'll be out there camping, Art, for instance, and one day I'll I have to take the phone off the hook at night to sleep, and I can't sleep.
 
 [02:01:58] Art Bell:  
 You're kidding.
@@ -2661,7 +2661,7 @@ Correct.
 Okay. Well, we'll have Keith get a link up to that.
 
 [02:32:13] Chad Martin:  
-And again, I'm going to be adding a lot more. I've got a short little three or four minute video. I take on three calls. One guy calls to order a pizza, and he's not joking, Art. He thinks he called a place to order a pizza, and and then I got took a call from Scotland and a call from France, and I got it on a little video.
+And again, I'm going to be adding a lot more. I've got a short little three or four minute video. I take on three calls. One guy calls to order a pizza, and he's not joking, Art. He thinks he called a place to order a pizza, and then I got took a call from Scotland and a call from France, and I got it on a little video.
 
 [02:32:30] Art Bell:  
 You have all this on video,
@@ -3325,7 +3325,7 @@ Well, he seems to keep keep regenerating or coming back to life. There, I was on
 Yeah,
 
 [03:02:50] Caller 17 (Dago Dave):  
-They were. I mean, he's been shot with a cannon, and and they found him burned, and he just keeps coming back. But they seem to speculate that he, the sightings are most often right before a large war. So I'm thinking recent would be like before the Gulf War.
+They were. I mean, he's been shot with a cannon, and they found him burned, and he just keeps coming back. But they seem to speculate that he, the sightings are most often right before a large war. So I'm thinking recent would be like before the Gulf War.
 
 [03:03:09] Art Bell:  
 Yeah.

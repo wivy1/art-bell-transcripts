@@ -80,7 +80,7 @@ No, yes, it sure would. Like, well, like the Christian Reconstruction movement, 
 So it's not really there.
 
 [00:12:03] Whitley Strieber:  
-It's not. This was a man who was a very, very unique, advanced thinker in terms of his Christianity. He did not believe that Christ rose from the dead, and and you can't point to a more a found a founding father who was more interested in Christianity. So these movements, dispensationalism, the raptureist movement, all of these extreme Christian reconstruction movements that are the Christian Reconstructionists are responsible for the fights about putting up the Ten Commandments in public places.
+It's not. This was a man who was a very, very unique, advanced thinker in terms of his Christianity. He did not believe that Christ rose from the dead, and you can't point to a more a found a founding father who was more interested in Christianity. So these movements, dispensationalism, the raptureist movement, all of these extreme Christian reconstruction movements that are the Christian Reconstructionists are responsible for the fights about putting up the Ten Commandments in public places.
 
 [00:12:41] Art Bell:  
 Yes.

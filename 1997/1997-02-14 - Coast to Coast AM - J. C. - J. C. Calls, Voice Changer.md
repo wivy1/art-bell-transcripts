@@ -203,7 +203,7 @@ You just-
 You mentioned some of the-
 
 [00:06:03] J. C.:  
-You just agree casually with some of the satanic stuff, and and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying?
+You just agree casually with some of the satanic stuff, and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying?
 
 [00:06:17] Caller 1 (Cynthia):  
 No, sir.

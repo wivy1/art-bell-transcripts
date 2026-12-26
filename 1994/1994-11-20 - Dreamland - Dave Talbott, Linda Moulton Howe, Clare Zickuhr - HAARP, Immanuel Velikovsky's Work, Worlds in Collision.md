@@ -812,7 +812,7 @@ Good evening.
 I had a question concerning Velikovsky's theory of reverse polarity. Was that? Did he allege it was caused by a large body moving close to the Earth?
 
 [01:18:11] Dave Talbott:  
-Yes, he did, as I recall, and I believe that he suggested that an electrical discharge passing between the comet Venus and the planet Earth was involved in a reversal of polarity, and and he he suggested also a tilting of the axis of the Earth. In fact, a tipping over of the Earth.
+Yes, he did, as I recall, and I believe that he suggested that an electrical discharge passing between the comet Venus and the planet Earth was involved in a reversal of polarity, and he he suggested also a tilting of the axis of the Earth. In fact, a tipping over of the Earth.
 
 [01:18:31] Caller 10 (Eugene):  
 Okay. Was this a phenomena caused by a large comet, or was it a potential scenario that could occur again? Did he predict it?

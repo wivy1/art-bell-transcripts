@@ -131,7 +131,7 @@ Well, I think most criminal lawyers have faced similar kinds of problems. The li
 Well, that was going to be the next question. In your heart, any any doubts, nagging doubts? Now,
 
 [00:18:37] Gerald Uelmen:  
-Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I I found myself persuaded by my assessment of O.J. the man. You know, in the course of representing him, I I concluded this man is not a sociopath and he's not a very good actor. And I think you'd have to believe he's one or the other to have performed according to the prosecution scenario.
+Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I found myself persuaded by my assessment of O.J. the man. You know, in the course of representing him, I concluded this man is not a sociopath and he's not a very good actor. And I think you'd have to believe he's one or the other to have performed according to the prosecution scenario.
 
 [00:19:15] Art Bell:  
 How close did the defense team come to putting O.J. Simpson on the stand?
@@ -205,7 +205,7 @@ Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symp
 The attorneys on your side were so very different. You took a very quiet academic approach, Shapiro, Bailey, very different. Barry Scheck, different again. Johnnie Cochran, yet different again. It is amazing to me that the defense team, with such differences in style, held together so well, seemingly.
 
 [00:28:47] Gerald Uelmen:  
-Well, you know that the difference in style, in part, reflected the different roles that that were assigned to everyone. I never addressed the jury. My role entirely was to write the motions and argue the motions with respect to what evidence would be admitted and kept out, and and to prepare the jury instructions and argue those. So you know the approach I took was the one that I believe would be most persuasive with the judge, whereas Cochran and Scheck had the task of persuading the jurors and getting them to come to together to be of one mind. And I thought the coordination of their closing argument was really the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
+Well, you know that the difference in style, in part, reflected the different roles that that were assigned to everyone. I never addressed the jury. My role entirely was to write the motions and argue the motions with respect to what evidence would be admitted and kept out, and to prepare the jury instructions and argue those. So you know the approach I took was the one that I believe would be most persuasive with the judge, whereas Cochran and Scheck had the task of persuading the jurors and getting them to come to together to be of one mind. And I thought the coordination of their closing argument was really the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
 
 [00:29:57] Art Bell:  
 All right. Well, again, the motion, though, to dismiss: were you surprised that did not succeed on the Fourth Amendment violation grounds?
@@ -1032,7 +1032,7 @@ Yeah, I get it out here in South Carolina, pretty loud and clear. Phew. And now 
 Yes, sir.
 
 [01:43:35] Caller 14 (Steve):  
-Steve. And I, I hadn't heard you much lately, but been I haven't worked nights much lately. But I, I tune in. I hear this thing, Chupacabra.
+Steve. And I, I hadn't heard you much lately, but been I haven't worked nights much lately. But I tune in. I hear this thing, Chupacabra.
 
 [01:43:46] Art Bell:  
 Yes,

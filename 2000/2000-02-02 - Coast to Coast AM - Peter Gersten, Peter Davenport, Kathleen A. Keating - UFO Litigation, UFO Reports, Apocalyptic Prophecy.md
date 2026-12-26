@@ -582,7 +582,7 @@ That's true, and he was he had such I don't know a plethora of information that 
 Yeah, I know.
 
 [00:42:05] Kathleen A. Keating:  
-So heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
+So heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
 
 [00:42:42] Art Bell:  
 I was I guess I can say this much. I was approached with some information that I took to Father Martin,
@@ -749,7 +749,7 @@ Right.
 With an apparent reference to that speed of time.
 
 [00:50:51] Kathleen A. Keating:  
-Right, and and you're seeing also that sometimes your days seem interminably slow. So it's kind of a dichotomy, but things are moving, and there's definitely a hand involved, actually, too. Both, well, one on either side of the line, and we're being pulled and pushed by forces that we can't see.
+Right, and you're seeing also that sometimes your days seem interminably slow. So it's kind of a dichotomy, but things are moving, and there's definitely a hand involved, actually, too. Both, well, one on either side of the line, and we're being pulled and pushed by forces that we can't see.
 
 [00:51:13] Art Bell:  
 You remain a traditional Catholic.
@@ -1662,7 +1662,7 @@ Right?
 Can't even imagine it, Kathleen.
 
 [01:40:59] Kathleen A. Keating:  
-No, you can't, and and that's the problem. I think people, you know, they hear about this warning and they think, well, it's just a spiritual thing, but there are physical things that you have to do to get through this, and God knows, praying would help. I think that that would help alleviate things. Prophets are talking about covering your windows, and once this warning starts at the pre-dawn time,
+No, you can't, and that's the problem. I think people, you know, they hear about this warning and they think, well, it's just a spiritual thing, but there are physical things that you have to do to get through this, and God knows, praying would help. I think that that would help alleviate things. Prophets are talking about covering your windows, and once this warning starts at the pre-dawn time,
 
 [01:41:24] Art Bell:  
 People want specifics. So let me read you what I've got, and since it's been right so far, let's see if Peter has it right. It says what to do for protection during the three three days. As soon as you perceive the disturbed signs of the very cold night, go inside, shut and lock all doors and windows, pull down the shades, keep doors and windows well covered. Go and stay away from doors and windows. Do not look out. Do not go outside for any reason. Do not talk to anyone outside. Anyone who looks or goes out will be will die immediately. The wrath of God is holy, and He does not want us to see it. 
@@ -2348,7 +2348,7 @@ You mean demonic revelation?
 No, either creative. revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
 
 [02:21:57] Kathleen A. Keating:  
-Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if if it's a chemical thing, you need to be working with a physician for that.
+Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if it's a chemical thing, you need to be working with a physician for that.
 
 [02:22:36] Art Bell:  
 Right, that makes sense. All right. Again, going back to the rapture for a second, if you are not raptured and you're one of the ones left down here,
@@ -2407,7 +2407,7 @@ I don't know what.
 Well, I mean, if we all believe the end's coming, it'll come.
 
 [02:25:12] Kathleen A. Keating:  
-How about we could put it off by all getting together and having positive thoughts that we start thinking of God? We all do it collectively, and and wham, it's put off, and life gets better.
+How about we could put it off by all getting together and having positive thoughts that we start thinking of God? We all do it collectively, and wham, it's put off, and life gets better.
 
 [02:25:23] Caller 8:  
 Why do we need God?
@@ -2676,7 +2676,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.

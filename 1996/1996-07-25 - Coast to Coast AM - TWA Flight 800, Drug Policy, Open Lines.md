@@ -2212,7 +2212,7 @@ Right.
 And the country absolutely went berserk.
 
 [01:59:31] Caller 29 (Josie):  
-But she wasn't elected. Now, if if Elizabeth is nominated as a qualified person to be a vice president, that's different.
+But she wasn't elected. Now, if Elizabeth is nominated as a qualified person to be a vice president, that's different.
 
 [01:59:38] Art Bell:  
 Then she'll be elected. I know, but but but the same thing would be tossed in their face.
@@ -2368,7 +2368,7 @@ Yeah.
 And that's one of the problems with the overcrowding just around the United States in general.
 
 [02:06:36] Art Bell:  
-No, there's no doubt about it. So I, I agree with the basic premise, but I still would kind of like to work around the Constitution, Bill of Rights, that sort of thing.
+No, there's no doubt about it. So I agree with the basic premise, but I still would kind of like to work around the Constitution, Bill of Rights, that sort of thing.
 
 [02:06:44] Caller 30 (Chris):  
 Oh yeah, yeah.
@@ -2708,7 +2708,7 @@ Okay. Well, what I'll do then, and I'd also like to fax you these pictures too.
 No, don't, don't fax them. If you're going to send them, send them by snail mail because my fax has a cutoff on three pages.
 
 [02:20:04] Caller 34 (Phil):  
-Okay, I'll go ahead and do that then. And if if you like the way these pictures look, then I would be happy to have you put them up on your web page.
+Okay, I'll go ahead and do that then. And if you like the way these pictures look, then I would be happy to have you put them up on your web page.
 
 [02:20:13] Art Bell:  
 All right, sir. Well, I'll await what Graham says. Some of the best minds in the world have gone to work on the problem of how the pyramids could have been built. And some of the best scientists with ramps at certain angles and so forth and so on have not figured it out. His idea sounds interesting. I'd like to see it run by somebody like Graham. West of the Rockies, you're on the air. Hi.

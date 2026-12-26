@@ -597,7 +597,7 @@ It all depends on where you live.
 Sure, but from a nationalistic point of view, uh huh, it would be pretty bad news.
 
 [01:17:51] Christina L. Hulbe:  
-That's certainly true. So, and and again, I mean, there are a lot of these processes that happen over many thousands of years, and we're having, you know, aside from climate warming and greenhouse gases, we're having big impacts. I teach a class called Global Environmental Change, and one of the things that we think about in that class is, you know, what the feedbacks are in the system, how what's happened in the past has led to the situation that we're in today, and one of the topics that we talked about recently was aquifers in the desert Southwest. So we know that the that communities that farms that have been in place for decades now in the Southwest. We look at irrigation projects in California and many places. The water that went into those aquifers was put there during the last glacial maximum, because the ice sheet in Canada diverted the jet stream further south. The desert Southwest was very moist.
+That's certainly true. So, and again, I mean, there are a lot of these processes that happen over many thousands of years, and we're having, you know, aside from climate warming and greenhouse gases, we're having big impacts. I teach a class called Global Environmental Change, and one of the things that we think about in that class is, you know, what the feedbacks are in the system, how what's happened in the past has led to the situation that we're in today, and one of the topics that we talked about recently was aquifers in the desert Southwest. So we know that the that communities that farms that have been in place for decades now in the Southwest. We look at irrigation projects in California and many places. The water that went into those aquifers was put there during the last glacial maximum, because the ice sheet in Canada diverted the jet stream further south. The desert Southwest was very moist.
 
 [01:19:06] Art Bell:  
 May I ask a personal question? I live in a little town, and that's where I'm speaking to you from now, called Pahrump, Nevada. And it's about 20 miles from Death Valley. And we are said to have the second largest underground aquifer in the country. It's amazing here. You can drill down 30 feet, and you begin to hit water.
@@ -717,7 +717,7 @@ Yes, he is.
 That's really not something that I'm qualified to answer. I know that the depth at which the thermocline occurs has a lot to do with the amount of solar radiation that the sea surface is getting.
 
 [01:32:14] Art Bell:  
-Yeah, and and that could be the physics question, perhaps that might ultimately answer this. That would be the activity on the sun.
+Yeah, and that could be the physics question, perhaps that might ultimately answer this. That would be the activity on the sun.
 
 [01:32:22] Christina L. Hulbe:  
 Well, so there are different. Again, we're going to get back to time scales. You know, we know that there are sunspots that give us decadal scale changes in the amount of energy that the sun is putting out. Or, well, the sunspots are a result of the changes. Those are pretty small scale. The kinds of changes that happen with solar radiation on long-term kind of climate cycle scales have to do with changes in Earth's orbit that occur periodically. So those are different different sorts of processes.
@@ -840,7 +840,7 @@ Yeah, you're thinking wheat futures.
 Wheat futures. Well, it's an amazing thing to be alive at a time when when all of this is occurring, and.
 
 [01:43:22] Christina L. Hulbe:  
-Yeah, and and something that folds into that is trying to make wise decisions. Is trying to be an informed consumer of the scientific information and making choices accordingly.
+Yeah, and something that folds into that is trying to make wise decisions. Is trying to be an informed consumer of the scientific information and making choices accordingly.
 
 [01:43:34] Art Bell:  
 Are you getting a lot of media contact about Larsen B?

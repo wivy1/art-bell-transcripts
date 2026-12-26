@@ -364,7 +364,7 @@ And it's being really dishonest. But so what's new?
 Yeah, that is in fact that's almost worth asking about too. I used to talk about politics, you know, a lot, and I was very involved and very much an activist. And it seems like in the last several years, maybe two or three years. All of a sudden, everything they're talking about in Washington, or most of what they're talking about in Washington, isn't or arguing about in Washington isn't even relevant to our lives. I mean, they're academic, I'm right, you're right, left, right arguments that just aren't relevant to our immediate lives anymore. And so, I kind of stopped talking about politics as much as I used to. It just is not important. I mean, it is important if they ever really did anything important.
 
 [00:30:34] Willie Nelson:  
-Yeah, if if the government acted and worked the way that we all thought it was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
+Yeah, if the government acted and worked the way that we all thought it was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
 
 [00:30:56] Art Bell:  
 Tell me something. This place you live in, this bus. Yeah. What's it like? I mean, it's home. It's home most of the year, right?
@@ -1104,7 +1104,7 @@ No, no, no. We're talking ever.
 Ever have I spent any time in jail? Well, sure.
 
 [01:04:22] Art Bell:  
-Yeah. because you do a lot of work, you know, for people who are in the joint, and I got to tell you, I get a lot of letters, man. I got so many. I have so many listeners who are in jail, federal institutions, local institutions, you name it. And and you go and you sing for them sometimes, don't you?
+Yeah. because you do a lot of work, you know, for people who are in the joint, and I got to tell you, I get a lot of letters, man. I got so many. I have so many listeners who are in jail, federal institutions, local institutions, you name it. And you go and you sing for them sometimes, don't you?
 
 [01:04:43] Willie Nelson:  
 Sure, I do. Well, you know, a lot of my friends and relatives are in there.
@@ -1272,7 +1272,7 @@ Willie.
 Yeah.
 
 [01:09:31] Caller 7:  
-You don't think the bottom would fall right out of the market for pot if if they allowed it nationwide, do you?
+You don't think the bottom would fall right out of the market for pot if they allowed it nationwide, do you?
 
 [01:09:39] Art Bell:  
 The bottom fall out?
@@ -1970,7 +1970,7 @@ Is that right? Hey, I want to. I'm going to switch topics on you real quick and 
 Yeah,
 
 [01:37:56] Art Bell:  
-In Idaho, and lately we've been getting these people arrested. We got the trial going on in Denver now. We've got militias. We've got people who are like taking matters into their own hands, and it scares the hell out of me. I've got this feeling that that if if we get the wrong spark at the wrong place at the wrong time, there's going to begin a cycle of violence in this country. It's going to turn us into another Belfast. And I thought I would ask you about this militia stuff and what's going on currently and what you feel about that.
+In Idaho, and lately we've been getting these people arrested. We got the trial going on in Denver now. We've got militias. We've got people who are like taking matters into their own hands, and it scares the hell out of me. I've got this feeling that that if we get the wrong spark at the wrong place at the wrong time, there's going to begin a cycle of violence in this country. It's going to turn us into another Belfast. And I thought I would ask you about this militia stuff and what's going on currently and what you feel about that.
 
 [01:38:32] Willie Nelson:  
 Well, personally, I feel like that if everybody gets out and votes against the people they don't like, then there won't be any need to get any guns and go shoot nobody.
@@ -2080,7 +2080,7 @@ Yeah, this is Gary from Richland, Washington.
 Yes, sir.
 
 [01:43:17] Caller 19 (Gary):  
-And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
+And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
@@ -2515,7 +2515,7 @@ Yeah.
 Yeah. If he's not a legend, what is you know? And
 
 [01:57:57] Willie Nelson:  
-It's the road. What's great about it is the road that I used to run up and down is when I was a kid, and I still go back there now and and hang out on the road and and just have a big time just knowing that hey, think that
+It's the road. What's great about it is the road that I used to run up and down is when I was a kid, and I still go back there now and hang out on the road and and just have a big time just knowing that hey, think that
 
 [01:58:10] Caller 25 (Don):  
 It's Willie Nelson Highway. Okay, and the other question was I don't know if it was a rumor or not, but I heard something about you at the White House or something taking a little break to go up and have a smoke on the roof or something.

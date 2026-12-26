@@ -487,7 +487,7 @@ Now, I- my position on it, and I've had it for a few days, is this guy is in his
 Well, I feel the same way, but the reason I'm not revealing his name is a very simple one. I promise not to. It was given to me in confidence, and for me to keep my position as an independent consultant, I have to keep confidences when they're given to me. If I violate one confidence, that's the end of my trust within the camera industry.
 
 [00:27:53] Art Bell:  
-I think that it's this man's own struggle. I'm sure he's struggling now with his conscience about whether or not he should come forward. But if he doesn't want to, I'm not going to out him, and I'm going to be a little upset with whoever does. Even given the importance of this story. Don't- I don't think we have any right to do that. I- I don't feel like that anyway. Okay, I would like you to take a few phone calls in the balance of this hour, if you wouldn't mind.
+I think that it's this man's own struggle. I'm sure he's struggling now with his conscience about whether or not he should come forward. But if he doesn't want to, I'm not going to out him, and I'm going to be a little upset with whoever does. Even given the importance of this story. Don't- I don't think we have any right to do that. I don't feel like that anyway. Okay, I would like you to take a few phone calls in the balance of this hour, if you wouldn't mind.
 
 [00:28:26] Bob Shell:  
 No problem.
@@ -2982,7 +2982,7 @@ It's, it's something that I- it's part of what I call the quickening.
 Yes, I know. I listen to you on a regular basis, so I agree with you. It's in the pattern of the quickening.
 
 [02:56:28] Art Bell:  
-Well, I, I feel for you. Are you going to keep calling for as long as you can? And
+Well, I feel for you. Are you going to keep calling for as long as you can? And
 
 [02:56:33] Caller 24 (Diana):  
 Oh, yeah. I- well, last night I- when I was calling my brother I called for about two and a half hours before I got through because the line would ring once and then it would say all circuits were busy.

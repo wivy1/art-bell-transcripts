@@ -2228,7 +2228,7 @@ But he talks about structures that are actually tiny little parts of neurons cal
 Wow.
 
 [03:11:01] Caller 15:  
-And, um, and store information. I think a lot of people nowadays, you know, in the days of computers, tend to think of neurons as a as kind of like bits of data, like kind of thinking along the lines of computer chips. But what most people don't realize is that even with the billions of neurons in our brains, if if say one neuron corresponded to one bit of information, we'd be able to store about four minutes of life.
+And, um, and store information. I think a lot of people nowadays, you know, in the days of computers, tend to think of neurons as a as kind of like bits of data, like kind of thinking along the lines of computer chips. But what most people don't realize is that even with the billions of neurons in our brains, if say one neuron corresponded to one bit of information, we'd be able to store about four minutes of life.
 
 [03:11:32] Art Bell:  
 Oh, that's interesting. So there's got to be more.
@@ -2399,7 +2399,7 @@ Hey, what kind of cigarettes does he smoke?
 Car—Carletons. Now stay on target here.
 
 [03:20:54] Caller 18:  
-Yeah. Yes, and I, I got a question for you because if you think about the diversity of life on Earth in general—
+Yeah. Yes, and I got a question for you because if you think about the diversity of life on Earth in general—
 
 [03:21:01] Art Bell:  
 Yes.

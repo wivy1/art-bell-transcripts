@@ -952,7 +952,7 @@ Ural.
 Ural. Yes, it's in Magnitogorsk, Chelyabinsk. Okay,
 
 [01:17:01] Caller 11 (Strangelove):  
-Well, Chelyabinsk is sort of like Los Alamos here, and there's only about 120 metric tons of plutonium that is weapons grade in this former Soviet Union, and can burn it in their BN-600 reactor, the fast reactor up in Beloyarsk, and they have plans to build more fast reactors. And in our country, the Clinton administration decided to cancel the integral fast reactor, which would have burned all the weapons plutonium in our country. I was wondering if if Yeltsin could have had the plant up and running last year, but the Duma was pressured by environmental groups and Greenpeace and all these other left wing organizations. Do you have any thoughts on that?
+Well, Chelyabinsk is sort of like Los Alamos here, and there's only about 120 metric tons of plutonium that is weapons grade in this former Soviet Union, and can burn it in their BN-600 reactor, the fast reactor up in Beloyarsk, and they have plans to build more fast reactors. And in our country, the Clinton administration decided to cancel the integral fast reactor, which would have burned all the weapons plutonium in our country. I was wondering if Yeltsin could have had the plant up and running last year, but the Duma was pressured by environmental groups and Greenpeace and all these other left wing organizations. Do you have any thoughts on that?
 
 [01:17:57] Luba Brezhneva:  
 Yeah, I'm not sure that Yeltsin really is able to solve this problem. First of all, in Russia we have a lot of material, nuclear materials, and it seems to me that we have only one way to create an international bulk of plutonium, as at least as a temporary solution of the task of elimination of all plutonium in the world. But I don't believe that Yeltsin really even tried to solve this problem because, first, it's cost very expensive. It's cost enormously expensive, and Russia doesn't have this money. Or even if they have this money, this money are in on the foreign accounts of the corrupt people.
@@ -1174,7 +1174,7 @@ Our country had that chance.
 Yeah, you know,
 
 [01:50:26] Art Bell:  
-Wait a minute, wait a minute, and he blew it. That's all there is to it. I was a big Perot supporter. I voted for Perot, even even after he quit like an idiot, and and then came back again. And that's where he blew it. You know, he was leading everybody. If he'd really had his act together, if he'd have been the right guy, he could have done it. That would have been the year.
+Wait a minute, wait a minute, and he blew it. That's all there is to it. I was a big Perot supporter. I voted for Perot, even even after he quit like an idiot, and then came back again. And that's where he blew it. You know, he was leading everybody. If he'd really had his act together, if he'd have been the right guy, he could have done it. That would have been the year.
 
 [01:50:51] Caller 15 (Joe):  
 Yeah, I agree. I agree totally. But I'm thinking that maybe not lost Perot, but some independent, somebody that's out there. Who? You know, I don't know who. They're out there. They're out there. They're the people with the money, and they're the people that are complaining. You know, hey, let's get somebody in there that isn't going to be, you know, tempted by special interests or, you know, these other groups, and can actually run the show. You know, I'm with you. He'll be, you know, for the Republicans, so the Democrats will be against him. Or if he's a Democrat, he won't have all the Republicans against him.
@@ -1195,7 +1195,7 @@ Boy, I'm really cynical tonight. You know what's going on over in Russia with th
 Yes.
 
 [01:53:05] Caller 16 (Nonpartisan Tim):  
-If that were to happen here, if if things were to get so bad that a lot of the American people were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
+If that were to happen here, if things were to get so bad that a lot of the American people were going hungry, we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
 
 [01:53:30] Art Bell:  
 If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.

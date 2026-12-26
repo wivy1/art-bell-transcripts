@@ -3602,7 +3602,7 @@ Hey, I have two things I'm really concerned with. First of all, all the military
 Yes.
 
 [03:00:37] Caller 42 (Italian Stallion):  
-And I feel that real strange, and I think it's been going on for a lot of years. And not only that, I think the our passenger airlines having the radar detection on them. I don't think the military aircraft would, you know, that the military would ever admit it, you know, unless we had those kind of instruments on the plane. And I'm just kind of wondering why is that happening all the time? And and and the the 800 flight, I think really, I really believe that it was shot down, and our government is denying the whole thing. I really, in my heart, believe that it was shot down. And
+And I feel that real strange, and I think it's been going on for a lot of years. And not only that, I think the our passenger airlines having the radar detection on them. I don't think the military aircraft would, you know, that the military would ever admit it, you know, unless we had those kind of instruments on the plane. And I'm just kind of wondering why is that happening all the time? And the the 800 flight, I think really, I really believe that it was shot down, and our government is denying the whole thing. I really, in my heart, believe that it was shot down. And
 
 [03:01:20] Art Bell:  
 Where do you think the proof of that is?

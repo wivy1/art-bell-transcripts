@@ -2144,7 +2144,7 @@ no natural predators.
 Yes.
 
 [03:09:38] Caller 19 (Jim):  
-Well, if if we were the ET, I mean, if you really think about it, the things that are happening today, that's kind of what the humans are doing to the Earth right now.
+Well, if we were the ET, I mean, if you really think about it, the things that are happening today, that's kind of what the humans are doing to the Earth right now.
 
 [03:09:46] Art Bell:  
 Maybe we are. Are you ready for this? An infestation.

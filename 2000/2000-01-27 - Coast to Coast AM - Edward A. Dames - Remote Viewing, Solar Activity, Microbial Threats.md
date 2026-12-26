@@ -657,7 +657,7 @@ It would be art, but we have not succeeded in remote viewing and in maintaining 
 In other words, I got you. In other words, you don't really see anything for them when they're gone. That's it. You don't see anything.
 
 [00:49:00] Edward A. Dames:  
-Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if if Jesus of Nazareth was resurrected, I, as an observer, as a remote viewer, as a professional, would not be able to determine because of the aforesaid, if that was the same essence that was that died three days prior.
+Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if Jesus of Nazareth was resurrected, I, as an observer, as a remote viewer, as a professional, would not be able to determine because of the aforesaid, if that was the same essence that was that died three days prior.
 
 [00:49:45] Art Bell:  
 Very interesting. We have some limitations. In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
@@ -792,7 +792,7 @@ Come on in and check out my map.
 That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
 
 [01:06:37] Art Bell:  
-Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that coming from that war room, Ed?
+Do you think what we are experiencing now on Earth with all of the changes and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that coming from that war room, Ed?
 
 [01:06:58] Edward A. Dames:  
 No, no, it's not. It's coming from outside, from a control system beyond this planet. One would think it is a natural, cyclic event, just a cyclic event, but it appears to be a modulated, orchestrated event from the control system.
@@ -932,7 +932,7 @@ In fact, I am leaving PSI TECH in the next few months. I'm stepping aside. My vi
 So in other words, you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
 
 [01:18:14] Edward A. Dames:  
-Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been made aware of what remote viewing is and training opportunities available to them. But I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in specialty areas.
+Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been made aware of what remote viewing is and training opportunities available to them. But I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and train people in specialty areas.
 
 [01:18:41] Art Bell:  
 Are you going to do this from Hawaii?
@@ -1027,7 +1027,7 @@ So in the scientific community, you don't talk about things like that. Those are
 Why
 
 [01:27:28] Edward A. Dames:  
-I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as as if the person who is praying facilitates or flips a switch somewhere if they're connected, and and facilitates this healing where angels become the engineers of the prayer, the effectors.
+I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as as if the person who is praying facilitates or flips a switch somewhere if they're connected, and facilitates this healing where angels become the engineers of the prayer, the effectors.
 
 [01:28:09] Art Bell:  
 Oh, that's really interesting. The only thing it brings up is really where you were a little while ago, and that is why one little girl's tumor would be taken by an angel, and so many other innocents, prayers, intense prayers of relatives, so many innocents die unaccountably.
@@ -1162,7 +1162,7 @@ Okay. Well, here's another one for you. Now, you remote viewed the latest Mars p
 Correct.
 
 [01:35:13] Art Bell:  
-This Mars probe, if if I understand correctly, was supposed it had a main section to it, and then two things that were going to be cast off from it,
+This Mars probe, if I understand correctly, was supposed it had a main section to it, and then two things that were going to be cast off from it,
 
 [01:35:23] Edward A. Dames:  
 Correct,
@@ -1503,7 +1503,7 @@ Okay, well you can go to my website, folks, and take a look for yourself. It's o
 [02:01:09] Edward A. Dames:  
 Well, unfortunately, I have not been out of the military and the military intelligence for that many years, and so I have a connection with some of those some atmospheric testing of some types that's classified. So I can't talk about it for that reason.
 
-But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
+But I invite any trained remote viewers, and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
 
 [02:02:14] Art Bell:  
 Bottom line is you are you're not allowed to talk about this. Simple as that.
@@ -1629,7 +1629,7 @@ Cursorily, yes, I have, and it looks like both. The answer is both. There was ev
 Yep. All right. East of the Rockies, you're on the air with Ed Dames. Hi.
 
 [02:10:44] Caller 9 (Bill):  
-Hi. Good morning, Major Dames. Good morning, Art. This is Bill from West Hartford, Connecticut, talking. Major Dames, I have a comment and two questions, please. I happen to be an atheist, a non-religious person, an atheist on religious matters, and I have two questions for you relating to remote viewing, as you reviewed remote viewed religious things. For example, I'll say this briefly. My comment: As an atheist, I can't for the life of me believe in things like God, the devil, the Ark of the Covenant, angels. In other words, in my view, if if there were a God, a so-called intelligent creator of some kind, that created this awesome, awesome cosmos, it would be more vast. God would be more vast compared to us than we are compared to a paramecium, meaning a bacterium.
+Hi. Good morning, Major Dames. Good morning, Art. This is Bill from West Hartford, Connecticut, talking. Major Dames, I have a comment and two questions, please. I happen to be an atheist, a non-religious person, an atheist on religious matters, and I have two questions for you relating to remote viewing, as you reviewed remote viewed religious things. For example, I'll say this briefly. My comment: As an atheist, I can't for the life of me believe in things like God, the devil, the Ark of the Covenant, angels. In other words, in my view, if there were a God, a so-called intelligent creator of some kind, that created this awesome, awesome cosmos, it would be more vast. God would be more vast compared to us than we are compared to a paramecium, meaning a bacterium.
 
 And in other words, if I can say one more comment, then I'll ask my first question. It seems to me that us humans would not be concerned if one or two bacterium went to the right in the test tube, then to the left, and to the right again, any more than the real God, if there is a God, would care if somebody says a bad word or swears or lies or cheats or cheats or murders. It seems like that if there were a real God, he or she or it, it would be would be interested in the whole cosmos as a whole, and we might be interested, for example, in the whole, all of the bacteria, if it would affect us. You see what I'm trying to say?
 

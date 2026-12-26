@@ -121,7 +121,7 @@ And what happens, of course, is actually, actually, the truth of the matter is t
 You know, like one of those Wile E. Coyote cartoons.
 
 [00:29:03] Art Bell:  
-Yeah, and and you know how stupid I was. I did it several times, figuring I just didn't have the right umbrella.
+Yeah, and you know how stupid I was. I did it several times, figuring I just didn't have the right umbrella.
 
 [00:29:08] Caller 2 (Shams):  
 Yeah,
@@ -486,7 +486,7 @@ That's right.
 And then it ended up that there were four planes, and they were, and they talked about a fifth plane.
 
 [00:41:38] Art Bell:  
-Well, yeah, the news, you know, when it breaks, they always get it wrong, and and so that that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But but where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
+Well, yeah, the news, you know, when it breaks, they always get it wrong, and so that that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But but where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
 
 [00:42:05] Caller 8 (Steve):  
 Well, here's what I keep coming back to. People talk about that these planes had to have help in order to topple those towers.

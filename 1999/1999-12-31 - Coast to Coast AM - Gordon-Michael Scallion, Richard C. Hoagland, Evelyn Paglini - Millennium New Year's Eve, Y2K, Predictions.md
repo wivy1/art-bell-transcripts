@@ -530,7 +530,7 @@ Well, that is not caused by global warming. I mean, I mean, it's just-it's just 
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
-That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
+That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will continue next year and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
 May 5th, 2000.
@@ -1006,7 +1006,7 @@ It is, and we're all on a ride right now. Can't you feel it? It's everywhere aro
 By the way, everybody, Gordon Michael Scallion's book, Notes from the Cosmos, is available. I would assume in stores and `Amazon.com` and all the usual places. Is that still true, Gordon?
 
 [02:09:23] Gordon-Michael Scallion:  
-It is true. And last year when I was on, all the stores, the Barnes and Nobles, everybody sold out. So this year they said that they were going to make sure they had them in in stock so they can get them to the air. And if if they're out of stock or they can't get it, they can always call my office and you know one of our staff would be happy to mail them out a copy.
+It is true. And last year when I was on, all the stores, the Barnes and Nobles, everybody sold out. So this year they said that they were going to make sure they had them in in stock so they can get them to the air. And if they're out of stock or they can't get it, they can always call my office and you know one of our staff would be happy to mail them out a copy.
 
 [02:09:45] Art Bell:  
 You want to give out that number?
@@ -1956,7 +1956,7 @@ You must have bought that before you left.
 I bought that in Florida. I was in West Palm Beach visiting family for Christmas, and it's an excellent book. Very interesting reading. Thank you very much. It
 
 [03:14:16] Art Bell:  
-Is, and then take care. From from Japan. All right. Well, listen here, everybody in the Mountain Time Zone. You got about I don't know about three minutes, and the new millennium is going to come roaring across the Rockies. That's my wife, and I I think she's getting in the picture. In a minute, let me ensure that she gets into the picture. There you are. All right, we just took one. That's Ramona. Kansas City? Are you kidding?
+Is, and then take care. From from Japan. All right. Well, listen here, everybody in the Mountain Time Zone. You got about I don't know about three minutes, and the new millennium is going to come roaring across the Rockies. That's my wife, and I think she's getting in the picture. In a minute, let me ensure that she gets into the picture. There you are. All right, we just took one. That's Ramona. Kansas City? Are you kidding?
 
 [03:14:49] Ramona Bell:  
 Yeah!
@@ -4343,7 +4343,7 @@ How were they? Where are you again?
 I'm in Bakersfield, California.
 
 [04:38:31] Art Bell:  
-Bakersfield, and and what were the stores like?
+Bakersfield, and what were the stores like?
 
 [04:38:34] Caller 35:  
 Crazy. People were buying bottled water by the cartfuls. There was no water. They were arguing. They were buying it right down to the individual bottles in the cases.

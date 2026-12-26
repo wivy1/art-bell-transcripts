@@ -1611,7 +1611,7 @@ Tuskegee.
 Yeah, I never knew about that until that day. But I'm puzzled that anybody that was involved with that isn't going to be brought to justice if there's anybody alive.
 
 [01:42:08] Art Bell:  
-Well, there are about eight survivors of it, sir. I- I have not heard of anybody being brought to justice.
+Well, there are about eight survivors of it, sir. I have not heard of anybody being brought to justice.
 
 [01:42:18] Caller 23 (Curtis):  
 Well, they sure are trying to find those old Nazis that are hiding out.

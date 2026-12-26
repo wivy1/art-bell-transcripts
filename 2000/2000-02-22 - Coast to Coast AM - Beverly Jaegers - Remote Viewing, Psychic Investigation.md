@@ -238,7 +238,7 @@ And if they were able to kill with the mind, then our CIA and NSA and whoever yo
 No, you don't. But then you also have to ask yourself whether that was a completely healthy frog. So there were a lot of unanswered questions left hanging about, and in the remote viewing community, military, in our group, it's a subject of discussion, but it's not anything that we're working on.
 
 [00:12:39] Art Bell:  
-See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the man in the moon, and and they'd be doing it today, and probably they are doing it today if it's real.
+See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the man in the moon, and they'd be doing it today, and probably they are doing it today if it's real.
 
 [00:13:07] Beverly Jaegers:  
 Well, it was real there. They said it was. That was the information coming in from the USSR at the time, and it was very intriguing. But I was really more interested in the remote viewing and other aspects of this.
@@ -1465,7 +1465,7 @@ I'm in Sacramento, California.
 Sacramento. All right.
 
 [01:25:16] Caller 1:  
-Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and and maybe how how to detect, you know, viruses and diseases and would it be beneficial for me to sort of use it as sort of something in my studies?
+Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and maybe how how to detect, you know, viruses and diseases and would it be beneficial for me to sort of use it as sort of something in my studies?
 
 [01:25:59] Art Bell:  
 As an adjunct, yes. Yeah,

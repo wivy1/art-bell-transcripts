@@ -2286,7 +2286,7 @@ Stuff that you had talked about.
 Yep.
 
 [02:37:42] Dannion Brinkley:  
-And I, I just kind of listened to that stuff. I had all the symptoms when I got back on that airplane and got here. It's like to kill me. It's what really made me start pushing to make sure I'm healthy and conscious and doing and looking at the energy bodies and really healing myself, like you're talking about this growth hormone, really doing it because chemtrails exist.
+And I just kind of listened to that stuff. I had all the symptoms when I got back on that airplane and got here. It's like to kill me. It's what really made me start pushing to make sure I'm healthy and conscious and doing and looking at the energy bodies and really healing myself, like you're talking about this growth hormone, really doing it because chemtrails exist.
 
 [02:38:04] Art Bell:  
 Dan, I'll tell you something else. The environment's in really serious trouble. Look at just in the last few days. You may not know about this, Alan. I noticed it a week ago because of my audience. We get on everything early here, but there was this foul yellow haze that descended on the entire western third of the United States. And at first, yeah, at first they ignored it. They didn't. They couldn't figure out what it was, or they wouldn't admit what it was. But now we have stories indicating that not only was it dust from Mongolia, but it was pollution from China. And I've got a story that says you might as well get used to it because it's going to keep coming and it's going to get much much worse.

@@ -439,7 +439,7 @@ Right now on that on something like where human decision, the vicissitudes of hu
 Yes.
 
 [00:55:37] Edward A. Dames:  
-It is easy to see the event for remote viewers. In fact, any any trained remote viewer can see this next use of a nuclear weapon, and and won't take long for even an intermediate skilled viewer to determine where that is.
+It is easy to see the event for remote viewers. In fact, any any trained remote viewer can see this next use of a nuclear weapon, and won't take long for even an intermediate skilled viewer to determine where that is.
 
 [00:55:51] Art Bell:  
 But you've been saying this so long, Ed. When do you suppose? I know that's the trick question, but how close are we getting?

@@ -1801,7 +1801,7 @@ Me too.
 Now, the heroin addicts, let them sign up with a doctor. Let's see their work record.
 
 [02:49:17] Art Bell:  
-Well, that's that's not going to work. Well, if if the object in decriminalizing drugs or deregulating, getting rid of the laws, is to stop the violence, right?
+Well, that's that's not going to work. Well, if the object in decriminalizing drugs or deregulating, getting rid of the laws, is to stop the violence, right?
 
 [02:49:31] Caller 20:  
 Right.

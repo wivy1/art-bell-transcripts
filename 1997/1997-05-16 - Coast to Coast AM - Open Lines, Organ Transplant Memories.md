@@ -1188,7 +1188,7 @@ That's fine.
 That is, if the soul has to leave the body in order for the body to die, wouldn't it remain if a major part of that body was still alive, especially major organs like the heart and lungs?
 
 [01:16:31] Art Bell:  
-Well, that's of course the horrific question you would ask, but and and I'm asking it. I don't know. I don't have that answer. But if if so, then we have a teenage boy trapped inside a 57-year-old woman.
+Well, that's of course the horrific question you would ask, but and and I'm asking it. I don't know. I don't have that answer. But if so, then we have a teenage boy trapped inside a 57-year-old woman.
 
 [01:16:45] Caller 16 (Rebecca):  
 Well, it seems from the experiences that she related that this has been a positive thing for her.

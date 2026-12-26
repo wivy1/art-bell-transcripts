@@ -330,7 +330,7 @@ Immediately seeing him hit the ground.
 You thought he was dead?
 
 [00:13:21] Mike Rogers:  
-Well, he looked dead flying through the air, and he sure looked dead when he hit the ground on his back. He didn't- didn't even flinch, didn't make a motion when he hit the ground. Stuff rolled up around him, and- and we were- we were headed down the road.
+Well, he looked dead flying through the air, and he sure looked dead when he hit the ground on his back. He didn't- didn't even flinch, didn't make a motion when he hit the ground. Stuff rolled up around him, and we were- we were headed down the road.
 
 [00:13:33] Art Bell:  
 I can imagine you were, and you say it was almost immediate. You didn't want to end up like you thought he was.
@@ -339,7 +339,7 @@ I can imagine you were, and you say it was almost immediate. You didn't want to 
 Right, it was a panic situation.
 
 [00:13:42] Art Bell:  
-All right, so then they showed the truck just careening down this road. I- I don't know. How fast were you guys going? Do you remember?
+All right, so then they showed the truck just careening down this road. I don't know. How fast were you guys going? Do you remember?
 
 [00:13:50] Mike Rogers:  
 If they could have actually taken footage of that truck going down the road, it would have looked almost exactly like it did on- in the movie.
@@ -642,7 +642,7 @@ It was like, you know, Ken says, "I'm going to call him, and I'm going to tell h
 Well, you had to know one of the places, places those chips were going to fall was in the murder column. In other words, they were going to suspect this because of the nature of the story. There was no way not to.
 
 [00:31:03] Mike Rogers:  
-At the time, we, you know, I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if if we told them about the UFO.
+At the time, we, you know, I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if we told them about the UFO.
 
 [00:31:37] Art Bell:  
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some resentment that Mike and company didn't stay there and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
@@ -722,7 +722,7 @@ Four days' worth of searching altogether.
 How many men were involved in that?
 
 [00:35:15] Mike Rogers:  
-Oh, gosh, fifty to a hundred. I don't know how many. I'd just be taking guesses. I don't think anybody knows that actual figure. But it eventually involved aircraft and and helicopters, helicopters and dogs. And you know what's funny about the search? The one thing that I always bring up about it that the movie never showed is that this search was so thorough that these guys would come back from a jog out and around with their hands full of debris that they had found in the woods.
+Oh, gosh, fifty to a hundred. I don't know how many. I'd just be taking guesses. I don't think anybody knows that actual figure. But it eventually involved aircraft and helicopters, helicopters and dogs. And you know what's funny about the search? The one thing that I always bring up about it that the movie never showed is that this search was so thorough that these guys would come back from a jog out and around with their hands full of debris that they had found in the woods.
 
 Everything from pop tops to beer cans to old oil bottles. You name it. Old pieces of logging equipment. You know pieces of cable and whatnot.
 
@@ -1290,7 +1290,7 @@ Oh, in the movie, of course, it showed this really weird membrane-like stuff bei
 Yeah. Apparently, I just went out real quick, and the next thing I knew, I was waking up on the roadway outside the town nearest where this happened.
 
 [01:04:26] Art Bell:  
-Okay, that's something they never showed. They, they showed you at a sort of a gas station, store-type affair, all curled up and naked, and, and wet, I might add.
+Okay, that's something they never showed. They, they showed you at a sort of a gas station, store-type affair, all curled up and naked, and wet, I might add.
 
 [01:04:39] Travis Walton:  
 So it wasn't raining, and I was dressed. But, you know, I looked around after the craft left, and, and, and, you know, figured out where I was.
@@ -1392,7 +1392,7 @@ Here and there.
 If you were to guess, and I know it is just speculation, but again, you, you think it was just all sort of happenstance? Do you have any guesses about what they did with you for that time?
 
 [01:08:45] Travis Walton:  
-Well, it- for a long time it was just something that, you know, there was just a- it was like there was just a fragment of things, and, and you couldn't- didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time.
+Well, it- for a long time it was just something that, you know, there was just a- it was like there was just a fragment of things, and you couldn't- didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time.
 
 So I just sort of put it out of my mind and tried to get on with my life and live as normal a life as possible, not just constantly delve into it.
 

@@ -1661,7 +1661,7 @@ Well, you know, another one said, "If nominated, I won't run. If elected, I won'
 That's right.
 
 [02:17:52] Caller 9:  
-My staff that we've put together for you is-we realize that there is a possibility that you can save America from the your talk show. I'm convinced that if if America is spared from going down the drain like all other great nations, it'll be the conservative talk show host that saves this country. So keep up the good work.
+My staff that we've put together for you is-we realize that there is a possibility that you can save America from the your talk show. I'm convinced that if America is spared from going down the drain like all other great nations, it'll be the conservative talk show host that saves this country. So keep up the good work.
 
 [02:18:14] Art Bell:  
 Thank you.

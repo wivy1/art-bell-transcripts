@@ -1496,7 +1496,7 @@ And I had a curious thought. What would it be like to have somebody on there pre
 Well, I've had boy, I've had people on just about every single denomination you can imagine. I may have missed a few. What do you mean?
 
 [02:16:08] Caller 6 (Brad):  
-Well, there are there's like the Nag Hammadi texts and literally a book called the Other Gospels, a non-canonical gospel text. Okay, and I've never heard anyone cover that anywhere. Maybe I've just missed it on your program. I was sure that you might have covered something like that, but I, I wasn't sure, so I figured I'd better call.
+Well, there are there's like the Nag Hammadi texts and literally a book called the Other Gospels, a non-canonical gospel text. Okay, and I've never heard anyone cover that anywhere. Maybe I've just missed it on your program. I was sure that you might have covered something like that, but I wasn't sure, so I figured I'd better call.
 
 [02:16:40] Art Bell:  
 Well, what's the difference, if you don't mind, between what we're most of us are taught and what you are talking about right now? What's the big difference?

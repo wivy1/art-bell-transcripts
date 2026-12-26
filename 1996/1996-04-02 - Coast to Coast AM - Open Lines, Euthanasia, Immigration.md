@@ -270,7 +270,7 @@ Yeah, I have a question on the man from NASA's Richard.
 A Richard Hoagland.
 
 [00:33:11] Caller 3:  
-Yeah, I I heard a tape of the program you did with him when he announced the press conference, and I haven't heard your program since. I was wondering.
+Yeah, I heard a tape of the program you did with him when he announced the press conference, and I haven't heard your program since. I was wondering.
 
 [00:33:20] Art Bell:  
 Oh, my sir, there's been about a thousand miles of water under the bridge since then. What I would suggest to you, we have the photographs on our website, so you can get them there and take a look, or you can wait and see them in our newsletter where they're going to be published. One of the two.
@@ -1270,7 +1270,7 @@ Yes.
 He had said-I found out on the news late tonight that they had said that they're gonna. They're demanding about just letting them out. They said that they're either gonna go ahead and castrate him, or they're gonna send him off to a halfway house far away from Houston.
 
 [01:21:46] Art Bell:  
-Well, it's a problem, no matter how you look at it. I, I don't know what they're going to do. Keep a-somebody just said your governor said he's going to put a 24-hour guard on the guy. Is that right?
+Well, it's a problem, no matter how you look at it. I don't know what they're going to do. Keep a-somebody just said your governor said he's going to put a 24-hour guard on the guy. Is that right?
 
 [01:21:59] Caller 16 (Scott):  
 I haven't heard too much about that. I do know he was saying something about the indeterminate sentencing and all that about how long it takes them to keep it in.

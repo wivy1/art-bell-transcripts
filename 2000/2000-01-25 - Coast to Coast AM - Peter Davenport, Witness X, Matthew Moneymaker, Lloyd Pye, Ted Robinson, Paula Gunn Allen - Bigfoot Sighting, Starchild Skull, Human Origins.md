@@ -1388,7 +1388,7 @@ Where they did adding the soft tissues to see what the face would look like.
 Right.
 
 [01:46:18] Ted Robinson:  
-He's the one that developed that technique. Now the problem that we have here is that they do that by determining the average depth of tissue over a particular bony prominence. And we don't know whether this follows the usual formula, and one suspects that it might not. However, you know Lloyd has done some work in that area, and I, you know, I think you know he may want to talk about it. I, I personally wasn't terribly impressed with some of the work that was done.
+He's the one that developed that technique. Now the problem that we have here is that they do that by determining the average depth of tissue over a particular bony prominence. And we don't know whether this follows the usual formula, and one suspects that it might not. However, you know Lloyd has done some work in that area, and I, you know, I think you know he may want to talk about it. I personally wasn't terribly impressed with some of the work that was done.
 
 [01:46:53] Art Bell:  
 All right. In other words, you would have to know more about the species in question to be able to accurately
@@ -1715,7 +1715,7 @@ Well, the whole point of bringing her on was to show that these stories of alien
 It's not acknowledged certainly by the mainstream archaeologists in the world or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless there was something to it?
 
 [02:18:18] Lloyd Pye:  
-Right, and and having the reality of the myth emphasized in the way that we're trying to do it, I would think lends support to the idea that what we might have is actually the skull of one of of a true hybrid, of a hybrid of one of these unions that are talked about and talked about and talked about again throughout history in all cultures. And here we have the possibility of true, genuine evidence of that occurring.
+Right, and having the reality of the myth emphasized in the way that we're trying to do it, I would think lends support to the idea that what we might have is actually the skull of one of of a true hybrid, of a hybrid of one of these unions that are talked about and talked about and talked about again throughout history in all cultures. And here we have the possibility of true, genuine evidence of that occurring.
 
 [02:18:45] Art Bell:  
 And that's what hit you, Doctor Allen, when you saw those photographs.
@@ -1862,7 +1862,7 @@ The final genetic testing,
 Right?
 
 [02:26:35] Art Bell:  
-If they examine this, and I would expect they would want to, and and consider there to be a strong enough possibility to justify spending that kind of money,
+If they examine this, and I would expect they would want to, and consider there to be a strong enough possibility to justify spending that kind of money,
 
 [02:26:44] Lloyd Pye:  
 Right?
@@ -1933,7 +1933,7 @@ Yes. I have trouble accepting that hypothesis that something of extraterrestrial
 Well, now wait a minute, caller. If this being, whatever you want to call it, was half human and half something else, why would you not expect to see at least half human genetic structure?
 
 [02:29:51] Caller 1 (Calvin):  
-Well, because well, if if you study your genetics, you know interspecies breeding doesn't work. So therefore, you have to be extremely closely related for a successful union to occur. That's right. Now, now, all life on Earth shares common genetic heritage because, according to the current theory of evolution, we all descended from one primordial, whatever it was. That life on Earth was a random anomalous genetic accident. If you take the purely scientific point of view, that's why we all share some sort of common genetic heritage. I find it difficult to accept that something that came from another planet, an extraterrestrial origin, would show identifiable DNA. That's the only difficulty I'm having.
+Well, because well, if you study your genetics, you know interspecies breeding doesn't work. So therefore, you have to be extremely closely related for a successful union to occur. That's right. Now, now, all life on Earth shares common genetic heritage because, according to the current theory of evolution, we all descended from one primordial, whatever it was. That life on Earth was a random anomalous genetic accident. If you take the purely scientific point of view, that's why we all share some sort of common genetic heritage. I find it difficult to accept that something that came from another planet, an extraterrestrial origin, would show identifiable DNA. That's the only difficulty I'm having.
 
 [02:30:40] Art Bell:  
 Well, once again, though, please bear with me when I say why would it surprise you to find common genetic structure if it's half human?

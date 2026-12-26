@@ -3512,7 +3512,7 @@ Because okay, now here's the other thing. it it wasn't okay. Hey, the what I was
 Yes.
 
 [03:25:26] Caller 37:  
-But there was something that I could feel. I can't. I don't know how to say it. Was playing with me. It wasn't mechanical. It wasn't machine. There was a pattern to it, but it wasn't. It was almost like, and I just wanted to know if if free form energy or anything like that could have a consciousness, like if someone had lived in the house or had died or anything weird like that.
+But there was something that I could feel. I can't. I don't know how to say it. Was playing with me. It wasn't mechanical. It wasn't machine. There was a pattern to it, but it wasn't. It was almost like, and I just wanted to know if free form energy or anything like that could have a consciousness, like if someone had lived in the house or had died or anything weird like that.
 
 [03:25:50] Art Bell:  
 Of course.

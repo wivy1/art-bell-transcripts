@@ -1148,7 +1148,7 @@ Oh, yes.
 So not all so conservative up here, or you know, but in 1979, I used to work for an oil company Fort St. John, B.C. And basically, there was a lot of natural gas fields that weren't on the books. So whatever that company, however, it was in their books, you know, it did not show as good fields. They were classed as dead fields, but
 
 [01:22:32] Art Bell:  
-Well, you know, we were kind of talking about this a little bit earlier. Domestic supplies, whatever the U.S. has left in the ground, we did peak. We've gone past peak oil, like in 1970, but we still got a fair amount of oil in the ground. I'm all in favor of leaving it there, and and yours too, pretty much leaving it there and using up other oil around the world.
+Well, you know, we were kind of talking about this a little bit earlier. Domestic supplies, whatever the U.S. has left in the ground, we did peak. We've gone past peak oil, like in 1970, but we still got a fair amount of oil in the ground. I'm all in favor of leaving it there, and yours too, pretty much leaving it there and using up other oil around the world.
 
 [01:22:52] Caller 15:  
 No, that sounds good to me.

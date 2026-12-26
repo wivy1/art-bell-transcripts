@@ -1310,7 +1310,7 @@ Yeah, there's there's actually there's a lot of information about technical info
 That's right.
 
 [00:53:20] David Anderson:  
-There's foundation in these stories absolutely, and and one thing I've learned is that it's worthwhile to listen and to study and for everybody to make their own assessment, but don't close your mind to it because there is scientific plausibility in a lot of these.
+There's foundation in these stories absolutely, and one thing I've learned is that it's worthwhile to listen and to study and for everybody to make their own assessment, but don't close your mind to it because there is scientific plausibility in a lot of these.
 
 [00:53:35] Art Bell:  
 All right. So a time warp field generator. You have these. You've built them. You're using them, right?
@@ -1922,7 +1922,7 @@ Well, it is. What's interesting? It is very, very tempting to us. First off, we 
 So you don't feel you have sufficient control of it yet.
 
 [01:43:42] David Anderson:  
-That's one. That's one. First off, I want to understand it better, and so does everybody on my team. Second off, we already have enough attention in different groups who think that we as a human race should not be experimenting with time, just like with genetics and cloning and and nuclear power. Even even though that's an older story, there are groups that protest if we moved on to vertebrate animal testing without.
+That's one. That's one. First off, I want to understand it better, and so does everybody on my team. Second off, we already have enough attention in different groups who think that we as a human race should not be experimenting with time, just like with genetics and cloning and nuclear power. Even even though that's an older story, there are groups that protest if we moved on to vertebrate animal testing without.
 
 [01:44:09] Art Bell:  
 Yeah, I know you'd be in trouble.

@@ -2504,7 +2504,7 @@ Right, thank you very much for your call. Wildcard line, you're on the air with 
 Hi, Robert. I wanted to ask you a little bit about the Inipi lodge. I have been exposed to the Inipi lodge through Lakota Sioux people that I have met, and I'm not sure if what's going on and the teachings that I'm being taught are true Native American, and I'm a little concerned about it. I'm wondering about the ceremonies when they perform the ceremonies, the bringing of spirits in, and the man that pours the water, the pipe carrier, was saying that the spirits were speaking through him. And I'm wondering if this is how these ceremonies are done.
 
 [04:45:57] Robert Ghost Wolf:  
-Well, remember something I said a little earlier: is we have to internalize. We have to come through the heart rather than through the head. Right. And when you come through the heart, when you walk into a situation, if it doesn't feel good, you shouldn't be there. And if if you're going to any ceremony by anybody, I don't care whether they're a Native American or a Tibetan or they're a Hindu, or if if you're in a ceremony and there's a feeling of manipulation, well then there's something that's not in balance there.
+Well, remember something I said a little earlier: is we have to internalize. We have to come through the heart rather than through the head. Right. And when you come through the heart, when you walk into a situation, if it doesn't feel good, you shouldn't be there. And if you're going to any ceremony by anybody, I don't care whether they're a Native American or a Tibetan or they're a Hindu, or if you're in a ceremony and there's a feeling of manipulation, well then there's something that's not in balance there.
 
 [04:46:28] Caller 25:  
 Right.

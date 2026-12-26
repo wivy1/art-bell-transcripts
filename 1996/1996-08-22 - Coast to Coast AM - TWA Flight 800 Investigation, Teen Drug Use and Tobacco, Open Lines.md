@@ -874,7 +874,7 @@ Because I've seen a lot of their friends go through it.
 How do you fit in?
 
 [01:16:53] Caller 13:  
-How do I fit in? Because they talk to me along other paths, like that. If they like, if they need help, if if they know that they're in troubles with the drugs, like that, you know, and they want to stop, they talk to me, and I counsel them and try to
+How do I fit in? Because they talk to me along other paths, like that. If they like, if they need help, if they know that they're in troubles with the drugs, like that, you know, and they want to stop, they talk to me, and I counsel them and try to
 
 [01:17:08] Art Bell:  
 Try to help them. That that's very interesting. I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I can certainly allow for that. I would like to hear from others. But generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.

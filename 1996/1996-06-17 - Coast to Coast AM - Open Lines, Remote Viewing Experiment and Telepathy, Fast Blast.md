@@ -2641,7 +2641,7 @@ But I had two quick things number one is do you think maybe sometime in the not 
 Yeah.
 
 [02:00:26] Caller 39 (Dan):  
-I really I love those. They're a lot of fun, and and we've been we've been covering a lot of serious stuff lately. The shows have been great. I just thought maybe a little comic relief would be fun. And
+I really I love those. They're a lot of fun, and we've been we've been covering a lot of serious stuff lately. The shows have been great. I just thought maybe a little comic relief would be fun. And
 
 [02:00:36] Art Bell:  
 Comic relief. Hey, how about that first lady?

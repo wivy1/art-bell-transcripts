@@ -1454,7 +1454,7 @@ And I have a couple of questions and something that's well, okay. First question
 Well, again, see if you got to the point where the gain was more than natural, that was the temptation, and that's where the balance must step in, and you must stop, or you must get into a humanitarian aspect where you are going to use that which you have gained in order to benefit others, because you've already acquired all you need.
 
 [02:26:05] Caller 9:  
-And also, you were speaking of the abyss. This isn't something that I've accepted much of my whole life, but when I was younger, and when even when I was a child, I would see, you know, I could be playing in the yard, and I would see an abyss open before me, and I, I would be scared away from entering it, or I had to make the decision of whether I would go into it or not, and not until I think I was in my late twenties did I feel that I was personally strong enough to enter upon there, and there's a lot of information that you're instantly made aware of. That's kind of not so much scary. It's not scary at the time. I mean, you feel-
+And also, you were speaking of the abyss. This isn't something that I've accepted much of my whole life, but when I was younger, and when even when I was a child, I would see, you know, I could be playing in the yard, and I would see an abyss open before me, and I would be scared away from entering it, or I had to make the decision of whether I would go into it or not, and not until I think I was in my late twenties did I feel that I was personally strong enough to enter upon there, and there's a lot of information that you're instantly made aware of. That's kind of not so much scary. It's not scary at the time. I mean, you feel-
 
 [02:27:11] Evelyn Paglini:  
 It's overwhelming.

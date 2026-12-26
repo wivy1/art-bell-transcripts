@@ -2406,7 +2406,7 @@ In other words, why would we leave the face on Mars for us to be for us to find?
 Well, that was not for us to find. The face on Mars, if you listen to what the doctor said, he believes was put there as an artifact to be seen by from the planet. And Mars was at that time a moon of that planet, and they put it there for their own edification, kind of like we would put up a statue.
 
 [03:19:49] Caller 19 (Steve):  
-Well, it just. I mean, it seems to me that if if we are descendants, why didn't we? Why haven't we left anything here for us to find? In the sense of any artifacts, Any
+Well, it just. I mean, it seems to me that if we are descendants, why didn't we? Why haven't we left anything here for us to find? In the sense of any artifacts, Any
 
 [03:20:00] Art Bell:  
 Well, we are we are descendants, so there might not have been any artifacts. In other words, Earth may have been seeded with virtually two of each.

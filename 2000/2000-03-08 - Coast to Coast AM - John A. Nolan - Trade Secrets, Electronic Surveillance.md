@@ -1230,7 +1230,7 @@ Absolutely. Today, we undertook two new projects in Eastern Europe. One in the C
 Really?
 
 [01:13:44] John A. Nolan:  
-Oh, absolutely. We have a group of folks that have offices in Kiev, and and Moscow who are former KGB and GRU guys, and we meet them now. We've got a kind of-
+Oh, absolutely. We have a group of folks that have offices in Kiev, and Moscow who are former KGB and GRU guys, and we meet them now. We've got a kind of-
 
 [01:13:56] Art Bell:  
 So, in other words, we all know that Russia is falling apart,
@@ -2217,7 +2217,7 @@ Yes. You know, this really is not a good thing. You know, maybe it does some goo
 Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
-Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
+Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
 
 [01:58:29] Art Bell:  
 Nineteen eighty actually was a pretty good date, wasn't it?

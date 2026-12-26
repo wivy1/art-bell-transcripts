@@ -1174,7 +1174,7 @@ First-time caller, and I think I'm almost a fan of your show.
 Well, I'm glad.
 
 [02:17:37] Caller 8:  
-For Doctor Alexander, I'm actually the director of covert activities for Penn and Teller, and I heard you mention Penn Jillette earlier, and and and I just wanted to clarify exactly what that was about.
+For Doctor Alexander, I'm actually the director of covert activities for Penn and Teller, and I heard you mention Penn Jillette earlier, and I just wanted to clarify exactly what that was about.
 
 [02:17:54] John B. Alexander:  
 Oh, they were here this past week. I went to see them Sunday. I actually gave them my car. I talked to Penn after the show. He greets everybody leaving, or anybody who wants to talk to him. And so I asked if they would if they wanted to talk sometime. I would agree that it would be very interesting discussion. His response was that he would have to check it with Randi first. I assured him that Randi would know who I am.

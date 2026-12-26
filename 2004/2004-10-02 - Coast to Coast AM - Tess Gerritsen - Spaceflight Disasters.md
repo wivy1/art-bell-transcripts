@@ -1180,7 +1180,7 @@ Well, that's because it's far scarier than anthrax. Anthrax, you don't spread pe
 Huh. Good point.
 
 [01:34:25] Tess Gerritsen:  
-Yeah, and and certainly smallpox would go much further, much faster.
+Yeah, and certainly smallpox would go much further, much faster.
 
 [01:34:30] Art Bell:  
 Huh. On this program, I interview a lot of even physicians like yourself, some quite renowned, who are big believers in life after death, and they've purchased into these you know these stories that people tell who die and then experience something virtually on the other side.

@@ -248,7 +248,7 @@ Yes,
 Disturbing things to me. But I-but but I understand you were under the influence of J.C. Of course.
 
 [00:35:00] Caller 6 (Edna P. Pringle):  
-Yes, and and I have some good friends here in Woodstock, New York, who are looking out for me. But I was wondering that compound that you and George Noory live at in Pahrump. I was wondering if
+Yes, and I have some good friends here in Woodstock, New York, who are looking out for me. But I was wondering that compound that you and George Noory live at in Pahrump. I was wondering if
 
 [00:35:15] Art Bell:  
 No no no no no no no no George Noory does not live here.
@@ -1676,7 +1676,7 @@ Yes, I've heard the part about the manual. I used to know the name, but I can't 
 He makes a good point. It would be regarded probably as a fire, flickering orange, and so they might be the first responders. Interesting, that would be in the manual.
 
 [02:31:54] Tom Carey:  
-Yes, and I I did see that. I don't recall what the manual's called. I think it has some sort of acronym.
+Yes, and I did see that. I don't recall what the manual's called. I think it has some sort of acronym.
 
 [02:32:04] Art Bell:  
 I'm sure it does.

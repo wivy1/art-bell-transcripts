@@ -1161,7 +1161,7 @@ Oh no! The only one I know is from the the band, you know.
 Mhm. Oh, so you do know him?
 
 [01:04:43] Fred Bell:  
-Well, yeah, yeah. The the Grateful Dead people. Mhm. Yeah, yeah. I've met a few of those guys. I I worked a number of years with a band called the Moody Blues. So.
+Well, yeah, yeah. The the Grateful Dead people. Mhm. Yeah, yeah. I've met a few of those guys. I worked a number of years with a band called the Moody Blues. So.
 
 [01:04:53] Caller 1:  
 I see. But you never you never did any work with those, as far as you know. You were talking about musical instruments and the various places they can take you.

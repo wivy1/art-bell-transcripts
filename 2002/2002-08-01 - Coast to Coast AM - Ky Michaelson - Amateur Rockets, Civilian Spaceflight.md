@@ -1665,7 +1665,7 @@ Yeah, I'm a stunt coordinator now. You know, and oh,
 So you you set them up now?
 
 [01:59:07] Ky Michaelson:  
-Oh yeah. I mean, if I I mean if I was doing I mean I'll jump in a car and and you know I'm a pretty good driver still and you know, you talk about that fire gig we were talking about. We had a stunt man come up here to Minnesota that was going to drive a snowmobile through the ice and to reenact for oh boy, one of the shows, Rescue 911.
+Oh yeah. I mean, if I I mean if I was doing I mean I'll jump in a car and you know I'm a pretty good driver still and you know, you talk about that fire gig we were talking about. We had a stunt man come up here to Minnesota that was going to drive a snowmobile through the ice and to reenact for oh boy, one of the shows, Rescue 911.
 
 [01:59:31] Art Bell:  
 What do you mean through the ice?

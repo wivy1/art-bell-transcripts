@@ -2660,7 +2660,7 @@ And that's probably because there's a giant black hole down there. The evidence 
 Blown apart.
 
 [03:05:47] Seth Shostak:  
-And probably it is just blowing apart. But you know, if if you're of a sort of a an imaginative bent, maybe you could construct a scenario where this is a galaxy where some civilization is run amuck. I'm not suggesting that myself, but there are objects in the sky that are pretty dramatic, and that you know we don't always fully understand yet. But I always prefer the natural explanations myself.
+And probably it is just blowing apart. But you know, if you're of a sort of a an imaginative bent, maybe you could construct a scenario where this is a galaxy where some civilization is run amuck. I'm not suggesting that myself, but there are objects in the sky that are pretty dramatic, and that you know we don't always fully understand yet. But I always prefer the natural explanations myself.
 
 [03:06:10] Art Bell:  
 Uh huh. Well, obviously, he goes on to say at the end, if it could be, then it obviously puts the possibility of UFOs in certainly a different light.

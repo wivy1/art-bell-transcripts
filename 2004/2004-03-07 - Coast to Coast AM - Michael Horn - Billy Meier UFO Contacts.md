@@ -1529,7 +1529,7 @@ Michael, I don't care whether it's better or not. As the American spokesperson o
 You know, I can ask if they have them. I, it's like.
 
 [02:07:36] Art Bell:  
-Well, I'm sure you have. If you haven't, I, I wonder about you.
+Well, I'm sure you have. If you haven't, I wonder about you.
 
 [02:07:41] Michael Horn:  
 I'll tell you the truth. In my perspective,

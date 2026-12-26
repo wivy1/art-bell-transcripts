@@ -302,7 +302,7 @@ Yes, we're in that transition right now.
 How long will that last?
 
 [00:33:23] Elizabeth Clare Prophet:  
-Well, the age of Aquarius will be that 2,150-year period, just as Pisces had that same figure. And so we are entering Aquarius. Much of what is happening right now is Aquarian in nature, such as technology, such as computers, such as all kinds of advancements in medicine. Everywhere you look, fantastic leaps are taking place, and and and people are moving on to a tremendous ability in technology, which goes along with the age of Aquarius.
+Well, the age of Aquarius will be that 2,150-year period, just as Pisces had that same figure. And so we are entering Aquarius. Much of what is happening right now is Aquarian in nature, such as technology, such as computers, such as all kinds of advancements in medicine. Everywhere you look, fantastic leaps are taking place, and people are moving on to a tremendous ability in technology, which goes along with the age of Aquarius.
 
 [00:33:59] Art Bell:  
 Well, we certainly are moving rapidly.
@@ -1016,7 +1016,7 @@ You bet.
 And they have their their their private weapons, which I don't think is any of my business or anybody else's business.
 
 [01:32:27] Art Bell:  
-I couldn't agree with you more. And so then the guns that are possessed, not by your church, but by the individuals who are part of it, might conceivably be used if the worst occurred. If this change, and and and by the way, you may have heard at the beginning of the hour. And I want to ask you: Have you noted that whether it's a Native American, or a Catholic priest, or a prophet, or Elizabeth Clare Prophet, or so many, many others, through different venues and visions and avenues, they all you all seem to be saying about the same thing, and that is that we are rushing toward a change. So, are there other paths, Elizabeth, that are valid and see and are able to see the same things that you have been shown?
+I couldn't agree with you more. And so then the guns that are possessed, not by your church, but by the individuals who are part of it, might conceivably be used if the worst occurred. If this change, and by the way, you may have heard at the beginning of the hour. And I want to ask you: Have you noted that whether it's a Native American, or a Catholic priest, or a prophet, or Elizabeth Clare Prophet, or so many, many others, through different venues and visions and avenues, they all you all seem to be saying about the same thing, and that is that we are rushing toward a change. So, are there other paths, Elizabeth, that are valid and see and are able to see the same things that you have been shown?
 
 [01:33:26] Elizabeth Clare Prophet:  
 I think that the mystics of the world in every one of the major world religions have a deep contact with God, and I think that people in the outer circles of religion also have a contact with God, and each of us needs to position ourselves in that place where we feel we can do the best by communing with God, and then going out and helping people who really need us. They need us physically. They need us to help us with their children, to help us with drugs, to face this and that challenge. And
@@ -1679,7 +1679,7 @@ Yeah, yeah. You know, we had made some acquaintances up in the park of some pret
 Yeah, I know there's big fight going on about that. They just sort of wanted to lump her in with that.
 
 [02:13:52] Caller 18 (Bob):  
-Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and and and I was very concerned for the Church Universal Triumphant when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
+Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and I was very concerned for the Church Universal Triumphant when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
 
 [02:14:44] Art Bell:  
 That's right

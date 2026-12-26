@@ -89,7 +89,7 @@ Well, it's a sing-song tone. There's a distinct tonal shift. Is the words I gene
 In the last program we did, I began to hear that, and when you said that, it was like a light bulb going off. Yeah, right. It is different as you listen through reverse speech. It's totally different. All of a sudden, boom! It jumps out at you, and okay, the audience should now know that reverse speech reveals not what you're consciously thinking necessarily, but what you're unconsciously thinking. And and David, you've said you've said, in reverse speech, if a person in forward has told the truth, reverse speech when you find it will tend to confirm that truth. But if they have lied, it will reveal the lie.
 
 [00:12:59] David John Oates:  
-Correct. My belief is the human psyche was made and born to be honest and truthful and and integral. And over the eons and centuries, we have slipped further and further away from honesty and that basic truth with a capital T.
+Correct. My belief is the human psyche was made and born to be honest and truthful and integral. And over the eons and centuries, we have slipped further and further away from honesty and that basic truth with a capital T.
 
 [00:13:16] Art Bell:  
 Well, then there ought to be a lot of material for you.

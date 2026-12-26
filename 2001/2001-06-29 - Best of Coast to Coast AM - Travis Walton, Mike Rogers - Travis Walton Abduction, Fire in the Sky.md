@@ -866,7 +866,7 @@ There was no National Enquirer in the truck that day, you know.
 Oh, really? Now, see, that had I been you, Travis, or or you, Mike, I'd have been really angry about that because the clear implication was you guys were sitting around the truck yucking it up, drinking some beer or some, and read this story and decided to perpetrate a hoax. That was the clear implication, wasn't it?
 
 [00:51:47] Travis Walton:  
-Yeah, well, you know that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
+Yeah, well, you know that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and threw in a lot of suspicious things that never really even happened.
 
 [00:52:01] Art Bell:  
 Yeah, but that one would have made me angry. Would have made me angry because it cast doubt on all of your characters.
@@ -941,7 +941,7 @@ Well, they were humanoid. You know, they had. They were just large eyes, kind of
 No hair.
 
 [00:56:02] Travis Walton:  
-It was just such a shock. It was just you know combined with the pain and and you know not being able to breathe. I just flipped out.
+It was just such a shock. It was just you know combined with the pain and you know not being able to breathe. I just flipped out.
 
 [00:56:11] Art Bell:  
 Were they just standing around you, or were they communicating among themselves, can you recall?
@@ -1530,7 +1530,7 @@ You know, in retrospect, I have to say that I was returned alive and whole.
 As you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
 
 [01:30:39] Travis Walton:  
-Yeah, and and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
+Yeah, and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
 
 [01:30:51] Art Bell:  
 Was it a total? Can you describe that pain? Was it like a whole body pain, or just certain parts of your body, or what?
@@ -1928,7 +1928,7 @@ Well, we don't know what it was that came from it. We know what it looked like.
 Okay.
 
 [01:53:43] Mike Rogers:  
-For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created there was a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or yeah, Dwayne Smith described it
+For myself personally, all I saw was a blinding light because I turned away just at that moment, just a second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was. It was. It was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created there was a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turn my head back around, and Travis is flying through the air. The other guys that were there have all described everybody saw it except for me, the thing that hit him actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame or a bolt of lightning or yeah, Dwayne Smith described it
 
 [01:54:45] Travis Walton:  
 As a bolt of lightning.
@@ -2006,7 +2006,7 @@ It wasn't either one. It was extremely hectic. I mean, much of what some of the 
 Sure.
 
 [01:59:35] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
 
 [02:00:26] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -2104,7 +2104,7 @@ Yeah, it was about a half an hour search there, and we got ahead and jumped back
 Who was that? Was that the sheriff?
 
 [02:08:24] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undersheriffs, whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four-wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undersheriffs, whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four-wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [02:09:37] Art Bell:  
 By now, since you had been back up there previously, I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -2227,7 +2227,7 @@ Well, when I first came to, it was kind of gradual. I was in and out. It was the
 Sure.
 
 [02:17:40] Travis Walton:  
-But I was in a lot of pain and kind of in and out, and and I at first I didn't remember anything. I didn't know where I was, and then I remembered approaching that object in the woods, and and then I was thinking that maybe I'd been hurt somehow, and had been taken to a hospital.
+But I was in a lot of pain and kind of in and out, and I at first I didn't remember anything. I didn't know where I was, and then I remembered approaching that object in the woods, and then I was thinking that maybe I'd been hurt somehow, and had been taken to a hospital.
 
 [02:17:58] Art Bell:  
 Mm-hmm.
@@ -2549,7 +2549,7 @@ I was going to say in the movie they showed you huddled in a little mass, totall
 Not true.
 
 [02:39:48] Art Bell:  
-Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and and made your way where?
+Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and made your way where?
 
 [02:39:57] Travis Walton:  
 Down into the town. You know, I recognized the stretch of road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
@@ -2797,7 +2797,7 @@ Yeah,
 That'd be the thing of nightmare for me.
 
 [02:56:45] Travis Walton:  
-Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
+Yeah, yeah, you know, basically, you know, I would die if they continued any further, and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
 And There've been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
@@ -2836,7 +2836,7 @@ Yeah, in in '93, right before the movie came out, the the Paramount sent a bunch
 Wow.
 
 [02:59:04] Mike Rogers:  
-I didn't know what to make of it at the time, and and of course we had this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
+I didn't know what to make of it at the time, and of course we had this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and we had to leave as soon as we got done.
 
 [02:59:14] Art Bell:  
 Let me ask you the timber that was in the area that was unaffected by the area where Travis was hit, how tall was that, and how many years of growth would that represent?

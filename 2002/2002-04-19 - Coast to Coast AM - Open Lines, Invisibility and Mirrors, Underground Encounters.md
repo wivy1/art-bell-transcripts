@@ -3499,7 +3499,7 @@ No, absolutely not. And we joke about it even to this day, and we're still amaze
 You know, it's
 
 [03:34:19] Caller 33:  
-Like he looked right through us, and and we weren't even there.
+Like he looked right through us, and we weren't even there.
 
 [03:34:22] Art Bell:  
 That's really weird, and and you you knew he was looking for the two of you.

@@ -738,7 +738,7 @@ And I went to historical societies and the genealogic societies, and I found a l
 You know, how how shocking was it? In other words, when you saw the portrait of yourself, how really close was it?
 
 [00:59:48] Walter Semkiw:  
-It's it was quite close, you know. But what was more shocking? See, the thing that makes this believable is not just one person. I mean, if if it was just me, if I just saw this one portrait of me, and researched that person's life and the personality traits. I still wouldn't be convinced.
+It's it was quite close, you know. But what was more shocking? See, the thing that makes this believable is not just one person. I mean, if it was just me, if I just saw this one portrait of me, and researched that person's life and the personality traits. I still wouldn't be convinced.
 
 [01:00:06] Art Bell:  
 Interesting, but coincidental.
@@ -1260,7 +1260,7 @@ Right, and it even gets worse. It also, in the Catholic Encyclopedia, it states 
 I'm going to tell you why I think that happened, and let's see if you agree with me or not. I think that that was basically stripped from the main body of Christianity because of control. In other words, in other words, if people actually thought they had another shot at things, and that it wasn't lights out or heaven or hell or whatever it is that we suggest in modern Christianity will occur when one passes away, then then how does a church control you without the fear of God? A very frequently used phrase. There is no real control. The only control is if you have fear for what will become of you after your one lifetime?
 
 [01:52:35] Walter Semkiw:  
-Well, I think you get an A for your analysis, and basically the what's even more convincing about that argument is the fact that it's not only been taken out of Christianity, but it's been taken out of other religions too. Reincarnation is in the Quran, and it's also in the historically Jews believed in reincarnation. All the these kind of powerhouse religions took it out for the very reason you're saying power. Yeah, because if if you accept reincarnation and karma, where every person is responsible for their actions, and they have to come back and live through the karma that they generated.
+Well, I think you get an A for your analysis, and basically the what's even more convincing about that argument is the fact that it's not only been taken out of Christianity, but it's been taken out of other religions too. Reincarnation is in the Quran, and it's also in the historically Jews believed in reincarnation. All the these kind of powerhouse religions took it out for the very reason you're saying power. Yeah, because if you accept reincarnation and karma, where every person is responsible for their actions, and they have to come back and live through the karma that they generated.
 
 [01:53:27] Art Bell:  
 Right.
@@ -1272,7 +1272,7 @@ Then the church can't guarantee you a spot in heaven. And you know, I grew up Ca
 Yes.
 
 [01:53:49] Walter Semkiw:  
-And if you do all these things, then you know they'll get you into heaven. Well, if if you accept reincarnation, where that scenario doesn't work, then why go to church? You know, and and I'm not putting down religions. We need religions, and religions do wonderful things.
+And if you do all these things, then you know they'll get you into heaven. Well, if you accept reincarnation, where that scenario doesn't work, then why go to church? You know, and I'm not putting down religions. We need religions, and religions do wonderful things.
 
 [01:54:07] Art Bell:  
 No, I understand.
@@ -1400,7 +1400,7 @@ But when you make Terminator One through Twenty, you are encouraging ego conscio
 Next week, I'm going to be interviewing Steven Seagal. You know, he's made a lot of pretty serious, ego, violent type movies, but he's a very, very in person, very spiritual person. It's going to be interesting to ask him about this.
 
 [02:03:14] Walter Semkiw:  
-Yeah, I mean, I, you know, I, I can't see how anybody can justify that if they're really into spirituality.
+Yeah, I mean, I, you know, I can't see how anybody can justify that if they're really into spirituality.
 
 [02:03:21] Art Bell:  
 We'll ask. We'll ask. He definitely is. I had quite a conversation with him. He's a very, very spiritual person. And well, so again, going back to your hard research, what else do you think we conclude can conclude? And I suppose your sample is far too small for you to answer this question yet, but most people who believe in reincarnation believe that eventually you attain a state of perfection that finally allows you not to have to reincarnate. The lessons have been learned, the karma has been fulfilled, and you don't come back. Would you like to address that, or can you?

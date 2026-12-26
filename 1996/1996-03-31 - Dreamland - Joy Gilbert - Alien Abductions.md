@@ -392,7 +392,7 @@ I, I, ah, what we, you know, what we in this culture, we in all the cultures, wh
 Yes. I've wondered about that a lot. Very much individual reality, so maybe there is no single reality. It's a flowing. No,
 
 [00:27:11] Joy Gilbert:  
-Yeah, exactly, exactly, and and that's the beauty of it all. You know, that is the that's the joy of it.
+Yeah, exactly, exactly, and that's the beauty of it all. You know, that is the that's the joy of it.
 
 [00:27:19] Art Bell:  
 All right, an obvious question, Joy.

@@ -952,7 +952,7 @@ Into the sky, and people start- Yeah, I know.
 Boy, that'd be a trip if something like that happened.
 
 [01:09:32] Art Bell:  
-Well, see, I, I plan on standing back a little bit.
+Well, see, I plan on standing back a little bit.
 
 [01:09:35] Caller 15:  
 I don't blame you. I did- I don't know if I'd even want to be there at the opening, just that reason. As far as the other night with Richard and-
@@ -2100,7 +2100,7 @@ Yes, and I also am impressed by the fact that he still plans to continue with ad
 Well, I doubt that you're going to get Congress. I let me tell you what I think is going to happen. You are going to get President Clinton back, but the American people are going to do what they generally almost always do, and that is put a president of one party in and a Congress of the other party. And I'll bet you that's what happens.
 
 [02:14:59] Caller 32 (Edward):  
-Well, you know, I'd like to see him with a Congress that at least agrees with his ideas. The thing about President Clinton is, I think he's taken both the best of the ideals of the Republican Party and the best, most pragmatic ideas of the Democratic Party. He has, and he's synthesized them into a, you know, into a new type of pragmatic politics that I think is helpful to the people. And and if if you look at a lot of those positions, you'll see that they don't appeal to the old style liberals. They're not satisfied with it, and the extreme right conservatives aren't. I think he's he's
+Well, you know, I'd like to see him with a Congress that at least agrees with his ideas. The thing about President Clinton is, I think he's taken both the best of the ideals of the Republican Party and the best, most pragmatic ideas of the Democratic Party. He has, and he's synthesized them into a, you know, into a new type of pragmatic politics that I think is helpful to the people. And and if you look at a lot of those positions, you'll see that they don't appeal to the old style liberals. They're not satisfied with it, and the extreme right conservatives aren't. I think he's he's
 
 [02:15:30] Art Bell:  
 Heading. No, you're absolutely correct. That's exactly what he's done. You call it pragmatic. I might come up with a different word, but it is that. And he has stolen ideas, the best of all the ideas, and you know, really, in a lot of ways, That's okay. I mean, that's what a politician does. And
@@ -2139,7 +2139,7 @@ Me. I can outgun a cop with a .30-06 semi-automatic.
 Well, I'd like to see it continued to ban that as well.
 
 [02:17:00] Art Bell:  
-Ah, now we get to the root of it. And and what about handguns? Shouldn't they be banned?
+Ah, now we get to the root of it. And what about handguns? Shouldn't they be banned?
 
 [02:17:05] Caller 32 (Edward):  
 No, no, I'm a supporter of the right to keep and bear arms. Just like the President Clinton is a supporter of the right to keep and bear arms.

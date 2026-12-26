@@ -277,7 +277,7 @@ E T A Mina four A M.
 There you go.
 
 [00:39:14] Art Bell:  
-Yeah. No, something like that. I mean, who knows? No, I I know of what you speak. It's probably a code. It probably is related to drug traffic.
+Yeah. No, something like that. I mean, who knows? No, I know of what you speak. It's probably a code. It probably is related to drug traffic.
 
 [00:39:22] Caller 5 (Scott):  
 Yeah, that's what I was thinking too. If it's some drug traffickers or some nuts out there like that, but it just seemed real weird to me. I come across that, and I'm like, what in the world is this?
@@ -532,7 +532,7 @@ Hi, Ray.
 I just wanted to call and tell you I think your program is one of the greatest. It's a real hoot. It keeps me awake all night long. I'm a security guard.
 
 [01:00:26] Art Bell:  
-Well, if if anything will keep a security guard awake all night long, it'd be something like this.
+Well, if anything will keep a security guard awake all night long, it'd be something like this.
 
 [01:00:32] Caller 10 (Ray):  
 Oh, it's, it's funny.
@@ -1102,7 +1102,7 @@ And what do you think that you gained from that, and what did you lose?
 Well, it's like a form of nourishment; it really is, and it came to the point where I felt like the only thing I wanted to live on was blood. I could hardly stand to eat food.
 
 [01:24:15] Art Bell:  
-Wow! And and for how long in your life did this go on?
+Wow! And for how long in your life did this go on?
 
 [01:24:19] Caller 15:  
 Well, let me rack up the years here. Intensely, no more than five.
@@ -1219,7 +1219,7 @@ All right. Without giving me the the no doubt titillating details of the seducti
 Yeah, that would be a fair estimate.
 
 [01:33:50] Art Bell:  
-I mean, was there actually were you bitten? I don't even know if biting is the right word. I don't even know if if that physical act occurs. Now you heard the nurse before this hour. She said she drank blood.
+I mean, was there actually were you bitten? I don't even know if biting is the right word. I don't even know if that physical act occurs. Now you heard the nurse before this hour. She said she drank blood.
 
 [01:34:04] Caller 16:  
 Yes, the drinking blood part is optional. It depends on how you get your nourishment. You can feed off of blood, souls, or emotions.
@@ -1552,7 +1552,7 @@ Well,
 You see it as black and white.
 
 [01:43:28] Art Bell:  
-Possibly the surrendering of one's soul is an evil thing. I I don't know that for sure. I'm asking. I I kind of feel it is.
+Possibly the surrendering of one's soul is an evil thing. I don't know that for sure. I'm asking. I I kind of feel it is.
 
 [01:43:38] Caller 18 (Peter):  
 Well, that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil.

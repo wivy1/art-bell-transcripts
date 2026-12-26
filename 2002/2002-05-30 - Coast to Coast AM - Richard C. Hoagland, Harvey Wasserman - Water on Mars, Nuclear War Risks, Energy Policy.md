@@ -1848,7 +1848,7 @@ Is, but it's you know there was once a horse and buggy lobby too. I mean, these 
 I own a lot of BP cells; they're excellent.
 
 [01:55:25] Harvey Wasserman:  
-Yeah, and and listen, this is where the money is. These guys sat. There's no doubt that these guys sat on a lot of this technology for many, many years. It could we could have had it a long time ago. But
+Yeah, and listen, this is where the money is. These guys sat. There's no doubt that these guys sat on a lot of this technology for many, many years. It could we could have had it a long time ago. But
 
 [01:55:36] Art Bell:  
 I think, by and large, and this is where you and I differ, I think that nationally we're still sitting on it.
@@ -2668,7 +2668,7 @@ All right, let's squeeze one more in west of the Rockies. You're on there with H
 Yeah, I was just wondering if he thought that the Unocal Oil Corporation got away easy with the Avila Beach cleanup.
 
 [02:40:11] Harvey Wasserman:  
-Yeah, we did, and you know I, I was actually arrested near Avila Beach because that's where the Diablo Canyon Nuclear Plant is.
+Yeah, we did, and you know I was actually arrested near Avila Beach because that's where the Diablo Canyon Nuclear Plant is.
 
 [02:40:17] Art Bell:  
 You were arrested there for doing what, Harvey?

@@ -242,7 +242,7 @@ You whether you make one mistake or 20, just keep going.
 Right.
 
 [00:26:03] Caller 3:  
-Don't give up. No, you're right. And keep learning. Learn learn to love to learn and and find what you're interested in and keep learning about it. But the thing I thing I wanted to talk to you about is
+Don't give up. No, you're right. And keep learning. Learn learn to love to learn and find what you're interested in and keep learning about it. But the thing I thing I wanted to talk to you about is
 
 [00:26:15] Art Bell:  
 While all of that is very sage advice, it is as my mom used to say, in one ear and out the other.
@@ -1341,7 +1341,7 @@ Illinois.
 All right, go ahead.
 
 [01:24:21] Caller 18:  
-And I, I had been afraid to tell anybody because I didn't want to think I had gone to a loony tooty. You know.
+And I had been afraid to tell anybody because I didn't want to think I had gone to a loony tooty. You know.
 
 [01:24:27] Art Bell:  
 Oh, you can tell me.
@@ -3435,7 +3435,7 @@ All right.
 But I personally have had you know several experiences with this. I mean, I got started with that in my soul free book, and have been doing this for over 20 years, and have had many, many experiences myself. And
 
 [02:44:01] Art Bell:  
-Well, maybe if if I had only read that and perhaps taken some of these courses, I wouldn't have to be taking TWA to Scandinavia. I'd just you don't
+Well, maybe if I had only read that and perhaps taken some of these courses, I wouldn't have to be taking TWA to Scandinavia. I'd just you don't
 
 [02:44:18] Caller 46:  
 Know. I think I think there's.
@@ -3827,7 +3827,7 @@ Ask them how you get out of the real time timeline, and and get get so you can l
 Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I don't know the discipline in doing that, but I it would be good to ask.
 
 [03:00:35] Caller 51:  
-Okay, because if if I choose the target real careful, I can make the jump, but I haven't been able to figure out how to do it outside of real time.
+Okay, because if I choose the target real careful, I can make the jump, but I haven't been able to figure out how to do it outside of real time.
 
 [03:00:47] Art Bell:  
 All right, good enough. Thank you. I will ask. Thank you. Take care. West of the Rockies, you're on the air. Hi.

@@ -542,7 +542,7 @@ We're ignoring the lessons of history, and it's sad to say that that's probably 
 Well, maybe we will. But I want to say this to you. I'm in a chat room right now, on America Online, in their Grassy Knoll chat room in the ParaScope area, and somebody typed a little while ago, all this stuff that you're, Robert Morning Sky, is saying, probably get you killed.
 
 [01:24:17] Robert Morning Sky:  
-Well, I, I don't intend to go out for an evening jog again like I did last summer. I'm not going to get into any arguments with any automobiles. Certainly, there are some topics that I will not discuss.
+Well, I don't intend to go out for an evening jog again like I did last summer. I'm not going to get into any arguments with any automobiles. Certainly, there are some topics that I will not discuss.
 
 [01:24:33] Art Bell:  
 Like what?

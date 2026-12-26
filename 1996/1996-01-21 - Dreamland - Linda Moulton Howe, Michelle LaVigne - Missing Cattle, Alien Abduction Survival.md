@@ -841,7 +841,7 @@ I honestly don't know if John has made any definite conclusions. I know that he 
 Now. No, I mean about your regressions, your stories. Did you get the impression he believed you or thought you a crackpot? I mean you got through all his screeners.
 
 [00:58:42] Michelle LaVigne:  
-Oh yeah, and and through the regression and and I keep in touch with John to this day. I attend his support group meetings. I work with Pierre. I send them an awful lot of referrals. I speak to them on the phone often. I went to their Christmas party. He really doesn't treat me like I'm a crackpot. He treats me with respect. He asked me he when he has different things. As a matter of fact, the film of some interviews he did in South Africa, he asked me to view them. I have to qualify that by saying not just me. There were several people there,
+Oh yeah, and and through the regression and I keep in touch with John to this day. I attend his support group meetings. I work with Pierre. I send them an awful lot of referrals. I speak to them on the phone often. I went to their Christmas party. He really doesn't treat me like I'm a crackpot. He treats me with respect. He asked me he when he has different things. As a matter of fact, the film of some interviews he did in South Africa, he asked me to view them. I have to qualify that by saying not just me. There were several people there,
 
 [00:59:11] Michelle LaVigne:  
 But I feel that John has always treated me with respect, and that if I were a crackpot, in John's eyes, that he probably would have let me go the way of several other people who have come into his company.

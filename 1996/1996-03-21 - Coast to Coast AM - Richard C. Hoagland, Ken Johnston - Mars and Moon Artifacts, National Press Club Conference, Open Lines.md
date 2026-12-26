@@ -445,7 +445,7 @@ No, and not even foreseen. Now here's where the hanky panky comes in. If we had 
 Right?
 
 [00:39:56] Richard C. Hoagland:  
-But the transparencies, it's my bet that we would have amazing detail in the sky you could look at by simply looking at a bright light. That these photographs were exposed to record the glittering glass domes and structures and and ruins that are sticking up above the horizon. That in fact that was why NASA went with a transparency film. That they had a special film built which had an ultraviolet sensitive layer that would record that information even better than conventional Ektachrome X film. And that in the laboratory, by putting a filter in the optical enlarger, when you made your internegative, they could remove almost all trace of that offending detail. So, in essence, they had a almost foolproof scheme for taking pictures of real data on the moon and giving to the American people and the press and the world a false, distorted version of the moon that really is.
+But the transparencies, it's my bet that we would have amazing detail in the sky you could look at by simply looking at a bright light. That these photographs were exposed to record the glittering glass domes and structures and ruins that are sticking up above the horizon. That in fact that was why NASA went with a transparency film. That they had a special film built which had an ultraviolet sensitive layer that would record that information even better than conventional Ektachrome X film. And that in the laboratory, by putting a filter in the optical enlarger, when you made your internegative, they could remove almost all trace of that offending detail. So, in essence, they had a almost foolproof scheme for taking pictures of real data on the moon and giving to the American people and the press and the world a false, distorted version of the moon that really is.
 
 [00:40:53] Art Bell:  
 All right. So, you had coverage by Telemundo worldwide.
@@ -856,7 +856,7 @@ As I was saying, does that mean I'm going out on that limb a little bit further?
 It sounds like it. And while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come forward?
 
 [01:14:25] Ken Johnston:  
-I was going to say before we broke, a lot of us had the Apollo operations handbooks for the command modules, lunar modules. We've had the schematics, the drawings, the blueprints. I saved a lot of that stuff and put them in boxes, hoping to write my memoirs later on in life. And I know there are a lot of people like myself out there that that have things that, for one reason or another, they decided to pigeon away in that hole. And if if we could start a public repository for this data that that isn't controlled by any agency or government or anything like that, I think it'd be a great opportunity. That's why I put my data and material with it's now called the Enterprise Mission Group. So I'm hoping that others will come forward and do the same thing.
+I was going to say before we broke, a lot of us had the Apollo operations handbooks for the command modules, lunar modules. We've had the schematics, the drawings, the blueprints. I saved a lot of that stuff and put them in boxes, hoping to write my memoirs later on in life. And I know there are a lot of people like myself out there that that have things that, for one reason or another, they decided to pigeon away in that hole. And if we could start a public repository for this data that that isn't controlled by any agency or government or anything like that, I think it'd be a great opportunity. That's why I put my data and material with it's now called the Enterprise Mission Group. So I'm hoping that others will come forward and do the same thing.
 
 [01:15:07] Richard C. Hoagland:  
 All right, I want to make an announcement. We announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
@@ -2291,7 +2291,7 @@ Well, you know what,
 And
 
 [02:54:43] Art Bell:  
-Sir, you got to think about it this way: we haven't learned anything. Right. I mean, if if Shannen Doherty handed me an apple, I'd eat. Right. Be all over, all over again.
+Sir, you got to think about it this way: we haven't learned anything. Right. I mean, if Shannen Doherty handed me an apple, I'd eat. Right. Be all over, all over again.
 
 [02:54:55] Caller 22 (Brian):  
 Well, it's like: have you seen Star Trek? It was a episode a while back, and they got into a time continuing. You know, they went through there and they had a they wrecked into another spaceship, and they had to do it over and over and over and over again, and they died each time.

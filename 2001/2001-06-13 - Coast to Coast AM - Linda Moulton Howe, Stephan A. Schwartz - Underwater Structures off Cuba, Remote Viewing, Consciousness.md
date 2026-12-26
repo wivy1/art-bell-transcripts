@@ -1681,7 +1681,7 @@ Well, I don't believe it's going to be confirmed as a murder. I mean, a creature
 Well, while I agree with you, if you listen to the program, which you said you did, it was obvious that Bugs wasn't absolutely certain himself.
 
 [02:30:41] Caller 8:  
-Well, I can understand his position, and I wouldn't want to see him to go to jail either. But I, I just think that the Bigfoot does exist. And by the way, I, I said I promised I would send some hair to you. It's on its way.
+Well, I can understand his position, and I wouldn't want to see him to go to jail either. But I just think that the Bigfoot does exist. And by the way, I, I said I promised I would send some hair to you. It's on its way.
 
 [02:30:53] Art Bell:  
 Bigfoot hair.
@@ -1744,7 +1744,7 @@ Well, yes, I am.
 Okay, we were thinking of burning them all. Having people like you turn them in. I, I, you know, I'd a lot rather see cell phones burned and destroyed than I would have guns collected.
 
 [02:37:04] Caller 9:  
-You know, I, I would agree with you because anything that goes through the air is not protected because it, it, it, it, it's an, it's an object that if you wanted to see it, and certain people can, you can see it.
+You know, I would agree with you because anything that goes through the air is not protected because it, it, it, it, it's an, it's an object that if you wanted to see it, and certain people can, you can see it.
 
 [02:37:13] Art Bell:  
 They can sit and listen to you on a cell phone with a scanner.

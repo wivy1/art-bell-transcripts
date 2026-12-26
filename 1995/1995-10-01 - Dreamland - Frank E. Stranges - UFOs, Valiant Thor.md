@@ -1031,7 +1031,7 @@ Yes, 818.
 Right.
 
 [01:12:28] Art Bell:  
-Well, guests who give out numbers, uh, that's their business, uh, good luck! Alright, Dr., I, I find you a real enigma. I can usually pin down my guests pretty well or peg hole them or put them in a box and you don't go into any of these.
+Well, guests who give out numbers, uh, that's their business, uh, good luck! Alright, Dr., I find you a real enigma. I can usually pin down my guests pretty well or peg hole them or put them in a box and you don't go into any of these.
 
 [01:12:54] Frank E. Stranges:  
 Did you know Joe Pine?

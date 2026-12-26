@@ -1767,7 +1767,7 @@ And well, I really enjoyed the show tonight, and I've been into some crop circle
 Yes.
 
 [02:55:42] Caller 14 (Mary):  
-In June or July of 1994, there was a pictogram and some crops near Windsor, Ontario, and there was a photo in the paper, and a friend of mine did a excellent drawing of this crop circle. Well, not exactly a circle. It's you know, it's a pictogram, and the thing that struck me when I looked at it was that it looked like a puzzle. And I, I took all the elements of this pictogram and evened them out, so to speak.
+In June or July of 1994, there was a pictogram and some crops near Windsor, Ontario, and there was a photo in the paper, and a friend of mine did a excellent drawing of this crop circle. Well, not exactly a circle. It's you know, it's a pictogram, and the thing that struck me when I looked at it was that it looked like a puzzle. And I took all the elements of this pictogram and evened them out, so to speak.
 
 [02:56:16] Art Bell:  
 Yes.
@@ -1860,7 +1860,7 @@ Oh, foreign? No, they're saying foreign a little more. In other words, outside t
 Oh, okay. Okay. It sounds like yeah. Okay.
 
 [02:58:43] Art Bell:  
-All right. In other words, if if you're in New Zealand somewhere, obviously it's going to cost us more to send it.
+All right. In other words, if you're in New Zealand somewhere, obviously it's going to cost us more to send it.
 
 [02:58:49] Caller 16 (Dan):  
 Okay.

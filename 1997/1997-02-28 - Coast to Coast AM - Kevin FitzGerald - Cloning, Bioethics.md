@@ -570,7 +570,7 @@ Well, actually, I don't work for a company. I'm a sailor in the United
 The navy, in the military, as a matter of fact, is forcing people to give these samples.
 
 [01:13:41] Kevin FitzGerald:  
-Right now, that's an entirely different issue because you're talking about federal and and the military, and you are presently in the navy.
+Right now, that's an entirely different issue because you're talking about federal and the military, and you are presently in the navy.
 
 [01:13:55] Caller 1:  
 That's correct. I actually applied for a waiver from the DNA identification program on religious grounds, and I'm awaiting an answer from the Secretary of Defense.
@@ -1017,7 +1017,7 @@ Right. Well, now again, cloning in this case is what you're doing is you are tak
 So then, it may be possible one day to affect the genetic structure of a person already an adult person, for example. In other words, could you? And I'm, I'm not sure I know what I'm talking about, but I'll try. Okay. Could you take a person's DNA, change it in some way, introduce it to a virus, and vector it back into them again? And for example, change the color of their eyes.
 
 [01:56:43] Kevin FitzGerald:  
-Oh, oh. Well, I, I was going to say, up to that point, you were doing fine. Because in one sense, that's the gene therapy that is at present being used for certain very severe diseases. That you take the cells out, you put the healthy gene in a vector, a viral vector. You get that back into the cells, so and hopefully get it in and working, and then you put that back in. Now, this works at present only for single gene sorts of conditions.
+Oh, oh. Well, I was going to say, up to that point, you were doing fine. Because in one sense, that's the gene therapy that is at present being used for certain very severe diseases. That you take the cells out, you put the healthy gene in a vector, a viral vector. You get that back into the cells, so and hopefully get it in and working, and then you put that back in. Now, this works at present only for single gene sorts of conditions.
 
 [01:57:21] Art Bell:  
 Right.

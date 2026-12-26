@@ -662,7 +662,7 @@ I have a question in regards to you were talking about cabin pressure altitude.
 Yes.
 
 [00:50:46] Caller 1 (Chris):  
-I was wondering if if there's any federal regulations for MAC flights, military flights for passengers.
+I was wondering if there's any federal regulations for MAC flights, military flights for passengers.
 
 [00:50:55] Art Bell:  
 In other words, a different pressure allowed.

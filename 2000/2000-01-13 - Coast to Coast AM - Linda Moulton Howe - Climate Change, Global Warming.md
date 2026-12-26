@@ -1623,7 +1623,7 @@ It's you're going to have it either tomorrow or Monday. But it's an alien poster
 The beer?
 
 [02:18:32] Caller 16 (Missing Learjet Tim):  
-Yeah. Wait, you're going to put this baby up and put it on the cam if if you've got a chance. But it's great. It's a fantastic picture.
+Yeah. Wait, you're going to put this baby up and put it on the cam if you've got a chance. But it's great. It's a fantastic picture.
 
 [02:18:40] Art Bell:  
 All right, my friend. Thank you. I will accept and look at any posters, but all of them must compete for wall space with my Raiders cheerleaders poster. Actually, calendar. It has one cheerleader per month, and it's signed, "Love so and so." To Art, "Love so and so." Now, I don't know. Grazer, all right, they're all right,

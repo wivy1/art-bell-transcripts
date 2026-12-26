@@ -973,7 +973,7 @@ No, I was repeating it over again in my head.
 Okay.
 
 [01:10:02] Caller 14:  
-Then I, I found myself making a sign of the cross with my arm. This just big, gigantic sign of the cross. And the interesting thing is this: I had the bedroom door closed, and this Labrador, who's passed on, her name was Angel, black Labrador. The door was closed. I didn't make any noise. She just starts barking her head off.
+Then I found myself making a sign of the cross with my arm. This just big, gigantic sign of the cross. And the interesting thing is this: I had the bedroom door closed, and this Labrador, who's passed on, her name was Angel, black Labrador. The door was closed. I didn't make any noise. She just starts barking her head off.
 
 [01:10:22] Art Bell:  
 And
@@ -2140,7 +2140,7 @@ And I went down there and I was really upset because that was the third and the 
 Sure.
 
 [02:26:08] Caller 32 (Greg):  
-And later on, we worked a little bit longer, and I went home, and- and I was the only one that- in my family down there, and I decided I hadn't talked to my dad for about a month or so, and I called him, you know, out of- just to hear a familiar voice.
+And later on, we worked a little bit longer, and I went home, and I was the only one that- in my family down there, and I decided I hadn't talked to my dad for about a month or so, and I called him, you know, out of- just to hear a familiar voice.
 
 [02:26:22] Art Bell:  
 Yes.

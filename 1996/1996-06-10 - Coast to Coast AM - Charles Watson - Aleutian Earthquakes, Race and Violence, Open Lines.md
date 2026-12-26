@@ -1230,7 +1230,7 @@ Has oh true we haven't yeah no not I take that back now we had a I think it was 
 2.7, you've got to strain to feel a 2.7. I mean, you've got to be in a high building, purchased delicately on something to even detect.
 
 [01:17:46] Caller 10:  
-Well, I don't know. I spent, I lived about three years in California, and you know, if if somebody who happens to weigh 300 pounds passes gas too fast, you know, you get jumpy.
+Well, I don't know. I spent, I lived about three years in California, and you know, if somebody who happens to weigh 300 pounds passes gas too fast, you know, you get jumpy.
 
 [01:17:58] Art Bell:  
 Uh huh.

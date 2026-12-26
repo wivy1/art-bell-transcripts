@@ -262,7 +262,7 @@ I didn't catch what their experimentation was, equipment that they were using th
 Well, I didn't either. They weren't talking about that. They were on a, they were actually on a floe. So in other words, the station was actually moving with the rest of the floes, and it almost never happens. But some giant piece of ice came right up and collapsed, destroying 90% of that station. I mean, it's an amazing story.
 
 [00:36:26] Caller 5 (Ted):  
-Right, and and because of that, that's my next question. If any of your listeners might be able to understand it, do you think it's possible that a U.S. sub came up underneath and maybe nudged it a little?
+Right, and because of that, that's my next question. If any of your listeners might be able to understand it, do you think it's possible that a U.S. sub came up underneath and maybe nudged it a little?
 
 [00:36:40] Art Bell:  
 Well, I doubt we'll we're going to admit it if we did. Who knows? It's odd things happening all over.
@@ -598,7 +598,7 @@ Well, that's because the water's already going up there, right? What are they ac
 Well, they're trying to come up with areas where the water can flow, and they're probably going to have to give up some of the land they've reclaimed from the sea, and they have very complicated seawalls that are able to regulate the flow of water to some degree, and they're prepared, they're ready, they're they're locked and loaded, as they say.
 
 [00:56:38] Art Bell:  
-I'm not sure that I believe that it's man's hand. I'll take your word for it on the chart, but even if it's not, we better start doing something about it. There was the Kyoto Treaty, and the United States, for its reasons, and and you know I understand our reasons. We're an economy based on oil. We run on oil. We have to have oil, and if we don't have it, we don't have an economy. So, we sort of turned our backs on this treaty, right?
+I'm not sure that I believe that it's man's hand. I'll take your word for it on the chart, but even if it's not, we better start doing something about it. There was the Kyoto Treaty, and the United States, for its reasons, and you know I understand our reasons. We're an economy based on oil. We run on oil. We have to have oil, and if we don't have it, we don't have an economy. So, we sort of turned our backs on this treaty, right?
 
 [00:57:09] Jim Motavalli:  
 We have done that. It's possible that Kyoto could go into effect without the United States. Russia is going back and forth over whether it intends to endorse the treaty.

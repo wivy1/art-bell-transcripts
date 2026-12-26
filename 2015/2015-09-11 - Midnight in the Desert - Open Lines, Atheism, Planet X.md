@@ -52,7 +52,7 @@ And I recommend reading Stephen King. He would be a great guest, also.
 Okay, but but yeah, but I don't have him. I have you. Are you prepared to make to make an impassioned argument that we're all about to be crushed like bugs?
 
 [00:07:05] Caller 1:  
-Yes, and and this is an informed argument based on Stephen King. We have insectoid.
+Yes, and this is an informed argument based on Stephen King. We have insectoid.
 
 [00:07:14] Art Bell:  
 Why would you? Why would you quote Stephen King as the one. I mean, why not Zecharia Sitchin, or I don't know any any Stephen King is a fiction writer.
@@ -2338,7 +2338,7 @@ Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist
 You sound out of breath. Are you okay?
 
 [01:44:36] Caller 26 (Don):  
-Yeah, I just came back in here to the in the other room, and and just give me a second here. But so, and the human mind is really incapable of comprehending either one of those. And when you get into quantum mechanics, it's impossible to prove the Big Bang theory because quantum mechanics breaks down at that level, and you'll never be able to prove either one.
+Yeah, I just came back in here to the in the other room, and just give me a second here. But so, and the human mind is really incapable of comprehending either one of those. And when you get into quantum mechanics, it's impossible to prove the Big Bang theory because quantum mechanics breaks down at that level, and you'll never be able to prove either one.
 
 [01:45:15] Art Bell:  
 And this should affect my atheist in what way?

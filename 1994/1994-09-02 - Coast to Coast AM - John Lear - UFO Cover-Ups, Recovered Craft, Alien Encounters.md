@@ -1893,7 +1893,7 @@ I just got a question: Is Mr. Lear ever anything the the Betty Andreasson story 
 Yes, I read both books, and you know, what more can I say? There's she definitely is is very religious and she had a very religious experience during her abduction. I think that the whoever they are who pick us up catered to those specific beliefs.
 
 [02:12:59] Caller 18:  
-Oh yeah, that was basically my question. I didn't know if your beliefs followed along those lines because they were sort of similar to the lights and putting people back in the bodies and that sort of thing. And I was just curious if if you knew about that and if you had any thoughts on it.
+Oh yeah, that was basically my question. I didn't know if your beliefs followed along those lines because they were sort of similar to the lights and putting people back in the bodies and that sort of thing. And I was just curious if you knew about that and if you had any thoughts on it.
 
 [02:13:13] John Lear:  
 Well, it's been some time since I read The Andreasson Affair, but she did have a very interesting experience.
@@ -2521,7 +2521,7 @@ Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to
 Yeah, my favorite one. D's? D model?
 
 [02:38:37] Caller 31:  
-Okay. They were Pratt Whitney and and we do the Rolls-Royce engine.
+Okay. They were Pratt Whitney and we do the Rolls-Royce engine.
 
 [02:38:45] John Lear:  
 Yeah.

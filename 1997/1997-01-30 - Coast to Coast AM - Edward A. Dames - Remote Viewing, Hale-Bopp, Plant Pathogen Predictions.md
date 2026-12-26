@@ -464,7 +464,7 @@ I enjoyed I enjoy as always talking about my work. It's very interesting. And in
 Mm-hmm.
 
 [00:51:35] Ed Dames:  
-That... the Hale-Bopp fiasco made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or a light table, instead of being out in space somewhere.
+That... the Hale-Bopp fiasco made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or a light table, instead of being out in space somewhere.
 
 [00:52:40] Art Bell:  
 In other words, you would get the view of somebody committing a fraud
@@ -610,7 +610,7 @@ So these things are happening down here now, and there's actually a coup de grâ
 Sure.
 
 [01:05:32] Ed Dames:  
-And that's what we usually get, and that's what my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our our our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and and and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
+And that's what we usually get, and that's what my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our our our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
 
 [01:07:01] Art Bell:  
 Particles.
@@ -802,7 +802,7 @@ It starts. It we have an economic collapse a little over a year from now, and th
 Yes, I know.
 
 [01:18:28] Ed Dames:  
-Now think if if here we have a coup de gras coming in terms of a plant pathogen. Plant pathologists are going to be a very important breed here very quickly.
+Now think if here we have a coup de gras coming in terms of a plant pathogen. Plant pathologists are going to be a very important breed here very quickly.
 
 [01:18:40] Ed Dames:  
 Now, Art, I know this sounds right out of the science fiction book, but some of the I that we stand by. My company stands by.
@@ -1081,7 +1081,7 @@ It is. It is very horrible to see. But wouldn't it be more horrible to deny the 
 I know.
 
 [01:49:45] Ed Dames:  
-I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top secret unit that did this kind of thing and perfected it into a technology, but there are many others who are listening and wondering, and and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
+I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top secret unit that did this kind of thing and perfected it into a technology, but there are many others who are listening and wondering, and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
 
 [01:50:23] Art Bell:  
 I remember you're telling me that you're going to leave.
@@ -2641,7 +2641,7 @@ And don't worry about your instinct. You know, use use these training courses, s
 Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement tonight.
 
 [03:17:53] Ed Dames:  
-I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and and draw on about that. But but there's excuses for not doing it all the time.
+I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and draw on about that. But but there's excuses for not doing it all the time.
 
 [03:18:20] Caller 27:  
 Well,

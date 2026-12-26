@@ -104,7 +104,7 @@ The fact is that the Taurid stream, which we enter on Saturday,
 Right,
 
 [00:11:34] Richard C. Hoagland:  
-And enter every year on November the 6th, and and cross and leave on the fifteenth, and enter again in June.
+And enter every year on November the 6th, and cross and leave on the fifteenth, and enter again in June.
 
 [00:11:42] Art Bell:  
 Yeah, the peak of it is going to be like the seventeenth or eighteenth.
@@ -262,7 +262,7 @@ Well, for everyone who's on the East Coast, I think you can breathe easy tonight
 You're right about that. All right, good.
 
 [00:25:43] Art Bell:  
-I'll look forward to it. Thank you, Richard, and and good night. All right, so December 7th that was last year. November 7th then is as I portrayed it to you, rumor city, and there's nothing really expected to occur.
+I'll look forward to it. Thank you, Richard, and good night. All right, so December 7th that was last year. November 7th then is as I portrayed it to you, rumor city, and there's nothing really expected to occur.
 
 [00:25:58] Art Bell:  
 Now watch it. Will let's see.

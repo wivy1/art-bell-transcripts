@@ -135,7 +135,7 @@ Hello.
 Oh, it's good to talk to you again. This is Ken. Tell your wife I said hi. The guy you met at the gas station in Searchlight.
 
 [00:31:19] Art Bell:  
-You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I, I may have been peeling the various high velocity insect casualties off my windshield at the time.
+You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I may have been peeling the various high velocity insect casualties off my windshield at the time.
 
 [00:31:35] Caller 3 (Ken):  
 Yeah, that's correct. That was me. You could be a long haul trucker, man. You did good that night. Unfortunately, I beat you to the rest area and took your parking spot.
@@ -1949,7 +1949,7 @@ Would we both, all three of us, agree that the most accurate book of prophecy wo
 Absolutely.
 
 [02:39:59] Caller 13:  
-Okay, and and the Muslims do believe in Christ, and that he will return. No,
+Okay, and the Muslims do believe in Christ, and that he will return. No,
 
 [02:40:05] Craig Winn:  
 No, no, no, no, no. You had to be really careful there. I,

@@ -319,7 +319,7 @@ I don't think it's a- I don't think it's a matter of refusing to or not being al
 Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
 
 [00:27:10] Mike:  
-I, I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
+I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
 
 We're still kind of in the hanging stages as far as her personal reasons, or maybe it's the news channel reasons. I'm not in, you know, I'm not in the decision-making part as to her personal or
 
@@ -2094,7 +2094,7 @@ Yeah, good morning, Art. I'm calling from KEX, Portland.
 Yes, sir.
 
 [02:27:11] Caller 21:  
-Yeah, I was wondering if if John Doe No. 2 is legitimate. Do you think the government would put him in the witness protection program and like, rat out all his buddies, maybe in the militia?
+Yeah, I was wondering if John Doe No. 2 is legitimate. Do you think the government would put him in the witness protection program and like, rat out all his buddies, maybe in the militia?
 
 [02:27:23] Art Bell:  
 Well, you know, how am I going to know the answer to a question like that? I have no idea.
@@ -2790,7 +2790,7 @@ Well, I, I think I know where you're leading with this.
 Oh, no, it's a fair question.
 
 [03:02:43] Caller 33 (Mike):  
-No, I mean, it's a fair question, and, and, and I think you can't do anything. I, I think that, you know, you can't just prohibit a factory from moving.
+No, I mean, it's a fair question, and, and, and I think you can't do anything. I think that, you know, you can't just prohibit a factory from moving.
 
 [03:02:50] Art Bell:  
 That's right.
@@ -3258,7 +3258,7 @@ Well, no, I just- when it gets to allegations that are not established yet.
 Well, I read that article too. These men are talking about in The Spotlight.
 
 [03:24:02] Art Bell:  
-Yeah, I know what. Look, I get The Spotlight, sir. So I, I know what's in The Spotlight.
+Yeah, I know what. Look, I get The Spotlight, sir. So I know what's in The Spotlight.
 
 [03:24:06] Caller 42 (Joe):  
 Well, this guy Ichabod's accusing me of you being a government agent. If I think- if you don't have this guy Gunderson on it, that you are a government agent.
@@ -3352,7 +3352,7 @@ About a thousand miles north of Vancouver.
 No, a thousand kilometers.
 
 [03:27:34] Art Bell:  
-Kilometers, so you're about 600 miles. Yeah, you're- in other words, I, I went through Dawson Creek.
+Kilometers, so you're about 600 miles. Yeah, you're- in other words, I went through Dawson Creek.
 
 [03:27:39] Caller 45 (Christopher):  
 Oh, really? Oh,

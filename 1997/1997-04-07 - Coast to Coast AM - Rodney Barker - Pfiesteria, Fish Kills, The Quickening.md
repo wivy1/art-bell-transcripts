@@ -782,7 +782,7 @@ Well, I mean, I like to think. Yeah, the only way to stop this, I propose they d
 What do you think the chances are we'll actually do that?
 
 [01:10:02] Rodney Barker:  
-Gosh, Art. You know, I mean, I think that if if North Carolinians can say it's going to cost us more if we don't do it than if we do, there's hope.
+Gosh, Art. You know, I mean, I think that if North Carolinians can say it's going to cost us more if we don't do it than if we do, there's hope.
 
 [01:10:13] Art Bell:  
 Are they're not yet to that point though?
@@ -1277,7 +1277,7 @@ Well, you're listening.
 This is Harold in Jacksonville, North Carolina. I had one quick question. I'll get off and listen to the answer on the air. But we've have have down here an epidemic of rabies in the possum and raccoon population, and I was just curious to know if, by chance, this bug in the water is what's causing the rabies epidemic.
 
 [01:42:58] Rodney Barker:  
-No, no, absolutely not, and and we will have to be careful. But if we're talking about demand for a response to the science here, we have to be scientific.
+No, no, absolutely not, and we will have to be careful. But if we're talking about demand for a response to the science here, we have to be scientific.
 
 [01:43:06] Art Bell:  
 Yeah, everybody begins to blame it on everything, right?

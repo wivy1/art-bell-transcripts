@@ -950,7 +950,7 @@ Yes. Did you see that?
 Yes, I saw. Yes, I did.
 
 [01:12:25] Caller 23:  
-I was just wondering if if there was anything on there that, you know, like as far as when you we're gonna when you're gonna have the debate tomorrow night, you know, I was just wondering if would you think that it would be worth if they have like a thing that you could buy that? Do you think it would be worth buying, or do you think the information that was on there was pretty accurate in your opinion? Or,
+I was just wondering if there was anything on there that, you know, like as far as when you we're gonna when you're gonna have the debate tomorrow night, you know, I was just wondering if would you think that it would be worth if they have like a thing that you could buy that? Do you think it would be worth buying, or do you think the information that was on there was pretty accurate in your opinion? Or,
 
 [01:12:55] Art Bell:  
 Well, I've got it on tape, and I will give you my opinion. They did, for example, a segment on crop circles, and there have been thousands of crop circles that have appeared across the globe, and they were in a sense trying to debunk crop circles as being anything extraterrestrial. And in their effort to do that, they showed Doug and Dave, who literally signed a couple of crop circles in England, D and D, two Ds, Doug and Dave, and they did produce some in England, but they have obviously not produced thousands of crop circles all over the world. So I kind of thought that was a disservice and a kind of a cheap shot in trying to explain away crop circles. So that is one example, and that that forms some of my attitude about that program. It was good. East of the Rockies, you're on the air. Going once.

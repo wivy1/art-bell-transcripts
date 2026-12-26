@@ -2355,7 +2355,7 @@ A couple years ago on prime time during the Brokaw's news on NBC. Tom Brokaw doe
 Right, every night. That's right. Nightly news. I see it every night.
 
 [02:06:50] Richard C. Hoagland:  
-Fred Francis had a piece on primetime network news, shot out there at Area 51 in your backyard, and he pointed his low light level cameras over the Groom Mountains, and he recorded something doing something pretty weird and and bizarre and exotic,
+Fred Francis had a piece on primetime network news, shot out there at Area 51 in your backyard, and he pointed his low light level cameras over the Groom Mountains, and he recorded something doing something pretty weird and bizarre and exotic,
 
 [02:07:05] Art Bell:  
 And
@@ -3414,7 +3414,7 @@ His name was Goddard, and he told me about space photography. He was one of the 
 All right, and your question.
 
 [02:59:47] Caller 1 (Karen):  
-Okay. The planet that crashed, or the heavenly body that crashed Earth and gave us the seeds of life, according to Sitchin, that was Marduk, and in the Bible, we're told that a star is in the end time is going to be hurled back at us, and the name is Wormwood. Now people are tying Marduk in with Wormwood, and also in Native American traditions, the Native American bear dance, they use Wormwood switches to get rid of all negative and all bad things. It's a cleansing plant. So if Wormwood, the star coming back at us, is to do a cleansing, would that not tie in biblical and, and everything?
+Okay. The planet that crashed, or the heavenly body that crashed Earth and gave us the seeds of life, according to Sitchin, that was Marduk, and in the Bible, we're told that a star is in the end time is going to be hurled back at us, and the name is Wormwood. Now people are tying Marduk in with Wormwood, and also in Native American traditions, the Native American bear dance, they use Wormwood switches to get rid of all negative and all bad things. It's a cleansing plant. So if Wormwood, the star coming back at us, is to do a cleansing, would that not tie in biblical and everything?
 
 [03:00:23] Art Bell:  
 Well, it is interesting, and I know you went and visited the Hopi.

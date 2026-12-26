@@ -771,7 +771,7 @@ I don't. I got turned down channel nine while watching Rush. Turn off the radio 
 All right. Yes, sir.
 
 [01:33:25] Caller 5:  
-I was thinking that when did you ever see the movie with Martin Sheen in it? And and and where he was playing the politician, and he was, and they were going to assassinate him, and there was a child standing on the podium with him, and he reached over.
+I was thinking that when did you ever see the movie with Martin Sheen in it? And where he was playing the politician, and he was, and they were going to assassinate him, and there was a child standing on the podium with him, and he reached over.
 
 [01:33:43] Art Bell:  
 Yes, yes, yes.
@@ -828,7 +828,7 @@ What is what what? Why would a racist?
 No, I mean not all right, not not so much racist, but ultra right wing cells, you know, groups that are in and and some of these groups are that people happen to be in the military.
 
 [01:38:37] Art Bell:  
-Yeah, all I can say is if if that's true, if that speculation turns out to be true, and God help us, I really mean it. God help us. If it's turned out that we are going to blow up federal buildings in Oklahoma, we're going to blow up airplanes and blow innocent people out of the sky because we're dissatisfied with the processes of our own federal government. And just God help us, we're done. Stick a fork in us, we're done. You know, we've got this thing called the Constitution, Bill of Rights, and all that, and if people have given up on it, and they have come to embrace the Maoism that the only power worth a damn flows from the end of a barrel of a gun or a Stinger missile, if that's what America has become, then we don't have America anymore. We have quickened. East of the Rockies, you're on the air. Hello.
+Yeah, all I can say is if that's true, if that speculation turns out to be true, and God help us, I really mean it. God help us. If it's turned out that we are going to blow up federal buildings in Oklahoma, we're going to blow up airplanes and blow innocent people out of the sky because we're dissatisfied with the processes of our own federal government. And just God help us, we're done. Stick a fork in us, we're done. You know, we've got this thing called the Constitution, Bill of Rights, and all that, and if people have given up on it, and they have come to embrace the Maoism that the only power worth a damn flows from the end of a barrel of a gun or a Stinger missile, if that's what America has become, then we don't have America anymore. We have quickened. East of the Rockies, you're on the air. Hello.
 
 [01:39:32] Caller 7:  
 Hi. How you doing? I'm doing. I'm calling from South Florida.

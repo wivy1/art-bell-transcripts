@@ -1469,7 +1469,7 @@ Yeah, what's changed?
 Yeah, what did? Well, okay. So how did he answer it? What has changed?
 
 [01:38:28] Caller 3 (Aaron):  
-That's that's yeah, that's an interesting question. You know, if if NASA wanted to cover this up, butch as say for example, maybe they did some kind of pressuring with his publicity or something on that line. Some pressured him in a way to kind of get him to take a back door to this.
+That's that's yeah, that's an interesting question. You know, if NASA wanted to cover this up, butch as say for example, maybe they did some kind of pressuring with his publicity or something on that line. Some pressured him in a way to kind of get him to take a back door to this.
 
 [01:38:45] Art Bell:  
 Mm-hmm.

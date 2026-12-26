@@ -840,7 +840,7 @@ I was a member of that. We even had a cover name for it to disguise ourselves. W
 Right.
 
 [01:32:32] Edward A. Dames:  
-There isn't any charter, and so there's no money for that. It has to be put into the civilian community research. Charter doesn't exist, congressionally or otherwise, to look at UFO things. Now, our satellites did pick up photos that pick up things, glowing objects hovering above bases, both ours and and other countries, and and those are real photos. Are really glowing objects that that defy explanation are enigmatic, that are have been captured on satellite photography, but they will not be released because they cannot be released. Number one, the place that we were looking at those kinds of data are classified. What we are looking at at any given time,
+There isn't any charter, and so there's no money for that. It has to be put into the civilian community research. Charter doesn't exist, congressionally or otherwise, to look at UFO things. Now, our satellites did pick up photos that pick up things, glowing objects hovering above bases, both ours and other countries, and those are real photos. Are really glowing objects that that defy explanation are enigmatic, that are have been captured on satellite photography, but they will not be released because they cannot be released. Number one, the place that we were looking at those kinds of data are classified. What we are looking at at any given time,
 
 [01:33:17] Art Bell:  
 Major. There was a 2020 program. I think it was 2020, in which they documented objects that had appeared above Soviet missile silos, and as a matter of fact, one of them activated the launch sequence for a Soviet ICBM, and they continued to document. There was this object above, and they went into launch sequence. There's no question about it. The Russians totally freaked out, tore everything apart. I mean everything, every panel out of there after this incident. Tried to find out what had happened, and there were no answers. No answers. And there have been stories of objects hovering above our sites as well.
@@ -1164,7 +1164,7 @@ I have. Oh, I never said I did not have hope. I just said that we're going to be
 Earth changes, major earthquakes, that sort of thing. What do you see?
 
 [01:55:09] Edward A. Dames:  
-Beyond all that, humans are more durable. We go. We appear to undergo some changes. Humans appear on a couple of generations from now to be what we would call more durable. We are a little bit tougher. Thick skin, allegorically. terms of Earth changes, only what only what my company stands by, and that is again the high winds and and the atmospheric geological geological changes that I've already talked about.
+Beyond all that, humans are more durable. We go. We appear to undergo some changes. Humans appear on a couple of generations from now to be what we would call more durable. We are a little bit tougher. Thick skin, allegorically. terms of Earth changes, only what only what my company stands by, and that is again the high winds and the atmospheric geological geological changes that I've already talked about.
 
 [01:55:44] Art Bell:  
 And the babies.
@@ -1642,7 +1642,7 @@ See, I'm not psychic. No, there's a lot of good things about America.
 Oh, and I know that.
 
 [02:24:10] Art Bell:  
-Many, many, and and I even predict it will survive. The what we are, what we are is more right than wrong. It's more right than any other country in the whole world, and no matter what happens,
+Many, many, and I even predict it will survive. The what we are, what we are is more right than wrong. It's more right than any other country in the whole world, and no matter what happens,
 
 [02:24:24] Caller 4:  
 Mm-hmm.

@@ -391,7 +391,7 @@ Why is it? You know, I'm just a regular guy here. Yet I watched. This is about C
 What he does is tell people what they want to hear, and that works every time. If you tell people what they want to hear, they immediately settle for it because it meets their expectations. And he is an expert at doing that, sir.
 
 [00:57:32] Caller 12 (Mike):  
-And and so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what
+And and so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what
 
 [00:58:04] Art Bell:  
 You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They they they wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
@@ -1477,7 +1477,7 @@ I hope though that they don't kill his rats.
 It sounded like they were taking them away down to the pound or something.
 
 [01:58:37] Art Bell:  
-Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat. I don't. I don't know how, but I guess you could. And and and the story going around Billings was really that this guy was kissing his rats.
+Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat. I don't. I don't know how, but I guess you could. And the story going around Billings was really that this guy was kissing his rats.
 
 [01:58:52] Caller 26 (Mike):  
 Yeah, they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.

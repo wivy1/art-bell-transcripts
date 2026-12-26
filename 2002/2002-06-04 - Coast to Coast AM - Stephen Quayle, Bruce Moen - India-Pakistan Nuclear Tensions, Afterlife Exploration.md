@@ -839,7 +839,7 @@ Well, it's possible. It's also possible that the real belief system that they ar
 But see, to them, it's terrific acts of heroism. To them.
 
 [01:12:23] Bruce Moen:  
-Yes, and and they may end up in a place where they're living exclusively with others who hold exactly those same beliefs and perpetrate such acts on everyone else in that belief system territory.
+Yes, and they may end up in a place where they're living exclusively with others who hold exactly those same beliefs and perpetrate such acts on everyone else in that belief system territory.
 
 [01:12:35] Art Bell:  
 So then they're with their buds, which means there'd be hundreds of virgins around.
@@ -1415,7 +1415,7 @@ Ah, that's the third one.
 That's. Oh, I'm getting all. See, I've got them listed here, and I looked at the last and then the first, figuring. Okay,
 
 [01:51:04] Bruce Moen:  
-The the second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
+The the second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
 
 [01:51:31] Art Bell:  
 All right.
@@ -1766,7 +1766,7 @@ And some who are just not interested.
 But 10%, you think, will give it a shot?
 
 [02:19:30] Bruce Moen:  
-I think so, and and yes, the people who come to my seminars certainly are a self selected group,
+I think so, and yes, the people who come to my seminars certainly are a self selected group,
 
 [02:19:35] Art Bell:  
 Predisposed, yeah.

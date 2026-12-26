@@ -419,7 +419,7 @@ Very good point. You know what, Art? Is it committing suicide if I give my email
 You do so at your own risk. I warn you that. Ha ha ha ha. Yes, it is, Bryce. Yeah. Feel free.
 
 [00:30:14] Bryce Zabel:  
-Well, I mean, you know, people can certainly, if if you can't get it any other way, you know, write to me at, and I'm bztv. At aol dot com.
+Well, I mean, you know, people can certainly, if you can't get it any other way, you know, write to me at, and I'm bztv. At aol dot com.
 
 [00:30:27] Caller 3 (David):  
 Bztv at aol dot com, right? Got it. Okay. Secondly, well, well, in no way am I trying to be accusatory. But I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.

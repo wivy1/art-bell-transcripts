@@ -2741,7 +2741,7 @@ Hi, Art. My name is Ben. I'm calling from Moses Lake, Washington.
 Hi, Ben.
 
 [02:26:20] Caller 34 (Ben):  
-Hi. You know, I don't call talk shows, but I called one. I I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit car tabs to $30 a year.
+Hi. You know, I don't call talk shows, but I called one. I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit car tabs to $30 a year.
 
 [02:26:35] Art Bell:  
 To limit-

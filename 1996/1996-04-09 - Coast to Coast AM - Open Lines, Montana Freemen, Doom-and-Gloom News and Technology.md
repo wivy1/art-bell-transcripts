@@ -1792,7 +1792,7 @@ Well,
 Frivolously.
 
 [01:56:25] Art Bell:  
-Yeah, I no, I understand. I, I feel the same way. I don't know that any of that's true, but I also very much.
+Yeah, I no, I understand. I feel the same way. I don't know that any of that's true, but I also very much.
 
 [01:56:31] Caller 28:  
 But it pleases me to believe it.

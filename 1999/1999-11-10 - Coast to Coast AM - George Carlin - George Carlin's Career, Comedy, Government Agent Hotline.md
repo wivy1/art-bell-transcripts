@@ -1249,7 +1249,7 @@ And I will cop out to that. I'm sure there's some flame burning dimly in me that
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
 
 [01:35:45] George Carlin:  
-Well, you know something? When you're stuck in local time, that is when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
+Well, you know something? When you're stuck in local time, that is when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on a limited basis. And but I think that if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
 
 [01:36:34] Art Bell:  
 So in other words, you look at current social behavior and it's not that much above caveman level.
@@ -1726,7 +1726,7 @@ Well, I spent 20 years with the IRS trying to recover from a bad old tax bill th
 Millions and millions, huh?
 
 [02:03:24] George Carlin:  
-But they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
+But they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
 
 [02:03:58] Art Bell:  
 So you're telling me you really couldn't quit right now?

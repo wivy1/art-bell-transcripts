@@ -652,7 +652,7 @@ Yes, or all I can say is that having experienced brushes with sudden death, it w
 Fascinating. All right. Well, I don't want to stop you from your story. Anyway, here the car crashed, and, and I guess you - what happened to you?
 
 [01:07:12] John Hogue:  
-Well, there was no time to think about dying because I, I wasn't dead in a way. I was thrown into this state of goldenness, and it's very difficult to explain in dialectics of words what this was, except that it was quite paradoxical that I was everywhere and nowhere at the same time, and that I was not daring, so to speak, as much as I had been daring in my body just the moment before as a person in a body.
+Well, there was no time to think about dying because I wasn't dead in a way. I was thrown into this state of goldenness, and it's very difficult to explain in dialectics of words what this was, except that it was quite paradoxical that I was everywhere and nowhere at the same time, and that I was not daring, so to speak, as much as I had been daring in my body just the moment before as a person in a body.
 
 And I recall presences there who were very loving and impressing upon me without words, without anything. In fact, it was like pure communication that I didn't have to go back.
 
@@ -2420,7 +2420,7 @@ I mean, we all know how it'll end if we follow the track into the ditch, you kno
 But on the other hand, if you look down the strand of time, John, if you can look ahead in time, there is always going to be a door off to the side that would lead to destruction. And while we might not walk through that door today or tomorrow or even in the year 2000, what are the odds that we can go down this strand of time forever without finally walking through that damn door?
 
 [03:17:15] John Hogue:  
-Well, you know, it's in the question. I sense there's a- there's basically- there's always death and rebirth, and, and there are cycles. There are golden ages and dark ages, and we're at pretty much the bottom now of a dark age, and we're going to start rising out of it in the next few centuries, according to the Indian mystic Meher Baba.
+Well, you know, it's in the question. I sense there's a- there's basically- there's always death and rebirth, and there are cycles. There are golden ages and dark ages, and we're at pretty much the bottom now of a dark age, and we're going to start rising out of it in the next few centuries, according to the Indian mystic Meher Baba.
 
 By 700 years from now, we will be- the whole world will be an enlightened paradise. It'll peak then, 700 years from now, and then, then we'll- you know, we take for granted the enlightenment. We take for granted how beautiful it is, and then naturally, you start sinking into another cycle, and go into the dark. And it seems, seems that this is the way it is here in this certain plane of existence. It seems to be a classroom that goes up and down, and, and-
 

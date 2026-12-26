@@ -2625,7 +2625,7 @@ You know, it was cool to be on drugs. You know that sort of thing.
 Yep.
 
 [02:42:05] Caller 49:  
-And I'm just wondering if if that's influencing our kids today too. So-
+And I'm just wondering if that's influencing our kids today too. So-
 
 [02:42:11] Art Bell:  
 Um.

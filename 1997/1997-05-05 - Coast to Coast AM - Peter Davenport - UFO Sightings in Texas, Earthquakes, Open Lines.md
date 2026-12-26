@@ -3579,7 +3579,7 @@ Yes. Well, I was stationed in Philadelphia for two years, and we were the last s
 Ah.
 
 [02:59:11] Caller 61:  
-And I was just curious if if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
+And I was just curious if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
 
 [02:59:27] Art Bell:  
 See, you should have called a little bit earlier because we went off the air at 6 a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
@@ -4065,7 +4065,7 @@ Yeah, it's good. I, you know, was fading out a little bit about 10 miles east of
 Yes.
 
 [03:19:42] Caller 68:  
-It's been canceled in Cleveland. I don't know if if you were aware of that.
+It's been canceled in Cleveland. I don't know if you were aware of that.
 
 [03:19:47] Art Bell:  
 Well, I have had some communication from Bryce Zabel, who is a producer, and it looks like Dark Skies is going to be canceled. There are going to be perhaps one, maybe two more episodes that will air in some markets.

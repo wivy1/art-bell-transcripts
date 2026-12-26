@@ -2075,7 +2075,7 @@ Absolutely, we are getting
 Close to cloning cloning of individual organs.
 
 [02:36:38] Paul Pearsall:  
-Right, and and I don't, I really don't. That's outside of my area of expertise. I don't know, but it does raise several other issues, doesn't it? In terms of what we're talking about tonight.
+Right, and I don't, I really don't. That's outside of my area of expertise. I don't know, but it does raise several other issues, doesn't it? In terms of what we're talking about tonight.
 
 [02:36:48] Art Bell:  
 Oh boy!

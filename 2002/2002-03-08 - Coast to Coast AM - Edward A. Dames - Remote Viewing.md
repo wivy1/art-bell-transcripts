@@ -103,7 +103,7 @@ Hi again. I watched the Maury Povich show today, and they were talking about gho
 Oh.
 
 [00:28:28] Caller 3 (Maureen):  
-And I think yes, and and they did some EVP.
+And I think yes, and they did some EVP.
 
 [00:28:33] Art Bell:  
 Oh, did they?
@@ -1777,7 +1777,7 @@ It happens to me too. It's the damnedest thing. I've never remote viewed the cau
 Well, there you go. There, there is another cute little target for you.
 
 [02:19:41] Edward A. Dames:  
-It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and and if you can develop a model for something, whether it's one of the beauties of expert remote viewing, the technique itself is it's a foot in the door. If you turn your attention and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
+It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and if you can develop a model for something, whether it's one of the beauties of expert remote viewing, the technique itself is it's a foot in the door. If you turn your attention and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
 
 [02:20:11] Art Bell:  
 Is this a specific enough thing?
@@ -2193,7 +2193,7 @@ Could I go to Mel's Holes? Number one, have you well have you thought about espe
 Yes. All right. Mel's holes would be a really good subject to look into. Now
 
 [02:38:39] Edward A. Dames:  
-We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all the other stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second hole.
+We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all the other stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second hole.
 
 [02:39:08] Art Bell:  
 Yes, we did another show, and I guess I would have to catch you up on all of that. Is there any way of viewing the inner Earth? In other words, finding out if what geologists believe to be true about the Earth, and they really don't know.

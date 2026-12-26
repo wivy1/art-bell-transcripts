@@ -1850,7 +1850,7 @@ Touch subjects that nobody else wants to mess with.
 I know.
 
 [02:25:38] Caller 19 (Christopher):  
-Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to set up this place to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could weed them out.
+Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to set up this place to do that here in Southern Colorado, and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could weed them out.
 
 [02:26:09] Art Bell:  
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.

@@ -1717,7 +1717,7 @@ I'm in Toronto, Canada.
 Toronto, Canada. Okay, go ahead.
 
 [03:14:21] Caller 2:  
-Dr. Brown, you were talking about Roswell, and I was wondering if if the army has possession of the bodies, if there were bodies that were found, and if they were Martian or they were gray, or do you have any description on that?
+Dr. Brown, you were talking about Roswell, and I was wondering if the army has possession of the bodies, if there were bodies that were found, and if they were Martian or they were gray, or do you have any description on that?
 
 [03:14:38] Courtney Brown:  
 Good question. They were they were gray. They were not Martians. You know the odd thing about that Roswell event. By the way, yes, the wreckage is still around. We even send some remote viewers from time to time to the current location of the wreckage. It's sort of when you get to the point where you can do things like this, you have to think of new targets that will keep the

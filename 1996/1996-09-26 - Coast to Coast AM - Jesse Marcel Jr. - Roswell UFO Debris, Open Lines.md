@@ -35,7 +35,7 @@ Well, my dad woke me up early in the morning to show us some debris that he brou
 Can you remember what he actually said he had found?
 
 [00:03:35] Jesse Marcel Jr.:  
-Well, you know, I, I don't want to put words in his mouth, but I, I think he said that this was part of a flying saucer or something to that effect. At that time, I really wasn't quite sure what a flying saucer was, but I certainly later found out what the connotation was.
+Well, you know, I don't want to put words in his mouth, but I think he said that this was part of a flying saucer or something to that effect. At that time, I really wasn't quite sure what a flying saucer was, but I certainly later found out what the connotation was.
 
 [00:03:54] Art Bell:  
 Well, at 12 years old, the I guess the phrase "flying saucer" would at least get your attention. Oh
@@ -515,7 +515,7 @@ No, he was Very generous with me, and I was the only kid, you know, the spoiled 
 Doctor, has all this in some way affected you now in life? I'm sure that everybody who knows the name Marcel asks you questions about this. Have you developed an interest in the subject, or have you gone the opposite way?
 
 [00:29:00] Jesse Marcel Jr.:  
-Well, you know what I do is since this happened, I surmise that we're not alone in the universe. So I, I am a very avid astronomer, and I read everything I can about cosmology, and that's why I find that Martian meteorites so intriguing because this is the first crack in the door where they're being able to prove perhaps that we are not alone. That there is certainly life forms elsewhere, and as close as our doorstep on Mars.
+Well, you know what I do is since this happened, I surmise that we're not alone in the universe. So I am a very avid astronomer, and I read everything I can about cosmology, and that's why I find that Martian meteorites so intriguing because this is the first crack in the door where they're being able to prove perhaps that we are not alone. That there is certainly life forms elsewhere, and as close as our doorstep on Mars.
 
 [00:29:32] Art Bell:  
 So you are you are interested. Is this something that you developed later in life, or
@@ -1687,7 +1687,7 @@ I have a question for you.
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
-If you're driving along and somebody tails you in the car. What do you usually do if if they want to get out, want you to get out of your car and start a fight?
+If you're driving along and somebody tails you in the car. What do you usually do if they want to get out, want you to get out of your car and start a fight?
 
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?
@@ -3144,7 +3144,7 @@ If he did, the newspaper did not pick up on it. They left a description of the e
 Dumb reporters.
 
 [02:41:31] Caller 31 (Corky):  
-But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about 9 a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
+But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about 9 a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
 
 [02:43:04] Art Bell:  
 Really?

@@ -703,7 +703,7 @@ But wait, wait a minute, sir, sir. What? There, there's this big open question.
 Go ahead.
 
 [00:36:37] Art Bell:  
-If you're Saddam Hussein and you've got half a million U.S. troops coming at you, right, and and the biggest air show, shock and awe, all the rest of it coming at you. See, if you're not, if you're going to, if you have those weapons,
+If you're Saddam Hussein and you've got half a million U.S. troops coming at you, right, and the biggest air show, shock and awe, all the rest of it coming at you. See, if you're not, if you're going to, if you have those weapons,
 
 [00:36:51] Caller 8 (Robert):  
 Go
@@ -1990,7 +1990,7 @@ Okay, well I should just clarify the situation. I haven't seen this thing myself
 Yeah, I take it you've never personally.
 
 [02:06:09] Nick Pope:  
-I've never seen a UFO myself, sadly. Although I, I do live in hope. I think it's hugely unfair that all you guys have these fantastic sightings, and I got to run the, you know, the government's UFO project, and I haven't seen one.
+I've never seen a UFO myself, sadly. Although I do live in hope. I think it's hugely unfair that all you guys have these fantastic sightings, and I got to run the, you know, the government's UFO project, and I haven't seen one.
 
 [02:06:25] Art Bell:  
 I wonder. I wonder. I wonder, Nick, if you had seen one and you had become public about it, whether you would still have the job.

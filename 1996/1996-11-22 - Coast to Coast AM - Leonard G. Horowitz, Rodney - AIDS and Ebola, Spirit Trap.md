@@ -1651,7 +1651,7 @@ All right, so this is like a- Before we get to how you sealed it off. This is li
 Right?
 
 [02:01:01] Art Bell:  
-It gets in there, and you flip the switch and turn it on, and and that's it.
+It gets in there, and you flip the switch and turn it on, and that's it.
 
 [02:01:06] Rodney:  
 That's absolutely right.
@@ -2452,7 +2452,7 @@ How you doing?
 Fine.
 
 [02:22:48] Caller 14 (Dan):  
-Ah, man, this is fascinating. Ah, Rodney, I commend you for your adventurous spirit and, ah, if if I was doing this, I would try to get my wife to, you know, this could be a fabulous learning experience, posing questions to the entity about what things are like in the spirit realm. If it's being honest with you, it could be a great chance to learn some things and you know ask questions about the hereafter. And also, there are inroads you could make, actions you could take to maybe get this story on one of the TV shows. And there is a way to contact that Ghostbuster that sightings used.
+Ah, man, this is fascinating. Ah, Rodney, I commend you for your adventurous spirit and, ah, if I was doing this, I would try to get my wife to, you know, this could be a fabulous learning experience, posing questions to the entity about what things are like in the spirit realm. If it's being honest with you, it could be a great chance to learn some things and you know ask questions about the hereafter. And also, there are inroads you could make, actions you could take to maybe get this story on one of the TV shows. And there is a way to contact that Ghostbuster that sightings used.
 
 [02:23:36] Art Bell:  
 Yeah do you want publicity beyond this program, Rodney?

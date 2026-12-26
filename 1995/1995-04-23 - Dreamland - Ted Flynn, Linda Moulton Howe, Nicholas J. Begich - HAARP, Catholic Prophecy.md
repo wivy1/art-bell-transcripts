@@ -368,7 +368,7 @@ They do.
 [00:37:49] Ted Flynn:  
 Okay, but say they allow it there, but in the classroom you can't have any sort of even a moment of silence legally.
 
-1973, we had Roe versus Wade, which legalized abortion in the United States. The roots of violence are senned in spiritual things. That if if there isn't any sort of spiritual dimension in a person's life, the fruits are what we're now seeing in Oklahoma and in Waco and other parts of the world, there's a total stripping of a person's identity from the spiritual. So that's why you're seeing the news like it is every night.
+1973, we had Roe versus Wade, which legalized abortion in the United States. The roots of violence are senned in spiritual things. That if there isn't any sort of spiritual dimension in a person's life, the fruits are what we're now seeing in Oklahoma and in Waco and other parts of the world, there's a total stripping of a person's identity from the spiritual. So that's why you're seeing the news like it is every night.
 
 But when you were brought up, I'll bet you know you could leave your bike on your front lawn and you know you were able to.
 
@@ -434,7 +434,7 @@ Yes.
 [00:47:06] Ted Flynn:  
 And this is, in essence, what is being spoken about. We really have a one-world government and a one-world financial system right now, pretty much put in place. And this is why the messages are saying what they're saying because we're in deep trouble.
 
-And you know, take what's happening in Southern California, Northern California, with floods and a great deal of the country's produce. I've actually heard it's a very, very high percentage of all of the country's produce. I'd be a little reluctant to say because I'm not sure, but if if you have a serious economic or some sort of geological problem in California, it will affect the world. I remember when I was doing a lot of financial work just about five or six years ago, I saw that California, as a state, had the eighth largest GNP in the world, eighth largest gross national product.
+And you know, take what's happening in Southern California, Northern California, with floods and a great deal of the country's produce. I've actually heard it's a very, very high percentage of all of the country's produce. I'd be a little reluctant to say because I'm not sure, but if you have a serious economic or some sort of geological problem in California, it will affect the world. I remember when I was doing a lot of financial work just about five or six years ago, I saw that California, as a state, had the eighth largest GNP in the world, eighth largest gross national product.
 
 [00:48:05] Art Bell:  
 Believe that it accounts for about 20% of the the gross national product of this country. It's about 20%, right, Ted?

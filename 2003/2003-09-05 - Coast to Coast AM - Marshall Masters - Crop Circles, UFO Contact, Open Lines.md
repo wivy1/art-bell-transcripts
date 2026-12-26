@@ -968,7 +968,7 @@ Well, I look at the UFO enigma phenomenon and all that, with a little bit of a d
 What is your point of view?
 
 [01:09:53] Caller 7:  
-Well, I believe that it's a real phenomenon. They exist, and there are beings that exist out there. But I wouldn't just go, you know, quietly into the night and and embrace, totally embrace them if they're so advanced and well, technologically advanced and otherwise. Then
+Well, I believe that it's a real phenomenon. They exist, and there are beings that exist out there. But I wouldn't just go, you know, quietly into the night and embrace, totally embrace them if they're so advanced and well, technologically advanced and otherwise. Then
 
 [01:10:16] Art Bell:  
 Any more than you'd open all email attachments, right? I mean, you think before you click.

@@ -454,7 +454,7 @@ Yeah, it's the laws of nature. You know, quite frankly, you know, you you know, 
 99.9%.
 
 [00:38:45] Phillip H. Krapf:  
-99.99%. Nine. I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's an awful lot of animals. Well, you know you're talking about microbes and and you know sea sea urchins and animals like that. You know
+99.99%. Nine. I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's an awful lot of animals. Well, you know you're talking about microbes and you know sea sea urchins and animals like that. You know
 
 [00:39:11] Art Bell:  
 Still it's a bunch.
@@ -649,7 +649,7 @@ Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they 
 What was this message, Phil? Yeah. A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:53:26] Phillip H. Krapf:  
-I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and this information came to me along that line, you know. So.
+I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and this information came to me along that line, you know. So.
 
 [00:54:35] Art Bell:  
 So this would be a rather sad event for the human race. Not only what would occur here on Earth, but the loss of the opportunity for contact now. Who knows? In their time, they might not come by for a few thousand or a million more years.
@@ -1560,7 +1560,7 @@ Good morning, Art.
 Good morning.
 
 [01:46:13] Caller 12:  
-Hi, I I was wondering about what your opinion is on reincarnation, as opposed to you die once and go off to heaven, or you die and you go nowhere. And I was wondering, I read your book, The Art of Talk, and that was an excellent book.
+Hi, I was wondering about what your opinion is on reincarnation, as opposed to you die once and go off to heaven, or you die and you go nowhere. And I was wondering, I read your book, The Art of Talk, and that was an excellent book.
 
 [01:46:28] Art Bell:  
 Thank you.
@@ -2261,7 +2261,7 @@ And I commenced to telling her all about my the horse that I rode, the regiment 
 Do you actually remember telling all of this yourself, first person, or are you relaying now to me what they told you? You said—or both?
 
 [02:18:02] Caller 21 (Andre):  
-No, I reme—I remember it clearly, even today, and and even so, even more so, I remember before that my love for the ocean. I remember it vaguely, but as of today, I am a big nautical buff, and I know how to sail without even having to have a sailing lesson.
+No, I reme—I remember it clearly, even today, and even so, even more so, I remember before that my love for the ocean. I remember it vaguely, but as of today, I am a big nautical buff, and I know how to sail without even having to have a sailing lesson.
 
 [02:18:25] Art Bell:  
 That's pretty good.

@@ -84,7 +84,7 @@ I know PCB is used in transformers, electrical transformers, or used to be.
 [00:08:37] Michael H. Brown:  
 It's a coolant. That's right, and also used in the manufacture of - was used in the manufacture of certain plastics and so forth. Very similar to DDT, and as far as a family of chemicals.
 
-And, and then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
+And then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
 
 And then I went in there and I did kind of an informal health survey in May of 1978. And I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
 
@@ -109,7 +109,7 @@ I think it is if you don't have proper guidance. I was writing about - specifica
 I live there, Michael. I know-
 
 [00:11:22] Michael H. Brown:  
-Branch Brook Park, and, and, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over seventy of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
+Branch Brook Park, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over seventy of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
 
 And so I kind of wrote the story, and I, you know, I, I always was in consultation with county district attorney investigators, with high-level detectives, with FBI agents, with federal marshals, and I kind of knew where I could step and where I couldn't.
 
@@ -167,7 +167,7 @@ No, I mean I wasn't. I wasn't.
 Not that fast.
 
 [00:15:28] Michael H. Brown:  
-I was. I may have had a couple drinks that night. I, I went to sleep, and I, I woke up, oh, middle of the night. I, I didn't look at the clock. I don't- or at least I don't remember. It was probably the first time around 3 o'clock in the morning, and I woke up because I had a very startling dream.
+I was. I may have had a couple drinks that night. I went to sleep, and I woke up, oh, middle of the night. I didn't look at the clock. I don't- or at least I don't remember. It was probably the first time around 3 o'clock in the morning, and I woke up because I had a very startling dream.
 
 I dreamt that I was on this, like a hospital gurney, and there were these luminous entities, for lack of better terminology, around me,
 
@@ -252,7 +252,7 @@ And what I found, really, Art, is that scientists have no idea what happened or 
 How long do you think we've been on Earth? Man, that is.
 
 [00:25:37] Michael H. Brown:  
-I don't know. I mean, if if you if you believe in their dating techniques, radiocarbon dating and thermoluminescence, I mean, you could, I guess you could argue that modern man, anatomically modern man, has been around for 100,000 to 200,000 years, and and in kind of an ape-man form for hundreds of thousands of years previous.
+I don't know. I mean, if if you if you believe in their dating techniques, radiocarbon dating and thermoluminescence, I mean, you could, I guess you could argue that modern man, anatomically modern man, has been around for 100,000 to 200,000 years, and in kind of an ape-man form for hundreds of thousands of years previous.
 
 [00:25:59] Art Bell:  
 Well, you're an investigative journalist. Do you believe that generally, or do you believe that man has only been here, say, 6,000 years?
@@ -819,7 +819,7 @@ Well, I mean, biblically, whether it's in the Book of Revelation or elsewhere, t
 
 And is there a significance with an announcement of major events coming? I mean, the- say all these alleged hitchhikers saying that Gabriel is bringing the trumpet to his lips. Does that mean chastisement? Does that mean like what you mentioned with that with events coming in in the world? A lot of people think that we're on the verge of some type of manifestation of Christ's power, type of, perhaps, phenomenon that will bring people back. I don't know, but again, this comes- this hitchhiker phenomenon comes right from a- is, is not related at all to Marian apparitions, and yet it's part of the supernatural episode.
 
-There's so much going on right now, and it's, and it's- and I don't pretend, Art, and I hope I haven't come across pretentiously because I don't pretend to have the answers. I'm just trying to observe and report and and to warn. But something, something's coming down.
+There's so much going on right now, and it's, and it's- and I don't pretend, Art, and I hope I haven't come across pretentiously because I don't pretend to have the answers. I'm just trying to observe and report and to warn. But something, something's coming down.
 
 [01:15:34] Art Bell:  
 Something big's about to happen.
@@ -945,7 +945,7 @@ All right, economically, politically, I would say the new world order is on the 
 [01:28:24] Michael H. Brown:  
 Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
 
-Throughout history, the world has never been united as as one world, and and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
+Throughout history, the world has never been united as as one world, and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
 I don't want to be paranoid because I think we can you know we can start to be a Chicken Little here sometimes, but on the other hand, look around you. What's going on here with this globalism? And what bothers me is that when you do have globalism, like United Nations religious program, they have a spiritual program that tries to unify religion. They always try to unify it under pagan belief system, and there's a real anti-Christian bent.
 

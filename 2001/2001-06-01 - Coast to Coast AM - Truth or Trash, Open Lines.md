@@ -3571,7 +3571,7 @@ The bike was like stuck in the grill,
 plastered on the grill.
 
 [02:19:22] Caller 75 (Jeannie):  
-So I don't know if the truck stopped because it just couldn't go anymore, or if if he didn't know he hit. I don't know the story,
+So I don't know if the truck stopped because it just couldn't go anymore, or if he didn't know he hit. I don't know the story,
 
 [02:19:31] Art Bell:  
 And you don't know what happened to the kid.

@@ -428,7 +428,7 @@ Pleased to speak with y'all this evening. It seemed like to me that that in a se
 Required an occupation, sir.
 
 [00:48:59] Caller 2:  
-You think it would have been a large scale occupation, or couldn't we have done it by simply accepting a surrender and and on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam.
+You think it would have been a large scale occupation, or couldn't we have done it by simply accepting a surrender and on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam.
 
 [00:49:14] Art Bell:  
 Well, yes. I mean, there was that moment when that could have been done politically in every other way. It could have been done, I guess. I don't know what the back channel communications were from other Arab countries toward the end of the war, maybe you could help with that, Mr. Ambassador. Were the other Arab countries saying, "You've got to stop now. That's it. Stop there," or was that our decision?
@@ -1247,10 +1247,10 @@ Well, we can ratchet the action up. In other words, we can show him that we're s
 Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left. What is your next move?
 
 [01:49:30] Caller 12:  
-Well, first of all, we we could we saw in the last Persian Gulf War in the last Desert Storm that they weren't very effective at shooting our aircraft down, and I don't think we have to send aircraft over his gunneries in order to act like a bunch of ducks and decoys. I mean, we can simply sit offshore and we can bomb the hell out of him with B-52s and and with Tomahawk missiles off the Navy ships until until the year 2000 if we have to. I mean, we're in a perfect position to just start to wait him out, hurt him a little bit more each day or each week till he finally gets the message and gets tired of it and retracts his troops and stops the aggression.
+Well, first of all, we we could we saw in the last Persian Gulf War in the last Desert Storm that they weren't very effective at shooting our aircraft down, and I don't think we have to send aircraft over his gunneries in order to act like a bunch of ducks and decoys. I mean, we can simply sit offshore and we can bomb the hell out of him with B-52s and with Tomahawk missiles off the Navy ships until until the year 2000 if we have to. I mean, we're in a perfect position to just start to wait him out, hurt him a little bit more each day or each week till he finally gets the message and gets tired of it and retracts his troops and stops the aggression.
 
 [01:50:13] Art Bell:  
-Let me tell you what I would do if I were Saddam. Okay. Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and and escalate things until until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
+Let me tell you what I would do if I were Saddam. Okay. Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and escalate things until until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
 
 [01:50:55] Caller 12:  
 Well, terrorism is something that that we always risk any time we go after an aggressor.

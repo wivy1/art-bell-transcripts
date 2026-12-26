@@ -419,7 +419,7 @@ Well, I think that that they are in in especially in related to the abduction ph
 Huh. I suppose to conduct a successful abduction, one has to know something about the target, right?
 
 [00:49:26] David Jacobs:  
-Well, yes, and and of course, people are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when hybrids deal with them, they deal with them for long periods of time.
+Well, yes, and of course, people are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when hybrids deal with them, they deal with them for long periods of time.
 
 [00:49:47] Art Bell:  
 A hybrid. Let's define a hybrid. When you two say hybrids, what do you mean? Either one of you.
@@ -476,7 +476,7 @@ Well, in one of the cases I deal with in Sight Unseen, there seems to be a kind 
 We are now several years down line from when I first interviewed both of you, and so many, many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
 
 [00:55:57] David Jacobs:  
-I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very, very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and and it leads you to one place. I think.
+I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very, very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and it leads you to one place. I think.
 
 [00:56:45] Budd Hopkins:  
 Yeah, Art, I've been asked about that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
@@ -578,7 +578,7 @@ In a sense?
 Yes.
 
 [01:08:47] David Jacobs:  
-And my own research has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrids. At least that's where the evidence seems to lead.
+And my own research has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrids. At least that's where the evidence seems to lead.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -1309,7 +1309,7 @@ You know, you might be right, Art. I wish I could say to you, oh no, no, no, it'
 Well, you're smart enough to consider at least what others seem to refuse to wish to consider, either because of societal pressure or because I don't know, because somehow it's all a done deal, and we laugh at these things, and we don't pay attention when people tell stories, and we don't even pay attention when we seemingly have proof. We just don't pay attention at all. So if it's what you say it is, it's going to be a done deal, and there's not going to be a thing we can do about it.
 
 [02:18:50] David Jacobs:  
-Yeah, you know, I I fantasized about what's going to happen in the future and how how one of these days I'm going to be proven right and all the rest of that stuff. And but what I actually think is that if I'm ever proven right, nobody's going to care who said it first. They're going to think of only one thing: run.
+Yeah, you know, I fantasized about what's going to happen in the future and how how one of these days I'm going to be proven right and all the rest of that stuff. And but what I actually think is that if I'm ever proven right, nobody's going to care who said it first. They're going to think of only one thing: run.
 
 [02:19:11] Art Bell:  
 That's right. Well, that's absolutely right. I just I I hope you're wrong, but I have this. I've always had since I talked to you the very first time. I had this nagging, terrible feeling that you were right. And and again, that goes back to the question I asked at the beginning of the half hour. If you really feel you're right, and I can sense you feel that way, even if you're not willing to get out there as strongly as I am, then then what about this screaming from the top of the lungs thing?
@@ -1720,7 +1720,7 @@ But you're sure there's not some transference that takes place. For example, fro
 Yes, sir. I have thought about that, and I drove to San Antonio on a regular basis to see Constance Clear, who is considered to be one of the best therapists on abduction issues.
 
 [02:43:41] Art Bell:  
-So you're trying to get help, and and why did you do that? What did you hope to get from her? An understanding of what happened to you? Did you want to be regressed? What?
+So you're trying to get help, and why did you do that? What did you hope to get from her? An understanding of what happened to you? Did you want to be regressed? What?
 
 [02:43:53] Caller 2 (Mary):  
 I wanted to get them to stop abducting me. I I wanted I wanted to get them to stop abducting members of my family.

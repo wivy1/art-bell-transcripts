@@ -626,7 +626,7 @@ All right. What are you seeing on the one screen, Gordon?
 The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.
 
 [00:56:00] Gordon-Michael Scallion:  
-And the magnitudes would be six and seven, and and those things did come to pass. And then the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
+And the magnitudes would be six and seven, and those things did come to pass. And then the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
 
 Which which the next major quake I see is in California in the Palm Springs area. Originally was about a 100 mile radius, and I now feel it a little tighter. I see it about a 50-mile radius of Palm Springs.
 
@@ -790,7 +790,7 @@ And I take it they talk with you privately, even more openly?
 There are in 1991, no one would talk to me after we made some forecasts that did occur a few, and now there are there are many, literally, literally hundreds of them who I who I've spoken with. A lot of them are retired, who you know, who no longer are dependent upon their jobs or their grants, and they can speak more freely.
 
 [01:12:01] Art Bell:  
-I've been trying to. I've talked to the USGS, and I've noticed the same thing. You can find retired geologists who will talk. The ones still involved in some way are very closed-mouth, and and that I guess is understandable.
+I've been trying to. I've talked to the USGS, and I've noticed the same thing. You can find retired geologists who will talk. The ones still involved in some way are very closed-mouth, and that I guess is understandable.
 
 [01:12:15] Gordon-Michael Scallion:  
 Sure.
@@ -897,7 +897,7 @@ That's what the visions indicate. The first waves create tent cities along the C
 One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
 
 [01:24:54] Art Bell:  
-Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
+Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if and when this occurs?
 
 [01:25:06] Gordon-Michael Scallion:  
 I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
@@ -992,7 +992,7 @@ Is it like a return to Native American beliefs? In other words, this consciousne
 [01:33:16] Gordon-Michael Scallion:  
 I believe so, and I believe that what we're seeing is the Native American tradition, and we'd have to look in other countries too - the Aborigines and the Maya - and what we're seeing is that that many of them are teachers. They're establishing some groundwork, some structure that we can follow. Their tradition, and it's been preserved through their prophecies, and that's emerging right now.
 
-We're seeing- I'm seeing personally a lot of that, and and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the people who are trying to clean up the environment. There's a large movement out there,
+We're seeing- I'm seeing personally a lot of that, and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the people who are trying to clean up the environment. There's a large movement out there,
 
 [01:33:57] Art Bell:  
 Yes.
@@ -1010,7 +1010,7 @@ Yeah. And I think it's because at at the at the superconscious level, everything
 All right. Let me stop everything for a moment. You have got various materials. You have your Earth Changes map. I know that is available. And what else do you have that people can get, and how do they get it?
 
 [01:34:51] Gordon-Michael Scallion:  
-Okay. Probably the most. There's two things that I think are that are important to have. One is a the Future Map of the United States is a large wall map. It's in full color and and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
+Okay. Probably the most. There's two things that I think are that are important to have. One is a the Future Map of the United States is a large wall map. It's in full color and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
 
 [01:35:13] Art Bell:  
 So so it's so it's even better than just a map. In other words, it is a map, but then within that map, it will show you what to look for before that change occurs.
@@ -1024,7 +1024,7 @@ And the other item is to keep people informed is our newsletter. It's a monthly 
 Right.
 
 [01:36:06] Gordon-Michael Scallion:  
-Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a that's a valuable tool, and and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
+Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a that's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
 
 [01:36:43] Art Bell:  
 7493\. In other words, you've got a staff on right now.

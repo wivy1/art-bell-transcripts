@@ -70,7 +70,7 @@ Yeah.
 That's how it happened.
 
 [00:26:16] Caller 1 (Stu):  
-Well, no matter how it happened, we got to face it. And you know, I I just have these horrible nightmares of how Bob Dole is going to stack up against Bill Clinton in the debates. And you know, I think really we Republicans had better get behind Harry Browne, get him in the debates, because otherwise Clinton's going to be president for sure.
+Well, no matter how it happened, we got to face it. And you know, I just have these horrible nightmares of how Bob Dole is going to stack up against Bill Clinton in the debates. And you know, I think really we Republicans had better get behind Harry Browne, get him in the debates, because otherwise Clinton's going to be president for sure.
 
 [00:26:41] Art Bell:  
 Well, I don't think Harry Browne is going to be in the debates.
@@ -1312,7 +1312,7 @@ It's not. It's real. For example, Social Security, Cheryl.
 Now that's the serious one that I don't have the answer for, because that involves once again the society who you're asking to who's saying I don't accept this.
 
 [01:52:47] Caller 18 (Max):  
-But then you know then we're I guess then we're a minority. 10% is the number that that I always hear. You know we're 10% of Americans and we're part of that society and we're paying taxes and we're you know we're taking out college loans and going to college and graduating and being contributing members of society. You know running for public office and and all those kinds of things and and you know being productive members of society, but then you know, we're not going to be able to reap the same benefits that heterosexuals are.
+But then you know then we're I guess then we're a minority. 10% is the number that that I always hear. You know we're 10% of Americans and we're part of that society and we're paying taxes and we're you know we're taking out college loans and going to college and graduating and being contributing members of society. You know running for public office and all those kinds of things and and you know being productive members of society, but then you know, we're not going to be able to reap the same benefits that heterosexuals are.
 
 [01:53:22] Caller 19 (Cheryl):  
 Yeah, I, I, I mean, I can understand that that is a problem. And and, but who? I mean, I think maybe if we could even sit down and people could figure out a way where even that aspect of it could be settled outside of the fact, you know, like maybe the person, you know, you get. I, I understand. I understand.
@@ -1444,7 +1444,7 @@ So I would consider just you know, heterosexual relationships is is is not reall
 These same Christian talk shows that you're talking about. What do they say about abortion?
 
 [02:09:51] Caller 20 (Joseph):  
-Well, it's the same thing. I've changed my mind on abortion too. I, I had a lady friend, and you know, we were living together for like 14 years, and she had an abortion, our first and only child we ever conceived.
+Well, it's the same thing. I've changed my mind on abortion too. I had a lady friend, and you know, we were living together for like 14 years, and she had an abortion, our first and only child we ever conceived.
 
 [02:10:06] Art Bell:  
 Did you agree to it?
@@ -1756,7 +1756,7 @@ Yeah, that sometimes people want a couple, and sometimes they don't, and sometim
 Yeah.
 
 [02:26:09] Caller 25 (Lou):  
-So for me, it's kind of a tolerance, kind of an issue, and and acceptance, not not an understanding thing; it's a feeling thing.
+So for me, it's kind of a tolerance, kind of an issue, and acceptance, not not an understanding thing; it's a feeling thing.
 
 [02:26:17] Art Bell:  
 Well, people of the conservative political persuasion have a great deal of difficulty with this because, on the one hand, they would agree with you regarding love, but on the other, and and and at the same time, they are all the time screaming for smaller government, less intrusive government.

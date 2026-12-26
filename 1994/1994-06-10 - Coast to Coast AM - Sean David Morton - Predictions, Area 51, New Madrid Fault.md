@@ -1450,7 +1450,7 @@ If Mount Rainier blows, there will be no real part of Washington that'll be unaf
 Yeah.
 
 [02:00:36] Sean David Morton:  
-Which means that if if the people do their job and if sections of Seattle are going to be evacuated, they're obviously going to be evacuated into the southern part of Washington. The primary thing of the eruption of Rainier is going to be the fact that Rainier is so large, the fact that it has such a large mantle to it, and as I stated, it has the potentiality because of the pluton that is building up underneath Rainier to actually dump enough volcanic ash, which is very reflective of the sun's rays, into the Earth's atmosphere, which will then be carried on the various streams down the lower part of the United States to drop the mean North American temperature by about three degrees, which will lead to very, very big massive storms, worse winters than we've had before, and the possibility of substantial food shortages in the rest of the United States.
+Which means that if the people do their job and if sections of Seattle are going to be evacuated, they're obviously going to be evacuated into the southern part of Washington. The primary thing of the eruption of Rainier is going to be the fact that Rainier is so large, the fact that it has such a large mantle to it, and as I stated, it has the potentiality because of the pluton that is building up underneath Rainier to actually dump enough volcanic ash, which is very reflective of the sun's rays, into the Earth's atmosphere, which will then be carried on the various streams down the lower part of the United States to drop the mean North American temperature by about three degrees, which will lead to very, very big massive storms, worse winters than we've had before, and the possibility of substantial food shortages in the rest of the United States.
 
 [02:01:24] Caller 8 (Al):  
 Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around it, yes. My geology teacher at Eastern Washington University said that Spokane is not earthquake prone, you know. But I tend to disagree because how can they tell, you know, so deep under the earth, you know?
@@ -2200,7 +2200,7 @@ What do we need to do? I've been talking about it for most of the evening, and y
 Sure.
 
 [02:51:11] Sean David Morton:  
-It has a lot to do with self-reliance, respect for others, and basically just getting back to a simple path of love and respect for ourselves, for our friends and family, and and ultimately for the Earth.
+It has a lot to do with self-reliance, respect for others, and basically just getting back to a simple path of love and respect for ourselves, for our friends and family, and ultimately for the Earth.
 
 [02:51:27] Art Bell:  
 But right now, if you had to depend on the current course, your advice, no doubt, would be head for the caves.

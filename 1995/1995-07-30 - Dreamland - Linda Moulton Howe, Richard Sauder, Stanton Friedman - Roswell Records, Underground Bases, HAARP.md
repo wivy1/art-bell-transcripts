@@ -935,7 +935,7 @@ Okay. I want to know about if the Navy's involved in this. There must be a serie
 A series of underwater lakes and streams?
 
 [01:24:52] Art Bell:  
-Of course there is. I- I live in the desert. If it wasn't for underground water, sir, I- I couldn't live here.
+Of course there is. I live in the desert. If it wasn't for underground water, sir, I couldn't live here.
 
 [01:24:57] Caller 5 (Owen):  
 Well, I mean, I'm serious. Is it as diverse as it sounds? I mean, is it?
@@ -1021,7 +1021,7 @@ You- you- you've wounded me, Richard. I'm a talk show host. I do a regular talk 
 Hey, I listen to your show sometimes.
 
 [01:34:21] Art Bell:  
-I- I even admit I'm fascinated by it. So that puts me in that category.
+I even admit I'm fascinated by it. So that puts me in that category.
 
 [01:34:25] Richard Sauder:  
 Well, well, maybe if it's your professional, you know, duty.
@@ -1074,7 +1074,7 @@ No kidding.
 And we used to take our little tour of duty for annual training out at a little place called Fort Irwin. I was wondering if your guest could answer a couple of questions. Sir, do you know about Goldstone Regional Deep Space Tracking Station and the Western Command Center? And were you aware that President Bush visited the command center at the same time that Gorbachev visited the same Southern California area?
 
 [01:43:04] Richard Sauder:  
-No, I didn't know that. I, I am familiar with the Goldstone facility. Never visited, but I've read about it.
+No, I didn't know that. I am familiar with the Goldstone facility. Never visited, but I've read about it.
 
 [01:43:13] Art Bell:  
 What, what can you tell us about what's there? Does this relate some way in some way to an underground facility?

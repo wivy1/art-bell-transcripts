@@ -3490,7 +3490,7 @@ Well, I can. I'll tell you what. I think it was after the beginning portion. The
 Oh, that's weird.
 
 [02:50:57] Caller 39 (Marcy):  
-And and I have a 2-year-old myself, and I know that's like impossible, but she would go through these weird things that were going on. The she wouldn't. The kids would never wake up at night, a 5-year-old and 2-year-old, which I think is very odd myself because I have children.
+And I have a 2-year-old myself, and I know that's like impossible, but she would go through these weird things that were going on. The she wouldn't. The kids would never wake up at night, a 5-year-old and 2-year-old, which I think is very odd myself because I have children.
 
 [02:51:15] Art Bell:  
 Yes.

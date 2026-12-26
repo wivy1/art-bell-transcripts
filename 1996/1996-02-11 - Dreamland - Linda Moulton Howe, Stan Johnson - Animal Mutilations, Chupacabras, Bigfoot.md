@@ -1481,7 +1481,7 @@ I'm in Arizona.
 Arizona. And you say this because of what? You say this because you know what he says is so. You've experienced it.
 
 [01:08:29] Caller 11:  
-I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
+I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
 
 [01:08:59] Art Bell:  
 All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure what you mean.

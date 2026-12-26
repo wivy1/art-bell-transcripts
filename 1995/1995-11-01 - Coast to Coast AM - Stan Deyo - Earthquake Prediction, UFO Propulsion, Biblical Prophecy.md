@@ -1995,7 +1995,7 @@ I'd like to broaden my—
 All right. What is it you want to do?
 
 [01:48:42] Caller 23:  
-Oh, I, I guess I really haven't thought about it because this is the first time around for me. But right now I'm just spinning disc and and you know.
+Oh, I guess I really haven't thought about it because this is the first time around for me. But right now I'm just spinning disc and and you know.
 
 [01:48:54] Art Bell:  
 Well, what what you've got to do first is figure out what direction you want to go in. If you had that, I could probably give you some advice.

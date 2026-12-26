@@ -2170,7 +2170,7 @@ Okay,
 Yeah,
 
 [02:14:48] Caller 1:  
-Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was working on a lot of the same types of items that you're working on.
+Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was working on a lot of the same types of items that you're working on.
 
 [02:15:07] Art Bell:  
 He was ridiculed the same way too,
@@ -2643,7 +2643,7 @@ Hello, Art. It's Jeff. I'm calling from the UK.
 Yes, Jeff.
 
 [02:32:37] Caller 5 (Jeff):  
-Hi. I I was wondering actually if John had anything that he might know about. Well, actually, quite a lot of companies now that are dealing in anti-gravity. There's American Antigravity, TransDimensional Technologies, Jean-Louis Naudin Labs. They're doing a lot on lifter technology. Then there's ones that were just taken out the X Prize. They were trying to get in. They're Hungary-based. I think they were funded by Joe Firmage or something, but they have a company called Gravity Control Technologies. Even British Aerospace is in on the act with Project Greenglow. But the one that most interests me is a Dr. Ning Li. She used to be working under a NASA grant in Huntsville, Alabama, and she was progressing Eugene Podkletnov's research that he was doing in Finland. And apparently, the equipment that they've made was able to do a bit of levitation. So I was just wondering if you had any comments on those.
+Hi. I was wondering actually if John had anything that he might know about. Well, actually, quite a lot of companies now that are dealing in anti-gravity. There's American Antigravity, TransDimensional Technologies, Jean-Louis Naudin Labs. They're doing a lot on lifter technology. Then there's ones that were just taken out the X Prize. They were trying to get in. They're Hungary-based. I think they were funded by Joe Firmage or something, but they have a company called Gravity Control Technologies. Even British Aerospace is in on the act with Project Greenglow. But the one that most interests me is a Dr. Ning Li. She used to be working under a NASA grant in Huntsville, Alabama, and she was progressing Eugene Podkletnov's research that he was doing in Finland. And apparently, the equipment that they've made was able to do a bit of levitation. So I was just wondering if you had any comments on those.
 
 [02:33:33] John Hutchison:  
 Oh, the LiftTech. I used to do that. That's been around since dawn of time, actually, from the '20s. Got some actually neat video footage of it. It's high voltage DC applied to a very light frame, and I used to actually do that just for fun in my other labs there with the high voltage. So I don't know if it has any merits because it's kind of like what you do in a, like a Van de Graaff generator experiment kind of thing or a high voltage ion driven thing thingy. T. Townsend Brown actually did a lot of research in that area himself.
@@ -2814,7 +2814,7 @@ Well, this is not the first time I've heard John on this program. The last time 
 In what area?
 
 [02:40:49] Caller 8 (Michael):  
-Well, he had the tapes back then, and and yet it sounds as though you've still not seen them. I'm proposing that there's a fundamental problem here for scientists of the category of John Hutchison, who who come on this program. They aren't able to find support, and I think we need something like a Coast to Coast AM Foundation, which will see to it that there is more progress done when people like this come forward in coordinating the information in raising funds.
+Well, he had the tapes back then, and yet it sounds as though you've still not seen them. I'm proposing that there's a fundamental problem here for scientists of the category of John Hutchison, who who come on this program. They aren't able to find support, and I think we need something like a Coast to Coast AM Foundation, which will see to it that there is more progress done when people like this come forward in coordinating the information in raising funds.
 
 [02:41:26] Art Bell:  
 Okay, well you've been listening to John for some hours now, and you said an even earlier broadcast. So let me ask you a question: If somebody came to you and they laid all this out for you and said, "Would you pony up some of your own dollars to support this?" What would would you do it?

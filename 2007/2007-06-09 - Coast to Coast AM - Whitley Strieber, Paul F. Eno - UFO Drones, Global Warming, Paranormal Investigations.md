@@ -74,7 +74,7 @@ So that doesn't prove anything.
 Right, and I said that at the time. Now, to me, I maintain what I said when I first saw this, and that is, it is weird, but it seems to me to be terrestrial weird as opposed to extraterrestrial weird.
 
 [00:13:14] Whitley Strieber:  
-Well, you know, I have the opposite feeling. I feel that it's extraterrestrial weird rather than terrestrial weird, and and you know, I mean, I it's really six of one and half a dozen of the other. Flip a coin. I have no way. It's just my instinct and your instinct.
+Well, you know, I have the opposite feeling. I feel that it's extraterrestrial weird rather than terrestrial weird, and you know, I mean, I it's really six of one and half a dozen of the other. Flip a coin. I have no way. It's just my instinct and your instinct.
 
 [00:13:32] Art Bell:  
 Yeah, but it's a very important distinction.
@@ -305,7 +305,7 @@ I know.
 But boy, you know, take we we're taking the gloves off on global warming, and we will succeed because the despite the Chinese and the Indians, what we can do in the West is to we can we are the biggest emitters and so we can make the biggest dent and we can get it to the point where they have to come along
 
 [00:39:08] Art Bell:  
-For another year or so. I understand China will pass us in about a year and and anyway, Whitley, I don't blame them. We industrialized, we made ourselves a good life. They're only trying to follow suit.
+For another year or so. I understand China will pass us in about a year and anyway, Whitley, I don't blame them. We industrialized, we made ourselves a good life. They're only trying to follow suit.
 
 [00:39:22] Whitley Strieber:  
 Well, to an extent, that's true. But the world has changed and they have to face the fact they're not in the world of 50 or 100 years ago. They're in the world of now, and it's wonderful that they're industrializing. But if
@@ -704,7 +704,7 @@ And when these currents are going from one place to another with no apparent sou
 Right.
 
 [01:23:50] Paul F. Eno:  
-So she actually did or would commit suicide in this bathroom. The parasites were attracted to it in a world in which it was taking place, fed upon it, didn't get quite enough, and and came into ours where it had not taken place, and we're feeding upon it. This is wild stuff, but I see this all the time. I really do. This one case I call it the haunted policeman is going on in Vermont right now. We're still working with it, my son Ben and I, who's 15, and he's a he's a great he's great at this. But this is the sort of thing that occurs. I mean, you've got multiple worlds all being used by these things, and this seems to be how they live. So yeah,
+So she actually did or would commit suicide in this bathroom. The parasites were attracted to it in a world in which it was taking place, fed upon it, didn't get quite enough, and came into ours where it had not taken place, and we're feeding upon it. This is wild stuff, but I see this all the time. I really do. This one case I call it the haunted policeman is going on in Vermont right now. We're still working with it, my son Ben and I, who's 15, and he's a he's a great he's great at this. But this is the sort of thing that occurs. I mean, you've got multiple worlds all being used by these things, and this seems to be how they live. So yeah,
 
 [01:24:26] Art Bell:  
 I'm trying to imagine what what just the consideration of suicide, which would be a very strong emotion, of course, would would bring. Why it would bring, well, just a strong emotion, I guess, would bring the parasite in, and then as you mentioned, it wanted more or needed more to continue to exist in this plane, and began looking in the rest of the house.

@@ -939,7 +939,7 @@ I'm glad you caught Ghost.
 Yeah.
 
 [01:33:12] Caller 14:  
-And I- I think he'll be happy in his new home, don't you?
+And I think he'll be happy in his new home, don't you?
 
 [01:33:15] Art Bell:  
 Well, that remains to be seen. I mean, well, you'd think so, wouldn't you?
@@ -2304,7 +2304,7 @@ I got.
 How can you mistrust a wonderful bunch of people like we've got in Washington now? Our congressmen, our senators, the State Department, of the White House, the U.S. Supreme Court. You distrust people like this?
 
 [03:22:14] Caller 30:  
-I, I got a feeling they got something to do with that bombing.
+I got a feeling they got something to do with that bombing.
 
 [03:22:17] Art Bell:  
 Oh, oh, not the bombing.

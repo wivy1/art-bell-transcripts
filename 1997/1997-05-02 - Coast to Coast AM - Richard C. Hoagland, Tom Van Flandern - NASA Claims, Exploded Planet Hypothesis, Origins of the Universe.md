@@ -321,7 +321,7 @@ All right, let's try and bring this home to the people a little bit, because a l
 Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at 3 million years ago, that's quite recently in the history of the solar system, which is billions of years old. We need to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And 3 million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a possibility that natural or an artificial process, the planet blowing up or the object blowing up 3 million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
 
 [00:33:24] Art Bell:  
-All right, is there any way to in any model understand where it blew up was when it blew up based on orbits of comets and and so forth?
+All right, is there any way to in any model understand where it blew up was when it blew up based on orbits of comets and so forth?
 
 [00:33:38] Tom Van Flandern:  
 Yes, there is. There is a trace back that that it was published almost 20 years ago now, traceback of comet orbits that shows the strongest evidence, the dynamical evidence, that comets did originate from the explosion of a body inner near equally to Mars and Jupiter, approximately 3.2 million years ago.
@@ -497,7 +497,7 @@ We hear about it? And they both sort of went silent for a moment, and then said,
 Well, what I thought was interesting, and I want to go back to this proprietary data thing. They made a very clear case that well, the reason we don't have live data now, the problems of the contracts and this blanket period of exclusivity or monopoly for the pet scientists, notwithstanding, is that the data is now so complex that it just takes a lot longer to analyze it and to create pictures from it, which in their minds is what anybody is really looking for, and to put it out there.
 
 [00:51:56] Art Bell:  
-Yeah, but if if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the suns being born did make it to us.
+Yeah, but if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the suns being born did make it to us.
 
 [00:52:19] Richard C. Hoagland:  
 Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they basically gave you a what we would call Geico answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
@@ -880,7 +880,7 @@ Long answer or short answer?
 Short.
 
 [01:18:41] Richard C. Hoagland:  
-No. What's even more appalling is now this is where Don Savage really should have done his homework, and because he's being paid by us taxpayers, he really should have known what he was talking about. He did not know the contents of the two Europa proposals, and one of them is from JPL. So he made it sound like he got these 34 RFPs out there, which was NASA's request, and that what came back was you know good stuff and not so good stuff and pretty bad stuff, and they kind of winnowed out the bad stuff, and they've now focused in on five of the best, and they'll give them help and they'll give them money and they'll kind of groom and preen and and perfect it, and then they'll pick one or two, maybe even one out of those five, to fund.
+No. What's even more appalling is now this is where Don Savage really should have done his homework, and because he's being paid by us taxpayers, he really should have known what he was talking about. He did not know the contents of the two Europa proposals, and one of them is from JPL. So he made it sound like he got these 34 RFPs out there, which was NASA's request, and that what came back was you know good stuff and not so good stuff and pretty bad stuff, and they kind of winnowed out the bad stuff, and they've now focused in on five of the best, and they'll give them help and they'll give them money and they'll kind of groom and preen and perfect it, and then they'll pick one or two, maybe even one out of those five, to fund.
 
 [01:19:26] Art Bell:  
 Sure.
@@ -910,7 +910,7 @@ Now, one of these proposals from a very good group at JPL send an orbiter to Eur
 Right.
 
 [01:21:16] Richard C. Hoagland:  
-And the idea was that after you've gone into orbit, you would release the ball, or maybe you'd release the ball as you're approaching. I think that's what they would crash into one of those cracks, those dark cracks, right? Where the suspicion is, in my model almost 20 years ago, and in NASA's model now, that there's brown gunk, there's orgoo, maybe even little dead beasties coming up from the oceans underneath, and the 22-pound depleted uranium, you know, from your friendly local neighborhood warheads, you know, Gulf War, et cetera, sure, would cause an incredible spray of ice and and debris and maybe even water. In other words, it would cause a an explosion, an artificial cratering event.
+And the idea was that after you've gone into orbit, you would release the ball, or maybe you'd release the ball as you're approaching. I think that's what they would crash into one of those cracks, those dark cracks, right? Where the suspicion is, in my model almost 20 years ago, and in NASA's model now, that there's brown gunk, there's orgoo, maybe even little dead beasties coming up from the oceans underneath, and the 22-pound depleted uranium, you know, from your friendly local neighborhood warheads, you know, Gulf War, et cetera, sure, would cause an incredible spray of ice and debris and maybe even water. In other words, it would cause a an explosion, an artificial cratering event.
 
 [01:22:01] Art Bell:  
 Right.
@@ -1678,7 +1678,7 @@ Well, then
 Malin, he's not answerable in terms of his contract to anybody at the agency up to six months or a year.
 
 [02:15:18] Art Bell:  
-No, but the American people certainly would like to know that he's answerable to good science, wouldn't they? Yeah, of course they would. Okay, well then a good good debate on the science of this. In other words, if if Mr. Malin has answers that argue well with what Tom has said, I would like to hear them. If there is another place on Mars that is more interesting for any reason whatsoever to go to scientifically, then I would like to hear what that reason is.
+No, but the American people certainly would like to know that he's answerable to good science, wouldn't they? Yeah, of course they would. Okay, well then a good good debate on the science of this. In other words, if Mr. Malin has answers that argue well with what Tom has said, I would like to hear them. If there is another place on Mars that is more interesting for any reason whatsoever to go to scientifically, then I would like to hear what that reason is.
 
 [02:15:46] Richard C. Hoagland:  
 But you see, this is a false question. It's not about either or. It's not do Cydonia or do nothing. You can do both. We're not being unreasonable. McDaniel, Stan McDaniel, in his list of criteria for prioritizing, you know, Cydonia and the face and the pyramids and all that, has not made unreasonable claims about bumping this up to the most important target. We would just like it to be in like the top five or the top ten. 
@@ -2569,7 +2569,7 @@ I just want to say, and also, actually, Richard, I just want to say, Richard, yo
 Richard, let me expand that question. I have talked to a number of people who are involved in private efforts to launch rockets and then eventually low Earth orbit and then beyond. How do you view the whole question of private efforts?
 
 [03:08:07] Richard C. Hoagland:  
-Well, I obviously applaud them. You know, the more diversification, the more democratization of space that we can, you know, get get behind, the better. What is interesting is we've been talking about a private space effort in terms of private companies, you know, private launch efforts, etc., for decades, and nothing much ever really happened. It's true. Well, that raises red flags for me, and and and I have a lot of friends like Jerry Pournelle who to this day keeps swearing about private enterprise in space, and I keep saying Jerry, it ain't happening. Why isn't it happening?
+Well, I obviously applaud them. You know, the more diversification, the more democratization of space that we can, you know, get get behind, the better. What is interesting is we've been talking about a private space effort in terms of private companies, you know, private launch efforts, etc., for decades, and nothing much ever really happened. It's true. Well, that raises red flags for me, and I have a lot of friends like Jerry Pournelle who to this day keeps swearing about private enterprise in space, and I keep saying Jerry, it ain't happening. Why isn't it happening?
 
 [03:08:40] Art Bell:  
 Yeah,

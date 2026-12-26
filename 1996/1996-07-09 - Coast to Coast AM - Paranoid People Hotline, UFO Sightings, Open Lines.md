@@ -1777,7 +1777,7 @@ That's right. I'm calling in on the toll-free, paranoid line.
 Oh, I see.
 
 [01:25:33] Caller 25:  
-Because if if I called direct, then I'd have to use my calling card, and then it could be traced.
+Because if I called direct, then I'd have to use my calling card, and then it could be traced.
 
 [01:25:38] Art Bell:  
 Good thought. Only only a true paranoid would have considered that prior to calling.
@@ -3762,7 +3762,7 @@ It well, of course, and it never rotates. But now it is rotating. It's begun to 
 Actually, it is vibrating between attempting to spin in both directions.
 
 [02:39:26] Art Bell:  
-Now that would be a problem. I I will go out and take a look, and I've got this new wonderful pair of binoculars.
+Now that would be a problem. I will go out and take a look, and I've got this new wonderful pair of binoculars.
 
 [02:39:32] Caller 48:  
 No, no, you need at least a 16 power telescope to see this. It moves only. It began in 1968 when they began to go looking at how they're going to land on the moon for the first time in '69, and what occurred was they saw a two foot rotational, and it produced earthquakes on on the moon or moonquakes we should say that were equivalent to a three point scale, but now it is moving at 17 feet and producing 11 point earthquakes. Do you realize what that would do to Earth?

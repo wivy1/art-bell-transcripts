@@ -80,7 +80,7 @@ Well.
 I mean, if they want to burn themselves down like Waco, I have no problem with it.
 
 [00:06:35] Art Bell:  
-Look, well, I do. I don't want to see that kind of an end, if if possible. In other words, there has not yet been anybody in this situation killed. All right.
+Look, well, I do. I don't want to see that kind of an end, if possible. In other words, there has not yet been anybody in this situation killed. All right.
 
 [00:06:48] Caller 2:  
 I see what you're saying, but I mean, all we're doing is letting them organize.
@@ -325,7 +325,7 @@ Exactly, exactly. And there's and I think we should maintain that thing. Let me 
 It's not it's not unconstitutional to put a wall there.
 
 [00:31:21] Caller 6 (Charlie Liberal):  
-It is well, I don't know if a wall would actually stop it, but I I don't see a wall. Mexican - Mexican Americans are just too powerful politically. It's not going to happen. There's never going to be a wall there. This this problem is never going to go away, and it's only going to get worse. We're beefing up the border patrol. That's not going to help.
+It is well, I don't know if a wall would actually stop it, but I don't see a wall. Mexican - Mexican Americans are just too powerful politically. It's not going to happen. There's never going to be a wall there. This this problem is never going to go away, and it's only going to get worse. We're beefing up the border patrol. That's not going to help.
 
 [00:31:39] Art Bell:  
 Well, that's where you are shown to be an extreme liberal.
@@ -543,7 +543,7 @@ You're saying I don't pay enough for food.
 I have no idea what you pay for food, but whatever it is you're paying, I'm saying you're paying for food that has been picked in most cases by illegal aliens. How about that?
 
 [00:44:28] Caller 9:  
-Right. Let's let's put this landowner, this this fruit grower, this vegetable grower that that's using this, and and it's building a big ranch house. I might add, and and goblin, he's making plenty of money. Let's put him in jail. This would dry up. You know it would. Another thing, you got me going last week. You calling yourself an environmentalist? You know, environmental protection is common sense. You know it is, and it makes sense. We've got to do something to save this earth, and here you come along calling yourself an environmentalist. You know that is just disgusting.
+Right. Let's let's put this landowner, this this fruit grower, this vegetable grower that that's using this, and it's building a big ranch house. I might add, and and goblin, he's making plenty of money. Let's put him in jail. This would dry up. You know it would. Another thing, you got me going last week. You calling yourself an environmentalist? You know, environmental protection is common sense. You know it is, and it makes sense. We've got to do something to save this earth, and here you come along calling yourself an environmentalist. You know that is just disgusting.
 
 [00:45:07] Art Bell:  
 It is.
@@ -1524,7 +1524,7 @@ He thought it was, you know, kind of unfortunate and everything. But he said it 
 Which he ultimately did.
 
 [01:46:48] Caller 20:  
-Yeah. What do you think about that? Is is that the only way that a person? I mean, was he right about that? Is that really the only way that a person can who has something to say can get his message out to do something outrageously ridiculous like that? Or, or if you were, if there are other madmen listening out there right now, could you give them advice on how to communicate with the public and and and not have to kill a bunch of people in the process.
+Yeah. What do you think about that? Is is that the only way that a person? I mean, was he right about that? Is that really the only way that a person can who has something to say can get his message out to do something outrageously ridiculous like that? Or, or if you were, if there are other madmen listening out there right now, could you give them advice on how to communicate with the public and not have to kill a bunch of people in the process.
 
 [01:47:21] Art Bell:  
 Well, you're presently on 258 radio stations, right, right this minute, all across the country and throughout the world on the internet. How many people did you kill to get on?

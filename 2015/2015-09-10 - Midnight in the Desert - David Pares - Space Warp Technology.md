@@ -759,7 +759,7 @@ How much? You know, how much more do we have to do?
 Oh no, that's fine.
 
 [01:14:19] David Pares:  
-You know, and and that's what our goal is. And we'll probably. I hate making these estimates because when when Murphy's around, that's Murphy's law.
+You know, and that's what our goal is. And we'll probably. I hate making these estimates because when when Murphy's around, that's Murphy's law.
 
 [01:14:30] Art Bell:  
 Yeah, I know.

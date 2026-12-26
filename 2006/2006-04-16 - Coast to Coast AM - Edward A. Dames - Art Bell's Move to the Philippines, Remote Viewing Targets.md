@@ -1382,7 +1382,7 @@ I had got on the computer and checked out the remote viewing. You talk about nat
 No, I don't talk about natural remote viewers. I do not talk, sir, about natural remote viewers.
 
 [01:38:46] Caller 10:  
-All right, all right. Well, I became very excited when I heard what was going on here several years ago, and I got scared. I'm a person that has stage fright, and I, I was very interested in what you were doing, very excited about what you're doing, and it's a very good thing what you are doing, and it's the beginning of something very large, I believe.
+All right, all right. Well, I became very excited when I heard what was going on here several years ago, and I got scared. I'm a person that has stage fright, and I was very interested in what you were doing, very excited about what you're doing, and it's a very good thing what you are doing, and it's the beginning of something very large, I believe.
 
 [01:39:16] Edward A. Dames:  
 Me too.

@@ -803,7 +803,7 @@ Hi, Owen.
 It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
-No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.
+No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if not life, certainly at least living space. I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.
 
 [01:02:01] Art Bell:  
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
@@ -907,7 +907,7 @@ For instance, well, for instance, in the biotechnology field, before that, nanot
 Comments, Elton.
 
 [01:07:02] Elton Elliott:  
-Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
+Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're a lot further along. Obviously, if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
 
 [01:07:30] Art Bell:  
 I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
@@ -1240,7 +1240,7 @@ Well, or uploading, either either term. My answer, my answer is, I heard people 
 That's right. It does mine too.
 
 [01:32:36] Elton Elliott:  
-And and and I think that the viewers last week, some of them had it, and I think some very insightful notions. And one of those insightful notions is is that there's something special about life, and there's something special about consciousness.
+And I think that the viewers last week, some of them had it, and I think some very insightful notions. And one of those insightful notions is is that there's something special about life, and there's something special about consciousness.
 
 [01:32:51] Art Bell:  
 Other than those that are staring blankly at their radio, we don't have viewers. Mostly, we have listeners.

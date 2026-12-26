@@ -985,7 +985,7 @@ Well, I mean that is certainly possible. That it creates a lot of problems for r
 Sure.
 
 [01:14:58] Budd Hopkins:  
-And as I've pointed out, you know, many years ago, it was believed back in the time of Galileo that if if the idea was accepted that we were not the center of the universe, that we were simply in a planet going around the sun amongst many other suns, then that would mean the end of religion, because it was against the Bible. It was this, that, and the other thing, and that was what the theologians of the time believed.
+And as I've pointed out, you know, many years ago, it was believed back in the time of Galileo that if the idea was accepted that we were not the center of the universe, that we were simply in a planet going around the sun amongst many other suns, then that would mean the end of religion, because it was against the Bible. It was this, that, and the other thing, and that was what the theologians of the time believed.
 
 And of course, now virtually everybody understands that we are just a planet going in a particular solar system, but that has not damaged religion. Religion managed, theologians managed to make sense of this and harmonize this new information with the Bible, and Christianity has not suffered as a result. And I think the same thing can happen with this.
 
@@ -1161,7 +1161,7 @@ We do have quite a group. This is generally in the San Francisco area. We have s
 And but is there any geographic area that is visited more frequently, apparently, or is it just simply completely random?
 
 [01:23:02] Budd Hopkins:  
-It's very very hard to tell because obviously what you hear about is only what the press or or letter writers or whatever are willing to present. And of course, if if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
+It's very very hard to tell because obviously what you hear about is only what the press or or letter writers or whatever are willing to present. And of course, if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
 
 For instance, in New York City, I have people reporting these experiences who are, let's say, white middle-class people, etc. I have quite a few African-American background people and Hispanics, but very few Orientals. And it isn't that I think this isn't happening to Oriental people, but I think that in such numbers, I think that there's a reticence, perhaps as a societal norm, in that particular group to talk about this sort of thing.
 

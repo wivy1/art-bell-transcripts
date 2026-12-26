@@ -131,7 +131,7 @@ The only other thing I could suggest would be to try the tensile strength and th
 Yeah, they're right. They're diving into all of that now and looking into the isotopes, whatever the heck that means. So
 
 [00:19:05] Caller 2 (Dave):  
-I believe that's the answer to it because if if it did come from a more advanced technology, obviously if you look back at our history, we didn't have things like titanium and all these other exotic alloys and metals. Just a few years ago, look how far we've advanced now. And if you think about an advanced civilization that would come along and develop some kind of aluminum, that would it would just you know, it's obvious.
+I believe that's the answer to it because if it did come from a more advanced technology, obviously if you look back at our history, we didn't have things like titanium and all these other exotic alloys and metals. Just a few years ago, look how far we've advanced now. And if you think about an advanced civilization that would come along and develop some kind of aluminum, that would it would just you know, it's obvious.
 
 [00:19:31] Art Bell:  
 Listen, I'm to the stage this morning. Now it may all change tomorrow. Maybe there's something with these isotopes or something. But right now, I'm to the stage where I'm beginning to think that I've got something really weird on my hands. And then the next question is, what the hell am I going to do with it?
@@ -303,7 +303,7 @@ But ugly, I call it. It is but ugly, isn't it?
 Uh huh.
 
 [00:34:45] Art Bell:  
-And and almost evil, huh?
+And almost evil, huh?
 
 [00:34:46] Caller 4 (Corey):  
 Yes. And another thing, I was going to. I didn't last night. I didn't know about that. It wasn't a live show. And well,

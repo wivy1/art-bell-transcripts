@@ -417,7 +417,7 @@ Now, from this point, I was given information regarding the spirit. I was told, 
 I did. As a matter of fact, I did the show I did. Friday night, Saturday morning was with Dr. Nick Begich, and we spent five hours on Project HAARP. So yes.
 
 [00:58:52] Bob Luca:  
-Okay. I have one question regarding Project HAARP. Now they're playing with the ionosphere, and if they are wrong, if if they misjudge and destroy the ionosphere, that can adversely affect every human being on Earth. And my question is, what gives them or any government the right to even think of experimenting with this?
+Okay. I have one question regarding Project HAARP. Now they're playing with the ionosphere, and if they are wrong, if they misjudge and destroy the ionosphere, that can adversely affect every human being on Earth. And my question is, what gives them or any government the right to even think of experimenting with this?
 
 [00:59:13] Art Bell:  
 I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
@@ -579,10 +579,10 @@ Mm-hmm.
 Uh-huh. And and Betty, I take it you're half full glass on that.
 
 [01:12:14] Betty Andreasson Luca:  
-Well, I feel that there will be many that will show that love, that will find the truth and the light and and the Lord and and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.
+Well, I feel that there will be many that will show that love, that will find the truth and the light and the Lord and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.
 
 [01:12:59] Art Bell:  
-And yet, at the individual single level, how does Betty or how does Bob affect what the governments do? It seems impossible, and I hate to agree with Bob, and I hate to be negative, but I I think that it's gone too far, and I think whatever is going to come next, I'm not saying it's the end of the world, but whatever is going to come next is going to come.
+And yet, at the individual single level, how does Betty or how does Bob affect what the governments do? It seems impossible, and I hate to agree with Bob, and I hate to be negative, but I think that it's gone too far, and I think whatever is going to come next, I'm not saying it's the end of the world, but whatever is going to come next is going to come.
 
 [01:13:22] Betty Andreasson Luca:  
 Well, there's going to be changes. That's for certain. But there are also people now. A lot of people feel you know the breakdown of the government and everything, but this would be a terrible thing because there are some good people in government. It's just that the general populace has got to get more involved, and I know a lot of people feel as if, well, what's the use of voting? You know, we can't do anything about it because a lot of them already have their men in place and everything for what they want to do with the one worlders and so forth. But we can't give up like that.

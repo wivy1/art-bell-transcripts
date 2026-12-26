@@ -215,13 +215,13 @@ Well, perhaps you could say it that way. You have to remember, there's a lot mor
 Yeah, most of the military people, for example, I was in the Air Force, and I can imagine what the attitude toward what you gentlemen did was, and I'm sure it was not fully positive in the ranks.
 
 [00:28:54] Joseph McMoneagle:  
-This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if if some performances develop that shows a vulnerability based on psychic applications, then that can be very, very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
+This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if some performances develop that shows a vulnerability based on psychic applications, then that can be very, very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
 
 [00:29:40] Art Bell:  
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?
 
 [00:30:02] Joseph McMoneagle:  
-This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of thing.
+This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of thing.
 
 [00:30:39] Art Bell:  
 Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
@@ -719,7 +719,7 @@ I'll pass it on to everyone else first.
 Wouldn't dare stop you. Okay, Lyn, you say there are. Anybody else?
 
 [01:19:25] Paul H. Smith:  
-Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
+Well, this is Paul. I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
 
 [01:19:53] Joseph McMoneagle:  
 This is Joe. In my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
@@ -1052,7 +1052,7 @@ This is Lyn. I am hoping, actually, that it does work because I would love to se
 Mm-hmm.
 
 [01:58:12] Lyn Buchanan:  
-That I'm very adamant about individualized training, and I know that Ed is too. However, I think many of the general rules of remote viewing, of the basic rules of remote viewing, can probably be taught that way, and I'm very anxious to find out if if it works. I like I say, I hope it does.
+That I'm very adamant about individualized training, and I know that Ed is too. However, I think many of the general rules of remote viewing, of the basic rules of remote viewing, can probably be taught that way, and I'm very anxious to find out if it works. I like I say, I hope it does.
 
 [01:58:38] Paul H. Smith:  
 Let me jump in here. This is Paul. I taught myself how to play guitar, and it took me. Well, I'm still trying to master some of what normally would be elementary things to learn. If you have a accomplished teacher, it is possible to learn things on your own with books or videos or whatever. But it's amazing how much of a difference a good teacher will make.

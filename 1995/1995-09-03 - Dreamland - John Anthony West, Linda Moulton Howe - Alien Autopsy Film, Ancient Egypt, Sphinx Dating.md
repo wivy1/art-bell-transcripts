@@ -434,7 +434,7 @@ I mean, I'm quite frankly I'm astonished. We're talking about the Santilli show 
 Yes, I'm sorry to say I agree with that.
 
 [00:54:07] John Anthony West:  
-And so the fact that they let this stuff out, given you know they have, if if the government is willing to do radiation tests on twenty thousand of our own citizens who didn't do anything, they're capable of anything. So in a way, it's sort of surprising that it gets out there at all because you know who thinks this is a democracy?
+And so the fact that they let this stuff out, given you know they have, if the government is willing to do radiation tests on twenty thousand of our own citizens who didn't do anything, they're capable of anything. So in a way, it's sort of surprising that it gets out there at all because you know who thinks this is a democracy?
 
 [00:54:28] Art Bell:  
 All right, John, back to another call. Okay, west of the Rockies, you're on with John Anthony West. Where are you, please?

@@ -1211,7 +1211,7 @@ Well.
 Talk about. I mean, go find another job. Anybody else, throw them in jail for 10 years.
 
 [01:57:51] Caller 19 (Bob):  
-He knows about aberrant behavior and and how you know if if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
+He knows about aberrant behavior and and how you know if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
 
 Other concern I have is that I'm convinced that there's a lot of rotten fish regarding Vince Foster and Whitewater and everything else. But my concern is if we find that and get rid of Clinton, per chance, then the Democrats might come up with somebody respectable to run. And I'm not sure the Republicans have anybody. I mean, I'm very Republican, but I'm not impressed with the Republican field. And I'm concerned about what's going to happen in '96.
 

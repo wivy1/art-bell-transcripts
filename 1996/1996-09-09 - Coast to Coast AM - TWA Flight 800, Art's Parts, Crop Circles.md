@@ -2481,7 +2481,7 @@ Well, you got that right, buddy. But what upsets me, though, when Reagan got in 
 Well, it depends on your point of view. Some people some people see a hill, some people see you know a valley.
 
 [02:18:54] Caller 30 (John):  
-Well, I I seen the economy go way down.
+Well, I seen the economy go way down.
 
 [02:18:57] Art Bell:  
 You did?
@@ -2956,7 +2956,7 @@ How am I backwards?
 I feel that I can take better care of my money than the government can. Period. That's it. I mean, I was the one that earned it. I'm the one that worked the job.
 
 [02:39:36] Caller 32 (Socialist from Kansas City):  
-I thought we already established that, buddy boy. You aren't creating money out of nothing. You're dependent on our society. You're dependent on the government regulating the banks and the financial institutions, and providing medicine, and and and all the other millions of things that government does for us.
+I thought we already established that, buddy boy. You aren't creating money out of nothing. You're dependent on our society. You're dependent on the government regulating the banks and the financial institutions, and providing medicine, and all the other millions of things that government does for us.
 
 [02:39:54] Caller 33 (Ben):  
 Oh, so you think you think that more government is better government? Is that what you're trying to tell me?

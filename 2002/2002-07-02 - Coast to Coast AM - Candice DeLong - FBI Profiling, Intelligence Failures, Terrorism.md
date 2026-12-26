@@ -1511,7 +1511,7 @@ So wouldn't you have to approach it from that point of view? I mean, for their o
 Yes, I think you know it's and well, let's think back the early days after nine eleven. A number of people were murdered in this country. Two or three the first week. One man was a Sikh in Arizona coming out of the temple. I mean, he wasn't even Muslim.
 
 [02:24:37] Art Bell:  
-Yeah, but the other side of the coin is, for example, I've seen lawsuits filed by Middle Eastern appearing people who were not allowed on airliners for whatever reason, you know, were doing a damn thing wrong. They weren't doing anything wrong. They just looked wrong, and and so now their their lawsuits flying.
+Yeah, but the other side of the coin is, for example, I've seen lawsuits filed by Middle Eastern appearing people who were not allowed on airliners for whatever reason, you know, were doing a damn thing wrong. They weren't doing anything wrong. They just looked wrong, and so now their their lawsuits flying.
 
 [02:24:56] Candice DeLong:  
 Totally ridiculous. I heard that too. This is the deal. 100% of the suicide pilots or homicide pilots, whatever you want to call those 19 men.

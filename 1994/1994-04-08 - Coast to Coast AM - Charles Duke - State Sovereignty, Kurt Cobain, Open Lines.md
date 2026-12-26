@@ -1021,7 +1021,7 @@ That is all correct.
 Listen, I've got another hour I can make available to you if you would like it.
 
 [01:24:23] Charles Duke:  
-That's fine with me. You know, if if the callers are interested in talking, I'm willing to chat with them.
+That's fine with me. You know, if the callers are interested in talking, I'm willing to chat with them.
 
 [01:24:29] Art Bell:  
 Yeah, they're all lit up. So let's keep going on our wildcard line. You're on the air with Representative Duke in Colorado. Hello.

@@ -1085,7 +1085,7 @@ Oh, that's you know. In fact, let me enlarge on that. Last night we had Richard 
 It's not. It's not necessarily necessarily a conspiracy art. My in my peregrinations in and out of Washington D.C. with various agencies, FAA, FBI, and other agencies in terms of mostly security, I have never come across an agency as top levels. Now I don't know if that's still the case, but when when I when I went in and out of those hall of halls, that it was unbelievable arrogance. It's like we're going to take the taxpayers' money and do whatever we want, however we want to do it. And I had a lot of grievance with the SETI program at the time and said they were doing it the wrong way. As you know, I'm a big proponent of O SETI, optical SETI, where where lasers should be used rather rather than radio waves. We've talked about this.
 
 [01:29:07] Art Bell:  
-Yes, and and by the way, I of course have interviewed SETI people. In fact, the head of SETI, and they don't necessarily disagree with you, but what they suggest is SETI, of course, is no longer privy to government money. It's all private, and they only have so much money, and they can only concentrate in so many areas. And they don't disagree that laser would be a pretty good approach, Ed. They just don't have the money for it right now. I understand.
+Yes, and by the way, I of course have interviewed SETI people. In fact, the head of SETI, and they don't necessarily disagree with you, but what they suggest is SETI, of course, is no longer privy to government money. It's all private, and they only have so much money, and they can only concentrate in so many areas. And they don't disagree that laser would be a pretty good approach, Ed. They just don't have the money for it right now. I understand.
 
 [01:29:34] Edward A. Dames:  
 My point is simply that that NASA is more arrogant than it is conspiratorial.
@@ -1139,7 +1139,7 @@ Sure.
 Fascinating. It opens areas of thought and inspection I don't often think about, and my question to Major Ed Dames is this: Is that whether or not his remote viewing could see if there are possibilities of change in what seems to be some of the givens? I'm wondering if part of our problem as a race globally is that we've taken almost everything and made it into a business. Whether or not it's the healthcare system, our own sense of survival, our lives, even what we've done with the health of the earth, yes, it's like business, the profits of it. It supersedes our sense of humanity, our common sense, and I'm wondering whether or not we, as a species, can change where we're coming from. Do you know what I mean?
 
 [01:33:09] Art Bell:  
-In other words, for example, will the companies that sell storable food, if if it gets rough, begin to give it away? So that where you
+In other words, for example, will the companies that sell storable food, if it gets rough, begin to give it away? So that where you
 
 [01:33:21] Caller 4 (Rosemarie):  
 Give where you give something back, yeah, exactly.

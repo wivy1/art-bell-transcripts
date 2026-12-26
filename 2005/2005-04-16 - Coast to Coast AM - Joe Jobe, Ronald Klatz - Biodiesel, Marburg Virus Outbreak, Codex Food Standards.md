@@ -810,7 +810,7 @@ Doctor. Once you've unfortunately, once you've contracted Marburg, is there anyt
 Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
 
 [01:20:41] Art Bell:  
-God, and and you would think I'm sure they're working as hard on that as they can right now. I mean, they obviously know what we know. That'd be enough. You'd have to be working hard.
+God, and you would think I'm sure they're working as hard on that as they can right now. I mean, they obviously know what we know. That'd be enough. You'd have to be working hard.
 
 [01:20:51] Ronald Klatz:  
 Well, it's really difficult to say how much resources has been thrown in has been thrown at this problem.
@@ -1155,7 +1155,7 @@ And people are taking those stem cells now and and and just dropping, you know, 
 And what are the early reports?
 
 [01:46:18] Ronald Klatz:  
-The early reports are for some conditions, you know, chronic chronic fatigue problems with immune incompetence. That this appears to have some beneficial effect. Now, for things such as repairing the heart, you have to get right down to the heart tissue and and sort of catheter into the damaged tissue and inject the stem cells right into that damaged tissue.
+The early reports are for some conditions, you know, chronic chronic fatigue problems with immune incompetence. That this appears to have some beneficial effect. Now, for things such as repairing the heart, you have to get right down to the heart tissue and sort of catheter into the damaged tissue and inject the stem cells right into that damaged tissue.
 
 [01:46:43] Art Bell:  
 Where would, for example, where would one harvest, let's say, heart-friendly stem cells?

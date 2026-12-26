@@ -850,7 +850,7 @@ Etc. etc. You know.
 [01:10:55] Bruce Goldberg:  
 Well, you have to understand. You know, to me, I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and I can tell you that they're not going to happen. 
 
-But but basically, you know, you have to determine your own faith. See, the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And the do unto others is really a karmic principle, not just a Christian principle. So I don't think it's incompatible.
+But but basically, you know, you have to determine your own faith. See, the spiritual aspects of metaphysics really fits very nicely in any form of religion, if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And the do unto others is really a karmic principle, not just a Christian principle. So I don't think it's incompatible.
 
 [01:11:39] Art Bell:  
 Yes, but doctor, a lot of Christians out there would say the things you deal with regressions, progressions, you talk of spirits, you talk of spirit levels, and all of that to the average Christian is evil stuff.

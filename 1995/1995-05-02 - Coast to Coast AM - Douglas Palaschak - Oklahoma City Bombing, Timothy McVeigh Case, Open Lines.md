@@ -1778,7 +1778,7 @@ Yes, I think he should be. I think this case should be seen as a de facto war, a
 How can you justify one killing for another?
 
 [01:36:44] Douglas Palaschak:  
-Oh, I'm not at all. In fact, my reason for trying to do something here is I want to stop the killing, further killing. I- I wasn't in favor of either killing incident.
+Oh, I'm not at all. In fact, my reason for trying to do something here is I want to stop the killing, further killing. I wasn't in favor of either killing incident.
 
 [01:36:57] Caller 28:  
 The impression I got from what you were saying earlier was that because of what happened in Waco, that he was forced to do what he did in Oklahoma, and that he should be acquitted for that. Yeah,
@@ -3166,7 +3166,7 @@ Well,
 Of our Fourth Amendment rights? If we remove the guardians, then one thing's for sure: at whatever pace they're presently eroding, that will speed up.
 
 [03:11:55] Caller 54 (Greg):  
-Yeah, the courts are the guardians. The courts are the guardians, and and like, like, in the- when the Brady law was challenged on the Tenth Amendment, the courts made decisions there, and it can be done. It's done all the time on a lot of laws.
+Yeah, the courts are the guardians. The courts are the guardians, and like, like, in the- when the Brady law was challenged on the Tenth Amendment, the courts made decisions there, and it can be done. It's done all the time on a lot of laws.
 
 [03:12:08] Art Bell:  
 Brady is still the law of the land, sir.

@@ -512,7 +512,7 @@ But we don't always agree, but we get along very well.
 Well, no, that's really critical. I mean, generally, you get the larger group of people together, and then you're going to get politics within the group, and you're going to get a lot of disagreements and anger and people upset with each other and that sort of thing. So, probably good that you hold it to five.
 
 [00:46:29] Barbara McBeath:  
-Yes, and and we work very well together. We there's a real trust level that's among the five, and I think that trust is a very important element.
+Yes, and we work very well together. We there's a real trust level that's among the five, and I think that trust is a very important element.
 
 [00:46:46] Art Bell:  
 Where are the main areas of disagreement among the five of you?
@@ -602,7 +602,7 @@ Yes. The reason that we go out at night most of the time is for our infrared equ
 Plus, you probably have day jobs, huh?
 
 [00:52:28] Barbara McBeath:  
-Yes. Most of us do. There's one that works nice, but it's more quiet. The hubbub of the day is gone, and it's more quiet at that time, and and so there's less interruption, and and it you know we're able to use our infrared equipment in the dark better. It doesn't work during the day, but just to strictly record for EVP, you can do that any hour of the day. You don't have to wait for the sun to go down and go into a graveyard. You can take a stroll at noon.
+Yes. Most of us do. There's one that works nice, but it's more quiet. The hubbub of the day is gone, and it's more quiet at that time, and so there's less interruption, and it you know we're able to use our infrared equipment in the dark better. It doesn't work during the day, but just to strictly record for EVP, you can do that any hour of the day. You don't have to wait for the sun to go down and go into a graveyard. You can take a stroll at noon.
 
 [00:53:02] Art Bell:  
 Ah, the implication being then, graveyards are good because the spirits of the dead hang around their old bodies.
@@ -1919,7 +1919,7 @@ Well, when you hear it, sir, like tonight, what do you think you're hearing?
 Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the Learning Channel where they've dealt with some EVP before.
 
 [01:54:20] Art Bell:  
-That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not EVP as a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
+That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not EVP as a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
 
 [01:54:58] Brendan Cook:  
 Well, we would ask anybody who does have access to that technology or a background in audio engineering to contact us.

@@ -798,7 +798,7 @@ Alan, Alan Keyes is a wonderful candidate, but he will not win. Pat Buchanan is 
 Right.
 
 [00:58:27] Art Bell:  
-The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
+The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
 Well, you're probably, you're probably right. I know. I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
@@ -3032,7 +3032,7 @@ And we'll let the audience decide.
 Oh, yeah, you're going to get some good feedback on that.
 
 [03:12:07] Art Bell:  
-Well, I, I certainly hope so. As I said, I am proud of it, and it'll be out again in the second printing in mid-November, just in time for Christmas.
+Well, I certainly hope so. As I said, I am proud of it, and it'll be out again in the second printing in mid-November, just in time for Christmas.
 
 [03:12:16] Caller 33 (Dan):  
 All right, that's really neat.

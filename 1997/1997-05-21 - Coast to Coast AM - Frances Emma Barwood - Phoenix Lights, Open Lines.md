@@ -290,7 +290,7 @@ In which people had to stand on it to sign something or another. Is that right?
 And then they had one flag made out of human skin, and the guy wouldn't tell where he got the skin from. And then they had some obscene things made out of flags, and it was just totally, it was definitely to me degrading our flag, and I have a hard problem with that.
 
 [00:24:14] Art Bell:  
-Well, I do too, Frances. Although I, I feel two ways about it. One, had it been on private property,
+Well, I do too, Frances. Although I feel two ways about it. One, had it been on private property,
 
 [00:24:23] Frances Emma Barwood:  
 Exactly.
@@ -3103,7 +3103,7 @@ Right.
 And and you could only use it once, and then everybody else would laugh at you.
 
 [03:08:25] Caller 30 (Morris):  
-This is true. Now I I got another question for you. The thing that happened in Arizona.
+This is true. Now I got another question for you. The thing that happened in Arizona.
 
 [03:08:30] Art Bell:  
 Yes.

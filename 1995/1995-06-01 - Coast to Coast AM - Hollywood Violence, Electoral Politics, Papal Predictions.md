@@ -95,7 +95,7 @@ Me too.
 And you know, I have immense respect for his service during World War II. But I, you know, this is no longer the same man. I think somebody laid one of those pods from Invasion of the Body Snatchers next to him when he was sleeping one night, and he was replicated.
 
 [00:26:39] Art Bell:  
-Yeah, I, I really hate to say it, but I think the Republican Party, if it nominates Bob Dole, is making a tragic mistake and a big move toward putting Bill Clinton back in for four more absolutely unbearable years. So
+Yeah, I really hate to say it, but I think the Republican Party, if it nominates Bob Dole, is making a tragic mistake and a big move toward putting Bill Clinton back in for four more absolutely unbearable years. So
 
 [00:26:51] Caller 2 (Libertarian Nationalist):  
 You're right on the money, Art. You know, you and I agree on some things, disagree on others. My, my ideology is pretty much in line with Chuck Carter's, but one thing we absolutely agree on: Slick Willie has got to go.

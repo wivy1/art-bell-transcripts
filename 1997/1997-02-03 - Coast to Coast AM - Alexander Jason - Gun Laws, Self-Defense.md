@@ -1178,7 +1178,7 @@ Well, we're hitting the bottom of the hour, but but what you're saying is that l
 Specifically about different scenarios to show you this is what the jury's going to be ruling on this. The ideas in this in this jury in this verdict.
 
 [01:43:09] Art Bell:  
-All right, get get that out, and and after the bottom of the hour, we will give you an example. So stand by that for that, everybody. My guest is Alex Jason, and he'll be right back.
+All right, get get that out, and after the bottom of the hour, we will give you an example. So stand by that for that, everybody. My guest is Alex Jason, and he'll be right back.
 
 [01:45:08] Art Bell:  
 Tell you something, folks. Great radio ain't made; it just happens. All right, back now to my guest, Alex Jason. And Alex, a lot of Canadians are listening right now. We're heard all over Canada, and they have a very, very different attitude about guns in Canada. And a lot of Canadians look down at the U.S. and they think of us as the wild, wild West, and they think we're out of our minds. People there don't have a lot of guns. And they think we should not have guns. And frankly, around the world, it's closing in. Gun confiscation in Australia. A lot of countries are moving away from ownership of guns. Is it going to be a battle that eventually is going to be lost for the gun owner citizen?

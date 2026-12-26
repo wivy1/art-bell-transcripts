@@ -664,7 +664,7 @@ Right.
 When they leave their body, or when they left their body in those clinical experiments, which could be done in the real world, of course, would they be going through the same process that you go through when you leave your body in soul travel?
 
 [01:09:29] Albert Taylor:  
-Not exactly. That would be more like if if you could do that, or if someone would do that, that would be more like a controlled near-death experience. And see, the near-death experience, you don't have a lot of options on where to go. Generally, you come out of the body because of a trauma or an accident to the body, or if you want to stop the heart, and you may hover around the body for a few minutes. You may even move around in different locations, but eventually you're drawn into a tunnel, or you go and transition to a non physical reality and have experiences with the light,
+Not exactly. That would be more like if you could do that, or if someone would do that, that would be more like a controlled near-death experience. And see, the near-death experience, you don't have a lot of options on where to go. Generally, you come out of the body because of a trauma or an accident to the body, or if you want to stop the heart, and you may hover around the body for a few minutes. You may even move around in different locations, but eventually you're drawn into a tunnel, or you go and transition to a non physical reality and have experiences with the light,
 
 [01:10:04] Art Bell:  
 Yes,

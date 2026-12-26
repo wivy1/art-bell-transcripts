@@ -955,7 +955,7 @@ Yeah. Well. Okay. Well, here's one last thing. Then I mean, why isn't something 
 Yes. Yes. Yes.
 
 [01:15:58] Caller 7 (Gordon):  
-And you know, still we they have favored nation status, favored nation status, and people wanted taken away because there are human rights violations. And Clinton and and the administration and really I guess Congress, everybody's to blame in the government that you know is in that part of that the foreign affairs type thing. I guess that would be the administration, wouldn't it?
+And you know, still we they have favored nation status, favored nation status, and people wanted taken away because there are human rights violations. And Clinton and the administration and really I guess Congress, everybody's to blame in the government that you know is in that part of that the foreign affairs type thing. I guess that would be the administration, wouldn't it?
 
 [01:16:19] Art Bell:  
 Yeah.

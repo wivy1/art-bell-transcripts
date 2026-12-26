@@ -86,7 +86,7 @@ That's what they estimated.
 Oh well, I'm sure it was every bit of that. It looked. I saw people standing next to it, and they were dwarfed. I mean, this was big.
 
 [00:11:17] Walt Umenhofer:  
-So we were able to, fortunately, get down. They were kind of keeping people back, but but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and and it was just it was just awful.
+So we were able to, fortunately, get down. They were kind of keeping people back, but but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and it was just it was just awful.
 
 [00:11:39] Art Bell:  
 It was on its way.
@@ -341,7 +341,7 @@ Our cameras stopped rolling immediately after the blast. The humor of the entire
 Was the report, Walt. I just want to give them one more little plug here, and then it's back to you. Look, this report has only at one other time in all its 25-year history been released to anybody to run, and that was to I think KGO in San Francisco that did a piece on it. And so I feel very honored that KATU allowed us to run it. They're very nice people up there in Portland. And once again, you can see it for yourself. The video that goes with the report. If you're in Portland, it'll be Wednesday, November 1st, in their newscast at 5 p.m. and six six thirty and then eleven as well, with the series airing Thursday and Friday, November 2nd and 3rd at five, six thirty and eleven. So don't miss it. And thanks to Doug Brazil, the news director, and everybody else at KATU, it was a rare opportunity, and I'm glad we could provide it for you. Well, Walt, there it was. Sound familiar?
 
 [00:28:54] Walt Umenhofer:  
-You know, one thing that's always puzzled me about this is it's a known fact that if if you get under the underneath the bureaucrats and get them all upset about something, you usually get an IRS audit. What I never could understand is how I was the only one who protested what this guy was doing. How the hell he ever directed that piece of whale to the top of my car, but he did it.
+You know, one thing that's always puzzled me about this is it's a known fact that if you get under the underneath the bureaucrats and get them all upset about something, you usually get an IRS audit. What I never could understand is how I was the only one who protested what this guy was doing. How the hell he ever directed that piece of whale to the top of my car, but he did it.
 
 [00:29:16] Art Bell:  
 Did you get audited?

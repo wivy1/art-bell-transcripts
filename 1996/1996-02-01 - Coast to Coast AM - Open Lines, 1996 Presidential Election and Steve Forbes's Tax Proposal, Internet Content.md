@@ -442,7 +442,7 @@ You're right.
 You were going to say something else.
 
 [00:34:47] Caller 4 (Catherine):  
-Yes, I I had something very strange happen to me today. I went to the doctor for an ear infection, and he wanted to give me a tetanus shot and a diphtheria shot. And
+Yes, I had something very strange happen to me today. I went to the doctor for an ear infection, and he wanted to give me a tetanus shot and a diphtheria shot. And
 
 [00:34:58] Art Bell:  
 Did somebody drive a nail in your ear?

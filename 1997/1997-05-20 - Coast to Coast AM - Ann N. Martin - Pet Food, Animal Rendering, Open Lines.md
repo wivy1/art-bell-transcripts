@@ -451,7 +451,7 @@ No.
 Gone and followed, maybe watched a pickup and followed to see where it goes and how the animals are disposed of.
 
 [00:31:30] Ann N. Martin:  
-No. No. I I was invited by one inspector for the government to go with him to one of the rendering plants, and I asked, and I don't think I could have gone, but I asked to go to a particular rendering plant where I knew cats and dogs were being rendered, and he said no. He said no.
+No. No. I was invited by one inspector for the government to go with him to one of the rendering plants, and I asked, and I don't think I could have gone, but I asked to go to a particular rendering plant where I knew cats and dogs were being rendered, and he said no. He said no.
 
 [00:31:54] Art Bell:  
 What did he say?
@@ -685,7 +685,7 @@ Well, no. It's what they're really doing is that they differ in depending on whe
 But I, you know, that's not what we're talking about.
 
 [00:48:41] Caller 1 (Ruel):  
-Well, I realize that, but you've got to understand the rendering process. I'll be as quick as I possibly can. All right. Any any animals or any of the offal that means the intestines and and and lungs and stuff like that are thrown into a render a tank that goes to the renderer. Any animals that are condemned on the kill floor, you know, for any number of diseases that that make it not fit for human consumption,
+Well, I realize that, but you've got to understand the rendering process. I'll be as quick as I possibly can. All right. Any any animals or any of the offal that means the intestines and lungs and stuff like that are thrown into a render a tank that goes to the renderer. Any animals that are condemned on the kill floor, you know, for any number of diseases that that make it not fit for human consumption,
 
 [00:49:10] Art Bell:  
 Yes,
@@ -2176,7 +2176,7 @@ Yeah,
 But the idea of feeding them other parts of cats-
 
 [02:20:41] Art Bell:  
-I mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and and and eat it.
+I mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and eat it.
 
 [02:20:54] Caller 23 (Dave):  
 Well, I can understand that.
@@ -2803,7 +2803,7 @@ This is true, and the second thing I wanted to address: I'm a licensed practical
 Yeah, me too. I'm up in the air about it. I mean, to me, there should be a reasonable solution to this that should include saving a woman's life if it rarely becomes necessary to do so, but not allowing it to be a matter of convenience. You know, so to me, that's the reasonable middle, and I don't know why nobody can find it.
 
 [02:52:48] Caller 31 (Lynn):  
-I, I have found I have a problem with the gray area. I really do, but this much I know: it seems to be from what I've been hearing, listening to show tonight. It seems to be the opinion of most people. Oops, sorry. Let me shuff my arm.
+I have found I have a problem with the gray area. I really do, but this much I know: it seems to be from what I've been hearing, listening to show tonight. It seems to be the opinion of most people. Oops, sorry. Let me shuff my arm.
 
 [02:53:04] Art Bell:  
 That's right.

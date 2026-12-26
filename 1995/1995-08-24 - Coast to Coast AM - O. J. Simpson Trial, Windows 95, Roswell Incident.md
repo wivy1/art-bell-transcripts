@@ -153,7 +153,7 @@ Well, do you think that if we don't ignore them, that there's something to be sa
 Well, I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
 
 [00:34:21] Caller 2 (Mike):  
-Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to go through a lot of back doors to get.
+Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to go through a lot of back doors to get.
 
 [00:34:39] Art Bell:  
 Well, they've already got the bomb.

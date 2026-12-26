@@ -340,7 +340,7 @@ North Salt Lake City, Mobile.
 All right.
 
 [00:36:48] Caller 5:  
-In regards to this election in Israel, aren't the Golan Heights the big issue over there? And and if they give that up to the Palestine, the Palestine people there, that
+In regards to this election in Israel, aren't the Golan Heights the big issue over there? And if they give that up to the Palestine, the Palestine people there, that
 
 [00:37:04] Art Bell:  
 Well, they wouldn't, sir. They would no doubt bargain it away to the Syrians,
@@ -3533,7 +3533,7 @@ Not all churches endlessly help everybody, and you know, put on food for everybo
 Well, I just.
 
 [02:59:20] Art Bell:  
-But if if we tax their buildings, then there's going to be even less of it. Do you want to tax the Salvation Army?
+But if we tax their buildings, then there's going to be even less of it. Do you want to tax the Salvation Army?
 
 [02:59:30] Caller 54:  
 No, no, I don't believe in taxing them, and I just think there's times when they could help, and they just won't unless you belong to the religion. That's what I'm saying.
@@ -3647,7 +3647,7 @@ In Norman, Oklahoma, listening on WKY, the first radio station west of the Missi
 You you betcha.
 
 [03:07:20] Caller 57 (Steve):  
-I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
+I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
 
 [03:09:03] Art Bell:  
 Well, I

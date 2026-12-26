@@ -1143,7 +1143,7 @@ Though. Hello. We don't do that. The Space Needle. It's playing me back to me. I
 Charlie, liberal in California. Two points. The first being is that you know what happened to this lady on the bridge. You know, certainly, if people were laughing at her and egging these guys on, that's one thing. But you know, I've listened to several talk shows, and there've been people calling in saying they would have intervened. You know, there's a line between being a hero and being a stupid idiot. Anybody that would confront two armed guys, one weighing 300 pounds with a crowbar, is an idiot. You know, and so he
 
 [01:30:32] Art Bell:  
-Called me. But, but see, that's not the argument. Only an idiot would try to turn that into the argument. The question was not whether or not people were intervening or should have intervened or should have taken the chance to intervene. The question and the comment and and the social problem is people cheering it on, even chanting for her to jump.
+Called me. But, but see, that's not the argument. Only an idiot would try to turn that into the argument. The question was not whether or not people were intervening or should have intervened or should have taken the chance to intervene. The question and the comment and the social problem is people cheering it on, even chanting for her to jump.
 
 [01:30:53] Caller 15 (Charlie):  
 Well, I understand the problem there, but as far as intervening,
@@ -1455,7 +1455,7 @@ I find that hard to believe.
 No, that's what he he said. Yeah, he was very in favor of it, in favor of the person jumping just to clear the traffic. He said they had no right to back up.
 
 [01:43:10] Art Bell:  
-Well, I, I refuse to believe somebody would seriously say that.
+Well, I refuse to believe somebody would seriously say that.
 
 [01:43:14] Caller 19:  
 Oh, he's serious. He is, and he but he then he also criticizes you for your belief in UFOs, etc.
@@ -1544,7 +1544,7 @@ Hi. You were soliciting comments earlier about whether this is a quickening or n
 Right.
 
 [01:53:26] Caller 21:  
-Yeah. Well, biblically speaking, and I'm not here to oppose nobody's opinion or nothing, but this is my opinion. Biblically speaking, Jesus said that we were in the last hour, or the last minute of the last hour. I don't think all this is really new. I I really think instead that because of our modern technology and stuff that we're just hearing about it more, but that's not to say that I'm in disagreement with the fact that it's happening. Actually, I'm saying that it's been happening for a long time.
+Yeah. Well, biblically speaking, and I'm not here to oppose nobody's opinion or nothing, but this is my opinion. Biblically speaking, Jesus said that we were in the last hour, or the last minute of the last hour. I don't think all this is really new. I really think instead that because of our modern technology and stuff that we're just hearing about it more, but that's not to say that I'm in disagreement with the fact that it's happening. Actually, I'm saying that it's been happening for a long time.
 
 [01:54:05] Art Bell:  
 Well, actually, I'm saying I've been doing this talk show for 11 years. During that 11 years, sir, I have had constant modern communications available to me: television, radio, wire services, all of the, with the exception maybe of internet that's come lately. But otherwise, I've had access to information for 11 years, solid, doing a show every night, five nights a week.
@@ -2106,7 +2106,7 @@ And a little ball could roll out from the top. Anyway, you did have something mo
 Oh, that's all right. I was just addressing the seriousness of the issue you usually cover on your program.
 
 [02:21:44] Art Bell:  
-Well, we cover anything, and, and I, I got this picture of the Space Needle, and I don't know, it seemed like sacrilege to me somehow.
+Well, we cover anything, and, and I got this picture of the Space Needle, and I don't know, it seemed like sacrilege to me somehow.
 
 [02:21:53] Caller 30 (Jane):  
 Well, since we're down usually at the bottom and not flying over the needle, I guess we don't have to look at it quite in the same perspective as what you experience looking at it in the newspaper from the top. And I find it rather interesting and somewhat humorous, and I really can't take it that seriously because up to this point I've not flown over the needle. What it looks like? I was over the needle about two weeks ago, coming back from.

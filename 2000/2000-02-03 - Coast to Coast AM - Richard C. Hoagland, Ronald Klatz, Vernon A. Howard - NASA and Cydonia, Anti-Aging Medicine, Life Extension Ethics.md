@@ -920,7 +920,7 @@ Well, I think this is very hard. I don't have answers to these questions, but I 
 In some states, they have, for terminal patients, they have almost a triage kind of system, and committees of doctors and others will decide at times when plugs are pulled and procedures are not done because of the progression of disease or whatever. Will there be similar committees at some point, maybe even very early on, who would decide where the benefits of anti-aging would be applied first?
 
 [01:18:18] Vernon A. Howard:  
-That seems likely, because if the technology drives the need, then some decisions will have to have to be made. Now, just how they will be made, I I can't possibly know, but that such decisions will be made seems almost certain.
+That seems likely, because if the technology drives the need, then some decisions will have to have to be made. Now, just how they will be made, I can't possibly know, but that such decisions will be made seems almost certain.
 
 [01:18:41] Art Bell:  
 Mandatory. I mean, if if it
@@ -1004,7 +1004,7 @@ Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm jus
 I said it.
 
 [01:27:29] Ronald Klatz:  
-Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect 100 years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last 20 years, with the green revolution, with the you know all the political pressures against pollution and and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
+Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect 100 years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last 20 years, with the green revolution, with the you know all the political pressures against pollution and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
 
 [01:28:15] Art Bell:  
 But you're describing describing a very idyllic world that that is not here right now. And I'm not saying we can't get to it, but we sure aren't there now. And for the foreseeable future, our environment right now, Doctor, versus the greens who are trying to help it, is going downhill fast.
@@ -1309,7 +1309,7 @@ And you, Doctor Howard, if the pill were available now.
 Oh, oh, sure. I, I, I certainly agree with that. It's just that I think many other people wouldn't, on religious or moral or whatever grounds, they would probably reject it.
 
 [01:51:25] Art Bell:  
-How about just all plain practical grounds? In other words, if if the pill was here today, and it were it would be distributed to where there's a large Catholic population, and they frankly don't practice a whole lot of birth control there, along with a lot of other predominantly Catholic countries. I mean, this is what we're talking about.
+How about just all plain practical grounds? In other words, if the pill was here today, and it were it would be distributed to where there's a large Catholic population, and they frankly don't practice a whole lot of birth control there, along with a lot of other predominantly Catholic countries. I mean, this is what we're talking about.
 
 [01:51:47] Ronald Klatz:  
 Yeah, yeah, but Art, what are we going to do? We're going to say sorry? We don't like your politics. You can't live.
@@ -1324,7 +1324,7 @@ Well, maybe some have done. I haven't.
 I mean, World War Two. Somebody said to us, "We don't like politics, so you're going to have to die."
 
 [01:52:05] Ronald Klatz:  
-Yeah. Well, I'm not arguing the point with you, Art. I mean, there. You know, if if it comes down to a political choice, our political leaders may make very nasty decisions, as they have in the past. But if you know, if I'm the guy who's in charge and has my finger on the, and it's my finger that's on the button, I'm going to let the genie out of the lamp.
+Yeah. Well, I'm not arguing the point with you, Art. I mean, there. You know, if it comes down to a political choice, our political leaders may make very nasty decisions, as they have in the past. But if you know, if I'm the guy who's in charge and has my finger on the, and it's my finger that's on the button, I'm going to let the genie out of the lamp.
 
 [01:52:26] Art Bell:  
 Now, that's an interesting thought. Do you think that they, in quotes, would allow you to let that genie out?
@@ -2036,7 +2036,7 @@ Sure, I'm thinking about the broken bungee cord thing, and it's not very attract
 Well, I'm planning on making it to 150 personally, but when I but but when the end comes, I wanted to come bungee cord style, yeah, of my own choosing, of my own decision, not some horrible, you know, not some horrible, of you know, twist of fate.
 
 [02:55:40] Art Bell:  
-This will be a hard question for you, Doctor Klatz. But if if we as a human race begin to live 150 years, 300 years, and an individual decides they have lived long enough at say 112, and they want to opt out, do you think that physicians should be able to help them do that comfortably?
+This will be a hard question for you, Doctor Klatz. But if we as a human race begin to live 150 years, 300 years, and an individual decides they have lived long enough at say 112, and they want to opt out, do you think that physicians should be able to help them do that comfortably?
 
 [02:56:06] Ronald Klatz:  
 I think historically the role of a physician has been to assist their patient both in achieving the highest quality of life that they can, and the highest use of their life, and the highest pursuit of health.

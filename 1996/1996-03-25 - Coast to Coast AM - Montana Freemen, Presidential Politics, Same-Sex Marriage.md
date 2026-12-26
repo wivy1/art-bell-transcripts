@@ -2415,7 +2415,7 @@ Yeah, I've been listening to some of your callers then, and and I myself, yeah, 
 Yes, sir.
 
 [02:24:23] Caller 29 (Mike):  
-And personally, I'm a Christian, and and sometimes I, I was listening to very, you know, your debates going on earlier.
+And personally, I'm a Christian, and sometimes I, I was listening to very, you know, your debates going on earlier.
 
 [02:24:32] Art Bell:  
 Yes.

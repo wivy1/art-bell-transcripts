@@ -2165,7 +2165,7 @@ I think it's possible. I haven't seen enough evidence to say yay or nay, but I d
 Is there any defense against remote viewing? In other words, if you are the Russian government and you have a covert program that you don't want anybody viewing or messing around with, is there any defense against it?
 
 [02:52:39] Dale Graff:  
-Well, I've seen people speculate on this, and I've talked about this a number of times with the project people. And if if you really really want to keep something from being perceived paranormally or through remote viewing or whatever,
+Well, I've seen people speculate on this, and I've talked about this a number of times with the project people. And if you really really want to keep something from being perceived paranormally or through remote viewing or whatever,
 
 [02:52:52] Art Bell:  
 Yes.

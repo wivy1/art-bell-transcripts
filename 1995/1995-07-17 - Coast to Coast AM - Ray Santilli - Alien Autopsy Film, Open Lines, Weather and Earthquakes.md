@@ -2800,7 +2800,7 @@ Yeah. I mean, I really have no answer to that. And
 It's a very good point. I don't see how you could determine the material either.
 
 [02:39:29] Ray Santilli:  
-Yeah. I mean, that's an incredible observation. And you know, if if you have noticed something that we haven't, then you know that's very interesting.
+Yeah. I mean, that's an incredible observation. And you know, if you have noticed something that we haven't, then you know that's very interesting.
 
 [02:39:38] Art Bell:  
 All right. Thank you very much. West of the Rockies, you're on the air with Ray Santilli in London. Hi.
@@ -3320,7 +3320,7 @@ When I first saw that, I was like, wow, this is great. Yeah. And then I think I 
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
 
 [03:00:59] Caller 43 (Danny):  
-Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
+Well, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
 
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess that's what makes the world go round.
@@ -3619,7 +3619,7 @@ Listening to KOGO.
 Yes, sir.
 
 [03:21:33] Caller 49 (Mitch):  
-Yeah, regarding Chuck Schumer and his concerns over the Waco hearings, discrediting the United States government, and therefore the anti-gun movement. Well, if if discrediting the United States government is what these hearings are about, they're going to be over in quite short order. I would
+Yeah, regarding Chuck Schumer and his concerns over the Waco hearings, discrediting the United States government, and therefore the anti-gun movement. Well, if discrediting the United States government is what these hearings are about, they're going to be over in quite short order. I would
 
 [03:21:53] Art Bell:  
 I would expect. O ye of little faith. Well, I hope the truth comes out. And what my comment was, what do you conclude from Schumer's fear?

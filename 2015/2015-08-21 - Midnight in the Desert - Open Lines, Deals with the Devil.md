@@ -1225,7 +1225,7 @@ This is such a pleasure to speak to you. It sounds like, oh my goodness, I've be
 I'll tell you. Let me tell you how good the audio is. I can hear a dog barking way in the distance.
 
 [00:56:38] Caller 15 (Jared):  
-Yeah, and I, I keep telling that dog to be quiet. It keeps me up at night.
+Yeah, and I keep telling that dog to be quiet. It keeps me up at night.
 
 [00:56:46] Art Bell:  
 No, it really doesn't. You can make a deal.

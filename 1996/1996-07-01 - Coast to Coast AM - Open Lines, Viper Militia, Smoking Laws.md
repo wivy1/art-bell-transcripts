@@ -1403,7 +1403,7 @@ Yeah, I was in the car when I heard it on the radio, and I was like, I just kind
 Well, how do you feel about it?
 
 [01:44:00] Caller 22 (Dave):  
-It makes me kind of nervous, knowing that you know I I got two daughters, and kind of makes me wonder. You know, I'm sitting here, I'm raising them in what kind of society? I mean, everything's quickening. You know, as you've been teaching and talking about for going on a very long time now, and I'm wondering what what is it quickening to? What what is the final destination when?
+It makes me kind of nervous, knowing that you know I got two daughters, and kind of makes me wonder. You know, I'm sitting here, I'm raising them in what kind of society? I mean, everything's quickening. You know, as you've been teaching and talking about for going on a very long time now, and I'm wondering what what is it quickening to? What what is the final destination when?
 
 [01:44:20] Art Bell:  
 I'm not sure.
@@ -1894,7 +1894,7 @@ And it it really hurts. It really, really hurts. I am 23 years old, and I'm actu
 Pretty, pretty shocked when you heard the thing about the Viper.
 
 [02:05:57] Caller 33 (Nick):  
-It's scary. I I first heard it clocking on going into work, and it's terrifying. It really, really is, especially when you live 25, 30 minutes away from these targets.
+It's scary. I first heard it clocking on going into work, and it's terrifying. It really, really is, especially when you live 25, 30 minutes away from these targets.
 
 [02:06:10] Art Bell:  
 Well, I'm with you. I think it's frightening, and I think that we're going to have to do something about it, or one day we are going to have an America that that people just frankly don't believe can be. They don't think it can happen here. They're wrong. It can.
@@ -3026,7 +3026,7 @@ Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you
 Maybe that
 
 [02:43:20] Caller 51:  
-That they have to pick on a little thing. I'm sorry, but if if you're gonna do that, you might as well outlaw BMS writing.
+That they have to pick on a little thing. I'm sorry, but if you're gonna do that, you might as well outlaw BMS writing.
 
 [02:43:26] Art Bell:  
 No, I agree with you, sir. Thank you very much for the call. I mean, I picture people hiding behind dipsy dumpsters. You probably see big bush with smoke slowly rising out of it. It's going to be rough in Mesa. Rough, I'm telling you.

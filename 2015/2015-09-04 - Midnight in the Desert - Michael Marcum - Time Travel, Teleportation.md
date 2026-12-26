@@ -1139,7 +1139,7 @@ Absolutely. So there's so many points of failure. You could jump through and kee
 Well, that's the most of the. See, as far as the electricity goes, most of it, I wasn't about to test the theory and find out. But the inner, the inner, well, the inner electrode, I guess you could say, was grounded. So, but well, usually if you touch a grounded object without kind of voltage, you're going to get a piece. You won't necessarily get the whole three million one, basically three megawatts, but you'll still get a piece of them, probably enough to kill you.
 
 [01:08:03] Art Bell:  
-Sure. So you climbed up, and I, I can't even imagine. I mean, yeah, everything turned on, humming like crazy. I'm sure.
+Sure. So you climbed up, and I can't even imagine. I mean, yeah, everything turned on, humming like crazy. I'm sure.
 
 [01:08:11] Michael Marcum:  
 Mm-hmm.
@@ -1331,7 +1331,7 @@ You told me you went there. Yes.
 Yeah, yeah, well, yeah. Eventually, I made myself to the homeless shelter in Cincinnati, and well, every day you get a newspaper. They get a newspaper there, and it's like, wait a minute, this basically this is two thousand.
 
 [01:22:29] Art Bell:  
-So at this point, you've got to either figure, no, there's only one thing you can figure, and that that is that you in fact traveled in time, because otherwise the things I just talked about would have been true. You would have been shaggy. You would have been had giant long fingernails, and and so you did travel in time. And I'm I'm. When did that hit you? That my God, I really did it.
+So at this point, you've got to either figure, no, there's only one thing you can figure, and that that is that you in fact traveled in time, because otherwise the things I just talked about would have been true. You would have been shaggy. You would have been had giant long fingernails, and so you did travel in time. And I'm I'm. When did that hit you? That my God, I really did it.
 
 [01:22:57] Michael Marcum:  
 It took actually. I've seen that. Well, the time travel movies don't really, basically, they don't really depict it accurately, like the reactions of people when they realize they've done that. So I mean I was in shock for a while so
@@ -2379,7 +2379,7 @@ Hello, Art. Welcome back to the airwaves. This is Ryan out in the middle of the 
 Hey there.
 
 [02:30:33] Caller 15 (Ryan):  
-I I just wanted to know if there was a missing person report. Is if somebody's jumped through something as he describes, and there's witnesses. People are going to panic. Like the owner of the building, know, potentially manslaughter, homicide, being complicit in.
+I just wanted to know if there was a missing person report. Is if somebody's jumped through something as he describes, and there's witnesses. People are going to panic. Like the owner of the building, know, potentially manslaughter, homicide, being complicit in.
 
 [02:30:49] Art Bell:  
 Not to mention his family.

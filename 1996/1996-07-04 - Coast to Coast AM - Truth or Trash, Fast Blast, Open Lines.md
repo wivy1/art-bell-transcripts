@@ -2680,7 +2680,7 @@ Pretty much landed right down the center of the runway. It was a good thing beca
 Right.
 
 [01:53:09] Caller 75 (Rich):  
-And if if I would have been to the left or right just a few inches, literally probably a foot and a half either side of the wing, I probably would have hit the wing and probably done some damage. But what I had to do now was get a hold of my official observers, and here I am, several hundred yards from this compound.
+And if I would have been to the left or right just a few inches, literally probably a foot and a half either side of the wing, I probably would have hit the wing and probably done some damage. But what I had to do now was get a hold of my official observers, and here I am, several hundred yards from this compound.
 
 [01:53:27] Art Bell:  
 What What do you mean, official observers?

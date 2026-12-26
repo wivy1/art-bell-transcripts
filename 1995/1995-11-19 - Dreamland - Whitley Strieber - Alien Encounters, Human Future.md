@@ -1017,7 +1017,7 @@ I didn't do it, Whitley. I ask all the researchers I talk to, what's most likely
 Well, I'll tell you what I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here, but essentially from non-human, of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating. What's happening is huge. It's massive.
 
 [01:26:11] Art Bell:  
-What would you say to the average person if if they are on the edge of, or beginning to experience an encounter, would you say, A, embrace it and go with it, or B, run like hell?
+What would you say to the average person if they are on the edge of, or beginning to experience an encounter, would you say, A, embrace it and go with it, or B, run like hell?
 
 [01:26:25] Whitley Strieber:  
 Neither. I would say, take what you can from it, but be cautious and be wise, because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So, go for it.

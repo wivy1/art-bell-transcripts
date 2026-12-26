@@ -395,9 +395,9 @@ You know it would definitely present a scope of problems for them.
 Oh, I'm sure that they would sit in their think tanks back there and conclude much of the Western U.S. is going to disappear. To announce now weeks ahead of time that it's going to occur might save some lives, or it might cost more lives in terms of people tromping over each other and anarchy and trying to get out of the way of this thing with the population shifts. They might conclude it would be better to say nothing.
 
 [00:29:56] Lori Toye:  
-Absolutely, absolutely, and and just let it happen and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?
+Absolutely, absolutely, and just let it happen and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?
 
-And and that's part of the process that we feel we really help with here at I Am America is that we feel right now all the choices that we make in living our lives make a difference in the overall scheme of things.
+And that's part of the process that we feel we really help with here at I Am America is that we feel right now all the choices that we make in living our lives make a difference in the overall scheme of things.
 
 Now, what I'm proposing here is that our thoughts and our feelings create reality. And when you live in fear, you create more fear. When you live with love, you create more love. Now that's pretty profound to think that our thoughts alone might avert a tremendous catastrophe and cataclysm or an asteroid impacting and hitting the planet.
 
@@ -789,7 +789,7 @@ But that is contained in some of the prophecies of our world prophecies. We have
 Oh, yeah. Are there changes in the world as dramatic as the ones depicted in the map of America?
 
 [00:56:54] Lori Toye:  
-As equal, as equal, and and that would stand to reason if we're having these types of tectonic plate movements and major changes like that in the United States, of course we're going to have them all throughout the whole planet.
+As equal, as equal, and that would stand to reason if we're having these types of tectonic plate movements and major changes like that in the United States, of course we're going to have them all throughout the whole planet.
 
 We will be coming out with the world map this spring, and I did want to mention for the listeners out there that if they're interested in purchasing an I Am America map, our phone number here, and we have our our secretary was really gracious and came in tonight in the event people wanted to call in and order a map.
 
@@ -905,7 +905,7 @@ Yeah, and you know, it's interesting because I have studied a lot of the differe
 Very interesting. So was I, Lori.
 
 [01:01:15] Lori Toye:  
-Were you? Great. And and I love religions. I think they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
+Were you? Great. And I love religions. I think they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
 
 [01:01:36] Caller 3:  
 All right. You said that you were a professional woman earlier in the day, earlier in the show. What type of professional woman were you?
@@ -1652,7 +1652,7 @@ No.
 Because what you're saying is, what you're getting, what you're getting. Aren't you afraid that you may not be getting the right answer?
 
 [01:41:50] Caller 17 (Dino):  
-I think that's a legitimate question. I mean, if if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
+I think that's a legitimate question. I mean, if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
 
 I think when you're talking about the stakes that are as high as what you're talking about, I think it's very very important that you please consider the source and question it.
 

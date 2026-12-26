@@ -2607,7 +2607,7 @@ Yeah, she had been robbed and and by blacks and I think she was concerned that t
 Right? I remember the calls.
 
 [02:27:09] Caller 39 (Adrian):  
-Yeah, right. And it's like they don't understand the economics and the fundamental things about education. You know, if if white society runs America, then and it's supposed to be a free country, I would think that it would be their responsibility to make sure that everyone got an equitable education. But as we know that that's not true. We have schools in America that that don't have adequate light, water, toilet systems. We have children going to school that can't even use the bathroom. have black Americans that can't get a job. They can't work. They are desperate people. I think that some of those people need to understand that.
+Yeah, right. And it's like they don't understand the economics and the fundamental things about education. You know, if white society runs America, then and it's supposed to be a free country, I would think that it would be their responsibility to make sure that everyone got an equitable education. But as we know that that's not true. We have schools in America that that don't have adequate light, water, toilet systems. We have children going to school that can't even use the bathroom. have black Americans that can't get a job. They can't work. They are desperate people. I think that some of those people need to understand that.
 
 [02:27:55] Art Bell:  
 All right, thank you. I think in America today there are a lot of desperate people, desperate about many things, increasingly desperate, increasingly short of temper, increasingly uncivilized. In other words, what I call the quickening. It's all around us, isn't it? Wildcard line, you're on the air. Hi.

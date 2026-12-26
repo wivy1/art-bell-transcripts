@@ -94,7 +94,7 @@ Well, we have a problem with that. There's there really doesn't seem to be any l
 I understand. Even the Chicago Sun Times did one.
 
 [00:11:03] Colm Kelleher:  
-Yeah, and and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was was the fact that these police officers were the eyewitnesses.
+Yeah, and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was was the fact that these police officers were the eyewitnesses.
 
 [00:11:16] Art Bell:  
 However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues. Absolutely. Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.
@@ -1464,7 +1464,7 @@ Art, I'm a big fan of yours, and Matthew, I own your book and I respect your int
 Thank you.
 
 [02:06:56] Caller 1:  
-My question to you is: Did you ever consider what would happen if if we all started to prescribe to this view of reality, which it seems to be, in my opinion, I am an atheist, and I just wondered if if this if we didn't use the God part of the mind, it would diminish this capacity in our brain would diminish, and would that cause what kind of ramifications psychologically? Psychologically, could that cause?
+My question to you is: Did you ever consider what would happen if we all started to prescribe to this view of reality, which it seems to be, in my opinion, I am an atheist, and I just wondered if if this if we didn't use the God part of the mind, it would diminish this capacity in our brain would diminish, and would that cause what kind of ramifications psychologically? Psychologically, could that cause?
 
 [02:07:27] Matthew Alper:  
 Well, just by not using it, doesn't mean that it's going to go away. That would be considered Lamarckian biology, the belief that you can acquire traits through your own behavior. But if we don't use it, that's not going to weed it out for natural selection. If we really wanted to weed it out through natural selection, we basically have to take those who are the most religious and kill them, and then they won't pass on their genes, which will produce an overdeveloped spiritual function in their children, et cetera, et cetera. So, which of course I'm not suggesting, but in regard to like, if we stop praying, will our children stop praying? Not necessarily. They'll still have that impulse. It's like if I don't listen to music and I have a child, Will he grow up saying, you know, yeah, I have no interest in music? Not necessarily. He might end up being a great composer.

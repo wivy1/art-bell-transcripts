@@ -304,7 +304,7 @@ No matter what I hear, it always hits me emotionally.
 I understand. Let me ask you this way, Kathy. Without, you know, Ed said there were some other things involved that would be better not talked about on the radio. Would you agree with that?
 
 [00:28:23] Kathy Kramer:  
-Yeah. If if we're going to catch, you know, that's one of the things. You know, I want to know if if someone did this to my brother, I want to know, and and I want them as as as Major Dames said, I want them brought to justice.
+Yeah. If if we're going to catch, you know, that's one of the things. You know, I want to know if someone did this to my brother, I want to know, and and I want them as as as Major Dames said, I want them brought to justice.
 
 [00:28:38] Art Bell:  
 Of course, what I meant was involvements with other people, without being specific, because obviously that that would lead to alerting people.
@@ -331,7 +331,7 @@ Well, let's get back to the basics. The basics are that that your brother was in
 All right, Ed. How should the chronology of that go? In other words, should you speak first with law enforcement or concurrently with Kathy and law enforcement concurrently? Concurrently. When will your company or you be ready to do that?
 
 [00:32:19] Edward A. Dames:  
-We have some information that we could pass to Kathy post taste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and and and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
+We have some information that we could pass to Kathy post taste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
 
 [00:32:49] Art Bell:  
 Kathy.
@@ -1267,7 +1267,7 @@ Okay. Because I don't know. I think I might have a clue for you. If you're Remot
 You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
 
 [02:09:29] Edward A. Dames:  
-I just I can only hark back. I can only look at my own experience and witness what this has done to and for me, and and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
+I just I can only hark back. I can only look at my own experience and witness what this has done to and for me, and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
 
 [02:09:54] Art Bell:  
 In your training, in your remote viewing training there at PSI TECH, in with regard to the number of people that you have trained, have you turned people down?
@@ -1992,7 +1992,7 @@ Well, I think the discontinuity, as he calls it, may be an event that many peopl
 Right.
 
 [02:52:25] Art Bell:  
-In other words, everybody will perceive it in their own way. But I, I see. I'm not a remote viewer, and I, I don't know what's ahead, and I can't look into the future, and I, I don't even know if I'm tempted to get the tapes and try it. But I'm a talk show host, and I observe daily events.
+In other words, everybody will perceive it in their own way. But I, I see. I'm not a remote viewer, and I don't know what's ahead, and I can't look into the future, and I don't even know if I'm tempted to get the tapes and try it. But I'm a talk show host, and I observe daily events.
 
 [02:52:43] Caller 15 (Charlotte):  
 Right.
@@ -2157,7 +2157,7 @@ But I'll tell you, the last book signing was—it was a severe drain on my const
 What?
 
 [03:04:53] Art Bell:  
-Then signed books all day until eight thirty the next night. In other words, it was rough. Really rough. And so I don't know. The answer is I, I probably somehow will. But anyway, I don't want to think about it yet. My book will be out about middle of April, and I'll start thinking about it then.
+Then signed books all day until eight thirty the next night. In other words, it was rough. Really rough. And so I don't know. The answer is I probably somehow will. But anyway, I don't want to think about it yet. My book will be out about middle of April, and I'll start thinking about it then.
 
 [03:05:11] Caller 18:  
 So my pictures of you were stolen. My pictures of you.

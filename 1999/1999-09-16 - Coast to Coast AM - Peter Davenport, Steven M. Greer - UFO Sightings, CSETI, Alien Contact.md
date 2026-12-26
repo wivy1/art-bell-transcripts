@@ -1364,7 +1364,7 @@ That's taken care of.
 Yep, me too.
 
 [03:16:13] Caller 4 (Marcy):  
-What I was Calling about. I've listened to your show many, many times, and I was trying to find some. I had this idea that I knew what death was about, and it's almost a cavalier attitude. I've done some psychic work myself. I don't even want to call myself a psychic. I, you know, I did one of those 800 lines or 900 lines, but I, I don't want to own up to that. You know, I think everyone is psychic, basically.
+What I was Calling about. I've listened to your show many, many times, and I was trying to find some. I had this idea that I knew what death was about, and it's almost a cavalier attitude. I've done some psychic work myself. I don't even want to call myself a psychic. I, you know, I did one of those 800 lines or 900 lines, but I don't want to own up to that. You know, I think everyone is psychic, basically.
 
 [03:16:39] Art Bell:  
 Wait a minute. You called one or you were?

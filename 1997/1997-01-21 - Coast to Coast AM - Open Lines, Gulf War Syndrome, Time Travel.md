@@ -2273,7 +2273,7 @@ Hey. You've been talking on and off about the effects of marijuana and the decri
 Yes.
 
 [01:26:29] Caller 32 (Don):  
-I just wanted to put my two cents in. I I used to smoke pot. I don't anymore. But I I sort of got a list together of the side effects that I remember from those days. Yes. And would you like to hear them?
+I just wanted to put my two cents in. I used to smoke pot. I don't anymore. But I sort of got a list together of the side effects that I remember from those days. Yes. And would you like to hear them?
 
 [01:26:45] Art Bell:  
 Sure.

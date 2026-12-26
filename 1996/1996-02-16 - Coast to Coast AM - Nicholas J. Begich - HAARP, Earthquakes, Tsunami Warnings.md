@@ -684,7 +684,7 @@ Begich. Could you tell us what HAARP stands for again? I didn't get all that. It
 It's a mouthful. It's a high frequency active auroral research project. It's the acronym the military has has chosen his HAARP for that lengthy title.
 
 [02:05:35] Caller 4:  
-Yeah. Okay. And is the last time he was on art show. I I believe I heard that there's another one of these transmitters in Puerto Rico.
+Yeah. Okay. And is the last time he was on art show. I believe I heard that there's another one of these transmitters in Puerto Rico.
 
 [02:05:51] Nicholas J. Begich:  
 Yes, it's configured differently. As we understand it, it may be under some condition of retrofitting to more closely parallel the capability of HAARP, but it's been there for a good number of years. It's at Arecibo, Puerto Rico. It is referenced in the HAARP documents as a similar transmitter, although in the documents they also reference it as less capable. Although we do know it's going through some retrofitting, and we have heard that it is being retrofitted to have this focusing capacity as well.
@@ -992,7 +992,7 @@ Yeah, but what I wanted to ask was, you know, the ionosphere has ions, you know,
 Or would it enhance them if it shoots a hole in the ionosphere? In effect,
 
 [02:36:45] Nicholas J. Begich:  
-It's going to open us up to even greater levels of exposure, and these are the levels of exposure that can be very, very damaging. In fact, if if you think about it as a whole, that's one concept. One of the other ways it's been described to us is keep the ionospheric instrument operating for a number of hours, you know nothing stays stationary. I mean, the planet's moving, so what you're really doing is punching a hole and then ripping a tear in the ionosphere and allowing these cosmic radiations to enter the system. So, you know, if if there's a you know times when certain amounts and there's always a certain amount that's going to pass through, but what we're trying to block out is is the severe levels that otherwise would be entering our system, totally altering the genetic blueprint on the planet. And this is you know these are the kinds of risks that we're very concerned about.
+It's going to open us up to even greater levels of exposure, and these are the levels of exposure that can be very, very damaging. In fact, if you think about it as a whole, that's one concept. One of the other ways it's been described to us is keep the ionospheric instrument operating for a number of hours, you know nothing stays stationary. I mean, the planet's moving, so what you're really doing is punching a hole and then ripping a tear in the ionosphere and allowing these cosmic radiations to enter the system. So, you know, if if there's a you know times when certain amounts and there's always a certain amount that's going to pass through, but what we're trying to block out is is the severe levels that otherwise would be entering our system, totally altering the genetic blueprint on the planet. And this is you know these are the kinds of risks that we're very concerned about.
 
 [02:37:41] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Nick Begich. Hi.

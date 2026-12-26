@@ -226,7 +226,7 @@ Yeah, well, he'd probably just simply take the office.
 Well, love your show, Art. Thanks for taking my call.
 
 [00:34:49] Art Bell:  
-Thank you very much. In other words, any biological organism to live on such a planet would have to be incredibly dense, incredibly strong, and if they if that being was here, it would be literally Superman, certainly in strength, in the strength category, if if nothing else, and bullets would not pierce his skin, that kind of thing. East of the Rockies, you're on the air.
+Thank you very much. In other words, any biological organism to live on such a planet would have to be incredibly dense, incredibly strong, and if they if that being was here, it would be literally Superman, certainly in strength, in the strength category, if nothing else, and bullets would not pierce his skin, that kind of thing. East of the Rockies, you're on the air.
 
 [00:35:27] Art Bell:  
 Hi.
@@ -3114,7 +3114,7 @@ That was Ray. Ray Briem, I think, had a pretty good relationship with Mr. Pozner
 Well, I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
 
 [02:44:03] Art Bell:  
-A pretty good chance that was Ray Briem, and for a short period of time, I I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
+A pretty good chance that was Ray Briem, and for a short period of time, I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
 
 [02:44:16] Caller 27 (Tim):  
 Could have been. Well, I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
@@ -3494,7 +3494,7 @@ I was attacked and raped and killed, and I was-
 Mm.
 
 [02:56:38] Caller 32 (Gabriella):  
-Left in an alley. And I, I know that I went on some sort of journey. I don't know if I can explain it. I went out of my body. I don't recall what happened, but I woke up.
+Left in an alley. And I know that I went on some sort of journey. I don't know if I can explain it. I went out of my body. I don't recall what happened, but I woke up.
 
 [02:56:51] Art Bell:  
 Do you recall your death?

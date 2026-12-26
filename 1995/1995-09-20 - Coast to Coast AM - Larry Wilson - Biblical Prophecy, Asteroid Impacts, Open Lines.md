@@ -284,7 +284,7 @@ Yes,
 In other words, prior to 2000.
 
 [00:27:03] Larry Wilson:  
-Yes, that's correct. And and my objective, and I am deeply appreciative to you for two reasons. One, for the opportunity of being on your show to share what I've come to understand. But I, secondly, I appreciate very much that you have been diligent, I believe, in trying to get people to look at a larger picture and to consider the findings of science and others who are trying to say something about the events that are before us.
+Yes, that's correct. And my objective, and I am deeply appreciative to you for two reasons. One, for the opportunity of being on your show to share what I've come to understand. But I, secondly, I appreciate very much that you have been diligent, I believe, in trying to get people to look at a larger picture and to consider the findings of science and others who are trying to say something about the events that are before us.
 
 [00:27:42] Art Bell:  
 Well, I'm diligent pursuing information in this area, and I am disquieted by the similar nature of the Gordon Michael Scallions, the Larry Wilsons, and so many others who come from so many different directions. Yours is the Bible, but seem to conclude roughly the same thing. To me, that is very disquieting.
@@ -1735,7 +1735,7 @@ Well, I think that going back to what somebody earlier was talking about, I do b
 Well, you know, I'm with you there, and I reserve. No matter what people may conclude about me on the air, sir, I reserve judgment, and I'm very agnostic when it comes to not just religion itself, but to prophecy. Even that of Gordon Michael Scallion, who I very much respect. You know, but but it seems to me like they're all sort of saying about the same thing.
 
 [02:23:10] Caller 17 (Rittmeister Gerhard):  
-Yeah, if if there really was a God, I seem to think that it well there is. It's the earth underneath our feet. Let me let me try. I would say that.
+Yeah, if there really was a God, I seem to think that it well there is. It's the earth underneath our feet. Let me let me try. I would say that.
 
 [02:23:20] Art Bell:  
 Yeah, let me try a little reverse thing with you. Maybe this will help answer it. And anybody else who wants to try this is welcome to too. If you were God, and you looked down on what was going on all around us today, What would you do?
@@ -2188,7 +2188,7 @@ And they'll have it all figured. So, see, KRAM is computerized. They said.
 It is.
 
 [03:02:23] Caller 25:  
-And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and and they they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
+And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and they they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
 
 [03:02:36] Art Bell:  
 I'm sure they will.

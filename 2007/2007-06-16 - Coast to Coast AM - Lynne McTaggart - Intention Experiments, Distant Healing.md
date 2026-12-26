@@ -233,7 +233,7 @@ No, we're on. We're tracking her down, and we're going to very soon, Mister Bell
 The J.C. interview line.
 
 [00:25:51] Caller 5 (J.C.):  
-Yes, the interview line, so that you can have your listeners call and talk to me. I mean, you do it for degenerate authors like Tess Gerritsen and and no goods like Stephen Hawking.
+Yes, the interview line, so that you can have your listeners call and talk to me. I mean, you do it for degenerate authors like Tess Gerritsen and no goods like Stephen Hawking.
 
 [00:26:01] Art Bell:  
 That would be Tess Gerritsen and Stephen Hawking. I don't think we've had him on the show yet, J.C. And actually, actually, J.C., I've done it for you on a number of occasions.

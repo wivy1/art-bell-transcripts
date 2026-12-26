@@ -1902,7 +1902,7 @@ and said that they have underground bases there,
 Yeah.
 
 [03:07:01] Caller 8:  
-and showed me these odd hieroglyphics and petroglyphs and all these rock paintings of. I must admit, I was intrigued because it did look like UFO shapes and and weird sort of alien shaped like creatures on the side of the wall. Maybe they-
+and showed me these odd hieroglyphics and petroglyphs and all these rock paintings of. I must admit, I was intrigued because it did look like UFO shapes and weird sort of alien shaped like creatures on the side of the wall. Maybe they-
 
 [03:07:15] Art Bell:  
 We have the same petroglyphs here in the desert.

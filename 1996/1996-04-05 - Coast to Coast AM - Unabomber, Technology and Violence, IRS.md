@@ -3539,7 +3539,7 @@ Yes, both heads could speak. And the head on the right controlled the right side
 Yeah.
 
 [03:15:22] Caller 57:  
-And the head on the left controlled the left side of the body. And what amazed me was that the head wasn't deformed in any kind of way or nothing. You know, nice looking young girl. And the father, mother was there, and they showed videotapes of when they were born and when they were like two years old, playing outside and and everything. And
+And the head on the left controlled the left side of the body. And what amazed me was that the head wasn't deformed in any kind of way or nothing. You know, nice looking young girl. And the father, mother was there, and they showed videotapes of when they were born and when they were like two years old, playing outside and everything. And
 
 [03:15:43] Art Bell:  
 Do the heads independently think?

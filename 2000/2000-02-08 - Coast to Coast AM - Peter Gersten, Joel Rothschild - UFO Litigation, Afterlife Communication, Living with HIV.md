@@ -35,7 +35,7 @@ Right. Well,
 Thank you very much, my friend.
 
 [00:06:07] Art Bell:  
-You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story?
+You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story?
 
 [00:06:25] Peter Gersten:  
 Well, first of all, the energy was great. I had asked my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members, of course. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
@@ -178,7 +178,7 @@ The judge wouldn't let me move around during my argument.
 Really?
 
 [00:15:56] Peter Gersten:  
-Well, you have to stay at the podium, and and during my summations in New York in criminal cases, I would move up and down the jury.
+Well, you have to stay at the podium, and during my summations in New York in criminal cases, I would move up and down the jury.
 
 [00:16:02] Art Bell:  
 Ah.
@@ -837,7 +837,7 @@ It changed. I mean, if you lived, you have to understand if you lived through yo
 Right.
 
 [01:16:32] Joel Rothschild:  
-No matter how skeptical you are, that happens to you. You're going to live a different life after that, because you're going to have knowledge that there really is something after this, and and that there's meaning and there's purpose in all of these moments of life. It's a tremendous experience for me, and I can only go so low, no matter what happens to me in life.
+No matter how skeptical you are, that happens to you. You're going to live a different life after that, because you're going to have knowledge that there really is something after this, and that there's meaning and there's purpose in all of these moments of life. It's a tremendous experience for me, and I can only go so low, no matter what happens to me in life.
 
 [01:16:55] Art Bell:  
 Well, having come from the background you've come from, you know, being an atheist, where have you come from? In other words, you no longer are exactly an atheist. Do you believe in traditional God of the Bible now, as written? Have you made a conversion? Are you simply somewhere in between now, or what?
@@ -1068,7 +1068,7 @@ Well, I think we all suffer. I think everybody, every human being suffers. I don
 There's meaning in the suffering.
 
 [01:34:12] Joel Rothschild:  
-Meaning and purpose. Purpose in the suffering. In every moment of life, and and I don't think we're going to know it. I don't think we're going to know it from this plane of existence. I think we're grappling to know that there's something after this, and I think I think I think my book offers good documentation.
+Meaning and purpose. Purpose in the suffering. In every moment of life, and I don't think we're going to know it. I don't think we're going to know it from this plane of existence. I think we're grappling to know that there's something after this, and I think I think I think my book offers good documentation.
 
 [01:34:32] Art Bell:  
 You know, that's not the message I would have expected from him. I mean, he took his own life. So, the message I would have expected, or I would have expected, let's put it this way, your mind to generate, would have been one that justified his death. But that statement doesn't necessarily justifies death at all. To suggest that every moment of life, good, bad, or ugly, is precious and important. Well,
@@ -2649,7 +2649,7 @@ From a totally different point of, or another angle, I guess, on some of the inf
 Okay.
 
 [03:11:06] Caller 25 (Ron):  
-And I think it would be great if if you could talk to him or even have him as a guest, but I don't know whether you know from what I can tell of the man whether he would be a guest of yours or not. But he is a person who is well, I guess, all by himself really. In that concerning the rapture in religious circles,
+And I think it would be great if you could talk to him or even have him as a guest, but I don't know whether you know from what I can tell of the man whether he would be a guest of yours or not. But he is a person who is well, I guess, all by himself really. In that concerning the rapture in religious circles,
 
 [03:11:30] Art Bell:  
 Yes,

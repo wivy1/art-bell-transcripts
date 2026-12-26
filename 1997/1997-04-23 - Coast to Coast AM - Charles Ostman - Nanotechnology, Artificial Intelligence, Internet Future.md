@@ -358,7 +358,7 @@ Knowing how to adapt and therefore empower yourself to use these tools can be us
 Of course,
 
 [00:37:07] Charles Ostman:  
-But if if this process were inverted in a negative way, well, all bets are off. Hence the evolutionary test.
+But if this process were inverted in a negative way, well, all bets are off. Hence the evolutionary test.
 
 [00:37:14] Art Bell:  
 All right. Well, it's going to depend very much on who is controlling it.

@@ -1941,7 +1941,7 @@ Well, let me ask you another question, then. I recently published a book called 
 That's interesting.
 
 [02:26:29] Whitley Strieber:  
-And this book would have been picked up and reviewed because I get- I must say, I don't get hostile reviews normally. I get very friendly reviews, and reviewed lovingly by the press. And it would have sounded a message to the public beyond the public that would listen to Art Bell's show or might pick up a UFO magazine or something like that. That this was something that was credible, that it was believable, that there was solid science behind it, and this whole review medium was just silenced. And I- I can't believe it was an accident or a mistake.
+And this book would have been picked up and reviewed because I get- I must say, I don't get hostile reviews normally. I get very friendly reviews, and reviewed lovingly by the press. And it would have sounded a message to the public beyond the public that would listen to Art Bell's show or might pick up a UFO magazine or something like that. That this was something that was credible, that it was believable, that there was solid science behind it, and this whole review medium was just silenced. And I can't believe it was an accident or a mistake.
 
 [02:27:13] General A:  
 You're absolutely-

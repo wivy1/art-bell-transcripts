@@ -243,7 +243,7 @@ And you know, time and time again, we talked about getting out of there, you kno
 Right.
 
 [00:25:11] Ken:  
-No, and and it wasn't until after we were out of there that we were able to really start putting the pieces together.
+No, and it wasn't until after we were out of there that we were able to really start putting the pieces together.
 
 [00:25:17] Art Bell:  
 Well, after this business with the radio, what then? How bad did it get? I mean, last night you mentioned that Sherry was physically attacked by something. She
@@ -569,7 +569,7 @@ Okay, she's downstairs with the other phone. She must have just hung it up.
 Okay. All right, sounds good. Now, yeah, there we go. When I asked you, I'm going to ask you again now, Ken. Okay. You've got a girlfriend who is spending almost every day for two years in her kitchen. Right. How did you handle that?
 
 [00:35:48] Ken:  
-Very difficultly. You know, I, I sat in there with her most of the time and stuff. It was like we knew that we needed to move, but we didn't have the funds available to. We were just getting by at the time.
+Very difficultly. You know, I sat in there with her most of the time and stuff. It was like we knew that we needed to move, but we didn't have the funds available to. We were just getting by at the time.
 
 [00:36:04] Art Bell:  
 Right. What kind of work do you do?
@@ -593,7 +593,7 @@ Right.
 But
 
 [00:36:15] Ken:  
-She would try to stay gone, you know, during the daytime if if I wasn't there.
+She would try to stay gone, you know, during the daytime if I wasn't there.
 
 [00:36:19] Art Bell:  
 But as yes, I understand. As a skeptic, what did you think was going on? I mean, did you think that she was having problems, or had you seen enough of this so you knew she wasn't having problems? It's just that y'all had a problem.
@@ -1997,7 +1997,7 @@ I am. I am. So, little it worried me a little bit, of course. And I'd come home 
 Your gun, sure, of course.
 
 [01:44:51] Caller 7 (Doug):  
-Well, yeah, and it was near the sliding glass door, and so I I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
+Well, yeah, and it was near the sliding glass door, and so I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
 
 [01:45:03] Art Bell:  
 How long have you been a police officer?
@@ -2646,7 +2646,7 @@ But she didn't really handle it well. She freaked all the time. The area that I'
 Sure
 
 [02:22:42] Caller 13 (Shane):  
-Kind of place. And the more agitated you would get, the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for years, on and off. I mean, we it would get really bad, and and then it would slack off, and then it would get bad again.
+Kind of place. And the more agitated you would get, the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for years, on and off. I mean, we it would get really bad, and then it would slack off, and then it would get bad again.
 
 [02:23:21] Art Bell:  
 But knives actually through the air

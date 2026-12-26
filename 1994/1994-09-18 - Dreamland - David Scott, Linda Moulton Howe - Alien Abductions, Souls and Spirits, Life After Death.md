@@ -340,7 +340,7 @@ Well, I don't know if it's the Ouija board or just the fact that people are sitt
 Right.
 
 [00:35:43] Art Bell:  
-And- and so you think they do?
+And so you think they do?
 
 [00:35:46] David Scott:  
 Well, through maybe it all depends. Is it through the course of their own will? Are they moving that little triangle around the board? Or is it to such a degree that a spirit is actually communicating through you? I can tell you this: my own personal belief is that anybody communicating through a Ouija board isn't something that you would want to listen to anyway.
@@ -1343,7 +1343,7 @@ St. Louis. All right, great. So where is their free choice? They are chemically 
 Well, we're starting to get into a realm where I haven't the wisdom to address that question.
 
 [01:41:51] Art Bell:  
-I- I appreciate you saying that. Surely we cannot know it all, but it is a very good question, isn't it?
+I appreciate you saying that. Surely we cannot know it all, but it is a very good question, isn't it?
 
 [01:41:58] David Scott:  
 It's a- it's a great question. It's one that the individual who's experiencing that has to find the answer for themselves.

@@ -2133,7 +2133,7 @@ And as he got older, he would tell his mother that it was his guardian angel. A 
 Yikes!
 
 [01:51:36] Caller 17 (Valerie):  
-Yeah, and and so she was always very comforted that when she wasn't there at the hospital with him, that there was somebody that loved him that was watching over him. Brian passed away a year ago, February. And at Christmas time this year, was a difficult time for the family. And my sister had invited them over to bake cookies the Tuesday before Christmas.
+Yeah, and so she was always very comforted that when she wasn't there at the hospital with him, that there was somebody that loved him that was watching over him. Brian passed away a year ago, February. And at Christmas time this year, was a difficult time for the family. And my sister had invited them over to bake cookies the Tuesday before Christmas.
 
 [01:51:57] Art Bell:  
 Sure.

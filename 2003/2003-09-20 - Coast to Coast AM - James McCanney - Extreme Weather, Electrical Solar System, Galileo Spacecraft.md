@@ -1597,7 +1597,7 @@ By it when they are pulled together in the electrical stream of the comet tail. 
 Sucking in the material just like another comet. In other words, virtually absorbed into our atmosphere.
 
 [02:23:50] James McCanney:  
-Right, and and there again, that's where the forty days of rain come from in the biblical sense because we encountered a large comet,
+Right, and there again, that's where the forty days of rain come from in the biblical sense because we encountered a large comet,
 
 [02:24:00] Art Bell:  
 But if your theory is true, then every now and then we would encounter a large comet, and our oil supplies would be replenished.

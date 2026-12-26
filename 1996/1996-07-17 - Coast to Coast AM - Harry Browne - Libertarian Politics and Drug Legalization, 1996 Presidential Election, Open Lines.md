@@ -1479,7 +1479,7 @@ Well, this was not just catching fire. This was blowing up and falling out of th
 No, most of the accidents that involve seven forty-sevens have always been human error. And as far as engines go, they're just basically a strapped-on separate entity of the airplane. If something happened to that, they just shut it off, fill it up with foam, and that would be it.
 
 [03:05:20] Art Bell:  
-Well, there was the case here recently of a jet engine that came apart. You remember that? So I could envision, I suppose, if I want to stretch it, a catastrophic failure of an engine that would throw a piece into a area holding fuel. I really don't know. I'm just I'm like everybody else right now. I'm casting out into the wind. I have no idea. It just in my gut does not seem like this was a natural death. You know, if if you want to look at it as a homicide investigator would look at it, I would think there'd be a lot here to look at, wouldn't you? First-time caller line, you're on the air. Hello.
+Well, there was the case here recently of a jet engine that came apart. You remember that? So I could envision, I suppose, if I want to stretch it, a catastrophic failure of an engine that would throw a piece into a area holding fuel. I really don't know. I'm just I'm like everybody else right now. I'm casting out into the wind. I have no idea. It just in my gut does not seem like this was a natural death. You know, if you want to look at it as a homicide investigator would look at it, I would think there'd be a lot here to look at, wouldn't you? First-time caller line, you're on the air. Hello.
 
 [03:06:11] Caller 18:  
 Yeah. Hello.

@@ -107,7 +107,7 @@ I did, and it's really funny because every time I would ask her about that, she 
 All right, how do you do that?
 
 [00:13:55] Lori Toye:  
-Well, mostly I read a series of teachings that that she had given me, along with she recommended different books for me to read. I began to meditate on a daily basis, and also dedicate dedicate my life. I made a lot of changes in my lifestyle along that time too, to raising my consciousness to this level, so that I could understand the teachings of Master Saint Germain. It was about 1983. It was sort of interesting. I was woken up in the middle of the night, and at the foot of my bed there was Master Saint Germain. And you would think, you know, if something like that happened to you, that you would be quite startled, you know, that you would, you know, that it would frighten you. But instead, it was almost just the exact opposite. There was a total feeling of peace that that overcame me. And I remember I reached up to him, and I remember his aura was crackling, and there was this luminous violet light, you know, around him, and and I, I reached up to him towards him, and at that time, then he vanished, and shortly thereafter, that's when I began having a reoccurring dream.
+Well, mostly I read a series of teachings that that she had given me, along with she recommended different books for me to read. I began to meditate on a daily basis, and also dedicate dedicate my life. I made a lot of changes in my lifestyle along that time too, to raising my consciousness to this level, so that I could understand the teachings of Master Saint Germain. It was about 1983. It was sort of interesting. I was woken up in the middle of the night, and at the foot of my bed there was Master Saint Germain. And you would think, you know, if something like that happened to you, that you would be quite startled, you know, that you would, you know, that it would frighten you. But instead, it was almost just the exact opposite. There was a total feeling of peace that that overcame me. And I remember I reached up to him, and I remember his aura was crackling, and there was this luminous violet light, you know, around him, and and I reached up to him towards him, and at that time, then he vanished, and shortly thereafter, that's when I began having a reoccurring dream.
 
 [00:15:17] Art Bell:  
 A reoccurring dream.
@@ -215,7 +215,7 @@ Well, the prophecies that we were shown, you know, getting back to the story whe
 That's the one in our sky now.
 
 [00:24:31] Lori Toye:  
-Yeah, Hale-Bopp and and after after that comes the red star, and the red star is the asteroid which is prophecy to hit somewhere, as you know, in the Nevada desert.
+Yeah, Hale-Bopp and after after that comes the red star, and the red star is the asteroid which is prophecy to hit somewhere, as you know, in the Nevada desert.
 
 [00:24:45] Art Bell:  
 Yes.
@@ -1667,7 +1667,7 @@ Yeah, you're going to want to watch for flooding. A lot of flooding in that area
 Well, then may as well just hang out in L.A. Then. I mean, if you're looking, you know, I was looking for places I wanted to live that were actually going to be safe.
 
 [01:56:22] Art Bell:  
-Yeah, I mean, look, caller. I think you're like I am. I mean, I'm due to be hit by an asteroid, and I, I don't feel any inclination to run.
+Yeah, I mean, look, caller. I think you're like I am. I mean, I'm due to be hit by an asteroid, and I don't feel any inclination to run.
 
 [01:56:35] Caller 10:  
 No, neither do I really.

@@ -947,7 +947,7 @@ That's what it's all about. I'll tell you one thing. I just like to, you know, h
 You're a real purist, huh? Well, look, enough were cleared out, sir, so that there is absolutely no question about the message that went to Washington. It's not all of them, but the message was clear.
 
 [01:08:44] Caller 15 (Rob):  
-Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and focus on his agenda and go for it.
+Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I kind of hope that we'd send a man into his position, but he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and focus on his agenda and go for it.
 
 [01:09:10] Art Bell:  
 Yeah, well, I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
@@ -1010,7 +1010,7 @@ Man. Wouldn't that be a surprise?
 I mean, if if Diane Frankenstein gets gets,
 
 [01:11:29] Art Bell:  
-You know, when they give her the news, if if that were to happen, when they give her the news, I would like to have a snapshot of her face that I could frame.
+You know, when they give her the news, if that were to happen, when they give her the news, I would like to have a snapshot of her face that I could frame.
 
 [01:11:39] Caller 16 (Raymond):  
 Oh God, I would too. I'll be before I let you go. Is that I also heard something about? I know it's beating a dead horse, but it's about the Susan Smith case.
@@ -1512,7 +1512,7 @@ So I was glad to see the Republicans come back into power a few days ago, but my
 Well, they are going to. As a matter of fact, earlier today I heard I heard them suggest Newt Gingrich will again bring up the prayer-in-school issue.
 
 [01:36:43] Caller 26:  
-And I think if that happens, and if if they make abortion outlawing abortion a priority and things of that sort,
+And I think if that happens, and if they make abortion outlawing abortion a priority and things of that sort,
 
 [01:36:50] Art Bell:  
 Well, they're not going to. No, they're not going to do that. What they I can tell you what they're going to do. They are going to attempt to reinstitute the gag rule on abortion discussion in clinics. That's about as far as I believe they're going to go.
@@ -1731,7 +1731,7 @@ Really, well, it'll be interesting then to see how far they push term limits.
 Now that they're in there, that's right. I said the same thing not an hour ago.
 
 [01:45:33] Caller 29 (Bill):  
-And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and because that's what's best for the country. It's not a question of us versus you. Ha ha ha ha ha.
+And and oh, and and something else too. I really do hope, and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and because that's what's best for the country. It's not a question of us versus you. Ha ha ha ha ha.
 
 I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
 
@@ -3991,7 +3991,7 @@ But
 Well, surprise, surprise, sir.
 
 [03:21:30] Caller 63:  
-Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
+Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
 
 [03:21:47] Art Bell:  
 You know. You know what I think killed Foley? I think he is suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.

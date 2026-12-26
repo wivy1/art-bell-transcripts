@@ -1667,7 +1667,7 @@ Hello.
 Okay, you're back on, Aaron.
 
 [02:09:55] Caller 16 (Aaron):  
-Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
+Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I don't know. But you know, the Trinity River bottom is such a big place that you know it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
 
 [02:10:33] Art Bell:  
 Well, it sure is true that—

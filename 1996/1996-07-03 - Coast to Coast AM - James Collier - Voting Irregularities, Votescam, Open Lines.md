@@ -2252,7 +2252,7 @@ They and and I saw a van full of votes going to a building. I inquired about it.
 Yeah.
 
 [01:47:24] Caller 18:  
-Because because they know he is because they know how they control this and it's very easy to punch a button on a computer and add a zero and and there's so many ways.
+Because because they know he is because they know how they control this and it's very easy to punch a button on a computer and add a zero and there's so many ways.
 
 [01:47:32] James Collier:  
 Yeah.
@@ -3465,7 +3465,7 @@ No, we're keeping them in a dry, cool place.
 Uh huh.
 
 [02:45:42] Art Bell:  
-And I I don't know what I'm going to do with them.
+And I don't know what I'm going to do with them.
 
 [02:45:45] Caller 35 (Ron):  
 Hmm.

@@ -324,7 +324,7 @@ Based, based on what we've been able to determine, 35 to 40 miles.
 All right. Well, then that means the craft broke up in the air. It-
 
 [00:26:34] Kevin Randle:  
-The problem we have with that is that it looked like an intact craft was found on the impact site. We have a debris field and, and the debris- the wide range of debris. You don't have the wide range of debris you'd have if the thing broke up in the air. You have some metallic debris, you have some wires, things like that. But if an airplane broke up in the air, you'd have a lot of other stuff, and you don't have that on the debris field.
+The problem we have with that is that it looked like an intact craft was found on the impact site. We have a debris field and the debris- the wide range of debris. You don't have the wide range of debris you'd have if the thing broke up in the air. You have some metallic debris, you have some wires, things like that. But if an airplane broke up in the air, you'd have a lot of other stuff, and you don't have that on the debris field.
 
 [00:26:58] Art Bell:  
 Yeah, but that was a gigantic debris field, and how much of that kind of stuff could any craft lose and still be basically intact to impact anywhere else?

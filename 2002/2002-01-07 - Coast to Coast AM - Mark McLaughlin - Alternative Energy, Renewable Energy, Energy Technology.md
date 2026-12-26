@@ -1412,7 +1412,7 @@ Right now, the U.S. gets less than 1% of its energy electricity. We're talking a
 We are what we are.
 
 [01:31:19] Mark McLaughlin:  
-Yeah, I know, but I, I do think there's a lot of people that care. And why do you think GM's so fired up about putting out that vehicle?
+Yeah, I know, but I do think there's a lot of people that care. And why do you think GM's so fired up about putting out that vehicle?
 
 [01:31:28] Art Bell:  
 I don't know. After hearing what you said about hydrogen, I don't have the slightest idea.

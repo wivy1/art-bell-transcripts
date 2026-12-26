@@ -404,7 +404,7 @@ Yes, and then it just quit. You know, it wasn't something that stayed there beca
 Yeah,
 
 [00:16:43] Sonny Nestor:  
-And this wasn't the normal thing, but that was the third occasion, and I, I don't know, and I still wouldn't identify it, and and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
+And this wasn't the normal thing, but that was the third occasion, and I, I don't know, and I still wouldn't identify it, and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
 
 [00:17:01] Art Bell:  
 Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that? Well,
@@ -560,7 +560,7 @@ Oh, all the doors started opening, slamming in the house, and doors started movi
 Holy smokes, Lawrence. And you were using the you tried to use the light.
 
 [00:27:53] Lawrence Notts:  
-I used the flashlight. I just back off. I hooked up a 750,000 candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and and they would back off, but they, but soon as I dropped the light off, it and it started again. So
+I used the flashlight. I just back off. I hooked up a 750,000 candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and they would back off, but they, but soon as I dropped the light off, it and it started again. So
 
 [00:28:21] Art Bell:  
 Then, how how Lawrence, do you sleep at night?
@@ -1322,7 +1322,7 @@ That must not have been enough to appease them, though.
 Yeah, obviously not. So you think replanting?
 
 [01:16:01] Katia Romanoff:  
-Definitely bringing it is back. The problem is all things change, and unfortunately, whole cultures get get lost during these changes. Like Tibet, Tibet's just about gone, and and the Native American cultures is gone. Despite the pockets on reservations, all we have is their wisdom recorded. So there's no way to return entirely to the way things were, but he can attempt a sort of a peace offering.
+Definitely bringing it is back. The problem is all things change, and unfortunately, whole cultures get get lost during these changes. Like Tibet, Tibet's just about gone, and the Native American cultures is gone. Despite the pockets on reservations, all we have is their wisdom recorded. So there's no way to return entirely to the way things were, but he can attempt a sort of a peace offering.
 
 [01:16:28] Art Bell:  
 Is a ghost like that? a full consciousness. Do you believe? I'm asking you about the nature of ghosts now. In other words,
@@ -3410,7 +3410,7 @@ Mm-hmm.
 What do you think they'll have in their hot little palms?
 
 [03:21:21] Caller 13 (Mike):  
-No, I think maybe just. Oh, there had to been thousands and thousands and thousands of people that see these things, you know, and and if it's our military crap, and obviously we got the power to go to the stars, because I saw that thing take off.
+No, I think maybe just. Oh, there had to been thousands and thousands and thousands of people that see these things, you know, and if it's our military crap, and obviously we got the power to go to the stars, because I saw that thing take off.
 
 [03:21:37] Art Bell:  
 I don't disagree with one word you're saying, but what what I'm asking though again, is what you think the government will come back with?

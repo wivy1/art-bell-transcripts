@@ -917,7 +917,7 @@ All right, I have a question. Oh, all right. How many? Oh, Bryce has quite a bit
 It is. Why didn't you tell us that?
 
 [01:06:15] Bryce Zabel:  
-I guess we just hadn't gotten around to it. I don't claim to have invented Superman, or even I didn't write the pilot for Lois and Clark. Deborah Joy LeVine did, but I came aboard as one of the first people when the show was in the first season. I was there before they even shot the pilot, and I it was a terrific fun because I got a chance to do such things as reinvent the Superman coming to Earth storyline. I got to come up with my own take on what kryptonite was and how it worked and and in fact it's kind of interesting the I tied the entire Superman mythology in with UFOs. I made his crash in Smallville a UFO event that was being tracked by the ultra mysterious Bureau Thirty Nine, which was kind of my knockoff for Majestic Twelve.
+I guess we just hadn't gotten around to it. I don't claim to have invented Superman, or even I didn't write the pilot for Lois and Clark. Deborah Joy LeVine did, but I came aboard as one of the first people when the show was in the first season. I was there before they even shot the pilot, and I it was a terrific fun because I got a chance to do such things as reinvent the Superman coming to Earth storyline. I got to come up with my own take on what kryptonite was and how it worked and in fact it's kind of interesting the I tied the entire Superman mythology in with UFOs. I made his crash in Smallville a UFO event that was being tracked by the ultra mysterious Bureau Thirty Nine, which was kind of my knockoff for Majestic Twelve.
 
 [01:07:03] Caller 6 (Jim):  
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
@@ -1880,7 +1880,7 @@ You know me in TV.
 Listen, I
 
 [01:54:44] Bryce Zabel:  
-I we would be, you know, if if Art would not take offense, I would think that at some day we would love to have some influential person broadcasting out of the Nevada desert and make a character out of that.
+I we would be, you know, if Art would not take offense, I would think that at some day we would love to have some influential person broadcasting out of the Nevada desert and make a character out of that.
 
 [01:55:00] Art Bell:  
 And
@@ -2858,7 +2858,7 @@ And I was watching a set of procedures on Nova, where they had the same thing wh
 In what crash is that, sir?
 
 [02:34:43] Caller 31 (Tim):  
-That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in mid air, and of course, and and it was dark, and he couldn't he didn't know where he was, so he tried he tried to adjust.
+That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in mid air, and of course, and it was dark, and he couldn't he didn't know where he was, so he tried he tried to adjust.
 
 [02:35:03] Art Bell:  
 Well, let me repeat: they have on a 757 aircraft redundant navigational systems.

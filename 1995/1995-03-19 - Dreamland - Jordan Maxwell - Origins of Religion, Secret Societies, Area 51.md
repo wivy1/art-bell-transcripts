@@ -342,7 +342,7 @@ And mayhem,
 [00:34:51] Jordan Maxwell:  
 They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
 
-Consequently, if if the violence continues, if the lawlessness continues, the drugs are coming in by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
+Consequently, if the violence continues, if the lawlessness continues, the drugs are coming in by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
 
 [00:35:53] Art Bell:  
 Yes, and you think that influence would be the secret societies?

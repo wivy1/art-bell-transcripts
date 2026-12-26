@@ -488,7 +488,7 @@ You're given a lot of attaboys. Unlike you do this today, you probably end up yo
 Of what
 
 [00:53:08] Kevin Mitnick:  
-Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and and some that you know might have not been identified by the developers.
+Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and some that you know might have not been identified by the developers.
 
 [00:53:37] Art Bell:  
 What- What do you think would happen to you in China if you did something like that?
@@ -599,7 +599,7 @@ Gotcha. And by having the source code, you would know all the holes.
 Well, all the ones that I could possibly identify. Don't don't forget, you could have the blueprint right there, and some could be so obscure or difficult to identify that you know I might not see it. But it's kind of like the blueprint. It's like the secret recipe to the Orange Julius. And what's strange these days is a lot of the source code, except for like Microsoft Windows, which I wasn't interested in at the time. You know, it's pretty much one open source. So now anybody can get the source for free.
 
 [00:57:08] Art Bell:  
-Well, there's so many holes in a lot of what Microsoft, of course, they've been. My God, I think I have actually more patches for my operating system than I do megabytes of operating system. Well, I'm serious. You got to see the patch. You know, when you do a defrag, you can see it. You can see all the patches down there. My God, it's bigger than the operating system. So there must be a lot of holes in Microsoft stuff. Has that code ever, ever been stolen? Or I mean, has anybody? Otherwise, how do they know about all these codes or backdoors and and you know secret ways to get in?
+Well, there's so many holes in a lot of what Microsoft, of course, they've been. My God, I think I have actually more patches for my operating system than I do megabytes of operating system. Well, I'm serious. You got to see the patch. You know, when you do a defrag, you can see it. You can see all the patches down there. My God, it's bigger than the operating system. So there must be a lot of holes in Microsoft stuff. Has that code ever, ever been stolen? Or I mean, has anybody? Otherwise, how do they know about all these codes or backdoors and you know secret ways to get in?
 
 [00:57:42] Kevin Mitnick:  
 Oh yeah, Microsoft. In fact, you know, several months ago, some of their source code was released onto the internet.
@@ -2612,7 +2612,7 @@ They couldn't make an emergency call, and it caused a big issue. So now, I think
 Still, the bigger picture: how isn't the internet going to crush the phone company eventually if this keeps up, or is?
 
 [02:49:02] Kevin Mitnick:  
-Well, the phone companies might get in on the action, and and you know I think you know don't forget a lot of the networks, you know T1s, and a lot of the network connectivity is still going through the Bell system, right?
+Well, the phone companies might get in on the action, and you know I think you know don't forget a lot of the networks, you know T1s, and a lot of the network connectivity is still going through the Bell system, right?
 
 [02:49:14] Art Bell:  
 Is is is broadband is is is this is going to get more expensive? In other words-
@@ -2681,7 +2681,7 @@ Mean there's no what
 Happens.
 
 [02:51:51] Kevin Mitnick:  
-I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
+I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
 
 [02:52:41] Art Bell:  
 Mm-hmm.

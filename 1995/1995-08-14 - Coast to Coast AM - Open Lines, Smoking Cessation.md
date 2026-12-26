@@ -865,7 +865,7 @@ Oh, good. God, I've been dialing both numbers and I didn't know which one I had.
 Yes, sir.
 
 [01:00:26] Caller 14:  
-Okay. I- I heard Donna Shalala on the TV tonight, saying that it was illegal for kids to smoke. Now it's not illegal for kids to smoke. It's illegal for them to buy cigarettes.
+Okay. I heard Donna Shalala on the TV tonight, saying that it was illegal for kids to smoke. Now it's not illegal for kids to smoke. It's illegal for them to buy cigarettes.
 
 [01:00:41] Art Bell:  
 That's correct.
@@ -3316,7 +3316,7 @@ You've heard the old saying: there are three kinds of lies: lies, damn lies, and
 I do not believe that Bob Dole is as popular as they say.
 
 [02:46:41] Caller 46 (Bill):  
-I- I don't know anybody that likes him.
+I don't know anybody that likes him.
 
 [02:46:44] Art Bell:  
 Yeah.

@@ -1666,7 +1666,7 @@ Okay, good. I've been debating for the longest time myself, Ed. I've been so tem
 Well, you know, when these
 
 [01:58:41] Art Bell:  
-Part of me wants to think you're out of your mind, and you know, this is not going to happen. A big part of me, actually. I mean, I I don't know if I would want to put myself in a position, Ed, where I could personally discern and know the information you just told me to be absolutely true because it came to me.
+Part of me wants to think you're out of your mind, and you know, this is not going to happen. A big part of me, actually. I mean, I don't know if I would want to put myself in a position, Ed, where I could personally discern and know the information you just told me to be absolutely true because it came to me.
 
 [01:59:00] Edward A. Dames:  
 Yeah, it's easy to go want to go into denial, even for me, for this. You know, and it's an easy way out. Put my head in the sand. But as I was going to say, as these events of biblical proportions come around the over the horizon. People are going to, especially perceptive people. I teach. I teach all kinds of people remote viewing, and the ones who are on the bell curve, kind of naturally psychic, they're going to start having dreams and precognitive ideas about these things coming.

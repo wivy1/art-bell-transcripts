@@ -475,7 +475,7 @@ Around the same time period.
 Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons, and he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
 
 [00:27:08] Robert Salas:  
-Right, right, right. But there's also a missile base in South Dakota, and and my understanding is that there there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.
+Right, right, right. But there's also a missile base in South Dakota, and my understanding is that there there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.
 
 [00:27:28] Art Bell:  
 Have you corresponded with your commander at the time or anybody else?

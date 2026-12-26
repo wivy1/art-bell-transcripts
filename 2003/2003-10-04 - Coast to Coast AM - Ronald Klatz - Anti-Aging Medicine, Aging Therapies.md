@@ -392,7 +392,7 @@ So maybe there is something to that after all, and maybe before the flood there 
 Well, here's a problem that I have. I mean, I hear you saying that, but if anything, there is more pollution in the world now. The ecology of the world has degraded. The polar caps are melting. All kinds of you know big ozone hole. All hole, all kinds of it. Bad stuff is happening, but the average age that people are living to actually through this has really, in recent measurable years, actually gone up, hasn't it?
 
 [00:51:13] Ronald Klatz:  
-Well, actually, it's more than recent. It's been over the last 160 years that scientists have had good, really good, strong demographics of aging, and and these come from studies in Sweden where they have very, very good birth and death records and civic records of individuals. We've seen a constant increase in life expectancy,
+Well, actually, it's more than recent. It's been over the last 160 years that scientists have had good, really good, strong demographics of aging, and these come from studies in Sweden where they have very, very good birth and death records and civic records of individuals. We've seen a constant increase in life expectancy,
 
 [00:51:38] Art Bell:  
 Exactly,
@@ -1056,7 +1056,7 @@ The well, there's a lot of ethical issues involved.
 I'll say
 
 [01:33:55] Ronald Klatz:  
-Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and and unusual and unethical, I'm sure, and and not really in the tradition of humanitarian medicine. So we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
+Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and unusual and unethical, I'm sure, and not really in the tradition of humanitarian medicine. So we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
 
 [01:34:16] Art Bell:  
 You really think it would be possible to grow a body essentially headless? In other words, with the spine terminating there, and with probably just a little bud on that's the brainstem.
@@ -1160,7 +1160,7 @@ Quality of life, and you have to decide on that.
 Good steak, good woman, good whatever.
 
 [01:42:13] Ronald Klatz:  
-Exactly. If you lead a very clean life, you're going to you may live an extra, an extra three, four, five, maybe even six years, as opposed on average, as opposed to people who lead a relatively not so clean life, and and it depends on whether it's that's worth it to you. But that's really not enough for us in anti-aging medicine. An extra four or five years doesn't cut it for us. We're really looking at altering the mechanisms of aging and metabolism so that people can be looking forward to a life expectancy, a healthy life expectancy, right on up to age one hundred. And again, if one of these miracle drugs comes along that can alter DNA breakdown or antioxidant activity within the cell, we might be looking at lifespans of one hundred and twenty, one hundred and thirty, maybe much longer. In animal studies, this is exactly what we've done already. And if you're a mouse or a fruit fly or a roundworm, we can easily increase your life expectancy by 40%, 50%, 100% with genetic engineering, as much as 300%. So, really, why can't we do that in humans? And I believe that we will be able to.
+Exactly. If you lead a very clean life, you're going to you may live an extra, an extra three, four, five, maybe even six years, as opposed on average, as opposed to people who lead a relatively not so clean life, and it depends on whether it's that's worth it to you. But that's really not enough for us in anti-aging medicine. An extra four or five years doesn't cut it for us. We're really looking at altering the mechanisms of aging and metabolism so that people can be looking forward to a life expectancy, a healthy life expectancy, right on up to age one hundred. And again, if one of these miracle drugs comes along that can alter DNA breakdown or antioxidant activity within the cell, we might be looking at lifespans of one hundred and twenty, one hundred and thirty, maybe much longer. In animal studies, this is exactly what we've done already. And if you're a mouse or a fruit fly or a roundworm, we can easily increase your life expectancy by 40%, 50%, 100% with genetic engineering, as much as 300%. So, really, why can't we do that in humans? And I believe that we will be able to.
 
 [01:43:25] Art Bell:  
 That would be my question. If we can do it, is it only a lack of our willingness to do research on, or our legal ability to do research on human beings. In other words, what? Why? Answer the question yourself.
@@ -1393,7 +1393,7 @@ Yes.
 Obviously, you know, you can't have a continuing, you know, present rate of population, anything even close to it, if people are virtually immortal or even lived hundreds of years. It would change. It would have to change everything, right?
 
 [01:57:43] Ronald Klatz:  
-Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last 50 years, 100 years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
+Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last 50 years, 100 years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
 
 [01:58:46] Art Bell:  
 Immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.

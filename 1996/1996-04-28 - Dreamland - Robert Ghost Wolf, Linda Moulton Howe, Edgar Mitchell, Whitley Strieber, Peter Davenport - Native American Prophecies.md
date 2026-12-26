@@ -1317,7 +1317,7 @@ Hi. Hi. Yeah, I would like to talk about like what his beliefs, like what the cr
 All right. How does Christianity, Robert, mix in with everything else?
 
 [01:49:17] Robert Ghost Wolf:  
-Everything's a truth, Art. Everything's a truth. I just wish that they hadn't eliminated most of the information that Jesus tried to give to the people. I wish that people could look at the story of this incredible master for all that he was, and realize the connection between him and Buddha and Krishna and Ganavida and the calf woman. I think that we, if if we stop our separation between ourselves as people, we also have to stop it between ourselves as spiritual understanding. Everyone's got a different perspective. Everyone sees the buffalo skull from a different point of view.
+Everything's a truth, Art. Everything's a truth. I just wish that they hadn't eliminated most of the information that Jesus tried to give to the people. I wish that people could look at the story of this incredible master for all that he was, and realize the connection between him and Buddha and Krishna and Ganavida and the calf woman. I think that we, if we stop our separation between ourselves as people, we also have to stop it between ourselves as spiritual understanding. Everyone's got a different perspective. Everyone sees the buffalo skull from a different point of view.
 
 [01:49:55] Art Bell:  
 Maybe time for one more first-time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,

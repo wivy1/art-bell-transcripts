@@ -3013,7 +3013,7 @@ All right.
 All right. Whenever folks have gotten close to UFOs and they notice that in the construction of these flying discs there are no seams and the texture is something like skin, the outside texture of the UFOs. Is this a product of nanotechnology? Can you explain that?
 
 [02:09:49] Caller 34:  
-Okay, mine did was not like skin, and mine I know for the state that the United States government have it. I, I landed mine in Montana near the Black Hills, and I've seen many of my kind be murdered by those who came and take my craft.
+Okay, mine did was not like skin, and mine I know for the state that the United States government have it. I landed mine in Montana near the Black Hills, and I've seen many of my kind be murdered by those who came and take my craft.
 
 [02:10:04] Art Bell:  
 But you are not responding to the question she asked about seamless construction of your craft.

@@ -652,7 +652,7 @@ Art, this yes, hi, Art. How are you doing tonight?
 Okay.
 
 [02:17:09] Caller 12 (Michael):  
-And I I know that the new study just came out on the cell phone usage, and they're trying to say that they're not giving anybody cancer right now. I find that kind of hard to believe, since we're being bombarded with all these waves like this. That they're not having some effect. And is that are those reports accurate?
+And I know that the new study just came out on the cell phone usage, and they're trying to say that they're not giving anybody cancer right now. I find that kind of hard to believe, since we're being bombarded with all these waves like this. That they're not having some effect. And is that are those reports accurate?
 
 [02:17:28] Art Bell:  
 Well, you're on a cell phone right now, aren't you?

@@ -2458,7 +2458,7 @@ That's right. The first girl. She's the first real serious heartthrob that I can
 And I think one of these days, or one of these nights, rather, she's apt to get
 
 [02:24:10] Art Bell:  
-Call in someday. I, you know, I, I wonder how it would be to see Kathy after all those years. Maybe not good. Maybe I should. She should live on in my memory as she was at twelve or so.
+Call in someday. I, you know, I wonder how it would be to see Kathy after all those years. Maybe not good. Maybe I should. She should live on in my memory as she was at twelve or so.
 
 [02:24:20] Jane Bell:  
 That could be.

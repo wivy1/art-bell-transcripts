@@ -44,7 +44,7 @@ I'm going to kind of characterize it in two different ways. First, let's talk ab
 All right, and my audience ought to know I'm a ham radio operator, doctor, and it is that which allows people at this time of night to hear KENI radio hundreds of miles there in Anchorage, away from Anchorage, as the ionosphere, I believe, thickens. Check me if I'm wrong. During the nighttime hours, these signals and certain frequencies at short wave are then able to, in effect, bounce off the ionosphere and come back to Earth. That's how AM radio stations are able to be heard at a very long distance at night. Basically correct.
 
 [00:14:34] Nicholas J. Begich:  
-Yeah, basically that's correct. And and and what essentially the military has been doing here in Alaska is is experimenting with ways of creating sort of artificial effects in the ionosphere. And the things that they pretty openly talk about, in fact, they very openly talk about. First of all, if people remember, number of years ago in Wisconsin they were putting in really long antennas on the ground, running miles and miles, which were to generate an extremely low frequency for communicating with submarines.
+Yeah, basically that's correct. And what essentially the military has been doing here in Alaska is is experimenting with ways of creating sort of artificial effects in the ionosphere. And the things that they pretty openly talk about, in fact, they very openly talk about. First of all, if people remember, number of years ago in Wisconsin they were putting in really long antennas on the ground, running miles and miles, which were to generate an extremely low frequency for communicating with submarines.
 
 [00:15:05] Art Bell:  
 Right.

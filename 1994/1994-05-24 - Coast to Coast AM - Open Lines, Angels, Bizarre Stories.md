@@ -1565,7 +1565,7 @@ Well, this is what what our news said. Now, of course, you can get all kinds of 
 Yes, I know.
 
 [01:39:43] Caller 19:  
-And if if it is so, then then they should be treated and treated immediately.
+And if it is so, then then they should be treated and treated immediately.
 
 [01:39:48] Art Bell:  
 Well, I could not agree more. Thank you, and I am going to follow this story closely. I did hear another version of it that U.S. authorities are beginning to conclude that that occurred. And it certainly wouldn't surprise me. Saddam, capable of using a chemical warfare or biological warfare, not only yes, but hell yes. So it is not a surprise to me. We'll find out.
@@ -1592,7 +1592,7 @@ Yeah, in reference to the stuff going on up in St. Louis.
 Yes.
 
 [01:40:36] Caller 20 (Craig):  
-You know there is procedures in place. You know, without for the for the police to be able to go in and get a search warrant, and you know they don't have to go in there and intimidate people, if if that's in fact what's going on. So it seems like that what they're doing is maybe it sounds reasonable, but is in fact unreasonable because you know, like I say, there is.
+You know there is procedures in place. You know, without for the for the police to be able to go in and get a search warrant, and you know they don't have to go in there and intimidate people, if that's in fact what's going on. So it seems like that what they're doing is maybe it sounds reasonable, but is in fact unreasonable because you know, like I say, there is.
 
 [01:40:56] Art Bell:  
 Well, why is it not reasonable? In other words, if your son, your 13-year-old, say, is caught with a gun marching down the street, why isn't it reasonable they would check the house to see if there are more guns?

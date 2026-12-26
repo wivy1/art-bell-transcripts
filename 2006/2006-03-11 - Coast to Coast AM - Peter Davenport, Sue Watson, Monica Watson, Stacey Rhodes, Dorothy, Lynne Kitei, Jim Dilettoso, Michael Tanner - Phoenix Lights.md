@@ -326,7 +326,7 @@ Ah, well, I hope you don't decide to retire again, because well, I've missed you
 No, it's not going to be that. But I'm going to do something rather radical. I'll leave it at that. Don't worry, I'm not retiring.
 
 [00:30:30] Caller 6 (Joey):  
-Anyway, I I have a question. What do you think it would take for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
+Anyway, I have a question. What do you think it would take for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
 
 [00:30:42] Art Bell:  
 No? It's
@@ -758,7 +758,7 @@ All right. Yes. So I was, I guess I was 21.
 And so, and so there you were looking at, would you call it a craft or many crafts?
 
 [00:53:39] Monica Watson:  
-I, I would have to say one. I, it would surprise me, if somebody were to say that it were more than one, if they had actually seen it.
+I would have to say one. I, it would surprise me, if somebody were to say that it were more than one, if they had actually seen it.
 
 [00:53:48] Art Bell:  
 So you believe it was one giant craft?

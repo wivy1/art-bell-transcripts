@@ -560,7 +560,7 @@ Well, I have been whenever there's an incident that I can get there and look for
 Sure,
 
 [01:11:19] Linda S. Godfrey:  
-I do my own research. I have trail cams out. I, you know, assist people and do different things. So I'm not just an armchair person. I'm not just a writer. I feel I like to do my own work and and be able to report firsthand. And that's why, yeah, I actually have had a number of things happen more with the Bigfoot than actually with the Wolfman, maybe.
+I do my own research. I have trail cams out. I, you know, assist people and do different things. So I'm not just an armchair person. I'm not just a writer. I feel I like to do my own work and be able to report firsthand. And that's why, yeah, I actually have had a number of things happen more with the Bigfoot than actually with the Wolfman, maybe.
 
 [01:11:43] Art Bell:  
 Really?
@@ -767,7 +767,7 @@ Basically, they kind of laughed and said, "Well, we have no idea where that is. 
 That's the usual reaction. I actually have had two sheriff's deputies from a nearby county here approach me not too long ago to tell me that between the two of them, they had seen four different upright dogman-like creatures over the past couple of years. And their official thing they were supposed to say when they went out to check on a place was, "I went there and I didn't see anything." But yet they will come privately. And now you're going to think this is going to seem like a setup because I happen to have in my lap one that I got just this last month from a deputy sheriff in Frederick County, Virginia, who actually saw what I was just telling you about, and when he described it, he said he originally thought it was a bear with mange, and then he noticed it had a curled-up, long hand paw with curled-up-looking claws that brushed. He saw it brush a tree, and he felt every hair go up, telling me to leave it and would be okay. So he left, but he said the thing was that its head looked like it was twitching constantly, which is exactly like like what you said. And he said the claws I will never forget. They were upturned monster claws on long hand paws. Remember, I had said elongated paws is one of the things that they have, and this is from a deputy sheriff.
 
 [01:26:17] Caller 3:  
-Wow. Okay. And another thing, I heard it. I I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a like a scream, and and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
+Wow. Okay. And another thing, I heard it. I I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a like a scream, and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
 
 [01:26:38] Linda S. Godfrey:  
 Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email report of this, I'd really appreciate it because it really might make it in a book.

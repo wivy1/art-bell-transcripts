@@ -715,7 +715,7 @@ Yes, and when you read that disclosure, I have read one similar recently for peo
 Any comment, caller?
 
 [01:07:51] Caller 1 (Jerry):  
-Well, I- I just really felt like even though I got very good care for them, I felt kind of violated, and I felt like- like I said, like I was coerced and forced in a corner, expected to sign, and expected to get this shot whether I needed it or not.
+Well, I just really felt like even though I got very good care for them, I felt kind of violated, and I felt like- like I said, like I was coerced and forced in a corner, expected to sign, and expected to get this shot whether I needed it or not.
 
 [01:08:04] Lindsey Williams:  
 Yes, that's true. And they will harass, they'll intimidate. Remember, the doctors made money off of that, but they also are protecting themselves because if they happen not to get it, and you did get that particular malady, then they could be sued. So they protect themselves.
@@ -968,7 +968,7 @@ Here is a fact, Lindsey, that I want you to comment. Art, could you ask your gue
 Because of the use of wonder drugs, antibiotics, vaccinations, we have saved the lives of so many millions of people over the past 30 to 40 years, and that is correct. The hypothesis that he has just suggested, we have increased population on the face of the earth to a point that it probably has never been before, ever in all of history. It appears that we have created our own demise, and very readily, what he has just said appears to me is going to take place.
 
 [01:26:58] Art Bell:  
-Well, so then, what good the advice of Lindsey Williams to bolster your immune system and do this or that, whatever your videotape and book suggest? What good is it if if we're all going to, or many or most of us are going to perish? I guess you're preaching individual survival.
+Well, so then, what good the advice of Lindsey Williams to bolster your immune system and do this or that, whatever your videotape and book suggest? What good is it if we're all going to, or many or most of us are going to perish? I guess you're preaching individual survival.
 
 [01:27:17] Lindsey Williams:  
 Well, I personally would like to be one of the survivors. Hi, I think there are millions of other Americans there that don't know what to do, that if they knew what to do, would likewise like to be amongst that group that do survive and make it through. Because after all, what a wonderful world it's going to be after all that's over with. So yes, I definitely feel that there are many people listening to your program tonight who would like to be amongst the survivors.

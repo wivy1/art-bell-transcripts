@@ -242,7 +242,7 @@ It wasn't either one. It was extremely hectic. I mean, much of what some of the 
 Sure.
 
 [00:14:09] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It it was it was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Ken, I think, brought it up first. One of us, me or Ken, that that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him, and that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It it was it was terrifying and perplexing, and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Ken, I think, brought it up first. One of us, me or Ken, that that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him, and that that idea wasn't floating too well right there.
 
 [00:15:00] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -335,7 +335,7 @@ Yeah, it was about a half an hour search there, and we got ahead and jumped back
 Who was that? Was that the sheriff?
 
 [00:22:54] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four-wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four-wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [00:24:07] Art Bell:  
 By now, since you had been back up there previously, I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -452,7 +452,7 @@ Well, when I first came to, it was kind of gradual. I was in and out. There was 
 Sure.
 
 [00:32:09] Travis Walton:  
-But I was in a lot of pain and kind of in and out. And and I at first I didn't remember anything. I didn't know where I was, and then I remembered approaching that object in the woods, and then I was thinking that maybe I'd been hurt somehow, and had been taken to a hospital. So for a while there, I was thinking I was in a hospital because you know I was all this pain, and I there was a light above me, and I could hear the sounds of movement around me, and I was I was you know it just it just hurt so bad. I
+But I was in a lot of pain and kind of in and out. And I at first I didn't remember anything. I didn't know where I was, and then I remembered approaching that object in the woods, and then I was thinking that maybe I'd been hurt somehow, and had been taken to a hospital. So for a while there, I was thinking I was in a hospital because you know I was all this pain, and I there was a light above me, and I could hear the sounds of movement around me, and I was I was you know it just it just hurt so bad. I
 
 [00:32:44] Art Bell:  
 Did it feel like you were in a bed?
@@ -695,7 +695,7 @@ Right?
 [00:51:13] Travis Walton:  
 Basically human-looking people.
 
-He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [00:52:18] Art Bell:  
 So there was some kind of anesthetic.
@@ -764,7 +764,7 @@ I was going to say in the movie they showed you huddled in a little mass, totall
 Not true.
 
 [00:54:20] Art Bell:  
-Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and and made your way where?
+Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and made your way where?
 
 [00:54:29] Travis Walton:  
 Down into the town. You know, I recognized the stretch of road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
@@ -806,7 +806,7 @@ Jerry Black is one of Philip Klass's associates, so to speak. At least he used t
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
 
 [00:57:36] Travis Walton:  
-Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Klass had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
+Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and eventually Jerry Black set off about conducting his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Klass had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
 
 [00:58:11] Art Bell:  
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
@@ -1004,7 +1004,7 @@ Yeah.
 That'd be the thing of nightmare for me.
 
 [01:08:58] Travis Walton:  
-Yeah. Yeah. You know, basically, you know, I would die if if they continued any further. And my brother told me, you know, he advised me not to not to mess with it. And and I haven't.
+Yeah. Yeah. You know, basically, you know, I would die if they continued any further. And my brother told me, you know, he advised me not to not to mess with it. And and I haven't.
 
 [01:09:08] Mike Rogers:  
 And there have been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
@@ -1070,7 +1070,7 @@ Oh, anywhere from 200 to 400 years.
 200 to 400.
 
 [01:12:07] Mike Rogers:  
-Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down, to where I could get in there with my four-wheel drive right, right after that, and and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening.
+Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down, to where I could get in there with my four-wheel drive right, right after that, and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening.
 
 [01:12:24] Art Bell:  
 Mm-hmm.

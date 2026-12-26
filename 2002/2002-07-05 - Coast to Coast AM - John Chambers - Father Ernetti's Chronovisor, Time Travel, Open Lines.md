@@ -933,7 +933,7 @@ Exactly everything, and and I asked my girlfriend and she saw. Of course, she mi
 No, well, that's the one thing you saw, but maybe there were other events. Maybe there was some kind of little slip in time, huh?
 
 [01:23:18] Caller 5:  
-Yeah, and it wasn't. And it wasn't like déjà vu. It's like, oh, I think I saw this before. It was like I saw it the first time, and then I saw it the second time. Like I, I knew I'd seen it before. It was the same thing twice, basically.
+Yeah, and it wasn't. And it wasn't like déjà vu. It's like, oh, I think I saw this before. It was like I saw it the first time, and then I saw it the second time. Like I knew I'd seen it before. It was the same thing twice, basically.
 
 [01:23:28] Art Bell:  
 No, I've got you. Maybe some sort of little slip in time. Did you consider that possibility at the time?

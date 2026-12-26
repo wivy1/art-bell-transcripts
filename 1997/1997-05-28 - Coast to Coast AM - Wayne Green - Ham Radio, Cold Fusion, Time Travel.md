@@ -2459,7 +2459,7 @@ I don't think that's their official position. Anyway, I'm not all that happy wit
 should be able to have our own atom bombs.
 
 [02:16:29] Art Bell:  
-If we did, things might be a lot more peaceful. I've thought about that a few times, and if if everybody had a neighborhood atom bomb, it would be a very polite society.
+If we did, things might be a lot more peaceful. I've thought about that a few times, and if everybody had a neighborhood atom bomb, it would be a very polite society.
 
 [02:16:40] Wayne Green:  
 And at what age should children be allowed to carry loaded guns?

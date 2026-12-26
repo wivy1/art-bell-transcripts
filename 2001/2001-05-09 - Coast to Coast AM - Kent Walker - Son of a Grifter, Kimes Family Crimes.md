@@ -2558,7 +2558,7 @@ You're getting the news firsthand here.
 Okay, you made a point during your interview, and you mentioned conning a con.
 
 [02:58:48] Art Bell:  
-Conning a con, yes. I, I think I said that one of the easiest marks would be a con artist.
+Conning a con, yes. I think I said that one of the easiest marks would be a con artist.
 
 [02:58:50] Caller 17:  
 Yeah.
@@ -2855,7 +2855,7 @@ Well, I know recently your father died last year.
 Yes,
 
 [03:11:07] Caller 22 (Dan):  
-And you know, to me, if if we are mortal and we do die when we die, it's very scary. Then when you see shadow people or ghosts, that's not past living humans. Then it's got to be demons or something. So that steps everything up a notch.
+And you know, to me, if we are mortal and we do die when we die, it's very scary. Then when you see shadow people or ghosts, that's not past living humans. Then it's got to be demons or something. So that steps everything up a notch.
 
 [03:11:23] Art Bell:  
 Well, wait now, no, wait a minute now. Whoa, whoa, hold on. We don't know what shadow people are really, do we?
@@ -2981,7 +2981,7 @@ It was on ABC Radio, huh?
 Yeah, probably about eleven o'clock.
 
 [03:20:36] Art Bell:  
-Really? I heard it earlier in the day, but I didn't say anything about it because I've been unable to confirm it yet. But if if true, of course, it's just one more thing to worry about.
+Really? I heard it earlier in the day, but I didn't say anything about it because I've been unable to confirm it yet. But if true, of course, it's just one more thing to worry about.
 
 [03:20:46] Caller 23 (John):  
 I'll say.

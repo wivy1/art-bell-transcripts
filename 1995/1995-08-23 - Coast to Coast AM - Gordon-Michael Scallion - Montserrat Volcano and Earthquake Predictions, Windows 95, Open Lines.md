@@ -292,7 +292,7 @@ Well, he worked with Freud for a while, but this is the patient talking to him. 
 All right. In other words, a spontaneous remission.
 
 [00:40:19] Caller 6 (Gary):  
-Yeah. Well, that's basically what the AA is all about: is getting into the spiritual part of things and and the prayer and meditation and stuff and having a spiritual experience, and that's where the people get to where they can stay sober when nothing else ever worked before.
+Yeah. Well, that's basically what the AA is all about: is getting into the spiritual part of things and the prayer and meditation and stuff and having a spiritual experience, and that's where the people get to where they can stay sober when nothing else ever worked before.
 
 [00:40:34] Art Bell:  
 Look. I don't argue a bit with that. My question remains, though, whether you think it is an external God force answering prayer, or whether it is the power of all these brains.

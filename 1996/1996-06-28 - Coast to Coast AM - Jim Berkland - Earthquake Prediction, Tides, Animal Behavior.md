@@ -1654,7 +1654,7 @@ But not along the fault. Yeah. It's like a landslide.
 Yeah.
 
 [01:51:41] Jim Berkland:  
-This kind of thing. Yeah, you can slip in and it can move and crush you. And and the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about 10 years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
+This kind of thing. Yeah, you can slip in and it can move and crush you. And the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about 10 years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
 
 [01:52:01] Art Bell:  
 Well,

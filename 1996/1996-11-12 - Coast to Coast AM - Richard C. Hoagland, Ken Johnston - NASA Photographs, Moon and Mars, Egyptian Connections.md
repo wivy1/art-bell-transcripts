@@ -565,7 +565,7 @@ No,
 But those people who interpret it that literally are not going to be phased in the slightest by whatever we find in the solar system. It's like their minds are made up. Please don't confuse me with truth. Well, now if there are people who are that narrow, they are perfectly safe. Nothing we find is going to change their perception and their relationship to their personal god, One iota.
 
 [01:09:04] Art Bell:  
-So, all right, if if NASA has been manipulating images, even destroying images to prevent us from knowing some of this for so long, then why are we to imagine they will suddenly open up and do it right? Isn't the real answer that if they've done it and they've been doing it since the story, for example, Ken just told us, they will continue to do it, Richard C. Hoagland's demo demonstration or not?
+So, all right, if NASA has been manipulating images, even destroying images to prevent us from knowing some of this for so long, then why are we to imagine they will suddenly open up and do it right? Isn't the real answer that if they've done it and they've been doing it since the story, for example, Ken just told us, they will continue to do it, Richard C. Hoagland's demo demonstration or not?
 
 [01:09:30] Richard C. Hoagland:  
 Well, that would be one possible scenario, and my counter to that is that NASA is not a monolithic system. It seems clear to me now. In November of 1996, after we've gone through the remarkable summer, the August of 1996, with the press conference and the announcement of the microfossil, and then the British corroboration, oh yes, and all that,

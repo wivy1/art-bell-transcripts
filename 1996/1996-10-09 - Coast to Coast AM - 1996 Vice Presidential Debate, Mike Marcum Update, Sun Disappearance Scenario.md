@@ -596,7 +596,7 @@ Yep.
 Yeah.
 
 [01:03:00] Art Bell:  
-I don't even know who I'm going to vote for. I you know I'm cast out now, like the sun didn't come up. Hey, if if the sun didn't come up in the morning, what would you think?
+I don't even know who I'm going to vote for. I you know I'm cast out now, like the sun didn't come up. Hey, if the sun didn't come up in the morning, what would you think?
 
 [01:03:10] Caller 9:  
 Oh, I would be the most miserable person on earth. I love the sun. I'm.
@@ -1509,7 +1509,7 @@ I'm beginning to think, Art, that we do have one party.
 Oh yeah.
 
 [01:44:16] Caller 20:  
-I'm beginning to wonder if if we haven't already been invaded by something from elsewhere. I also wonder why when I watch the NASA station, whenever we have something flying up in the air and we look down see the Earth,
+I'm beginning to wonder if we haven't already been invaded by something from elsewhere. I also wonder why when I watch the NASA station, whenever we have something flying up in the air and we look down see the Earth,
 
 [01:44:29] Art Bell:  
 Right.
@@ -2191,7 +2191,7 @@ Well, I don't know. Could have been like sleight of hand or something, but it re
 Yep,
 
 [02:26:35] Caller 30:  
-they'll drive the voltage to zero for safety. And and and he made this really weird coil.
+they'll drive the voltage to zero for safety. And he made this really weird coil.
 
 [02:26:42] Art Bell:  
 Well, that would be some kind of clamping circuit.

@@ -270,7 +270,7 @@ And it turns out that we have on Earth today that we can measure and observe 28 
 
 Now, when we talk about the average piece of space junk that's between, you know, something between one and ten, we pick the arbitrary number five miles in diameter. A five-mile-diameter piece of space junk with an average velocity of just under 50,000 miles per hour crashing into planet Earth would indeed cause a meteor impact about 100 miles in diameter.
 
-It would throw up so much dust and debris that we would immediately go into a new ice age. Certainly, sunlight would be blocked out, and, and if animals and, and humans didn't die immediately from the shock, from the quake, from the inhalation of dust, one would certainly think that food growing would be extraordinarily difficult, if not impossible, for some length of time, probably years. But would throw us immediately into an ice age.
+It would throw up so much dust and debris that we would immediately go into a new ice age. Certainly, sunlight would be blocked out, and if animals and humans didn't die immediately from the shock, from the quake, from the inhalation of dust, one would certainly think that food growing would be extraordinarily difficult, if not impossible, for some length of time, probably years. But would throw us immediately into an ice age.
 
 [00:24:33] Art Bell:  
 That is the rough equivalent, is it not, of a nuclear winter?

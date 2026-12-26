@@ -545,7 +545,7 @@ And personally, only personally, Father. Of course, I know. I know what you're s
 No, not not exception. I don't it. I have no sort of horror or sudden say, oh my God! I have no reaction like that. I'm just fascinated by it all for the moment.
 
 [00:45:54] Edward A. Dames:  
-Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and and that is a very, very useful tool for a modern age where there are so many so much obfuscations. It can make life complex, interesting, and and but in certain regards quite simple.
+Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and that is a very, very useful tool for a modern age where there are so many so much obfuscations. It can make life complex, interesting, and and but in certain regards quite simple.
 
 [00:46:57] Malachi Martin:  
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
@@ -1196,7 +1196,7 @@ Now you've been a priest a very long time, Father.
 I have since 1954.
 
 [01:43:39] Art Bell:  
-Have you found the battle with the flesh to be a difficult one, or did you early on come to a an understanding and and are at rest with it?
+Have you found the battle with the flesh to be a difficult one, or did you early on come to a an understanding and are at rest with it?
 
 [01:43:49] Malachi Martin:  
 Ah, I must be ultra frank on this point because otherwise I wouldn't be happy with myself.
@@ -1992,7 +1992,7 @@ I'll tell you what I think. Unless you, I'm sorry, I've interrupted you.
 Oh no, I was just also going to ask you about Adam and some of the other Marian apparitions as well. Yes.
 
 [02:23:16] Malachi Martin:  
-Well, let me tell you about Father Gobbi, as I call him, Gobie or Gobie. Look, the Virgin Mary, from the Gospels and from what we know of her, is a woman of very little words. She is a woman of a lot of actions, but very little words. And there is no, there is no way on the face of God's earth that she could have said all those words that Father Gobbi puts on her lips in his books. And I guess if if Father Gobbi was asked, I'm sure he would say to you, he were asked, no. What I've done is I have clothed her thoughts in human words to make them more intelligible. You understand me? So that not everything is is ipse semper verbis they say in Latin, the very words of Our Lady. You know, I don't. She it would take a lifetime for her to say all that to Father Gobbi. For him to copy it down, you know, from her lips. Number one, number two, as regards Fatima, he is very sound on Fatima, and the Fatima prediction is being worked out at the present moment to our cost. But in the end, in the end, as she said herself to the children, my say, my Immaculate Heart will triumph.
+Well, let me tell you about Father Gobbi, as I call him, Gobie or Gobie. Look, the Virgin Mary, from the Gospels and from what we know of her, is a woman of very little words. She is a woman of a lot of actions, but very little words. And there is no, there is no way on the face of God's earth that she could have said all those words that Father Gobbi puts on her lips in his books. And I guess if Father Gobbi was asked, I'm sure he would say to you, he were asked, no. What I've done is I have clothed her thoughts in human words to make them more intelligible. You understand me? So that not everything is is ipse semper verbis they say in Latin, the very words of Our Lady. You know, I don't. She it would take a lifetime for her to say all that to Father Gobbi. For him to copy it down, you know, from her lips. Number one, number two, as regards Fatima, he is very sound on Fatima, and the Fatima prediction is being worked out at the present moment to our cost. But in the end, in the end, as she said herself to the children, my say, my Immaculate Heart will triumph.
 
 [02:24:20] Caller 5:  
 Now I understand that too. I believe his name is Father Fox. He's very close to Fatima. I saw him on a program recently, and he was saying that he got a message to go to Sister Lucy's convent,

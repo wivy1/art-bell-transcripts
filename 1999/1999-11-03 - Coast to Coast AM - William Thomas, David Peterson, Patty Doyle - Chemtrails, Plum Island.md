@@ -177,7 +177,7 @@ Five. I have never heard of a five.
 No, I haven't either. Four was like the worst, like Ebola. They would have in a level four lab, right? That's
 
 [00:25:38] William Thomas:  
-Right. That's outbreak and and Preston's hot zone book and people wearing spacesuits. Yeah, yeah, yeah. Being careful not to prick their fingers because these pathogens in a level four have no known antidote. All
+Right. That's outbreak and Preston's hot zone book and people wearing spacesuits. Yeah, yeah, yeah. Being careful not to prick their fingers because these pathogens in a level four have no known antidote. All
 
 [00:25:49] Art Bell:  
 Right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the on the on the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
@@ -1079,7 +1079,7 @@ Very.
 Usually, they won't do a thing without seeing you.
 
 [01:50:14] Caller 5 (Joy):  
-Absolutely, and and that spooked me out too. And we had to have a friend go into the drugstore to pick up our prescriptions because we were so sick.
+Absolutely, and that spooked me out too. And we had to have a friend go into the drugstore to pick up our prescriptions because we were so sick.
 
 [01:50:23] Art Bell:  
 Wow.

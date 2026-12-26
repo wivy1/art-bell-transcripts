@@ -209,7 +209,7 @@ I don't think so. I think it's a special interest republic. The 100,000 lobbyist
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.
 
 [00:39:19] Roger Morris:  
-Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and and I know Bob Dole's people from whence he comes. I would hope that that that might be possible, but I wouldn't hold my breath.
+Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and I know Bob Dole's people from whence he comes. I would hope that that that might be possible, but I wouldn't hold my breath.
 
 [00:39:46] Art Bell:  
 The president, you don't think, at some point, would be tempted to sack the special prosecutor? Do you?

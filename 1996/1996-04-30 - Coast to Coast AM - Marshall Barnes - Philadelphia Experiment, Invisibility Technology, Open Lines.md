@@ -919,10 +919,10 @@ Right. And the Germans used to do similar kind of things. Well, they would take.
 Right.
 
 [01:10:46] Marshall Barnes:  
-So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
+So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
 
 [01:11:01] Art Bell:  
-All right, I I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
+All right, I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
 
 [01:11:25] Marshall Barnes:  
 Here's the other thing about Art. Guess what? Okay, the next phase in World War II was, you know, we're going to be fighting the Japanese in the Pacific, right? Now the Japanese didn't have radar. They only had was optical stuff. So if we could make our ships invisible, they couldn't hit us at all. They wouldn't even have. They wouldn't even have to worry about radar. I mean, that would have taken out the opportunity of kamikazes and the whole nine yards. Because all, in fact, I got that from Lieutenant Commander Range, who was a public affairs officer for the Navy, a guy who doesn't believe in the Philadelphia Experiment, but basically backed up everything I was thinking because he told me histories that made sense with what I figured what was going on.

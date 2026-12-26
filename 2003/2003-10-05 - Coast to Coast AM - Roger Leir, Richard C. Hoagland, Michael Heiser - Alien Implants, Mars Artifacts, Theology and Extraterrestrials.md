@@ -2126,7 +2126,7 @@ We've been, you know, spurned.
 Yeah, don't worry, they'll show up.
 
 [02:00:30] Richard C. Hoagland:  
-But if if if people show up and and the tapes sell out and we can get other institutions like Georgetown, I would love to hold this in Washington at Georgetown, because among the people that we could get in the audience would be congressional people and congressional staff people to listen to other real people responding and debating and discussing this third rail of this issue, which is the theological implications of man created only here.
+But if if if people show up and the tapes sell out and we can get other institutions like Georgetown, I would love to hold this in Washington at Georgetown, because among the people that we could get in the audience would be congressional people and congressional staff people to listen to other real people responding and debating and discussing this third rail of this issue, which is the theological implications of man created only here.
 
 [02:00:59] Art Bell:  
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
@@ -2854,7 +2854,7 @@ Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't. You 
 I don't. But you might. You might not want to have me there because I, I really do have certain beliefs that.
 
 [02:44:42] Michael Heiser:  
-Art, we had Richard C. Hoagland there. Let that sink in. You know, and and along those lines, what we wanted to show.
+Art, we had Richard C. Hoagland there. Let that sink in. You know, and along those lines, what we wanted to show.
 
 [02:44:53] Richard C. Hoagland:  
 The only ungodly thing, Art, is they made me get up at seven o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.

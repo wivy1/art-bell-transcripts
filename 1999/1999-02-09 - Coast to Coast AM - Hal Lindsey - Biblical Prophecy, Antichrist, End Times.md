@@ -41,7 +41,7 @@ I think he really would. I responded to him too and asked him a couple questions
 Well, he's the one. Look, he put it he put it in the message that he sent to me. I posted the message. He invited people to email him. So if the Antichrist has email problems, join the club.
 
 [00:23:02] Caller 1 (Sean):  
-Yeah, well, you see, the thing, the only thing, I'm a little skeptical with regards to him because with the way that he speaks, and I think that that if if he were to come on your show, I don't think he would last even three hours speaking the way that he did in that fax because people don't speak that way now, you know. I think
+Yeah, well, you see, the thing, the only thing, I'm a little skeptical with regards to him because with the way that he speaks, and I think that that if he were to come on your show, I don't think he would last even three hours speaking the way that he did in that fax because people don't speak that way now, you know. I think
 
 [00:23:19] Art Bell:  
 that yeah. For anybody who wants to know what we're talking about, go to my website, read the, now, the text form. We have a nice text forum up there now. From somebody claiming to be the Antichrist, and then you will understand what we're talking about. You can even begin a dialogue, your own personal dialogue with Antichrist, if you wish. Boy, I wonder what Hal Lindsey is going to think about this.

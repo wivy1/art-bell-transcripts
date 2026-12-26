@@ -524,7 +524,7 @@ Sure.
 Sure.
 
 [01:00:18] Jonathan Reed:  
-We made arrangements, and and I sent someone to verify, in fact, that this was my friend Gary, because at the time I was very skeptical of everybody.
+We made arrangements, and I sent someone to verify, in fact, that this was my friend Gary, because at the time I was very skeptical of everybody.
 
 [01:00:32] Robert Raith:  
 And you can well imagine why, too. After all, he's been through.

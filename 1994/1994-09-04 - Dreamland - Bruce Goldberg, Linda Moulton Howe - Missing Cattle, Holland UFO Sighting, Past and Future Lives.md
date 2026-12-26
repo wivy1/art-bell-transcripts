@@ -278,7 +278,7 @@ Doctor John Mack was set up. A lady came and told him a story, and he made it pa
 Okay,
 
 [00:28:32] Art Bell:  
-And I'm just wondering what, how can you know for sure that she did not research this lady's life and and get the facts?
+And I'm just wondering what, how can you know for sure that she did not research this lady's life and get the facts?
 
 [00:28:42] Bruce Goldberg:  
 Because the only way she was not a member of the family. Okay, that's a given. She was from a totally different part of the country. And even if she did research the facts, you see, I'll accept that premise. The problem here is that this is now one of the most documented cases of the century. It's even better than the Bridey Murphy case because now we have the real. We call her Ivy. Is it not her real name? But that's what I call her. If she did research the facts, she would have given all the information that was in the newspaper reports, including the false data of her age and the son's name. It's true. She could not possibly have known that.
@@ -1234,7 +1234,7 @@ He could have also perceived himself to be on a different parallel frequency whe
 So, in other words, karmically, you could be struck by lightning many times.
 
 [01:50:20] Bruce Goldberg:  
-Right. If karmically, it's your time to go. It's your time to go. But remember, you only die on one or more parallel universes. There are others right now where he is still alive in his current life. Just it's a different dimension. Just like if if you're listening to the radio, and of course you don't do this when you're listening to Art, but if you were to change the dial, you'd get a different channel coming in without moving the box, just by changing the dial. It's a different frequency.
+Right. If karmically, it's your time to go. It's your time to go. But remember, you only die on one or more parallel universes. There are others right now where he is still alive in his current life. Just it's a different dimension. Just like if you're listening to the radio, and of course you don't do this when you're listening to Art, but if you were to change the dial, you'd get a different channel coming in without moving the box, just by changing the dial. It's a different frequency.
 
 [01:50:43] Art Bell:  
 And so it is with the soul and life. All right, on the toll-free line, you're on the air. Hi.

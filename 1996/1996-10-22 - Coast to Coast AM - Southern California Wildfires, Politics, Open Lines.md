@@ -3597,7 +3597,7 @@ And yet, on the program Friday night, you and the priest both agreed that that w
 I remember it clearly.
 
 [02:32:57] Caller 50:  
-Yeah. Well, if if we keep reincarnating to come back to learn, you should think we would find our way by now. We would not be lost. Well,
+Yeah. Well, if we keep reincarnating to come back to learn, you should think we would find our way by now. We would not be lost. Well,
 
 [02:33:08] Art Bell:  
 In other words, we would become wiser and wiser and wiser. Instead of that, we're getting dumber and dumber and dumber. Another problem with reincarnation, and that is that there are constantly more people on the earth. In other words, more souls.

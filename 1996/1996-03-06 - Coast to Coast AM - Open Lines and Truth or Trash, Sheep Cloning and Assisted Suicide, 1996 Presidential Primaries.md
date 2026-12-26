@@ -1039,7 +1039,7 @@ I'm on a mobile phone. Let me stop here so I don't kill myself, so I can talk to
 That'd be good.
 
 [01:10:37] Caller 16:  
-I am so glad to talk to you. You, as people are always telling you, your show is great. I love the music and the topics and, and everything. I have a job where I'm in the truck for six hours, five nights a week, and I listen to you for the better part of that on KTRH Radio out of Houston.
+I am so glad to talk to you. You, as people are always telling you, your show is great. I love the music and the topics and everything. I have a job where I'm in the truck for six hours, five nights a week, and I listen to you for the better part of that on KTRH Radio out of Houston.
 
 [01:10:58] Art Bell:  
 Yes, sir.

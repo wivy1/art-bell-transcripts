@@ -202,7 +202,7 @@ Sounds like Mars to me.
 Same here. Well, I'll be interested to hear Hoagland comment on that next time he's on the show.
 
 [00:30:58] Art Bell:  
-All right, and and now you're maintaining this is an ad in a paper down there.
+All right, and now you're maintaining this is an ad in a paper down there.
 
 [00:31:03] Caller 3 (Willie):  
 It's in Astronomy Magazine.

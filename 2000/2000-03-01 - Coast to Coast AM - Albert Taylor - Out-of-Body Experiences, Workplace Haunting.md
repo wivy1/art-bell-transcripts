@@ -251,7 +251,7 @@ Are you sure that you just didn't trip?
 Oh no, no, it wasn't a trip. It felt like something whacked me pretty good. And
 
 [00:29:46] Art Bell:  
-You know, I. What do you figure your odds are of making it through 30 days? Just curious. I mean, if this is, if we're right, I mean, because I, I believe in that kind of thing, cause, and then relationship cause, when something happens, you know Occam's is most likely answer. Even though we're talking about a ghost here, that it's ticked off at you. You understand?
+You know, I. What do you figure your odds are of making it through 30 days? Just curious. I mean, if this is, if we're right, I mean, because I believe in that kind of thing, cause, and then relationship cause, when something happens, you know Occam's is most likely answer. Even though we're talking about a ghost here, that it's ticked off at you. You understand?
 
 [00:30:14] Caller 1:  
 Yeah.
@@ -458,7 +458,7 @@ I believe so, and you know the saying where there's a will, there's a way.
 You know.
 
 [00:36:05] Caller 2 (Towasi):  
-Yeah. Well, if if consciousness continues after death, or will continues after death, then spirit could cause someone to sail across the room.
+Yeah. Well, if consciousness continues after death, or will continues after death, then spirit could cause someone to sail across the room.
 
 [00:36:20] Art Bell:  
 Well, you know, as I told the fellow who called, you can imagine what I detailed for him occurring, or you can imagine that he works out the month, or you can imagine that he gets the hell out of there.
@@ -1075,7 +1075,7 @@ How many? Somebody sent me email the other day, or a fax, or something, and said
 Fifty.
 
 [01:08:39] Art Bell:  
-Well, I mean, if if we've got Area 51, how did it get to be Area 51?
+Well, I mean, if we've got Area 51, how did it get to be Area 51?
 
 [01:08:42] Albert Taylor:  
 Well, you mean the
@@ -1429,7 +1429,7 @@ Thousands of Ginsu knives. Who knows?
 Right.
 
 [01:26:13] Art Bell:  
-Right. Anyway, if if we had the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
+Right. Anyway, if we had the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
 
 [01:26:28] Albert Taylor:  
 Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
@@ -1902,7 +1902,7 @@ But I no, but I can't say this that there are a lot of experiences that you can 
 Right?
 
 [01:55:04] Albert Taylor:  
-And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to realize and accept or or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
+And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to realize and accept or or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
 
 [01:56:15] Art Bell:  
 That's not true. You're more likely to be killed in your car than you are in an airplane.
@@ -2124,7 +2124,7 @@ Well, let's say it's like that's where the kindergartners are. That's where the 
 So there would be no such thing then as an eternal low vibration location?
 
 [02:13:23] Albert Taylor:  
-Not if you believe in reincarnation. I mean, that's a place to maybe regroup and and reassess your your your recent experience here on Earth, but it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
+Not if you believe in reincarnation. I mean, that's a place to maybe regroup and reassess your your your recent experience here on Earth, but it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
 
 [02:13:51] Art Bell:  
 How do you feel about the death penalty?

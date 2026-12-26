@@ -1682,7 +1682,7 @@ Hello, Mr. Nichols. How are you doing?
 Okay.
 
 [01:15:58] Caller 14:  
-Art, I tell you what. You know, I wouldn't have bought this for a second if if there wasn't something really weird going on in the world today. But my question is, and Linda Thompson talked about the holograph, but and you're talking about cracking into the underworld. Could this could could this be described as hell?
+Art, I tell you what. You know, I wouldn't have bought this for a second if there wasn't something really weird going on in the world today. But my question is, and Linda Thompson talked about the holograph, but and you're talking about cracking into the underworld. Could this could could this be described as hell?
 
 [01:16:19] Preston Nichols:  
 Hell is whatever you make it.
@@ -2238,7 +2238,7 @@ Right. Well, I'll fax you, you know, my number and stuff, and maybe you'll be wi
 Tell me something. Have you talked to Linda and tried to talk her out of this?
 
 [01:51:54] Caller 21:  
-I have not. You know, she's a hard lady to get. They're serious about this, Art. They're very serious. I know. I, I, I can tell you something. I, I sympathize with their point of view, but it's almost like the government wants us to do this. It's almost like we're playing into their hands.
+I have not. You know, she's a hard lady to get. They're serious about this, Art. They're very serious. I know. I, I, I can tell you something. I sympathize with their point of view, but it's almost like the government wants us to do this. It's almost like we're playing into their hands.
 
 [01:52:11] Art Bell:  
 Well, I don't know. If I, I've tried to put my position, myself in the position of the government, and if they were to move against Linda right now, for example, they would only succeed in martyring her.

@@ -512,7 +512,7 @@ Okay, so then photographic evidence, whether it's a still photograph or even vid
 I in today's environment, we've got a real problem with that, and in fact, I just saw something somewhere on the web today talking about a video toaster for under $10,000. Now I know when they originally came out, they were $500,000 or more.
 
 [00:43:41] Kevin Randle:  
-A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if if you've got video tape of a flying saucer or an object, you've got to have a photographer who has impeccable credentials or multiple witnesses. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
+A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if you've got video tape of a flying saucer or an object, you've got to have a photographer who has impeccable credentials or multiple witnesses. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
 
 [00:44:26] Art Bell:  
 All right. All right.

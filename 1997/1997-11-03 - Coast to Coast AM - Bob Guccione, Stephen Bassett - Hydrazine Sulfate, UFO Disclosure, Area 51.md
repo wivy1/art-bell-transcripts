@@ -1164,7 +1164,7 @@ Well, I don't have personal information about the status of that court. I know t
 Okay, we've got sick guys. That's not hard to understand.
 
 [02:18:15] Stephen Bassett:  
-So what started out, what something that could have been virtually ended by simply addressing their problems, getting them some medical care, getting them attention, trying to mitigate their issues, and providing some funds if if they're missing work, basically then now has escalated to the point where the government's facing a formidable opponent, opponent in Jonathan Turley.
+So what started out, what something that could have been virtually ended by simply addressing their problems, getting them some medical care, getting them attention, trying to mitigate their issues, and providing some funds if they're missing work, basically then now has escalated to the point where the government's facing a formidable opponent, opponent in Jonathan Turley.
 
 [02:18:35] Art Bell:  
 Sure.

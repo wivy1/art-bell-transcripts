@@ -247,7 +247,7 @@ They said it was pure antimony, whereas Lehigh University said it was indium ant
 As what it was, made of.
 
 [00:17:37] James Hughes:  
-As to what it was, yeah, and the thing is, how could it be two different things? Well, I I never figured that out. It's until somebody over the phone, in the conversation, told me that he asked me if I had ever. Let me go He asked me over the phone if I had ever considered a layered structure, and immediately I was-I almost passed out because yes, I had figured on a layered structure, but I hadn't connected with the piece. And indeed, I think that.
+As to what it was, yeah, and the thing is, how could it be two different things? Well, I never figured that out. It's until somebody over the phone, in the conversation, told me that he asked me if I had ever. Let me go He asked me over the phone if I had ever considered a layered structure, and immediately I was-I almost passed out because yes, I had figured on a layered structure, but I hadn't connected with the piece. And indeed, I think that.
 
 [00:18:20] Art Bell:  
 But how does that mean it morphs from one kind of metal to another?
@@ -1222,7 +1222,7 @@ The rights of a person.
 But but let's back up from that. Let's just say a rich person wants a clone of himself or herself. Do you have any problem with somebody being able to order such, you know, and pay for it?
 
 [01:09:12] David Brin:  
-Well, it all depends. I, I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a husband and a wife want to give birth to a to the husband's twin, which is in effect what's going on. Yeah,
+Well, it all depends. I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a husband and a wife want to give birth to a to the husband's twin, which is in effect what's going on. Yeah,
 
 [01:09:41] Art Bell:  
 That's right.
@@ -1332,7 +1332,7 @@ Oh yes, of course.
 And you'd need the dolphin vote.
 
 [01:16:59] David Brin:  
-Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last 40 years. And that's one of the philosophical underpinnings deep underneath science fiction.
+Well, of course, and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last 40 years. And that's one of the philosophical underpinnings deep underneath science fiction.
 
 [01:17:15] Art Bell:  
 But here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.

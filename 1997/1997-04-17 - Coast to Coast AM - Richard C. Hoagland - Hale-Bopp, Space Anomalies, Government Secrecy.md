@@ -500,7 +500,7 @@ And they're all discussing this transition. Now, most people looking at that vid
 Last December,
 
 [01:03:28] Richard C. Hoagland:  
-Yes, which we will actually go in a studio and put out as a video so that anybody with a VCR can see this, right? Courtesy of your friendly local neighborhood space agency. We're going to put it on the website with proper annotations and you know arrows and circles and and the appropriate analysis.
+Yes, which we will actually go in a studio and put out as a video so that anybody with a VCR can see this, right? Courtesy of your friendly local neighborhood space agency. We're going to put it on the website with proper annotations and you know arrows and circles and the appropriate analysis.
 
 [01:03:45] Art Bell:  
 What does it show?

@@ -1188,7 +1188,7 @@ Absolutely, I think there's an experiential difference in time. There's there's 
 Right. What do do you know what the digital displays were indicating? Were they a measure of time, distance, speed? Do you have any idea at all what they meant?
 
 [01:23:33] Robert D. Miles:  
-I believe that they meant Earth time, Jupiter time, and one other time. But I don't know what the other time was. But I didn't look at them, and and you know just gaze at them and understand them. I you know I was so caught up in what was happening.
+I believe that they meant Earth time, Jupiter time, and one other time. But I don't know what the other time was. But I didn't look at them, and you know just gaze at them and understand them. I you know I was so caught up in what was happening.
 
 [01:23:51] Art Bell:  
 Yeah. Yeah.
@@ -1979,7 +1979,7 @@ Yeah,
 All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
 
 [02:17:36] Robert D. Miles:  
-Yeah, and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
+Yeah, and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on the power of this monoatomic gold and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
 
 [02:18:32] Art Bell:  
 Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
@@ -2099,7 +2099,7 @@ Well, to me, just the miracle of being able to communicate to your listening aud
 That was a pretty good answer, actually. That was but not a bad answer.
 
 [02:27:56] Robert D. Miles:  
-I mean, 50 years ago, it would have been impossible, but now it's everyday occurrence. And part of the problem is is that we need to appreciate the tools that we have that we've never had before. I mean, this is the opportunity art, and and you're one of the focal points of it.
+I mean, 50 years ago, it would have been impossible, but now it's everyday occurrence. And part of the problem is is that we need to appreciate the tools that we have that we've never had before. I mean, this is the opportunity art, and you're one of the focal points of it.
 
 [02:28:17] Art Bell:  
 Yes,
@@ -2416,7 +2416,7 @@ I have three questions to ask you. My first question is about the UFO occupants.
 Well, that's a lot. Let's start off. Were they Nordic looking?
 
 [02:42:36] Robert D. Miles:  
-Not all of them. There were some Nordic meaning, I suppose, blonde and and white, and not necessarily tall.
+Not all of them. There were some Nordic meaning, I suppose, blonde and white, and not necessarily tall.
 
 [02:42:46] Art Bell:  
 So not necessarily Nordic.

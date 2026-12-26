@@ -1155,7 +1155,7 @@ Of course, of course. There's idiots out there in the world.
 Well, yeah, but ma'am, there are people. I could interview somebody who walked off a cliff. Do you think that that would mean that my listeners would walk off a cliff?
 
 [00:41:46] Caller 1 (Maureen):  
-I really doubt you would have a guest on there who would try to walk off a cliff. I, I have always looked to you.
+I really doubt you would have a guest on there who would try to walk off a cliff. I have always looked to you.
 
 [00:41:54] Art Bell:  
 But, but what I'm saying is,
@@ -2514,7 +2514,7 @@ Right?
 And ultimately, it's going to probably include Social Security as well. So everybody's at risk here. You know, either we get it together, or just about everything's at risk.
 
 [01:49:50] Caller 18:  
-Well, you know, and federal employees have been taking a hit for a long time, you know, as far as being unprofessional, unserviceable, and, and, and things of the nature.
+Well, you know, and federal employees have been taking a hit for a long time, you know, as far as being unprofessional, unserviceable, and things of the nature.
 
 But unfortunately, you know, the airplanes fly through the skies safely, and no matter what you say about the post office, that mail does get delivered sooner or later.
 
@@ -4318,7 +4318,7 @@ No, well, I mean, they had Bureau, BATF is what they were.
 They were BATF?
 
 [03:08:44] Caller 39 (Nan):  
-Yeah, and I try to you know try to report it to them. I mean report to the local police officers and stuff, and and they had no record of any ATF activity in the city.
+Yeah, and I try to you know try to report it to them. I mean report to the local police officers and stuff, and they had no record of any ATF activity in the city.
 
 [03:08:55] Art Bell:  
 Of course not.

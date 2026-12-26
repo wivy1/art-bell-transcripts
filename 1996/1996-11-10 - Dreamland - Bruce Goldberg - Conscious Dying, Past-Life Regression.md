@@ -189,7 +189,7 @@ And that's one that's been underrated. You don't hear about that as much as the 
 Well, that seems to come after that. In other words, there's a there's what I call paralysis. this numbness, this rushing, this loud noise. I've actually come to that point, but I'm kind of a control freak, and when I get there, I don't feel at all in control. I feel almost nauseated, and I pull back immediately from it.
 
 [00:13:24] Bruce Goldberg:  
-This is the experience that a lot of people have with out-of-body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and and and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that.
+This is the experience that a lot of people have with out-of-body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that.
 
 [00:13:43] Art Bell:  
 Well, they are going over the line. Now they may not flatline, but it sure feels like something awful.

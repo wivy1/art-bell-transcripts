@@ -51,7 +51,7 @@ And he wanted to bring someone on board who had a military background. I had spe
 So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
 
 [00:05:49] Art Bell:  
-I'm sure it didn't. So how did it work? I mean, you went to Roswell, and and what what did you find? What were you expecting to find?
+I'm sure it didn't. So how did it work? I mean, you went to Roswell, and what what did you find? What were you expecting to find?
 
 [00:06:00] Kevin Randle:  
 I thought that we would. In a lot of the early UFO cases, if you go back to the primary sources, you can find a pretty interesting answer. You can find something that makes sense that doesn't necessitate a belief in extraterrestrial spacecraft. And we thought we would be able to do that, find a secret project, something like that that would explain the case. But it didn't happen that way.
@@ -1240,7 +1240,7 @@ Glenn Dennis, the Roswell mortician, was told he'd be picking his bones out of t
 So we can document through the testimony of the people involved that they clearly were threatened. And it's absolutely correct. Why, if it's just a weather balloon, or even if it's a secret project, why are they threatening people with those kinds of dire consequences when other secrets have not been guarded with that kind of savagery?
 
 [01:21:27] Art Bell:  
-Well, if if all of that is true and they were threatening to shoot people for looking into it, what makes you think you're not going to attract some lead?
+Well, if all of that is true and they were threatening to shoot people for looking into it, what makes you think you're not going to attract some lead?
 
 [01:21:35] Kevin Randle:  
 I think that the at this point their best move is just to leave us alone. Because if they start trying to stop our talking about this or suppress the information, they're giving us a tacit admission that we're right. But by leaving us alone, it's such an incredible secret - people have a tendency not to believe it.
@@ -2241,7 +2241,7 @@ Well, I'll tell you what it made me think of was when he made that remark about 
 Yeah.
 
 [02:30:59] Caller 31 (Virginia):  
-He said they were religious nuts, and I'll tell you what, it's really something to be concerned about. That's right. I, I feel like tapping my pen, like Rush Limbaugh. I mean, it just makes you angry that they don't have- we're supposed to have tolerance for everything they want to do, but oh boy, don't have any tolerance for me if if I if I want to even mention what I believe.
+He said they were religious nuts, and I'll tell you what, it's really something to be concerned about. That's right. I feel like tapping my pen, like Rush Limbaugh. I mean, it just makes you angry that they don't have- we're supposed to have tolerance for everything they want to do, but oh boy, don't have any tolerance for me if if I if I want to even mention what I believe.
 
 [02:31:20] Art Bell:  
 Dear lady, there is no less tolerant group than the liberals. None. They are, they are the closest to fascism. They're closer to fascism on the left than the right ever was.
