@@ -693,7 +693,13 @@ Absolutely.
 All right, let's do it. First-time caller line, you're on the air with Stan Tenen. Hi.
 
 [01:27:36] Caller 1 (Alan):  
-Yes. Hi. Thank you. This is Alan in Eugene, Oregon. Yes. Oh, on KPNW. Art, thanks again. I listened for a long time, and it's the first time I've been able to get through. Someday I hope to get to bed before two in the morning. But this is this kind of got me excited because, quickly, over the last 30, 35 years or that long ago, growing up with my father, he was kind of a blue collar mystic, and I got exposed to the works of Manly Hall and Edgar Cayce. So this idea of coding in the Bible and other sacred texts has been around for me for a long time, but I've been lazy about it. I didn't want to really study it myself, but I knew there was something there and was hoping to learn more about it. So I want to thank Mr. Tenen.
+Yes. Hi. Thank you. This is Alan in Eugene, Oregon.
+
+[01:27:40] Art Bell:  
+Yes.
+
+[01:27:40] Caller 1 (Alan):  
+Oh, on KPNW. Art, thanks again. I listened for a long time, and it's the first time I've been able to get through. Someday I hope to get to bed before two in the morning. But this is this kind of got me excited because, quickly, over the last 30, 35 years or that long ago, growing up with my father, he was kind of a blue collar mystic, and I got exposed to the works of Manly Hall and Edgar Cayce. So this idea of coding in the Bible and other sacred texts has been around for me for a long time, but I've been lazy about it. I didn't want to really study it myself, but I knew there was something there and was hoping to learn more about it. So I want to thank Mr. Tenen.
 
 [01:28:28] Art Bell:  
 Well, do you agree with me that if there is a coding, and that does not seem to be in any dispute right now, that that coding would be more profound than some sort of Edgar Cayce-like prophetic laydown of what the future is to be?

@@ -503,16 +503,40 @@ I just want to know why George Bush would want you dead.
 Well, I would like to know the same thing.
 
 [00:27:55] Art Bell:  
-Well, maybe your friend in the Mossad can answer it. I certainly can't. I have no idea. You would think George Bush Senior would have better things to do. But now he's after you. East of the Rockies, you're on the air.
+Well, maybe your friend in the Mossad can answer it. I certainly can't. I have no idea. You would think George Bush Senior would have better things to do. But now he's after you. East of the Rockies, you're on the air. Hello.
 
 [00:28:08] Caller 4:  
-Hello. Oh, hello. Hello. Yes, I'm calling regarding the topic of whether we should go to war or whether we shouldn't. Yes. Yes. And I feel like it is an absolute duty to respond to what was done to all the innocent people. Finally, took 47 minutes after the hour before I got you. And I think back on the Gettysburg Address, and I think about blood that was spilled. And I hate to get emotional, but it's really a duty and an honor to really-I'm trying to find the word for it-to
+Oh, hello.
+
+[00:28:09] Art Bell:  
+Hello.
+
+[00:28:10] Caller 4:  
+Yes, I'm calling regarding the topic of whether we should go to war-
+
+[00:28:17] Art Bell:  
+Yes.
+
+[00:28:17] Caller 4:  
+Or whether we shouldn't.
+
+[00:28:18] Art Bell:  
+Yes.
+
+[00:28:19] Caller 4:  
+And I feel like it is an absolute duty to respond to what was done to all the innocent people.
+
+[00:28:28] Art Bell:  
+Finally, took 47 minutes after the hour before I got you.
+
+[00:28:32] Caller 4:  
+And I think back on the Gettysburg Address, and I think about blood that was spilled. And I hate to get emotional, but it's really a duty and an honor to really-I'm trying to find the word for it-to
 
 [00:28:53] Art Bell:  
-Avenge the deaths of the people who died.
+Avenge the deaths of the people who died?
 
 [00:28:56] Caller 4:  
-Yeah.
+Yes.
 
 [00:28:56] Art Bell:  
 Yeah. How about that? Or avenge a death? Avenge an attack on our country? When in the world, in the world's history, do you get a more clear act of war than when somebody comes onto your own land, hijacks your airliners, and plows them into two 110-story buildings and the Pentagon, the source of military power, the symbol of military power. When would you ever get a more clear act of war than that? I can't even imagine it. If you're going to sit down with even fairly limited resources and try to think up anything you could do that would be more clearly an act of war than what was done, I cannot imagine what it would be. I cannot imagine. West of the Rockies, you're on the air. No, you're not. There's that button. West of the Rockies. Now you're on the air. Hello.

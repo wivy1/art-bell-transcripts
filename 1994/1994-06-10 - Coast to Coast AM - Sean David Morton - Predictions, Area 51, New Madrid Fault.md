@@ -1959,24 +1959,39 @@ So this is this acts this sets off a chain reaction. The death of this pope will
 After he is killed, the last of the popes, and this is going to be the last pope that will rule over the Catholic Church, will be called Peter the Roman. It begins with Peter, it ends with Peter. This comes from the Nostradamus prophecies and also from the prophecies of the great Irish prophet Malachi. This black priest or this black pope will be lame somehow, like a clubfoot with like a hunchback. He'll be called the lame priest or the black prince or the black pope, and it will be this pope who will collaborate with the Persian Antichrist because by that time the Catholic Church will be so broke due to everything from lawsuits to archdioceses going bankrupt to the natural catastrophes that he will cooperate with this Persian Antichrist who will then basically give him the Persian Antichrist will give him money in exchange for legitimacy, and the Persian Antichrist will then have access to all of the various texts underneath the Vatican black magic texts on Satanism. I mean, all the things that he's going to use to magically begin to weave his spell to start trying to take over the entire known world.
 
 [02:37:42] Sean David Morton:  
-And this begins, and I and I can I can guarantee you that the Black Pope is going to be in power by late 1996 for all of this to fall into line.
+And this begins, and I and I can I can guarantee you that the Black Pope is going to be in power by late 1996 for-
+
+[02:37:49] Art Bell:  
+All right.
+
+[02:37:49] Sean David Morton:  
+All of this to fall into line.
 
 [02:37:50] Art Bell:  
-All right, let me bring another caller on Wildcard Line. You're on the air with Sean Morton.
+All right, let me bring another caller on. Wildcard Line, you're on the air with Sean Morton. Hello.
 
-[02:37:56] Caller 14 (Kate):  
-Hello. Hello. Hi. Is it? I'm calling from K H.
+[02:37:56] Caller 14 (Kay):  
+Hello.
+
+[02:37:57] Sean David Morton:  
+Hi, who's this?
+
+[02:37:59] Caller 14 (Kay):  
+I'm calling from KOH.
 
 [02:38:01] Sean David Morton:  
 What's your name?
 
-[02:38:01] Caller 14 (Kate):  
-Ah, Kate.
+[02:38:01] Caller 14 (Kay):  
+Ah, Kay.
 
-[02:38:04] Sean David Morton:  
-Hi, Kate.
+[02:38:03] Sean David Morton:  
+Hi, Kay.
 
-[02:38:04] Caller 14 (Kate):  
+[02:38:03] Art Bell:  
+Kay.
+
+[02:38:04] Caller 14 (Kay):  
 I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign 1,000 years?
 
 [02:38:33] Art Bell:  

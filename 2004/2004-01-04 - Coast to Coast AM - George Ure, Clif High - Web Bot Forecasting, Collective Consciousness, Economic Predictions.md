@@ -788,13 +788,25 @@ So yeah. So here you have Lucifer acknowledging him. You have an exorcism acknow
 Well, well, because that is as it is written. That when when he does come, he will come not as announcing himself as the bad guy you've been expecting, but of course a savior of sorts, and then the big the big con. International line, you're on the air. Hello.
 
 [00:38:52] Caller 11:  
-Hello. Hello. Yes. Hi. I had this is something completely different. This is more along the lines of shadow people and people watching you. And I had a question about mirrors, also. Okay,
+Hello?
+
+[00:38:53] Art Bell:  
+Hello!
+
+[00:38:53] Caller 11:  
+Art?
+
+[00:38:53] Art Bell:  
+Yes.
+
+[00:38:54] Caller 11:  
+Hi. I had- This is something completely different. This is more along the lines of shadow people and people watching you. And I had a question about mirrors, also.
 
 [00:39:07] Art Bell:  
-Very quickly. Okay,
+Okay, very quickly. Shad-
 
-[00:39:09] Caller 11:  
-I always have this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
+[00:39:08] Caller 11:  
+Okay, I always have this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
 
 [00:39:25] Art Bell:  
 Everybody knows monsters are in closets.

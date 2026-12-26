@@ -1377,16 +1377,28 @@ Yeah. I mean, in a lot of ways, the conspiracy is still going to be there, but y
 All right, Wildcard Line, you're on the air with Ben Chertoff. Hi.
 
 [02:40:09] Caller 9:  
-Yes. Hi, Art. Thank you. Thank you. Thank you. Kudos to your guest, and Art. Thank you for bringing some intellectual sensibility back to the airwaves. I am so happy to hear your guest tonight. I listen to talk radio a lot, from one end of the dial to the other, and it doesn't take long for a person to realize that your guest is totally right when it comes to the extreme left and the extreme right coming at this conspiracy theory. Let me tell you, this is my opinion, Art, and I don't mean to personally put anybody down, but I have to say that where Alex Jones is coming from, to me, is an anti-Semitic viewpoint. The conspiracy theorists, it doesn't take you long to listen to their rhetoric that they blame the Jews for every world problem that's wrong in this world. And when you've got people like that, it's just, it's in my opinion, it's horrible. And from the extreme left, you've got Michael Moore sitting in the DNC Convention in the guest of honor box next to Jimmy Carter, spewing the same rhetoric. And unfortunately, now Howard Dean at the head of the DNC. Art, these are both groups that hate Bush. One hates the government. One has the likeness of, in my opinion, of the Matthew Hales of this world, and the other ones. I would be embarrassed if I was a Democrat. And all I can say is kudos. I have watched every kind of thing that you can watch on the History Channel or the Discovery Channel. The plane that went into the Pentagon banked to the left, lost its left wing, going 500 miles an hour. It doesn't take a stupid person to understand or a smart person to understand that that thing went in like a bullet. And where in hell is Barbara Olson? Is she just floating out there somewhere? I mean, these people are crazy, Art.
+Yes. Hi, Art. Thank you. Thank you. Thank you. Kudos to your guest, and Art. Thank you for bringing some intellectual sensibility back to the airwaves. I am so happy to hear your guest tonight. I listen to talk radio a lot, from one end of the dial to the other, and it doesn't take long for a person to realize that your guest is totally right when it comes to the extreme left and the extreme right coming at this conspiracy theory. Let me tell you, this is my opinion, Art, and I don't mean to personally put anybody down, but I have to say that where Alex Jones is coming from, to me, is an anti-Semitic viewpoint. The conspiracy theorists, it doesn't take you long to listen to their rhetoric that they blame the Jews for every world problem that's wrong in this world. And when you've got people like that, it's just, it's in my opinion, it's horrible. And from the extreme left, you've got Michael Moore sitting in the DNC Convention in the guest of honor box next to Jimmy Carter, spewing the same rhetoric. And unfortunately, now Howard Dean at the head of the DNC. Art, these are both groups that hate Bush. One hates the government. One has the likeness of, in my opinion, of the Matthew Hales of this world, and the other ones. I would be embarrassed if I was a Democrat. And all I can say is kudos. I have watched every kind of thing that you can watch on the History Channel or the Discovery Channel. The plane that went into the Pentagon banked to the left, lost its left wing, going 500 miles an hour.
+
+[02:41:51] Art Bell:  
+Right.
+
+[02:41:51] Caller 9:  
+It doesn't take a stupid person to understand or a smart person to understand that that thing went in like a bullet. And where in hell is Barbara Olson? Is she just floating out there somewhere? I mean, these people are crazy, Art.
 
 [02:42:06] Art Bell:  
-Thank you.
+I- Okay.
 
 [02:42:07] Caller 9:  
-Thank you again.
+Thank you. Thank you again.
 
 [02:42:08] Art Bell:  
-Thank you, and have a good night. East of the Rockies, you're on the air with Ben Chertoff. Hello.
+Thank you, and have-
+
+[02:42:09] Ben Chertoff:  
+Thank you.
+
+[02:42:10] Art Bell:  
+Have a good night. East of the Rockies, you're on the air with Ben Chertoff. Hello.
 
 [02:42:14] Caller 10 (Travis):  
 Hello, Art.

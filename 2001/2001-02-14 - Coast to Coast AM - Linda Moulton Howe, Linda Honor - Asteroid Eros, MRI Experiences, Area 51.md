@@ -553,8 +553,20 @@ What happens is it separates matter and makes it so you can actually penetrate t
 [01:36:06] Art Bell:  
 That's right. All right. Thank you very much. And sometimes that doesn't work out so well. In the case of the Philadelphia experiment, you recall, human beings were actually embedded in the deck of the ship. Horrible thing to contemplate. Half of you in the metal and the other half of you up above the deck. And of course nobody stayed alive very long. But you can imagine how horrible that short life would have been. East of the Rockies, you're on the air. Hi.
 
-[01:36:33] Caller 3 (Sparrow):  
-Art. Yes. Hi. Hello. Call me Sparrow.
+[01:36:35] Caller 3 (Sparrow):  
+Art?
+
+[01:36:36] Art Bell:  
+Yes.
+
+[01:36:36] Caller 3 (Sparrow):  
+Hi.
+
+[01:36:37] Art Bell:  
+Hello.
+
+[01:36:38] Caller 3 (Sparrow):  
+Call me Sparrow.
 
 [01:36:40] Art Bell:  
 Sparrow? Huh.
@@ -569,10 +581,16 @@ KLIF in Dallas. All right, Sparrow.
 Now, I have had eight MRIs.
 
 [01:36:49] Art Bell:  
-You have eight?
+You've had-
+
+[01:36:49] Caller 3 (Sparrow):  
+I have-
+
+[01:36:50] Art Bell:  
+Eight?
 
 [01:36:50] Caller 3 (Sparrow):  
-Yes, I have multiple sclerosis. I was diagnosed in 1983, and I have had MRIs regularly since they were developed. The first time I had one, I had the most weird experience. I could not even get my balance. When they were done with me, I was underneath it for two hours because they did brain and spinal cord.
+I- Yes, I have multiple sclerosis. I was diagnosed in 1983, and I have had MRIs regularly since they were developed. The first time I had one, I had the most weird experience. I could not even get my balance. When they were done with me, I was underneath it for two hours because they did brain and spinal cord.
 
 [01:37:18] Art Bell:  
 Right, and you can't move. They don't let you move.
