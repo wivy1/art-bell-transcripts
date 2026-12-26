@@ -2362,10 +2362,22 @@ I'm calling from California.
 All right. Yeah.
 
 [03:43:23] Caller 9:  
-Okay. Thank you for the opportunity to speak with Dr. Malachi. I had a couple of questions, but for first, I was very concerned about something that you said. You, you had stated that something about the draining of your spirit. Yes, that's right. What? What? I didn't. I didn't really understand.
+Okay. Thank you for the opportunity to speak with Dr. Malachi. I had a couple of questions, but for first, I was very concerned about something that you said. You, you had stated that something about the draining of your spirit.
+
+[03:43:42] Malachi Martin:  
+Yes, that's right.
+
+[03:43:43] Caller 9:  
+What? What? I didn't. I didn't really understand.
 
 [03:43:45] Art Bell:  
-All right, all right, all right. Let's let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right?
+All right,
+
+[03:43:46] Malachi Martin:  
+Well-
+
+[03:43:46] Art Bell:  
+all right, all right. Let's let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right?
 
 [03:43:57] Malachi Martin:  
 That's about it. You give out something you can't get back. Otherwise, you don't. You're no good. You're not effective. It's like the love you give your child, or your wife, or your husband, or your country, or a cause. If you really give love, you don't get it back.

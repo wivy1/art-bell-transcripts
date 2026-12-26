@@ -106,10 +106,22 @@ It's we were about four of us listening to the video. We were just looking at ea
 I just called. It's I don't know. It's more frustrating the political campaign or trying to get through to you on the phone. I was at the gym tonight working out, and I had C-SPAN2 on, and they were doing the immigration law, and they were all up there, up there showboating and you know giving their time and conceding their time and getting up and arguing, and we were all just looking at them. And one of the people in the gym said, "Whatever happened to the committee on un-American activities?" And Hefes had never didn't know what he was talking about. And he said that when he was younger, during the Truman years, there was a governor, I think, I mean, a Senator McCarran from the state of Nevada, who had a lot to do with starting the committee for un-American activities. And he said that they rooted up and got rid of a lot of people in politics who were actually harming this country. Do you know anything about that?
 
 [00:28:24] Art Bell:  
-Well, it was kind of a communist chasing kind of deal, you And it just as you said that it it brought to mind a question: If there was a committee on un-American activities today, who do you think they would be looking at? Well, I'll bet you Louis Farrakhan would have been doing a little testifying there, huh? Louis probably would have been up having to explain himself. Committee on un-American activities. Oh, you'd have to wonder in these modern days who would be called before it. Maybe not for the traditional communist chasing reasons of the past, but surely a lot of people could conceivably be called to testify before such a committee. East of the Rockies, you're on the air. Good morning. Hello there. No, you're not. West of the Rockies, you're on the air. Good morning. Ooh, first-time caller line. Let's try that. You're on the air.
+Well, it was kind of a communist chasing kind of deal, you know?
+
+[00:28:30] Caller 2:  
+Uh-huh.
+
+[00:28:31] Art Bell:  
+And it just as you said that it it brought to mind a question: If there was a committee on un-American activities today, who do you think they would be looking at? Well, I'll bet you Louis Farrakhan would have been doing a little testifying there, huh? Louis probably would have been up having to explain himself. Committee on un-American activities. Oh, you'd have to wonder in these modern days who would be called before it. Maybe not for the traditional communist chasing reasons of the past, but surely a lot of people could conceivably be called to testify before such a committee. East of the Rockies, you're on the air. Good morning. Hello there. No, you're not. West of the Rockies, you're on the air. Good morning. Uh-oh. First-time caller line. Let's try that. You're on the air.
 
 [00:29:35] Caller 3:  
-Art. Yes. Hi, I'm calling from Houston, Texas.
+Art?
+
+[00:29:36] Art Bell:  
+Yes.
+
+[00:29:36] Caller 3:  
+Hi, I'm calling from Houston, Texas.
 
 [00:29:37] Art Bell:  
 Yes, sir.

@@ -722,7 +722,25 @@ Please. I actually was thinking in the morning light. In the morning, the divine
 Decision making. What do you mean by that?
 
 [01:27:37] Caller 9 (Donna):  
-I would say that would be purgatory. Purgatory. Correct. I mean, whether you're going to go to heaven or hell, and and what's what's what's what it taught me about seeing all this and trying to actually convince people to come look and is that my I've never been more sound in my spirituality and I believe that what everybody chooses for their spirituality is it's not shown there you know there's no right, there's no wrong religion. There's you know it's absolutely just beautiful it's peaceful you know I mean it may be scary to other people but I believe that's what the world is missing is that if they could see that there is good and there is bad and it's right there in front of their eyes I mean it it happens every other day you can see it all right well
+I would say that would be purgatory.
+
+[01:27:41] Art Bell:  
+Purgatory.
+
+[01:27:41] Caller 9 (Donna):  
+Your soul- Correct. I mean, whether you're going to go to heaven or hell, and and what's what's what's what it taught me about seeing all this and trying to actually convince people to come look and is that my I've never been more sound in my spirituality and I believe that what everybody chooses for their spirituality is it's not shown there you know there's no right, there's no wrong religion. There's you know it's absolutely just beautiful it's peaceful you know I mean it may be scary to other people but I believe that's what the world is missing is that if they could see that there is good and there is bad and it's right there in front of their eyes I mean it it happens every other day you can see it.
+
+[01:28:25] Art Bell:  
+All right.
+
+[01:28:26] Caller 9 (Donna):  
+I mean, it's-
+
+[01:28:26] Art Bell:  
+Well,
+
+[01:28:26] Caller 9 (Donna):  
+you know?
 
 [01:28:27] Art Bell:  
 All right, Donna, I would like you to please, make an effort to go ahead and email me whatever you've got. Anything that would prove to people that there is a good and there is an evil, and that these are real entities, would perhaps go a long way in changing the world. Science is closing in, I believe, on what many of us consider to be the paranormal. All of the things that we talk about on this program, science really, truly is beginning to close in on proving some of these things. And if not in our lifetimes, then the lifetimes of our children. I think that science and paranormal are going to merge in so many areas. There may be some areas of the paranormal that science will actually be able to prove are simply myth or people's imaginations or what have you, but all of it clearly is not. And in several areas, science is starting to close in. And I kind of wonder what will happen when science makes a definitive statement about some aspect or aspects of the paranormal and verifies them. It'll cause people to think, and perhaps that will be a very good thing. East of the Rockies, way down in Houston, Texas, John, you're on the air.

@@ -6872,10 +6872,34 @@ No electricity, no running water. Chop a hole through three to five feet ice to 
 And how the hell do you keep warm?
 
 [06:16:27] Caller 59 (Ron):  
-Right now, I got my wood stove at 400 Just keeping stuff in the wood in there. Me and my three. Me and my three cats. You have three cats. Yeah, three cats. I imagine they stay pretty close to that wood stove. Ah, they do. Yeah. Cats. Cats love warm places. And oh, they they do. And it's so great to talk to you, Art. I I just you know I know a lot of people out in the bush listen to you, and you'd never hear from them because most people don't have communication out here. But I hear you. Listen, I've got one last
+Right now, I got my wood stove at 400 degrees. And just keep stuffing the wood in there. Me and my three-
 
-[06:17:00] Art Bell:  
-Number eighty prediction. If you would like to make it.
+[06:16:34] Art Bell:  
+Really?
+
+[06:16:35] Caller 59 (Ron):  
+Me and my three cats.
+
+[06:16:36] Art Bell:  
+You have three cats?
+
+[06:16:37] Caller 59 (Ron):  
+Yeah, three cats.
+
+[06:16:38] Art Bell:  
+I imagine they stay pretty close to that wood stove.
+
+[06:16:41] Caller 59 (Ron):  
+Ah, they do. Yeah. They do.
+
+[06:16:43] Art Bell:  
+Cats. Cats love warm places. And cats-
+
+[06:16:45] Caller 59 (Ron):  
+Oh, they they do. And it's so great to talk to you, Art. I I just you know I know a lot of people out in the bush listen to you, and you'd never hear from them because most people don't have communication out here. But-
+
+[06:16:57] Art Bell:  
+I hear you. Listen, I've got one last number eighty prediction, if you would like to make it.
 
 [06:17:02] Caller 59 (Ron):  
 Yes, I would. And I predict that the stock market is going to take a big rise.

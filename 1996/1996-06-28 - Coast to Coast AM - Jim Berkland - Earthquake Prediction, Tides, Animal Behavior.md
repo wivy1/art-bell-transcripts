@@ -873,19 +873,22 @@ I don't know if it relates at all, but I just have to think of that when you wer
 Please.
 
 [00:59:07] Art Bell:  
-And what people will do when we take calls is they will ask you about their area, inevitably, selfishly, wanting to know, and I don't blame them a bit. So I'm going to get the jump on them. I happen to live out here in southern Nevada. I live about 65 miles west of Las Vegas, about 8 miles from the California border, not far from what's called Area 51, and I think I live in a pretty cool, earthquake-proof place. But I, I don't do it. That's
+And what people will do when we take calls is they will ask you about their area, inevitably, selfishly, wanting to know, and I don't blame them a bit. So I'm going to get the jump on them. I happen to live out here in southern Nevada. I live about 65 miles west of Las Vegas, about 8 miles from the California border, not far from what's called Area 51, and I think I live in a pretty cool, earthquake-proof place. But I-
+
+[00:59:33] Jim Berkland:  
+Well-
+
+[00:59:33] Art Bell:  
+I don't, do I?
 
 [00:59:34] Jim Berkland:  
-Why Yucca Mountain was selected as a site for the nuclear waste repository site.
-
-[00:59:39] Unknown Speaker 2:  
-Site,
+That's why Yucca Mountain was selected as a site for the nuclear waste depository site.
 
 [00:59:40] Art Bell:  
-But
+But it's also-
 
 [00:59:40] Jim Berkland:  
-It's also never to expect any quake of greater than five magnitude. And then after the Landers quake, about four days after, they had a 5.6 that did some damage.
+They said never to expect any quake of greater than five magnitude. And then after the Landers quake, about four days after, they had a 5.6 that did some damage.
 
 [00:59:49] Art Bell:  
 So where I am, what what should I, what could I expect? Am I in a relatively safe place, or
@@ -1189,7 +1192,7 @@ That's right. And
 [01:19:45] Jim Berkland:  
 I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
-[01:20:16] Unknown Speaker 3:  
+[01:20:16] Unknown Speaker 2:  
 Yep.
 
 [01:20:17] Jim Berkland:  
@@ -1264,7 +1267,7 @@ I got over 2,000 letters, and so I must beg people to send a self-addressed stam
 [01:26:22] Art Bell:  
 Now you be careful, and I'm going to tell you why to be careful. I just had Dannion Brinkley on. He offered to sign some books that he was selling.
 
-[01:26:31] Unknown Speaker 4:  
+[01:26:31] Unknown Speaker 3:  
 Huh.
 
 [01:26:31] Art Bell:  
@@ -1351,7 +1354,7 @@ Sure.
 [01:31:23] Caller 5:  
 My mother works at the mental health institute.
 
-[01:31:28] Unknown Speaker 3:  
+[01:31:28] Unknown Speaker 2:  
 Huh.
 
 [01:31:29] Caller 5:  
@@ -1414,7 +1417,7 @@ Northridge quake.
 [01:34:32] Caller 6 (Diana):  
 Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printout, and the printout showed that actually we don't have to worry about the San Andreas fault. We've already been through the big one.
 
-[01:34:47] Unknown Speaker 5:  
+[01:34:47] Unknown Speaker 4:  
 Ha
 
 [01:34:47] Jim Berkland:  
@@ -1569,7 +1572,7 @@ East of the Rockies, real quickly. You're on the air. Where are you calling from
 [01:42:48] Caller 8:  
 Yeah, Jim. Listen, I live live right on Lake Ontario, pretty much between Rochester and Buffalo. And a few years ago, I encountered some geologists going across our farm. They informed me that they were tracking the Clarendon Fault.
 
-[01:43:04] Unknown Speaker 6:  
+[01:43:04] Unknown Speaker 5:  
 Huh.
 
 [01:43:04] Caller 8:  
@@ -1644,7 +1647,7 @@ Little vacation.
 [01:50:49] Jim Berkland:  
 If I lived 100 feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
 
-[01:50:55] Unknown Speaker 7:  
+[01:50:55] Unknown Speaker 6:  
 Mmm.
 
 [01:50:55] Jim Berkland:  
@@ -1775,7 +1778,7 @@ Great, thank you.
 [01:55:36] Caller 10:  
 I want to tell you that I've got a question ask, but first of all, I want to tell you about animals.
 
-[01:55:43] Unknown Speaker 8:  
+[01:55:43] Unknown Speaker 7:  
 Yes.
 
 [01:55:44] Caller 10:  
@@ -1787,13 +1790,13 @@ Tonight.
 [01:55:54] Caller 10:  
 Today, well, actually, the last few days.
 
-[01:55:57] Unknown Speaker 9:  
+[01:55:57] Unknown Speaker 8:  
 Huh.
 
 [01:55:58] Caller 10:  
 Follows me from room to room. She's never done that before. Creeping from the living room into the bedroom to sleep at night. She comes in in little stages, like little sneaking in, you know.
 
-[01:56:08] Unknown Speaker 10:  
+[01:56:08] Unknown Speaker 9:  
 Uh huh.
 
 [01:56:09] Caller 10:  
@@ -2637,7 +2640,7 @@ True.
 [02:43:39] Caller 17 (James):  
 Okay.
 
-[02:43:39] Unknown Speaker 11:  
+[02:43:39] Unknown Speaker 10:  
 What
 
 [02:43:40] Jim Berkland:  
@@ -2706,7 +2709,7 @@ A matter of fact, I've got a call into Richard. I think he's back from Europe, o
 [02:45:11] Jim Berkland:  
 Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, "Hey, this thing doesn't look natural."
 
-[02:45:20] Unknown Speaker 12:  
+[02:45:20] Unknown Speaker 11:  
 Huh.
 
 [02:45:21] Jim Berkland:  
@@ -2844,7 +2847,7 @@ Helmut Tributsch, and he actually he lectured here at Stanford for a semester, a
 [02:50:58] Caller 19:  
 Would
 
-[02:50:59] Unknown Speaker 13:  
+[02:50:59] Unknown Speaker 12:  
 Yeah.
 
 [02:51:00] Caller 19:  
@@ -2862,7 +2865,7 @@ S C H Tributsch.
 [02:51:12] Caller 19:  
 S
 
-[02:51:12] Unknown Speaker 14:  
+[02:51:12] Unknown Speaker 13:  
 C
 
 [02:51:12] Jim Berkland:  

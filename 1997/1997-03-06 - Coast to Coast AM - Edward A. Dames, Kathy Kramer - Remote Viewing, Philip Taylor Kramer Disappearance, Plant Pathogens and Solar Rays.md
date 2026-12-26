@@ -1231,7 +1231,19 @@ All right, all right, all right. Pause, pause now for your answer, Ed. To the de
 No, just re-listen To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.
 
 [02:06:56] Art Bell:  
-PSI TECH has made a couple of mistakes. Again, referring back to the tape, and there was one specific that you admitted to, and then one you didn't admit to. The one you admitted to occurred during the Gulf War, and I believe that you suggested you you had remotely viewed what you thought was a nuclear detonation of some sort. A tactical nuclear. Tactical nuclear, which in fact turned out to be a fuel-air explosion.
+PSI TECH has made a couple of mistakes. Again, referring back to the tape, and there was one specific that you admitted to, and then one you didn't admit to. The one you admitted to occurred during the Gulf War, and I believe that you suggested you you had remotely viewed what you thought was a nuclear detonation of some sort.
+
+[02:07:19] Edward A. Dames:  
+A tactical nuclear explosion.
+
+[02:07:21] Art Bell:  
+Tactical nuke, yeah.
+
+[02:07:22] Edward A. Dames:  
+Uh-huh.
+
+[02:07:23] Art Bell:  
+Which in fact turned out to be a fuel-air explosion.
 
 [02:07:25] Edward A. Dames:  
 That's correct.

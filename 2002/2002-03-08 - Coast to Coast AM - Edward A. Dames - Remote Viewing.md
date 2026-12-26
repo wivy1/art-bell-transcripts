@@ -1276,10 +1276,28 @@ These public service projects, I just want to let you know that these are public
 Yeah, I know that's been ongoing for a while. What when are we likely to see that?
 
 [01:44:44] Edward A. Dames:  
-In about anywhere from two to four months, I've got another 30 remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you have to pay your employees. I just want to let you know we're done gratis.
+In about anywhere from two to four months, I've got another 30 remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you have to pay your employees. I just want to let you know-
+
+[01:44:59] Art Bell:  
+So-
+
+[01:45:00] Edward A. Dames:  
+It's not done gratis.
 
 [01:45:01] Art Bell:  
-All right, so the money that your organization makes come from sales of things like Mindazzle kit, Mindazzle, and that sort of thing, and as well as whatever you're commissioned to do. And and you get commissions what from private industry and
+All right, so the money that your organization makes come from sales of things like-
+
+[01:45:11] Edward A. Dames:  
+The Mindazzle kit?
+
+[01:45:12] Art Bell:  
+Mindazzle, and-
+
+[01:45:12] Edward A. Dames:  
+That's right.
+
+[01:45:13] Art Bell:  
+and that sort of thing, and as well as whatever you're commissioned to do. And and you get commissions what from private industry and
 
 [01:45:20] Edward A. Dames:  
 Correct
@@ -1288,7 +1306,19 @@ Correct
 Individuals and
 
 [01:45:22] Edward A. Dames:  
-No, we usually don't really yeah, we don't like to work for individuals. We'll work for companies, corporations, or groups, but we shy away from individuals. I see, yeah, for other reasons.
+No, we usually don't.
+
+[01:45:24] Art Bell:  
+Really?
+
+[01:45:25] Edward A. Dames:  
+Yeah, we don't like to work for individuals. We'll work for companies, corporations, or groups, but we shy away from individuals.
+
+[01:45:33] Art Bell:  
+I see.
+
+[01:45:34] Edward A. Dames:  
+Yeah, for other reasons.
 
 [01:45:38] Art Bell:  
 You know, one of the things that you remote view that my audience has never let go on, they just won't let go of it, Ed. I get so many emails about it. You, you actually, remote viewed Satan, Lucifer, and people have believed me. They have never, never forgot. I probably had more email about that than anything else I know of. And as you know, I questioned you very strongly about this. I've done it probably every time you've been on since, about whether this had an effect on your life, some sort of profound effect, because a lot of people noticed some difference in you after that. Now, it seems like you've recovered from it to some degree, but there was a period of time there where after you did that remote viewing. Something in you was different, Ed. Everybody noticed it. It wasn't just me.

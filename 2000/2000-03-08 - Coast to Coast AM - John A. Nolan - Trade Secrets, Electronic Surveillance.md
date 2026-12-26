@@ -2250,25 +2250,37 @@ Yeah, I had a question for your guest. All this monitoring of phones, email, it 
 1984\.
 
 [01:57:35] Caller 11:  
-Yes. You know, this really is not a good thing. You know, maybe it does some good with terrorists and things like that, but where does stop?
+Yes. You know, this really is not a good thing. You know, maybe it does some good with terrorists and things like that, but where does it stop?
 
 [01:57:46] Art Bell:  
-Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and down your chimney and through your walls.
+Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess.
+
+[01:57:52] Caller 11:  
+Yeah, I know-
+
+[01:57:52] Art Bell:  
+Stops at your doorstep and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
-Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
+Well, I guess one way that you can look at it is you you can be happy that it's 16 years late.
+
+[01:58:04] Caller 11:  
+Oh well, you know, that's just great.
+
+[01:58:07] John A. Nolan:  
+No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
 
 [01:58:29] Art Bell:  
-Nineteen eighty actually was a pretty good date, wasn't it?
+Nineteen eighty-four actually was a pretty good date, wasn't it?
 
 [01:58:32] John A. Nolan:  
 Yeah,
 
 [01:58:33] Art Bell:  
-Yeah. I mean, we were doing this kind of stuff in 1984. Yes,
+Yeah. I mean, we were doing this kind of stuff in 1984.
 
 [01:58:37] John A. Nolan:  
-We were indeed.
+Yes, we were indeed.
 
 [01:58:38] Art Bell:  
 Well, there you are, caller.
