@@ -109,31 +109,37 @@ I just crossed that restricted zone. I'm going to drop the base down.
 I'm telling you, you're going to get shot down.
 
 [00:03:58] Caller 1 (Jimmy Joe):  
-Hold on here now. I got my pressure suit on. I don't really need one in this kind of aircraft. It's not like a jet, but it helps when I make some tight turns here. And I want to cut down here. Now let's see what these boys are going to do. I don't see anybody coming up here yet. I just see a bunch of lights. But I'm pretty far from that Area 51. I think about another eight, nine minutes here. And it's hard to calculate it right now trying to talk to you. I'm trailing an antenna out here about 30 feet so I can keep this phone conversation. If we just cut off, then. But I'm going to go up here and see what's going on. They say there's bunchy UFOs and there's all kind of things out here, and we're going to. I want to get this thing to go down here about 1,000 feet, and we're going to see if there's any UFOs or anything out here. What's going on?
+Hold on here now. I got my pressure suit on. I don't really need one in this kind of aircraft. It's not like a jet, but it helps when I make some tight turns here. And I want to cut down here. Now let's see what these boys are going to do. I don't see anybody coming up here yet. I just see a bunch of lights. But I'm pretty far from that Area 51. I figure about another eight, nine minutes here. And it's hard to calculate it right now trying to talk to you. I'm trailing an antenna out here about 30 feet so I can keep this phone conversation. If we just cut off, then. But I'm going to go up here and see what's going on. They say there's a bunch of UFOs and there's all kind of things out here, and we're going to- I want to get this baby right down here about 1,000 feet, and we're going to see if there's any UFOs or anything out here. What's going on?
 
 [00:04:51] Art Bell:  
 Listen, I think you're making a mistake.
 
 [00:04:54] Caller 1 (Jimmy Joe):  
-Well, sir, I might be, you know, but you know our tax dollars pay for all this, and these boys-they can hide everything under all this black projects and all this base funding and all this kind of thing.
+Well, sir, I might be, you know, but you know our tax dollars pay for all this, and these boys-they've been hiding everything under all this black projects and all this base funding and all this kind of thing.
 
 [00:05:06] Art Bell:  
 Don't you think? Don't you, sir? Hold it, hold it, hold it. Don't you think that we have a right to national security secrets?
 
 [00:05:14] Caller 1 (Jimmy Joe):  
-I think we have not really, because you know they have these K11 and K15 satellites up there, and the rest of these they know what we're doing. And the Chinese, they've got satellites down here; they know what's going on. The only thing that don't know what's going on is the common folk like me and you, and us common folks that are right to know because we're funding all this.
+I think we have not really, because you know they have these K11 and K15 satellites up there, and the Russkies, they know what we're doing. And the Chinese, they've got satellites down here; they know what's going on. The only thing that don't know what's going on is the common folk like me and you, and us common folks got a right to know because we're funding all this.
 
 [00:05:33] Art Bell:  
 How long have you been planning this?
 
 [00:05:35] Caller 1 (Jimmy Joe):  
-I got this thing down here by a thousand. I've been planning this thing now. I'm right on the deck. Not right on the deck. I'm at 1,000 feet. Boy, they got light bulbs popping up everywhere. I'm telling you, they got searchlights. There's about four up on here, and I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had to use that Imron. The only thing that sticks to this gel coat I got on this thing. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G's, positive ten G's. Think it's overbuilt. I tell you what, I'm going to get down here and burn my like a little frog that's been dipped on by big dogs. When I get down here, a few minutes here, I'll tell you that. Because I'm not going to. Hey, looks like there's an F-16 coming up here.
+I got this thing down here by a thousand. I've been planning this thing now. I'm right on the deck. Not quite on the deck. I'm at 1,000 feet. Boy, they got light bulbs popping up everywhere. I'm telling you, they got searchlights. There's about four of 'em out here, and I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had to use that Imron. The only thing that sticks to this gel coat I got on this thing. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G positive, ten G negative. It's overbuilt. I tell you what, I'm going to get down here and squirm like a little frog that's been stepped on by a big dog when I get down here, a few minutes here, I'll tell you that. Because I'm not going to. Hey, looks like there's an F-16 coming up here.
 
 [00:06:20] Art Bell:  
 I wouldn't be surprised. You're making a mistake.
 
 [00:06:24] Caller 1 (Jimmy Joe):  
-No, I'm seeing somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy is crankin'. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the ground, and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
+No, I'm seeing somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy is crankin'.
+
+[00:06:33] Art Bell:  
+Oh-
+
+[00:06:33] Caller 1 (Jimmy Joe):  
+Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the ground, and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
 
 [00:07:00] Art Bell:  
 All right.

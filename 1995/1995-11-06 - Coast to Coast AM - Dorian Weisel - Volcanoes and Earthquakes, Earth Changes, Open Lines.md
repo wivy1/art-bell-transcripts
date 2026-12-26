@@ -1977,7 +1977,13 @@ Yeah, contrary.
 Yeah, that's right. A little while ago, you seemed to be in effect embracing the possibility that Kilauea will spit you out like.
 
 [02:22:06] Dorian Weisel:  
-Kilauea will erupt and will erupt in different forms. And Mauna Loa, which is also adjacent to me, right out my window, which is the largest landform on our planet, will erupt and has erupted in recent past. And the type of eruptions here are such that I they're not they're not like you blow the whole mountain up. They right. They really they really are more contained in.
+Kilauea will erupt and will erupt in different forms. And Mauna Loa, which is also adjacent to me, right out my window, which is the largest landform on our planet, will erupt and has erupted in recent past. And the type of eruptions here are such that I they're not they're not like you blow the whole mountain up. They-
+
+[02:22:28] Art Bell:  
+Right.
+
+[02:22:29] Dorian Weisel:  
+They really, they really are more contained in-
 
 [02:22:32] Art Bell:  
 Well, maybe so, but I too watched the news of that town disappear as the lava went through it.
@@ -1992,22 +1998,28 @@ Well, no, because it was going slow enough that people got out of the way.
 Yeah.
 
 [02:22:45] Art Bell:  
-But nevertheless, the town that was there is now gone.
+But nevertheless, the town that was there is now-
 
 [02:22:50] Dorian Weisel:  
-Gone. A hundred feet of rock on top of it.
+Gone.
+
+[02:22:51] Art Bell:  
+Gone.
+
+[02:22:51] Dorian Weisel:  
+100 feet of rock on top of it.
 
 [02:22:52] Art Bell:  
-Hundred feet.
+100 feet?
 
 [02:22:53] Dorian Weisel:  
 Yes.
 
 [02:22:54] Art Bell:  
-A hundred feet of rock.
+100 feet of rock.
 
 [02:22:55] Dorian Weisel:  
-And the land of that town was at seashore, and there's about a quarter mile of new real estate, you know, to the edge of the island.
+Yes. And the land of that town was at seashore, and there's about a quarter mile of new real estate, you know, to the edge of the island.
 
 [02:23:02] Art Bell:  
 Are they developing it yet?

@@ -562,13 +562,19 @@ Very similar to that.
 Uh huh.
 
 [00:47:00] Caller 9 (Remo):  
-However, when you step through this portal, when you step out, the what he has expressed to me and what he has told me he's seen, you step out approximately a hundred yards away.
+However, when you step through this portal, when you step out, the what he has expressed to me and what he has told me he's seen, you step out approximately 100 yards away.
 
-[00:47:16] Art Bell:  
-Where? You mean without walking the hundred yards? Without you go through a door and you have moved physically a hundred yards?
+[00:47:14] Art Bell:  
+Wait, wait. You mean without walking the 100 yards?
+
+[00:47:19] Caller 9 (Remo):  
+Without-
+
+[00:47:19] Art Bell:  
+You go, you go through a door and you have moved physically 100 yards?
 
 [00:47:22] Caller 9 (Remo):  
-Yes. There's an identical doorway a hundred yards away.
+Yes. There's an identical doorway 100 yards away.
 
 [00:47:25] Art Bell:  
 Oh, really?
@@ -586,10 +592,16 @@ Portal.
 Some sort of portal. Yeah. Oh, that's really interesting. Anything else?
 
 [00:48:01] Caller 9 (Remo):  
-Told me that he did not see any evidence of alien presence there.
+He told me that he did not see any evidence of alien presence there.
 
 [00:48:07] Art Bell:  
-Well, that may have been withheld from him. Sure, I'm not surprised. But that's a lot for him to have seen and to talk about. Do you believe your brother?
+Well-
+
+[00:48:07] Caller 9 (Remo):  
+But that may have been withheld from him.
+
+[00:48:10] Art Bell:  
+Sure, I'm not surprised. But that's a lot for him to have seen and to talk about. Yeah, do you believe your brother?
 
 [00:48:16] Caller 9 (Remo):  
 Yes, I do. As a matter of fact, I do.
