@@ -26,11 +26,8 @@ Here's something kind of interesting. I would like it confirmed. Hey, Art, what 
 
 Hey, Art, I couldn't help but cringe when that congressman mentioned Admiral Boorda's name today. Oh, yes, he did. He was referring to the late admiral's sense of honor and apparent lack of it among the Filegate people. I then tried to imagine Clinton as the captain of a sinking ship. Would he give his life preserver to a woman or a child, and then strap himself to the mast just before the ship took the final plunge? Hell no. He'd put on a dress, wig, and makeup, and fake his way onto the life raft.
 
-[00:13:10] Unknown Speaker 1:  
-Ah,
-
 [00:13:14] Art Bell:  
-Yes. The other thing that I found humorous during the day watching the hearings, as I was able to, as they sort of came and went on CNN, a very humorous indeed. Everybody wanted to know and kept asking, who hired Craig Livingstone? In fact, they had fights about who hired Craig Livingstone, who threw himself on his political sword and resigned, as you know. Big surprise at the hearings. The White House expressed shock. Yes, I'm sure the White House was shocked and surprised. That was the word "surprise." The White House was surprised that he resigned. Check. At any rate, they kept asking people who hired Craig Livingstone. Well, why didn't it occur to the people on that panel that Craig Livingstone was sitting right there? And I almost felt like shouting at the screen. Why the hell don't you ask Craig, who hired him? But no, they had to take the roundabout way, and pound on everybody else, who insisted, by the way, person by person, in giving answers that frustrated the chairman to the point that he almost broke into tears. So the whole thing, as far as I'm concerned, was kind of a joke. What's not a joke is the horrible, horrible violation of personal privacy that this White House is trying to write off as a mistake. Which, by the way, the American people don't buy, and that's the other interesting thing I want to talk about this morning. The American people. I just can't believe it. On the one hand, they're saying seven out of ten. Yep, they were after political fodder to do in their enemies. But then, by a seventeen-point margin, they still say, "But Bill Clinton is our guy." Now, you tell me what that says about the American people. 
+Ah, yes. The other thing that I found humorous during the day watching the hearings, as I was able to, as they sort of came and went on CNN, a very humorous indeed. Everybody wanted to know and kept asking, who hired Craig Livingstone? In fact, they had fights about who hired Craig Livingstone, who threw himself on his political sword and resigned, as you know. Big surprise at the hearings. The White House expressed shock. Yes, I'm sure the White House was shocked and surprised. That was the word "surprise." The White House was surprised that he resigned. Check. At any rate, they kept asking people who hired Craig Livingstone. Well, why didn't it occur to the people on that panel that Craig Livingstone was sitting right there? And I almost felt like shouting at the screen. Why the hell don't you ask Craig, who hired him? But no, they had to take the roundabout way, and pound on everybody else, who insisted, by the way, person by person, in giving answers that frustrated the chairman to the point that he almost broke into tears. So the whole thing, as far as I'm concerned, was kind of a joke. What's not a joke is the horrible, horrible violation of personal privacy that this White House is trying to write off as a mistake. Which, by the way, the American people don't buy, and that's the other interesting thing I want to talk about this morning. The American people. I just can't believe it. On the one hand, they're saying seven out of ten. Yep, they were after political fodder to do in their enemies. But then, by a seventeen-point margin, they still say, "But Bill Clinton is our guy." Now, you tell me what that says about the American people. 
 
 Here is an AP story sent to me by Robert at KQMS. Thank you. Congressional Republicans are questioning why the White House has compiled a computer database of members of Congress, political contributors, and reporters. Ohio Republican Congressman, I can't read this. John Boehner, I believe it is Boehner, says it is outrageous. Texas Republican Tom DeLay charges it's Big Brother government. Actually, it's called Big Brother. House Republicans are asking the White House to release to each member information that may be in his or her file. The White House, in fact, confirms now, it does maintain a database, but get this, folks, says it's used mainly for things like invitations and holiday cards, and to keep track of President Clinton's supporters. So you know, a big old Cray computer there spitting out the birthdays. Check. 
 
@@ -1489,22 +1486,22 @@ Okay, this is amazing because Bill Pullman is the actor who portrays the preside
 Yes.
 
 [01:45:53] Caller 22 (Joe):  
-Although that's where the similarities end, because he's also, according to the background of his character, he was also a former fighter pilot. However, he does have this youngish, sportish Clinton quality.
+Although that's where the similarities end, because he's also, according to the background of his character, he was also a former fighter pilot. However, he does have this youngish, 40-ish Clinton quality.
 
-[01:46:06] Art Bell:  
+[01:46:06] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines area 702-727-1295.
 
 [01:46:12] Caller 22 (Joe):  
-Okay. I
+Okay.
 
 [01:46:12] Art Bell:  
-I had to bleep that.
+I, I had to bleep that.
 
 [01:46:14] Caller 22 (Joe):  
 Oh okay.
 
 [01:46:14] Art Bell:  
-We're starting to tell them things we should not tell.
+We're starting to tell them things we should not tell them.
 
 [01:46:17] Caller 22 (Joe):  
 All right, I'm sorry.
@@ -1626,16 +1623,23 @@ You know, but I think it's time to let Gabriel's horn fly and see what happens.
 [01:51:03] Art Bell:  
 I have it here. Matter of fact, I have it here. Somebody was worried that if I were to play a good representative Gabriel's horn, maybe I could set the whole thing actually in motion. You know, being heard on so many zillions of radio stations, with all of this radiation going heavenly, that somebody would hear it, and the whole thing would start rolling by mistake, kind of like a mistaken nuclear war.
 
-[01:51:34] Unknown Speaker 2:  
+[01:51:34] Caller 24 (Mike):  
 Yeah.
 
 [01:51:39] Art Bell:  
 West of the Rockies, you're on the air. Hello.
 
-[01:51:41] Art Bell:  
+[01:51:41] Caller 25 (Jean):  
 Turn the radio off.
 
-Yes. Call toll free 1-800-618-8255. No, you're not allowed to give your last name.
+[01:51:43] Art Bell:  
+Yes.
+
+[01:51:43] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[01:51:49] Art Bell:  
+No, you're not allowed to give your last name.
 
 [01:51:51] Caller 25 (Jean):  
 I didn't.

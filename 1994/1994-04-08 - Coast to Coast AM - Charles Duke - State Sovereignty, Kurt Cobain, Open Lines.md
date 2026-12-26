@@ -342,8 +342,17 @@ That's true.
 [00:35:36] Caller 4:  
 One last thing for you. Cut me off. Like I said, I really enjoy your show, but just out of curiosity, do you know what the main thing that Bill and Hillary Clinton have in common?
 
-[00:35:44] Art Bell:  
-Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was a slam on the first lady. Hello there, on the wild card line, you're on the air.
+[00:35:44] Unknown Speaker 1 (recording):  
+Call toll-free 1-800-618-8255.
+
+[00:35:50] Art Bell:  
+Yeah. Okay, sir. You take care.
+
+[00:35:52] Caller 4:  
+Bye.
+
+[00:35:52] Art Bell:  
+See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was a slam on the first lady. Hello there, on the wild card line, you're on the air.
 
 [00:36:14] Caller 5:  
 Saint Louis KSD five fifty.
@@ -910,8 +919,11 @@ Oh, we're talking. We've got a guest now.
 [01:21:46] Caller 9:  
 I know, but I'll make it real quick. I'm not really much in astronomy.
 
-[01:21:49] Art Bell:  
-First-time callers, call area 702-727-1222. All right, let's keep moving on. Let's see, on the toll-free line, you're on the air with Representative Duke. Hello.
+[01:21:49] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:21:56] Art Bell:  
+All right, let's keep moving on. Let's see, on the toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:22:02] Caller 10:  
 Ah, yes, Art Bell.
@@ -1276,7 +1288,19 @@ Well, you know, there are those that that feel that that's just the ticket for w
 I we are under a situation here in Colorado where if the governor calls a special session, if he calls us back into session for any reason, he must specify the reason for the call when he sends that out to us, and we are not by constitution, we are not allowed to deviate from that call and introduce other bills. But you find in practice, in implementation, you find that the leadership takes such an, in my opinion, an erroneous broad interpretation of that call that, for all intents and purposes, the call, the limitation to the call, is useless. I think that same effect would happen if we were to call a constitutional convention that before you could stop it, the damage would have already been done.
 
 [01:44:50] Art Bell:  
-Again, I agree. With a couple of minutes before the bottom of the hour, sir, let's try a couple more calls as we can. On our first-time caller line, you're on the air. Good morning. Good morning. I can barely hear you, sir. Where are you? Do the wild thing. It's 702-727-1295. Go ahead.
+Again, I agree. With a couple of minutes before the bottom of the hour, sir, let's try a couple more calls as we can. On our first-time caller line, you're on the air. Good morning.
+
+[01:45:03] Caller 16:  
+Good morning.
+
+[01:45:04] Art Bell:  
+I can barely hear you, sir. Where are you?
+
+[01:45:06] Unknown Speaker 1 (recording):  
+Do the wild thing. It's 702-727-1295.
+
+[01:45:11] Art Bell:  
+Go ahead.
 
 [01:45:12] Caller 16:  
 Regarding the constitutional issues with the Supreme Court.
@@ -2787,7 +2811,25 @@ Fairbanks, Alaska.
 [02:57:24] Art Bell:  
 Okay, but we're holding this open for Ohio. Thank you very much for the call.
 
-On the first-time callers, area 702-727-1222. We don't take last names on the air, so let's try it again. Okay. What is your first name, please?
+On the-
+
+[02:57:30] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[02:57:35] Art Bell:  
+We don't take last names on the air.
+
+[02:57:37] Caller 41 (Judd):  
+Okay.
+
+[02:57:37] Art Bell:  
+So let's try it again.
+
+[02:57:39] Caller 41 (Judd):  
+Okay.
+
+[02:57:39] Art Bell:  
+What is your first name, please?
 
 [02:57:41] Caller 41 (Judd):  
 Judd.
@@ -2908,7 +2950,7 @@ Good morning, sir.
 [03:02:13] Caller 43:  
 I was directed to looking at a story in the L.A. Times for June 29 as a major break on the story for Whitewater and what have you. And so I started looking back earlier in the year, and the late week, late in March, from about the 20th on to the end of the month, there.
 
-[03:02:35] Art Bell:  
+[03:02:35] Unknown Speaker 1 (recording):  
 Call the wildcard lines area 702-727-1295.
 
 [03:02:40] Caller 43:  
@@ -3317,8 +3359,12 @@ Okay, sir. Where are you?
 I'm in Madison, Wisconsin.
 
 [03:23:53] Art Bell:  
-Madison, Wisconsin. Well, I'm holding this open for Ohio, so thank you for the call. It's hard, but I'm trying. We're holding that line for Ohio until the top of the hour, which is 1-800-618-8255, and call toll free 1-800-618-8255.
+Madison, Wisconsin. Well, I'm holding this open for Ohio, so thank you for the call. It's hard, but I'm trying. We're holding that line for Ohio until the top of the hour, which is 1-800-618-8255, and-
 
+[03:24:09] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[03:24:15] Art Bell:  
 All right. We don't take last names on the air, sir. So I'm gonna. We're gonna try this again. You're calling from White City, Oregon. Just give us your first name, please.
 
 [03:24:23] Caller 53 (Mark):  

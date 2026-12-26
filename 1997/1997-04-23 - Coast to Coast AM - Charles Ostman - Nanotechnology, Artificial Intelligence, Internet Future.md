@@ -799,7 +799,7 @@ Okay.
 Maybe. All right, Charles, stay where you are.
 
 [01:19:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at seven zero two seven two seven one two two seven zero two, seven two seven one two two two. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [01:19:36] Art Bell:  
 Once again, here I am. This is going to be very interesting. I want to see how the audience reacts to what they've been hearing. I'll tell you, I can give you my reaction right now. I feel like a child listening to somebody who has about a hundred million miles of knowledge more than I do, knowing only enough to know that I think he knows what he's talking about. It's like listening to Einstein and not getting it, but knowing that it's right. Does that come across about? I hope it does. My guest is Charles Ostman. He's here talking about nanotechnology, it is a world and a realm that you've got to sit down and adjust to before you can even begin to think about it, because it has literally-it's the-it's molecular manipulation, and when you can do that, you can do anything. It's a world that's hard to even contemplate. So, coming up at a moment, your questions for him-if you have one-if you understood enough of this to form one, then come on ahead. It's going to be very, very interesting. All right, Charles Ostman is my guest, and it has been quite a couple of hours, and this should be very interesting. Charles, are you there?
@@ -1066,27 +1066,51 @@ Sure.
 Since you know Area 51 and Roswell and all that kind of stuff, you know, I'm on the fence about it. I think it could be possible. Somebody dropped in. They shot a probe down, but that's what they shot down with a probe. What was in that capsule that they actually had one was not the aliens themselves? No, they're not going to send themselves. That's dumb. I mean, forgive me, but they would send down though engineered biobots.
 
 [01:34:38] Art Bell:  
-Engineered biobots. Yeah. Exactly. Well, I've heard the Gray is referred to exactly that way by some wild card line. You're on the air with Charles Ostman. Hi. Do the wild thing at 702-727-1295. Ah yes, we you're not allowed to give your last name on the on the air, sir. Okay, Mike from San Diego, California. Mike from San Diego will have to do. All right.
+Engineered biobots. Yeah.
 
-[01:35:01] Caller 5:  
+[01:34:40] Charles Ostman:  
+Exactly.
+
+[01:34:40] Art Bell:  
+Well, I've heard the Grays referred to exactly that way by some. Wild card line. You're on the air with Charles Ostman. Hi.
+
+[01:34:47] Unknown Speaker 1 (recording):  
+Do the wild thing at 702-727-1295.
+
+[01:34:53] Art Bell:  
+Ah yes, we you're not allowed to give your last name on the on the air, sir.
+
+[01:34:56] Caller 5 (Mike):  
+Okay, Mike from San Diego, California.
+
+[01:34:58] Art Bell:  
+Mike from San Diego will have to do. All right.
+
+[01:35:01] Caller 5 (Mike):  
 Okay. Listen, this guy sounds very interesting, but he's going off in a thousand different directions.
 
 [01:35:07] Art Bell:  
 Yep.
 
-[01:35:07] Caller 5:  
+[01:35:07] Caller 5 (Mike):  
 It's really hard to understand where he's coming from and where he's going.
 
 [01:35:11] Art Bell:  
-Well, I think I do sort of grasp it. I like you though, am missing parts of it, but I'm smart enough to know that what I'm hearing is right. What is your understanding? Let, let me ask you, probably
+Well, I think I do sort of grasp it. I like you though, am missing parts of it, but I'm smart enough to know that what I'm hearing is right. What is your understanding? Let, let me ask you, caller.
 
-[01:35:26] Caller 5:  
-About 10%.
+[01:35:26] Caller 5 (Mike):  
+Probably about 10%.
 
 [01:35:27] Art Bell:  
-All right, but I've got a college degree. That 10%. What does that 10% tell you? You've just heard
+All right, but-
 
-[01:35:35] Caller 5:  
+[01:35:28] Caller 5 (Mike):  
+I've got a college degree.
+
+[01:35:29] Art Bell:  
+That 10%. What does that 10% tell you you've just heard?
+
+[01:35:35] Caller 5 (Mike):  
 Something out of this world.
 
 [01:35:37] Art Bell:  
@@ -1566,11 +1590,8 @@ All right. I don't know if I am, but we'll try. Monsters from me. In other words
 [01:59:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[02:00:00] Art Bell:  
-Now here again,
-
-[02:00:02] Ross Mitchell:  
-Art.
+[02:00:00] Ross Mitchell (recording):  
+Now here again, Art Bell.
 
 [02:00:02] Art Bell:  
 Good morning, Charles Ostman is my guest. The subject: nanotechnology, the world inside, the world that only a few are exploring right now. Not the one that blasts rockets into space using solid fuel, but a world where you would manipulate molecules, create an artificial event horizon, and defy gravity. A world where, on the internet, organisms will begin to live and function, sentient organisms. Organism? Maybe the wrong word. I don't know. I'm way over my head, but it's fun. A world in which farmers would be out of business because food would simply be ordered to be created from a sort of molecular soup. A very different world indeed. All right. Once again, here is Charles Ostman. Charles, I am going to I'm going to ask you a question that must be asked. Somebody sent Margaret sent it from Riverside, California, and it's almost a threat, but it's one that I understand. She says, "What your guess? I mean, you're talking about the manipulation of molecules, and you're talking about the creation of sentient life, you're talking about God stuff.
@@ -1960,9 +1981,9 @@ From Phoenix.
 Yes, sir.
 
 [02:27:26] Caller 14:  
-Yes. Bless you for having people like Dr. Charles on that. The intellectual flow. If only we had friends around, more that we could talk with. There's a couple things here, and then I have a question for him. But it's interesting. About three years ago, I was talking with somebody that was talking about organic rugs, rugs that if you drop poo on it, they would gobble it up.
+Yes. Bless you for having people like Dr. Charles on that. The intellectual flow. If only we had friends around, more that we could talk with. There's a couple things here, and then I have a question for him. But it's interesting. About three years ago, I was talking with somebody that was talking about organic rugs, rugs that if you drop food on it, they would gobble it up.
 
-[02:27:53] Unknown Speaker 1:  
+[02:27:53] Art Bell:  
 Huh?
 
 [02:27:54] Caller 14:  
@@ -2074,16 +2095,16 @@ I think that people, because they see a symbol of something, they blam onto this
 Where do you get your money? You get your money from politicians and these corporate foundations. Where do you get your money to do this horrible research?
 
 [02:35:38] Charles Ostman:  
-Actually, the research that is being done that I'm part of, and
+Actually, the research that is being done that I'm part of-
 
 [02:35:42] Caller 16 (Cassandra):  
-You'll probably cause crop failures.
+And you'll probably cause crop failures.
 
-[02:35:44] Unknown Speaker 2:  
-Well,
+[02:35:44] Art Bell:  
+Well, now hold on.
 
 [02:35:44] Charles Ostman:  
-Now hold on. Crop failures.
+Crop failures.
 
 [02:35:46] Caller 16 (Cassandra):  
 Crop
@@ -2188,12 +2209,15 @@ And the whole idea of being able to contrive gravity well events, etc. Well, I t
 I think mainstream science has determined that at the event horizon of a black hole, for example, time travel would indeed be possible.
 
 [02:41:17] Charles Ostman:  
-I think. I think the interpretation that I'm willing to accept, and I've heard a whole handful of them, is that a black hole is sort of like a perforation into another dimension or another dimensional set, you might say.
+I think. I think the interpretation that I'm willing to accept, and I've heard a whole handful of them, is that a black hole is sort of like a perforation into another dimension
 
 [02:41:26] Art Bell:  
-Yes.
+Yes, yes.
 
-[02:41:27] Unknown Speaker 3:  
+[02:41:26] Charles Ostman:  
+Or another dimensional set, you might say.
+
+[02:41:27] Art Bell:  
 Yes.
 
 [02:41:27] Charles Ostman:  
@@ -2290,19 +2314,19 @@ Everything, but my question is, with the technology, what do you think? What do 
 Oh, I think it's tremendously possible. I mean, I'll give you a good example of this: spinal injuries.
 
 [02:46:24] Charles Ostman:  
-Let me. You were asking, or some time ago, about bonding neural tissue to artificial devices. This has been done for years now. Gregory Kovacs over here at Stanford at the Integrated Systems Development Group has been doing this for several years. There's a person named Peter Fromherz at the Max Planck Institute in Germany who's doing this. There's a company actually called the company is BCI Inspire, both at the service can now provide. If you walk in the door and say, "Here's a silicon device or some other device that has microscale features, and I want to entice neural fibers to actually bond to these items and have them useful some kind of sensory prosthesis or neural repair kind of capacity," you know, you just tell them the spec, and they essentially manufacture the device for you on demand. It's a it's a in fact, IEEE Spectrum published a piece about three and a half, four months ago on retinal implants. That's an area I've been looking at myself for some time. University of Utah started features several years ago. In fact, the NIH has been financing or supporting neural prostesis systems going back oh, 12, 13, 14 years. The problems that are most often encountered. In fact, I was I just gave a talk in Texas along with a couple of other fellows, including the developer of the cochlear implant. And we had a very long chat afterwards. The talk was over. Dr. Robert Shannon is the name. And the idea is not not so much can we get the right biocompatibility interface between device X and tissue X. Usually, particularly with nerve bundles, can we find the right nerves? All right, get them to hook up in the right way.
+Let me. You were asking, or some time ago, about bonding neural tissue to artificial devices. This has been done for years now. Gregory Kovacs over here at Stanford at the Integrated Systems Development Group has been doing this for several years. There's a person named Peter Fromherz at the Max Planck Institute in Germany who's doing this. There's a company actually called the company is BCI Inspire, both at the service can now provide. If you walk in the door and say, "Here's a silicon device or some other device that has microscale features, and I want to entice neural fibers to actually bond to these items and have them useful some kind of sensory prosthesis or neural repair kind of capacity," you know, you just tell them the spec, and they essentially manufacture the device for you on demand. It's a it's a in fact, IEEE Spectrum published a piece about three and a half, four months ago on retinal implants. That's an area I've been looking at myself for some time. University of Utah started features several years ago. In fact, the NIH has been financing or supporting neural prostesis systems going back oh, 12, 13, 14 years. The problems that are most often encountered. In fact, I was I just gave a talk in Texas along with a couple of other fellows, including the developer of the cochlear implant. And we had a very long chat afterwards. The talk was over. Dr. Robert Shannon is the name. And the idea is not not so much can we get the right biocompatibility interface between device X and tissue X. Usually, particularly with nerve bundles, can we find the right nerves?
 
-[02:48:04] Unknown Speaker 4:  
-Right,
+[02:48:02] Art Bell:  
+All right.
+
+[02:48:02] Charles Ostman:  
+Get them to hook up in the right way.
 
 [02:48:04] Art Bell:  
-But when we get really down to manipulation at the molecular level,
+Right, but when we get really down to manipulation at the molecular level,
 
 [02:48:08] Charles Ostman:  
-Oh,
-
-[02:48:09] Art Bell:  
-That's a whole different story.
+Oh, then that's a whole different story. Absolutely.
 
 [02:48:10] Art Bell:  
 Then, then, for example,
@@ -2548,13 +2572,16 @@ By keeping the charge constant, you really can draw a topographical feature map 
 Does that help, caller?
 
 [03:01:12] Caller 23 (Bob):  
-Yeah. One another step. Then is it science fiction or fact that once you have built some machines, some nano machines, that you can then program those machines to build others? That's
-
-[03:01:25] Unknown Speaker 5:  
-Right.
+Yeah. One another step. Then is it science fiction or fact that once you have built some machines, some nano machines, that you can then program those machines to build others?
 
 [03:01:25] Charles Ostman:  
-There are major directions going in. There's a company called Nanos but that actually manufactures this as a piece of personal equipment, you can go out and buy one tomorrow if you like. You can. Yes. Now, where things get a little bit fuzzy is one tip at a time. That's a real slow way to do things. But if you have an array of tips, thousands, perhaps millions, all actuating simultaneously, the problem there has been up until recently. I underline the word until recently. Maintaining atomic precision on a tip-to-tip basis, in other words, each tip has to have almost identical features, topologies, size, volumetric displacement, etc. But recent discoveries at Caltech and elsewhere have made the commonality of feature sets between tips much more manageable. Even now, as we talk, they're talking about arrays where they have hundreds of tips, and I happen to have a personal friend who's right in the very middle of all these work. Now, that's the STM.
+That's precisely the direction it's going in. There's a company called Nanos but that actually manufactures this as a piece of personal equipment, you can go out and buy one tomorrow if you like.
+
+[03:01:32] Art Bell:  
+You can.
+
+[03:01:33] Charles Ostman:  
+Yes. Now, where things get a little bit fuzzy is one tip at a time. That's a real slow way to do things. But if you have an array of tips, thousands, perhaps millions, all actuating simultaneously, the problem there has been up until recently. I underline the word until recently. Maintaining atomic precision on a tip-to-tip basis, in other words, each tip has to have almost identical features, topologies, size, volumetric displacement, etc. But recent discoveries at Caltech and elsewhere have made the commonality of feature sets between tips much more manageable. Even now, as we talk, they're talking about arrays where they have hundreds of tips, and I happen to have a personal friend who's right in the very middle of all these work. Now, that's the STM.
 
 [03:02:22] Art Bell:  
 Would it be too simplistic to suggest that nothing can better manipulate a molecule than another molecule?

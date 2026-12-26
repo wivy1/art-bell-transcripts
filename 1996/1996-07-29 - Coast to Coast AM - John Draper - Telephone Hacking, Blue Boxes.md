@@ -781,11 +781,11 @@ Yeah.
 [00:47:56] John Draper:  
 And eventually,
 
-[00:47:58] Art Bell:  
+[00:47:58] Unknown Speaker 2:  
 Do the wild thing at 702-727-1295.
 
 [00:48:03] John Draper:  
-If we did not have any time, want to use our technology for personal.
+If we did not at any time want to use our technology for personal or commercial gain.
 
 [00:48:10] Art Bell:  
 So you didn't. In other words, you didn't want it to be commercialized.
@@ -1824,31 +1824,34 @@ All right, and so are we, and we will continue after this break. Captain Crunch,
 [01:21:39] Art Bell:  
 Here's a modern modern day tribute to the computer world. I love this thing. Listen to this.
 
-[01:21:49] Unknown Speaker 2:  
+[01:21:49] Unknown Speaker 3:  
 From the producers of Airport 1975 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:21:58] Unknown Speaker 3:  
+[01:21:58] Unknown Speaker 4:  
 Product support, how may I help you?
 
-[01:22:02] Unknown Speaker 4:  
+[01:22:02] Unknown Speaker 5:  
 Please, I can't save my document. I need your help.
 
-[01:22:04] Unknown Speaker 3:  
+[01:22:04] Unknown Speaker 4:  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once!
 
-[01:22:12] Unknown Speaker 4:  
+[01:22:12] Unknown Speaker 5:  
 I can't! I'm scared!
 
-[01:22:14] Unknown Speaker 3:  
+[01:22:14] Unknown Speaker 4:  
 Damn it, woman! You've got to try!
 
-[01:22:16] Unknown Speaker 4:  
+[01:22:16] Unknown Speaker 5:  
 Okay. Okay. I'll click it twice. I mean once. I mean no.
 
 [01:22:20] Unknown Speaker 5:  
-No. We're rebooting. We're gonna crash. So complicated.
+No. We're rebooting. We're gonna crash.
 
-[01:22:28] Unknown Speaker 2:  
+[01:22:26] Unknown Speaker 4:  
+So complicated.
+
+[01:22:28] Unknown Speaker 3:  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95.
 
 [01:22:39] Art Bell:  
@@ -4653,7 +4656,7 @@ Oh, oh, right, right. Well, the data encryp...
 [02:48:00] Art Bell:  
 No, no.
 
-[02:48:01] Unknown Speaker 6:  
+[02:48:01] Unknown Speaker 2:  
 Call us toll free at 1-800-618-8255.
 
 [02:48:07] John Draper:  
@@ -4893,7 +4896,7 @@ Huh?
 [02:55:52] John Draper:  
 In other words, social engineering. You know, calling the switching office and say, "Hey, I got a box on this phone line. Do you have the phone number?" Say, "Let me go check."
 
-[02:56:01] Unknown Speaker 7:  
+[02:56:01] Unknown Speaker 6:  
 Ah.
 
 [02:56:02] Art Bell:  
@@ -5249,8 +5252,17 @@ Yeah. Yeah, that is a problem. There's all kinds of ways that people are trying 
 [03:09:48] Art Bell:  
 The the captain has not fooled with cloning, of course.
 
+[03:09:55] John Draper:  
+Um.
+
 [03:09:55] Art Bell:  
-All right, captain, don't say it. First time callers, area 702-727-1222. No, wait, wait, wait, wait, wait, wait, wait. The one thing you're not allowed to do is give your last name on the air, sir.
+All right, captain, don't say it.
+
+[03:09:57] Unknown Speaker 2:  
+First time callers, area 702-727-1222.
+
+[03:10:03] Art Bell:  
+No, wait, wait, wait, wait, wait, wait, wait. The one thing you're not allowed to do is give your last name on the air, sir.
 
 [03:10:09] Caller 42 (Mark):  
 No, I didn't give my last name on the air.
