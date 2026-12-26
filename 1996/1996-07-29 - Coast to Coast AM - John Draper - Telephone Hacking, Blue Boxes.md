@@ -92,10 +92,10 @@ A trunk.
 Right.
 
 [00:25:01] Art Bell:  
-Is that? It's
+Is that-
 
 [00:25:03] John Draper:  
-Just like an open line.
+It's just like an open line.
 
 [00:25:05] Art Bell:  
 A big open party line.
@@ -122,10 +122,10 @@ Really?
 With area code first.
 
 [00:25:46] Art Bell:  
-With area code first, you wouldn't
+With area code first. So you-
 
 [00:25:48] John Draper:  
-Have to dial the one though.
+Wouldn't have to dial the one though.
 
 [00:25:50] Art Bell:  
 Ah, no one first, just the area code number.
@@ -134,7 +134,13 @@ Ah, no one first, just the area code number.
 Correct, and it would re-connect you to another number.
 
 [00:25:57] Art Bell:  
-Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
+Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T.
+
+[00:26:12] John Draper:  
+Yeah.
+
+[00:26:12] Art Bell:  
+They have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
 
 [00:26:28] John Draper:  
 Yeah, I was eventually caught,
@@ -185,22 +191,28 @@ Dot com. C O M.
 Right.
 
 [00:27:19] John Draper:  
-A forward slash user. U S E
+A forward slash user. U S E R.
 
 [00:27:23] Art Bell:  
-R.
+Right.
 
 [00:27:23] John Draper:  
-Right. Another forward slash and crunch. C R U N C H. And my email address is crunch at well dot
+Another forward slash and crunch. C R U N C H. And my email address is crunch at well dot com.
 
 [00:27:33] Art Bell:  
-Com. All right, that's www dot well w e l l dot com forward slash user forward slash crunch.
+All right, that's www dot well w e l l dot com forward slash user forward slash crunch.
 
 [00:27:42] John Draper:  
 Correct. I've got my whole story up there.
 
 [00:27:44] Art Bell:  
-All right. Are there any photographs up there? Plenty of them. Oh, there are. So anyway, you found out all of this about this silly little whistle, and then what did you do with that information, John?
+All right. Are there any photographs up there?
+
+[00:27:48] John Draper:  
+Plenty of them.
+
+[00:27:49] Art Bell:  
+Oh, there are. So anyway, you found out all of this about this silly little whistle, and then what did you do with that information, John?
 
 [00:28:01] John Draper:  
 Well, soon after I discovered the whistle, or other people called it the whistle, the phone company was slowly switching their equipment to accept what are called multi-frequency tones. The whistle, when I used it to pulse long-distance call, that's called single-frequency tone. It was just a single 2600 hertz. Later on, the phone company decided to use multi-frequency tones, either combinations of tone pairs.
@@ -733,17 +745,20 @@ He needed operational help.
 [00:47:21] John Draper:  
 Correct. So Woz somehow convinced me or talked me into going down to the or going up to UC Berkeley campus.
 
+[00:47:31] Art Bell:  
+Mm-hmm.
+
 [00:47:31] John Draper:  
-At which time I gave him a demonstration on how to
+At which time I gave him a demonstration on how to use the thing.
 
 [00:47:35] Art Bell:  
-Use the thing. His jaw no doubt dropped open.
+His jaw no doubt dropped open.
 
 [00:47:38] John Draper:  
-Ah, yeah. He was quite impressed with what you could do with it. You could call overseas
+Ah, yeah. He was quite impressed with what you could do with it. You could call overseas numbers and-
 
 [00:47:47] Art Bell:  
-Numbers. Oh yeah.
+Oh yeah.
 
 [00:47:48] John Draper:  
 Call anything, you know. I gave him some typical operator codes and said, "Here's what you can do with it."
@@ -1070,16 +1085,28 @@ Captain Crunch. The name Captain Crunch was repeated, probably in several grand 
 Yeah.
 
 [00:58:02] Art Bell:  
-So then the Justice Department, I guess, was building a case against. Was building a case of still, though they had not walked in on you. No. Yikes.
+So then the Justice Department, I guess-
+
+[00:58:05] John Draper:  
+Was building a case against me.
+
+[00:58:07] Art Bell:  
+Was building a case. Still, though, they had not walked in on you?
+
+[00:58:10] John Draper:  
+No.
+
+[00:58:12] Art Bell:  
+Yikes.
 
 [00:58:13] John Draper:  
-But during that time,
+But during that, and, and-
 
 [00:58:15] Art Bell:  
-Did you begin? Did you know? I mean, of
+Did you begin- Did you know? I mean, you must have known.
 
 [00:58:17] John Draper:  
-Course I did. From that point on, I didn't do anything from home. I was very careful.
+Oh, of course I did. From that point on, I didn't do anything from home. I was very careful.
 
 [00:58:22] Art Bell:  
 Oh, I see. So where would you go? To friends' houses, or to phone booths, or?
@@ -1483,16 +1510,16 @@ Signaling information is the phone number that you're calling. Instead of being 
 Now, let me ask you: in the years that have passed, even though, of course, we all know that you have never hacked so much as a single number.
 
 [01:11:02] John Draper:  
-Well, I
-
-[01:11:02] Art Bell:  
-Can't
-
-[01:11:02] John Draper:  
-Say that.
+Well, I can't say that, but-
 
 [01:11:03] Art Bell:  
-I tried to say it for you, John. What I was going on to say was, technology has changed, and even though I was trying to help you there, John. Okay. Even though you've never done anything since, have you kept up on phone company changing technology?
+Well, I tried to say it for you, John. What I was going on to say was, technology has changed, and even though I was trying to help you there, John.
+
+[01:11:16] John Draper:  
+Okay.
+
+[01:11:16] Art Bell:  
+Even though you've never done anything since, have you kept up on phone company changing technology?
 
 [01:11:24] John Draper:  
 To some extent, yeah. I mean, my notoriety has certainly got quite a few people to contact me, who called me up and say, "Hey, did you know you can do this now?" Or did you know you can do that? And I say, "Yeah, yeah, yeah. Well, interesting, but I'm not going to do it."
@@ -1570,16 +1597,22 @@ Really?
 Yeah.
 
 [01:13:37] Art Bell:  
-Another thing I want to talk to you about, Captain, is they have the National Security Agency in Washington monitors calls. As a matter of fact, President Clinton right now, because of the terrorism and the horrible stuff going on, is lobbying to be able to do even more of it. But I understand that back in Washington and at NSA there is this big computer that monitors randomly zillions of calls going on all at the same time for keywords. What are called keywords. And for example, a word like " kilo," " kilo," or I'm sure " bomb," or you know, words like that. And when the computer catches those words, it flags somebody who then records the caller. The call is recorded automatically and then monitored. Do you know anything about that? I've heard that rumor from many sources. I see.
+Another thing I want to talk to you about, Captain, is they have the National Security Agency in Washington monitors calls. As a matter of fact, President Clinton right now, because of the terrorism and the horrible stuff going on, is lobbying to be able to do even more of it. But I understand that back in Washington and at NSA there is this big computer that monitors randomly zillions of calls going on all at the same time for keywords. What are called keywords. And for example, a word like " kilo," " kilo," or I'm sure " bomb," or you know, words like that. And when the computer catches those words, it flags somebody who then records the caller. The call is recorded automatically and then monitored. Do you know anything about that?
+
+[01:14:25] John Draper:  
+I've heard that rumor from many sources.
+
+[01:14:29] Art Bell:  
+I see.
 
 [01:14:29] John Draper:  
-As to whether or not that rumor is true, I have no
+As to whether or not that rumor is true, I have no clue.
 
 [01:14:34] Art Bell:  
-Clue.
+Okay.
 
 [01:14:34] John Draper:  
-Okay. I believe that it would probably be safe to assume that it is true.
+I believe that it would probably be safe to assume that it is true.
 
 [01:14:38] Art Bell:  
 Mm-hmm.
@@ -1711,34 +1744,49 @@ This is Steve from San Diego.
 Hey, Steve.
 
 [01:18:28] Caller 2 (Steve):  
-And I have a couple of issues turned by John here. First of all, I'm a little put off by your recent finding of piety about all this. You were three or four times before you finally gave up the ghost as far as your notoriety.
+And I have a couple of issues to run by John here. First of all, I'm a little put off by your recent finding of piety about all this. You were busted three or four times before you finally gave up the ghost as far as your notoriety.
 
 [01:18:46] Art Bell:  
-Oh wait, I didn't know that. Let's answer. Let
+Oh wait, I didn't know that. Let's ask him.
 
 [01:18:48] Caller 2 (Steve):  
-Me finish.
+Let me finish.
 
 [01:18:48] Art Bell:  
-Hold on, I'll let you finish. Hold on, I want to find out if that's true. You were busted three or four times, John.
+Hold on, well, I'll let you finish. Hold on, I want to find out if that's true. You were busted three or four times, John?
 
-[01:18:53] Caller 2 (Steve):  
-Well, actually, three times. But the second time was because I was set up by the FBI through an informant. Well, let's talk about this in my phone line.
+[01:18:53] John Draper:  
+Well, actually, three times. But the second time was because I was set up by the FBI through an informant.
+
+[01:19:03] Caller 2 (Steve):  
+Well, let's, let's, let's talk about this. Am I still on the line?
 
 [01:19:05] Art Bell:  
 Yeah, sure.
 
 [01:19:06] Caller 2 (Steve):  
-As I recall, the last one I read about, you had a mobile operation in a truck so that you would not be traced. And that was the earlier days. Okay, but it wasn't the first bust when they busted you in the truck.
+As I recall, the last one I read about, you had a mobile operation in a truck so that you would not be traced. And-
+
+[01:19:15] John Draper:  
+That was the earlier days.
+
+[01:19:17] Caller 2 (Steve):  
+Okay, but it wasn't the first bust when they busted you in the truck.
 
 [01:19:21] John Draper:  
 No, that was before the first bust.
 
 [01:19:26] Caller 2 (Steve):  
-All I'm getting at is, well, it's been a long time and memories seem to fade, but I'm a contemporary of yours, and I remember fully well how you persisted in spite of the fact that you'd been given. Wait,
+All I'm getting at is, well, it's been a long time and memories seem to fade, but I'm a contemporary of yours, and I remember fully well how you persisted in spite of the fact that you'd been given-
 
 [01:19:39] John Draper:  
-Let me explain here. Okay, give me my chance. Okay. All right. The second time, 1976 it was, I got visited by a very very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at at a at a place in a place far away from where I was.
+Wait, let me explain here. Okay, give me my chance.
+
+[01:19:42] Caller 2 (Steve):  
+Okay.
+
+[01:19:43] John Draper:  
+All right. The second time, 1976 it was, I got visited by a very very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at at a at a place in a place far away from where I was.
 
 [01:20:21] Art Bell:  
 You were just going to talk to him.
@@ -1909,10 +1957,16 @@ Think back to the '70s. He was one of the premier phone freaks at the time.
 All right. Now, is this? Is this? He says it's somebody who bugged the Republican Convention. I'm shocked.
 
 [01:29:54] Caller 2 (Steve):  
-He was going
+He was going to.
 
 [01:29:55] Art Bell:  
-To. Going to. I see. All right. Does that ring any AT&T bells for you, Captain.
+Going to. I see. All right.
+
+[01:29:57] Caller 2 (Steve):  
+They moved it.
+
+[01:29:58] Art Bell:  
+Does that ring any AT&T bells for you, Captain?
 
 [01:30:03] John Draper:  
 Not that I recall. Can you give me more details?
@@ -2074,10 +2128,10 @@ Yeah, it's always going to be that way. There's always going to be one group goi
 Well, one of the reasons I asked you whether you kept up with telephone company technology was because you are now jobless. I mean, if the phone company still to this day would come to you and offer you some kind of work because it's still going on, would you be receptive?
 
 [01:36:11] John Draper:  
-I would
+I would be receptive to that.
 
 [01:36:13] Art Bell:  
-Be receptive to that. You would.
+You would?
 
 [01:36:13] John Draper:  
 Yeah.
@@ -2200,16 +2254,22 @@ Then. Can you get ready to call me back?
 Yeah, I'm going to release the phone right now so he can make his emergency call, or maybe you can even help him. Don't do it, John. And we'll call you back.
 
 [01:39:14] John Draper:  
-Okay, call me back in, let's say, five
+Okay.
+
+[01:39:15] Art Bell:  
+All-
+
+[01:39:15] John Draper:  
+Call me back in, let's say, five minutes, okay?
 
 [01:39:16] Art Bell:  
-Minutes. Okay. Yes, Captain.
+Yes, Captain.
 
 [01:39:18] John Draper:  
-Okay, bye.
+Okay, bye-bye.
 
 [01:39:19] Art Bell:  
-Five minutes. It is. Trunk four five. My guest is Captain Crunch, and I think he'll be back.
+Five minutes it is. Trunk four five. My guest is Captain Crunch, and I think he'll be back.
 
 [01:39:37] Art Bell:  
 I think that we have got the captain back. Let's find out, Captain. Are you there?
@@ -2317,15 +2377,9 @@ Oh, you can read the Esquire article.
 From my webpage, yeah.
 
 [01:43:41] Art Bell:  
-Oh, cool.
+Oh, cool. Did they? How did they? How did they treat you in that article? I mean, were you sort of the king of the bad guys?
 
-[01:43:43] Caller 5:  
-Did they? How did they?
-
-[01:43:44] Art Bell:  
-How did they treat you in that article? I mean, were you sort of the king of the bad guys?
-
-[01:43:49] Caller 5:  
+[01:43:49] John Draper:  
 That was sort of like the depiction that Ron did when he wrote about it.
 
 [01:43:56] Art Bell:  
@@ -2343,28 +2397,40 @@ I had a couple comments for you too. I don't know if you know this, but you can 
 [01:44:07] Art Bell:  
 A minute. We don't. We don't really want to promote the idea of doing that, do we, Captain?
 
-[01:44:14] Caller 5:  
-Yeah. but like like he points out, like I always keep pointing out to those people that email me, you know,
+[01:44:14] John Draper:  
+Yeah. But like like he points out, like I always keep pointing out to those people that email me, you know, I get a lot of email.
 
-[01:44:22] John Draper:  
-I get a lot of email. People still call me up, and you would be surprised how many people will email me asking me questions about Blue Boxes.
+[01:44:23] Art Bell:  
+I'm sure.
+
+[01:44:23] John Draper:  
+People still call me up, and you would be surprised how many people will email me asking me questions about Blue Boxes.
 
 [01:44:29] Art Bell:  
 Oh really?
 
-[01:44:29] Caller 5:  
-Oh yeah. Well, the old the old sidebar doesn't crossbar doesn't work anymore, but there is a way to do it.
+[01:44:29] John Draper:  
+Oh yeah.
+
+[01:44:30] Caller 5:  
+Well, the old the old sidebar doesn't- crossbar doesn't work anymore, but there is a way to do it.
 
 [01:44:35] Art Bell:  
-All right. Well, I'm going to read through it. Oh, sure there is. Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a firm response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
+All right. Well, I'm going to read through it. Oh, sure there is. Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a form response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
 
-[01:44:51] Caller 5:  
-Oh no. Of course not. I usually tell them, you know, don't try this at home kind of attitude. Crunch
+[01:44:51] John Draper:  
+Oh no.
+
+[01:44:52] Art Bell:  
+Of course not.
+
+[01:44:53] John Draper:  
+I usually tell them, you know, don't try this at home kind of attitude.
 
 [01:45:00] Art Bell:  
-No longer does this sort of thing. Thank you for your email.
+Captain Crunch no longer does this sort of thing. Thank you for your email.
 
-[01:45:04] Caller 5:  
+[01:45:04] John Draper:  
 Yeah, basically. I mean, I have mentioned to most people that write about, you know, I say that you know they don't work like they used to work, and but at the same time, I don't go out there and advocate its use.
 
 [01:45:21] Art Bell:  
@@ -2376,8 +2442,14 @@ I've had to be really careful.
 [01:45:24] Art Bell:  
 Captain Crunch has done his time and doesn't want to do more.
 
-[01:45:27] Caller 5:  
-Yeah, exactly. Come on, you guys out there, when you send an email, somebody's messing with getting our disk tapeless. Really? But I do reply to all.
+[01:45:27] John Draper:  
+Yeah, exactly. Come on, you guys out there, when you send me email, I mean some of these messages I'm getting are just ridiculous.
+
+[01:45:34] Art Bell:  
+Really?
+
+[01:45:34] John Draper:  
+But I do reply to all.
 
 [01:45:35] Art Bell:  
 Do they? Have they now turned around to the point where they're saying, "What a lousy traitor you are to the system"?
@@ -2445,23 +2517,26 @@ And was pretty eager to go if you ask me.
 [01:47:42] Art Bell:  
 I see. All right, so I. It's obvious a lot of this is still going on, isn't it?
 
-[01:47:48] Caller 6 (Dark Knight):  
+[01:47:48] John Draper:  
 Oh yeah, I'm sure it is.
 
 [01:47:51] Art Bell:  
-I mean, I'm just from the phone calls I'm getting here. This sounds like a lot of inside. Why is it so cutthroat, Captain? I don't
+I mean, I'm just from the phone calls I'm getting here. This sounds like a lot of inside. Why is it so cutthroat, Captain?
 
-[01:48:01] Caller 6 (Dark Knight):  
-Why, and it's a good question.
+[01:48:00] John Draper:  
+I don't know why, and it's a good question.
 
 [01:48:07] Art Bell:  
-I mean, it's so self-destructive. It's
+I mean, it's so self-destructive.
 
-[01:48:09] Caller 6 (Dark Knight):  
-Very self-destructive. In fact, I would say a good portion of the hackers that get busted have been busted as a result of their actions against each other.
+[01:48:09] John Draper:  
+It's very self-destructive. In fact, I would say a good portion of the hackers that get busted have been busted as a result of their actions against each other.
 
-[01:48:22] Caller 6 (Dark Knight):  
-Okay. It's like it's like a death wish or something.
+[01:48:21] Art Bell:  
+Okay.
+
+[01:48:22] John Draper:  
+It's like it's like a death wish or something.
 
 [01:48:24] Art Bell:  
 Death wish. Yeah. Wildcard line, you're on the air with Captain Crunch. Hi.
@@ -2506,43 +2581,112 @@ Captain.
 Ah, there you go. That's a Stern call. Wild Card Line, you're on the air with Captain Crunch. Hi.
 
 [01:51:22] Caller 9:  
-Hi, Captain Crunch. Yeah. Are you familiar with the Jolly Rogers cookbook? that has come across my attention actually. I believe somebody was actually mentioning that to me in an email message a couple weeks ago. Yeah, I was wondering if it was you that wrote it because there's a lot of Mention. I mean, there's a lot of. Do you have? I'd have to really look at it to tell you. Do you happen to have a URL where it's located on the web? Why don't you send me some email? I. I don't have on a computer of my own, but there's a bulletin board called Books for a Free People. In all capital letters. Books for a free people. You can search that and find it. It'll say books the government don't want you to read or something like that. All right.
+Hi, Captain Crunch?
 
-[01:52:23] Art Bell:  
-Listen, Captain. I actually would like to ask you about this myself. Sure. We are really in a terrible age. bombings here, bombings there, airplanes, this, the land, the whole business. You know, the militia groups and all the rest of it. And the government is now obviously with its new terrorism bill. The press is on again, and the president wants this and that. How do you feel about that? Is it going to be a horrible intrusion on our privacy, or is this awful stuff going on? In your opinion, does it justify what they're getting ready to do?
+[01:51:24] John Draper:  
+Yeah.
 
-[01:53:01] Caller 9:  
-Well, from an old hacker, I certainly don't want to have my private email read by anybody, hackers included. At the same time,
+[01:51:25] Caller 9:  
+Are you familiar with the Jolly Rogers cookbook?
 
-[01:53:12] Caller 9:  
-I certainly don't want to be in an airplane and have it blow up underneath my feet.
+[01:51:28] John Draper:  
+That has come across my attention actually. I believe somebody was actually mentioning that to me in an email message a couple weeks ago.
+
+[01:51:40] Caller 9:  
+Yeah, I was wondering if it was you that wrote it because there's a lot of Mention. I mean, there's a lot of-
+
+[01:51:46] John Draper:  
+Do you have- I'd have to really look at it to tell you. Do you happen to have a URL where it's located on the web? Why don't you send me some email and-
+
+[01:51:57] Caller 9:  
+I- I don't own a computer of my own, but there's a bulletin board called Books for a Free People.
+
+[01:52:11] John Draper:  
+Mm-hmm.
+
+[01:52:12] Caller 9:  
+In all capital letters.
+
+[01:52:14] John Draper:  
+Hmm.
+
+[01:52:15] Caller 9:  
+Books for a free people.
+
+[01:52:17] John Draper:  
+Uh-huh.
+
+[01:52:17] Caller 9:  
+You can search that and find it. It'll say books the government don't want you to read or something like that.
+
+[01:52:22] Art Bell:  
+All right. Listen, Captain. I actually would like to ask you about this myself.
+
+[01:52:26] John Draper:  
+Sure, what's that?
+
+[01:52:26] Art Bell:  
+Now, we are really in a terrible age. bombings here, bombings there, airplanes, this, the land, the whole business. You know, the militia groups and all the rest of it. And the government is now obviously with its new terrorism bill. The press is on again, and the president wants this and that. How do you feel about that? Is it going to be a horrible intrusion on our privacy, or is this awful stuff going on? In your opinion, does it justify what they're getting ready to do?
+
+[01:53:01] John Draper:  
+Well-
+
+[01:53:02] Art Bell:  
+From an old hacker.
+
+[01:53:04] John Draper:  
+I certainly don't want to have my private email read by anybody,
+
+[01:53:09] Art Bell:  
+Uh-huh.
+
+[01:53:10] John Draper:  
+Hackers included.
+
+[01:53:11] Art Bell:  
+Mm-hmm.
+
+[01:53:12] John Draper:  
+At the same time, I certainly don't want to be in an airplane and have it blow up underneath my feet.
 
 [01:53:17] Art Bell:  
 Yeah, that that is the quandary.
 
-[01:53:20] Caller 9:  
+[01:53:20] John Draper:  
 So that's the other edge of the sword. So what can you do about it?
 
 [01:53:23] Art Bell:  
 Well, if you were the guy in charge, captain in charge, what would you do? I mean, on the one side, the public screaming at you, things are blowing up. On the other, you're trying not to step on their privacy. So it is an interesting perspective from one who hacked. What would you do?
 
-[01:53:47] Caller 9:  
-That is a very good question. I know it takes an awful lot of thought on that one. What would I do? Yeah,
+[01:53:47] John Draper:  
+That is a very good question.
+
+[01:53:49] Art Bell:  
+I know.
+
+[01:53:49] John Draper:  
+It takes an awful lot of thought on that one. What would I do?
 
 [01:53:57] Art Bell:  
-I mean, you were total anti-establishment in every way, and yet even you have got to realize that we're facing people who want to kill us.
+Yeah, I mean, you were total anti-establishment in every way, and yet even you have got to realize that we're facing people who want to kill us.
 
-[01:54:08] Caller 9:  
-Ah,
+[01:54:08] John Draper:  
+Ah, yeah.
 
 [01:54:09] Art Bell:  
-Yeah. Oh, yeah.
+Oh, yeah.
 
-[01:54:11] Caller 9:  
-Well, you think about how how many times somebody's going to be using some communication channel to organize this thing. Exactly. And are they? You know, I mean, is any self-respecting terrorist going to go out there and use the telephone to brag about something that he's going to blow
+[01:54:11] John Draper:  
+Well, you think about how how many times somebody's going to be using some communication channel to organize this thing.
+
+[01:54:23] Art Bell:  
+Exactly.
+
+[01:54:24] John Draper:  
+And are they? You know, I mean, is any self-respecting terrorist going to go out there and use the telephone to brag about something that he's going to blow up?
 
 [01:54:35] Art Bell:  
-Up? Nobody sure as hell he sure as hell might use PGP on the internet to coordinate the thing with his buddies. I mean, let's lay it out here. Possibility. Yeah, yeah, it sure is. Well, think about that one, Captain. East of the Rockies, you're on the air with Captain Crunch. Where are you, please?
+No, but he sure as hell- he sure as hell might use PGP on the internet to coordinate the thing with his buddies. I mean, let's lay it out here. Possibility. Yeah, yeah, it sure is. Well, think about that one, Captain. East of the Rockies, you're on the air with Captain Crunch. Where are you, please?
 
 [01:54:51] Caller 10:  
 Calling from Galveston, Texas.
@@ -2554,7 +2698,19 @@ Galveston, all right.
 Sir, I wonder if the captain, if his life has ever been threatened.
 
 [01:54:59] Art Bell:  
-Oh, that's a good question. John, has your life ever been on the line? I mean, has anybody ever threatened to? No. No. No. I mean, hacking is dangerous, but it shouldn't be life-threatening.
+Oh, that's a good question. John, has your life ever been on the line? I mean, has anybody ever threatened to-
+
+[01:55:05] John Draper:  
+No.
+
+[01:55:07] Art Bell:  
+No?
+
+[01:55:08] John Draper:  
+No.
+
+[01:55:08] Art Bell:  
+I mean, hacking is dangerous, but it shouldn't be life-threatening.
 
 [01:55:15] John Draper:  
 I agree.
@@ -2712,38 +2868,14 @@ I mean, anytime.
 [01:59:42] Art Bell:  
 Oh, anytime. We've kind of just covered that. The answer was sort of probably yes. I mean, it's their world.
 
-[01:59:50] Caller 13:  
+[01:59:50] John Draper:  
 Well, a lot of the calls now are being handled automatically, so it's probably a lot less likely now than before.
 
 [01:59:56] Art Bell:  
 Yeah. Captain, listen to this. It probably says it pretty well. This is for you. Sadly, it is very cutthroat today. Everyone is egotistical, vengeful, doing or saying the wrong thing, and the scene can get you in great heaps of trouble. It's almost like street gangs in a sense. One group trying to take control of the NPA, but it's not too hard to separate the men from the boys. Art, let me tell you, the ones that talk the most are the least dangerous. It's the ones that you don't hear, the ones that wouldn't touch IRC 2600 with a 10 foot pole. That's where the concern ought to be, not these kids talking about boxes, making phone phones ring and free calls. I try to be humble, but when I hear these guys today putting down one of the pioneers like the captain, it bugs me a bit. Phone freeking is wonderful, to put it bluntly, but it's not meant for the loose lip. And Captain, I was delighted when I turned on art tonight and heard you. Captain, you are a legend. Say what you will, I understand completely. But you've got your fans.
 
 [02:00:56] John Draper:  
-Yeah, well, like they said,
-
-[02:00:57] Caller 13:  
-You know
-
-[02:00:57] John Draper:  
-About loose lips. I remember
-
-[02:00:59] Caller 13:  
-An old
-
-[02:00:59] John Draper:  
-World
-
-[02:01:00] Caller 13:  
-World
-
-[02:01:00] John Draper:  
-War II
-
-[02:01:01] Caller 13:  
-Slogan:
-
-[02:01:01] John Draper:  
-Loose lips sink ships.
+Yeah, well, like they said, you know about loose lips. I remember an old World- World War II slogan: Loose lips sink ships.
 
 [02:01:02] Art Bell:  
 That's right. That's right. Or this, Captain. if do you know anything about a modem device called the modem jammer? He says I understand the principle, but I don't believe it really works. Is there such a thing as a modem jammer? I've never heard of it.
@@ -3010,16 +3142,28 @@ Really?
 Every day. Not just the red box coins. That kind of stuff goes on all the time.
 
 [02:06:23] John Draper:  
-Surprise! They still work, Linda.
+I'm surprised they still work, Linda.
 
 [02:06:24] Caller 16 (Linda):  
-Huh? I'm
+Huh?
 
 [02:06:25] John Draper:  
-Surprised they still.
+I'm surprised they still work.
 
 [02:06:26] Caller 16 (Linda):  
-It does, you know, and it's all on overseas. You know, mostly overseas calls. And also, we get-I don't know how they do it. This is kind of really strange to me, but they access somehow into hotels or main switch operators, and then they go and they get a free line, and then we can place calls for them anywhere, and we think that we're billing it to them, but we have no way of knowing really where they're calling from. Wow. And they do that all the time. That's you know. Oh yeah. Yeah, it happens. I get it all the time. It's amazing.
+It does, you know, and it's all on overseas. You know, mostly overseas calls. And also, we get-I don't know how they do it. This is kind of really strange to me, but they access somehow into hotels or main switch operators, and then they go and they get a free line, and then we can place calls for them anywhere, and we think that we're billing it to them, but we have no way of knowing really where they're calling from.
+
+[02:06:49] Art Bell:  
+Wow.
+
+[02:06:50] Caller 16 (Linda):  
+And they do that all the time. That's, you know.
+
+[02:06:53] John Draper:  
+Oh yeah.
+
+[02:06:54] Caller 16 (Linda):  
+Yeah, it happens. I get it all the time. It's amazing.
 
 [02:06:58] Art Bell:  
 Have you been with the phone company for a long time, Linda?
@@ -3034,10 +3178,16 @@ That's a long time. Is this kind of thing on the increase, or is there less of i
 It's on the increase.
 
 [02:07:08] Art Bell:  
-On the
+On the increase?
 
 [02:07:09] Caller 16 (Linda):  
-Increase. Mm hmm. Yeah. That's why it's so interesting to me to listen to him. You know, the originator of it from way back then, and it's still going on, and it's still.
+Mm hmm. And that's-
+
+[02:07:10] John Draper:  
+Yeah, I figured that.
+
+[02:07:11] Caller 16 (Linda):  
+And that's why it's so interesting to me to listen to him. You know, the originator of it from way back then, and it's still going on, and it's still.
 
 [02:07:18] Art Bell:  
 Does the name Captain Crunch get brought up occasionally in the phone company?
@@ -3099,22 +3249,31 @@ All right.
 Where Where are you?
 
 [02:08:56] Caller 17:  
-Los Angeles. Los Angeles.
+Los Angeles.
+
+[02:08:57] Art Bell:  
+Los Angeles. All right.
 
 [02:08:58] Caller 17:  
-I wonder if the captain was in L.A. or knows of the old party line before the 976 came in. They were called like hobo UFO. I heard something about that. That was yeah. They had like a busy signal going on, but everybody was calling and trying to talk to each other. This was early 80s, I
+I wonder if the captain was in L.A. or knows of the old party line before the 976 came in. They were called like hobo UFO.
+
+[02:09:09] John Draper:  
+I heard something about that.
+
+[02:09:10] Caller 17:  
+That was, yeah. They had like a busy signal going on, but everybody was calling and trying to talk to each other. This was early 80s, I guess.
 
 [02:09:17] Art Bell:  
-Guess. Was this like where they talked over the busy signal?
+Was this like where they talked over the busy signal?
 
 [02:09:19] Caller 17:  
-Yeah, but then somebody was always monitoring, calling up and saying, "Well, if you're not going to talk, you know, clear the line." And that that was going on. But I just wondered if he was around that time. My comment was also about AT&T. I had tried to let them know I had a skill of possibly crashing a certain new system that they were putting together, and well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file." Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they'll give Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would
+Yeah, but then somebody was always monitoring, calling up and saying, "Well, if you're not going to talk, you know, clear the line." And that that was going on. But I just wondered if he was around that time. My comment was also about AT&T. I had tried to let them know I had a skill of possibly crashing a certain new system that they were putting together, and well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file."
 
-[02:10:35] Art Bell:  
-Even be a good PR thing.
+[02:10:24] Art Bell:  
+Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they'll give Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would even be a good PR thing.
 
-[02:10:38] Caller 17:  
-Yeah,
+[02:10:38] John Draper:  
+Yeah.
 
 [02:10:39] Art Bell:  
 I'm trying to help you here, Captain.
@@ -3240,13 +3399,13 @@ Sorry. I wanted to know. Go ahead, sir.
 And somebody busted out the captain's window, and he couldn't get one there. Anyway, I thought Art's audience might be very interested in the toilet paper crisis story.
 
 [02:12:47] John Draper:  
-Oh yeah, well that's from
+Oh yeah, well that's from a website.
 
 [02:12:50] Caller 19 (Van):  
-A website. Oh, but but it's yeah,
+Oh, but but it's-
 
 [02:12:51] Art Bell:  
-Tell us.
+Yeah, tell us.
 
 [02:12:52] Caller 19 (Van):  
 Straight from the horse's mouth.
@@ -3255,10 +3414,10 @@ Straight from the horse's mouth.
 Yeah, indeed, straight from the horse's mouth. What do you mean toilet paper?
 
 [02:12:57] John Draper:  
-Okay, there was this. I was scanning the Washington D.C. 800
+Okay, there was this. I was scanning the Washington D.C. 800 prefix.
 
 [02:13:04] Art Bell:  
-Prefix. Yeah.
+Yeah.
 
 [02:13:05] John Draper:  
 Looking and digging up every number I could find in Washington D.C.
@@ -3655,31 +3814,40 @@ What is that?
 Well, this is also like my little theory about the Atlanta bombings. Basically, it's people that believe that you can solve a lot of problems by like blowing stuff up. Mostly, it's like little teenagers running around proclaiming anarchy and all this crap. But I don't know. I'm just wondering if you were like.
 
 [02:28:49] Art Bell:  
-No, but that see that really is the dilemma. Thank you. That really is the dilemma. That is. That's
+No, but that see that really is the dilemma. Thank you. That really is the dilemma, and that is-
 
-[02:28:56] Caller 23:  
-Something I want to be able to
+[02:28:55] John Draper:  
+That's really not something I want to be involved with.
 
 [02:28:57] Art Bell:  
-Hopefully. Yeah, but we do have a lot of these little bastards running around, as he said, thinking that it's cool to blow things up and kill people. And you know, this is going to bring everybody on the net and everybody I'm sure in circles you run in, Captain, is scared to death of the government coming in and slamming down the big hammer of oppression, but you know if things continue the way they are,
+Yeah, but we do have a lot of these little bastards running around, as he said, thinking that it's cool to blow things up and kill people. And you know, this is going to bring everybody on the net and everybody I'm sure in circles you run in, Captain, is scared to death of the government coming in and slamming down the big hammer of oppression, but you know if things continue the way they are,
 
 [02:29:22] John Draper:  
 Yeah, I'm afraid it's going to turn into that.
 
 [02:29:24] Art Bell:  
-So I can't help it. But I'm
+It's, like, inevitable.
 
-[02:29:24] Caller 23:  
-Afraid of.
+[02:29:24] John Draper:  
+That's what I'm afraid of.
 
 [02:29:25] Art Bell:  
-Yeah, that's what we all ought to be afraid of. Exactly. And so, I guess to me, the difference between a good hacker and a bad hacker is a good hacker who heard that somebody was planning to do something really awful like that, they'd turn them in.
+Yeah, that's what we all ought to be afraid of.
 
-[02:29:42] Art Bell:  
-Ah, yeah, yeah. Wildcard line, you're on the air with Captain Crunch. Hi.
+[02:29:28] John Draper:  
+Exactly.
+
+[02:29:29] Art Bell:  
+And so, I guess to me, the difference between a good hacker and a bad hacker is a good hacker who heard that somebody was planning to do something really awful like that, they'd turn them in.
+
+[02:29:42] John Draper:  
+Ah, yeah.
+
+[02:29:44] Art Bell:  
+Yeah. Wildcard line, you're on the air with Captain Crunch. Hi.
 
 [02:29:47] Caller 24:  
-How you doing, Bart?
+How you doing, Art?
 
 [02:29:47] Art Bell:  
 All right. Where are you?
@@ -3700,28 +3868,34 @@ Yeah,
 And that they'll begin to tape at certain words. No, I think that was already brought up earlier.
 
 [02:30:29] Art Bell:  
-Yeah, and it absolutely must exist because they've got the SETI project. They can look at billions of frequencies, so you can be damn sure they've got something. Well, it's certainly
+Yeah, and it absolutely must exist because they've got the SETI project. They can look at billions of frequencies, so you can be damn sure they've got something that can listen.
 
-[02:30:37] Caller 24:  
-Possible to do.
+[02:30:37] John Draper:  
+Well, it's certainly possible to do.
 
 [02:30:38] Art Bell:  
-Yeah,
+Yeah.
 
 [02:30:38] Caller 24:  
-And then another thing too. A while back, I had heard, well, I was listening to a program, Art, and there was some guy on there, and you gave his phone number out. It was a kid that had the transformer. This is quite some time ago that stole the transformer.
+Hmm. And then another thing too. A while back, I had heard, well, I was listening to a program, Art, and there was some guy on there, and you gave his phone number out. It was a kid that had the transformer. This is quite some time ago that stole the transformer.
 
 [02:30:50] Art Bell:  
-Madman Markham.
+Madman Marcum.
 
 [02:30:52] Caller 24:  
-Yeah, young kid. Yeah. Anyhow, I-
+Yeah, young kid.
+
+[02:30:53] Art Bell:  
+Yeah.
+
+[02:30:53] Caller 24:  
+Anyhow, I-
 
 [02:30:54] Art Bell:  
 You know what? I talked to Madman Marcum earlier today.
 
 [02:30:57] Caller 24:  
-Are you too?
+Are you kidding?
 
 [02:30:58] Art Bell:  
 No, I'm not kidding. He has this giant diesel generator now, and I think Madman's getting close to going into another dimension. I'm going to have him on the air. Don't go laugh.
@@ -3976,7 +4150,7 @@ Yes, sir. We'll get it up again.
 Okay.
 
 [02:37:28] John Draper:  
-Anybody come into my sight yet?
+Has anybody gotten into my site yet?
 
 [02:37:29] Caller 28 (Commander Keyboard):  
 Yes, I have. I just went there and sent you an email.
@@ -3991,13 +4165,31 @@ So I hope I'm one of. . . . com.
 Yeah.
 
 [02:37:37] Caller 28 (Commander Keyboard):  
-G E E. Uh-huh. I hope I send you an email tomorrow when I check in. Yeah, I hope I'm one of your 20 people that can sign up for your internet service guide and web page construction. Deep. Yeah, good. Well, that's cool. So anyway, Captain, I feel that you're more of a Colonel now than a Captain.
+G E E. Uh-huh. I hope I'm-
 
-[02:37:57] Art Bell:  
-He
+[02:37:40] John Draper:  
+I'll be looking for your email tomorrow when I check in.
 
-[02:37:59] Caller 28 (Commander Keyboard):  
-Has been promoted. And Art, I did go up to your web page. I couldn't access your web page on AOL and tried chatting with people briefly in the Grassy Knoll. Got off of AOL and went on. I have five different servers.
+[02:37:42] Caller 28 (Commander Keyboard):  
+Yeah, I hope I'm one of your 20 people that can sign up for your internet service guide and web page construction. Deep.
+
+[02:37:50] John Draper:  
+Yeah, good. Well, that's cool.
+
+[02:37:53] Caller 28 (Commander Keyboard):  
+So anyway, Captain, I feel that you're more of a Colonel now than a Captain.
+
+[02:37:58] John Draper:  
+See, I've been promoted.
+
+[02:38:01] Caller 28 (Commander Keyboard):  
+And Art, I did go up to your web page. I couldn't access your web page on AOL.
+
+[02:38:07] Art Bell:  
+Uh-huh.
+
+[02:38:07] Caller 28 (Commander Keyboard):  
+And tried chatting with people briefly in the Grassy Knoll. Got off of AOL and went on. I have five different servers.
 
 [02:38:17] Art Bell:  
 Lucky you.
@@ -4237,10 +4429,16 @@ Well, I don't think I'd go that far.
 I don't know. It gives you a lot of peace and quiet, though.
 
 [02:45:55] Art Bell:  
-Well, it does. That's true. And if that's what you want, then then, sir, that is certainly well. Hold
+Well, it does. That's true. And if that's what you want, then then, sir, that is certainly well-
 
 [02:46:01] John Draper:  
-On, the phone just cut off. It did. Yeah, it's okay now. I didn't hear what he said. Can you repeat that, please?
+Hold on a minute, the phone just cut off.
+
+[02:46:03] Art Bell:  
+It did?
+
+[02:46:04] John Draper:  
+Yeah, it's okay now. I didn't hear what he said. Can you repeat that, please?
 
 [02:46:07] Art Bell:  
 No, he was just saying that as far as he was concerned, having no telephone, having no computer, having no electronics gives him peace of mind, and I understand that.
@@ -4252,10 +4450,10 @@ Well, let me tell you something about that. Just recently, I went to a rainbow g
 Yes.
 
 [02:46:27] John Draper:  
-And I was without a computer and a phone for a week. loved every minute of
+And I was without a computer and a phone for a week. Loved every minute of it.
 
 [02:46:30] Art Bell:  
-It. Really?
+Really?
 
 [02:46:31] John Draper:  
 Yeah. But when I got back, I checked my mail.
@@ -4335,11 +4533,14 @@ No, I agree. I agree.
 [02:48:19] Art Bell:  
 All right. West of the Rockies, you're on the air with Captain Crunch. Hello.
 
-[02:48:23] John Draper:  
-Yeah, Captain Crunch. Forget
+[02:48:23] Caller 31 (the Economist):  
+Yeah, Captain Crunch.
 
-[02:48:27] Caller 31 (the Economist):  
-About the. This is four hundred eight. The Economist. Forget about the commercial or forget about the phone company. What's about what about the commercial applications in terms of bypass systems, i.e. ISDN. Okay. I that's a
+[02:48:24] John Draper:  
+Yeah.
+
+[02:48:24] Caller 31 (the Economist):  
+Forget about the- This is four hundred eight. The Economist. Forget about the commercial or forget about the phone company. What's about what about the commercial applications in terms of bypass systems, i.e. ISDN. Okay. I that's a
 
 [02:48:41] Art Bell:  
 Subject we haven't even touched. Well, here's something I'd
@@ -4393,13 +4594,13 @@ Ah, well, you know, I think we're getting a little bit too carried away with thi
 That's a really good question.
 
 [02:51:03] Caller 33:  
-You know, I went to the gas station the other day, and from the time it took me to pay for my gas to get to the register, the register went down. Well, actually, it's not a register; it's a computer screen. And the lady said she couldn't take my money because she couldn't punch the your finger on the computer screen there to. I
+You know, I went to the gas station the other day, and from the time it took me to pay for my gas to get to the register, the register went down. Well, actually, it's not a register; it's a computer screen. And the lady said she couldn't take my money because she couldn't punch the your finger on the computer screen there to-
 
 [02:51:19] Art Bell:  
-Hear
+I hear you.
 
 [02:51:19] Caller 33:  
-You. I mean, yeah.
+I mean, yeah.
 
 [02:51:21] John Draper:  
 Well, that's why I went to the Rainbow Gathering.
@@ -4650,30 +4851,42 @@ There are a lot of long distance companies now. In fact, if you get onto my webs
 All right. Listen, this is probably the longest phone call you've had.
 
 [03:02:27] John Draper:  
-Been a long time. Yeah, my ears have been on here now. How long? Have you had guests on this long?
+Been a long time. Yeah, my ear hurts. I've been on here now for how long? Have you had guests on this long?
 
 [03:02:33] Art Bell:  
-Oh yeah, sure, sure. Okay. Yeah, this is. Listen, this is not like other talk shows. And I'll just leave it there. It's not like other talk shows. East of the Rockies, you're on the air with Captain
+Oh yeah, sure, sure.
 
-[03:02:42] Caller 37:  
-Crunch. Hello. Thank you. Oklahoma City here. Yes, sir. About 30 years ago, I had a problem with the phone company with the telephone call that took place on an
+[03:02:34] John Draper:  
+Okay.
+
+[03:02:35] Art Bell:  
+Yeah, this is- Listen, this is not like other talk shows. And I'll just leave it there. It's not like other talk shows. East of the Rockies, you're on the air with Captain Crunch. Hello.
+
+[03:02:44] Caller 37:  
+Thank you. Oklahoma City here.
+
+[03:02:46] Art Bell:  
+Yes, sir.
+
+[03:02:46] Caller 37:  
+About 30 years ago, I had a problem with the phone company with the telephone call that took place on an
 
 [03:02:53] Art Bell:  
 Old rotary phone.
 
 [03:02:54] Caller 37:  
-I had called my wife, and the phone-they never picked it up off the cradle, but the line opened up, and I was able to hear everything that was going on inside the house. And I listened long enough until I finally, you know, I hung up and called back and could tell them what was being said. And my question is about the phone company's ability to say just to eavesdrop. Okay,
+I had called my wife, and the phone-they never picked it up off the cradle, but the line opened up, and I was able to hear everything that was going on inside the house. And I listened long enough until I finally, you know, I hung up and called back and could tell them what was being said. And my question is about the phone company's ability to say just to eavesdrop-
 
 [03:03:16] Art Bell:  
-Yeah, we covered that one already, Captain. It is not possible, is it?
+Okay, yeah, we covered that one already, Captain. It is not possible, is it?
 
-[03:03:21] Caller 37:  
+[03:03:21] John Draper:  
 Well,
 
 [03:03:23] Art Bell:  
-Hope
+I hope.
 
-[03:03:23] Caller 37:  
+[03:03:23] John Draper:  
 That depends on whether that phone you're using has been modified.
 
 [03:03:29] Art Bell:  
@@ -4746,22 +4959,28 @@ I'm another one of six oh two for right now. I'm a private citizen. Two years, w
 I'd like to know how you found out. Yes.
 
 [03:07:13] Caller 40:  
-Well, remember you were saying sometimes when you pick up the phone, someone's on
+Well, remember you were saying sometimes when you pick up the phone, someone's on it?
 
-[03:07:18] John Draper:  
-It. Yep.
+[03:07:18] Art Bell:  
+Yep.
 
 [03:07:18] Caller 40:  
-Well, in '94, I've been fighting this since '93. U.S. West came out did a complete overhaul of my telephone system. This is when my troubles started. Okay,
+Well, in '94, I've been fighting this since '93. U.S. West came out did a complete overhaul of my telephone system. This is when my troubles started.
 
 [03:07:29] Art Bell:  
-But we don't have time for
+Okay, well, we don't have time for the whole-
 
-[03:07:29] Caller 40:  
-Who was hacking my line moved out of a house in the neighborhood, forgot to take the equipment along. So when I was on the phone, the new owner was Irene. What are you doing on my line? So we
+[03:07:30] Caller 40:  
+Oh, anyway, the party who was hacking my line moved out of a house in the neighborhood,
+
+[03:07:36] Art Bell:  
+Mm-hmm.
+
+[03:07:36] Caller 40:  
+Forgot to take the equipment along. So when I was on the phone, the new owner was irate. "What are you doing on my line?" So we were told to-
 
 [03:07:45] John Draper:  
-Were told. Oh, do you know what happened?
+Oh, do you know what happened?
 
 [03:07:47] Caller 40:  
 Yeah, tell me.
@@ -4956,16 +5175,31 @@ So how you doing?
 Fine.
 
 [03:11:47] Caller 43:  
-I. My neighbor told me that he had heard that you can actually view someone sitting there watching TV if your TV set is on. That that technology is possible. Has Captain Crunch heard of that? No, I've not heard of that. I don't think it's possible. I'll
+I. My neighbor told me that he had heard that you can actually view someone sitting there watching TV if your TV set is on. That that technology is possible. Has Captain Crunch heard of that?
+
+[03:12:03] John Draper:  
+No, I've not heard of that, and I don't think it's possible.
 
 [03:12:06] Art Bell:  
-Tell you what is possible, though. Thank you, caller. We have now video. I've got a camera sitting right here in front of me, Captain. Huh? And we've got a software program.
+I'll tell you what is possible, though. Thank you, caller. We have now video. I've got a camera sitting right here in front of me, Captain.
+
+[03:12:16] John Draper:  
+Huh?
+
+[03:12:16] Art Bell:  
+And we've got a software program.
 
 [03:12:18] John Draper:  
 Yes. See you. See me.
 
 [03:12:19] Art Bell:  
-No, no, no. It's a different version running up like 17 frames per second of moving video in color with sound. And I've got it here now.
+No, no.
+
+[03:12:20] John Draper:  
+Oh.
+
+[03:12:20] Art Bell:  
+No. It's a different version running up like 17 frames per second of moving video in color with sound. And I've got it here now.
 
 [03:12:30] John Draper:  
 Yeah, well, what bandwidth?
