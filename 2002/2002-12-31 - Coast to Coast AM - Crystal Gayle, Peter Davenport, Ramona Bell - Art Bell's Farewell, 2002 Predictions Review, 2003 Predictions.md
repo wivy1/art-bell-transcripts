@@ -1345,7 +1345,7 @@ Yep.
 That sounds like more than just a prediction. I think so.
 
 [02:03:59] Caller 22 (Garrett):  
-I'd like to say good night to all to everyone. Farewell to you and all your listeners from around the world and across the internet. And Art, thanks for the ride.
+I'd like to say good night to all to everyone. Farewell to you and all your listeners from around the world and across the internet. And, Art, thanks for the ride.
 
 [02:04:08] Art Bell:  
 Take care, my friend.

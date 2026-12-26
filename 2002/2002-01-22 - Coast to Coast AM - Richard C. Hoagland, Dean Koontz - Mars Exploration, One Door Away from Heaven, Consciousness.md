@@ -947,7 +947,7 @@ But of course, if the future is out there, it's ahead of us. And if you take the
 Caller?
 
 [02:29:14] Caller 2:  
-Yes. That's fascinating. That was the only question I had. And Art, I haven't heard Lee Hazlewood, Nancy Sinatra. Did I join you too late?
+Yes. That's fascinating. That was the only question I had. And, Art, I haven't heard Lee Hazlewood, Nancy Sinatra. Did I join you too late?
 
 [02:29:23] Art Bell:  
 Lee Hazlewood, yes, you did. Lee Hazlewood was on the air with his son a few days ago.

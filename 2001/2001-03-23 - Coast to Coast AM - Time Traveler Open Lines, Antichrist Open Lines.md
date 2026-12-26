@@ -1975,13 +1975,13 @@ I'm going to step outside with the dogs for so I can speak a little louder.
 All right. Thank you for that.
 
 [01:34:25] Caller 15:  
-And Art, I do listen to you mainly on KDWN 720, and that's a station you know quite well.
+And, Art, I do listen to you mainly on KDWN 720, and that's a station you know quite well.
 
 [01:34:32] Art Bell:  
 Of course, I know KDWN, 50,000 watts, 720, Las Vegas, where my butt sat for about a decade.
 
 [01:34:39] Caller 15:  
-And Art, KFI 640. I'm an L.A. guy, but also 1560. You know that station, KNZR.
+And, Art, KFI 640. I'm an L.A. guy, but also 1560. You know that station, KNZR.
 
 [01:34:48] Art Bell:  
 Yeah, it's from Bakersfield. Yeah, Bakersfield, obviously. Big signal, 10,000 watts, but it goes north and south like a bandit.
@@ -2047,7 +2047,7 @@ Oh yeah, absolutely, too tight sometimes. But-
 That's how our streets are clean. It used to be that way in Las Vegas, you know. When you come out to Pahrump and mess around, boy, that dog sounds mean. When you come out here and mess around, they're on you like flies on. Well, you know.
 
 [01:37:02] Caller 15:  
-Yes, I'll agree with that. And Art, I was returning back. I was driving my friend back, and I decided to stop at Emigrant Pass. That's between that's near between Tecopa Hot Springs, coming into Nevada, and I was going to pick some decorative rocks, some large ones I couldn't lift a single person. And at that particular location, which you might be familiar with,
+Yes, I'll agree with that. And, Art, I was returning back. I was driving my friend back, and I decided to stop at Emigrant Pass. That's between that's near between Tecopa Hot Springs, coming into Nevada, and I was going to pick some decorative rocks, some large ones I couldn't lift a single person. And at that particular location, which you might be familiar with,
 
 [01:37:30] Art Bell:  
 I know. Yeah, you can't miss it. The turnoff is right as you're going to Las Vegas. So yes, I know where it is.

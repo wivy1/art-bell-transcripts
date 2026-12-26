@@ -678,7 +678,7 @@ Well, you know, you were taking the part of NASA spokesman before we went to bre
 NASA guy, yeah.
 
 [01:14:05] Don Ecker:  
-And Art, I wanted to tell you and the audience also that a year ago, this past October, UPN out here in Los Angeles over a period of five or six weeks shot a series of special reports taking a look at various aspects of the UFO phenomenon. One of the episodes that they did, I was featured in it with my lunar research that I'm conducting right now.
+And, Art, I wanted to tell you and the audience also that a year ago, this past October, UPN out here in Los Angeles over a period of five or six weeks shot a series of special reports taking a look at various aspects of the UFO phenomenon. One of the episodes that they did, I was featured in it with my lunar research that I'm conducting right now.
 
 [01:14:35] Art Bell:  
 Yes.

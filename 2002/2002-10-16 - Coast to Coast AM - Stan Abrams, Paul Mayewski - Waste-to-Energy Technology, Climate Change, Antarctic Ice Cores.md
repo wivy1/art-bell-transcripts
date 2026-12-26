@@ -263,7 +263,7 @@ Well, they probably did come up with it.
 Look at our workers, little parasites with those lights on and using and the factory and probably their homes nearby. Bunch of parasites.
 
 [00:20:09] Stan Abrams:  
-There you go. But the grid will buy this. And Art, in Nevada, your state of Nevada, which I want to call our state too because we're going to have a major investment there, is got a green power law, and they give special credits to people that produce green power. And this is considered green power on the basis that we're taking a waste stream and making it into energy.
+There you go. But the grid will buy this. And, Art, in Nevada, your state of Nevada, which I want to call our state too because we're going to have a major investment there, is got a green power law, and they give special credits to people that produce green power. And this is considered green power on the basis that we're taking a waste stream and making it into energy.
 
 [00:20:30] Art Bell:  
 Oh, there's no-it's very, very, very, very green.
@@ -341,7 +341,7 @@ We have a process that has been around now for probably 20 years. That they sepa
 Wow!
 
 [00:28:30] Stan Abrams:  
-And the rest, and the best part of that is, there's about 30% of it is recyclable, and then another 15% or 20% is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two thirds of our landfills in this country.
+And the rest, and the best part of that is, there's about 30% of it is recyclable, and then another 15% or 20% is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And, Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two thirds of our landfills in this country.
 
 [00:28:52] Art Bell:  
 Yeah, I know we've got a problem there. I and you're telling me over half of the garbage they pick up from my house could be combusted and turned into electricity.
@@ -377,7 +377,7 @@ That's correct. And the EPA has gotten smart over the last 30 years, and they've
 And you're saying you can clearly, you can do it.
 
 [00:30:49] Stan Abrams:  
-Yeah, we can do it, and we can, and we've proven we can do it. And Art, it has to be done in order to help save some of these waste streams and turn them into good productive things instead of trying to find more landfills that we're not going to find.
+Yeah, we can do it, and we can, and we've proven we can do it. And, Art, it has to be done in order to help save some of these waste streams and turn them into good productive things instead of trying to find more landfills that we're not going to find.
 
 [00:31:02] Art Bell:  
 Do the grid people, and I'll just use that all-encompassing phrase. Do the grid people care how you get your power?

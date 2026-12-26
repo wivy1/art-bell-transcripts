@@ -2789,7 +2789,7 @@ Right, it's Skyfish at `pacbell.net`.
 Yes, sir.
 
 [02:44:53] Caller 9 (Jerry):  
-All right, I got you. And Art, appreciate your show, buddy.
+All right, I got you. And, Art, appreciate your show, buddy.
 
 [02:44:56] Art Bell:  
 All right, thank you very much for calling. Take care.

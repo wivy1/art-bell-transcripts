@@ -869,7 +869,7 @@ This is my life. This is my life. This is my life.
 End of my life, clear as can be.
 
 [01:03:12] Brendan Cook:  
-And Art, one thing to notice. Did you happen to notice the weird cadence of the voice itself?
+And, Art, one thing to notice. Did you happen to notice the weird cadence of the voice itself?
 
 [01:03:19] Art Bell:  
 Yes, I did.

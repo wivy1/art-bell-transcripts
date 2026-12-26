@@ -910,7 +910,7 @@ Meier in November of 1996, Meier stated that there's two small planetary bodies 
 Well, count me as impressed. If all of that is true,
 
 [01:21:35] Michael Horn:  
-Well, I'm going to jump for a second. We'll come back. But Art, I think you may still have the book And Yet They Fly on pages 347 and 348 of that book are six specific prophetic or predicted events by Meier, which have all come true. So what I'm going to tell you is what those events were.
+Well, I'm going to jump for a second. We'll come back. But, Art, I think you may still have the book And Yet They Fly on pages 347 and 348 of that book are six specific prophetic or predicted events by Meier, which have all come true. So what I'm going to tell you is what those events were.
 
 [01:21:58] Art Bell:  
 Yes, please.

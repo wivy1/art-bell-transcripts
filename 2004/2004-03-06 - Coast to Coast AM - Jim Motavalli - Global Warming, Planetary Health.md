@@ -613,7 +613,7 @@ But even with a number of nations endorsing the treaty, the actual carbon dioxid
 Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and semis going back and forth, and the air would make our air look pristine. It was awful.
 
 [00:58:30] Jim Motavalli:  
-And Art, it's interesting to point out that their air is that bad without private cars. But now they're switching to. In Shanghai, they've actually banned bicycles in the central city.
+And, Art, it's interesting to point out that their air is that bad without private cars. But now they're switching to. In Shanghai, they've actually banned bicycles in the central city.
 
 [00:58:40] Art Bell:  
 Really?

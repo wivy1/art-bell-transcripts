@@ -2807,7 +2807,7 @@ Yeah. Well, my wife's has Norwegian ancestry, and I think we've almost reached t
 All right. Listen, my friend. Thank you so much for calling, and please call again.
 
 [03:30:56] Caller 18 (George):  
-Oh, I sure will. And Art, thanks for the great work and keeping me sane around here. I just love listening to program every day. It's on.
+Oh, I sure will. And, Art, thanks for the great work and keeping me sane around here. I just love listening to program every day. It's on.
 
 [03:31:04] Art Bell:  
 Good morning to you.

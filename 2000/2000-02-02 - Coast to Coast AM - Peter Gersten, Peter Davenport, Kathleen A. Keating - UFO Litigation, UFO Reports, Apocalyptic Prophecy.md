@@ -2951,7 +2951,7 @@ And it's that serious.
 Yes, we are at the final
 
 [02:48:27] Caller 12 (Gabriel):  
-Cross. Every little deed, the fallen angel Lucifer knows about everything about a man. He has full aegis, and any little defect that you have, you must pay attention to it. And if you don't, then you know about purgatory. But you have to be awfully, awfully saintly to be there. You can be prayed out by the saints and by others here now, by the church militant. And I just pray to God every day and do my rosary, Kathleen. And Art, I'll tell you something. You've got a wonderful show, and I think you're thinking about this very sincerely inside your heart. And you ought to look into this.
+Cross. Every little deed, the fallen angel Lucifer knows about everything about a man. He has full aegis, and any little defect that you have, you must pay attention to it. And if you don't, then you know about purgatory. But you have to be awfully, awfully saintly to be there. You can be prayed out by the saints and by others here now, by the church militant. And I just pray to God every day and do my rosary, Kathleen. And, Art, I'll tell you something. You've got a wonderful show, and I think you're thinking about this very sincerely inside your heart. And you ought to look into this.
 
 [02:49:17] Art Bell:  
 I think about it all the time, sir.
@@ -3250,7 +3250,7 @@ And that is just the point that I wanted to call. And
 That's going to leave an awful lot of people outside the door.
 
 [03:02:33] Kathleen A. Keating:  
-But Art, we're all going to be given that opportunity to see. That's why He is the door, so that we have a chance to choose. And it includes the Jews and the Muslims and the atheists. Everybody's going to have, hey, maybe we got it wrong, or let's let's look at what's going to happen here.
+But, Art, we're all going to be given that opportunity to see. That's why He is the door, so that we have a chance to choose. And it includes the Jews and the Muslims and the atheists. Everybody's going to have, hey, maybe we got it wrong, or let's let's look at what's going to happen here.
 
 [03:02:49] Kathleen A. Keating:  
 God doesn't want anybody to go to hell, no matter what the denomination is.

@@ -2582,7 +2582,7 @@ Okay.
 So I'm not going to. I'll just get in trouble. I you know, let's leave it here and see what people have to say about what you just said.
 
 [02:18:01] Caller 16 (Jerome):  
-And Art, I will fill in one more clue for you.
+And, Art, I will fill in one more clue for you.
 
 [02:18:04] Art Bell:  
 One more.

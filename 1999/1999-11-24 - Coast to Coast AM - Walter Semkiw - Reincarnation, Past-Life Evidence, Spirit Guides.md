@@ -1791,7 +1791,7 @@ Oh yeah, you can get it through our website, and that's financially, you know, b
 I've got you.
 
 [02:28:29] Walter Semkiw:  
-And Art, I really want to thank you for the opportunity. It's been-I'm very, very grateful.
+And, Art, I really want to thank you for the opportunity. It's been-I'm very, very grateful.
 
 [02:28:33] Art Bell:  
 Well, thank you, and I hope you got to get out most of what you wanted to get out.

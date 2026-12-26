@@ -3801,7 +3801,7 @@ Licensed private investigator.
 Combination.
 
 [03:28:22] Caller 30:  
-And Art, you're one of the very few people in the world that I can actually feel a sense of kinship to, and I wanted to ask you that, you know, when you were you know I'm 28. When you were younger, did you feel a sense of purpose or a sense of greatness that you were going to do something important in your life? Did you ever feel that?
+And, Art, you're one of the very few people in the world that I can actually feel a sense of kinship to, and I wanted to ask you that, you know, when you were you know I'm 28. When you were younger, did you feel a sense of purpose or a sense of greatness that you were going to do something important in your life? Did you ever feel that?
 
 [03:28:41] Art Bell:  
 No. No. No. I mean, I always thought that I should achieve something like that and hoped that I would, but I never felt you know. If you're asking me, did I feel destiny pulling on me? Yeah. Yeah.

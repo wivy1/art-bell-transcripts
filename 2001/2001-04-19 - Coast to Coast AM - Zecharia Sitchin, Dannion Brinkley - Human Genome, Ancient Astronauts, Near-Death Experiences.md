@@ -3503,7 +3503,7 @@ Yep, and `dannion.com`,
 And, of course, your website at `dannion.com`. All right, my friend, we have done it. You made it all the way through.
 
 [03:29:42] Dannion Brinkley:  
-Art, thanks. And next week is National Volunteer Week, so everybody volunteer and help someone. And Art, thanks, and have me back sometime.
+Art, thanks. And next week is National Volunteer Week, so everybody volunteer and help someone. And, Art, thanks, and have me back sometime.
 
 [03:29:51] Art Bell:  
 Say good night, Dan.

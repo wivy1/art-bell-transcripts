@@ -1946,7 +1946,7 @@ Oh, I'm sorry. I didn't realize I was on. This is Nancy in Hawaii.
 Yes.
 
 [01:48:08] Caller 18 (Nancy):  
-And Art, I'd like to tell you why you like music. Is because they had an article in the paper this week that says shows a place in your brain that it changes and it's really good for you.
+And, Art, I'd like to tell you why you like music. Is because they had an article in the paper this week that says shows a place in your brain that it changes and it's really good for you.
 
 [01:48:16] Art Bell:  
 Oh, I have no doubt about it.

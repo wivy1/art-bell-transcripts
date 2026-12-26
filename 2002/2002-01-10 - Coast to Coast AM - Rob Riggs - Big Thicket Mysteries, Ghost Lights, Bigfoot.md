@@ -1478,7 +1478,7 @@ Okay, my email address is crriggs. And crriggs at tx austin texas dot net.
 Wait a minute,
 
 [01:33:06] Rob Riggs:  
-And Art, I've had over 50 emails since you posted the promo on your website, even before coming on the air.
+And, Art, I've had over 50 emails since you posted the promo on your website, even before coming on the air.
 
 [01:33:14] Art Bell:  
 Okay, C-R Riggs, R-I-G-G-S, at Austin T-X, as in Texas, dot net.

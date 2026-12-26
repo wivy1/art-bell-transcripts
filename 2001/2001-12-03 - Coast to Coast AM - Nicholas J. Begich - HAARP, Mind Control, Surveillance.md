@@ -302,7 +302,7 @@ Yeah, but I'd rather, you know, for that kind of money, 3,000 bucks. And I've he
 Yeah, I don't know that it justifies the hype that came before it.
 
 [00:27:39] Caller 7 (Gary):  
-But Art, there is a device that would be revolutionary. I think I heard you musing. I think it was Friday when open lines you were talking about? You wished you had a magic hovering carpet that would hover silently through the air.
+But, Art, there is a device that would be revolutionary. I think I heard you musing. I think it was Friday when open lines you were talking about? You wished you had a magic hovering carpet that would hover silently through the air.
 
 [00:27:49] Art Bell:  
 Well, a magic carpet is what I wanted when I was seven. Well, now what I want is an anti-grav type device of some sort that yes would hover.

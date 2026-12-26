@@ -3274,7 +3274,7 @@ That's a good point.
 And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the real help of everybody to do it because we've got the goods. Indeed. We have the goods tonight.
 
 [02:40:41] Caller 14 (Gary, Mars Revealer):  
-Indeed, and the Martian revelation, you know, here in Central East Florida, is you know here to help do that. And thank you, Richard, for your support. And Art, it's certainly nice talking to you again.
+Indeed, and the Martian revelation, you know, here in Central East Florida, is you know here to help do that. And thank you, Richard, for your support. And, Art, it's certainly nice talking to you again.
 
 [02:40:53] Art Bell:  
 Good to talk to you, sir.

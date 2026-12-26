@@ -422,7 +422,7 @@ I know you want to throw these things out.
 I know.
 
 [00:35:52] Caller 7 (Jim):  
-But Art, have you ever thought about having on David J. Smith?
+But, Art, have you ever thought about having on David J. Smith?
 
 [00:35:58] Art Bell:  
 No, because I don't know who he is.

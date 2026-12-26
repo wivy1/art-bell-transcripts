@@ -3376,7 +3376,7 @@ That's the feeling that I had.
 It's knowledge that's locked in the subconscious mind that you released during the experience. I feel.
 
 [02:47:35] Caller 16 (Larry):  
-I see. And Art, I had a quick comment. Have you noticed that your out-of-body experiences always seem to happen out of town in some major city?
+I see. And, Art, I had a quick comment. Have you noticed that your out-of-body experiences always seem to happen out of town in some major city?
 
 [02:47:43] Art Bell:  
 Yes. Yes, I have noticed that, and thank you. And you know what I attributed to was that number one, I was on vacation; routine was broken. Number two, I wasn't home, as you point out. I was in a very different place. I mean, good lord, I had just come over, you know, at twice the speed of sound on the Concorde, and there I was in Paris, France, in bed. In you don't get any more unfamiliar than that, and that's when it happened. So

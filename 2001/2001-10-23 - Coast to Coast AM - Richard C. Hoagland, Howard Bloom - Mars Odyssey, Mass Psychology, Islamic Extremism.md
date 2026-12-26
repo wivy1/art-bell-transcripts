@@ -1743,7 +1743,7 @@ Okay, what did he say then?
 He said that it would be his view that it would be best to capture Bin Laden, put him on trial as a civilized nation would, and then put him away for the rest of his natural life. That's what. That's what he said.
 
 [02:38:44] Caller 2:  
-But Art, I think we're facing anger in America that you can't quell. It's you're not gonna.
+But, Art, I think we're facing anger in America that you can't quell. It's you're not gonna.
 
 [02:38:49] Art Bell:  
 Well, I said that. I said bloodlust.

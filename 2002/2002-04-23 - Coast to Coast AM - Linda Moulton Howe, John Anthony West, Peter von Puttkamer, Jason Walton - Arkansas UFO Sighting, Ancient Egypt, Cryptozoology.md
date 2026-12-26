@@ -449,7 +449,7 @@ That's right.
 And that that they're after they're talking about all these gold mummies, but according to Dannion, now maybe you can knock this rumor down. But these gold mummies, he says, are kind of a distraction that they're providing in Egypt right now because there's something a lot more interesting going on. Is that true?
 
 [00:34:41] John Anthony West:  
-Well, in my view, it is yes, because this is just another, this is more standard Egyptology in a sense. But Art, can I just say that Linda didn't give out the that website for the our virtual video things. You just gave out mine. Can I put it in here?
+Well, in my view, it is yes, because this is just another, this is more standard Egyptology in a sense. But, Art, can I just say that Linda didn't give out the that website for the our virtual video things. You just gave out mine. Can I put it in here?
 
 [00:34:58] Art Bell:  
 Oh yes.

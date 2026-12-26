@@ -320,7 +320,7 @@ And why is that memory only in 18% of the patients that you studied?
 I don't know. I don't know. I can always say why is that? There are still a lot of people who don't have an experience, but it is for me. It's even a wonder that it happens, and I cannot explain it. It's a miracle. I mean, it's a miracle that it happens because I cannot explain it.
 
 [00:37:43] Linda Moulton Howe:  
-And Art, he tried to get funding for this over 12 years. Dr. van Lommel and all of the people who worked on this extremely important research ended up having to do it all as a labor of love.
+And, Art, he tried to get funding for this over 12 years. Dr. van Lommel and all of the people who worked on this extremely important research ended up having to do it all as a labor of love.
 
 [00:38:00] Art Bell:  
 Really?

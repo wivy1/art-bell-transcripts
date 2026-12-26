@@ -1220,7 +1220,7 @@ And you can put it up on the website as an example if you like.
 Love to. Send it along.
 
 [01:53:09] Caller 9 (Joy):  
-I'll do that. And Art, we missed you so much. It's so good to have you back.
+I'll do that. And, Art, we missed you so much. It's so good to have you back.
 
 [01:53:15] Art Bell:  
 Thank you very much. Take care. That's it. She's got it. Once again, if you want to know who your representative is, easy way to find out: telephone number, and you give them the zip code. They give you the name and address. And maybe this is one time you really should just say, "Oh, what the hell? I'm going to write a letter. I'm really going to do it. Let's see what happens." If everybody listening to me did that, it would happen. There are millions of you. I try not think about that. It makes me gives me the nervous factor, so I rarely think about it. But there are millions of you out there. And if you just said, "Ah, you know, what the hell? I'm really going to try this." That's what it takes. It takes a massive. Okay, all right. What the heck? Let's give it a try. All you've got to do is call this number: area code 202-224-3121. If you don't know who your representative is, they will tell you. 202-224-3121, and write that letter. And if enough of you did that, we'd be there. It would be over. I mean, that would be so much pressure. Millions of letters would be so much pressure. It would be over. There would be hearings, open hearings. East of the Rockies, you're on the air.

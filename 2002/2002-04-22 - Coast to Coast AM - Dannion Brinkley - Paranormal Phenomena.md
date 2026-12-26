@@ -1125,7 +1125,7 @@ I didn't go to hell. Ain't no, there's no one listening to this radio show that'
 Well,
 
 [01:17:35] Dannion Brinkley:  
-And I had to look at it brutally. But art, no matter what, the near-death experience brings back from that side of the world a living system that can be used on this side of the world to prove it or not prove it, or yet to accomplish how to achieve what you want in your life because the system was there and in place. We have to get past being afraid, because you'll be amazed at how much good you've done. People have to be amazed. You choose to come here, and you're chosen to come here, and you will not fail what you were chosen to come here to accomplish.
+And I had to look at it brutally. But, Art, no matter what, the near-death experience brings back from that side of the world a living system that can be used on this side of the world to prove it or not prove it, or yet to accomplish how to achieve what you want in your life because the system was there and in place. We have to get past being afraid, because you'll be amazed at how much good you've done. People have to be amazed. You choose to come here, and you're chosen to come here, and you will not fail what you were chosen to come here to accomplish.
 
 [01:18:14] Art Bell:  
 Well, I hope. Look-

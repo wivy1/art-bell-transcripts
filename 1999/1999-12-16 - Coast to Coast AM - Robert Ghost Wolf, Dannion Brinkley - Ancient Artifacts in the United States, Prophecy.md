@@ -575,7 +575,7 @@ Can I plug mine first, Art?
 Yes, sir.
 
 [00:33:18] Dannion Brinkley:  
-Speaking of Christmas, this ad that you did, I'd like to ask everybody who listens to Art Bell, champions, to send a Christmas card to a veteran. Because Art, I got up from the dead that last time because of the prayers of your people, and you turning out and helping me, and I live to see a chance at these three sites and what it is, and where we sit this day, that in the physical world, human divisions and the stuff that I've been through, comes true. So, for veterans, compassion and action, and taking that prayer system that they used to help me, which I know prayer works, and in divine grace, definition of those two words, please send a Christmas card to a veteran. I mean, they deserve to know that. That's my.
+Speaking of Christmas, this ad that you did, I'd like to ask everybody who listens to Art Bell, champions, to send a Christmas card to a veteran. Because, Art, I got up from the dead that last time because of the prayers of your people, and you turning out and helping me, and I live to see a chance at these three sites and what it is, and where we sit this day, that in the physical world, human divisions and the stuff that I've been through, comes true. So, for veterans, compassion and action, and taking that prayer system that they used to help me, which I know prayer works, and in divine grace, definition of those two words, please send a Christmas card to a veteran. I mean, they deserve to know that. That's my.
 
 [00:34:11] Art Bell:  
 I think they knew prayer worked then too.

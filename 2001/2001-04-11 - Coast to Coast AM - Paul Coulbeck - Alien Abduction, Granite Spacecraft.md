@@ -3548,7 +3548,7 @@ Well-
 Could be.
 
 [03:23:00] Caller 20 (Bob):  
-What I wanted to say is that we, after I received that, I started thinking about ways of doing things with magnetics that didn't quite fall along the lines of what he was doing, but maybe using that as a turning it into an electrical problem and then transmitting with it. And Art, I believe I talked to you a couple of years ago when you had Wayne Green on about that magnetic wave antenna.
+What I wanted to say is that we, after I received that, I started thinking about ways of doing things with magnetics that didn't quite fall along the lines of what he was doing, but maybe using that as a turning it into an electrical problem and then transmitting with it. And, Art, I believe I talked to you a couple of years ago when you had Wayne Green on about that magnetic wave antenna.
 
 [03:23:35] Art Bell:  
 Oh yeah, yeah, I recall very well. Yes, of course. Wayne would come back and tell that story, and I'm sure he will.

@@ -1355,7 +1355,7 @@ Well, if some of the chemical agents, and we've pretty much talked about biologi
 Boy, you know the Cold War sure does. I mean, they really are the good old days now when we thought we'd blow each other to hell and back with nuclear weapons. Those were really the good old days because everybody knew that it would be suicidal. The entire world would get poisoned, and it held us all back. Now we don't have that kind of enemy. We've got a new enemy, and surely a new kind of threat that's much worse than the cold. At least in the Cold War years, you knew everybody blow everybody to hell. Now, I guess maybe we have to consider a warning of the kind you were talking about. Wildcard line, you are on the air with Steve Quayle.
 
 [02:30:15] Caller 15:  
-Hi, good morning, Art, and good morning, Steve. And Art, you are right. You are not going to get this information anywhere, and I thank God that both of you guys are just bringing the information forward without trying to make us feel better. And I know you are going to get probably tons of email and criticism saying you two guys are you know hysterical.
+Hi, good morning, Art, and good morning, Steve. And, Art, you are right. You are not going to get this information anywhere, and I thank God that both of you guys are just bringing the information forward without trying to make us feel better. And I know you are going to get probably tons of email and criticism saying you two guys are you know hysterical.
 
 [02:30:35] Art Bell:  
 Oh, you know, I think that. You know what? I think that might have been the case prior to September 11th. I doubt it's the case now.
@@ -1607,7 +1607,7 @@ Question I'm calling is Steve. The book in your book, do you have the detailed o
 Yeah, the book also has a section on everything from mass suits, filters, the whole nine yards.
 
 [02:43:16] Caller 20:  
-Well, great. That's what I wanted to know. I just I'm gonna just left the email. I mean, message for you to call me on so I can get order the book. And Art, I'm a new caller for you, and I enjoy the show. And thank you. Believe me, you got a lifetime fan.
+Well, great. That's what I wanted to know. I just I'm gonna just left the email. I mean, message for you to call me on so I can get order the book. And, Art, I'm a new caller for you, and I enjoy the show. And thank you. Believe me, you got a lifetime fan.
 
 [02:43:30] Art Bell:  
 All right, my friend. Thank you. Take care. East of the Rockies, you're on the air with Steve Quayle. Hello. Hi there. You were talking. Turn your radio off, please.

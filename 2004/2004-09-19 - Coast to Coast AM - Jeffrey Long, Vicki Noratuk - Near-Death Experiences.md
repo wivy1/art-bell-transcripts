@@ -716,7 +716,7 @@ You know, let's talk about that specific example because that's often used. The 
 Yes.
 
 [00:52:49] Jeffrey Long:  
-But Art, when you talk to these people that have had a near-death experience, that's really not what they're describing. It's not at all unusual for near-death experiencers to describe tunnels where there's other beings with them. They're talking. They see multiple colors or patterns within the tunnel. They're moving very, very rapidly. There can be a whole host of other visual and even auditory stimuli during their travel down the tunnel. You know, even if you, even if the skeptics are correct that theoretically you could have an illusion of a light getting brighter and brighter, that has nothing to do with what the great majority of near-death experiencers describe.
+But, Art, when you talk to these people that have had a near-death experience, that's really not what they're describing. It's not at all unusual for near-death experiencers to describe tunnels where there's other beings with them. They're talking. They see multiple colors or patterns within the tunnel. They're moving very, very rapidly. There can be a whole host of other visual and even auditory stimuli during their travel down the tunnel. You know, even if you, even if the skeptics are correct that theoretically you could have an illusion of a light getting brighter and brighter, that has nothing to do with what the great majority of near-death experiencers describe.
 
 [00:53:28] Art Bell:  
 Well, if we're really hard-nosed here, doctor, what percentage of people who come close to death or physically actually die on operating tables or at accident scenes and that sort of thing, what percentage actually report near-death experiences?
@@ -2171,7 +2171,7 @@ Uh huh.
 Yet when I tried to explain that, and I have a number of times to my audience and to others, the word there are not words for it. There are not words for it, other than the best I can do. But that still doesn't describe it, and there just aren't words for it. That's all, and I guess that's what we're running into here with all of these folks.
 
 [02:43:00] Jeffrey Long:  
-Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near-death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out-of-body experience.
+Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near-death experiencers literally can't put it in words. And, Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out-of-body experience.
 
 [02:43:22] Art Bell:  
 Yes,

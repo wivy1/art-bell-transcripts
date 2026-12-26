@@ -1916,7 +1916,7 @@ Nor have I. The premise was it was a special bulletin that a group of scientists
 Well, you know what? It would be my view, again, without naming it, that they've already taken that seriously. Before Ed had ever warned of this, if they didn't take it seriously, then they're not protecting us, wouldn't you think, caller?
 
 [02:23:17] Caller 22 (Cy):  
-Absolutely, absolutely. And Art, we also share the same thing. When I was at Amarillo Air Force Base, also. And it's nice talking to both of you, gentlemen. Thank you.
+Absolutely, absolutely. And, Art, we also share the same thing. When I was at Amarillo Air Force Base, also. And it's nice talking to both of you, gentlemen. Thank you.
 
 [02:23:28] Edward A. Dames:  
 Thank you. Thank you. I have to say something, Art. I am not suggesting to anyone, nor do I support the following. This terrorist, this team, this attack team, does not have biologicals or nuclear weapons. Nor have we found yet biological or nuclear weapons in the continental United States. Period.

@@ -1703,7 +1703,7 @@ And what I would do, Art, I was in, I was following up on a very, very credible 
 How much detail is in the face?
 
 [03:20:55] Caller 8 (Jeff):  
-Well, it is NightShot, so naturally it's grainy. But Art, I was 20 feet away. I do have some of the best photo experts who specialize in the area of video forensics.
+Well, it is NightShot, so naturally it's grainy. But, Art, I was 20 feet away. I do have some of the best photo experts who specialize in the area of video forensics.
 
 [03:21:11] Art Bell:  
 And what have they said?

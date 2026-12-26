@@ -197,7 +197,7 @@ Oh, definitely.
 Men too, and the drives on all of the rest of that. I don't think it really changes. Some are successfully able to suppress it and live the life that they avowed, and in some others, right? You know,
 
 [00:33:47] Caller 3 (Lisa):  
-But Art, I don't think the problem is celibacy.
+But, Art, I don't think the problem is celibacy.
 
 [00:33:50] Art Bell:  
 Well, yeah. Well, why?

@@ -1433,7 +1433,7 @@ It's been available in bookstores on the internet.
 The typical `amazon.com` 30% off.
 
 [03:17:43] John Hogue:  
-Mm-hmm. And also, Barnes and Noble has a really nice hardback version of it. It's a very beautifully illustrated book. And also, for those of you who want a book that just gives you just a ton of prophecies and all kinds of different subjects under subject themes. 1000 for 2000 is a thousand predictions looking at this year and the coming millennium. And Art, I have time. I'd like to say how much I've enjoyed the times I've been on the show with you. I love you, and I wish you have a wonderful retirement.
+Mm-hmm. And also, Barnes and Noble has a really nice hardback version of it. It's a very beautifully illustrated book. And also, for those of you who want a book that just gives you just a ton of prophecies and all kinds of different subjects under subject themes. 1000 for 2000 is a thousand predictions looking at this year and the coming millennium. And, Art, I have time. I'd like to say how much I've enjoyed the times I've been on the show with you. I love you, and I wish you have a wonderful retirement.
 
 [03:18:20] Art Bell:  
 John, thank you. I have, of course, very much enjoyed the years that we've now been doing these things. It's been a while, hasn't it?

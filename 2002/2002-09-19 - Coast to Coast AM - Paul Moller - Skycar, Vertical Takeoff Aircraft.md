@@ -1454,7 +1454,7 @@ Fine, sir.
 Very good.
 
 [02:22:37] Caller 10 (Chuck):  
-I'm in Indiana. This is Chuck. I'm listening to you on XM. And Art, one thing for you, George and Barbara did a great job. It's great to have the master back.
+I'm in Indiana. This is Chuck. I'm listening to you on XM. And, Art, one thing for you, George and Barbara did a great job. It's great to have the master back.
 
 [02:22:50] Art Bell:  
 Thank you. What's up, sir? Would you have a question?

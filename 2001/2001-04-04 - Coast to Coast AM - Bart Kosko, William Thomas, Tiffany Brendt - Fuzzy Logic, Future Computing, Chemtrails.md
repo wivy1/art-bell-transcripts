@@ -212,7 +212,7 @@ I believe that was Will.
 Yeah, that was you, Will?
 
 [00:15:58] William Thomas:  
-I couldn't resist after Woodward and Bernstein. I guess the journalist in me has always wanted a coup as big as Watergate. And Art, we have that thanks to S.T. tonight.
+I couldn't resist after Woodward and Bernstein. I guess the journalist in me has always wanted a coup as big as Watergate. And, Art, we have that thanks to S.T. tonight.
 
 [00:16:09] Art Bell:  
 Uh huh. Well, did Tiffany call you once she had the first tape? I mean, how did this happen?

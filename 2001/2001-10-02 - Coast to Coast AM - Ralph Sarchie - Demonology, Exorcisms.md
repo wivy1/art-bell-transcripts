@@ -1423,7 +1423,7 @@ And I let him know about things that had happened with me in my life. And I was 
 As were we all. Yeah. Anyway, do you have a question?
 
 [01:51:33] Caller 11 (Jack):  
-Yes, I do. My question is, if you've been obsessed in the past, can you actually fight that off? Because Art, when I was 13 years old. I remember laying on my mom's bed, and I was raised Catholic. And I remember just coming back from Mass one Sunday. My mom went to work, my dad went to work, and I was just rolling back and forth. I was in a sweat. I might have had, I might have been sick. I don't know, but I was just asking if there was God or if there was Satan, if there was something, just come to me, let me know. And I was doing Hail Marys, the whole thing, and I kind of just went out for a minute, and I came to. I looked over there. There was a big white chair right next to my mom's bed. Right.
+Yes, I do. My question is, if you've been obsessed in the past, can you actually fight that off? Because, Art, when I was 13 years old. I remember laying on my mom's bed, and I was raised Catholic. And I remember just coming back from Mass one Sunday. My mom went to work, my dad went to work, and I was just rolling back and forth. I was in a sweat. I might have had, I might have been sick. I don't know, but I was just asking if there was God or if there was Satan, if there was something, just come to me, let me know. And I was doing Hail Marys, the whole thing, and I kind of just went out for a minute, and I came to. I looked over there. There was a big white chair right next to my mom's bed. Right.
 
 [01:52:25] Art Bell:  
 Yes.

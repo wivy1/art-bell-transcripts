@@ -1785,7 +1785,7 @@ He would be delighted to promote his product on your show.
 You think so?
 
 [02:47:54] William Thomas:  
-Oh, he's been interviewed on Fox, CNN the last three days. His phone's been ringing off the hook. But Art, they're laughing at the gentleman because they don't believe him. I can tell you, he is very serious, and he's convinced that he can do this. But his master plan, Art, is to fly over to Africa and nip the tropical depressions before they form into a hurricane. Obviously, it's much easier to wipe or erase a depression with this powder than to tackle something as big as a hurricane.
+Oh, he's been interviewed on Fox, CNN the last three days. His phone's been ringing off the hook. But, Art, they're laughing at the gentleman because they don't believe him. I can tell you, he is very serious, and he's convinced that he can do this. But his master plan, Art, is to fly over to Africa and nip the tropical depressions before they form into a hurricane. Obviously, it's much easier to wipe or erase a depression with this powder than to tackle something as big as a hurricane.
 
 [02:48:23] Art Bell:  
 No, I fully understand, but I would have a million questions for him about unintended consequences because here we're talking about the actual eradication of the seed that becomes a hurricane. So if you depressed, for example, an entire hurricane season, oh my God! Well, you said it earlier. The air conditioner, air conditioners are turned off, and that would that could conceivably have a gigantic. We wouldn't have any hurricanes, but we wouldn't have the heat exchange, and so we'd probably have something else terrible happen.

@@ -2129,7 +2129,7 @@ No, you're talking about EgyptAir Flight 990 when it went down. I happened to do
 You did
 
 [02:37:18] Edward A. Dames:  
-Day after, and I said that I personally remote viewed two remote viewing sessions, an hour each, and looked at what brought the plane down, and said it was an altercation in the cabin. And Art, there was silence on the other end because the odds of something like that happening were slim to none. And I said, "What the voice recorder will be found, and and and the FAA will find that there was indeed an al- fisticuffs on the part of not a passenger, but on the part of crew members in the cab-"
+Day after, and I said that I personally remote viewed two remote viewing sessions, an hour each, and looked at what brought the plane down, and said it was an altercation in the cabin. And, Art, there was silence on the other end because the odds of something like that happening were slim to none. And I said, "What the voice recorder will be found, and and and the FAA will find that there was indeed an al- fisticuffs on the part of not a passenger, but on the part of crew members in the cab-"
 
 [02:37:45] Art Bell:  
 I remember, I remember that. Yes, yes, I I remember.

@@ -416,7 +416,7 @@ Yeah.
 Almost rules. In other words, only so much intervention is possible. Preventing a catastrophic event is not possible, but perhaps helping once it's underway is. That's hard for a lot of us to understand, but I guess there may be some kind of rules, Linda. As always, listen. We're out of time. Incredible report. As always, absolutely incredible report. Working with you all these years has been, as you know, a gigantic pleasure for me, and I hope you will continue to report for Coast.
 
 [00:40:28] Linda Moulton Howe:  
-Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online.
+Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And, Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online.
 
 [00:40:46] Art Bell:  
 Well, I'll be back from time. If they invite me, I'll be back from time to time to fill in. All right. So perhaps again we meet on the air. Linda, good night.
@@ -1760,7 +1760,7 @@ You were such a help to his mother. I mean, I remember you told her that he stil
 Thank you. Thank you. God bless you.
 
 [02:16:09] Caller 3:  
-And Art, I just, you know, we love you too, and we're going to miss you so much.
+And, Art, I just, you know, we love you too, and we're going to miss you so much.
 
 [02:16:13] Art Bell:  
 Bless you all,
@@ -2303,7 +2303,7 @@ Yeah, this is Brad in Northern California.
 Hi, Brad.
 
 [02:39:17] Caller 12 (Brad):  
-Hi, Sylvia. I love you. And Art, I love you too, and I'll miss you.
+Hi, Sylvia. I love you. And, Art, I love you too, and I'll miss you.
 
 [02:39:21] Art Bell:  
 Thank you.

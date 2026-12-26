@@ -712,7 +712,7 @@ But like I said, I originally thought it was a bear. I did not even. I had no id
 A growl.
 
 [00:58:02] Bugs:  
-Yeah, and again, at this point, we thought, well, it's a bear. We didn't find the bear up here, so I got elected. I had a .44 Magnum pistol. I climbed into the plum thicket, and I got in, oh, probably 20 feet at the most. And Art, this thing come up at me. I mean, it couldn't have been over. I'd say six or seven feet from me. I didn't even see it until it was there, and it raised up and let out a sound that just is very similar to the one you have on your tape, and when it did,
+Yeah, and again, at this point, we thought, well, it's a bear. We didn't find the bear up here, so I got elected. I had a .44 Magnum pistol. I climbed into the plum thicket, and I got in, oh, probably 20 feet at the most. And, Art, this thing come up at me. I mean, it couldn't have been over. I'd say six or seven feet from me. I didn't even see it until it was there, and it raised up and let out a sound that just is very similar to the one you have on your tape, and when it did,
 
 [00:58:45] Art Bell:  
 You're talking about as he grabs for it. This one, I presume. Anything like that?
@@ -985,7 +985,7 @@ I'll go out to show Art. I ain't digging them up. I- let me tell you something. 
 Yes, sir.
 
 [01:15:12] Bugs:  
-And Art, I won't go out there at night because about a year or so ago, I was out there late one evening with my dogs. They love to go out and swim in the creek, and I heard that sound. And Art, I know they still want out there. And to be honest with you, I think they're looking for me.
+And, Art, I won't go out there at night because about a year or so ago, I was out there late one evening with my dogs. They love to go out and swim in the creek, and I heard that sound. And Art, I know they still want out there. And to be honest with you, I think they're looking for me.
 
 [01:15:29] Robert W. Morgan:  
 Well, I tell you what, Bugs, we could do something. This is just a proper proposition here. If you would show Art where it is, and if I could be somehow involved, I would take the heat for you. I think I could get you off the hook on that.

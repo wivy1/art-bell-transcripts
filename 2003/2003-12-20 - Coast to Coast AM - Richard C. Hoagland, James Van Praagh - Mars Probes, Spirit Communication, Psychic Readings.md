@@ -2357,7 +2357,7 @@ It's Elizabeth calling from Carlisle, Ontario.
 Okay.
 
 [02:22:15] Caller 5 (Elizabeth):  
-And Art, just like to say how wonderful it is to have you back on the weekend.
+And, Art, just like to say how wonderful it is to have you back on the weekend.
 
 [02:22:19] Art Bell:  
 Thank you very much.

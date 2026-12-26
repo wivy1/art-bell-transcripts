@@ -1595,7 +1595,7 @@ Very heavy gravity.
 As in heavy gravity. Black hole, edge of black hole type gravity, right?
 
 [01:29:47] David Anderson:  
-Not quite, not quite, not quite that magnitude. No, very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And Art, what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
+Not quite, not quite, not quite that magnitude. No, very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And, Art, what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
 
 [01:30:24] Art Bell:  
 Well, that would be like Star Trek. In other words, they travel in essence hyperdimensional space along a specific path and achieved time travel to the past.

@@ -974,7 +974,7 @@ All right.
 So, David.
 
 [01:07:40] David Wilcock:  
-Okay. Yeah. My understanding of the whole business of the body transmuting- that does bring us into some very deep metaphysics. I'd just like to start by saying that when I was five years old, I woke up and was floating over my own body. And Art, I remember you had an experience like that in Paris, right?
+Okay. Yeah. My understanding of the whole business of the body transmuting- that does bring us into some very deep metaphysics. I'd just like to start by saying that when I was five years old, I woke up and was floating over my own body. And, Art, I remember you had an experience like that in Paris, right?
 
 [01:08:03] Art Bell:  
 An instantaneous experience. Yes.
@@ -2246,7 +2246,7 @@ I want to do that one. We're very, very attached to the physical body.
 Yes.
 
 [03:05:55] David Wilcock:  
-But Art, you know, you mentioned your OBE earlier tonight, and you mentioned how ecstatically euphoric it was to be out there.
+But, Art, you know, you mentioned your OBE earlier tonight, and you mentioned how ecstatically euphoric it was to be out there.
 
 [03:06:03] Art Bell:  
 Yes.

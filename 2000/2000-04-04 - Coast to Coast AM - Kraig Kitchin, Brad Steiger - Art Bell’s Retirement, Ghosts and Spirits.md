@@ -2084,7 +2084,7 @@ Oh, Art, it's such an honor to talk to both you gentlemen.
 Thank you.
 
 [02:29:53] Caller 13 (Deb):  
-And Art, just thank you so much for yourself and all you've done for all of us.
+And, Art, just thank you so much for yourself and all you've done for all of us.
 
 [02:29:57] Art Bell:  
 Thank you.

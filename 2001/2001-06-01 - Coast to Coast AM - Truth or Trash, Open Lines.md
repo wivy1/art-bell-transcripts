@@ -178,7 +178,7 @@ Oh, damn it.
 So now I do have to know more.
 
 [00:26:03] Caller 1:  
-So Art, it's not quote documented. In I can't find it in military records, but there's a heck of a bunch of people in that outfit who swear to it.
+So, Art, it's not quote documented. In I can't find it in military records, but there's a heck of a bunch of people in that outfit who swear to it.
 
 [00:26:14] Art Bell:  
 Well, all right. So how did he get his neck broken?

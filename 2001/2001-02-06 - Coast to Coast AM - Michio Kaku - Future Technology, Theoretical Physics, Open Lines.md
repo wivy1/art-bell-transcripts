@@ -497,7 +497,7 @@ Hi. This is Vince. I'm listening to you on KPNW 1120.
 That's the one in Eugene.
 
 [00:35:39] Caller 7 (Vince):  
-You bet. And Art, I just had a couple questions. I wondered if you could enlighten me. I'm an ex Navy submariner, missile tech, Polaris guy. So I've been in the aerospace industry a while, and I was watching an interesting show today on our public access channel, and I just caught the middle of it.
+You bet. And, Art, I just had a couple questions. I wondered if you could enlighten me. I'm an ex Navy submariner, missile tech, Polaris guy. So I've been in the aerospace industry a while, and I was watching an interesting show today on our public access channel, and I just caught the middle of it.
 
 [00:36:00] Art Bell:  
 And what was it about?
@@ -656,7 +656,7 @@ Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. E
 Good evening, fellow travelers in the dark, not of the dark, but in the dark. I'm Art Bell, and this is Coast to Coast AM. Coming up in a moment is Dr. Michio Kaku. Isn't this a pretty song? This, of course, is Loreena McKennitt. Dr. Kaku is to physics what Carl Sagan was to astronomy. He is a professor of theoretical physics at City College of New York. He is co-founder of string field theory. He's a heavyweight. He's the author of the critically acclaimed and best-selling *Hyperspace*, as well as *Beyond Einstein* with Jennifer Thompson, *Quantum Field Theory: A Modern Introduction*, and *Introduction to Superstrings*. He hosts his own hour-long weekly radio science program that is nationally syndicated. At least I think he still does that. We'll ask him. And oh, I've got to ask him about his website too. So, coming up in a moment, Dr. Michio Kaku. It'll be quite a night. We will use Fast Blast tonight, and I'll try and get to as many calls with Dr. Kaku as I can. So, seat yourself and prepare. Well, all right, here we go, Dr. Michio Kaku from New York City, welcome back! Gosh, it's great to have you back, Doctor Kaku.
 
 [00:45:49] Michio Kaku:  
-And Art, it's great to have you back on the airwaves again.
+And, Art, it's great to have you back on the airwaves again.
 
 [00:45:52] Art Bell:  
 Thank you. Before we even begin, there is something new or old or something different about your website.

@@ -1955,7 +1955,7 @@ Right.
 All right, caller.
 
 [02:45:17] Caller 9:  
-And Art, before we leave, I'd like to leave you with this little tantalizing. Before I was a teenager, I learned a certain rhythm that's still in my head. It goes da di da di da di da.
+And, Art, before we leave, I'd like to leave you with this little tantalizing. Before I was a teenager, I learned a certain rhythm that's still in my head. It goes da di da di da di da.
 
 [02:45:28] Art Bell:  
 CQ. Yes, indeed. All right, sir. Thank you. Thank you. Take care. West of the Rockies, you're on the air with Professor Ward. Good morning.
@@ -1967,7 +1967,7 @@ Good morning, gentlemen. My name is Gary. I'm from Seattle.
 Hi, Gary.
 
 [02:45:41] Caller 10 (Gary):  
-Professor Ward, good to talk to you. I've enjoyed listening to you tonight. And Art, let me digress quickly and say that I would second the motion of this gentleman that you should have his colleague William Calvin, a neurobiologist, on. He's a fascinating gentleman.
+Professor Ward, good to talk to you. I've enjoyed listening to you tonight. And, Art, let me digress quickly and say that I would second the motion of this gentleman that you should have his colleague William Calvin, a neurobiologist, on. He's a fascinating gentleman.
 
 [02:45:56] Art Bell:  
 Okay.

@@ -2193,7 +2193,7 @@ Carry them, and a couple of them are very hard to get right now because they don
 Yes.
 
 [01:57:05] Beverly Jaegers:  
-And one of those is called Ghost Hunting Professional Haunted House Investigation. And Art, if you want to do a show sometime on that subject, I think we have some really unusual stories to tell.
+And one of those is called Ghost Hunting Professional Haunted House Investigation. And, Art, if you want to do a show sometime on that subject, I think we have some really unusual stories to tell.
 
 [01:57:18] Art Bell:  
 Yes, I do. Oh, you bet I do, Beverly. Thank you. And good night.

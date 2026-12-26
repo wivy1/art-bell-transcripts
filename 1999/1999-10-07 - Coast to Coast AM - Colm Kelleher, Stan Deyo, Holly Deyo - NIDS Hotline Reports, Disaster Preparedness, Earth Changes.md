@@ -2127,7 +2127,7 @@ But we get twelves and fourteens quite regularly in the summer here.
 So there you are, caller.
 
 [02:53:36] Caller 11 (Ernie):  
-Yeah, yeah. And Art, another question I had for Stan is, what is his view is on the so-called sterilization burst I've heard them talking about?
+Yeah, yeah. And, Art, another question I had for Stan is, what is his view is on the so-called sterilization burst I've heard them talking about?
 
 [02:53:48] Art Bell:  
 Well, I don't know if he's aware of it. Let's find out, Stan. I talked about it earlier. Scientists are now discovering that suns just like ours, from time to time, go nuts and sterilize everything around them. Now, that's an astronomical fact. Now, and these are not unstable suns. These are suns like ours, thought to be stable, and you know, eventually burning out billions of years in the future. Every now and then, they sterilize everything about them. Have you heard that?

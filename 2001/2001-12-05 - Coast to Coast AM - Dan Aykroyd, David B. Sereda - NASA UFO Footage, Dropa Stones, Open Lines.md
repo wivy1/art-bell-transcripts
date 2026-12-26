@@ -1561,7 +1561,7 @@ Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rocki
 From space, you surely can see miles and miles and miles. And if these things that we're all seeing, or many of us, are real, then NASA has seen them. NASA, in all likelihood, has a pretty good idea what they are. And I still think it's a really good question. Maybe a hard political question, but a good one. How come they're not telling us? Dan Aykroyd's new show is going to be called Out There on the Sci-Fi Channel. Dan, are you going to have David on and some of this footage?
 
 [02:27:45] Dan Aykroyd:  
-Oh, absolutely. David is one of our key guests. Very excited to have him on. Show the footage. Discuss the topic of the Sirian, the benevolent Sirians who may be helping us heal our ozone and on many other subjects. Hopefully, in subsequent shows, I know that we only have a half hour with each guest, but we're going to get into a full range of subjects. And I'm sure David will be a frequent guest. And Art, in answer to your question about why they don't reveal this, why they don't, there's no open discussion here on these matters. Well, there was a congressional study done in the '50s about what this knowledge would do to Western society, and you know, it was concluded in that study that there'd be a general breakdown of respect for authority. And you know, oh wait a minute,
+Oh, absolutely. David is one of our key guests. Very excited to have him on. Show the footage. Discuss the topic of the Sirian, the benevolent Sirians who may be helping us heal our ozone and on many other subjects. Hopefully, in subsequent shows, I know that we only have a half hour with each guest, but we're going to get into a full range of subjects. And I'm sure David will be a frequent guest. And, Art, in answer to your question about why they don't reveal this, why they don't, there's no open discussion here on these matters. Well, there was a congressional study done in the '50s about what this knowledge would do to Western society, and you know, it was concluded in that study that there'd be a general breakdown of respect for authority. And you know, oh wait a minute,
 
 [02:28:45] David B. Sereda:  
 That's the Brookings Report. You're talking about the Brookings,
@@ -1780,7 +1780,7 @@ Yeah, we don't. And the Brazilian defense guy there, who was in the last couple 
 Well, listen, you two, we're out of show. We're out of time. Boy, that went fast. That was three hours. Boom, just like that.
 
 [02:46:19] Dan Aykroyd:  
-Well, we've got to do it again sometime. And Art, if I can convince you to come to New York City, I'd love to have you on my show. And I've got to get out to the high desert because I need a good dose of that pure, beautiful air and that great, endless sky.
+Well, we've got to do it again sometime. And, Art, if I can convince you to come to New York City, I'd love to have you on my show. And I've got to get out to the high desert because I need a good dose of that pure, beautiful air and that great, endless sky.
 
 [02:46:33] Art Bell:  
 Dan, thank you. Thank you, my friend. David, good night.

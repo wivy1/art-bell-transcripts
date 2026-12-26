@@ -1463,7 +1463,7 @@ Some of them, yes. There are a lot of them. I've enumerated 54 characteristics, 
 I read even a little lower than you do.
 
 [02:20:53] Richard Boylan:  
-Well, my friend, that tells me something about you. And by the way, I dowsed your photo. You know, people know about these dowsing rods. Everybody throws a bioelectric field out, and what I found is the fields have flavor to them. In other words, the field of a bad guy is different than the field of a good guy. And Art, you come out on the good guy side of the equation.
+Well, my friend, that tells me something about you. And by the way, I dowsed your photo. You know, people know about these dowsing rods. Everybody throws a bioelectric field out, and what I found is the fields have flavor to them. In other words, the field of a bad guy is different than the field of a good guy. And, Art, you come out on the good guy side of the equation.
 
 [02:21:18] Art Bell:  
 Do I?

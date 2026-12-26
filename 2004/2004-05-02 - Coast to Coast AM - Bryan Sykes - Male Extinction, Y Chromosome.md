@@ -102,7 +102,7 @@ Well, this is Pat. I'm calling you from Pennsylvania.
 Okay.
 
 [00:30:10] Caller 3 (Pat):  
-And Art, do you know how the conventional wisdom is that if extraterrestrial life were proven to absolutely exist, that the Christian community would be shaken the most?
+And, Art, do you know how the conventional wisdom is that if extraterrestrial life were proven to absolutely exist, that the Christian community would be shaken the most?
 
 [00:30:23] Art Bell:  
 No, actually, that's not conventional wisdom. If you're drawing from what Brookings said, they suggested that as unlikely as it might seem, the greatest disturbance would come to science.
@@ -120,7 +120,7 @@ But I just wanted to relate something that I heard several years ago. I was list
 Ah, yes.
 
 [00:30:51] Caller 3 (Pat):  
-And in the middle of the interview, out of the blue, he makes a reference to the inhabitants of other planets. And the interviewer now picks him up on this. And Art, I was astonished to hear Doctor Graham say that he believes absolutely that extraterrestrials are real and that there are many inhabited planets in our universe.
+And in the middle of the interview, out of the blue, he makes a reference to the inhabitants of other planets. And the interviewer now picks him up on this. And, Art, I was astonished to hear Doctor Graham say that he believes absolutely that extraterrestrials are real and that there are many inhabited planets in our universe.
 
 [00:31:11] Art Bell:  
 That is very interesting. I wasn't aware he had said that, but that's fascinating, fascinating. And what was his general consensus?
