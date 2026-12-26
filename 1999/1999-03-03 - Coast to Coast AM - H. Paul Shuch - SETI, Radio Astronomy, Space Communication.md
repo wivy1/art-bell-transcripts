@@ -1666,7 +1666,7 @@ Fourteen two o four.
 Fourteen two o four in the advanced part of the twenty-meter band. That's the official SETI League frequency, chosen because it's exactly 1% of the hydrogen radiation frequency. And if you pop on there and call CQ SETI, you might get a SETI League member answering.
 
 [02:17:24] Art Bell:  
-I'll try it tomorrow. I just put up a brand new hundred-foot tower with a giant log periodic, so I'll give it a try.
+I'll try it tomorrow. I just put up a brand new 100-foot tower with a giant log periodic, so I'll give it a try.
 
 [02:17:30] H. Paul Shuch:  
 Oh my! Sounds good. I just got an email from one of your listeners. Says, please send me a membership application. Unfortunately, he didn't put his postal address on the email, and our pretty brochure doesn't fit in my floppy drive. So if anybody wants to email for a brochure, please give me a postal address to send it to.

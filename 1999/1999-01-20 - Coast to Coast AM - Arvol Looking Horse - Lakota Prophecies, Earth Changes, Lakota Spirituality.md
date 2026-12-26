@@ -940,10 +940,10 @@ Yeah, there's a lot of fear because that's the way we are taught is fear. But a 
 Chief, she also asked about sacred areas, are there sacred areas?
 
 [01:31:33] Arvol Looking Horse:  
-Yes, there's sacred areas all over the world. Every hundred miles, that's what our grandfathers told us.
+Yes, there's sacred areas all over the world. Every 100 miles, that's what our grandfathers told us.
 
 [01:31:40] Art Bell:  
-Did you say every hundred miles?
+Did you say every 100 miles?
 
 [01:31:42] Arvol Looking Horse:  
 Yes, and these places, people have been going to to pray, and these are places that we have create this energy when the people are praying at one place for a long time. It becomes more like a sacred place. It's a powerful place.

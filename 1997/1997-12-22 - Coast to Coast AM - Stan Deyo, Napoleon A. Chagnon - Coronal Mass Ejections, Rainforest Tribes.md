@@ -203,7 +203,7 @@ I don't know, but I can tell you that when we get winds here in Southern Nevada,
 Now I'm in the middle of the valley, about say 70 miles southwest of Fresno, and we don't normally get them here, but by golly, we've got them today. All right, and we had them yesterday, and they're terrible.
 
 [00:26:34] Art Bell:  
-I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from zero to 40 miles an hour. That's the way it happens. One moment, one second, you're at zero, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air.
+I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from 0 to 40 miles an hour. That's the way it happens. One moment, one second, you're at 0, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air.
 
 [00:27:07] Caller 3 (Brian):  
 Hi. Hi. How are you doing?

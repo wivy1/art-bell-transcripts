@@ -587,7 +587,7 @@ I know it's a far
 Over the hill.
 
 [00:35:18] Art Bell:  
-You can actually hear them another hundred miles out, and they're clear as can be. It's just this strange 65-mile distance and the way AM propagates.
+You can actually hear them another 100 miles out, and they're clear as can be. It's just this strange 65-mile distance and the way AM propagates.
 
 [00:35:26] Caller 7 (Roger):  
 Well, and when you look at the geography at Mount Charleston in that area, it's no wonder that

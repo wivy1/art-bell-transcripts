@@ -281,7 +281,7 @@ I've been interested in UFOs, but I've never before seen anything that I could c
 What did you see?
 
 [00:33:24] Caller 6 (Norm):  
-Okay, that's what I wanted to ask you. If you've ever seen anything with characteristics like this craft, it was circular, about 25 feet in diameter and approximately eight to 10 feet high. Now, now
+Okay, that's what I wanted to ask you. If you've ever seen anything with characteristics like this craft, it was circular, about 25 feet in diameter and approximately 8 to 10 feet high. Now, now
 
 [00:33:39] Art Bell:  
 To get those measurements, it must have been really in your face.

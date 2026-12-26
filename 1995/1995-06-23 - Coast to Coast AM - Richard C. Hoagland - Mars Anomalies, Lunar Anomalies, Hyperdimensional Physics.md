@@ -178,7 +178,7 @@ And the size of the planet is about half the size of Earth.
 Wouldn't that require quite a bit of retrofire fuel to keep from crashing instead of landing?
 
 [00:14:00] Richard C. Hoagland:  
-They use parachutes. Mars has a thin atmosphere, unlike the Moon. You can use parachutes to get down safely to the surface. And the last few hundred feet or so, they used not retro rockets, but like descent rockets that cushioned the final hundred feet, so they could land without the parachutes falling over the spacecraft.
+They use parachutes. Mars has a thin atmosphere, unlike the Moon. You can use parachutes to get down safely to the surface. And the last few hundred feet or so, they used not retro rockets, but like descent rockets that cushioned the final 100 feet, so they could land without the parachutes falling over the spacecraft.
 
 [00:14:19] Art Bell:  
 Okay, that answers it. Just one other question takes you away for a second. There's a recent story, Richard, about the atmosphere on Mars changing.

@@ -356,7 +356,7 @@ Again, it's like you and I have a synchronistic link tonight, a Vulcan mind meld
 Seriously?
 
 [00:45:26] William R. Forstchen:  
-Yes, you have a weight that is rocket powered, and you guide it down. It's like a contest. I remember as a kid where you had like a fishing pole with a line on it, and you had to drop it down through like a little hole to pick up a prize or something. I remember those. You find down at the boardwalk. The boardwalk. So basically the same thing. You're dropping it from geosync down to the earth surface. The tricky part will be the last hundred miles. But once anchored.
+Yes, you have a weight that is rocket powered, and you guide it down. It's like a contest. I remember as a kid where you had like a fishing pole with a line on it, and you had to drop it down through like a little hole to pick up a prize or something. I remember those. You find down at the boardwalk. The boardwalk. So basically the same thing. You're dropping it from geosync down to the earth surface. The tricky part will be the last 100 miles. But once anchored.
 
 [00:46:00] Art Bell:  
 All right, hold it right there. Hold it right there. We're at a two-minute break here, so take a deep breath and we'll be right back. Professor Forstchen is my guest. I'm Art Bell, and you know what this is, right? Midnight in the Desert. Think about it, a space elevator, pillar to the sky.

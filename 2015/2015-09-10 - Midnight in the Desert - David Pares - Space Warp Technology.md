@@ -330,7 +330,7 @@ That's correct. But as we still explore this particular story, and we relate it 
 I'm sure,
 
 [00:34:51] David Pares:  
-Because nobody knows where they're at, and people are telling we can't see on radar. And you got to remember these approach radar control things. They rotate four revolutions per minute, so he's gone in one of the 15-second rotations, and he reappears on the next scan, another 15 seconds, and he pops up in Miami. Well, I did some calculations. And what we're looking at is this hundred miles. That more than likely he went there. He actually went from Bimini to Miami Beach in about a second, and more than likely less. And once the bubble then dissipated, then he was left back over that that vicinity. Then the electronic fog that disappeared as well, and then he could finally see what was going on beneath him. So that would be 360,000 miles an hour.
+Because nobody knows where they're at, and people are telling we can't see on radar. And you got to remember these approach radar control things. They rotate four revolutions per minute, so he's gone in one of the 15-second rotations, and he reappears on the next scan, another 15 seconds, and he pops up in Miami. Well, I did some calculations. And what we're looking at is this 100 miles. That more than likely he went there. He actually went from Bimini to Miami Beach in about a second, and more than likely less. And once the bubble then dissipated, then he was left back over that that vicinity. Then the electronic fog that disappeared as well, and then he could finally see what was going on beneath him. So that would be 360,000 miles an hour.
 
 [00:35:48] Art Bell:  
 Right.
@@ -354,7 +354,7 @@ Well, he's not that kind of guy.
 I understand. Actually, I don't drink either.
 
 [00:37:10] David Pares:  
-Just right to the pumps. So he typically would use 38 gallons. He has nine gallons of fuel that was never expended. He only put in 29. Usually uses 38. So there's nine gallons of unexplained overage on the fuel that he never used, and so if he would have went the hundred miles, he would have used the nine gallons of fuel.
+Just right to the pumps. So he typically would use 38 gallons. He has nine gallons of fuel that was never expended. He only put in 29. Usually uses 38. So there's nine gallons of unexplained overage on the fuel that he never used, and so if he would have went the 100 miles, he would have used the nine gallons of fuel.
 
 [00:37:34] Art Bell:  
 So in most every way, except a tragic end, this is like every other Bermuda Triangle aircraft story that we've heard, right?

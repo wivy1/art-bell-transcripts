@@ -1628,7 +1628,7 @@ Yeah, you know, you just you can't afford to lose it. So I think that there's a 
 Oh yes,
 
 [02:24:26] Sean David Morton:  
-They've moved a massive amount of the all the flying saucer technology and anti-gravitic stuff, and you know, and they've been ordering hundred-foot drill bits. You know, it's not a big secret that they're building what appears to be a series of gigantic underground complexes in near Pine Gap, Alice Springs, you know the center part of Australia, which is considered the Australian Area 51.
+They've moved a massive amount of the all the flying saucer technology and anti-gravitic stuff, and you know, and they've been ordering 100-foot drill bits. You know, it's not a big secret that they're building what appears to be a series of gigantic underground complexes in near Pine Gap, Alice Springs, you know the center part of Australia, which is considered the Australian Area 51.
 
 [02:24:50] Art Bell:  
 And so, you think they could actually be moving? The U.S. government could be moving its research facilities, the dark, dark, really dark ones, to Australia. It would make sense.

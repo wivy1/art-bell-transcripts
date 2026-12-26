@@ -392,7 +392,7 @@ Where it got to be twenty minus 26 the other night.
 Minus 26.
 
 [00:29:45] Caller 4 (Russ):  
-And the actual temperature, and actually, hundred miles south, it was minus 37.
+And the actual temperature, and actually, 100 miles south, it was minus 37.
 
 [00:29:51] Art Bell:  
 Minus 37.

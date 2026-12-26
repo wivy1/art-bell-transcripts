@@ -902,7 +902,7 @@ And so, you know, and I stand by that statement because I have three independent
 And how can people help you?
 
 [01:20:38] Steven M. Greer:  
-Well, I think that if people know of someone who actually has one of these systems they should contact us at `seaspower.com`, `seaspower.com`. And there is a contest of sorts. It's just a way of really supporting people to do this it's a $1 million guaranteed prize in the form of licensing fees and royalties that we will guarantee to anyone who proves they have this and allows us to test it, they should network those people to us and contact us as soon as possible. We are in the process of either fabricating or testing a number of these systems. I also want to point out that you know people have heard for years, whatever happened to that hundred mile per gallon fuel injection system or vehicle?
+Well, I think that if people know of someone who actually has one of these systems they should contact us at `seaspower.com`, `seaspower.com`. And there is a contest of sorts. It's just a way of really supporting people to do this it's a $1 million guaranteed prize in the form of licensing fees and royalties that we will guarantee to anyone who proves they have this and allows us to test it, they should network those people to us and contact us as soon as possible. We are in the process of either fabricating or testing a number of these systems. I also want to point out that you know people have heard for years, whatever happened to that 100 mile per gallon fuel injection system or vehicle?
 
 [01:21:22] Art Bell:  
 Right.

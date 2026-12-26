@@ -38,7 +38,7 @@ All right. I know that you've watched the coverage of Lake Charles very carefull
 Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, my neighborhood, which of course has been shrouded in a - I think I've told you before - a forest, has been literally decimated. That's from what I'm told.
 
 [00:09:19] Art Bell:  
-You said there were like hundred-foot-plus trees all around your home.
+You said there were like 100-foot-plus trees all around your home.
 
 [00:09:23] Lyn Whitlake:  
 Yes, yes, and one person managed to get through that forest, and in fact, he had to park his car a third of a mile away on the four-lane road that runs into the residential street that I live on, because the trees were just so strewn across the road in every direction, mixed with telephone poles, transformers, and power lines. Took him a good half hour to get to my house, and when he did, he found a humongous oak tree that crashed right into the roof of my garage.

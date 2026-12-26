@@ -925,7 +925,7 @@ Well, I don't know how many safe areas there are, but there's consistent data th
 Vancouver area.
 
 [01:43:53] Edward A. Dames:  
-To the west, I'm sorry, to the east more, probably another hundred miles.
+To the west, I'm sorry, to the east more, probably another 100 miles.
 
 [01:43:57] Art Bell:  
 Little to the east of Vancouver, yeah, right.

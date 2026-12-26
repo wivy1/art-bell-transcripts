@@ -752,7 +752,7 @@ Sure.
 You're out your mind. I once climbed a 300-foot tower, Wayne, and I went out on a horizontal beam to a station master antenna at the 300-foot level on a 3,000-foot mountain, and I will never, ever, ever, ever do that again. Ever, and you would do that at 77 years old.
 
 [01:12:51] Wayne Green:  
-Oh, sure. I've had hundred foot towers, many of them, and I have no problem going up there and working on the top of them.
+Oh, sure. I've had 100 foot towers, many of them, and I have no problem going up there and working on the top of them.
 
 [01:12:59] Art Bell:  
 I do. I push a button and mine comes down to me. My climbing days are over. I took a big fall and so I can't climb anymore.

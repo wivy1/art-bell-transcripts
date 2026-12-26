@@ -2250,7 +2250,7 @@ Good night.
 Night.
 
 [02:26:54] Art Bell:  
-There you go. That's Jill. What a story. Unbelievable stuff! Only when you do talk radio do you run into things like this. Can you imagine being underneath what calved from the Ross Ice Shelf in the Antarctic? Can you imagine being under there? Can you imagine having that hundred-foot wall of ice in front of you that you can't? Well, wait a minute. Those little fish. Maybe you can climb that way. I'm Art Bell. Well, wait a minute. Hey, in El Paso, Texas, do you want to tell everybody good night?
+There you go. That's Jill. What a story. Unbelievable stuff! Only when you do talk radio do you run into things like this. Can you imagine being underneath what calved from the Ross Ice Shelf in the Antarctic? Can you imagine being under there? Can you imagine having that 100-foot wall of ice in front of you that you can't? Well, wait a minute. Those little fish. Maybe you can climb that way. I'm Art Bell. Well, wait a minute. Hey, in El Paso, Texas, do you want to tell everybody good night?
 
 [02:27:38] Caller 11:  
 El Paso, Texas.
