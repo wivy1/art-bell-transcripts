@@ -1693,14 +1693,26 @@ I know it, and so my question is to ask you to speculate. What message do you th
 [01:51:53] Robert O. Dean:  
 Well, to me, if I were a student being taught by a teacher, I would say the message was damned clear. Knock it off! Don't screw around with nuclear things.
 
-[01:52:04] Art Bell (recording):  
+[01:52:04] Unknown Speaker 1 (recording):  
 Call the wildcard lines area 702-727-1295.
 
 [01:52:10] Robert O. Dean:  
 Punch this damn thing! It ain't going to do nothing and go nowhere.
 
 [01:52:14] Art Bell:  
-I'm going to. I had to bleep a little of that out. I think that you said let's have no more of this, and then you used a four-letter word. Oh, I'm sorry. Let's substitute. Let's have no more of this fertilizer, and everybody will know what you said.
+I'm going to. I had to bleep a little of that out. I-
+
+[01:52:18] Robert O. Dean:  
+I think that-
+
+[01:52:19] Art Bell:  
+You said let's have no more of this, and then you used a four-letter word.
+
+[01:52:23] Robert O. Dean:  
+Oh, I'm sorry.
+
+[01:52:24] Art Bell:  
+Let's substitute. Let's have no more of this fertilizer, and everybody will know what you said.
 
 [01:52:29] Robert O. Dean:  
 My old military background comes out, and I apologize.

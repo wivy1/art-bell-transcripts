@@ -859,8 +859,8 @@ Well, me too. I understand what you're saying, but there is kind of a peacefulne
 [00:38:47] Art Bell:  
 Well, then you've made the right judgment. I had a wonderful picture that somebody sent me. I think it was of the Wisconsin State Building, and there was a lightning bolt striking the Wisconsin State Legislature Building, and the caption at the top was Executive Veto. We'll be right back.
 
-[00:40:23] Unknown Speaker 2 (recording):  
-Coast to Coast AM, from the Kingdom of Nye.
+[00:39:42] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM, from the Kingdom of Nye.
 
 [00:40:26] Art Bell:  
 It certainly is. I’m Art Bell. Good morning, everybody. During the news break, it was revealed that it reached 102 degrees in Vancouver, British Columbia, today. Now, no, that was 104. I'm sorry, 104. Here in the desert, where it ought to be really hot, it was 102. Now, tell me, there is not a profound weather change taking place. I have decided not to call it global warming, but rather global discontinuity. It's one of the subjects we'll cover with Whitley Strieber, my guest coming up in a very few moments. Whitley Strieber, of Communion fame, the million-selling Communion book, and he's got a new one out too. He'll tell you all about it. So coming up in just a moment, the world famous Whitley Strieber, and boy, do we have a lot to talk about: volcanism all over the planet, UFOs. He's got quite a revolution. Revolution, maybe it will be a revolution, revelation about a UFO story that I think you're going to find very shocking. Lots to do tonight. Whitley Strieber right around the corner. Stay right where you are.

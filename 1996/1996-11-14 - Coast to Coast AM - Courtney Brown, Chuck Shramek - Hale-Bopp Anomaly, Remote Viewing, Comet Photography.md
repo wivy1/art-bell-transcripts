@@ -163,7 +163,7 @@ Yes.
 [00:32:10] Courtney Brown:  
 However, they were actually ordered to disregard them. These these all sorts of things happen. Now the point is, though, you know. And again, I tell you, I was not in the military program. So if you want to find out exactly what happened, you have to talk to you know various people. I would always advise never to talk just to one, because every time you talk to one, you'll get a different story than the other, because they all had their own different experiences. So a variety is always the best way to deal with it. But the point is, I admit they had profound spiritual experiences and had a tremendous amount of personal growth. But the way we believe it should have been done, and the way we believe it is, that we think remote viewing in the absence of a structured program and the growth of consciousness leads to a personality formation in which you feel that it's you're better, you're different from the others around you. You can do something. You have an ability. You're special. You're different from almost better than. Now, this is not saying that every remote viewer felt that they were superior to others, but it leads to a feeling in our view, and I'm just talking about our opinion now. It leads to a view that you're different from others, and that's exactly opposite of the truth. The fact that you can remote view demonstrates that your soul, your subspace mind, is omnipresent. It is all places at once. You don't go out of body when you do this.
 
-[00:33:33] Unknown Speaker 1:  
+[00:33:33] Art Bell:  
 Okay.
 
 [00:33:33] Courtney Brown:  
@@ -1018,23 +1018,23 @@ All right, Please continue with that report. Let's get through with what we've g
 [01:40:34] Courtney Brown:  
 All right. The target, the object, the target object. When the viewer went on and continued to probe the target, the target object using this these scientific remote viewing protocols. The target object, and again for those who are new to the show, these were protocols that were that are a modernized version of those techniques that were used for espionage purposes by the U.S. military. It developed by the U.S. military and the Defense Department during the 1980s and '90s, and this is a modernized, civilianized, civilianized version of those procedures. All right. The target object. The target object is involved with the process of awakening, unfolding, and is also very deeply involved with the with consciousness. This is no joke. Now the viewer, the remote viewer, actually drew a sketch, a multi-dimensional sketch, with components in it. Looks like a matrix. It's not just two-dimensional, more than three-dimensional. It had telepathic decoding and transportation aspects within it. And then the viewer went on to describe what this has meant, because the viewer was trying to describe and diagram so many pieces of information that were coming through using this esoteric technology that were coming through at the same time using this remote viewing technology. And the reviewer wrote, "Energy is matter and thought in the middle of the object. All that can be seen appears 3D to the viewers. That is why they have misjudged the use. Now he's talking now about the government and astronomers who are simply looking at the three-dimensional object and wondering what it is used for.
 
-[01:42:19] Unknown Speaker 1:  
+[01:42:19] Art Bell:  
+Mm-hmm.
+
+[01:42:20] Courtney Brown:  
 Okay,
 
 [01:42:21] Courtney Brown:  
 They, meaning the government and astronomers and so on, have been given the thought balls of the matrix, but will not awaken and listen. Now the idea is that the object is both a subspace object and a physical object, and it is as deeply involved with the concept of thought, subspace life, which is as I described in the early part of the program. All all of that that is beyond the physical, from the realm of the spirit, planet. There are subspace planets, subspace everything. Everything that's in the physical is also in subspace, plus more, and including our own souls.
 
 [01:42:56] Art Bell:  
-And yet, this is a gigantic, humongous physical object, isn't it? And
+And yet, this is a gigantic, humongous physical object, isn't it?
 
 [01:43:02] Courtney Brown:  
-Subspace object
+And subspace object combined.
 
 [01:43:03] Art Bell:  
-Combined. And subspace.
-
-[01:43:04] Unknown Speaker 2:  
-All right.
+And subspace. All right.
 
 [01:43:05] Courtney Brown:  
 Now, it then the viewer went on to say, the methods of awakening must alter, and he's talking about the awakening of us. The subspace grid is the unlocking mechanism, and must be understood by the leadership of the United States, other countries on Earth, as an organization, an organism will follow what the U.S. says. Remember, this person is getting this information and was not told. It was a totally blind session, with no leading cues at all. The only thing that person was told was a set of random numbers that are called the target coordinates, which have no meaning at all to the conscious mind. Now, then the viewer goes on. The time is now essential because the people cannot survive without full retrieval and operation of devices. There are more of them coming, my lord.
@@ -1055,10 +1055,13 @@ All future races, greys, humans, Martians, and others like Andromedians were inv
 Remember, everybody. Again, we're getting this data raw.
 
 [01:45:16] Courtney Brown:  
-Yeah, I've not had time. This has just come in. So this hasn't been prettyed up. It came in while the show was beginning. I had the reviewers. I had the viewers target these this object just this evening. The Greys, one of the groups of extraterrestrials, which I've talked about extensively in my book Cosmic Voyage, and John Mack has also talked about in his book Abduction. He's the professor of psychiatry at Harvard. The Greys were instrumental in the technology because they had it in the construction of this thing, the Galactic Council is watching with serious intent because it is the humans who are causing a delay. They understand, but are very eager. There is a window of opportunity now. Now the viewer then went on and chewed on the target object's purpose. The purpose is awakening and transportation. It is like a form of meditation for the group needing it. It has been discovered by a government group in U.S. in the U.S. which does not have a clue. They are trying to use it for another purpose in their total ignorance and arrogance.
+Yeah, I've not had time. This has just come in. So this hasn't been prettyed up. It came in while the show was beginning. I had the reviewers. I had the viewers target these this object just this evening. The Greys, one of the groups of extraterrestrials, which I've talked about extensively in my book Cosmic Voyage, and John Mack has also talked about in his book Abduction. He's the professor of psychiatry at Harvard. The Greys were instrumental in the technology because they had it in the construction of this thing, the Galactic Council is watching with serious intent because it is the humans who are causing a delay. They understand, but are very eager. There is a window of opportunity now. Now the viewer then went on and chewed on the target object's purpose. The purpose is awakening and transportation. It is like a form of meditation for the group needing it. It has been discovered by a government group in U.S. in the U.S. which does not have a clue. They are trying to use it for another purpose in their total ignorance
 
-[01:46:32] Unknown Speaker 3:  
-The first was perceiving
+[01:46:32] Art Bell:  
+Figures.
+
+[01:46:32] Courtney Brown:  
+And arrogance, the person was perceiving.
 
 [01:46:34] Art Bell:  
 Figures.
@@ -1120,11 +1123,11 @@ It's sort of an intergalactic FEMA operation.
 [01:52:25] Courtney Brown:  
 Yes, and it's a way to alert us humans that in fact these E.T.s are benign, good, gentle. They're trying to tell us that we're not. They're not. We're not supposed to be afraid of them. And then what's going to happen soon after that is, and we're assuming it'll be a few days, but we don't really know the exact timing. What's going to happen after that is a major flyover of perhaps hundreds of thousands of ships. All by the way, these are going to be flown mostly by the Grays, these short guys with the wraparound eyes. They have got. They've had a lot of bad publicity because they're so different from us.
 
-[01:52:59] Unknown Speaker 4:  
-Bad
+[01:52:59] Art Bell:  
+Bad press.
 
 [01:53:00] Courtney Brown:  
-Press. But yeah, they just hired the wrong Madison Avenue ad firm. That's the only problem. The reality is they're just like us. They're composite beings just like us, and they're actually involved in a genetic change program that involves half of us and their future selves are half human, and I have to say, in one sense, once you get past all of the fear and the ignorance about it, you have to say that they have honored us to choose to be. They have honored us and chosen us as, as their parents, and in a very real sense, their future genetic self is half of us. It's sort of like someone coming and saying, "I want you to be my dad, or I want you to be my mom." That's a great thing. Anyway, they're going to be flying over, with what we assume is going to be hundreds of thousands of ships. That's how many we see, and they're flying everywhere to completely alert everybody. It's a whole planetary thing. They're not interested in alerting only one nation or two nations. They want this is a whole species involvement, planetary involvement.
+But, but yeah, they just hired the wrong Madison Avenue ad firm. That's the only problem. The reality is they're just like us. They're composite beings just like us, and they're actually involved in a genetic change program that involves half of us and their future selves are half human, and I have to say, in one sense, once you get past all of the fear and the ignorance about it, you have to say that they have honored us to choose to be. They have honored us and chosen us as, as their parents, and in a very real sense, their future genetic self is half of us. It's sort of like someone coming and saying, "I want you to be my dad, or I want you to be my mom." That's a great thing. Anyway, they're going to be flying over, with what we assume is going to be hundreds of thousands of ships. That's how many we see, and they're flying everywhere to completely alert everybody. It's a whole planetary thing. They're not interested in alerting only one nation or two nations. They want this is a whole species involvement, planetary involvement.
 
 [01:53:58] Art Bell:  
 No, it'll be planetary involvement. or
@@ -1821,20 +1824,26 @@ Yes. Well, south of our border.
 [03:03:00] Caller 3:  
 Yeah. There's a small tribe down there who believes that their god, back when the two gods fought up in the skies of the heavens, that they were put there for safety. That one day their god would return for them.
 
-[03:03:17] Unknown Speaker 1:  
+[03:03:17] Courtney Brown:  
 Mm-hmm.
 
-[03:03:17] Courtney Brown:  
-And
+[03:03:17] Caller 3:  
+And-
 
-[03:03:20] Caller 3:  
-Where are they? It's going to be very interesting.
+[03:03:20] Courtney Brown:  
+Where are they?
+
+[03:03:21] Caller 3:  
+It's going to be very interesting.
 
 [03:03:23] Courtney Brown:  
 Do you know where they are?
 
 [03:03:26] Caller 3:  
-I might have it on a videotape, I think.
+I might have it on a videotape.
+
+[03:03:28] Courtney Brown:  
+I see.
 
 [03:03:29] Art Bell:  
 This tribe, all right. West of the Rockies, you're on the air with Dr. Courtney Brown. Hi.
@@ -1914,17 +1923,35 @@ Near St. Louis.
 [03:07:13] Art Bell:  
 Yes, ma'am.
 
-[03:07:15] Unknown Speaker 5:  
-Huh.
+[03:07:15] Caller 7 (El Nora):  
+Uh-huh.
 
 [03:07:15] Art Bell:  
-Go ahead. First time callers, area 702-727-1222. All right, ma'am, you're not allowed to give your last name on the air.
+Go ahead.
+
+[03:07:17] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[03:07:23] Art Bell:  
+All right, ma'am, you're not allowed to give your last name on the air.
 
 [03:07:25] Caller 7 (El Nora):  
-Oh no, I didn't give it. I said I'm from near St. Louis.
+Oh no, I didn't give it.
+
+[03:07:26] Art Bell:  
+Oh.
+
+[03:07:27] Caller 7 (El Nora):  
+I said I'm from near St. Louis.
 
 [03:07:28] Art Bell:  
-Uh huh. Uh huh. What is your first name?
+Uh huh. And-
+
+[03:07:29] Caller 7 (El Nora):  
+Uh huh.
+
+[03:07:29] Art Bell:  
+What is your first name?
 
 [03:07:30] Caller 7 (El Nora):  
 El Nora.
@@ -1933,10 +1960,22 @@ El Nora.
 Oh, El Nora. All right. I'm sorry. Go right ahead.
 
 [03:07:34] Caller 7 (El Nora):  
-Okay. I've been listening to you for quite a while. I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
+Okay. I've been listening to you for quite a while. I listen to Art Bell quite, you know, a lot at night.
 
-[03:07:52] Unknown Speaker 6:  
-Huh.
+[03:07:41] Courtney Brown:  
+Uh huh.
+
+[03:07:42] Caller 7 (El Nora):  
+And I never know what station I'm on or that because I just switch around in the dark.
+
+[03:07:47] Courtney Brown:  
+Uh huh.
+
+[03:07:47] Caller 7 (El Nora):  
+And I had this on shortwave about oh it might be four months ago or even six.
+
+[03:07:52] Courtney Brown:  
+Uh-huh.
 
 [03:07:53] Caller 7 (El Nora):  
 And this man said that they are making E.T.s in Russia, and which is extraterrestrials. Uh huh. And well, see, it's all of us up to us, you and I and Art and all of us. We have to make up our own mind about this. Now, this is my thought on the whole thing. The only thing this could be is like the one world order thing, and what they say is that we're going to be taken over by fear. That has been said from day one.

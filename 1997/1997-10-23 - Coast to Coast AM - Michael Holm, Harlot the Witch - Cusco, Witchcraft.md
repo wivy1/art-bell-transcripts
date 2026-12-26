@@ -139,7 +139,7 @@ Hi, Michael. How are you?
 [00:23:46] Michael Holm:  
 Thank you.
 
-[00:23:46] Art Bell:  
+[00:23:46] Unknown Speaker 1 (recording):  
 Call the wild card lines area 702-727-1295.
 
 [00:23:52] Michael Holm:  
@@ -517,7 +517,7 @@ Well, those who practice what's called Wicca are the first to step forward and s
 [00:51:33] Harlot the Witch:  
 Well, I'm not surprised. I have encountered many of them here where I live. I have encountered them over the span of my years, even when I was a young child. I have pretty much been from coast to coast. I haven't made it from border to border yet. I'm one border minus, but I'm going to get there soon. And I have encountered them everywhere. And the thing that I find interesting about it is, is that once the topics come up and once it becomes an open discussion, I'm always left standing alone, and I always get these little word of mouth things coming back from them, passed to this person, and so on and so on. But it seems to me I can't find one.
 
-[00:52:16] Art Bell (recording):  
+[00:52:16] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
 [00:52:22] Harlot the Witch:  
@@ -542,7 +542,13 @@ You don't care.
 I don't care. You can use my first name.
 
 [00:52:32] Art Bell:  
-Really? All right. Go at it. I bleeped it, so let's unbleep it. Your name is Patsy.
+Really? All right.
+
+[00:52:33] Harlot the Witch:  
+Go with it.
+
+[00:52:34] Art Bell:  
+I bleeped it, so let's unbleep it. Your name is Patsy.
 
 [00:52:38] Harlot the Witch:  
 Exactly.
@@ -551,10 +557,22 @@ Exactly.
 Ooh, boy, you're really sticking your neck out here.
 
 [00:52:42] Harlot the Witch:  
-There's Wiccans listening to the station right now, no more than about eight blocks from where I'm live, and I'm tired of it. And they know who it is now, and they have an opportunity, and I welcome the opportunity. I am not going to bicker. I will not get into a rambling discussion about irrelevant things. I want to discuss relevancy here.
+There's Wiccans listening to the station right now, no more than about eight blocks from where I'm live, and I'm tired of it. And they know who it is now, and they have an opportunity, and I welcome the opportunity. I am not going to bicker. I will not get into a rambling discussion about irrelevant things. I want to discuss-
+
+[00:53:03] Art Bell:  
+Okay.
+
+[00:53:04] Harlot the Witch:  
+Discuss relevancy here.
 
 [00:53:05] Art Bell:  
-All right, we'll do that. Do you want to say what city you're in?
+All right, we'll do that.
+
+[00:53:06] Harlot the Witch:  
+Okay, thank you.
+
+[00:53:07] Art Bell:  
+Do you want to say what city you're in?
 
 [00:53:09] Harlot the Witch:  
 Yes, I'm in Salt Lake City, Utah. I am exactly two blocks from the Mormon LDS temple.
@@ -1493,7 +1511,25 @@ Actually, I think you did get it right. The answer is that in less than a blink 
 And that is absolutely true, and we fully accept it.
 
 [02:26:22] Art Bell:  
-Well, I think you gave the right answer. First-time caller line. First-time callers call area 702-727-1222. Okay, we're going to have to start all over again. The one thing we don't want you to do is to put your last name on the air, dear. So let's begin again. Your name is?
+Well, I think you gave the right answer. First-time caller line.
+
+[02:26:25] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
+
+[02:26:31] Art Bell:  
+Okay, we're going to have to start all over again. The one thing
+
+[02:26:33] Caller 13 (Tara):  
+No.
+
+[02:26:33] Art Bell:  
+We don't want you to do is to put your last name on the air, dear.
+
+[02:26:37] Caller 13 (Tara):  
+Okay.
+
+[02:26:37] Art Bell:  
+So let's begin again. Your name is?
 
 [02:26:40] Caller 13 (Tara):  
 Tara.

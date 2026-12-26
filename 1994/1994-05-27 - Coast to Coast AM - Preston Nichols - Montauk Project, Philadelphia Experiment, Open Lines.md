@@ -2004,7 +2004,13 @@ The latest news: NBC reporting that international inspectors were in fact not al
 
 The administration's point man on Haiti said of the rulers in Haiti yesterday, "quote They've broken their word and cannot be trusted." End quote. The U.S. now seems ready to send at least advisers into the Dominican Republic. Vice President Gore was talking about it yesterday to try to help seal the border. It was a very interesting discussion the vice president had. He said, "Well, you know, the military of a sovereign nation have got to be the ones sealing the border." But he said, "Substantial help can be provided." Now, he means American troops. He means UN trucks, helicopters, and communications equipment to be sent down to the Dominican Republic. Seal teams are already on the way. Critics in Congress say the sanctions are a joke, and they want military action soon.
 
-Chopper. First time callers call area 702-727-1222. Well, let me rephrase that. I don't often, I don't frequently bleep myself, but let me rephrase what I just wanted to tell you.
+Chopper g-
+
+[01:31:25] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
+
+[01:31:32] Art Bell:  
+Well, let me rephrase that. I don't often, I don't frequently bleep myself, but let me rephrase what I just wanted to tell you.
 
 The administration is now admitting that there were two, not one, but two helicopters involved in going to the golf course. The deeper this gets, the more this administration gets into trouble. The White House at first, once again, denied there was a second helicopter involved. Now they admit it. The excuse seems to be that on these kinds of missions, whatever it was, the helicopters travel in pairs? Now I don't get that. I don't understand that. Why would they travel in pairs? Are they like mating birds or something? Do they have to travel in pairs? Every time the White House opens their mouth on this, they get into more trouble, and they look less credible. Everything they say is then later challenged, or turns out to be not true. It's incredible.
 
