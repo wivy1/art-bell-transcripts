@@ -1520,27 +1520,48 @@ Yep.
 Well, I'm glad for that because it worked out well, and I've taken numerous tests. Every time I've gone, the cost now is $6.45 to take a test, and every time I've passed at least one level. But I had a technical background, so I had an easy time studying for it. But the code was something that was giving me a little bit of trouble. I'm.
 
 [01:50:09] Art Bell:  
-Yes, see, Wayne, there you are. I mean, by the time you're in your 50s, you don't learn the code the way you did. Oh, fiddlestick! Oh, I know it's true. Come on, the young Jeff.
+Yes, see, Wayne, there you are. I mean, by the time you're in your 50s, you don't learn the code the way you did.
 
-[01:50:18] Unknown Speaker 1:  
+[01:50:14] Wayne Green:  
+Oh, fiddlestick!
+
+[01:50:15] Art Bell:  
+Oh, I know it's true. Come on, the young-
+
+[01:50:17] Wayne Green:  
+Jeff?
+
+[01:50:18] Caller 7 (Jeff):  
 Yes.
 
 [01:50:19] Wayne Green:  
 Are you a Mac person or a PC?
 
 [01:50:21] Caller 7 (Jeff):  
-No, well, I'm everything. I've got a arcade of old DEC computers and everything else in the basement, so I've done it all and got it all. But well, that's where the DEC computers are. Yeah.
+No, well, I'm everything. I've got a-
+
+[01:50:24] Art Bell:  
+Watch-
+
+[01:50:24] Caller 7 (Jeff):  
+An arcade of old DEC computers and everything else in the basement, so I've done it all and got it all. But-
+
+[01:50:30] Wayne Green:  
+Well, that's where the DEC computers are.
+
+[01:50:32] Caller 7 (Jeff):  
+Yeah.
 
 [01:50:32] Art Bell:  
 Is a Mac really a computer?
 
-[01:50:34] Caller 7 (Jeff):  
-Oh yeah. I just got an iMac. I just got the iMac DV.
+[01:50:34] Wayne Green:  
+Oh, yes. I just got an iMac. I just got the iMac DV.
 
 [01:50:39] Art Bell:  
 Did you really?
 
-[01:50:40] Caller 7 (Jeff):  
+[01:50:40] Wayne Green:  
 Yep.
 
 [01:50:41] Art Bell:  
@@ -2599,19 +2620,19 @@ Good morning, Art. This is Jeff calling. I'm just west of Wheeling, West Virgini
 [02:35:57] Art Bell:  
 Yes, sir.
 
-[02:36:00] Unknown Speaker 2 (recording):  
+[02:36:00] Unknown Speaker 1 (recording):  
 We're sorry. The Nextel number you are trying to reach is not in service at this time.
 
 [02:36:04] Art Bell:  
 Wow.
 
-[02:36:05] Unknown Speaker 2 (recording):  
-Check the number and dial again.
+[02:36:05] Unknown Speaker 1 (recording):  
+Please check the number and dial again.
 
 [02:36:07] Art Bell:  
 See, we just lost that caller. And thank you, lady.
 
-[02:36:12] Unknown Speaker 2 (recording):  
+[02:36:12] Unknown Speaker 1 (recording):  
 We're sorry.
 
 [02:36:13] Art Bell:  
@@ -2987,9 +3008,9 @@ Is this the Art Bell program?
 That it is.
 
 [02:53:25] Caller 21:  
-Okay. Am I? I'm not on the air.
+Okay. Am I on? I'm not on the air.
 
-[02:53:27] Ross Mitchell (recording):  
+[02:53:27] Unknown Speaker 2 (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:53:33] Caller 21:  
@@ -3052,7 +3073,7 @@ Brett from Santa Cruz.
 [02:56:51] Art Bell:  
 Hi, Brett.
 
-[02:56:52] Art Bell (recording):  
+[02:56:52] Unknown Speaker 2 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:56:58] Caller 22 (Brett):  

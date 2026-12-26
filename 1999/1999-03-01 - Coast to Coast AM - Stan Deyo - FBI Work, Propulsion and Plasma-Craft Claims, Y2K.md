@@ -815,7 +815,7 @@ From the time they realize their sexuality, or even prior to that time, they kno
 [01:42:01] Stan Deyo:  
 Where I think I draw the line, it's not with that; it's with people of both sexes, for that matter. You know, heterosexual and homosexual, who are like in the gay parades in the Mardi Gras and in Brazil and here, who afterwards, or even sometimes during that, engage in raucous cross-sexual parties and that kind of stuff. That's just pure lust. That's not love at all. That's different than two people loving each other and having a relationship. That is becoming rampant, and quite honestly, it makes me fear for Australia. It makes me fear for America and anywhere.
 
-[01:42:35] Ross Mitchell:  
+[01:42:35] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [01:42:40] Stan Deyo:  

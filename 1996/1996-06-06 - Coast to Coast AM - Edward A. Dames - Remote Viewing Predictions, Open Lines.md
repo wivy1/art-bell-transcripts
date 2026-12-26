@@ -2596,7 +2596,7 @@ And that is, I wish, you know, not for the proselytizing aspect of the Bible, as
 [02:19:12] Art Bell:  
 Nope, nope, nope, nope, nope, nope, nope, nope. That's a rule. You can wish all you want. You wish all you want. That's a rock hard rule of the show. This program talks in a way, one way or the other, more about religion, in one way or another, than most shows ever thought of doing, of the generally secular sort. But I don't allow Bible quoting, and I'm not going to. It's a hard bedrock rule, one of the very few that I have. For preaching and actual quoting of Scripture, go to church, or go get your Bible and read it. We don't do that here. It's just a hard, fast rule. Then we get junior preachers, you know, and they will call up and they will Scripture on the air is what you know is their way of preaching, and I don't want to be preached to, and I think that's for church. In terms of a general discussion of Bible prophecy, I have no problem at all with that. In fact, if I find a good guest, I'd be glad to have them on. I would be more than happy to have them on. But preaching, uh-uh, uh-uh.
 
-[02:20:24] Ross Mitchell:  
+[02:20:24] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [02:20:29] Caller 34:  

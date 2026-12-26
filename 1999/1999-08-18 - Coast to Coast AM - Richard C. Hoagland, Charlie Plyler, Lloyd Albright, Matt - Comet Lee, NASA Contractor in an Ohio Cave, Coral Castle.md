@@ -1617,7 +1617,7 @@ Go ahead.
 [01:36:54] Richard C. Hoagland:  
 In my early years, when I didn't understand the levels of NASA that exist, I was in California and I was driving some folks to a dinner party and they were all hippies and it turned out that they had some pretty incriminating things in their luggage because they were going to South America or they were from I forget exactly the details, but -
 
-[01:37:14] Ross Mitchell (recording):  
+[01:37:14] Unknown Speaker 1 (recording):  
 Do the wild thing at 775-727-1295.
 
 [01:37:21] Richard C. Hoagland:  

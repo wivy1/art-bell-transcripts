@@ -1742,13 +1742,43 @@ Okay, he just predicted a lot of the earthquakes, Seattle.
 Sollog this, Sollog that. I know. I see a lot of arguments on the internet about his accuracy. Or
 
 [02:13:01] Caller 11:  
-I just, I had a theory for anybody out there who has heard of him. Perhaps he is the prophet that is going to be rising with the antichrist.
+I just, I had a theory for anybody out there who has heard of him. Perhaps he is the prophet that is going to be rising with the antichrist. I've read a lot of Kathleen-
 
-[02:13:10] Art Bell:  
-I've read a lot of Kathleen. First time callers, area code 775-727-1222. Is real? No, no. See, now I said I wasn't going to air that. Remember? Oh, remember I said I wasn't going to air that. So I just I had to bleep that out because you aired it. Oh, so because of yeah, don't repeat it.
+[02:13:13] Unknown Speaker 1 (recording):  
+First time callers, area code 775-727-1222.
+
+[02:13:18] Caller 11:  
+Is real?
+
+[02:13:19] Art Bell:  
+No, no. See, now I said I wasn't going to air that. Remember?
+
+[02:13:22] Caller 11:  
+Oh.
+
+[02:13:22] Art Bell:  
+Remember I said I wasn't going to air that?
+
+[02:13:23] Caller 11:  
+No. No, I'm-
+
+[02:13:24] Art Bell:  
+So I just I had to bleep that out because you aired it.
+
+[02:13:27] Caller 11:  
+Oh.
+
+[02:13:28] Art Bell:  
+So-
+
+[02:13:28] Caller 11:  
+Oh, because of-
+
+[02:13:29] Art Bell:  
+Yeah, don't, don't, don't, don't repeat it.
 
 [02:13:32] Caller 11:  
-Okay,
+Okay. I apologize.
 
 [02:13:32] Art Bell:  
 I have to bleep it again.

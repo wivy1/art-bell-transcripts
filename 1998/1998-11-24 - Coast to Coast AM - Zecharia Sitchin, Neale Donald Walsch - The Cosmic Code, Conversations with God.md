@@ -981,7 +981,7 @@ Millions and millions is right, Art, and the purpose of the Hitler experience wa
 [02:11:40] Art Bell:  
 All right, now I understand. East of the Rockies, you're on the air with Neale Donald Walsch.
 
-[02:11:45] Ross Mitchell (recording):  
+[02:11:45] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [02:11:52] Art Bell:  
