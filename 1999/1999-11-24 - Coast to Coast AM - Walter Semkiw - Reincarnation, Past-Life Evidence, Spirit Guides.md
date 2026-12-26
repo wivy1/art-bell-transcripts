@@ -822,9 +822,6 @@ Doctor, we're at the bottom of the hour. Hold on just a moment.
 
 Yes, I saw an interview with an NFL linebacker the other day. I forget who it was, but his biggest wish was. He said, "I can't wait to get out on the field and really hit somebody, and I mean, really crush him out there." And you know, you could see his eyes light up as he considered the prospect of crushing somebody on the other team, and he was living for that. A little bit of all of that in some of us, huh?
 
-[01:05:57] Unknown Speaker 1:  
-[unclear: and let]
-
 [01:06:41] Art Bell:  
 Good morning, everybody. My guest is Dr. Walter Semkiw. Almost sounds like an explosive, doesn't it? And what he has to say is a little bit that way. He doesn't think there is reincarnation. He knows there is reincarnation. We've got a lot to talk about tonight. I'm Art Bell. Stay right where you are. And yes, happy Thanksgiving to most of the country. Now sweeping to the west and headed toward the Hawaiian Islands.
 
@@ -2230,12 +2227,16 @@ What a pretty good idea!
 Yeah, just wondered that, and I thought maybe you'd ask Ed Dames next time you talk to him.
 
 [02:49:01] Art Bell:  
-I will indeed. Thank you. Oh, what a pretty interesting concept that the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability. Do the wild thing at 775-727-1295.
+I will indeed. Thank you. Oh, what a pretty interesting concept that the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability.
 
+[02:49:41] Unknown Speaker 1 (recording):  
+Do the wild thing at 775-727-1295.
+
+[02:49:46] Art Bell:  
 But David, I can't allow you to put your last name on the air.
 
 [02:49:49] Caller 19 (Dave):  
-I did. I said David Packerland.
+No, I didn't. I said David Packerland.
 
 [02:49:52] Art Bell:  
 Oh, Packerland.
@@ -2244,9 +2245,9 @@ Oh, Packerland.
 Yeah, remember me, Dave from Packerland.
 
 [02:49:55] Art Bell:  
-Yes, I, I get, I get it now, Packerland.
+Yes, I, I get, I get it now, Packerland. Yes.
 
-[02:49:57] Caller 19 (Dave):  
+[02:49:59] Caller 19 (Dave):  
 Hey, happy Thanksgiving, guy.
 
 [02:50:01] Art Bell:  

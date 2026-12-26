@@ -1434,10 +1434,7 @@ Hello.
 This is Bill in Laguna Hills, California.
 
 [01:40:01] Art Bell:  
-Yes, sir.
-
-[01:40:01] Unknown Speaker 1:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [01:40:02] Caller 10 (Bill):  
 Art, I've heard about your back problems.
@@ -1656,25 +1653,55 @@ Okay, sir.
 This is Matt calling from Upland, California.
 
 [01:51:04] Art Bell:  
-Hey, Matt, on KFI.
+Hey, Matt.
 
 [01:51:05] Caller 14 (Matt):  
+On KFI.
+
+[01:51:05] Art Bell:  
+Ri-
+
+[01:51:06] Unknown Speaker 1 (recording):  
 The wild thing at 775-727-1295.
 
 [01:51:11] Art Bell:  
-I want to eliminate that. I don't want to talk about that, sir.
+I want to eliminate that.
+
+[01:51:13] Caller 14 (Matt):  
+Okay.
+
+[01:51:13] Art Bell:  
+I don't want to talk about that, sir.
 
 [01:51:15] Caller 14 (Matt):  
-Oh,
+Oh, okay. Sorry, sorry.
 
-[01:51:15] Art Bell:  
-Okay. So let's move on to something else.
+[01:51:16] Art Bell:  
+So let's move on to something else.
 
 [01:51:17] Caller 14 (Matt):  
-Sorry, sorry. Love is a powerful thing. I just want to tell you a quick story before I ask you a question. I had I lost my grandpa a couple weeks ago, and I was so sad because I never got to see him before he had passed, and I just kept writhing. Or you know, finally, I had a dream that seemed so real, as if he came to me in my dream and like forgave me for it, and we embraced in the dream, and I cried and stuff, and it seemed so real. It was just amazing, you know. That was like just backing up the love.
+Yes, sorry, sorry. Love is a powerful thing. I just want to tell you a quick story before I ask you a question. I had I lost my grandpa a couple weeks ago, and I was so sad because I never got to see him before he had passed, and I just kept writhing. Or you know, finally, I had a dream that seemed so real, as if he came to me in my dream and like forgave me for it, and we embraced in the dream, and I cried and stuff, and it seemed so real. It was just amazing, you know. That was like just backing up the love.
 
 [01:51:43] Art Bell:  
-Well, you can figure two possibilities, right? One possibility is that your brain wanting this settled, caused you to have that dream. True. Or, it really happened, and science now is finally to the point where they're beginning to investigate whether the latter is possible, one possibility, and I think it is.
+Well, you can figure two possibilities, right? One possibility is that your brain,
+
+[01:51:49] Caller 14 (Matt):  
+Mm-hmm.
+
+[01:51:49] Art Bell:  
+wanting this settled,
+
+[01:51:51] Caller 14 (Matt):  
+Mm-hmm.
+
+[01:51:51] Art Bell:  
+caused you to have that dream.
+
+[01:51:53] Caller 14 (Matt):  
+True.
+
+[01:51:53] Art Bell:  
+Or, it really happened, and science now is finally to the point where they're beginning to investigate whether the latter is possible, one possibility, and I think it is.
 
 [01:52:05] Caller 14 (Matt):  
 Yeah, definitely. And the question I just wanted to ask you was if you could give me a breakdown of the concept of non-locality thing.
@@ -2177,13 +2204,31 @@ Yeah, I'm. I've been sitting on that story, sir. I'm aware of it. Somebody did s
 That's a concern, concern, considering all the other possible involvements.
 
 [02:15:55] Art Bell:  
-Yeah, this gentleman is exactly right. That and there have been chemicals stolen and trucks, you know that kind of thing. And maybe you know that kind of thing probably also goes on all the time, but we're sort of hypersensitive to it all now. Any story of anything in that area gets a lot of attention since nine eleven, as I guess it should. You know, we're in a different world right now. East of the Rockies, you're on the air. Good morning. West of the Rockies, call toll free 1-800-618-8255. No, no, no, no, Andre, Andre, I had to just bleep that out. You're not allowed to give your last name on the air. So. Oh,
+Yeah, this gentleman is exactly right. That and there have been chemicals stolen and trucks, you know that kind of thing. And maybe you know that kind of thing probably also goes on all the time, but we're sort of hypersensitive to it all now. Any story of anything in that area gets a lot of attention since nine eleven, as I guess it should. You know, we're in a different world right now. East of the Rockies, you're on the air. Good morning.
+
+[02:16:27] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[02:16:32] Art Bell:  
+No, no, no,
+
+[02:16:33] Caller 21 (Andre):  
+Florida.
+
+[02:16:33] Art Bell:  
+No, Andre, Andre, I had to just bleep that out. You're not allowed to give your last name on the air. So-
 
 [02:16:40] Caller 21 (Andre):  
-I'm sorry.
+Oh, I'm sorry.
 
 [02:16:41] Art Bell:  
-That's quite all right. We'll just call you Andre. And where are you?
+That's quite all right. We'll just
+
+[02:16:42] Caller 21 (Andre):  
+I have-
+
+[02:16:43] Art Bell:  
+call you Andre. And where are you?
 
 [02:16:45] Caller 21 (Andre):  
 I'm on 95 in Florida. I'm a truck driver, and I have been trying and trying and trying to get in touch with you, and I finally have. And it's such an honor to speak with you.
@@ -2192,7 +2237,13 @@ I'm on 95 in Florida. I'm a truck driver, and I have been trying and trying and 
 Thank you very much. Well, here you are.
 
 [02:16:57] Caller 21 (Andre):  
-Well, I want to speak about reincarnation. Okay. When I was a child, I just I guess started speaking. My mother has informed me about this, and I remember it clearly. But she told me when I finally started talking to her about this. I must have been about four years old, and my mother's friends were over at the house, and they were bouncing me on their knee and I have a scar on my left wrist and one of my mother's friends asked me where I got the scar from and I said I was shot when I was in Civil War.
+Well, I want to speak about reincarnation.
+
+[02:17:00] Art Bell:  
+Okay.
+
+[02:17:02] Caller 21 (Andre):  
+When I was a child, I just I guess started speaking. My mother has informed me about this, and I remember it clearly. But she told me when I finally started talking to her about this. I must have been about four years old, and my mother's friends were over at the house, and they were bouncing me on their knee and I have a scar on my left wrist and one of my mother's friends asked me where I got the scar from and I said I was shot when I was in Civil War.
 
 [02:17:30] Art Bell:  
 Oh really? And how old were you again?
@@ -2398,11 +2449,8 @@ Well, I don't know. I just... I didn't know how, you know, like if they were... 
 [02:27:17] Art Bell:  
 That was a big, big stock of mining dynamite.
 
-[02:27:22] Unknown Speaker 2:  
-Boom.
-
-[02:27:24] Caller 23 (Brandy):  
-But that thing that you were talking about, people not flying.
+[02:27:22] Caller 23 (Brandy):  
+Boom. But that thing that you were talking about, people not flying.
 
 [02:27:28] Art Bell:  
 Yes, not not doing a lot of elective flying. You know, for fun kind of flying.

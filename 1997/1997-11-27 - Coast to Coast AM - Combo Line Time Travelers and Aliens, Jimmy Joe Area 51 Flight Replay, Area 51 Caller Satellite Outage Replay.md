@@ -2082,8 +2082,11 @@ What did you break through to?
 [01:42:30] Caller 19 (Rebecca):  
 Well, when I was 14 or 13, when I was 13 years old, I had a vision, I think, or I thought it was.
 
-[01:42:41] Art Bell:  
-First time callers, area 702-727-1222. All right, now you use one more word like that, and I will cut you off, Rebecca.
+[01:42:41] Unknown Speaker 1 (recording):  
+First time callers, area 702-727-1222.
+
+[01:42:47] Art Bell:  
+All right, now you use one more word like that, and I will cut you off, Rebecca.
 
 [01:42:51] Caller 19 (Rebecca):  
 Okay, I'm sorry.
@@ -2095,7 +2098,13 @@ Because that kind of language doesn't go on the air.
 All right.
 
 [01:42:55] Art Bell:  
-You know, you get me in trouble. You can't use that kind of language on the air.
+You know,
+
+[01:42:56] Caller 19 (Rebecca):  
+Okay.
+
+[01:42:56] Art Bell:  
+you get me in trouble. You can't use that kind of language on the air.
 
 [01:42:58] Caller 19 (Rebecca):  
 All right.

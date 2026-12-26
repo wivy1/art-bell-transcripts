@@ -1188,7 +1188,7 @@ Minneapolis, all right.
 [02:05:20] Caller 1 (Kim):  
 And about six years, five or six years ago, something similar to what you're talking about happened to me. And for many years up until now, I thought it was like a demonic possession or something.
 
-[02:05:33] Unknown Speaker 1:  
+[02:05:33] Art Bell:  
 Sure.
 
 [02:05:34] Caller 1 (Kim):  
@@ -1624,9 +1624,15 @@ Something I want to mention, Art, because there's a lot of people out there who 
 All right.
 
 [02:44:19] Albert Taylor:  
-And I ask this in all my lectures that I do up and down the coast and into various places in the country. One of those is that if you fly in your dreams, whether you think you're really having a flying dream or not, that is a clue that you may be having an OBE or close to one. Another one, the one of the callers mentioned vibration.
+And I ask this in all my lectures that I do up and down the coast and into various places in the country. One of those is that if you fly in your dreams, whether you think you're really having a flying dream or not, that is a clue that you may be having an OBE or close to one.
 
-[02:44:38] Unknown Speaker 2:  
+[02:44:35] Art Bell:  
+Oh.
+
+[02:44:35] Albert Taylor:  
+Another one, the one of the callers mentioned vibration.
+
+[02:44:38] Art Bell:  
 Yep.
 
 [02:44:38] Albert Taylor:  
@@ -1887,7 +1893,7 @@ Do you know how important that is? What you just said. I swear, I it's like magi
 [03:09:49] Caller 8:  
 Just, you know, just all of a sudden, I said, "Calm down, just calm down."
 
-[03:09:53] Unknown Speaker 3:  
+[03:09:53] Albert Taylor:  
 Right.
 
 [03:09:54] Caller 8:  
@@ -1905,11 +1911,17 @@ I've done that. I've done that. Too much enthusiasm, too much excitement, that b
 [03:10:21] Caller 8:  
 It sure does. It sure does. And now this, like I said, this was about six months ago that I actually was to the point where I can control it, that I really could just calm myself down and go through. And one interesting thing, I've not had the paralysis since, and I don't know if that's that I just now maybe I just go through. And sometimes when I go to sleep, I try to concentrate and I actually feel myself going there, and I get really excited. And I go, "Calm down, calm down."
 
-[03:10:50] Unknown Speaker 4:  
-Right?
+[03:10:50] Albert Taylor:  
+Right.
 
 [03:10:50] Caller 8:  
-And I just slip right through. Right there I am.
+And I just slip right through.
+
+[03:10:52] Albert Taylor:  
+Right.
+
+[03:10:52] Caller 8:  
+And there I am.
 
 [03:10:52] Albert Taylor:  
 When you feel excited, your heart starts speeding up.
@@ -1942,10 +1954,31 @@ I it just took a lot of practice, Art. Just coming to that door like that kitten
 I'm a cat person. I can relate. Do you have a question, ma'am?
 
 [03:11:32] Caller 8:  
-Ah, yes. Actually, one more comment is that the best time seems to be during light sleep for me. When I wake up in the morning and I can doze off for just a few minutes, and it happens then or for a quick nap in the afternoon. Yes. Sometimes go in, lay down for a quick nap. I go right there, fly around for a while, come back. It's amazing. Right. And one thing I wanted to ask, a couple quick questions is I can do what I call being in both worlds, and is that unusual? I'll be flying, and which is my favorite thing to do. It's just the most amazing thing, and I'll hear the trash truck out front,
+Ah, yes. Actually, one more comment is that the best time seems to be during light sleep for me. When I wake up in the morning and I can doze off for just a few minutes, and it happens then or for a quick
 
-[03:12:08] Unknown Speaker 4:  
-Right?
+[03:11:44] Art Bell:  
+Yes.
+
+[03:11:44] Caller 8:  
+nap in the afternoon.
+
+[03:11:45] Art Bell:  
+Yes.
+
+[03:11:45] Albert Taylor:  
+Right.
+
+[03:11:46] Caller 8:  
+Sometimes go in, lay down for a quick nap. I go right there, fly around for a while, come back. It's amazing.
+
+[03:11:52] Albert Taylor:  
+Right.
+
+[03:11:52] Caller 8:  
+And one thing I wanted to ask, a couple quick questions is I can do what I call being in both worlds, and is that unusual? I'll be flying, and which is my favorite thing to do. It's just the most amazing thing, and I'll hear the trash truck out front,
+
+[03:12:08] Albert Taylor:  
+Right.
 
 [03:12:08] Caller 8:  
 And I'm lying there while I'm fly I'm flying, and I go, oh, and I curse the trash truck, and I say, "Please hurry up and leave. Do not wake me up." It's the most bizarre thing.
@@ -2232,11 +2265,14 @@ But I could control it like an out of body experience.
 [03:36:39] Caller 11 (Christy):  
 And then they started turning into like nightmares. And then I would try to come out of it to wake up, and I would have to say, I found you know I thought if I said you know I want to wake up, that I could you know come out of it, and I couldn't say it. And then finally, if I did say it, I would think that I woke up. You know, I would you know sit up in bed, but the dream you know the nightmare would continue, and I'd have to do this five or six times before I would actually wake up.
 
-[03:37:13] Unknown Speaker 5:  
-Huh.
-
 [03:37:13] Albert Taylor:  
-So and in the beginning, you said you could control it.
+Uh-huh.
+
+[03:37:14] Caller 11 (Christy):  
+So, and because of that-
+
+[03:37:14] Albert Taylor:  
+In the beginning, you said you could control it.
 
 [03:37:16] Caller 11 (Christy):  
 Yeah.
@@ -2410,16 +2446,28 @@ All right.
 That's all I have to say.
 
 [03:45:16] Art Bell:  
-All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor.
+All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
 
 [03:45:22] Caller 14:  
-Hi. Good morning, gentlemen.
+Good morning, gentlemen.
 
 [03:45:23] Art Bell:  
-Good morning. Where are you, sir?
+Good morning. Where-
+
+[03:45:23] Albert Taylor:  
+Morning.
+
+[03:45:24] Art Bell:  
+where are you, sir?
 
 [03:45:24] Caller 14:  
-I am in Ocean Beach, California.
+I am in Ocean Beach,
+
+[03:45:27] Art Bell:  
+All right.
+
+[03:45:27] Caller 14:  
+California.
 
 [03:45:28] Art Bell:  
 Okay.
@@ -2427,8 +2475,11 @@ Okay.
 [03:45:28] Caller 14:  
 May I give my last name?
 
-[03:45:31] Art Bell:  
-First time callers, call area 702-727-1222. Okay. Well, no, he just disqualified himself. I didn't want a last name, and he couldn't resist. I guess first time caller line, you're on the air. How are you doing?
+[03:45:31] Unknown Speaker 1 (recording):  
+First time callers, call area 702-727-1222.
+
+[03:45:38] Art Bell:  
+Okay. Well, no, he just disqualified himself. I didn't want a last name, and he couldn't resist. I guess first time caller line, you're on the air. How are you doing?
 
 [03:45:46] Caller 15 (Mary):  
 Fine. How are you?

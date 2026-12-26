@@ -218,7 +218,13 @@ It is essentially a government contractor. I guess you would say yes. It is the 
 During what years?
 
 [00:25:41] Joyce Riley:  
-My evidence, like I said, is '82 through '89. However, I have evidence coming to me that shows '90 through '92. So that these biologicals have been sold to Saddam Hussein in a time period, and I believe without any hesitation, I can say that they were sold through May of 1990. Now you will understand that war was essentially declared in August of 1990. Right. Why we were doing this, I cannot answer that question. The issue is we were doing it.
+My evidence, like I said, is '82 through '89. However, I have evidence coming to me that shows '90 through '92. So that these biologicals have been sold to Saddam Hussein in a time period, and I believe without any hesitation, I can say that they were sold through May of 1990. Now you will understand that war was essentially declared in August of 1990.
+
+[00:26:05] Art Bell:  
+Right.
+
+[00:26:06] Joyce Riley:  
+Why we were doing this, I cannot answer that question. The issue is we were doing it.
 
 [00:26:10] Art Bell:  
 We did it.
@@ -227,7 +233,7 @@ We did it.
 The issue is that we sold anthrax. We sold *Clostridium botulinum*. We sold *Staph*. We sold *Strep*. We sold *E. coli*, and we have a list of those class three pathogens that were sold to Saddam Hussein.
 
 [00:26:23] Art Bell:  
-Well, let's say that we even sold him something more horrible, concocted after that Senate hearing. This is the end of side one. Please leave the cassette exactly where it is. We-I mean-you're talking about a disease that's now back in this country, and it is my understanding that whatever in the hell it is, other people are now beginning to get it. People who were not there, relatives, loved ones, correct?
+Well, let's say that we even sold him something more horrible, concocted after that Senate hearing. We-I mean-you're talking about a disease that's now back in this country, and it is my understanding that whatever in the hell it is, other people are now beginning to get it. People who were not there, relatives, loved ones, correct?
 
 [00:26:47] Joyce Riley:  
 Yes.
@@ -595,11 +601,17 @@ Well, if somebody would be so kind as to send it to me, I'd be glad to publicize
 [01:01:54] Joyce Riley:  
 Excellent, excellent.
 
-[01:01:56] Ross Mitchell:  
-This is the end of side one. This is CBC.
+[01:02:02] Ross Mitchell:  
+This is CBC.
 
 [01:02:05] Art Bell:  
-All right, let's take a few questions from the audience west of the Rockies. You're on the air with Joyce Riley and do the wild thing at 702-727-1295. No, no, no. We can't take your last name, dear. Okay. It's one thing you're not allowed to do. So your name is
+All right, let's take a few questions from the audience west of the Rockies. You're on the air with Joyce Riley and-
+
+[01:02:11] Unknown Speaker 1:  
+Do the wild thing at 702-727-1295.
+
+[01:02:16] Art Bell:  
+No, no, no. We can't take your last name, dear. Okay. It's one thing you're not allowed to do. So your name is
 
 [01:02:22] Caller 1 (Sheila):  
 Sheila.
@@ -776,16 +788,16 @@ All right, Joyce, look. I'm going to ask you to stay one more hour and answer ca
 Certainly.
 
 [01:18:07] Art Bell:  
-All right, good. Joyce Riley is my guest, and I bet you didn't think it involved all of this-the Gulf War syndrome, did you? Just just those who were over there. Well, it isn't that way at all. I suggest you keep listening. If you have questions, we'll begin to lay heavily into the phones this next hour. You're listening to the CBC
+All right, good. Joyce Riley is my guest, and I bet you didn't think it involved all of this-the Gulf War syndrome, did you? Just just those who were over there. Well, it isn't that way at all. I suggest you keep listening. If you have questions, we'll begin to lay heavily into the phones this next hour. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[01:18:44] Joyce Riley:  
-Now back to the best
+[01:18:59] Unknown Speaker 2:  
+And now back to the Best of Art Bell.
 
 [01:19:01] Ross Mitchell:  
-Of Art Bell from the Kingdom of Nye, coast to coast
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
-[01:19:03] Art Bell:  
-AM continues with Art Bell. Back now to Houston, Texas, and Joyce Riley. Joyce, you there?
+[01:19:06] Art Bell:  
+Back now to Houston, Texas, and Joyce Riley. Joyce, you there?
 
 [01:19:09] Joyce Riley:  
 Yes, I am.
@@ -1117,8 +1129,8 @@ All right.
 [01:39:44] Joyce Riley:  
 Just for information.
 
-[01:39:45] Ross Mitchell:  
-This is the end of side one. This is the CBC Radio Network.
+[01:39:50] Ross Mitchell:  
+This is the CBC Radio Network.
 
 [01:39:54] Art Bell:  
 Wildcard line, you're on the air with Joyce Riley in Houston.
@@ -1415,4 +1427,10 @@ Brother.
 This is not a positive thing to talk about in the military. I will warn you if you're active duty, do not go in and talk to your commander about it tomorrow morning. In fact.
 
 [01:56:38] Art Bell:  
-Or you're going to end up getting separated, Joyce. We're out of time. You've been wonderful, Joyce, staying awake with us this long, and we'll probably end up doing another show, Joyce. Thank you and good luck. Thank you. Godspeed. Take care. That's it. We'll be back with open lines. I'm Art Bell. And this is CBC.
+Or you're going to end up getting separated, Joyce. We're out of time. You've been wonderful, Joyce, staying awake with us this long, and we'll probably end up doing another show, Joyce. Thank you and good luck.
+
+[01:56:49] Joyce Riley:  
+Thank you.
+
+[01:56:49] Art Bell:  
+Godspeed, Godspeed. Take care. That's it. We'll be back with open lines. I'm Art Bell. And this is CBC.

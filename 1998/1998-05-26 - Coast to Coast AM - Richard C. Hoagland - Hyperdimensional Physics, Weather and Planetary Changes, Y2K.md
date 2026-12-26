@@ -472,7 +472,7 @@ So his only area of disagreement with you is not hyperdimensional physics. It's 
 [00:30:53] Richard C. Hoagland:  
 Yeah. And he also claims I wasn't the first to propose Europa as an ocean, and you know I mean this has become a political witch hunt, and you know people like Terry Dickinson and Arthur Clarke and others. I mean I really don't want to dignify this with any further discussion because he's not playing fair. Now you know that I have stepped up to the plate with honest debates with men of integrity. You know at
 
-[00:31:16] Art Bell:  
+[00:31:16] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [00:31:21] Richard C. Hoagland:  
@@ -482,13 +482,19 @@ Ken Starr and the president, and I you know unlike Clinton, who should have said
 Yeah. Well, okay, but that does stand. I mean you're not even willing to devote like 15 minutes to it.
 
 [00:31:37] Richard C. Hoagland:  
-It's not worthy of 15 minutes. It's not worthy of five. I've given it more time tonight than we have know, time for in a very
+It's not worthy of 15 minutes. It's not worthy of five. I've given it more time tonight than we have, you know, time for in a very busy schedule.
 
 [00:31:42] Art Bell:  
-Well. He does. He does write very cogent, albeit somewhat flaming. That's a
+Well. He does. He does write very cogent, albeit somewhat flaming-
 
-[00:31:50] Richard C. Hoagland:  
-Contradiction in terms. Well, no, they're flaming. Look, science has no business of being flaming.
+[00:31:49] Richard C. Hoagland:  
+Boy, that's a contradiction in terms.
+
+[00:31:51] Art Bell:  
+Well, no, they're-
+
+[00:31:52] Richard C. Hoagland:  
+Cogent, flaming? No, look, science has no business of being flaming.
 
 [00:31:55] Art Bell:  
 They're cogent flames. I mean, they're they really are. They're intellectual flames, Richard.

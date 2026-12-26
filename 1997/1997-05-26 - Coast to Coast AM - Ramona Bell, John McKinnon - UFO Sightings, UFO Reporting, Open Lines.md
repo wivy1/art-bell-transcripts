@@ -1247,7 +1247,13 @@ All right. Take care. West of the Rocky—
 Call the Wildcard lines, area 702-727-1295.
 
 [01:17:52] Art Bell:  
-All right. You can't. You can't give us your last name, sir. You're David, and where are you calling from, David?
+All right.
+
+[01:17:52] Caller 16 (David):  
+Whole thing-
+
+[01:17:53] Art Bell:  
+You can't. You can't give us your last name, sir. You're David, and where are you calling from, David?
 
 [01:17:58] Caller 16 (David):  
 From Nanaimo.

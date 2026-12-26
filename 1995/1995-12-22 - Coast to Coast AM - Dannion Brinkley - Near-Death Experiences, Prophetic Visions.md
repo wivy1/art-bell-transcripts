@@ -153,13 +153,10 @@ Oh no, I wasn't moving. Now I mean, you got to realize that I was not breathing 
 You stopped breathing for 28 minutes. Yeah. long before 28 minutes should have expired. You should have undergone brain death.
 
 [00:18:48] Dannion Brinkley:  
-Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage. That's right. But you know, I'll accept that. You know, that might be part of my problem. But I've looked at that. But I think after 28 minutes, at best, you ought to be a mindless vegetable. But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like 80 years ago. Was there resuscitating people in hospitals now that have been I know dead for three hours? I know. So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospitals, I die with people.
-
-[00:19:56] Unknown Speaker 1:  
-Yeah.
+Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage. That's right. But you know, I'll accept that. You know, that might be part of my problem. But I've looked at that. But I think after 28 minutes, at best, you ought to be a mindless vegetable. But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like 80 years ago. Was there resuscitating people in hospitals now that have been I know dead for three hours? I know. So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospice, I die with people.
 
 [00:19:56] Art Bell:  
-All right, I don't want to interrupt your story. A gray place, and you see your wife trying to coming to you.
+Yeah. All right, I don't want to interrupt your story. A gray place, and you see your wife trying to coming to you.
 
 [00:20:03] Dannion Brinkley:  
 The two people resuscitating me, I send. I see Tommy having a conversation with Sandy, and Sandy, he's trying to keep her calm. He was a corpsman in the Navy, so he knew I wasn't breathing. He knew because I mean he had seen people die. He worked in the hospitals in the Navy. He knew, so he sends her next door to call the paramedics. And I'm watching him, and I could watch and hear his thoughts of what he felt about me and what he was thinking about and and our childhood because we've been friends a long time rushing back through his mind. The paramedics get there. They're working on me, but they're different. They're reacting different. Their energy in between them. Everyone has a silhouette or an energy form around them. Because I never knew any of this stuff until I was dead, and I'm watching this happen. They load me in the ambulance. I'm watching. Instead of going with my body, I move through the house, through the walls, and I'm watching the things. And I come out into the place. It's raining. I'm watching the raindrops hit my face. I'm not disoriented. I'm aware and cognizant of so many things that I that have been in this neighborhood for as long as I've been there, but I've never seen them before. And it was as though I was seeing everything. And I'm seeing it, and I'm comfortable.
@@ -213,9 +210,9 @@ Well, that's exactly. You know, when you realize that the impact-twenty-eight mi
 Well, you didn't even get to that. How did they bring you back?
 
 [00:24:03] Dannion Brinkley:  
-Well, here's how they brought me back. I just came back. But let's tell this story because there's a lot of stuff in between those two. All right. All of a sudden, I'm in this ambulance, and I'm looking around inside this ambulance because I've never been in one before. People are going to be amazed, Don, at how alive you are when you're dead.
+Well, here's how they brought me back. I just came back. But let's tell this story because there's a lot of stuff in between those two. All right. All of a sudden, I'm in this ambulance, and I'm looking around inside this ambulance because I've never been in one before. People are going to be amazed, Art, at how alive you are when you're dead.
 
-[00:24:23] Unknown Speaker 1:  
+[00:24:23] Art Bell:  
 Uh huh.
 
 [00:24:24] Dannion Brinkley:  
@@ -514,31 +511,37 @@ Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Danni
 [01:04:07] Ross Mitchell (recording):  
 Talk on the FM? You bet. We're Talk 102, WTAZ.
 
-[01:05:19] Unknown Speaker 2 (recording):  
+[01:05:19] Unknown Speaker 1 (recording):  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
 
-[01:05:37] Unknown Speaker 3:  
+[01:05:37] Unknown Speaker 2:  
 I'm Sean Kim. Life is no lullaby for children growing up in poverty. And children are the largest group of Americans living in poverty. But this is a problem we can solve. Programs that provide kids with proper medical care, balanced meals, and counseling are truly making a difference. Become part of the solution. Volunteer now. You don't need any special skills. Just a desire to help children. For more information, call one eight hundred six children. Change the world of a child, and you change the world. A public service announcement coming in.
 
-[01:06:18] Unknown Speaker 4:  
-I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid. More people die each year from cigarette related diseases than from illegal drugs, murders, suicide, car accidents, and AIDS combined. It's time to do something about it.
+[01:06:18] Unknown Speaker 3:  
+I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid.
 
-[01:07:16] Unknown Speaker 5:  
-A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call 1-800-341-6699. That's 1-800-341-6699. Coverage is available in most states.
+[01:07:04] Unknown Speaker 4 (recording):  
+More people die each year from cigarette related diseases than from illegal drugs, murders, suicide, car accidents, and AIDS combined. It's time to do something about it.
+
+[01:07:16] Unknown Speaker 5 (recording):  
+A message from this station and the American Cancer Society.
+
+[01:07:20] Unknown Speaker 6 (recording):  
+If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call 1-800-341-6699. That's 1-800-341-6699. Coverage is available in most states.
 
 [01:08:21] Danielle Lin (recording):  
 This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these TRN radio affiliates.
 
-[01:08:37] Unknown Speaker 6 (recording):  
+[01:08:37] Unknown Speaker 7 (recording):  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Unknown Speaker 7:  
+[01:09:00] Unknown Speaker 8:  
 We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
-[01:09:17] Unknown Speaker 8:  
+[01:09:17] Unknown Speaker 9:  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] Unknown Speaker 9 (recording):  
+[01:09:23] Unknown Speaker 10 (recording):  
 You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:44] Ross Mitchell (recording):  
@@ -556,8 +559,8 @@ Arizona, yes.
 [01:14:09] Dannion Brinkley:  
 Thank you from the bottom of my heart. I appreciate what you're saying. Second, you still have terrific sponsors. Third, yes. I have this. I have absolutely no question. Just came back from Egypt. See, I got to a place in my life where no matter what it takes for me to go and see and to watch these things happen, I'm going to figure out how to do it. I went to Egypt, earthquake, and then as I was going over there, I'm talking to people and who are going on a trip. Visions tour was the tour that I went on, and there were A.R.E. tour was there. People just going to Egypt. I knew that from seeing the visions and looking in, Saved by the Light, which has all of them in there. You know, *Saved by the Light* and *At Peace in the Light* have the visions and detailed and the ones that have come true, and you know just what's happened in the last year and a half, the things that I talked about and said that there was no way I could possibly know that's come true, and I knew that there would be an earthquake, and as this earthquake would come about, in the new ruins that are now going on there, the new ruins, and what's going on is they're excavating the Sphinx and they're looking at it.
 
-[01:15:23] Unknown Speaker 5:  
-I know.
+[01:15:23] Art Bell:  
+Oh, I know.
 
 [01:15:24] Dannion Brinkley:  
 Right in that area, right in that area, and I think it's in the place where the Valley of the Kings is. That there is a series of chambers there. After they found these 50 new graves, they've done sound wave tests, and there's at least seven more rooms below these rooms, and I know that one of the parts that's going to really transform our knowledge of stuff is the discovery of these records. And I don't know if it's Atlantis, but I know that history as we now record it will have to be radically changed in the next two years. I
@@ -707,12 +710,18 @@ I'm going to follow up on that caller's question. You mentioned Betty Eadie.
 Well,
 
 [01:25:38] Art Bell:  
-I've you know seen her account and heard it on CNN and elsewhere, Dannion. And your position earlier was that when people die, they will go through the same thing. They will go through what you went through, not once but twice. Yep. So you don't have to answer this if you don't want to, but I'll ask it. How then do you reconcile the Eadie account with yours?
+I've you know seen her account and heard it on CNN and elsewhere, Dannion. And your position earlier was that when people die, they will go through the same thing. They will go through what you went through, not once but twice.
+
+[01:25:59] Dannion Brinkley:  
+Yep.
+
+[01:25:59] Art Bell:  
+So you don't have to answer this if you don't want to, but I'll ask it. How then do you reconcile the Eadie account with yours?
 
 [01:26:09] Dannion Brinkley:  
 Well, there are 14 million of those accounts, and each person sees it different.
 
-[01:26:16] Unknown Speaker 1:  
+[01:26:16] Art Bell:  
 Ah!
 
 [01:26:18] Dannion Brinkley:  
@@ -746,7 +755,13 @@ All right, well, good enough. West of the Rockies, you're on the air with Dannio
 I'm on the air?
 
 [01:28:11] Art Bell:  
-On the air, you are. Yes, turn your radio off. Call the Wild Card Line, area 702-727-1295. Well, we've got to do that. The one thing we can't do is give last names on the air, so...
+On the air, you are. Yes, turn your radio off.
+
+[01:28:14] Unknown Speaker 11 (recording):  
+Call the Wild Card lines, area 702-727-1295.
+
+[01:28:19] Art Bell:  
+Well, we've got to do that. The one thing we can't do is give last names on the air, so...
 
 [01:28:23] Caller 2 (Paul):  
 [unclear: I didn't] give my last name.
@@ -761,7 +776,7 @@ I'm in La Crosse, Wisconsin.
 Oh, La Crosse. Okay. Hi, Paul.
 
 [01:28:30] Caller 2 (Paul):  
-Right line and all that there.
+Am I on the right line and all that there?
 
 [01:28:31] Art Bell:  
 Yes, you're on.
@@ -1075,19 +1090,19 @@ I'm calling from Ohio.
 [01:55:33] Art Bell:  
 WJR country from Detroit, I bet.
 
-[01:55:35] Art Bell:  
-Right. Okay.
-
-[01:55:36] Unknown Speaker 1:  
+[01:55:35] Caller 5:  
 Right.
 
-[01:55:37] Caller 5:  
-Hello, Dannion. I really enjoyed watching your movie on TV.
+[01:55:36] Art Bell:  
+Okay.
+
+[01:55:36] Caller 5:  
+Right. Hello, Dannion. I really enjoyed watching your movie on TV.
 
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
 
-[01:55:45] Unknown Speaker 10:  
+[01:55:45] Caller 5:  
 Yeah.
 
 [01:55:46] Dannion Brinkley:  
@@ -1230,5 +1245,5 @@ Bye, guys.
 [02:06:47] Art Bell:  
 Have a good night. Dannion Brinkley, CBC. We'll be right back.
 
-[02:06:52] Unknown Speaker 1:  
+[02:06:52] Unknown Speaker 12:  
 You. Thank you. A great pleasure to interview,

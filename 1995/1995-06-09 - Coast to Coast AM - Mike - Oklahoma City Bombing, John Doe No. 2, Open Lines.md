@@ -110,14 +110,11 @@ Gotcha.
 [00:14:26] Mike:  
 Okay, we turned them over to the FBI. My initial observation. FBI came to us. We went to them. They came to us, interviewed us. When I initially first put the first video surveillance tape, we were interviewed by two agents, and both agents took double tapes and asked me to pause the videotape.
 
-[00:14:45] Unknown Speaker 1:  
+[00:14:45] Art Bell:  
 Mm-hmm.
 
-[00:14:46] Art Bell:  
-Okay,
-
 [00:14:46] Mike:  
-They questioned us in length and in depth for four and a half hours. What we knew of them, you know, why our witnesses, what have you. We turned everything over to them.
+Okay, they questioned us in length and in depth for four and a half hours. What we knew of them, you know, why our witnesses, what have you. We turned everything over to them.
 
 We have since hence continued to do surveillance on number two as of today, or number two look-alike, I should say, number two look-alike, as of today, we have continued to get surveillance tape. We have continued to turn everything over to the FBI. We're in continual contact with them. Of course, by nature of their job, they don't tell us anything. We don't expect them to, to be honest with you. We're here to help them if we can.
 
@@ -188,13 +185,16 @@ Yes.
 With at least two Middle Eastern-looking males.
 
 [00:17:19] Art Bell:  
-Yes, sir. I recall that report distinctly.
+Yes, sir. I recall that report
 
-[00:17:21] Unknown Speaker 2:  
+[00:17:20] Mike:  
 Okay.
 
-[00:17:22] Mike:  
-That was coming directly from the FBI. We taped it. We have where police officers locally are asking, who you know, do we know if this is good information? And it's right there on the report. Says from a law enforcement official stating it was authorized by the FBI.
+[00:17:21] Art Bell:  
+distinctly.
+
+[00:17:21] Mike:  
+Okay. That was coming directly from the FBI. We taped it. We have where police officers locally are asking, who you know, do we know if this is good information? And it's right there on the report. Says from a law enforcement official stating it was authorized by the FBI.
 
 Within a few hours after that, the the APB out for the Middle Eastern connection kind of died off. You know, inside law enforcement sources say the FBI, you know, told them specifically pull the APB from the Middle Eastern man off. Quit giving it away. Okay, quit quit asking for him.
 
@@ -598,7 +598,7 @@ Wonderful. See you. Talk to you then.
 [00:44:01] Art Bell:  
 All right. A private investigator, investigator, contract employee of KFOR Television, Channel Four, Oklahoma City. We'll be right back.
 
-[00:44:36] Unknown Speaker 3:  
+[00:44:36] Unknown Speaker 1:  
 Humiliation.
 
 [00:45:38] Art Bell:  
@@ -606,7 +606,7 @@ I've got a special guest. His name, for the record, is Mike. That's not his real
 
 I'm going to try and take care of the commercial continuity right here at the beginning, so we can shoot straight through.
 
-[00:47:53] Unknown Speaker 4:  
+[00:47:53] Unknown Speaker 2:  
 I argue with people about disclosure time and time again. I've told them governments are not going to come out willingly to tell us. It's going to happen by mistake. It's going to happen by a whistleblower, but it's not going to be an organized thing. Governments won't do that, and the reason why they won't do it is because they do not want us to know. They think that they'll lose control of us if we know. If you actually truly believe that we were being visited by extraterrestrials, and you had categorical proof that it was happening, do you think you would listen to some of the bull that government throws out all the time? Absolutely not. You'd look toward the heavens. You'd say there's got to be a better way, and you would start doing your own thing. And you would forget all about government control and everything else.
 
 So the bottom line is, government will never, ever disclose the true facts of UFOs.
@@ -1111,8 +1111,14 @@ Yeah, that's deeper background. Okay. Okay.
 [01:20:49] Caller 8 (Sky):  
 Well, now just on John Doe No. 2, are you aware, and I don't need any details, but are you or your people aware of him having any kind of contact to and from his home country since he's been watched?
 
-[01:21:02] Unknown Speaker 1:  
-Absolutely.
+[01:21:02] Art Bell:  
+Abs-
+
+[01:21:02] Mike:  
+You know, I-
+
+[01:21:03] Art Bell:  
+Yeah.
 
 [01:21:03] Mike:  
 To be honest with you, I'd rather not even comment with that. I'd rather not comment on it.
@@ -1144,16 +1150,22 @@ I'm sure Jayna's feeling a lot of pressure.
 Oh, no doubt, and she's such a tenacious reporter that she's a good good team member to be on. So-
 
 [01:22:48] Art Bell:  
-All right. First-time callers, area 702-727-1222. No, no, no. No-
+All right.
 
-[01:22:55] Unknown Speaker 5:  
-Name.
+[01:22:49] Unknown Speaker 3 (recording):  
+First-time callers, area 702-727-1222.
+
+[01:22:55] Art Bell:  
+Oh, no, no, no.
+
+[01:22:56] Caller 9 (Mark):  
+No name?
 
 [01:22:56] Art Bell:  
-No last- no last name, sir. We're going to try this again. We don't allow last names on the air. So give us your first name and tell us where you're calling from. Okay.
+No last- no last name, sir. We're going to try this again. We don't allow last names on the air. So give us your first name and tell us where you're calling from.
 
-[01:23:04] Caller 9 (Mark):  
-My name is Mark.
+[01:23:03] Caller 9 (Mark):  
+Okay. My name is Mark.
 
 [01:23:05] Art Bell:  
 Right.
@@ -1243,10 +1255,10 @@ Now, our network. In fact, I personally contacted the manager of KFOR Television
 
 Shortly before airtime, I connected with a person we're going to call Mike, who is a private investigator, a subcontract employee of Channel Four Television KFOR in Oklahoma City, Oklahoma. He says, and he has been giving us as many details of the investigation as he's been able to. And what I'm going to ask Mike to do now, or in a moment rather, is to kind of retrench and tell us again exactly what it is his investigation began with Jayna Davis, shortly after the bomb went off, what that investigation has revealed about the man they believe is John Doe No. 2. All of that coming up in just a moment.
 
-[01:35:26] Unknown Speaker 4:  
+[01:35:26] Unknown Speaker 2:  
 You know what? We are a wall to them, and I have a feeling that the wall is getting stronger, and it's going to be very tough for them to bust through it.
 
-[01:35:35] Unknown Speaker 6:  
+[01:35:35] Unknown Speaker 4:  
 But I want to warn people because the global controllers realize power slipping from their hands. They're going to really try to do whatever they can to try to get us back in line. And like a bucking bronco, all we got to do is throw the new world order off our back.
 
 [01:36:09] Art Bell:  
@@ -1595,16 +1607,13 @@ All right, somebody stole 3,000 pounds of ammonium nitrate fertilizer from a far
 About two weeks ago. All right. Well, that's after the event.
 
 [01:58:04] Mike:  
-I'm aware of the report of it. I, I don't know. I mean, as in you know, my only opinion on that, as in any.
+I'm aware of the report of it. I, I don't know. I mean, as in you know, my only opinion on that, as in any- Hold on.
 
 [01:58:16] Art Bell:  
-Hold on. Right.
-
-[01:58:17] Unknown Speaker 7:  
-Hold it.
+All right. Holding.
 
 [01:58:17] Mike:  
-Never mind. Sorry, I thought I heard somebody at my front door. It had me worried there.
+Okay. Never mind. Sorry, I thought I heard somebody at my front door. It had me worried there.
 
 [01:58:21] Art Bell:  
 I see.
@@ -1896,330 +1905,345 @@ So there's more in the news, but what we've had on in the last three hours is so
 Wildcard line, you're on the air. Good morning.
 
 [02:17:53] Art Bell:  
-If you are a first-time caller to this program, the number is area code 702-727-1222, 702-727-1222. The wildcard direct dial Lines are area code 702-727-1295, 702-727-1295. Toll-free west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. If you happen to be east of the Rockies, your number is 1-800-825-5033, 1-800-825-5033. So it's back to the lines east of the Rockies. You're on the Hello.
+If you are a first-time caller to this program, the number is area code 702-727-1222, 702-727-1222. The wildcard direct dial Lines are area code 702-727-1295, 702-727-1295. Toll-free west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. If you happen to be east of the Rockies, your number is 1-800-825-5033, 1-800-825-5033. So it's back to the lines east of the Rockies. You're on the air.
 
-[02:18:59] Unknown Speaker 8:  
+[02:18:59] Caller 18:  
+Hello?
+
+[02:19:00] Art Bell:  
 Hello.
 
-[02:19:00] Unknown Speaker 9:  
-I don't whether I'm allowed to talk about this subject or not. It has to do with.
+[02:19:01] Caller 18:  
+I don't know whether I'm allowed to talk about this subject or not. It has to do with.
 
 [02:19:06] Art Bell:  
 No, I'm. I'm afraid we're not going to be able to allow you to do it.
 
-[02:19:10] Unknown Speaker 9:  
-Really.
+[02:19:10] Caller 18:  
+Really?
 
 [02:19:11] Art Bell:  
-No, of course not. Oh, ma'am, I don't even know what it is. I was kidding with you. I don't even know what it is yet.
+No, of course not. Oh, ma'am, I don't even know what it is. I was kidding with you.
 
-[02:19:17] Unknown Speaker 9:  
-Well, I just think.
+[02:19:15] Caller 18:  
+I know. I know.
 
-[02:19:19] Art Bell:  
+[02:19:16] Art Bell:  
+I don't even know what it is yet.
+
+[02:19:17] Caller 18:  
+Well, I just think-
+
+[02:19:19] Unknown Speaker 3 (recording):  
 Call the wild card lines. Area 702-727-1295.
 
-[02:19:24] Unknown Speaker 9:  
+[02:19:24] Caller 18:  
 For, for over two billion dollars.
 
 [02:19:27] Art Bell:  
-No. Well, you're right. You see, that's. It was a wild. No, I really I understand, but I really can't talk about this on the air at the moment. I appreciate the call, but when you begin naming people in crimes, you get into an area that you just can't get into until there's been some official rendering of a charge. You know, that's one of those areas that you really can't get into, frankly. West of the Rockies, you're on the air. Good morning.
+No. Well, you're right. You see, that's-
 
-[02:19:55] Caller 18 (Kay):  
+[02:19:31] Caller 18:  
+It was in the Wall-
+
+[02:19:32] Art Bell:  
+No, I really I understand, but I really can't talk about this on the air at the moment. I appreciate the call, but when you begin naming people in crimes, you get into an area that you just can't get into until there's been some official rendering of a charge. You know, that's one of those areas that you really can't get into, frankly. West of the Rockies, you're on the air. Good morning.
+
+[02:19:55] Caller 19 (Kay):  
 Good morning. This is Kay calling from Scottsdale, Arizona.
 
 [02:19:59] Art Bell:  
 Welcome to the show.
 
-[02:20:00] Caller 18 (Kay):  
+[02:20:00] Caller 19 (Kay):  
 Thank you. I was going home this afternoon listening to Bob Moynihan, KFYI.
 
 [02:20:05] Art Bell:  
 Right.
 
-[02:20:05] Caller 18 (Kay):  
+[02:20:05] Caller 19 (Kay):  
 And he said that they had been. The station was besieged with calls. Some of them irate.
 
 [02:20:15] Art Bell:  
 Meaning, meaning KFYI or yes, yes.
 
-[02:20:18] Caller 18 (Kay):  
+[02:20:18] Caller 19 (Kay):  
 Well, the callers, some of them were irate, and the reason that they were calling is because KFYI hadn't said anything about this thing in Oklahoma City that y'all have been talking about tonight.
 
 [02:20:33] Art Bell:  
 Yes, uh huh.
 
-[02:20:37] Caller 18 (Kay):  
+[02:20:37] Caller 19 (Kay):  
 And he said that he had the transcript.
 
 [02:20:41] Art Bell:  
 Oh, of the story, yes.
 
-[02:20:43] Caller 18 (Kay):  
+[02:20:43] Caller 19 (Kay):  
 They weren't going to discuss the transcript because nothing had been confirmed. And I just heard earlier you were asking.
 
 [02:20:53] Art Bell:  
 Well, of course, I was in exact. You know, I'm in exactly the same position, ma'am.
 
-[02:20:58] Caller 18 (Kay):  
+[02:20:58] Caller 19 (Kay):  
 Right.
 
 [02:20:58] Art Bell:  
 The only leg up I've got right now is the three-hour interview I just did, and that's the most information I've had on the subject to date.
 
-[02:21:07] Caller 18 (Kay):  
+[02:21:07] Caller 19 (Kay):  
 Yeah, I understand that, but everything starts somewhere, and there are so many things that we hear that that are unconfirmed.
 
 [02:21:16] Art Bell:  
 It's true.
 
-[02:21:17] Caller 18 (Kay):  
+[02:21:17] Caller 19 (Kay):  
 That are of things of the type of thing that does damage to somebody.
 
 [02:21:24] Art Bell:  
 Yeah.
 
-[02:21:24] Caller 18 (Kay):  
+[02:21:24] Caller 19 (Kay):  
 And here we're just talking about something that is a concern to everybody, that isn't for some reason being shared.
 
 [02:21:32] Art Bell:  
 It is a very, very important story, and all I can tell you is nobody has come to me yet to stop me.
 
-[02:21:40] Caller 18 (Kay):  
+[02:21:40] Caller 19 (Kay):  
 Mm-hmm.
 
 [02:21:41] Art Bell:  
 And I, I don't know. I mean, look, either either we're out to find out the truth about this, or we're not. And if we're gonna find out the truth, then when you get to a credible inquiry, which I believe KFOR is doing, Either you go down that road, or you say, "Well, no, sorry, I I don't want to know," and you you ignore it. If you don't want to think there's a foreign connection, you ignore it.
 
-[02:22:09] Caller 18 (Kay):  
+[02:22:09] Caller 19 (Kay):  
 Well, I think one of the things it it it sounds to me is if because the people talked about the foreign connection at first, and then it was so heavily poo pooed that now it's like, do we really want to say that? Well, it might be there.
 
 [02:22:22] Art Bell:  
 You're dead on the money, ma'am. Thank you. That's exactly right. I have no such concerns. That is about following the story wherever it will go. That's what we're here for. You know, that's part of what talk radio is all about. That's part of what free, open talk. That's part of what the First Amendment's about, isn't it? Isn't that what the First Amendment's all about? In America, we can follow a story and try to get to the truth of it. I don't know if I've got the truth. I don't know if Mike told us the truth. My impression was he certainly was. I don't know if KFOR has got it right or wrong. The evidence of the three hours is pretty convincing in terms of furthering the investigation. I don't think there's any question about it. But you make your own judgment. To go down the road, to not go down the road, I choose to go down the road. We're here to follow the truth, and if we don't do that, then what are we doing? A wild card line. You're on the air. Hello.
 
-[02:23:32] Caller 19 (Lloyd):  
+[02:23:32] Caller 20 (Lloyd):  
 Yes. Hello.
 
 [02:23:33] Art Bell:  
 Hello.
 
-[02:23:35] Caller 19 (Lloyd):  
+[02:23:35] Caller 20 (Lloyd):  
 Is this Art Bell?
 
 [02:23:35] Art Bell:  
 Yes, sir. It is. You're on the air.
 
-[02:23:38] Caller 19 (Lloyd):  
+[02:23:38] Caller 20 (Lloyd):  
 Yes. This is Lloyd calling from Mesa, Arizona.
 
 [02:23:41] Art Bell:  
 Hello, Lloyd.
 
-[02:23:44] Caller 19 (Lloyd):  
+[02:23:44] Caller 20 (Lloyd):  
 And I just wanted to kind of make a couple of questions.
 
 [02:23:50] Art Bell:  
 Ask a couple of questions. What are they, Lloyd?
 
-[02:23:52] Caller 19 (Lloyd):  
+[02:23:52] Caller 20 (Lloyd):  
 Well, are you absolutely sure? I mean, are you convinced that Mike is who he says he is?
 
 [02:24:03] Art Bell:  
 I have no way of knowing absolutely for certain that he is who he says he is. So the answer is no. I have no way of knowing. My definite impression is that he is who he says he is. Is that a fair answer to the question for you?
 
-[02:24:23] Caller 19 (Lloyd):  
+[02:24:23] Caller 20 (Lloyd):  
 Okay, on that one, and one other one. I know there's no way for you to.
 
 [02:24:29] Art Bell:  
 I mean, I had a guy once on the air who called himself Agent X, an ATF agent.
 
-[02:24:34] Caller 19 (Lloyd):  
+[02:24:34] Caller 20 (Lloyd):  
 Right.
 
 [02:24:35] Art Bell:  
 I had no way of absolutely being certain he was who he said he was, but again, I'm convinced he was, and I remain so today. All these actually now years later. So I don't know. You listened to the guy. What did you think?
 
-[02:24:51] Caller 19 (Lloyd):  
+[02:24:51] Caller 20 (Lloyd):  
 Well, I only got two hours of him. I didn't get the.
 
 [02:24:54] Art Bell:  
 Well, all right. That's still quite a bit.
 
-[02:24:57] Caller 19 (Lloyd):  
+[02:24:57] Caller 20 (Lloyd):  
 He sounded sincere, but I was wondering if maybe he could be some sort of a government plant.
 
 [02:25:04] Art Bell:  
 Sure, of course he could be. How am I to know?
 
-[02:25:07] Caller 19 (Lloyd):  
+[02:25:07] Caller 20 (Lloyd):  
 Because that it's an awful inflammatory statement. You know, there's a lot of people. Well, especially from I don't want to pick on a war, but
 
 [02:25:16] Art Bell:  
 All right, but let all right, hold it. Let me stop you there for a second. The whole story is inflammatory. There's no question about it-a foreign connection and all the rest of it. However, he didn't say anything that Channel Four KFOR Television has not been reporting.
 
-[02:25:35] Caller 19 (Lloyd):  
+[02:25:35] Caller 20 (Lloyd):  
 Okay, I was just thinking that there might be still some Vietnam veterans and maybe some people that really got hurt in the Persian Gulf War. That was, you know, in the Air Force, still had access to, I'll just call it high-powered weapons that could possibly go over and say, hey, you know, Baghdad doesn't need to exist anymore.
 
 [02:25:58] Art Bell:  
 Oh, I see. Well, you mean an assault from Vietnam vets on Baghdad? No, I don't think so. You mean as a result of this, or that that might inflame that? I don't think so. Your question, your initial question, was a good one, and I'm glad that you asked it. There, I have certain indications that he is who he says he is. I don't have the usual double verification that he is who he says he is. So you're absolutely right. He could be a plant, but I don't think so. And and and beyond that, if anything, he was as cautious as, and certainly was consistent with the report as we know it from KFOR Television. Heard channel four. So my inclination is to believe that he is exactly who he says he is, and I think we got the straight stuff. But you know, that's my judgment. East of the Rockies, you're on the air. Hello. Going once, going twice, gone.
 
-[02:27:09] Caller 20:  
+[02:27:09] Caller 21:  
 Yeah, good morning, Art. I'm calling from KEX, Portland.
 
 [02:27:11] Art Bell:  
 Yes, sir.
 
-[02:27:11] Caller 20:  
+[02:27:11] Caller 21:  
 Yeah, I was wondering if if John Doe No. 2 is legitimate. Do you think the government would put him in the witness protection program and like, rat out all his buddies, maybe in the militia?
 
 [02:27:23] Art Bell:  
 Well, you know, how am I going to know the answer to a question like that? I have no idea.
 
-[02:27:28] Caller 20:  
+[02:27:28] Caller 21:  
 Well, okay, it's just something to think about.
 
 [02:27:30] Art Bell:  
 All right, thank you. Yeah, West of the Rockies, you're on the air. Good morning.
 
-[02:27:34] Caller 21 (Eugene):  
+[02:27:34] Caller 22 (Eugene):  
 How are you doing, Art Bell? This is Eugene from Morgan Hill. Now, there was one important thing overlooked. Why is the identity or a general description of this guy being revealed by this press man, if it obviously put his life in danger?
 
 [02:27:51] Art Bell:  
 Well, first of all, they have not yet revealed the name of the individual. All they- if you listen to what he said- is they have many witnesses now. Yet another witness who has identified this man as being John Doe No. 2, but nobody's revealed this man's name.
 
-[02:28:07] Caller 21 (Eugene):  
+[02:28:07] Caller 22 (Eugene):  
 Only description.
 
 [02:28:09] Art Bell:  
 That's only the description, but it matches, if you listen carefully, the FBI composite photograph
 
-[02:28:16] Caller 21 (Eugene):  
+[02:28:16] Caller 22 (Eugene):  
 And the tattoo, the accent in the photograph. Don't you think that would be enough to where if somebody in Oklahoma saw somebody that fit that description, they might be asked to stalk them?
 
 [02:28:30] Art Bell:  
 Be asked to be asked to what?
 
-[02:28:32] Caller 21 (Eugene):  
+[02:28:32] Caller 22 (Eugene):  
 Stalk them, hunt them down, and shoot them.
 
 [02:28:35] Art Bell:  
 Well, I would imagine that anybody fitting the description of somebody who might have done the bombing in Oklahoma City has been under damn careful scrutiny. That would probably apply to anybody who generally fit the description, and certainly did apply, especially in the early days after the bombing. If you heard him describe it, I mean, they were- there were stopping cars with people who even generally fit the description, early on. Wild Card line, you’re on the air.
 
-[02:29:04] Caller 22 (Gary):  
+[02:29:04] Caller 23 (Gary):  
 Hello, Art. Good evening.
 
 [02:29:05] Art Bell:  
 Good evening.
 
-[02:29:06] Caller 22 (Gary):  
+[02:29:06] Caller 23 (Gary):  
 You have a great show. Gary in San Diego, listening on KOGO.
 
 [02:29:09] Art Bell:  
 Yes, Gary.
 
-[02:29:10] Caller 22 (Gary):  
+[02:29:10] Caller 23 (Gary):  
 I'm not convinced yet. As far as this quote, Arab accent, I do not believe that any layperson can be can distinguish between an Arab accent and.
 
 [02:29:25] Art Bell:  
 Okay, then you again. You weren't listening closely because I said that that was in the original fax. But according to Mike, the private investigator we had on, it was a foreign language or foreign sounding, but not necessarily specifically identified as Arabic.
 
-[02:29:41] Caller 22 (Gary):  
+[02:29:41] Caller 23 (Gary):  
 Okay. Well, as you well know, and Israeli or Palestinian accent is is for the average person is not distinguishable to an Arab or Libyan accent.
 
 [02:29:53] Art Bell:  
 Okay, and as I just tried to tell you, sir, they didn't distinguish it. That that was an error.
 
-[02:29:59] Caller 22 (Gary):  
+[02:29:59] Caller 23 (Gary):  
 Okay, but it was described. This is a very critical point here. By saying it's a Middle Eastern accent,
 
 [02:30:07] Art Bell:  
 What he did
 
-[02:30:08] Caller 22 (Gary):  
+[02:30:08] Caller 23 (Gary):  
 That's like, that's like saying it's a South American accent.
 
 [02:30:09] Art Bell:  
 All right, look, look, look, look, listen to me, sir. Listen to me for a second. All right.
 
-[02:30:12] Caller 22 (Gary):  
+[02:30:12] Caller 23 (Gary):  
 Okay. All right.
 
 [02:30:13] Art Bell:  
 They, the person that-if you listen to Mike, the person they have identified as believing as their belief that it is John Doe number two-that they have witnesses that have identified is in fact an Iraqi national.
 
-[02:30:26] Caller 22 (Gary):  
+[02:30:26] Caller 23 (Gary):  
 Okay.
 
 [02:30:27] Art Bell:  
 He confirmed and did in fact fight on the Iraqi side during Desert Storm.
 
-[02:30:34] Caller 22 (Gary):  
+[02:30:34] Caller 23 (Gary):  
 Okay.
 
 [02:30:34] Art Bell:  
 Now, that much they confirmed.
 
-[02:30:40] Caller 22 (Gary):  
+[02:30:40] Caller 23 (Gary):  
 Okay, if that identity has been established, then the point is moot.
 
 [02:30:47] Art Bell:  
 Right.
 
-[02:30:48] Caller 22 (Gary):  
+[02:30:48] Caller 23 (Gary):  
 Okay. Good. Great. That's just the point I wanted to clarify before.
 
 [02:30:51] Art Bell:  
 Okay. Well, then consider it clarified to that degree. Thank you very much for the call. Wildcard line, you're on the air. Hello. East of the Rockies, you're on the air. Good morning.
 
-[02:31:03] Caller 23 (Tim):  
+[02:31:03] Caller 24 (Tim):  
 Hi, Art. This is Tim from Omaha.
 
 [02:31:04] Art Bell:  
 Tim from Omaha. Hi, Tim. Yes.
 
-[02:31:07] Caller 23 (Tim):  
+[02:31:07] Caller 24 (Tim):  
 Art, I do have a question for you, and that is, if and let's say all this stuff comes forward, would you have the transcript scripts available on your bulletin board?
 
 [02:31:18] Art Bell:  
 Of what?
 
-[02:31:19] Caller 23 (Tim):  
+[02:31:19] Caller 24 (Tim):  
 Of perhaps everything that Mike would have forthcoming. If you can get more information.
 
 [02:31:25] Art Bell:  
 Well, no, probably what I will do. You know, I mean, think about it for a moment. To type up hours and hours of transcripts. No way, Jose.
 
-[02:31:34] Caller 23 (Tim):  
+[02:31:34] Caller 24 (Tim):  
 Oh, I understand.
 
 [02:31:35] Art Bell:  
 If there are additional breaks in the story, we'll have Mike back on.
 
-[02:31:41] Caller 23 (Tim):  
+[02:31:41] Caller 24 (Tim):  
 Great. I have one more question about your bulletin board, and that is on. You say there's a program on there that's like you're flying over the surface of Mars, correct?
 
 [02:31:50] Art Bell:  
 That's right. It's called Mars.exe. It's a very short file.
 
-[02:31:57] Caller 23 (Tim):  
+[02:31:57] Caller 24 (Tim):  
 Okay, and I had a friend download. He's very impressed on your bulletin board. board," I said. "It's one of the best he's ever seen."
 
 [02:32:04] Art Bell:  
 Oh, it's very good. Yes.
 
-[02:32:05] Caller 23 (Tim):  
+[02:32:05] Caller 24 (Tim):  
 And I had I, and I had said it was a. exe, and he said he only got four quick, like, pictures. Is that it, or?
 
 [02:32:14] Art Bell:  
 I'm I'm I'm I'm not exactly sure what you meant. It's an. exe file. That means executable file. And no, you can take your mouse and you can move around the surface of Mars, as in a
 
-[02:32:32] Caller 23 (Tim):  
+[02:32:32] Caller 24 (Tim):  
 like you're in a plane or something.
 
 [02:32:33] Art Bell:  
 Well, no, more like virtual reality.
 
-[02:32:37] Caller 23 (Tim):  
+[02:32:37] Caller 24 (Tim):  
 Ah,
 
 [02:32:37] Art Bell:  
@@ -2228,49 +2252,49 @@ Okay. So yeah, by all means, call our bulletin board service, and there are a mi
 [02:34:02] Art Bell:  
 So, as a talk show host, you make judgments. You're making judgments all the time. And as I explained carefully, I hope I went down through all the right channels, talked to the manager of KFOR Television yesterday, spoken to everybody in sight on this subject. Been driving me crazy. You make judgments as you go, and my judgment about Mike was that he was the real McCoy. Do I know this privately? I know. I'll tell you this. I know a little more information about Mike. Yes, that I have promised because, frankly, he's a source. So, I'm not going to bust him. I'm not going to let that out. So, I do know a little more that would add to the credibility of Mike if you knew it. I promise not to give this out for good, solid reasons. That's one. Then two is again, folks. You make judgments. Mike seemed to be the real McCoy to me. Those of you who are able to hear all three hours of the program, you can make your own judgments. This is an important story. Mike said it rather well, not just for Oklahoma City but for America. This bruised us deeply, and I want the truth. I don't know about you. I can't guarantee the road we just went down was the truth. It sounded like it to me. You tell me what you think. Judgments as we go. That's all I can promise. Look here, we had. I'm a little now behind commercially. Thank you very much. We had a big catalog drive for the Sea Crane Company last week. Four? No, excuse me. Six thousand people called. It was the only. It was all that the phone system could handle. Now, a fax that just came in. Art, you didn't mention Newt, Newt Gingrich. He means has agreed to debate Clinton in New Hampshire next week. Well, you're darn right. I didn't. I had no idea they did agree to debate. And I, I sort of don't believe it. What I had heard is that Newt Gingrich had agreed to travel a bit with President Clinton, and answer questions from the public in a town meeting kind of forum. Now, if that's what you're referring to as a debate, I think that is not a debate. If there is news of a debate between the two that I'm not aware of, then I definitely would love to become aware of it because if there's anything in the world that I would enjoy politically, enjoy, it would be a debate between those two men. I would give substantially to be a part of the audience should such a debate occur. And believe me, I do everything I could to. So, I don't know if I believe it, but that's the facts. West of the Rockies, you're on the air. Hi.
 
-[02:37:10] Caller 24:  
+[02:37:10] Caller 25:  
 I am a gray, Art Bell.
 
 [02:37:14] Art Bell:  
 Beep. Well, you're you're gray, sir. You're gray, all right. Actually, sir, you're downright fuzzy. First time caller line, you're on the air.
 
-[02:37:25] Caller 25 (Charles):  
+[02:37:25] Caller 26 (Charles):  
 Hi. Hi, Art Bell. This is Charles. I'm in Honolulu.
 
 [02:37:28] Art Bell:  
 Hello, Charles.
 
-[02:37:29] Caller 25 (Charles):  
+[02:37:29] Caller 26 (Charles):  
 How you doing?
 
 [02:37:30] Art Bell:  
 Fine.
 
-[02:37:30] Caller 25 (Charles):  
+[02:37:30] Caller 26 (Charles):  
 Art, I have a question. You know, we were talking about the, the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
 
 [02:37:47] Art Bell:  
 Sir. Sir, you're asking me a question I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-
 
-[02:38:06] Caller 25 (Charles):  
+[02:38:06] Caller 26 (Charles):  
 Yes.
 
 [02:38:07] Art Bell:  
 Telling them to throw up their hands, throw down their weapons, and give up.
 
-[02:38:10] Caller 25 (Charles):  
+[02:38:10] Caller 26 (Charles):  
 Right.
 
 [02:38:11] Art Bell:  
 And we made certain promises, and I believe on that basis, a number of Iraqi soldiers have indeed made their way to the U.S. as immigrants.
 
-[02:38:19] Caller 25 (Charles):  
+[02:38:19] Caller 26 (Charles):  
 Yes.
 
 [02:38:20] Art Bell:  
 So I don't know that that's the answer to the question. It's just my guess.
 
-[02:38:24] Caller 25 (Charles):  
+[02:38:24] Caller 26 (Charles):  
 Right. Yeah, I remember dropping them the leaflet, part of psyops, and that's pretty interesting.
 
 The other question that I had was yesterday, I guess a couple days ago, on your show, we were talking about the reason that they, the government had allowed the news media to broadcast about the downed pilot in Bosnia, and we said that we- and I found it hard to believe that they would even let something like that out.
@@ -2278,13 +2302,13 @@ The other question that I had was yesterday, I guess a couple days ago, on your 
 [02:38:54] Art Bell:  
 Well, I- that makes two of us, and it's not just that it was let out, sir. The Pentagon made public the information that they were getting the signal, and it, it was, to me-
 
-[02:39:06] Caller 25 (Charles):  
+[02:39:06] Caller 26 (Charles):  
 Before he was captured.
 
 [02:39:07] Art Bell:  
 I know, it was-
 
-[02:39:08] Caller 25 (Charles):  
+[02:39:08] Caller 26 (Charles):  
 Which is amazing.
 
 [02:39:08] Art Bell:  
@@ -2292,289 +2316,313 @@ I know. You mean rescued. It's just- yeah. I agree with this caller. Nothing sho
 
 Now, the one aspect of it that I haven't not compared and I haven't looked carefully at is he was rescued about 20 miles from Bihać, not more than about five miles from where he came down, or maybe it was even closer than that. Maybe it was 500 feet. I can't remember. It's very close. And I'm trying to recall exactly where the Pentagon had specified they were getting their signals. Now, maybe that was intentionally to mislead the Serbs with regard to where the signals were coming from. So I would need to carefully compare what they originally said, and I don't know that I can do that anymore. Maybe one of you can. East of the Rockies, you're on the air.
 
-[02:40:01] Caller 26 (Steve):  
+[02:40:01] Caller 27 (Steve):  
 Hi, Art. I've been trying to get through all evening. This is Steve from Norman, Oklahoma.
 
 [02:40:05] Art Bell:  
 Hello, Steve.
 
-[02:40:06] Caller 26 (Steve):  
+[02:40:06] Caller 27 (Steve):  
 I sent the original fax there to you, and I kind of feel slightly responsible for some of the contents of it. There, I wish I could have gotten through when Mike was there. What I was going on, part of that, was some of the stuff that was found in the Brad Edwards report that just followed the other report by Jayna Davis.
 
 [02:40:22] Art Bell:  
 Well, let's see. You just, I presume you heard. all three hours of Mike. Yeah, sure. Did you regard him as a credible individual? Do you think—
 
-[02:40:31] Caller 26 (Steve):  
+[02:40:31] Caller 27 (Steve):  
 Oh, I sure did. Yeah.
 
 [02:40:32] Art Bell:  
 Yeah, so did I.
 
-[02:40:33] Caller 26 (Steve):  
+[02:40:33] Caller 27 (Steve):  
 And let me just say one more point to kind of buttress some of the information he gave that might lend some more credibility to it. Up until now, we've kind of assumed that this had something to do with the Branch Davidian thing.
 
 [02:40:46] Art Bell:  
 Yeah.
 
-[02:40:46] Caller 26 (Steve):  
+[02:40:46] Caller 27 (Steve):  
 I've always wondered why would he bomb a building in Oklahoma if he was retaliating against something to do with Branch Davidian, it seems like Dallas might be it more.
 
 [02:40:54] Art Bell:  
 Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
 
-[02:41:54] Caller 26 (Steve):  
+[02:41:54] Caller 27 (Steve):  
 Well, I don't know about that, but if the guy here does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
 
 [02:42:04] Art Bell:  
 It's another good point. Yeah,
 
-[02:42:05] Caller 26 (Steve):  
+[02:42:05] Caller 27 (Steve):  
 from day one, that's that's the my main question is why here of all places. And then the other thing I'd like to say: what would your response be now, presuming, and this is presuming a lot, that this does turn out that he is on the right track, and later on we do find out that there is some kind of international link. What would your response be, or would you respond to Mr. Benson in and the Arizona Republic for his cartoon?
 
 [02:42:34] Art Bell:  
 I think,
 
-[02:42:35] Caller 26 (Steve):  
-which is already.
+[02:42:35] Caller 27 (Steve):  
+which is already, you know, we-
 
 [02:42:36] Art Bell:  
-Oh, I really want to thank you for this question. Yeah. Well, all right, thanks. Look, what? Jeez, I think that I would leave the other response to Mr. Benson. I'm sure that you know if this present line proves out, Mr. Benson will have some time to think about the whole thing himself. Whether he can then convey his thoughts honestly in a cartoon that would tell the story to everybody else, only Mister Benson would know that. So you know that's way out on a speculative edge. And I have no more to say about it than that. We'll let Mister Benson handle that for himself. Call toll free 1-800-618-8255. Okay, wait a minute. Hold it. Hold it. Hold. We don't allow last names on the air. No, that's not my name. Yep. Give me just your first name.
+Oh, I really want to thank you for this question.
 
-[02:43:47] Caller 27 (Ken):  
+[02:42:39] Caller 27 (Steve):  
+Yeah.
+
+[02:42:40] Art Bell:  
+Well, all right, thanks. Look, what? Jeez, I think that I would leave the other response to Mr. Benson. I'm sure that you know if this present line proves out, Mr. Benson will have some time to think about the whole thing himself. Whether he can then convey his thoughts honestly in a cartoon that would tell the story to everybody else, only Mister Benson would know that. So you know that's way out on a speculative edge. And I have no more to say about it than that. We'll let Mister Benson handle that for himself.
+
+[02:43:33] Unknown Speaker 3 (recording):  
+Call toll free 1-800-618-8255.
+
+[02:43:38] Art Bell:  
+Okay, wait a minute. Hold it. Hold it. Hold. We don't allow last names on the air.
+
+[02:43:44] Caller 28 (Ken):  
+No, that's not my name.
+
+[02:43:44] Art Bell:  
+So, yep. Give me just your first name.
+
+[02:43:47] Caller 28 (Ken):  
 Ken.
 
 [02:43:47] Art Bell:  
 Ken. That's good. Ken. Where are you?
 
-[02:43:49] Caller 27 (Ken):  
+[02:43:49] Caller 28 (Ken):  
 Youngstown, Ohio.
 
-[02:43:50] Art Bell:  
-Youngstown, Youngstown. Go right ahead, Ken. You're on the air.
+[02:43:51] Art Bell:  
+Youngstown. Go right ahead, Ken. You're on the air.
 
-[02:43:54] Caller 27 (Ken):  
+[02:43:54] Caller 28 (Ken):  
 Yeah, this is a reference to you're you're pretty high up on Newt Gingrich here, and I just wanted to bring up the point that remember when he got a little flustered when things got a little hot in the oven for him there not that long ago, and I'd be afraid if anything would happen. I kind of hate to agree with Charlie Liberal, but I think it might just happen that way.
 
 [02:44:15] Art Bell:  
 Well, look, I'm going to ask you to do me a favor.
 
-[02:44:19] Caller 27 (Ken):  
+[02:44:19] Caller 28 (Ken):  
 Sure.
 
 [02:44:19] Art Bell:  
 Not a big one. Do you have a VCR?
 
-[02:44:22] Caller 27 (Ken):  
+[02:44:22] Caller 28 (Ken):  
 Yeah.
 
 [02:44:22] Art Bell:  
 Good. Set it to record Meet the Press this coming Sunday when Gingrich is on, and after you've watched Gingrich, I really would appreciate a call from you, and I mean just give the man a fair look and listen, and give me a judgment next week on what you think of the man.
 
-[02:44:43] Caller 27 (Ken):  
+[02:44:43] Caller 28 (Ken):  
 Okay. Well, I kind of like Pat.
 
 [02:44:46] Art Bell:  
 Well, that's fine. I kind of like Pat too. So that makes two of us.
 
-[02:44:51] Caller 27 (Ken):  
+[02:44:51] Caller 28 (Ken):  
 Yeah. The only thing I hear a lot of people calling up, and they keep saying that they like Pat, but they don't think he's going to make it. I think if all those people who think they like Pat would just kind of, you know, vote their hearts, maybe he'd have a better chance. But
 
 [02:45:03] Art Bell:  
 Well, I'll say I'll say this: if Newt Gingrich makes a Sherman-esque like statement, it's going to make jumping on Pat's bandwagon real hard a lot easier.
 
-[02:45:13] Caller 27 (Ken):  
+[02:45:13] Caller 28 (Ken):  
 Yeah.
 
 [02:45:14] Art Bell:  
 So we'll see. I you know, and I don't think it's going to go on very much longer. Maybe Mr. Gingrich is doing nothing more than trying to keep his name high in the headlines for the book release, maybe he's really going to run, maybe not. I don't have the slightest idea.
 
-[02:45:30] Caller 27 (Ken):  
+[02:45:30] Caller 28 (Ken):  
 I think the Democrats have his number.
 
 [02:45:32] Art Bell:  
 All right. Thanks very much for the call. And there's a lot of rumors out there about people who supposedly have his number, and he better not dare run and all the rest of it. And politics. Back to the lines west of the Rockies. You're on the air. Hi.
 
-[02:45:50] Caller 28 (Albert):  
+[02:45:50] Caller 29 (Albert):  
 Hello. Albert from Phoenix.
 
 [02:45:51] Art Bell:  
 Yes, sir. Turn your radio off.
 
-[02:45:53] Caller 28 (Albert):  
+[02:45:53] Caller 29 (Albert):  
 Oh, sorry about that, Art.
 
 [02:45:54] Art Bell:  
 All right.
 
-[02:45:54] Caller 28 (Albert):  
+[02:45:54] Caller 29 (Albert):  
 Can you turn the radio off, Kim?
 
 [02:45:56] Art Bell:  
 Turn the radio off. Turn that radio off, Ken. Get it off. All right. Well, now he's turning it up.
 
-[02:46:01] Caller 28 (Albert):  
+[02:46:01] Caller 29 (Albert):  
 It's it's gone.
 
 [02:46:02] Art Bell:  
 Ken. All right. All right.
 
-[02:46:03] Caller 28 (Albert):  
+[02:46:03] Caller 29 (Albert):  
 Hi, Art. I have a question.
 
 [02:46:05] Art Bell:  
 Sure.
 
-[02:46:06] Caller 28 (Albert):  
+[02:46:06] Caller 29 (Albert):  
 I was wondering, do you think that Iraq will wash their hands of this person if it is a Iranian? Is is it Iranian that they were saying that is the second John Doe?
 
 [02:46:20] Art Bell:  
 No, Iraqi.
 
-[02:46:22] Caller 28 (Albert):  
+[02:46:22] Caller 29 (Albert):  
 Iraqi. Sorry.
 
 [02:46:23] Art Bell:  
 Iraqi.
 
-[02:46:24] Caller 28 (Albert):  
+[02:46:24] Caller 29 (Albert):  
 Well, my question was, more than likely.
 
 [02:46:28] Art Bell:  
 Do I think Iraq would wash their hands of him?
 
-[02:46:30] Caller 28 (Albert):  
+[02:46:30] Caller 29 (Albert):  
 Yeah, because the man is
 
 [02:46:31] Art Bell:  
 Hell yes.
 
-[02:46:32] Caller 28 (Albert):  
+[02:46:32] Caller 29 (Albert):  
 Going to be sentenced to death.
 
 [02:46:32] Art Bell:  
 Hell yes. But not not only yes, but hell yes. If you know, if a connection to a nation state was established, sir.
 
-[02:46:41] Unknown Speaker 10:  
+[02:46:41] Caller 29 (Albert):  
 Right.
 
 [02:46:41] Art Bell:  
-The retaliation would be fearsome. Fearsome. Right. I mean, there's just no question about it. So, if you were in Baghdad, what would you do?
+The retaliation would be fearsome. Fearsome.
 
-[02:46:52] Caller 28 (Albert):  
+[02:46:45] Caller 29 (Albert):  
+Right.
+
+[02:46:45] Art Bell:  
+I mean, there's just no question about it. So, if you were in Baghdad, what would you do?
+
+[02:46:52] Caller 29 (Albert):  
 I personally would think he would be a
 
 [02:46:56] Art Bell:  
 out there twisting, twisting in the wind by himself.
 
-[02:47:00] Caller 28 (Albert):  
+[02:47:00] Caller 29 (Albert):  
 Exactly.
 
 [02:47:01] Art Bell:  
 Uh huh. Well, so you answered your own question. I appreciate that. First time caller line, you're on the air.
 
-[02:47:07] Caller 29:  
+[02:47:07] Caller 30:  
 Yes, sir. I listened to the three hour conversation tonight. I'm calling from Oklahoma City.
 
 [02:47:12] Art Bell:  
 Yes.
 
-[02:47:13] Caller 29:  
+[02:47:13] Caller 30:  
 Mike did say some things that were not said on the K4 news broadcast.
 
 [02:47:18] Art Bell:  
 Oh, and what were those?
 
-[02:47:20] Caller 29:  
+[02:47:20] Caller 30:  
 Well, for one thing, when he was talking about John Doe number three,
 
 [02:47:24] Art Bell:  
 Oh, I kind of drew that out of him. In other words, he did say yes that there was a conversation between what their suspect John Doe number two and somebody else of Arabic, parent Arabic, or foreign descent, and that they spoke in a foreign language. Correct.
 
-[02:47:40] Caller 29:  
+[02:47:40] Caller 30:  
 Okay. The next thing is something that just doesn't make sense. Now, in Oklahoma, almost everybody's part American Indian. The FBI sketches of John Doe number two have definitely straight hair, and he appears to be at least partially American Indian. The guy they're talking about, there's no resemblance. The hair is different. It's curly. It's a coarser texture. It doesn't match.
 
 [02:48:06] Art Bell:  
 Well, I've not, of course, had the luxury of seeing KFOR's video reports.
 
-[02:48:11] Caller 29:  
+[02:48:11] Caller 30:  
 Oh, I didn't know if any of that had gone national or not.
 
 [02:48:13] Art Bell:  
 No, not well. See, that's one of the great complaints.
 
-[02:48:16] Caller 29:  
+[02:48:16] Caller 30:  
 I thought
 
 [02:48:16] Art Bell:  
 you. You folks in Oklahoma City are privy to a lot more details on the telly
 
-[02:48:21] Caller 29:  
+[02:48:21] Caller 30:  
 Okay.
 
 [02:48:22] Art Bell:  
 than we are. I've not. I don't think it's gone on the television anywhere else yet, ma'am.
 
-[02:48:26] Caller 29:  
+[02:48:26] Caller 30:  
 Okay, I was under the assumption part of it had.
 
 [02:48:29] Art Bell:  
 Did Mike sound to be the real McCoy to you?
 
-[02:48:32] Caller 29:  
+[02:48:32] Caller 30:  
 He, I had mixed feelings. I didn't think he was a plant. I thought maybe he was a wannabe, trying to be in the limelight or something. He seemed to definitely know something, but he stretched it. He kept. I don't know. It sounded like he was slipping a few times when he described the man as being angry-looking and full of hate.
 
 [02:48:52] Art Bell:  
 No, no, no. That was the description of the woman who was almost hit. Excuse me. Who was almost hit by the brown pickup truck?
 
-[02:49:02] Caller 29:  
+[02:49:02] Caller 30:  
 Okay, that was never broadcast on Channel Four.
 
 [02:49:04] Art Bell:  
 Well, yes, it was because I got a fax on the latest broadcast on Channel Four before Mike even called me, ma'am.
 
-[02:49:13] Caller 29:  
+[02:49:13] Caller 30:  
 Was that on Friday?
 
 [02:49:15] Art Bell:  
 Apparently, that was tonight, or you know, this last night. Yeah, Friday, Friday night. And
 
-[02:49:20] Caller 29:  
+[02:49:20] Caller 30:  
 I may have missed that one.
 
 [02:49:21] Art Bell:  
 So there you go.
 
-[02:49:22] Caller 29:  
+[02:49:22] Caller 30:  
 I was going to say I could go in and pick out, you know, the angriest-looking, full of hate man. And after seeing the profile of this man, yeah, I could pick him out. One thing that I'm real curious about: KOCO is a different station here. They are the only one to address this story. They say that the story is totally inaccurate. That they contacted the FBI, and the FBI states they have no one in Oklahoma under surveillance. Have you heard anything different? I mean, other than through this man.
 
 [02:49:52] Art Bell:  
 No no I can't say I can't say I can't imagine the FBI would make a Shermanesque statement like they have nobody in Oklahoma under investigation under surveillance normally under surveillance normally the FBI would absolutely simply not comment on who they've got under surveillance they would say we would neither confirm nor deny anything
 
-[02:50:21] Caller 29:  
+[02:50:21] Caller 30:  
 right after this story broke see what they were saying was that the FBI said no one in Oklahoma was under surveillance they were still looking for John Doe number two but not necessarily in Oklahoma.
 
 [02:50:32] Art Bell:  
 Mm-hmm.
 
-[02:50:33] Caller 29:  
+[02:50:33] Caller 30:  
 Um.
 
 [02:50:33] Art Bell:  
 Well he's turned over they claim they've turned over all this information to the FBI. So,
 
-[02:50:41] Caller 29:  
+[02:50:41] Caller 30:  
 Well, I know two people-
 
 [02:50:42] Art Bell:  
 it's almost beyond it would suspend belief to believe that the FBI is not following up on this. If they're not, something's horribly wrong. I would say.
 
-[02:50:52] Caller 29:  
+[02:50:52] Caller 30:  
 I know two people who have turned over things to the Oklahoma State Bureau of Investigation and the FBI, and
 
 [02:50:58] Art Bell:  
 it hasn't been followed up.
 
-[02:51:00] Caller 29:  
+[02:51:00] Caller 30:  
 Well, not that we know of.
 
 [02:51:01] Art Bell:  
@@ -2583,25 +2631,25 @@ All right, thank you. I've got to go. We'll be right back.
 [02:51:55] Art Bell:  
 Music you're hearing, the bumper music you're hearing, is that of Dreamland. It's so I can remind myself that you should listen to this Sunday's Dreamland at 7 o'clock Pacific time, or whenever you get it in your market. George Knapp is going to be here. George Knapp is a mainstream reporter who broke the original story on Area 51. George Knapp has done a deep, deep investigation into UFOs and things related, including in Russia. My understanding is he was just on a program with respect to some of the material that he uncovered in Russia. We will, of course, be asking him about that. Don't miss that Dreamland this Sunday. Now, with regard to the possibility of a debate between Newt Gingrich and the President, I got the following follow-up facts. Last hour's news just called it a debate. NBC News. It included a voice quote from Newt. If you can believe it, of course. Ha ha. At the bottom of the page, ha ha. He adds, "Well, a debate between Newt Gingrich and President Clinton. Oh, I'd pay on pay-per-view to see that one. So, I'm going to wish that this story is true, but it's only a wish and a hope at this point, folks. Item two. If you want to call our bulletin board service, we've got a gazillion pictures of pictures up there right now, of the Orient trip and, well, just all kinds of pictures relating to Dreamland and this program and me and all kinds of stuff. It's area code 702-727-1709, 702-727-1709. When you get into the main menu, you know, after you enter your name and that kind of junk, you simply type J space eleven. That will take you to where all the wondrous photographs and programs are located. So enjoy yourself. One visit or a visit a day, I think it is, is absolutely free of charge. You know, if you want to join the bulletin board and get greater access and time, that's up to you. But guaranteed one visit per day per person is guaranteed free. So there you are. Now, let's see what else do I need to promo? Oh, well, how about the newsletter? Uh huh. Our newsletter, Art Bell After Dark, is going absolutely bonkers. I mean, crackers! It's just doing so wonderfully, and it's getting better. And the color photographs, ladies and gentlemen, in the newsletter—they're coming. So those of you who have already subscribed, subscribed. It's getting bigger. It's getting better. It really is a wonderful newsletter. A big story coming up on the Orient trip in one of the next ones, if you want to order the newsletter, or which by the way is just $29.95 a year, $29.95 a year, or if you want to order any program we've had with a guest, and that includes Mike, the private investigator we spoke with for three hours of very very intense radio earlier this morning, call for any of that this number. You can also get Dreamland copies there, whatever. The number to order twenty four hours a day is 1-800-917-4278. Let me repeat that: 1-800-917-4278. I'm I'm starting to get a lot of faxes asking for the number to get a copy of the show we just did, and I understand you would want that. So that's the number: 1-800-917-4278. East of the Rockies, you are on the air. Good morning.
 
-[02:56:11] Caller 30:  
+[02:56:11] Caller 31:  
 Hey, I don't suppose you saw that new on C-SPAN tonight?
 
 [02:56:17] Art Bell:  
 No, sir, I did not.
 
-[02:56:19] Caller 30:  
+[02:56:19] Caller 31:  
 Yeah, it's his first speech from New Hampshire, and he did say that it will not be a debate. Him and Clinton will- they'll meet somewhere and exchange ideas.
 
 [02:56:32] Art Bell:  
 Well, now, that's- you know, that's what I told- the, the facts are that it wasn't going to be a debate, but somehow, of course, it's getting twisted around to where it is going to be a debate now. Supposedly reported by NBC, blah, blah, blah. So I don't know. I, I think you're probably right. I tend toward leaning toward your version of the story, sir. Well-
 
-[02:56:52] Caller 30:  
+[02:56:52] Caller 31:  
 Clinton wants to get this meeting at a senior citizens rally. That could get pretty ugly.
 
 [02:57:01] Art Bell:  
 Well, that'd be all right. That'd be all right. I'd love seeing both in a forum where-
 
-[02:57:05] Caller 30:  
+[02:57:05] Caller 31:  
 They- it'd be a setup.
 
 [02:57:07] Art Bell:  
@@ -2611,67 +2659,67 @@ I just happen to think Gingrich is a very, very bright guy who would be up to ca
 
 Wildcard line, you're on the air. Hi.
 
-[02:57:47] Caller 31 (Charlie Liberal):  
+[02:57:47] Caller 32 (Charlie Liberal):  
 This is Charlie, liberal in California.
 
 [02:57:50] Art Bell:  
 Yes.
 
-[02:57:51] Caller 31 (Charlie Liberal):  
+[02:57:51] Caller 32 (Charlie Liberal):  
 You know, so you know, I look at the Republican field and I get excited. It's, it's a- it is a- considering you guys think Bill Clinton so weak, it is an absolutely pathetic field, an absolute pathetic field. And then you've got somebody like Newt Gingrich who has higher negatives, by the way, than Pat Buchanan.
 
 [02:58:10] Art Bell:  
 Ah, you're absolutely correct.
 
-[02:58:13] Caller 31 (Charlie Liberal):  
+[02:58:13] Caller 32 (Charlie Liberal):  
 And to imagine that he could-
 
 [02:58:14] Art Bell:  
 However, Charles.
 
-[02:58:15] Caller 31 (Charlie Liberal):  
+[02:58:15] Caller 32 (Charlie Liberal):  
 And in his own-
 
 [02:58:17] Art Bell:  
 However, Charles, let me stop you. Newt Gingrich is a very intelligent, quick, good debater.
 
-[02:58:26] Caller 31 (Charlie Liberal):  
+[02:58:26] Caller 32 (Charlie Liberal):  
 I'll tell you what.
 
 [02:58:27] Art Bell:  
 Do you, do you, do you, do you agree with that?
 
-[02:58:30] Caller 31 (Charlie Liberal):  
+[02:58:30] Caller 32 (Charlie Liberal):  
 I've never seen him in an actual debate.
 
 [02:58:31] Art Bell:  
 I have.
 
-[02:58:32] Caller 31 (Charlie Liberal):  
+[02:58:32] Caller 32 (Charlie Liberal):  
 So I don't know about that. But I'll tell you, I'll tell you this much: he has a- he has no problems saying what he thinks, which I think puts him in a- puts him in a lot of trouble politically. For example, when he said a few weeks ago that he had- he would have no problem cutting Medicare by one-third.
 
 [02:58:47] Art Bell:  
 Yeah, you know, I think that's one of the things that I admire about him is that he does say what he thinks.
 
-[02:58:51] Caller 31 (Charlie Liberal):  
+[02:58:51] Caller 32 (Charlie Liberal):  
 Yeah, which will get you- which in a political election is something you don't want to do. I think that he would not match up well with Bill Clinton.
 
 [02:58:58] Art Bell:  
 And never really say what you think of political campaign. You must lie to win, right?
 
-[02:59:03] Caller 31 (Charlie Liberal):  
+[02:59:03] Caller 32 (Charlie Liberal):  
 Well, I'm saying, I'm saying you have to do whatever you need to do to win.
 
 [02:59:06] Art Bell:  
 The end, the end justifies the election, right?
 
-[02:59:09] Caller 31 (Charlie Liberal):  
+[02:59:09] Caller 32 (Charlie Liberal):  
 But I mean, you look at you got, you got Dole, who's another- who's basically another George Bush, and it's just- it's an absolutely- I think you guys- Bill Clinton is going to need to make a mistake as it is in order to- in order for a Republican to win.
 
 [02:59:24] Art Bell:  
 Well, Charles, I wouldn't rule that one out.
 
-[02:59:27] Caller 31 (Charlie Liberal):  
+[02:59:27] Caller 32 (Charlie Liberal):  
 I- well, and also on this thing with the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
 
 [02:59:54] Art Bell:  
@@ -2679,49 +2727,49 @@ Oh, well, all right, Charles. I'll try and help you with that. How would they do
 
 East of the Rockies, you're on the air.
 
-[03:00:40] Caller 32 (Mike):  
+[03:00:40] Caller 33 (Mike):  
 Hey, thanks, Art. This is Mike in Madison calling.
 
 [03:00:43] Art Bell:  
 Hi, Mike.
 
-[03:00:43] Caller 32 (Mike):  
+[03:00:43] Caller 33 (Mike):  
 I've been arguing with my coworkers all week about this new thing. In fact, I think Janet probably sent you a fact sheet. She told me to do, but I didn't hear it. But on this new thing, now, first of all, I'm a Buchanan supporter, just like you.
 
 [03:00:58] Art Bell:  
 Yeah. Okay.
 
-[03:00:59] Caller 32 (Mike):  
+[03:00:59] Caller 33 (Mike):  
 Now, let me ask you, Art. Why did you support Buchanan? Why do you- What do you see in Buchanan that, that makes you feel like he's the best choice?
 
 [03:01:07] Art Bell:  
 Honesty.
 
-[03:01:08] Caller 32 (Mike):  
+[03:01:08] Caller 33 (Mike):  
 Okay.
 
 [03:01:08] Art Bell:  
 I mean, if I were listing, you know, in order of reasons or things that I like about Buchanan, top of the list is he's honest.
 
-[03:01:16] Caller 32 (Mike):  
+[03:01:16] Caller 33 (Mike):  
 Okay. And how do you feel about his stand on NAFTA and GATT?
 
 [03:01:20] Art Bell:  
 Well, I agreed with his- I supported NAFTA.
 
-[03:01:24] Caller 32 (Mike):  
+[03:01:24] Caller 33 (Mike):  
 Okay.
 
 [03:01:25] Art Bell:  
 But he did. I did not support GATT. Okay.
 
-[03:01:28] Caller 32 (Mike):  
+[03:01:28] Caller 33 (Mike):  
 Now, now, here's the point that people are making to me, which I think makes some sense. The reason I voted for Perot last time, and the reason I support Buchanan, has a lot to do with what I perceive is happening to the American economy and the American social fabric as a result of loss of good jobs.
 
 [03:01:50] Art Bell:  
 Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
 
-[03:01:55] Caller 32 (Mike):  
+[03:01:55] Caller 33 (Mike):  
 Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
 
 But, but I agree with the basic principle that if you've got a one-factory town and you move that factory into, into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
@@ -2729,43 +2777,43 @@ But, but I agree with the basic principle that if you've got a one-factory town 
 [03:02:18] Art Bell:  
 All right, you, now, as president, all right? For a second-
 
-[03:02:22] Caller 32 (Mike):  
+[03:02:22] Caller 33 (Mike):  
 Yeah.
 
 [03:02:22] Art Bell:  
 For the sake of the conversation, that little factory we're talking about that might go to wherever, Bangkok or to Taiwan or wherever it's going to go, Mexico, wherever. The factory is getting ready to move, and you're president. What do you do?
 
-[03:02:38] Caller 32 (Mike):  
+[03:02:38] Caller 33 (Mike):  
 Well, I, I think I know where you're leading with this.
 
 [03:02:41] Art Bell:  
 Oh, no, it's a fair question.
 
-[03:02:43] Caller 32 (Mike):  
+[03:02:43] Caller 33 (Mike):  
 No, I mean, it's a fair question, and, and, and I think you can't do anything. I, I think that, you know, you can't just prohibit a factory from moving.
 
 [03:02:50] Art Bell:  
 That's right.
 
-[03:02:52] Caller 32 (Mike):  
+[03:02:52] Caller 33 (Mike):  
 You know, okay, and I see your point there.
 
 [03:02:54] Art Bell:  
 All right, the alternative point is don't encourage the factory to move. Now, I'm with you there, and these, these, these little quasi-government organizations that seem to be encouraging American factories to move elsewhere ought to be shot in the can.
 
-[03:03:07] Caller 32 (Mike):  
+[03:03:07] Caller 33 (Mike):  
 Right. Well, you see, the business as usual climate in Washington is not going to change significantly under Newt. And what I mean by that is we've got to take into account the media blitz that's going to occur if Newt runs for president. They're going to link him as strongly as they possibly can with the multinational corporations, with GOPAC. They're going to smear him to death.
 
 [03:03:33] Art Bell:  
 I know.
 
-[03:03:33] Caller 32 (Mike):  
+[03:03:33] Caller 33 (Mike):  
 And he, he is a brilliant man.
 
 [03:03:35] Art Bell:  
 I know, sir. You're, you're absolute- Look, you're absolutely right. But do you doubt for one second that if Pat Buchanan, with political miracles on his side, caught fire, became- was nominated, became the nominee, they'd do a job on Pat Buchanan that would curl your hair?
 
-[03:03:53] Caller 32 (Mike):  
+[03:03:53] Caller 33 (Mike):  
 I, I think, I think you're absolutely right on that. But, but what I fear will happen is that as soon as Newt decides to run, Ross Perot is going to be able to get up on a stump and proclaim, "Look, all the things I said about- talked about in the last election have occurred. I'm right, and here we've got two internationalists running for president. The American people do not have a choice. They have no protection against this. This plan-"
 
 [03:04:24] Art Bell:  
@@ -2775,19 +2823,19 @@ So I don't know. All I say is, watch the man Gingrich Sunday. See what you think
 
 Wildcard line, you're on the air.
 
-[03:05:10] Caller 33 (Joe):  
+[03:05:10] Caller 34 (Joe):  
 Yeah, hi, Joe from [unclear: San Clemente]. Yeah, are- correct me if I'm wrong. National. When I say Iraqi national, I looked it up in the dictionary, and according to it, it means he's under the protection of the said country.
 
 [03:05:22] Art Bell:  
 Well, why don't we call him an Iraqi expatriate? Would that be better?
 
-[03:05:27] Caller 33 (Joe):  
+[03:05:27] Caller 34 (Joe):  
 Well, actually-
 
 [03:05:29] Art Bell:  
 If you want to know the truth, I don't know what his status is, so-
 
-[03:05:31] Caller 33 (Joe):  
+[03:05:31] Caller 34 (Joe):  
 I don't know. The people who were involved in the World Trade Center, you know, they had worked with our government over in Pakistan. You know, I guess I came out there to trial, and they were called nationals. Now, is this the same situation?
 
 [03:05:42] Art Bell:  
@@ -2795,91 +2843,91 @@ Well, all right, sir, I'm going to satisfy you and not argue with you about it, 
 
 West of the Rockies, you're on the air.
 
-[03:06:23] Caller 34 (the Shadow):  
+[03:06:23] Caller 35 (the Shadow):  
 Yes, this is the-
 
 [03:06:24] Art Bell:  
 Turn your radio off, please. That's number one.
 
-[03:06:27] Caller 34 (the Shadow):  
+[03:06:27] Caller 35 (the Shadow):  
 Yeah, this is the Shadow.
 
 [03:06:29] Art Bell:  
 Calling from where, Shadow?
 
-[03:06:31] Caller 34 (the Shadow):  
+[03:06:31] Caller 35 (the Shadow):  
 Citrus Heights, California.
 
 [03:06:33] Art Bell:  
 Okay.
 
-[03:06:33] Caller 34 (the Shadow):  
+[03:06:33] Caller 35 (the Shadow):  
 Yeah, you heard of the- Now I'm going to be just joking with you a little bit, but you got to understand that some people think how ridiculous this Iraqi thing is. For example, you seen the TV show Mork & Mindy?
 
 [03:06:45] Art Bell:  
 Oh, yes.
 
-[03:06:46] Caller 34 (the Shadow):  
+[03:06:46] Caller 35 (the Shadow):  
 I'm sure you have.
 
 [03:06:47] Art Bell:  
 Long ago.
 
-[03:06:47] Caller 34 (the Shadow):  
+[03:06:47] Caller 35 (the Shadow):  
 Yeah, yeah. And anyway, you know Mork was from Ork, so some people want to think, oh gee, if you can, if you can stretch this to Iraq, okay, perhaps this, this guy is actually a space alien from the planet Ork, and you know, and just, just put her, you know, this, you know, there's no proof that he's-
 
 [03:07:05] Art Bell:  
 Ah, he faded down somehow. How did that happen? Oh, boy, this hand. Sometimes you just can't control this hand. Wildcard line, you're on the air.
 
-[03:07:16] Caller 35 (Rick):  
+[03:07:16] Caller 36 (Rick):  
 Yeah. Good morning, Art.
 
 [03:07:17] Art Bell:  
 Good morning to you, sir. Where are you?
 
-[03:07:18] Caller 35 (Rick):  
+[03:07:18] Caller 36 (Rick):  
 My name is Rick. I'm calling from Palos Verdes, California.
 
 [03:07:21] Art Bell:  
 Hi, Rick.
 
-[03:07:22] Caller 35 (Rick):  
+[03:07:22] Caller 36 (Rick):  
 Yeah, listen, I've heard the whole show, okay?
 
 [03:07:25] Art Bell:  
 Yes, sir.
 
-[03:07:26] Caller 35 (Rick):  
+[03:07:26] Caller 36 (Rick):  
 And I've got something very important to share with you. I heard the lady also from Oklahoma City.
 
 [03:07:30] Art Bell:  
 Yes, sir.
 
-[03:07:31] Caller 35 (Rick):  
+[03:07:31] Caller 36 (Rick):  
 And you know, remember I told you about this gentleman out here, the former FBI agent, Mister Gunderson.
 
 [03:07:37] Art Bell:  
 Yeah. Oh, yes. Uh-huh.
 
-[03:07:38] Caller 35 (Rick):  
+[03:07:38] Caller 36 (Rick):  
 All right. Now this is very important. In that same article, Art, of May the 15th in The Spotlight.
 
 [03:07:43] Art Bell:  
 Yes.
 
-[03:07:44] Caller 35 (Rick):  
+[03:07:44] Caller 36 (Rick):  
 There's a bulletin, and here's a- here's a quote from Mister Gunderson, which he got from a-
 
 [03:07:49] Art Bell:  
 No, please, please don't. No, sir, please don't quote us. Just give us a sense of what he said.
 
-[03:07:53] Caller 35 (Rick):  
+[03:07:53] Caller 36 (Rick):  
 Okay, it's from a federal criminal investigator who is working on the bombing of Oklahoma City.
 
 [03:07:58] Art Bell:  
 Yeah. Oh. Okay.
 
-[03:07:59] Caller 35 (Rick):  
+[03:07:59] Caller 36 (Rick):  
 Well, and this gentleman stated that- he stated the bombing was enhanced reflection wave detonation with a duplex charge.
 
 [03:08:07] Art Bell:  
@@ -2887,25 +2935,25 @@ All right, thank you. Yeah, enhanced reflection detonation. That's right. That m
 
 East of the Rockies, you're on the air.
 
-[03:08:45] Caller 36 (Rick):  
+[03:08:45] Caller 37 (Rick):  
 Good morning, Art. It's Rick from Lincoln, Nebraska.
 
 [03:08:47] Art Bell:  
 Hello. How are you doing? How's Lincoln?
 
-[03:08:50] Caller 36 (Rick):  
+[03:08:50] Caller 37 (Rick):  
 Oh, fine, fine. A little wet, but isn't everybody? Are we still on the air?
 
 [03:08:57] Art Bell:  
 Ah, well, I hope so.
 
-[03:08:58] Caller 36 (Rick):  
+[03:08:58] Caller 37 (Rick):  
 Okay, we're off here, so too bad because I enjoy listening to you. I guess what I want to talk to you about- I've seen on TV they always show that picture McVeigh. As far as I know, that's the only known photograph of him since his arrest.
 
 [03:09:14] Art Bell:  
 Well, there was video of him. You'll recall, under arrest. The transfer. Yeah, when they transferred him, yeah.
 
-[03:09:20] Caller 36 (Rick):  
+[03:09:20] Caller 37 (Rick):  
 And it just dawned on me at time when I seen that the other day for the team time, that, you know, kind of reminded me of Oswald a bit.
 
 [03:09:29] Art Bell:  
@@ -2923,9 +2971,6 @@ From this: "Art, thanks for wasting the entire night on a government attempt to 
 
 You can't get to me, Ichabod. Not this morning. Not even from Seattle. Because I'm determined to feel good. And anyway, so he thinks that I'm- I am, Ichabod. I'm- I'm CIA. Didn't you know that?
 
-[03:12:27] Unknown Speaker 11:  
-I know your dad is a dumb pig.
-
 [03:12:29] Art Bell:  
 I've never, never, never bothered to deny that. No Shermanesque statements from me about not being in the CIA. If you want to think it, Ichabod, be my guest.
 
@@ -2933,91 +2978,91 @@ And then this: "Art, I've always felt that there was something funny about the O
 
 So, that's the range. If you'd like to make a comment of your own, that's why we have something called the telephone. West of the Rockies, you're on the air. Good morning.
 
-[03:13:14] Caller 37:  
+[03:13:14] Caller 38:  
 Good morning. Oh, I'm so shocked to have gotten through.
 
 [03:13:17] Art Bell:  
 I understand. Where, where are you, pray tell?
 
-[03:13:20] Caller 37:  
+[03:13:20] Caller 38:  
 I'm in Merced, California, KYOS.
 
 [03:13:23] Art Bell:  
 KYOS. Yes, ma'am.
 
-[03:13:26] Caller 37:  
+[03:13:26] Caller 38:  
 Fascinating program this morning. I have a couple questions. Will tonight's program be rerun tomorrow night, you suppose?
 
 [03:13:34] Art Bell:  
 No. Tonight's program will be rerun on Sunday night, Monday morning.
 
-[03:13:41] Caller 37:  
+[03:13:41] Caller 38:  
 Oh, good. And do you have any stations? I want to phone some people to listen to this in Washington state, around Vancouver or Longview, Kelso areas.
 
 [03:13:52] Art Bell:  
 Well, sure, we do. We have K O- well, we have KVI. It's kind of a strange setup. We have between 11 o'clock and 1 o'clock. We have KVI in Seattle, 570 on the dial, and then beginning at 1 o'clock in the morning, we have KOMO, 50,000-watt radio station, 1000 on the dial in Seattle, and that can be heard right on down to the Mexican border. So that pretty much ought to cover it.
 
-[03:14:22] Caller 37:  
+[03:14:22] Caller 38:  
 Okay, I have one question. What do you mean by wild card?
 
 [03:14:26] Art Bell:  
 Well, you know, it's just something to call those lines. Now, I lived in Las Vegas for the better part of a decade, and you understand the reference to wild card in Las Vegas and gaming and all the rest of it.
 
-[03:14:40] Caller 37:  
+[03:14:40] Caller 38:  
 Not really.
 
 [03:14:41] Art Bell:  
 You don't. You don't know what a wild card is when you play poker?
 
-[03:14:46] Caller 37:  
+[03:14:46] Caller 38:  
 I guess it means anything. Am I wrong? I don't know. I'm not much of a card player.
 
 [03:14:52] Art Bell:  
 Well, okay, then. Then I'm not sure exactly how to explain it. It just means- it's just a name. It's just a name. It was kind of a takeoff on gaming, gambling.
 
-[03:15:04] Caller 37:  
+[03:15:04] Caller 38:  
 Well, who can call on Wildcard, is what I want to know.
 
 [03:15:05] Art Bell:  
 Anybody who wants to take a chance to get in.
 
-[03:15:08] Caller 37:  
+[03:15:08] Caller 38:  
 Oh, that's what I guessed, but I just wasn't sure.
 
 [03:15:11] Art Bell:  
 All right. Well, you did well.
 
-[03:15:13] Caller 37:  
+[03:15:13] Caller 38:  
 Okay. Thank you very much.
 
 [03:15:13] Art Bell:  
 Thank you for the call and have a good morning. East of the Rockies, you're on the air.
 
-[03:15:17] Caller 38 (Luke):  
+[03:15:17] Caller 39 (Luke):  
 Hi.
 
 [03:15:20] Art Bell:  
 Hello.
 
-[03:15:21] Caller 38 (Luke):  
+[03:15:21] Caller 39 (Luke):  
 This is Luke from St. Louis.
 
 [03:15:21] Art Bell:  
 Hi, Luke.
 
-[03:15:21] Caller 38 (Luke):  
+[03:15:21] Caller 39 (Luke):  
 You were talking about the coming presidential election a few minutes ago.
 
 [03:15:24] Art Bell:  
 Oh, yes, indeed.
 
-[03:15:25] Caller 38 (Luke):  
+[03:15:25] Caller 39 (Luke):  
 I think it's a shame in this age of fast communications that we still let these two political clubs get together and pick for us Tweedledee and Tweedledum to vote for, and in addition, let Tweedledee and Tweedledum tell us who we're going to get for vice president. When, in the Constitution, I believe if you look very closely, you'll see that we are entitled to vote for the president and the vice president.
 
 [03:15:52] Art Bell:  
 Well, you are. I mean, you know, I mean, the parties, the parties nominate them, and through the party process, and frequently by choice of the candidate, the- you know, they submit the name for vice president. He goes through the nomination process just like the presidential candidate does.
 
-[03:16:10] Caller 38 (Luke):  
+[03:16:10] Caller 39 (Luke):  
 Oh, yes, I understand that, but I think we should have nationwide primaries, and where each state - if you win a state, you get one vote - so that they don't have to campaign in five or five to seven major states' population centers to get elected because then they're the president of New York, Texas, California, and the other populous states, Illinois, whatever they are. But if we had a method for electing our president, vice president that would be a popular vote, no Electoral College, I think that we'd be a lot better off rather than let two clubs get together.
 
 [03:16:48] Art Bell:  
@@ -3025,31 +3070,31 @@ Yeah, there are, there- well, two clubs. Well, you know they are just the ones t
 
 First time caller line, you're on the air. Good morning.
 
-[03:17:16] Caller 39:  
+[03:17:16] Caller 40:  
 Oh, hi.
 
 [03:17:17] Art Bell:  
 Hi, how are you?
 
-[03:17:18] Caller 39:  
+[03:17:18] Caller 40:  
 Turn my phone off.
 
 [03:17:19] Art Bell:  
 Yeah, turn. Well, don't turn your phone off or we can't talk. That's good. Where?
 
-[03:17:23] Caller 39:  
+[03:17:23] Caller 40:  
 You've got me excited.
 
 [03:17:24] Art Bell:  
 Well, I understand. Where are you?
 
-[03:17:26] Caller 39:  
+[03:17:26] Caller 40:  
 I'm in Woodinville, Washington.
 
 [03:17:28] Art Bell:  
 Woodinville, yes, indeed.
 
-[03:17:30] Caller 39:  
+[03:17:30] Caller 40:  
 And I was wanting to bring up the question as to why that the FBI allowed them to come out public with their information, but then did not try to back them up, and what?
 
 [03:17:51] Art Bell:  
@@ -3057,7 +3102,7 @@ Well, I mean, first of all, it's fair to say that even the FBI, we would hope, s
 
 Secondly, if you listen, Mike said that they laid it out for the FBI, and the FBI said, “We can't confirm or deny it, but, you know, you go ahead with your report. We're not saying don't run it.” So, you know, you can either draw conclusions from that or not.
 
-[03:18:24] Caller 39:  
+[03:18:24] Caller 40:  
 Well, in other words, they could go ahead and publish it, but they just were hanging out in the air.
 
 [03:18:29] Art Bell:  
@@ -3065,19 +3110,19 @@ FBI didn't either endorse or say, “Don't run it,” or, you know, took really 
 
 But I guess you know, you could read between lines if you were a reporter and you laid it out, and they said, "Go ahead," you could then, I suppose, think many things. You could think, "Well, either they're saying run it because it's true, or because they think it might help flush somebody out of a position they're in, or make them reveal themselves, or pack their bags and take off for Buenos Aires or whatever." You know, who knows? I'm sorry, I don't have those answers.
 
-[03:19:00] Caller 39:  
+[03:19:00] Caller 40:  
 Well, the fact that it's not that you know that it's not being picked up by the general publications in-
 
 [03:19:09] Art Bell:  
 Well, we're now- we're now beginning to see. Apparently, we're beginning to see that it is starting to be picked up. So maybe we're at the beginning of the dam breaking. I don't know.
 
-[03:19:20] Caller 39:  
+[03:19:20] Caller 40:  
 Or there just seems like, you know, most other things come out just really, really fast.
 
 [03:19:24] Art Bell:  
 Oh, you're so correct.
 
-[03:19:25] Caller 39:  
+[03:19:25] Caller 40:  
 And that this would be almost like that the, that the general media, the controlled media, has been told to, to, you know, lay off of this, and for some reason, either to discredit this or maybe to- maybe the only ones that would come out in that case would be quote like the talk show host in another effort to discredit them.
 
 [03:19:51] Art Bell:  
@@ -3086,103 +3131,103 @@ Well, you know, in the end, all I would say is life is such a damn mystery, isn'
 [03:20:28] Art Bell:  
 West of the Rockies, you're on the air.
 
-[03:20:31] Caller 40 (Joe):  
+[03:20:31] Caller 41 (Joe):  
 Hi, Art. This is Joe in San Francisco.
 
 [03:20:33] Art Bell:  
 Hi, Joe. How you doing?
 
-[03:20:34] Caller 40 (Joe):  
+[03:20:34] Caller 41 (Joe):  
 I'm the Newt fan and interactive media guy here.
 
 [03:20:37] Art Bell:  
 Yes, sir.
 
-[03:20:38] Caller 40 (Joe):  
+[03:20:38] Caller 41 (Joe):  
 First of all, Newt Gingrich. Being the Newt fan, I have to say-
 
 [03:20:43] Art Bell:  
 I can imagine you wear a lot of camouflage clothing as you walk the streets of San Fran, huh?
 
-[03:20:49] Caller 40 (Joe):  
+[03:20:49] Caller 41 (Joe):  
 No, but I don't broadcast it anyway.
 
 [03:20:51] Art Bell:  
 Well, except now.
 
-[03:20:54] Caller 40 (Joe):  
+[03:20:54] Caller 41 (Joe):  
 Yes, that's right. I'm broadcasting, but listen, he's going to run. There's no doubt about- But he's at least going to- he's going to find out. He's- this is brilliant. The strategy to try to get him side by side with Clinton because he'll see right away how he's going to play nationally and see how his polls go when he's side by side.
 
 [03:21:11] Art Bell:  
 Well, I'm sure you're listening to the reports. Have you heard the word debate used?
 
-[03:21:16] Caller 40 (Joe):  
+[03:21:16] Caller 41 (Joe):  
 Well, you know, people in reporting it, but no, not debate. I've heard Newt say it's not a debate. He just wants to talk Medicare.
 
 [03:21:24] Art Bell:  
 Ah, well, we could hope it would turn into a debate now. If it did, now, now, now, that would be something to behold.
 
-[03:21:29] Caller 40 (Joe):  
+[03:21:29] Caller 41 (Joe):  
 Oh, yes, it would, and I think something is going to happen. They just kind of find some sort of neutral ground and they'll talk about Medicare. But first of all, if he runs, which I think he will, he's going to win. There's just there's no doubt about it.
 
 [03:21:43] Art Bell:  
 Well, I, as you know, I share that view with you, but we are in a distinct minority now. I read the polls like everybody else does.
 
-[03:21:50] Caller 40 (Joe):  
+[03:21:50] Caller 41 (Joe):  
 Here's why, though. Here's why all these Republicans are saying no is because they like him where he is, and half of them say that straight out.
 
 [03:21:56] Art Bell:  
 That, that, that accounts for about half. All right,
 
-[03:21:58] Caller 40 (Joe):  
+[03:21:58] Caller 41 (Joe):  
 Right,
 
 [03:21:58] Art Bell:  
 I agree.
 
-[03:21:59] Caller 40 (Joe):  
+[03:21:59] Caller 41 (Joe):  
 But here's why they, they- But here's what's going to happen is, as these things get vetoed, as Bob Dole drops the ball, people are going to say, "Wait a minute! Wait a minute! We like Newt, what he's doing, but as it moves higher up, it's just getting- we like the-" First of all, the polls are very high for every one of the items of the Contract with America.
 
 [03:22:17] Art Bell:  
 Oh, I know.
 
-[03:22:17] Caller 40 (Joe):  
+[03:22:17] Caller 41 (Joe):  
 Sixty, seventy, eighty, and when they connect, they make the connection that the guys higher up are stopping it, and Newt's the one responsible for getting it going. I think that we'll see a change.
 
 [03:22:26] Art Bell:  
 All right, all right. I'm going to record what you have said almost as a prediction.
 
-[03:22:31] Caller 40 (Joe):  
+[03:22:31] Caller 41 (Joe):  
 Okay.
 
 [03:22:31] Art Bell:  
 And we'll see how it comes out.
 
-[03:22:32] Caller 40 (Joe):  
+[03:22:32] Caller 41 (Joe):  
 All right, Art.
 
 [03:22:34] Art Bell:  
 All right.
 
-[03:22:34] Caller 40 (Joe):  
+[03:22:34] Caller 41 (Joe):  
 You said something about the internet earlier this week.
 
 [03:22:36] Art Bell:  
 Yes.
 
-[03:22:36] Caller 40 (Joe):  
+[03:22:36] Caller 41 (Joe):  
 Oh, yes. Can I say a quick word on that?
 
 [03:22:38] Art Bell:  
 Yes.
 
-[03:22:39] Caller 40 (Joe):  
+[03:22:39] Caller 41 (Joe):  
 I'm glad you don't want to see regulation, but first of all, it's impossible to regulate it. You can't. It's like regulating a phone call. They would have to go snip the wires. There's no way. It's kind of like the gun control, only much worse, in that, you know, you know-
 
 [03:22:54] Art Bell:  
 I just cut you off for a second to demonstrate there is a way. I mean, I can throw a switch and, boom, you're gone. Uh-huh. So, you know, there's lots of people with lots of switches, so it can be done. Don't say- What we should say is it shouldn't be done.
 
-[03:23:07] Caller 40 (Joe):  
+[03:23:07] Caller 41 (Joe):  
 They would have to snip the borders. I mean, even if they went and confiscated hard drives all over the country.
 
 [03:23:12] Art Bell:  
@@ -3191,31 +3236,31 @@ All right. Well, look, I've got to hold it at that point. My demonstration was i
 [03:23:35] Art Bell:  
 Wildcard line, you're on the air.
 
-[03:23:37] Caller 41 (Joe):  
+[03:23:37] Caller 42 (Joe):  
 Yeah, good morning. I've been trying for two hours to get on here.
 
 [03:23:40] Art Bell:  
 Well, now you've made it.
 
-[03:23:41] Caller 41 (Joe):  
+[03:23:41] Caller 42 (Joe):  
 Yeah, I'm calling. My name is Joe, and calling from San Diego.
 
 [03:23:43] Art Bell:  
 Hi, Joe.
 
-[03:23:45] Caller 41 (Joe):  
+[03:23:45] Caller 42 (Joe):  
 Hey, Vincent here. I noticed I've been listening every time some, some of these people call in, talk about this fella Ted L. Gunderson. You cut him off the air.
 
 [03:23:53] Art Bell:  
 Well, no, I just- when it gets to allegations that are not established yet.
 
-[03:23:58] Caller 41 (Joe):  
+[03:23:58] Caller 42 (Joe):  
 Well, I read that article too. These men are talking about in The Spotlight.
 
 [03:24:02] Art Bell:  
 Yeah, I know what. Look, I get The Spotlight, sir. So I, I know what's in The Spotlight.
 
-[03:24:06] Caller 41 (Joe):  
+[03:24:06] Caller 42 (Joe):  
 Well, this guy Ichabod's accusing me of you being a government agent. If I think- if you don't have this guy Gunderson on it, that you are a government agent.
 
 [03:24:14] Art Bell:  
@@ -3225,37 +3270,37 @@ You want to think it? Think it. Think I'm CIA. Above top secret level 47.3. You 
 
 West of the Rockies, you're on the air. Hello.
 
-[03:24:58] Caller 42 (Marie):  
+[03:24:58] Caller 43 (Marie):  
 Yes.
 
 [03:24:58] Art Bell:  
 Hello there.
 
-[03:24:59] Caller 42 (Marie):  
+[03:24:59] Caller 43 (Marie):  
 My name is Marie, and I'm from Seattle.
 
 [03:25:02] Art Bell:  
 Hi, Marie from Seattle. How are you doing?
 
-[03:25:04] Caller 42 (Marie):  
+[03:25:04] Caller 43 (Marie):  
 I'm doing fine. What I called about was starting Sunday here at KOMO Country. They're going to start carrying Dreamland.
 
 [03:25:14] Art Bell:  
 I- oh, thank you for saying that. I would have forgotten. Beginning this Sunday, Dreamland switches in its entirety to KOMO. 1,000, 1,000 on the radio dial, 50,000 watts, 7 o'clock Sunday evening. I, I think it's- is it going to be seven?
 
-[03:25:33] Caller 42 (Marie):  
+[03:25:33] Caller 43 (Marie):  
 Pardon me.
 
 [03:25:34] Art Bell:  
 I say, is it going to be on at seven o'clock?
 
-[03:25:36] Caller 42 (Marie):  
+[03:25:36] Caller 43 (Marie):  
 Yes, it is.
 
 [03:25:37] Art Bell:  
 All right. Well, then you just told the world.
 
-[03:25:40] Caller 42 (Marie):  
+[03:25:40] Caller 43 (Marie):  
 Well, thank you.
 
 [03:25:41] Art Bell:  
@@ -3265,25 +3310,25 @@ Don't miss Dreamland this coming Sunday. George Knapp, the reporter who broke th
 
 Wildcard line, you're on the air. Hello.
 
-[03:26:12] Caller 43:  
+[03:26:12] Caller 44:  
 How you doing, Art?
 
 [03:26:13] Art Bell:  
 Okay, where are you?
 
-[03:26:15] Caller 43:  
+[03:26:15] Caller 44:  
 Sacramento.
 
 [03:26:16] Art Bell:  
 Welcome to the show.
 
-[03:26:17] Caller 43:  
+[03:26:17] Caller 44:  
 You bet. I wanted to ask you. Last night was a bit of a discussion about the American flag and how people burning it, the possibility of passing legislation against it, and of course, you had a kind of common sense solution that people wouldn't allow it to be done anyway.
 
 [03:26:30] Art Bell:  
 I, I believe that. Yes.
 
-[03:26:32] Caller 43:  
+[03:26:32] Caller 44:  
 Let me ask you this: What's the proper procedure or protocol for dealing with a flag that you drop on the ground?
 
 [03:26:38] Art Bell:  
@@ -3291,79 +3336,79 @@ You- well, if a flag is tattered, if a flag is tattered, or if a flag is in disr
 
 First time caller line, you're on the air.
 
-[03:27:15] Caller 44 (Christopher):  
+[03:27:15] Caller 45 (Christopher):  
 Hi, Art. This is Christopher. I'm calling from Dawson Creek, B.C.
 
 [03:27:18] Art Bell:  
 Dawson Creek, British Columbia. Tell everybody where Dawson Creek is.
 
-[03:27:24] Caller 44 (Christopher):  
+[03:27:24] Caller 45 (Christopher):  
 Dawson Creek is Mile Zero of the Alaska Highway. It's about a thousand kilometers north of Vancouver.
 
 [03:27:31] Art Bell:  
 About a thousand miles north of Vancouver.
 
-[03:27:33] Caller 44 (Christopher):  
+[03:27:33] Caller 45 (Christopher):  
 No, a thousand kilometers.
 
 [03:27:34] Art Bell:  
 Kilometers, so you're about 600 miles. Yeah, you're- in other words, I, I went through Dawson Creek.
 
-[03:27:39] Caller 44 (Christopher):  
+[03:27:39] Caller 45 (Christopher):  
 Oh, really? Oh,
 
 [03:27:40] Art Bell:  
 I've been up and down the Alcan Trail three times.
 
-[03:27:43] Caller 44 (Christopher):  
+[03:27:43] Caller 45 (Christopher):  
 Oh, wow!
 
 [03:27:44] Art Bell:  
 And I did it back when it was real gravel.
 
-[03:27:46] Caller 44 (Christopher):  
+[03:27:46] Caller 45 (Christopher):  
 Oh, really? Wow!
 
 [03:27:47] Art Bell:  
 Yeah. Anyway, so I know where you are up there in the middle of nowhere. What's going on? What's going on?
 
-[03:27:53] Caller 44 (Christopher):  
+[03:27:53] Caller 45 (Christopher):  
 Anyways, what I was calling about is to just let you know that I can pick you up every night on KOMO.
 
 [03:28:01] Art Bell:  
 Oh, well, that's because K- This is what I'm trying to tell everybody. KOMO goes from the Mexican border,
 
-[03:28:06] Caller 44 (Christopher):  
+[03:28:06] Caller 45 (Christopher):  
 Uh-huh.
 
 [03:28:07] Art Bell:  
 Probably to the North Pole.
 
-[03:28:09] Caller 44 (Christopher):  
+[03:28:09] Caller 45 (Christopher):  
 Wow, oh, that's phenomenal! Like pretty well every night I listen to you, and I just love your program.
 
 [03:28:15] Art Bell:  
 Well, it's good to know that you're up there in Dawson Creek listening.
 
-[03:28:20] Caller 44 (Christopher):  
+[03:28:20] Caller 45 (Christopher):  
 Yeah.
 
 [03:28:20] Art Bell:  
 And I hope, I hope when January and February comes along-
 
-[03:28:23] Caller 44 (Christopher):  
+[03:28:23] Caller 45 (Christopher):  
 Uh-huh.
 
 [03:28:23] Art Bell:  
 You'll call us from Dawson Creek, and tell us how cold it's getting. Because-
 
-[03:28:28] Caller 44 (Christopher):  
+[03:28:28] Caller 45 (Christopher):  
 Oh, I will when it's like minus 40 Fahrenheit.
 
 [03:28:31] Art Bell:  
 Yeah, that's exactly right. Listen, from Dawson Creek, in British Columbia, you're going to get to tell the world this morning good night because we're out of time. So
 
-[03:28:41] Caller 44 (Christopher):  
+[03:28:41] Caller 45 (Christopher):  
 Oh, good night, everyone.
 
 [03:28:43] Art Bell:  
