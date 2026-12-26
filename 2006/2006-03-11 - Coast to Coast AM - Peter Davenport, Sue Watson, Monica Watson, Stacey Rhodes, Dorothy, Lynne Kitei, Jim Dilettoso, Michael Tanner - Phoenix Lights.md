@@ -944,10 +944,16 @@ All right. Well, this is the hook. It did something just before it took off. It 
 Once again from the UFO Reporting Center in Seattle, Washington, which has been of just inestimable value to us over the years in terms of gathering information, because God knows there isn't much else out there. Peter Davenport, Peter, welcome back, and our guests Sue Watson and daughter Monica and Stacey Rhodes. Now there was something the craft did just prior to taking off, Peter said. What was that?
 
 [01:03:09] Sue Watson:  
-Well, I was the only one that saw it. Did you want me to answer this?
+Well, I was the only one that saw it. Did you want me to answer this? I'm sorry.
 
 [01:03:16] Art Bell:  
-If you're the only one that saw it, absolutely, I do. Yes.
+If you're the only one that saw it,
+
+[01:03:18] Sue Watson:  
+Yeah.
+
+[01:03:18] Art Bell:  
+Absolutely, I do. Yes.
 
 [01:03:21] Sue Watson:  
 I was looking at the front of it because it was so fascinating, and you know the kids were, the younger kids were running around and looking at it, and I was looking at it going south, and I saw this flash of light out of the right side of it, and it would almost remind you of like a laser that just shot down to the ground. And I was, you know, I got all excited. I said, "Did you guys see that?" And they were looking. It was that big to where you would miss something like that, and unfortunately the kids didn't see it and it didn't do it again. But it was really, really something. But I remember that because I told him that that night that I was the one that saw the flash and it did it. Almost looked like a laser beam went down, which I know sounds strange, but I saw it. So that's what I saw.

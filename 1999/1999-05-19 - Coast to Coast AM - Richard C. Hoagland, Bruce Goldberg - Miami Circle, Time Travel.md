@@ -182,7 +182,7 @@ The EQ Pegasi example is one, but in this case, you have an absolutely stated po
 What about the possibility that on one of the recent space missions they added something that allowed them to do what they couldn't previously do? Is there that possibility?
 
 [00:11:30] Richard C. Hoagland:  
-Tell us that. But technically, I know that's not possible.
+Fine. Tell us that. But technically, I know that's not possible.
 
 [00:11:33] Art Bell:  
 So they haven't said that?
@@ -191,7 +191,19 @@ So they haven't said that?
 No, they have not said that.
 
 [00:11:35] Art Bell:  
-So it really is a mystery. Because I mean, you're right. I mean, for years now, they really have said it's impossible. It is too bright. It would destroy the telescope.
+So-
+
+[00:11:36] Richard C. Hoagland:  
+There have been some people-
+
+[00:11:36] Art Bell:  
+It really is a mystery.
+
+[00:11:37] Richard C. Hoagland:  
+Huh?
+
+[00:11:38] Art Bell:  
+Because I mean, you're right. I mean, for years now, they really have said it's impossible. It is too bright. It would destroy the telescope.
 
 [00:11:44] Richard C. Hoagland:  
 J. J. Mercieca in Malta had an email from one of the officials at the Space Telescope Institute, no less than the head of public affairs.

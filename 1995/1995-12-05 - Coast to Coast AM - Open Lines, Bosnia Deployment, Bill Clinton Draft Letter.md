@@ -672,7 +672,13 @@ I've got you. All right, thank you. I see what he's saying now. He's saying that
 Hey, Art.
 
 [00:58:06] Art Bell:  
-Hey, sir. I'm okay.
+Hey, sir.
+
+[00:58:07] Caller 10 (Andy):  
+How you doing?
+
+[00:58:08] Art Bell:  
+I'm okay.
 
 [00:58:08] Caller 10 (Andy):  
 Boy, you kind of took me off guard there.

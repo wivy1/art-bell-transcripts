@@ -1748,14 +1748,14 @@ Yeah, I don't know. It's really weird, and doctor. I went to the doctor and told
 [01:32:20] Art Bell:  
 They laughed at you?
 
-[01:32:24] Caller 20:  
-Yeah, he just kind of filed it under "you're having anxiety about things."
+[01:32:22] Caller 20:  
+I don't know. Yeah, he just kind of filed it under "you're having anxiety about things."
 
 [01:32:30] Art Bell:  
-Yeah,
+Yeah, anxiety.
 
 [01:32:31] Caller 20:  
-Anxiety. And he tried to give anxiety pills.
+And he tried to give me anxiety pills.
 
 [01:32:33] Art Bell:  
 Ativan again. Okay. Well, I don't know what to say about that. There seems to be a tremendous amount of anxiety about deja vu, and a lot of pills given out. They give out pills now for everything. Have you noticed? There is a pill. I'm not going to go back into that rant again, but I am so sick of those commercials. Hello, there. You're on the air. Hello, on Skype.

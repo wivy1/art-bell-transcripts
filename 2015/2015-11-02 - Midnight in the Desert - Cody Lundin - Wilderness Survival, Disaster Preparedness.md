@@ -1140,7 +1140,7 @@ All right for you. Listen, I so so so get what you're doing. Listen, I do a radi
 Well, you're Art Bell.
 
 [01:32:17] Art Bell:  
-Well, you're Cody Lundin. So I expect that what we're going to get from you is going to be innovative and Lundin special.
+Well, you're Cody Lundin. So I expect that what we're going to get from you is going to be innovative and Lundin special. All right?
 
 [01:32:29] Cody Lundin:  
 Hell yeah! Yes, yes, you will. That's what you'll get. And if you don't like the context of how I'm presenting the information, you won't be able to argue with the content because I'm basing it on sound physics, physiology, and psychology.

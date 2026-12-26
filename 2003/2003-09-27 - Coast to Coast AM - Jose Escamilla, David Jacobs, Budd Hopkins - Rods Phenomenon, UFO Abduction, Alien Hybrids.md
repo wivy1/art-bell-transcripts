@@ -466,11 +466,11 @@ Right. I and I agree with that. And I did the same thing actually in The Threat 
 [00:54:33] Art Bell:  
 All right, hybrids, hybrids, hybrids. If they're living among us now, any inference that we can draw about their presence with regard to motive, any but either one of you have any idea why they would be living among us?
 
-[00:54:49] David Jacobs:  
-Well,
+[00:54:48] David Jacobs:  
+Budd-
 
 [00:54:49] Budd Hopkins:  
-In one of the cases I deal with in Sight Unseen, there seems to be a kind of nurturing of a human abductee over a long period of time. A man who lived, an apparent hybrid, who lived with a family, and in a sense, it would certainly seem was negotiating the abductions of that child with the abductees and taking the child to an abduction site and so forth. And there seems to be a kind of studying of the behavior of human beings too, which they seem to be trying to learn by getting very very close to the texture of real life. But again, some of these things are hard to ascertain. But it seems to be definitely going on.
+Well, in one of the cases I deal with in Sight Unseen, there seems to be a kind of nurturing of a human abductee over a long period of time. A man who lived, an apparent hybrid, who lived with a family, and in a sense, it would certainly seem was negotiating the abductions of that child with the abductees and taking the child to an abduction site and so forth. And there seems to be a kind of studying of the behavior of human beings too, which they seem to be trying to learn by getting very very close to the texture of real life. But again, some of these things are hard to ascertain. But it seems to be definitely going on.
 
 [00:55:43] Art Bell:  
 We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?

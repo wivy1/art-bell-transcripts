@@ -857,10 +857,16 @@ That's right, or in the multiverse.
 Yes.
 
 [01:27:25] Michio Kaku:  
-The universe of universes. Uni means one. Now we're talking about a multiverse of universes, right? So I end my book, *Visions*, speculating now about the far future, now 500 years from now, when we may have enough energy to perhaps leave our bubble. Okay.
+The universe of universes. Uni means one. Now we're talking about a multiverse of universes, right? So I end my book, *Visions*, speculating now about the far future, now 500 years from now, when we may have enough energy to perhaps leave our bubble. Okay?
 
 [01:27:43] Art Bell:  
-But before we leave our bubble, Let me get to question two of this factor, which is a good one, fits right in here. That would we're talking about transportation. Stephen Hawking's once hinted at a type of communication between universes. If this is true, by what process did he allude to, or for this matter, what are your thoughts on interdimensional communication prior to transportation communication?
+All right, but before we leave our bubble, let me get to question two of this faxer, which is a good one, fits right in here.
+
+[01:27:49] Michio Kaku:  
+Mm-hmm.
+
+[01:27:50] Art Bell:  
+That would- We're talking about transportation. Stephen Hawking's once hinted at a type of communication between universes. If this is true, by what process did he allude to, or for this matter, what are your thoughts on interdimensional communication prior to transportation communication?
 
 [01:28:10] Michio Kaku:  
 Right. Well, I think this person understands the sheer difficulty of opening up holes in space. In Alice in Wonderland, we had this magic looking glass that connected Oxford with Wonderland, and you walk through the frame of the looking glass to an alternate universe, right?
@@ -1961,7 +1967,7 @@ Okay, these are called evaporating mini black holes. As pointed out by a previou
 Okay.
 
 [02:53:57] Michio Kaku:  
-However, their mass gradually evaporates. At a certain point, they can't hold on together, and then they explode.
+However, their mass gradually evaporates. At a certain point, they can't hold on together, and then they explode. Okay?
 
 [02:54:04] Art Bell:  
 Right.

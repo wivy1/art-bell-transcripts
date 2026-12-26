@@ -1062,7 +1062,13 @@ You're honored. I know. It's an honor for you.
 Hello. Well, you know what? Do you believe in Jesus?
 
 [00:34:04] J.C. Webster III:  
-That is the stupidest question I have ever, ever heard. Of course I believe in Jesus.
+That is the stupidest question I have ever, ever heard.
+
+[00:34:07] Art Bell:  
+Why is that?
+
+[00:34:07] J.C. Webster III:  
+Of course I believe in Jesus.
 
 [00:34:08] Caller 7:  
 Well, why are you? He wouldn't yell like you though. See.
@@ -1133,11 +1139,20 @@ Correct. That's correct.
 [00:35:48] Caller 8 (Nate):  
 And what does it take to join the army? Was my question.
 
-[00:35:52] Art Bell:  
-To join God's army, you mean J.C.'s army?
+[00:35:53] J.C. Webster III:  
+To join God's army?
+
+[00:35:54] Art Bell:  
+You mean J.C.'s army?
+
+[00:35:54] J.C. Webster III:  
+It takes submitting your will-
 
 [00:35:56] Caller 8 (Nate):  
 Yeah, J.C.'s army.
+
+[00:35:57] J.C. Webster III:  
+Lord and the new revelation.
 
 [00:35:57] Art Bell:  
 J.C.'s army. He wants to. All right, here's somebody asking about joining with you.

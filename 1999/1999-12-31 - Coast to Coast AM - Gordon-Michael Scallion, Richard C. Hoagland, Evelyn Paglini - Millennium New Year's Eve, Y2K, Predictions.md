@@ -1409,10 +1409,19 @@ Thank you, sir.
 [02:48:11] Art Bell:  
 Thank you, and take care. East of the Rockies, you're on the air. Hi.
 
+[02:48:16] Caller 6:  
+Hi.
+
 [02:48:16] Art Bell:  
-Thanks. Hello. Hello.
+Hello.
 
 [02:48:17] Caller 6:  
+Hello.
+
+[02:48:19] Art Bell:  
+Turn-
+
+[02:48:19] Caller 6:  
 Can you hear me?
 
 [02:48:20] Art Bell:  
@@ -1425,16 +1434,13 @@ Okay. Hold it.
 Yes, holding while you do that.
 
 [02:48:28] Caller 6:  
-Let me turn it off.
-
-[02:48:30] Caller 6:  
-Yes.
+Let me turn it off. Yes.
 
 [02:48:30] Art Bell:  
 Yes.
 
 [02:48:31] Caller 6:  
-Who's this?
+Okay. Who's this?
 
 [02:48:33] Art Bell:  
 What's your best guess?

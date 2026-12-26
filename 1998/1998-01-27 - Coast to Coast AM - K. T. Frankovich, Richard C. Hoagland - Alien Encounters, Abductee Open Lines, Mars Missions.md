@@ -1896,8 +1896,11 @@ Yes.
 [02:13:13] Caller 8:  
 I see two of them in the same picture. Over to the lower right, there is another. There's a face rock. There's another rock, and then there's a miniature, which looks exactly like the big one.
 
+[02:13:30] Art Bell:  
+Mm.
+
 [02:13:30] Richard C. Hoagland:  
-Send me a sketch, all right?
+Send me a sketch, all right? Fax... sketch.
 
 [02:13:32] Caller 8:  
 I don't have a sketch of it.
@@ -1921,7 +1924,13 @@ Well, that you just start there. Get my book.
 Okay.
 
 [02:13:45] Richard C. Hoagland:  
-Here, oxid, take it. You know, draw over it, do an overlay, and then fax it to me.
+Xerox it.
+
+[02:13:46] Caller 8:  
+Take it.
+
+[02:13:46] Richard C. Hoagland:  
+You know, draw over it, do an overlay, and then fax it to me.
 
 [02:13:49] Art Bell:  
 All right. We'll have them do that. There certainly is one face there, and then there are a number of objects that would have a relationship to what's at Gizeh in Egypt, right?

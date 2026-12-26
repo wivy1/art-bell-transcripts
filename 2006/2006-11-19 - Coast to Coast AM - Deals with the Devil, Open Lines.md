@@ -1310,7 +1310,7 @@ Well, you mentioned you had you lived in Okinawa at one point.
 Oh yes.
 
 [01:54:09] Caller 18 (Stewart):  
-Okay, I have a friend who was stationed there some time ago, and he swears to me that in typhoons along the beach there, that he's seen some of the local men be able to fly four and five feet off of the ground, right above the sand there.
+Okay, I have a friend who was stationed there some time ago, and he swears to me that in typhoons along the beach there, that he's seen some of the local men be able to fly four and five feet off of the ground, right above the sand there. How often-
 
 [01:54:24] Art Bell:  
 Well, in a big enough typhoon, I can assure you, you can actually run down a hill and you can become airborne. Now, it's not particularly safe practice. I've tried it myself. You can actually become airborne. I used to run down hills during hurricanes in Connecticut, my grandma's house with an umbrella, and I would actually become airborne, but it usually didn't work out very well.
@@ -2081,10 +2081,10 @@ Yeah,
 And it's really sad.
 
 [02:30:19] Art Bell:  
-But I mean, can you, as you listen, can you believe that this many people are just willing to offer their, you know, their eternity up for, you know, like a few years of whatever, money or pleasure or whatever?
+But I mean, can you, as you listen, can you believe that this many people are just willing to offer their, you know, their eternity up for, you know, like a few years of whatever, money or pleasure or whatever? It's amazing.
 
 [02:30:32] Caller 25 (Tammy):  
-I think why I think the reason why we're tough times right now, people are having it really, really hard.
+I think why I think the reason why we're tough times right now, people are having it really, really hard. And I think-
 
 [02:30:38] Art Bell:  
 Not that hard. You want to see hard? You come over here to where I am and look at some of the poor people over here. You'll see hard.

@@ -1319,7 +1319,7 @@ I was like, "Excuse me, sir, but I-I'm-you know-I respect that you don't want to
 Do you realize who you're talking to, son?
 
 [01:01:58] David B. Sereda:  
-It was just like that, and I was so terrified. I was like, "Oh my God! Can I just get off the phone now? I don't want to talk to you anymore."
+Exactly. It was just like that, and I was so terrified. I was like, "Oh my God! Can I just get off the phone now? I don't want to talk to you anymore."
 
 [01:02:05] Art Bell:  
 You and your family are at dire risk. Do you realize that, Mr. Sereda? You want to really keep talking to me about this-that kind of thing?

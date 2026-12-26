@@ -2002,10 +2002,10 @@ How you doing, Amy?
 I'm doing fine. How are you doing?
 
 [02:25:21] Art Bell:  
-Well,
+Hmm. I'm all right.
 
 [02:25:23] Caller 31 (Amy):  
-I called and I wanted to tell you I have I would have called sooner if I'd have known you had cats. I have two of the adorable little vicious monsters myself, and I wanted to tell you that cats purr for a lot of different reasons. I know I don't know if you've already heard this tonight because your show cuts off where I am at 5 o'clock
+Well, I called and I wanted to tell you I have I would have called sooner if I'd have known you had cats. I have two of the adorable little vicious monsters myself, and I wanted to tell you that cats purr for a lot of different reasons. I know I don't know if you've already heard this tonight because your show cuts off where I am at 5 o'clock
 
 [02:25:42] Art Bell:  
 Right
@@ -2986,7 +2986,13 @@ Well, my understanding was the pilots get to choose their flight path.
 Yeah.
 
 [03:00:33] Caller 42:  
-Can you imagine that? I was imagining like pilots, you know, like cutting each other off and not using their blinkers and shaking their fists at each other and go, "I was here first," and just like traffic on the ground.
+Can you imagine that?
+
+[03:00:35] Art Bell:  
+Yes.
+
+[03:00:35] Caller 42:  
+I was imagining like pilots, you know, like cutting each other off and not using their blinkers and shaking their fists at each other and go, "I was here first," and just like traffic on the ground.
 
 [03:00:43] Art Bell:  
 Yeah.

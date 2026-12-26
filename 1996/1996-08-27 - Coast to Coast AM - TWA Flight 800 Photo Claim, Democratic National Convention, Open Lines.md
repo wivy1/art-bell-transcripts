@@ -1426,7 +1426,7 @@ Oh, great. Bye bye.
 Bye bye. All right. It is interesting. Let me see if I can get it out. And don't forget, Ed Dames, if you're out there, you're invited to do a show with me tomorrow night. If you want to, send me a fax and let me know. Where is my Farsight Institute? It is a competitive. Here it is. Here it is. All right. Farsight student Example Number Four. The target for this session was the largest pyramid in Egypt. After three pages of preliminary data, the viewer drew the sketch that is linked below. In the sketch, there is the obvious drawing of the pyramid, but the session also revealed some ideas that may be relevant to how the pyramids were constructed. The session seemed to suggest the builders may have piled up dirt to cover the pyramid as it was being constructed, layer upon layer. In this way, the builders would not have to lift any large rocks. Rather, they could simply place the blocks on logs or even stone dowels and push the blocks over the dirt and into place on the rising pyramid. After another layer of stones was placed, the builders could then raise the ground level by piling up more dirt around the pyramid and begin to roll the next layer of stones into place and so forth. After the pyramid was finished, the builders would then dig it out of the dirt, thereby exposing it. Note the offset ground levels in the sketch. The vertical line above the pyramid may represent the lined-up logs or dowels on which the stone blocks were placed. The session did not resolve these points definitively by any means, but the viewer was clearly quote on target end quote with the pyramid. The viewer also constructed a timeline and located the time of the target about 3,000 years ago. As with all other training sessions at the Farsight Institute, the viewer was doing the session totally "quote blind" end quote. In other words, without any conscious identifying information regarding what the target was to be. So there you've got it. And if we have Graham Hancock back on, we will ask him about that. First-time caller line, you're on the air. Good morning.
 
 [01:57:11] Caller 26 (Mike):  
-Good morning, Art. This Mike from Billings, Montana.
+Good morning, Art. This Mike from Billings, Montana. How-
 
 [01:57:14] Art Bell:  
 Oh, hi, Mike. How you doing?
@@ -2285,25 +2285,25 @@ See, did you hear Troy a little while ago?
 Yeah, I just love to hear you guys talk. He's funny.
 
 [02:43:13] Art Bell:  
-Yes, he is, and that's a good way to put
+Yes, he is, and that's a good way to put it.
 
 [02:43:15] Caller 40 (Debbie Conservative):  
-It. Yes. Well, first of all, I must have missed something because I can't understand why they're hassling the man with the rats in Billings. Well,
+Yes. Well, first of all, I must have missed something because I can't understand why they're hassling the man with the rats in Billings.
 
 [02:43:27] Art Bell:  
-I guess you know it's in a motel.
+Well, I guess you know it's in a motel.
 
 [02:43:30] Caller 40 (Debbie Conservative):  
 Okay.
 
 [02:43:30] Art Bell:  
-And then some of the other patrons were encountering big rats, and. You
+And then some of the other patrons were encountering big rats, and-
 
 [02:43:35] Caller 40 (Debbie Conservative):  
-Mean like wild ones or something? Well,
+You mean like wild ones or something?
 
 [02:43:39] Art Bell:  
-When you're in a motel room, and something as big as a cat-that's a rat. You know, you're not probably happy about that.
+Well, when you're in a motel room, and something as big as a cat-that's a rat. You know, you're not probably happy about that.
 
 [02:43:51] Caller 40 (Debbie Conservative):  
 Right.
@@ -2323,26 +2323,56 @@ Oh yeah, the tiger.
 [02:44:05] Art Bell:  
 Mm-hmm. And and and their pets, and I'm sure they're very friendly animals, but I wouldn't know that if I were to encounter one, you know, like in a hotel there in Las Vegas.
 
-[02:44:16] Unknown Speaker 8:  
-Uh-huh. And
+[02:44:16] Caller 40 (Debbie Conservative):  
+Uh-huh.
 
 [02:44:17] Art Bell:  
-It probably scare the hell out of me. And I imagine that's what happened there. Uh-huh. It scared people, I'm sure. Okay.
+And it'd probably scare the hell out of me. And I imagine that's what happened there.
+
+[02:44:21] Caller 40 (Debbie Conservative):  
+Uh-huh.
+
+[02:44:22] Art Bell:  
+It scared people, I'm sure.
 
 [02:44:23] Caller 40 (Debbie Conservative):  
-Well, I think you gotta leave them alone. You know, I mean, but now there's gunfire and everything, and you
+Okay. Well, I think you gotta leave them alone. You know, I mean, but now there's gunfire and everything, and you know, it's-
 
 [02:44:29] Art Bell:  
-Know, it's well, it definitely was a wrong move to begin shooting at people.
+Well, it definitely was a wrong move to begin shooting at people.
 
 [02:44:34] Caller 40 (Debbie Conservative):  
-Oh yeah,
+Oh yeah. Uh-huh.
 
 [02:44:34] Art Bell:  
 Wrong move there.
 
 [02:44:36] Caller 40 (Debbie Conservative):  
-And then just a comment through you to Charlie Liberal. I just feel like sometimes the people that follow the Democratic ideals tend to want to shove their children off on the village and become a little bit dependent. And I think government to solve their problems and take care of them.
+And then just a comment through you to Charlie Liberal. I just feel like sometimes the people that follow the Democratic ideals
+
+[02:44:52] Art Bell:  
+Mm-hmm.
+
+[02:44:52] Caller 40 (Debbie Conservative):  
+Tend to want to shove their children off on the village
+
+[02:44:57] Art Bell:  
+Yeah.
+
+[02:44:58] Caller 40 (Debbie Conservative):  
+And become a little bit dependent and-
+
+[02:45:02] Art Bell:  
+I think-
+
+[02:45:02] Caller 40 (Debbie Conservative):  
+Want government to solve their problems
+
+[02:45:04] Art Bell:  
+Yeah.
+
+[02:45:04] Caller 40 (Debbie Conservative):  
+And take care of them.
 
 [02:45:05] Art Bell:  
 I think Charlie needs some loving.
@@ -2395,8 +2425,8 @@ Uh huh.
 [02:46:04] Art Bell:  
 It was arranged for then.
 
-[02:46:06] Unknown Speaker 9:  
-Huh.
+[02:46:06] Caller 41 (Jeff):  
+Uh-huh.
 
 [02:46:07] Art Bell:  
 So.
@@ -2408,10 +2438,10 @@ It was arranged for, but is it? It is interesting that it happens now that he as
 Bring in the the $1 billion. Yeah.
 
 [02:46:19] Caller 41 (Jeff):  
-So I don't.
+So-
 
 [02:46:20] Art Bell:  
-I don't necessarily. I don't see how you can relate them.
+I don't- I don't necessarily. I don't see how you can relate them.
 
 [02:46:24] Caller 41 (Jeff):  
 Okay. Well, I think Farrakhan has three reasons for this, and the first one is because of the Israeli jet that was supposed to take off at a similar time as the TWA 800.
@@ -2534,13 +2564,10 @@ I'm doing all right.
 I sent you a fax a few weeks ago. I think caught your attention about flowers on the wall in Amarillo, Texas.
 
 [02:50:11] Art Bell:  
-Oh, that's right. Yeah.
+Oh, that's right. Yes.
 
-[02:50:12] Unknown Speaker 10:  
-Oh,
-
-[02:50:13] Caller 43 (Greg):  
-I think the most beautiful women in the world are in the Texas Panhandle. A lot of the stories I could tell you.
+[02:50:12] Caller 43 (Greg):  
+Oh, I think the most beautiful women in the world are in the Texas Panhandle. A lot of the stories I could tell you.
 
 [02:50:18] Art Bell:  
 I could tell stories too, but I won't.
@@ -2819,16 +2846,13 @@ Oh, I believe anybody should be able to own whatever they wish, I have no no com
 Well, well, okay, but again, you're enforcing on a reservation, right? In downtown Seattle, that might not be true.
 
 [03:04:53] Caller 45 (Don):  
-No,
-
-[03:04:54] Unknown Speaker 11:  
-No,
+No, no, no, it's-
 
 [03:04:56] Art Bell:  
-No, it's. But if you know if you live out in the country, I mean, you're living with certain realities, and there's drive time, and the density of patrol is not that great, and so if you want to, if you want protection, you better protect yourself. Oh,
+But if you know if you live out in the country, I mean, you're living with certain realities, and there's drive time, and the density of patrol is not that great, and so if you want to, if you want protection, you better protect yourself.
 
 [03:05:09] Caller 45 (Don):  
-Absolutely! You know the police were not designed as a primary protective force; they were designed to supplement, you know, people's own protection of themselves. I wouldn't want my grandmother or mother to have to wait, you know, even two minutes on somebody trying to get there to them. I expect them to be able to defend themselves instantly if some crazy guy was trying to bust through their windows or whatnot. And as far as this argument of the militia goes, the National Guard was federalized, I believe, in the '60s or '50s, which means that's no longer a local force; that's national, and therefore they're no longer the militia.
+Oh, absolutely! You know the police were not designed as a primary protective force; they were designed to supplement, you know, people's own protection of themselves. I wouldn't want my grandmother or mother to have to wait, you know, even two minutes on somebody trying to get there to them. I expect them to be able to defend themselves instantly if some crazy guy was trying to bust through their windows or whatnot. And as far as this argument of the militia goes, the National Guard was federalized, I believe, in the '60s or '50s, which means that's no longer a local force; that's national, and therefore they're no longer the militia.
 
 [03:05:47] Art Bell:  
 I appreciate your call, sir.
@@ -2921,12 +2945,12 @@ Or
 Is a credible scientist? They stick it in a tabloid, and that kind of, you know, takes away from the credibility of it.
 
 [03:10:21] Art Bell:  
-Yeah. Well, we're look. We're lucky we didn't see the bug you talked about crawling across the face. The way the tabloids do it. I wonder how they could get a bacteria to look like a microscopic chupacabra from Mars. Anyway, west of the Rockies, you're on the air.
+Yeah. Well, we're look. We're lucky we didn't see the bug you talked about crawling across the face. The way the tabloids do it. I wonder how they could get a bacteria to look like a microscopic chupacabra from Mars. Anyway, west of the Rockies, you're on the air. Hi.
 
 [03:10:45] Caller 48 (Sean):  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
-[03:10:46] Unknown Speaker 12:  
+[03:10:46] Art Bell:  
 Hello.
 
 [03:10:47] Caller 48 (Sean):  
@@ -2956,8 +2980,8 @@ Yes.
 [03:11:02] Caller 48 (Sean):  
 Well, I happen to work for the Seattle Police Department.
 
-[03:11:06] Unknown Speaker 13:  
-Huh.
+[03:11:06] Art Bell:  
+Uh-huh.
 
 [03:11:06] Caller 48 (Sean):  
 And one of the things that I do is I take calls from individuals who want response time to their needs in a timely fashion.
