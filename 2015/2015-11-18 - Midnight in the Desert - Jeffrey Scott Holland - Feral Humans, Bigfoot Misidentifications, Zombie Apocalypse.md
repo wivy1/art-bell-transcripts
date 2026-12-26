@@ -1462,19 +1462,19 @@ It is true. I wouldn't lie to you, Art. You are my favorite calm voice in the ni
 Ah. Oh well, you just would have turned into one of them. All right. Let's see. Oh my god.
 
 [01:41:18] Caller 11:  
-Oh my god. Looky there.
+Oh my god. Looky there. Does he have any pictures?
 
 [01:41:21] Art Bell:  
 Forty caliber.
 
 [01:41:22] Caller 11:  
-It's all the calibers.
+It's all the calibers. All of them.
 
 [01:41:28] Art Bell:  
-All of them. Ah, forty caliber. It says right there, zombie decal bullet ammo.
+Ah, forty caliber. It says right there, zombie decal bullet ammo. Oh!
 
 [01:41:34] Caller 11:  
-Oh, raise the hair on your neck.
+Does that raise the hair on your neck or what?
 
 [01:41:38] Art Bell:  
 There are various calibers available here.
@@ -1488,20 +1488,35 @@ Oh, we're so doomed. All right,
 [01:41:48] Caller 11:  
 We're done for.
 
-[01:41:49] Art Bell:  
-The times we live in. Yes, I think I appreciate your call.
+[01:41:49] Jeffrey Scott Holland:  
+The times we live in.
+
+[01:41:51] Art Bell:  
+Yes, I, I, I think I appreciate your call.
 
 [01:41:55] Caller 11:  
-I hope so.
+Well, I hope so.
 
 [01:41:56] Art Bell:  
-As said, previous callers, get off my phone.
+As said, previous callers-
+
+[01:41:57] Caller 11:  
+God, I love you.
+
+[01:41:58] Art Bell:  
+Get off my phone.
 
 [01:41:59] Caller 11:  
 Twenty years. Goodbye.
 
 [01:42:00] Art Bell:  
-Goodbye. Ha! Good Lord, zombie ammunition.
+Goodbye. Ha! Good Lord.
+
+[01:42:03] Jeffrey Scott Holland:  
+Wow.
+
+[01:42:04] Art Bell:  
+Zombie ammunition.
 
 [01:42:06] Jeffrey Scott Holland:  
 It's come to this.

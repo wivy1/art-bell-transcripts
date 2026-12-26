@@ -1136,10 +1136,10 @@ And put coils in, and he actually picked up a usable energy off of that simple s
 Well, that's what Tesla was all after, right?
 
 [01:59:16] Nick Begich:  
-Right, that's right, and it's a case of sometimes you know these things happen purely by accident. You're trying for one thing, and something quite different occurs, and that is probably what you're experiencing. I'm 400 volts. That's a lot of
+Right, that's right, and it's a case of sometimes you know these things happen purely by accident. You're trying for one thing, and something quite different occurs, and that is probably what you're experiencing. I mean, 400 volts, that's a lot of- a lot of volts.
 
 [01:59:30] Art Bell:  
-Knocked me on my butt a few times, and I worried for my equipment. That was the number one thing. So I actually put a device in there that took all that voltage to ground. Granted, not a whole lot of current, but enough current, and it really hit me hard, shocked me a bunch of times before I finally learned that that power is coming from somewhere. You might suspect from the some coupling from you know power lines going by that sort of thing. But we've got very relatively low power lot of them are underground here, and even the ones that are in the air are very low voltage comparatively. You know, very rural power lines.
+Knocked me on my butt a few times, and I worried for my equipment. That was the number one thing. So I actually put a device in there that took all that voltage to ground. Granted, not a whole lot of current, but enough current, and it really hit me hard, shocked me a bunch of times before I finally learned that that power is coming from somewhere. You might suspect from the some coupling from you know power lines going by that sort of thing. But we've got very relatively low power lines. A lot of them are underground here, and even the ones that are in the air are very low voltage comparatively. You know, very rural power lines.
 
 [02:00:07] Nick Begich:  
 Right.
@@ -1184,13 +1184,19 @@ So you had to have some plausible explanation for what you're doing, and maybe t
 Well, in that case, they got a hell of a result. So where is the follow-up? Are they going to do another experiment? Did anybody ask NASA? Well, okay, then, with regard to the tether, what next?
 
 [02:05:35] Nick Begich:  
-Well, and I think that the nature of these things are: once something is discovered that is unexpected and might be useful, these things tend to go black. I mean, if a power supply were realized in the ionosphere, it would not be to the United States' advantage to announce that.
+Well, and I think that the nature of these things are: once something is discovered that is unexpected and might be useful, these-
+
+[02:05:42] Art Bell:  
+Yes.
+
+[02:05:42] Nick Begich:  
+These things tend to go black. I mean, if a power supply were realized in the ionosphere, it would not be to the United States' advantage to announce that.
 
 [02:05:50] Art Bell:  
-You mean black from an intelligence point? From an intelligence
+You mean black from an intelligence point of view?
 
 [02:05:53] Nick Begich:  
-Perspective, yes. I'm sorry, but basically, just taking it out of the public view. What if every country knew that there was this unlimited power supply available for space platforms. They would quit worrying about that particular technical aspect of space platforms, which is the most important aspect, incidentally. So it would make sense if they discovered that to just be totally quiet about its implications. And I think though anyone watching that with any science background would look at it and say, "Wait a minute, where did that energy come from? How much energy was there, and what can we do with it?" Which is exactly what I believe our government is in fact doing as we move forward to space-based platforms. Think of this concept of preemptive warfare-the idea that you can wipe out your adversaries before you let them know that they're an adversary. This is a pretty interesting thought, because what if the Chinese make the breakthroughs first, or what if the Russians go back and make breakthroughs in this area, or some other rogue state, as they're calling them now? Then who can really get to the technology the quickest is going to be the victor. That is a very dangerous thing. Speed of light weapons and preemptive war do not mix.
+From an intelligence perspective, yes. I'm sorry, but basically, just taking it out of the public view. What if every country knew that there was this unlimited power supply available for space platforms. They would quit worrying about that particular technical aspect of space platforms, which is the most important aspect, incidentally. So it would make sense if they discovered that to just be totally quiet about its implications. And I think though anyone watching that with any science background would look at it and say, "Wait a minute, where did that energy come from? How much energy was there, and what can we do with it?" Which is exactly what I believe our government is in fact doing as we move forward to space-based platforms. Think of this concept of preemptive warfare-the idea that you can wipe out your adversaries before you let them know that they're an adversary. This is a pretty interesting thought, because what if the Chinese make the breakthroughs first, or what if the Russians go back and make breakthroughs in this area, or some other rogue state, as they're calling them now? Then who can really get to the technology the quickest is going to be the victor. That is a very dangerous thing. Speed of light weapons and preemptive war do not mix.
 
 [02:07:06] Art Bell:  
 Well, doctor, we can't let treaties get in the way of something that profoundly important to our very survival. Now, can we?

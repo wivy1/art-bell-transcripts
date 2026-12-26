@@ -1997,10 +1997,22 @@ No. Huh?
 Secret society blasting the Antarctic. Oh my! Wildcard line, you're on the air with Robert Felix.
 
 [02:38:41] Caller 14:  
-Yeah, hi, Art, Mr. Felix. All right, hi. How are you? Well, you know, if this ice age were to happen, oh, I haven't seen your film yet, Art, but I'm looking forward to trying to get to see it. But if this ice age were in fact to occur, and we did in fact have sufficient warning. I think there might be things that we could do to minimize some of the calamitous effects of it, and one of them might possibly be to construct an array of nuclear reactors on the moon and essentially hook them up to a mess of giant grow lights, as it were, and point them towards the Earth and maybe warm up the Earth a couple of degrees. Also, on that same note, the same sort of principle could be applied to
+Yeah, hi, Art, Mr. Felix. All right, hi. How are you? Well, you know, if this ice age were to happen, oh, I haven't seen your film yet, Art, but I'm looking forward to trying to get to see it. But if this ice age were in fact to occur, and we did in fact have sufficient warning. I think there might be things that we could do to minimize some of the calamitous effects of it, and one of them might possibly be to construct an array of nuclear reactors on the moon and essentially hook them up to a mess of giant grow lights, as it were, and point them towards the Earth and maybe warm up the Earth a couple of degrees. Also, on that same note, the same sort of principle could be applied to-
 
 [02:39:33] Art Bell:  
-You would Mars. I like this. You'd point. You could put them on Deimos and Phobos. Wait a minute. Let's come back to putting grow lights on the moon,
+You would point-
+
+[02:39:33] Caller 14:  
+Mars. Yeah.
+
+[02:39:34] Art Bell:  
+I like this. You'd point grow-
+
+[02:39:35] Caller 14:  
+You could put them on Deimos and Phobos.
+
+[02:39:37] Art Bell:  
+Wait a minute. Let's come back to putting grow lights on the moon,
 
 [02:39:39] Caller 14:  
 Right?
@@ -2009,16 +2021,22 @@ Right?
 Powered by the sun, right?
 
 [02:39:42] Caller 14:  
-No. Well, you could use solar electrics as well, but
+No. Well, you could use solar electrics as well, but-
 
 [02:39:45] Art Bell:  
-You want to build nuclear power plants.
+But you want to build nuclear power plants?
 
-[02:39:48] Caller 14:  
-Be more efficient if you had nuclear power plants powering them, and then focus all this light on the Earth. Sure, why not?
+[02:39:46] Caller 14:  
+Be more efficient if you had- Be more efficient if you had nuclear power plants powering them.
+
+[02:39:51] Art Bell:  
+And then, and then focus all this light on the Earth, in-
+
+[02:39:54] Caller 14:  
+Sure, why not?
 
 [02:39:54] Art Bell:  
-In order, well, what do you mean, why not? In order,
+In order- Well, what do you mean, why not? In order-
 
 [02:39:57] Caller 14:  
 It beats- it beats, you know, getting into fights with people over firewood and sweaters and stuff. You know.

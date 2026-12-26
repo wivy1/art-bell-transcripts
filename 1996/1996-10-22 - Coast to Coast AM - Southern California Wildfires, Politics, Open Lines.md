@@ -624,22 +624,22 @@ Well, everyone you've spoken to. The poor guy who called about the airliner down
 Yes, I believe he asked me, sir, if the if this latest statement didn't blow Richard C. Hoagland's theory out of the water. And I said no, because it was not a determination. It simply is how they are leaning. Now, where did you detect rudeness in that?
 
 [00:32:50] Caller 8:  
-Oh well, I thought that that was a reasonable response. But when the poor guy said it was a doctor, so and so, and he said, "Well, I thought he was a doctor," and he said, "No, sir,
+Oh well, I thought that that was a reasonable response. But when the poor guy said it was a doctor so-and-so, and you said, "Well, I thought he was a doctor," and you said, "No, sir."
 
 [00:32:57] Art Bell:  
-He is not a doctor. That is correct."
+He is not a doctor. That is correct.
 
 [00:32:59] Caller 8:  
-Well, as if there's something wrong with the guy. You could simply the idea there was that you were so rude to him. As far as the rest of the conversation,
+Well, as if there's something wrong with the guy. You could simply- The idea there was that you were so rude to him. As far as the rest of the conversation-
 
 [00:33:08] Art Bell:  
-Corrected him. I said he is not a doctor. Richard Hoagland indeed is not a doctor, medical or otherwise, has no doctorate, and so the title is inappropriate.
+No, I, I corrected him. I said he is not a doctor. Richard Hoagland indeed is not a doctor, medical or otherwise, has no doctorate, and so the title is inappropriate.
 
 [00:33:17] Caller 8:  
 Well, yeah, I can understand that, but
 
 [00:33:19] Art Bell:  
-Well, where do you see rudeness in that?
+Well, where do you see- Where do you see rudeness in that?
 
 [00:33:22] Caller 8:  
 Well, I don't think there was a case for putting the guy down.
@@ -1737,13 +1737,31 @@ Got a couple quick things on the lighter side for you tonight. Not talking scien
 All right.
 
 [01:15:41] Caller 25 (Steve):  
-I received the 20th tape show of your show two days ago. You did. Yes, and I'm you know cataloging them all for reference, and got quite a little library here. all, see if you can guess the artist of this song. It's sort of a prophetic song about what's going on on the east and west coast right now with the fire on one coast and the rain on the other.
+I received the 20th tape show of your show two days ago.
+
+[01:15:46] Art Bell:  
+You did?
+
+[01:15:47] Caller 25 (Steve):  
+Yes, and I'm you know cataloging them all for reference, and got quite a little library here.
+
+[01:15:55] Art Bell:  
+Okay.
+
+[01:15:56] Caller 25 (Steve):  
+And second of all, see if you can guess the artist of this song. It's sort of a prophetic song about what's going on on the east and west coast right now with the fire on one coast and the rain on the other.
 
 [01:16:07] Art Bell:  
 Right.
 
 [01:16:09] Caller 25 (Steve):  
-Can you guess the artist? No. James Taylor, Fire and Rain.
+Can you guess the artist?
+
+[01:16:11] Art Bell:  
+No.
+
+[01:16:12] Caller 25 (Steve):  
+James Taylor, Fire and Rain.
 
 [01:16:13] Art Bell:  
 Fire and Rain.
@@ -1752,7 +1770,13 @@ Fire and Rain.
 Yeah.
 
 [01:16:14] Art Bell:  
-Okay. Well, that's all I got. That certainly would fit. Thank you very much. Yeah, Fire and Rain. The East Coast absolutely flooding. I think quite a number of deaths on the East Coast due to the flooding. And of course, on the West Coast, the fires even at this hour continue, and I hope they're getting under control. Wildcard line, you're on the air. Hi.
+Okay. Well-
+
+[01:16:15] Caller 25 (Steve):  
+That's all I got.
+
+[01:16:16] Art Bell:  
+That certainly would fit. Thank you very much. Yeah, Fire and Rain. The East Coast absolutely flooding. I think quite a number of deaths on the East Coast due to the flooding. And of course, on the West Coast, the fires even at this hour continue, and I hope they're getting under control. Wildcard line, you're on the air. Hi.
 
 [01:16:36] Caller 26 (John):  
 Well, good morning, Mr. Bell.
@@ -4335,16 +4359,16 @@ That's correct. I didn't think of it that way. But getting to another point, if 
 Well, because they want to do what they want to do, and that's all there is to it.
 
 [03:04:57] Caller 59 (recording):  
-They say it's okay to do something to have abortions to do. You
+They say it's okay to do something, to have abortions, to do to your own body.
 
 [03:05:00] Art Bell (recording):  
-Know, it would be it would be interesting to see what the U.S. Supreme Court would say about a law that bans smoking outside. I think it would be struck down myself.
+You know, it would be- it would be interesting to see what the U.S. Supreme Court would say about a law that bans smoking outside. I think it would be struck down myself.
 
 [03:05:10] Caller 59 (recording):  
-I do you
+I do too.
 
 [03:05:12] Art Bell (recording):  
-Very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First-time caller line, you're on the air.
+Thank you very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First-time caller line, you're on the air.
 
 [03:05:48] Caller 60 (recording):  
 Yes, Art. It's funny because I was just going to call and tell you about my Reel-Talk.

@@ -407,7 +407,7 @@ For free, I got a free Kreskin book. Free Kreskin pictures were passed out by th
 Yes, dear, yes, dear. But the critical all critical thing is you didn't see a damn thing, huh?
 
 [00:30:43] Caller 6 (Ginger):  
-Not really.
+Not really. But you know what I did-
 
 [00:30:44] Art Bell:  
 And so, I mean, what was it like when Kreskin stood up there and said it's over?
@@ -428,25 +428,37 @@ I see.
 And but you know, when we were like in the little room there, and he was like telling us what was going to happen, we were going to see something, we were going to get a message. He says, when I drop the handkerchief, then you're going to, you know, you'll. That's when it's going to start happening.
 
 [00:31:06] Art Bell:  
-Yeah,
+Yeah, and did-
 
 [00:31:07] Caller 6 (Ginger):  
 And just remember what you saw and tell everybody.
 
 [00:31:10] Art Bell:  
-And so he went out there and he dropped a handkerchief.
+And, and so he went out there and he dropped a handkerchief.
 
 [00:31:13] Caller 6 (Ginger):  
-Drop the handkerchief twice.
+Dropped the handkerchief twice.
 
 [00:31:14] Art Bell:  
-Twice.
+Twice?
 
 [00:31:15] Caller 6 (Ginger):  
 And then you know we see in planes and people going, isn't that the flight path? Oh yeah, I guess it is.
 
 [00:31:21] Art Bell:  
-Yeah, flight path. Okay. That's it. See it. Yes, go ahead.
+Yeah, flight path.
+
+[00:31:22] Caller 6 (Ginger):  
+But what I can't-
+
+[00:31:22] Art Bell:  
+Okay. That's excee-
+
+[00:31:23] Caller 6 (Ginger):  
+There's one other-
+
+[00:31:24] Art Bell:  
+Yes, go ahead.
 
 [00:31:25] Caller 6 (Ginger):  
 There's one other thing that I can't figure out is he said it was like from 9:50 till midnight.
@@ -755,7 +767,7 @@ You've never.
 Thank you.
 
 [00:40:34] Art Bell:  
-Okay, you're very welcome. Now those were four flares, and I saw those because I was out setting up the webcam at that time, and I said, Oh man, look at that flares! And I called my wife out, and she saw one of them too. That those were four flares that somebody fired, but you know, if somebody wanted us to think those were UFOs, they're out of their mind. Those were absolutely flares. All right. So Kreskin saying it's all over. I think that I gave you a pretty good picture. I hope I did of what's going on out there tonight, just over the hill from me. Coming up next, and I'm in a way I'm thanking Kreskin for declaring this over, and we'll just leave it. I think you've got good impressions of what happened. We'll just leave it right there because we have a hell of an interview to do. This is the real McCoy coming up, Bob Lazar. Now this is a physicist who worked at Area 51. So I'm kind of glad the other story is clear of us now, and that you understand just as I do everything we just heard in this last hour. However, coming up, what's coming up next? You've never heard Bob Lazar's story. You are really in for a treat. He worked with alien craft at Area 51 actually, and he's got new information. If you've heard the story before, he says new information tonight. All of that should be coming up next. I'm Art Bell. In the mid 1980s, a fascinating story emerged. A man claiming to have worked out at a test site designated S-4, which is part of the Groom Lake test site, came forward to tell his remarkable story to local Las Vegas news anchor George Knapp. I'll bet you George Knapp was out there at the Kreskin affair tonight with cameras. The man was Robert S. Lazar, Bob never claimed to have made contact with, worked with, or has ever seen any aliens at S-4. But he did claim to have worked on a revolutionary propulsion system, seen saucer-shaped craft in a hangar built into the side of the mountain, and had witnessed live trials of a manned flying disc. His story made headlines around the world, brought hundreds of thousands of people to the desert, spawned a multi-million dollar publishing and merchandising circus, and shook up a country to the core of its beliefs. It is worth noting that for nearly 15 years now, Bob Lazar has never tried to embellish his story, change it, and neither the U.S. military nor the government has ever denied any of it to be true. Bob Lazar, the man behind the legend of Area 51, as the center of a massive U.S. government cover-up surrounding craft-alien spacecraft, has recently signed a deal with UK-based Blue Book Films to finally bring his unique story to the screen. And this is a man who does not do interviews. He's even worse than I am. I mean, he's very shy, probably somewhat reclusive. I get accused of being reclusive a lot, and I am. And I guess Bob is too.
+Okay, you're very welcome. Now those were four flares, and I saw those because I was out setting up the webcam at that time, and I said, Oh man, look at that flares! And I called my wife out, and she saw one of them too. That those were four flares that somebody fired, but you know, if somebody wanted us to think those were UFOs, they're out of their mind. Those were absolutely flares. All right. So Kreskin saying it's all over. I think that I gave you a pretty good picture. I hope I did of what's going on out there tonight, just over the hill from me. Coming up next, and I'm in a way I'm thanking Kreskin for declaring this over, and we'll just leave it. I think you've got good impressions of what happened. We'll just leave it right there because we have a hell of an interview to do. This is the real McCoy coming up, Bob Lazar. Now this is a physicist who worked at Area 51. So I'm kind of glad the other story is clear of us now, and that you understand just as I do everything we just heard in this last hour. However, coming up, what's coming up next? You've never heard Bob Lazar's story. You are really in for a treat. He worked with alien craft at Area 51 actually, and he's got new information. If you've heard the story before, he says new information tonight. All of that should be coming up next. I'm Art Bell. In the mid 1980s, a fascinating story emerged. A man claiming to have worked out at a test site designated S-4, which is part of the Groom Lake test site, came forward to tell his remarkable story to local Las Vegas news anchor George Knapp. I'll bet you George Knapp was out there at the Kreskin affair tonight with cameras. The man was Robert S. Lazar, Bob never claimed to have made contact with, worked with, or has ever seen any aliens at S-4. But he did claim to have worked on a revolutionary propulsion system, seen saucer-shaped craft in a hangar built into the side of the mountain, and witnesses live trials- had witnessed live trials of a manned flying disc. His story made headlines around the world, brought hundreds of thousands of people to the desert, spawned a multi-million dollar publishing and merchandising circus, and shook up a country to the core of its beliefs. It is worth noting that for nearly 15 years now, Bob Lazar has never tried to embellish his story, change it, and neither the U.S. military nor the government has ever denied any of it to be true. Bob Lazar, the man behind the legend of Area 51, as the center of a massive U.S. government cover-up surrounding craft-alien spacecraft, has recently signed a deal with UK-based Blue Book Films to finally bring his unique story to the screen. And this is a man who does not do interviews. He's even worse than I am. I mean, he's very shy, probably somewhat reclusive. I get accused of being reclusive a lot, and I am. And I guess Bob is too.
 
 [00:44:13] Art Bell:  
 Bob, are you reclusive?

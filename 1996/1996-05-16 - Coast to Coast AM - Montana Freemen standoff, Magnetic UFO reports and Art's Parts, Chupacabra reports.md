@@ -547,10 +547,16 @@ Yes.
 And I agree with some of the callers that called in last night, and I believe that it's time that the FBI or the tobacco, firearms, whoever. I believe it's time we take some kind of action against those people now. We're this is I don't know how many the what is it the 57th day or something like that, if not longer that you know they haven't accomplished a thing. We're wasting a lot of money on it, and I don't know what we should do about it, but I think we should do something about it.
 
 [00:53:40] Art Bell:  
-Well, they're trying everything. I mean, Bob Greitz has been there. Senator Duke from Colorado is there now, trying to act as middle person. They've gone absolutely nowhere. I got a message here saying they want the Justice Department, you know, to rule on their law treatise point by point. And if the Justice Department will only do that, they say they'll come out. Huh? Do you think that is something that should be done, or should they get? Well,
+Well, they're trying everything. I mean, Bo Gritz has been there. Senator Duke from Colorado is there now, trying to act as middle person. They've gone absolutely nowhere. I got a message here saying they want the Justice Department, you know, to rule on their law treatise point by point. And if the Justice Department will only do that, they say they'll come out.
+
+[00:54:06] Caller 11 (Johnny):  
+Huh.
+
+[00:54:07] Art Bell:  
+Do you think that is something that should be done, or should they get the same?
 
 [00:54:11] Caller 11 (Johnny):  
-Yeah, I agree with you. I agree with what what you're saying, you know. But I believe we should set a certain timeline. We just can't let this keep going on and on and on without, you know, anybody, you know, just we're at a stalemate right now.
+Well, yeah, I agree with you. I agree with what what you're saying, you know. But I believe we should set a certain timeline. We just can't let this keep going on and on and on without, you know, anybody, you know, just we're at a stalemate right now.
 
 [00:54:24] Art Bell:  
 I absolutely agree with you, sir, and that's what I said last night. I went on into the IRC chat, and somebody asked me exactly that question. They asked, "What I think should be done in the case of the Freeman?" And my one-line reply, you know, when you're in a chat room, you issue one-line replies. Was I think there ought to be an ultimatum given, and I do think that. That way, the ball goes back into their court. Basically, the law is saying, "Look, the law is going to be applied to you as it is to everybody else. You have until such and such to come out, and any time after that, expect a dynamic entry. In other words, we're going to come in and get you. I think that's what needs to be done, or that's what I would do if I were in charge. And then, if they want points of law decided, or they have claims, they can be made in open court. East of the Rockies, you're on the air. Hello.
