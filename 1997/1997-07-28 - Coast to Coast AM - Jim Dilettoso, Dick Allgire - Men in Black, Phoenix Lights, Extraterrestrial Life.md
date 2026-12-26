@@ -2102,7 +2102,13 @@ Okay, there was a radio station in St. Louis. This is where I'm getting down to 
 Okay,
 
 [02:08:07] Caller 29 (Mike):  
-That was inducted or cited for their years of servicing up in the Rock and Roll Hall of Fame when they unveiled it in 1995, and their format is real rock radio.
+That was inducted or cited for their years of servicing up in the Rock and Roll Hall of Fame when they unveiled it in 1995,
+
+[02:08:16] Art Bell:  
+Mm.
+
+[02:08:17] Caller 29 (Mike):  
+And their format is real rock radio.
 
 [02:08:19] Art Bell:  
 Yeah,

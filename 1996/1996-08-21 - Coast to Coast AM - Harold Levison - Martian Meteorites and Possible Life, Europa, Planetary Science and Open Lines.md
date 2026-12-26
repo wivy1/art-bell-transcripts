@@ -97,11 +97,8 @@ Okay.
 [00:11:20] Harold Levison:  
 And when you study this rock and the other rocks like it, this is not the only known Martian meteorite.
 
-[00:11:25] Art Bell:  
-All right,
-
 [00:11:25] Harold Levison:  
-They all have the signature that's identical to Mars, and it's not consistent with it coming from Earth.
+All right? They all have the signature that's identical to Mars, and it's not consistent with it coming from Earth.
 
 [00:11:32] Art Bell:  
 That distinctive. It is so distinctively different from something that would be from Earth.

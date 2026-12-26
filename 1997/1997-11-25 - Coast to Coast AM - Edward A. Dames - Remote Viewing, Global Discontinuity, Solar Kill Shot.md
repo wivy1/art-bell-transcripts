@@ -197,13 +197,31 @@ Well, they have to be real UFOs.
 Well, yeah, but I know that for a fact that if somebody took a picture of a UFO.
 
 [00:27:20] Art Bell:  
-Well, this is a no-brainer, Tony. They've got to look good. You know, sometimes you get foggy, fuzzy, lousy little, you know, obvious. Yeah, exactly. But sometimes little frisbees or something, and you know, so they've got to look good. I mean, right. So it's no big deal.
+Well, this is a no-brainer, Tony. They've got to look good. You know, sometimes you get foggy, fuzzy, lousy little, you know, obvious-
+
+[00:27:29] Caller 3 (Tony):  
+Yeah, exactly. But sometimes those foggy little-
+
+[00:27:30] Art Bell:  
+Obvious frisbees or something, and you know, so they've got to look good. I mean,
+
+[00:27:34] Caller 3 (Tony):  
+Right.
+
+[00:27:35] Art Bell:  
+So it's no big deal.
 
 [00:27:36] Caller 3 (Tony):  
-Yeah,
+Yeah, but-
 
 [00:27:36] Art Bell:  
-But I mean, I'm in touch all the time with the people at Strange Universe, and it's a matter of what looks good and what looks credible and what looks crappy.
+I mean, I'm in touch all the time with the people at Strange Universe, and it's a matter of what looks good and what looks
+
+[00:27:41] Caller 3 (Tony):  
+Right.
+
+[00:27:41] Art Bell:  
+Credible and what looks crappy.
 
 [00:27:42] Caller 3 (Tony):  
 Right. But even if something looks crappy, if it's being screened and then the CIA says, hey, that's you know nothing that you can have on your program. We don't care how terrible.

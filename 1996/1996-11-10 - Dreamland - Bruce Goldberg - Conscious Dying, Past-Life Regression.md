@@ -213,13 +213,25 @@ Bereavement and grief ends when the departed soul enters the white light. You ca
 Doctor, the skeptics would say we are curing ourselves. We are, in effect, that our brain is going through an exercise that results in its own healing. That this is not something occurring truly externally, but that it is internal. What do you say about that?
 
 [00:15:10] Bruce Goldberg:  
-Well, when you say internal, I'm a, I'm a, you may call yourself a control freak. I call myself an energy freak. So basically, for example, one of the other characteristics I was about to describe is is called slowing down the aging process. And you can actually slow down the aging process. And by the way, very good hardnized, hard-nosed scientific research has shown this over the past 15 years by using even meditation or hypnosis, which are both alpha levels, to do that. And when you enter the conscious out-of-body experience, and people I've worked with many years ago with this look about 10, 15 years younger than their chronology is. Of course, the people over 45, and people who see me think I'm like my son, you know, and I don't have a son, because of the idea of the idea of building up the immune system and the way you do this. If you want to use the word internal, what happens medically is that you actually build up the production of that hormone DHEA, which is getting a lot of press of late.
+Well, when you say internal, I'm a, I'm a, you may call yourself a control freak. I call myself an energy freak. So basically, for example, one of the other characteristics I was about to describe is is called slowing down the aging process. And you can actually slow down the aging process. And by the way, very good hardnized, hard-nosed scientific research has shown this over the past 15 years by using even meditation or hypnosis, which are both alpha levels, to do that. And when you enter the conscious out-of-body experience, and people I've worked with many years ago with this look about 10, 15 years younger than their chronology is. Of course, the people over 45, and people who see me think I'm like my son, you know, and I don't have a son, because of the idea of the idea of building up the immune system and the way you do this. If you want to use the word internal, what happens medically is that you actually build up the production of that hormone DHEA,
+
+[00:16:02] Art Bell:  
+Right.
+
+[00:16:02] Bruce Goldberg:  
+Which is getting a lot of press of late.
 
 [00:16:04] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:16:04] Bruce Goldberg:  
-And has been for several years, and that's produced by the adrenal cortex. It's actually the sexual hormone that was discovered back in the '50s, but now we know that it builds up the immune system and therefore slows down the what we call the proverbial diseases of aging. Everything from heart disease to arthritis to various allergy responses to cancer too, and susceptibility to those and any of the immune system issues. And this is one of the other advantages. So between all those factors, including removing the fear of death, by the way, which is of course the bottom line of my therapy. Between all that, I think that this is something that has the time has come. The Easterns have always eliminated, or shall we say, limited the technique to their high elitist, if you will, people who you know live in temples and meditate 10 hours a day. What I'm doing, as I do with all my work, is taking it to the streets, so to speak, and bringing it so that the average person can do this and actually benefit by this and make this a part of the process.
+And has been for several years, and that's produced by the adrenal cortex. It's actually the sexual hormone that was discovered back in the '50s, but now
+
+[00:16:11] Art Bell:  
+Really?
+
+[00:16:11] Bruce Goldberg:  
+We know that it builds up the immune system and therefore slows down the what we call the proverbial diseases of aging. Everything from heart disease to arthritis to various allergy responses to cancer too, and susceptibility to those and any of the immune system issues. And this is one of the other advantages. So between all those factors, including removing the fear of death, by the way, which is of course the bottom line of my therapy. Between all that, I think that this is something that has the time has come. The Easterns have always eliminated, or shall we say, limited the technique to their high elitist, if you will, people who you know live in temples and meditate 10 hours a day. What I'm doing, as I do with all my work, is taking it to the streets, so to speak, and bringing it so that the average person can do this and actually benefit by this and make this a part of the process.
 
 [00:16:57] Art Bell:  
 All right. Well, I want to come back to my question.
@@ -987,7 +999,7 @@ See,
 So this this is an example of this wasn't exactly conscious dying, but it's on the road to it, where you're developing your psychic development, your spiritual growth, and what does your husband think about all this?
 
 [00:56:52] Caller 2:  
-Only been dead for 12 years.
+Oh, he's been dead for 12 years.
 
 [00:56:53] Bruce Goldberg:  
 I mean, but up until then?
@@ -996,10 +1008,10 @@ I mean, but up until then?
 He didn't. After he seen his father had been his father had been dead for five years.
 
 [00:57:00] Bruce Goldberg:  
-Yeah,
+Yeah?
 
 [00:57:00] Caller 2:  
-His father came to visit him one morning after I'd gone to work, and talked to him. My husband seen his father.
+His father come to visit him one morning after I'd gone to work, and talked to him. My husband seen his father.
 
 [00:57:08] Bruce Goldberg:  
 So did that lighten up his attitude towards?

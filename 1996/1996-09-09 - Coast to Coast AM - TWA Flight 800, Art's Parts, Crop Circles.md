@@ -2520,22 +2520,22 @@ And you think that was Reagan's fault?
 No, I ain't going to say that's Reagan's fault.
 
 [02:19:27] Art Bell:  
-All right.
+All right. Well, look, I-
 
 [02:19:28] Caller 30 (John):  
-Well, look, Reagan was going through the working on the unions.
+Talking about Reagan was going through the- working on the unions.
 
 [02:19:32] Art Bell:  
-Yeah,
+Yeah.
 
 [02:19:33] Caller 30 (John):  
-I was a UMW. I'm still UMW.
+I was a UMWA. I'm still UMWA.
 
 [02:19:36] Art Bell:  
 Uh huh. Well, then, then you didn't lose your job. You're still union. The only union that he really went after was the flight controllers, that I recall, and I thought that was utterly justified. They weren't supposed to go on strike. Remember that? They weren't supposed to. West of the Rockies, you're on the air. Hello.
 
 [02:19:56] Caller 31:  
-All right, Belle.
+Art Bell?
 
 [02:19:57] Art Bell:  
 That's a me.

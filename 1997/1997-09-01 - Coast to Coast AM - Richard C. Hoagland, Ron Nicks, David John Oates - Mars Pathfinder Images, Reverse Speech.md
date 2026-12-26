@@ -1022,7 +1022,13 @@ Good morning, everybody. Buckle in, Ron Nicks, Richard C. Hoagland, and maybe Da
 Hello.
 
 [01:28:29] Art Bell:  
-Hi, Ron. Before we bring on Richard, I really want the audience to understand why what is about to happen tonight is going to happen, and it's happening because of a call you made to me before I left for Alaska.
+Hi, Ron.
+
+[01:28:30] Ron Nicks:  
+How are you, Art?
+
+[01:28:31] Art Bell:  
+Before we bring on Richard, I really want the audience to understand why what is about to happen tonight is going to happen, and it's happening because of a call you made to me before I left for Alaska.
 
 [01:28:44] Ron Nicks:  
 Yes.
@@ -1334,13 +1340,25 @@ Well, the black and white photos, whatever grayscale is there, are nevertheless 
 Well, what I've been doing is using this fractal program, which is in use by the U.S. Army and by NASA and the FBI and a few other agencies, it is it uses a totally different theory of imaging.
 
 [01:52:38] Ron Nicks:  
-Richard, can I interrupt you? I think it's important for listeners to know that I have not been using that.
+Richard?
+
+[01:52:39] Richard C. Hoagland:  
+Yes.
+
+[01:52:40] Ron Nicks:  
+Can I interrupt you? I think it's important for listeners to know that I have not been using that.
 
 [01:52:44] Richard C. Hoagland:  
-No, you've been looking at the straight.
+No, you've been looking at the straight-
 
 [01:52:47] Ron Nicks:  
-I've been strictly looking at the website, 80881.
+I've been strictly looking at-
+
+[01:52:47] Richard C. Hoagland:  
+Image off the website.
+
+[01:52:49] Ron Nicks:  
+80881.
 
 [01:52:51] Richard C. Hoagland:  
 That's right,
@@ -1361,7 +1379,7 @@ All right, are these images the ones that you both are discussing now still on t
 As far as we know, yes.
 
 [01:53:51] Ron Nicks:  
-Yeah, it was up two days ago. Eight hundred eight eighty one was still up there, which is the one I've used.
+Yeah, as of two days ago, 80881 was still up there, which is the one I have used.
 
 [01:53:56] Richard C. Hoagland:  
 Now, what NASA has done, or someone in NASA, because we don't know who's doing what, is they have organized their imagery by sol or Martian day, which is roughly equivalent to a day and a few odd minutes in terms of a terrestrial day. So the pictures that we have been looking at in closely and intensively are the earliest frames that were posted. Now,
@@ -2099,10 +2117,16 @@ That's correct.
 You've been just looking at the raw data.
 
 [02:50:59] Ron Nicks:  
-I've been looking at frame eight zero eight eight one. Eight zero eight eight one.
+I've been looking at frame eight zero eight eight one.
 
-[02:51:08] Art Bell:  
-All right. Ron, you had a reaction, I think, to the prior hour with David Oates. I believe a direct quote would be, "I'm flabbergasted." What flabbergasted you?
+[02:51:05] Art Bell:  
+Eight zero eight eight one. All right.
+
+[02:51:08] Ron Nicks:  
+That's right.
+
+[02:51:09] Art Bell:  
+Ron, you had a reaction, I think, to the prior hour with David Oates. I believe a direct quote would be, "I'm flabbergasted." What flabbergasted you?
 
 [02:51:21] Ron Nicks:  
 The correlation with what he's seeing and what we are seeing. Even though, like I say, I'm very reticent to ascribe words to things that are loaded words. You know, when you're in a public forum, you do the best you can to be as generic as you can to explain a feature as just as what it looks like. Okay, you have to have some word to describe it. Try to find one that's not loaded. There are many things that he has, that David John Oates discussed or pointed out in those reversals, that do appear on these images. Just like he said, it's incredible. I mean, the correlation between what he's saying and what Richard and I have been discussing for weeks and weeks now is astounding. That it's independent.

@@ -1690,19 +1690,28 @@ Does he speak about a- does he speak about a companion?
 Well, he tells me that he's talking to the person on the wall.
 
 [01:38:56] Malachi Martin:  
-Yeah,
+Yeah.
 
 [01:38:57] Caller 4 (Alex):  
-He draws these things.
+He draws these, these figures.
+
+[01:38:57] Malachi Martin:  
+Yeah.
 
 [01:38:58] Malachi Martin:  
 In other words, he could have a familiar, as they call it.
 
 [01:39:03] Caller 4 (Alex):  
-I'm not too sure about the familiar, but
+I'm not too sure about a familiar, but-
 
 [01:39:06] Malachi Martin:  
-Yeah, well, they call it a familiar. But at this distance, it's impossible to say. But the peculiar drawing is funny. Does his father ever bring him to a psychologist? Just.
+Yeah, well, they call it a familiar.
+
+[01:39:09] Caller 4 (Alex):  
+Mm-hmm.
+
+[01:39:09] Malachi Martin:  
+But I- at this distance, it's impossible to say. But the peculiar drawing is funny. Does his father ever bring him to a psychologist? Just.
 
 [01:39:23] Caller 4 (Alex):  
 No, he actually the father just kind of like blows it off and says, "Hey, you know, it's just my son doing strange things, you know." But
@@ -1714,13 +1723,13 @@ Oh, chief, is that's a good checklist.
 I kind of have a feeling that you know maybe I should get someone, or if not myself, get someone to exorcise him. So where would I? I
 
 [01:39:39] Malachi Martin:  
-Well, you'd have to apply to the local diocese.
+Well, there you'd have to apply to the local diocese.
 
 [01:39:43] Caller 4 (Alex):  
 Mm-hmm.
 
 [01:39:43] Malachi Martin:  
-Because at distance, it's the jurisdiction of the bishop in which El Paso is. I don't know what diocese El Paso is in. It's in a Texas diocese. Texas diocese. I don't know which one, but then you go to the chancery and ask who is the ecclesiast in that diocese. Would it be if the father agrees? If the father must agree.
+Because at this distance, it's the jurisdiction of the bishop in which El Paso is. I don't know what diocese El Paso is in. It's in a Texas diocese. Texas diocese. I don't know which one, but then you go to the chancery and ask who is the ecclesiast in that diocese. Would it be if the father agrees? If the father must agree.
 
 [01:40:04] Art Bell:  
 So there you are, Father. What chance in this modern day and age in America does somebody have of going to a diocese and getting an affirmative answer that there is an exorcism?

@@ -2575,7 +2575,7 @@ Well, we've got a lot of coyotes out here, and they stay as far away from people
 Coyotes are basically very shy, and they're very they use cleverness. They're not aggressive whatsoever. There was a report about a coyote biting a child about a week ago in the Phoenix area, and it was a situation where most likely the animal was cornered and provoked.
 
 [04:48:27] Art Bell:  
-Yeah,
+Yeah, I bet.
 
 [04:48:28] Robert Ghost Wolf:  
 But for the most part, they want to stay a hundred miles away from you. Coyotes don't they're not aggressive at all. But I think that what you're talking about here is you're talking about a shapeshifter. You're talking about an entirely that's a whole other world. You're talking about someone who actually shapeshifted into that that spirit, and it sounds like there was something going on between those two people.

@@ -352,7 +352,19 @@ Well, where it went was essentially I handed him a strategic outline that deals 
 Well, we know that the president had intense interest in this through Webb Hubbell. We already know that.
 
 [01:08:11] Steven M. Greer:  
-Well, but we also, I know a lot more than that. And in fact, I was asked to put together substantial briefing materials for Mr. Laurance Rockefeller to take to his ranch, the JY Ranch in the Grand Tetons, where I have stayed as a guest when he was going to host the first family there, the Mr. and Mrs. Clinton, and that he did in fact have meetings with and did bring up this subject as we had discussed with the first family, and that these issues had been discussed. I was specifically asked to put together the absolute best evidence and documents I could related to the subject so that he could take them with him. Then this occurred in the summer, one of the summer vacations which the president took. What year you may recall. I believe that was ninety-five. I have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
+Well, but we also, I know a lot more than that. And in fact, I was asked to put together substantial briefing materials for Mr. Laurance Rockefeller to take to his ranch, the JY Ranch in the Grand Tetons, where I have stayed as a guest when he was going to host the first family there, the Mr. and Mrs. Clinton, and that he did in fact have meetings with and did bring up this subject as we had discussed with the first family, and that these issues had been discussed. I was specifically asked to put together the absolute best evidence and documents I could related to the subject so that he could take them with him. Then this occurred in the summer, one of the summer vacations which the president took.
+
+[01:08:59] Stephen Bassett:  
+What year?
+
+[01:08:59] Steven M. Greer:  
+You may recall.
+
+[01:09:00] Stephen Bassett:  
+Do you know what year that-
+
+[01:09:01] Steven M. Greer:  
+I believe that was ninety-five. I'd have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
 
 [01:09:07] Art Bell:  
 Now, this was Mr. Rockefeller requesting the information to give to the president at a summer vacation retreat.
@@ -361,7 +373,7 @@ Now, this was Mr. Rockefeller requesting the information to give to the presiden
 Yes. And similarly, people who have worked closely with the president or friends with the first family and with other key people in the administration, we have met with at length for many hours, and they've been brought materials to very significant figures in the White House, such as Bruce Lindsey, Tony Lake, National Security Advisor. I mean, this has been a very significant effort at educating and providing this information, and we know that there was interest there, the question is: four years, now five years after he has taken office, there is simply no way that the president can regard this issue as non-existent. But on the other hand, as I have had administration figures tell me, we can't. You know, I've had this said to me: we can't disclose what we don't have access to. But my God, I mean, these are people at the level of the director of CIA, and I mean, we're not talking low-level munchkins. So this is a very significant thing, and I think the media needs to hone in on what Webster Hubbell said because it certainly confirms what I'm saying now, and that is that there has not been the kind of disclosure that there should be either to Congressman Schiff or to these key people in the Clinton administration.
 
 [01:10:29] Art Bell:  
-All right,
+All right, is-
 
 [01:10:29] Steven M. Greer:  
 And the only way to resolve it, the only way to resolve it, is to hold open hearings within the Congress.
@@ -370,7 +382,16 @@ And the only way to resolve it, the only way to resolve it, is to hold open hear
 Open hearings. All right. Well, again, I think it's important the audience understand that they simply, Mr. Woolsey and others, did not simply come back to you and say, "We don't know anything about this." What they said was, "The records are gone."
 
 [01:10:51] Stephen Bassett:  
-Can I make two points here, Art?
+Can I make
+
+[01:10:52] Steven M. Greer:  
+That's-
+
+[01:10:52] Stephen Bassett:  
+Two points here, Art?
+
+[01:10:53] Steven M. Greer:  
+Yes.
 
 [01:10:53] Art Bell:  
 Yeah, of course.

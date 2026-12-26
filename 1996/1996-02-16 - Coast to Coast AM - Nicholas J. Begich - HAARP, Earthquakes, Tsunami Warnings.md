@@ -1010,7 +1010,13 @@ I'm calling from Southern California.
 All right,
 
 [02:38:08] Caller 12:  
-That's close to L.A. Yep. Yeah, I want to ask you a question. Now, how about infrasonic effects? Would this all this electromagnetic pulsing and so forth cause sonic effects? I know there's some thought that they're damaging, and also I used to study bio magnetic effects, and I think that's what he was talking about with the laser and so forth. And of course, they were just saying that radon gas can be attracted by power lines. So I assume if there's radon gas around these antennas, you're really going to get an effect.
+That's close to L.A.
+
+[02:38:09] Art Bell:  
+Yep.
+
+[02:38:10] Caller 12:  
+Yeah, I want to ask you a question. Now, how about infrasonic effects? Would this all this electromagnetic pulsing and so forth cause sonic effects? I know there's some thought that they're damaging, and also I used to study bio magnetic effects, and I think that's what he was talking about with the laser and so forth. And of course, they were just saying that radon gas can be attracted by power lines. So I assume if there's radon gas around these antennas, you're really going to get an effect.
 
 [02:38:52] Art Bell:  
 Does any of that make sense to you, doctor?

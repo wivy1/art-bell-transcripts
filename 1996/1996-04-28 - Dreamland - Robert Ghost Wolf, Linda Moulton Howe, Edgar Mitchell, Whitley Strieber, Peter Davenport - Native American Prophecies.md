@@ -1208,20 +1208,20 @@ All right, that's a good question. Both of them, good. Yes, we talk frequently o
 [01:44:20] Robert Ghost Wolf:  
 Yes, there are. That's where your what chupacabra is coming from.
 
-[01:44:25] Art Bell:  
+[01:44:25] Robert Ghost Wolf:  
 The lower levels.
 
 [01:44:26] Art Bell:  
-That makes sense. Coming from
+Ah, that makes sense.
 
 [01:44:27] Robert Ghost Wolf:  
-The lower levels of existence, things that we have evolved beyond, that that they they no longer until this time when the it's let's call it the emergence rather than the emergence.
+They're coming from the lower levels of existence, things that we have evolved beyond, that that they they no longer until this time when the it's let's call it the mergence rather than the emergence.
 
 [01:44:39] Art Bell:  
-All right,
+All right.
 
 [01:44:40] Robert Ghost Wolf:  
-It's the emergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
+It's the mergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
 
 [01:44:58] Art Bell:  
 All right, these lower levels or the higher ones, for that matter, are they as we understand them three dimensional worlds?
@@ -1230,10 +1230,10 @@ All right, these lower levels or the higher ones, for that matter, are they as w
 Some of them are, yes. Anything lower than a fourth dimensional world is a three dimensional world.
 
 [01:45:11] Art Bell:  
-All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hi,
+All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [01:45:16] Caller 12 (Charles):  
-Art Charles from St. Louis.
+Hi, Art. Charles from St. Louis.
 
 [01:45:17] Art Bell:  
 Hi, Charles.

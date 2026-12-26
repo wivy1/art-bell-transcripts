@@ -1427,13 +1427,25 @@ Frances Barwood. He came up. He was. He didn't introduce himself. He was in an a
 Okay,
 
 [02:37:22] Stephen Bassett:  
-And then you have Mr. Korff. Mm-hmm. Mr. Korff is, without question, the most hypertropically arrogant researcher, public writer, whatever you want to call it, in the field. Nobody else even comes close.
+And then you have Mr. Korff.
+
+[02:37:24] Art Bell:  
+Mm-hmm.
+
+[02:37:25] Stephen Bassett:  
+Mr. Korff is, without question, the most hypertropically arrogant researcher, public writer, whatever you want to call it, in the field. Nobody else even comes close.
 
 [02:37:34] Art Bell:  
 Well, I might not disagree with that.
 
 [02:37:36] Stephen Bassett:  
-And he was interviewed by Mr. Ortega, and Mr. Ortega relied on his books. Mm-hmm. And so it is Mr. Motzer, Mr. Korff, and Mr. Payton who constitute the foundation of Anthony—Tony Ortega's UFO credentials in writing this article.
+And he was interviewed by Mr. Ortega, and Mr. Ortega relied on his books.
+
+[02:37:43] Art Bell:  
+Mm-hmm.
+
+[02:37:43] Stephen Bassett:  
+And so it is Mr. Motzer, Mr. Korff, and Mr. Payton who constitute the foundation of Anthony—Tony Ortega's UFO credentials in writing this article.
 
 [02:37:54] Art Bell:  
 I agree with that too.

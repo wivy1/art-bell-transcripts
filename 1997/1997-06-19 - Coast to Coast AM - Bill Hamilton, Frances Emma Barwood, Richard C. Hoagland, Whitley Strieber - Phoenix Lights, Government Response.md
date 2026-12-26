@@ -686,13 +686,13 @@ With the availability of modern democratized technology. Thank God for Bill Gate
 All right. And so based on that, you predicted that something was going to occur in Phoenix, and by God, within 24 hours, all hell has broken loose.
 
 [01:12:49] Richard C. Hoagland:  
-And the reason is there is an inexplicable but in ineluctable connection.
+And the reason is there is an inexplicable but ineluctable connection
 
 [01:12:55] Art Bell:  
-All right,
+All right, now-
 
 [01:12:55] Richard C. Hoagland:  
-Now stellar pattern between Phoenix and Mars and Cydonia.
+In the stellar pattern between Phoenix and Mars and Cydonia.
 
 [01:12:59] Art Bell:  
 And at this point, you suspect more will occur in Phoenix. We talk privately about it. I think it's better not aired. What do you think?
@@ -1502,21 +1502,33 @@ The problem is if you can't offer us any documentation or tell us who they were,
 Well, the Air Force Security Police.
 
 [02:45:08] Whitley Strieber:  
-Yeah, but you didn't. You don't offer any particular names, or and they haven't personally come forward. I have to tell you that. I'm not trying to say that you know.
+Yeah, but you didn't. You don't offer any particular names, or-
 
-[02:45:17] Caller 2:  
-Yeah,
+[02:45:11] Caller 2:  
+Uh-huh.
+
+[02:45:12] Whitley Strieber:  
+And they haven't personally come forward. I have to tell you that-
+
+[02:45:15] Caller 2:  
+I'm not- I'm not trying to say that, you know, what I'm saying is God's word, but-
 
 [02:45:17] Whitley Strieber:  
-I mean, I don't disagree with you. But the only point I'm making is it doesn't really help to do this.
+Yeah, I mean, I don't disagree with you. But the only point I'm making is it doesn't really help to do this.
 
 [02:45:23] Caller 2:  
 Right.
 
+[02:45:23] Art Bell:  
+Right.
+
 [02:45:23] Whitley Strieber:  
-Right. We all can read this kind of stuff all over the internet.
+I mean, we all can read this kind of stuff all over the internet.
 
 [02:45:27] Caller 2:  
+Right.
+
+[02:45:27] Art Bell:  
 Yep.
 
 [02:45:27] Whitley Strieber:  
@@ -1526,7 +1538,13 @@ And it's probably it may very well be that you're telling the truth, but we can'
 Yeah. Well, I didn't. I didn't. You know, I'm not didn't try to prove a case. I'm just saying there's things out there.
 
 [02:45:47] Art Bell:  
-Well, why don't you? I mean, I mean, you have if what you're saying is accurate, then you know the names.
+Well, why don't- why- why don't you? I mean,
+
+[02:45:49] Caller 2:  
+Yeah.
+
+[02:45:50] Art Bell:  
+I mean, you have- if what you're saying is accurate, then you know the names. You know the people.
 
 [02:45:53] Caller 2:  
 You know, my brother is one of them, right? And his friend, and I've been a witness not to anything with alien, but has to do with motor vehicles, you know, for NASA. But in 1971, these bodies were transferred from Dayton to Eglin Air Force Base. I can tell you that.

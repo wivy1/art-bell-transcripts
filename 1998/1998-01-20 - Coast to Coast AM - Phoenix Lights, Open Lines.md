@@ -503,19 +503,19 @@ On cloning?
 For example, you've cloned 48 copies of President Clinton. Not that anybody would want to, but let's say you did.
 
 [00:27:44] Art Bell:  
-Let's say
+Let's say you did.
 
 [00:27:45] Caller 5:  
-Put them in forty-eight different women. They're the embryos are started. They're on their way.
+Okay, you put them in forty-eight different women. They're- the embryos are started. They're well on their way.
 
 [00:27:51] Art Bell:  
-Yeah,
+Yeah.
 
 [00:27:51] Caller 5:  
-And the children are born, and they reach the age of the president. President.
+And the children are born, and they reach the age of the present president.
 
 [00:27:55] Art Bell:  
-Yes,
+Yes.
 
 [00:27:56] Caller 5:  
 Each one of them would have a totally different personality based on their raising and upbringing.
@@ -527,13 +527,64 @@ Well, on environmental conditions,
 Because we are a product of our environment.
 
 [00:28:07] Art Bell:  
-Well, yes, and yes, sir. Yes, and no. If you look at twin studies that have been done, right, which is this clone, right? They are. Yeah. Uh huh. You could say they're identical twins that have been brought up. There are things that are so similar about them, and the life paths they have chosen, and all the rest of it, seems undeniable, and they've done this. That would tend to argue against what you're saying.
+Well, yes, and-
+
+[00:28:08] Caller 5:  
+The only- the only-
+
+[00:28:09] Art Bell:  
+Yes, sir. Yes and no. If you look at twin studies that have been done,
+
+[00:28:15] Caller 5:  
+Right.
+
+[00:28:16] Art Bell:  
+Which is this clone, right?
+
+[00:28:18] Caller 5:  
+Similar, yeah.
+
+[00:28:19] Art Bell:  
+Uh-huh.
+
+[00:28:19] Caller 5:  
+You could say they're identical.
+
+[00:28:21] Art Bell:  
+Twins that have been brought up. There are things that are so similar about them, and the life paths they have chosen, and all the rest of it, seems undeniable, and they've done this. That would tend to argue against what you're saying.
 
 [00:28:37] Caller 5:  
-Well, it's possible, but there's the other. Yes. Not possible. Not possible. Not possible. The autonomic systems in the body, which are all run by the brain, has to be there; the body doesn't function.
+Well, it's possible, but there's the other-
+
+[00:28:39] Art Bell:  
+Yes.
+
+[00:28:39] Caller 5:  
+Not possible.
+
+[00:28:40] Art Bell:  
+Not possible?
+
+[00:28:41] Caller 5:  
+Not possible. The autonomic systems in the body, which are all run by the brain, has to be there or the body doesn't function.
 
 [00:28:48] Art Bell:  
-Uh huh. Breathing, heart. Well, that certainly is true with our present makeup, but with a bit of genetic tinkering in the future, it could be possible in the future.
+Uh-huh.
+
+[00:28:49] Caller 5:  
+Breathing, heart-
+
+[00:28:49] Art Bell:  
+Well, that certainly is true with our present makeup, but
+
+[00:28:52] Caller 5:  
+True.
+
+[00:28:52] Art Bell:  
+With a bit of genetic tinkering in the future-
+
+[00:28:55] Caller 5:  
+It could be possible in the future.
 
 [00:28:58] Caller 5:  
 But I think it's a long ways off.

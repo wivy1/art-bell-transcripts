@@ -2222,16 +2222,16 @@ Ah, survived the Great Blackout of '96.
 Right.
 
 [02:12:29] Caller 40:  
-There were some rumors going around before anybody kind of knew what was going on. Things like power plants exploding and things like that. So things were things were up in the air for a second there, with none of the stations on the air for a while. It was. no and no phones. It was it was kind of disquieting.
+There were some rumors going around before anybody kind of knew what was going on. Things like power plants exploding and things like that. So things were things were up in the air for a second there, with none of the stations on the air for a little while. It was- and no- and no phones. It was it was kind of disquieting.
 
 [02:12:48] Art Bell:  
 I actually heard that Idaho took about the biggest hit.
 
 [02:12:52] Caller 40:  
-Oh man, it was out everywhere.
+Oh man, it was out everywhere here.
 
 [02:12:54] Art Bell:  
-Yeah,
+Yeah.
 
 [02:12:54] Caller 40:  
 It was it was really bad.
@@ -2240,7 +2240,13 @@ It was it was really bad.
 How hot was it up there today?
 
 [02:12:57] Caller 40:  
-I believe it was in the low 90s. Pretty warm. Right towards the end of the blackout, we had a really fun little microburst come through here and blew the wind and picked up dust and got dust all over my truck because I left the window open.
+I believe it was in the low 90s.
+
+[02:13:01] Art Bell:  
+Pretty warm.
+
+[02:13:01] Caller 40:  
+And then right towards the end of the blackout, we had a really fun little microburst come through here and blew the wind and picked up dust and got dust all over my truck because I left the window open.
 
 [02:13:13] Art Bell:  
 So you guys probably thought the world was ending.

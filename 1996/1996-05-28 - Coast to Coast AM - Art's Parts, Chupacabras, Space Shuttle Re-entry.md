@@ -3861,10 +3861,10 @@ And what they basically said was that it's 90% hype. You know, it's down in Mexi
 Yeah, I know. I saw that story too.
 
 [03:14:07] Caller 60 (Lance):  
-Yeah,
+Yeah, but-
 
 [03:14:08] Art Bell:  
-But but I don't believe it.
+But I don't believe it.
 
 [03:14:10] Caller 60 (Lance):  
 Yeah, and

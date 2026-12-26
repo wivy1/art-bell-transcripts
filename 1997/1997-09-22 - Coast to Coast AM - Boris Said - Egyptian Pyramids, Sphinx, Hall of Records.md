@@ -542,13 +542,25 @@ You jumped in the water.
 Well, I went in very gingerly because of all of the sediment that it aroused, and I dove down, took a couple of deep breaths, and sure enough, to the right or to the east of where we were standing, I had a compass with me.
 
 [01:03:29] Art Bell:  
-Yeah,
+Yes.
 
 [01:03:29] Boris Said:  
 Was what looked to be a pile of stones. Now you remember the legend, right? They piled some stones up over the tunnel to protect the dead and covered over the top of the sarcophagus and got out.
 
 [01:03:43] Art Bell:  
-In other words, these two little kids scared to death. They had disturbed a sacred area, piled the rocks. Okay, yes.
+In other words, these two little kids, scared to death they had
+
+[01:03:46] Boris Said:  
+Right.
+
+[01:03:46] Art Bell:  
+Disturbed a sacred area,
+
+[01:03:47] Boris Said:  
+Right.
+
+[01:03:47] Art Bell:  
+Piled the rocks. Okay, yes.
 
 [01:03:48] Boris Said:  
 There were clearly some signs of disturbed stones down there in the bottom of that well, and I just filed that knowledge away, and we went on, and we did our film, and we left, and so forth, and so on. And now the scene shifts, and we're back in 1996. And I said, when it turned out that we were not going to be allowed to drill a hole down into the room,
@@ -740,7 +752,19 @@ Right.
 Now, at that point, you know, we're sitting in the bar that night, Garrett and I. We're putting this whole story together, and I don't know if this is the appropriate time or not to tell you this, but I mean, this was when I began to think that that we had at one point a working relationship with Graham Hancock and Robert Bauval, and we were using some of their footage in our original promo. In fact, and then apparently they refused to sign a secrecy pledge, and
 
 [01:15:40] Art Bell:  
-Everybody needs to know everything at this point was extremely secret. You weren't making any public statements at all
+Everybody needs to know everything at this point was extremely secret.
+
+[01:15:45] Boris Said:  
+Yes.
+
+[01:15:45] Art Bell:  
+You weren't making any public statements
+
+[01:15:47] Boris Said:  
+Right.
+
+[01:15:47] Art Bell:  
+At all.
 
 [01:15:48] Boris Said:  
 Because we had agreed not to
@@ -749,10 +773,16 @@ Because we had agreed not to
 Refusing all interviews
 
 [01:15:50] Boris Said:  
-For scientific purposes until we knew where we were. That was my pledge to Doctor Schor.
+For scientific purposes until we knew where we were.
+
+[01:15:52] Art Bell:  
+Right.
+
+[01:15:52] Boris Said:  
+That was my pledge to Doctor Schor.
 
 [01:15:54] Art Bell:  
-Right,
+Right.
 
 [01:15:55] Boris Said:  
 But as far as I'm concerned, all bets were off when I found out that we were operating on my permit.
