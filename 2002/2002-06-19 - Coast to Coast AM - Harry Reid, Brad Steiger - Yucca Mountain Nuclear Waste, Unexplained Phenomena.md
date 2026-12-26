@@ -41,13 +41,19 @@ Well, from the time that he made that statement till today, the science has been
 Oh, great!
 
 [00:08:33] Harry Reid:  
-So President Bush simply should not have done this. We learn we learn in the and Time Magazine that came out today that he was you know we're trying to get rid of soft money you know corporate money
+So President Bush simply should not have done this. We learn in the- in Time Magazine that came out today that he- you know, we're trying to get rid of soft money, you know, corporate money.
 
 [00:08:45] Art Bell:  
-And
+Mm.
 
 [00:08:46] Harry Reid:  
-So Time Magazine has gone into a review as to what money President Bush took in soft money and $25,000 we know that he took from the Nuclear Energy Institute the same group of people that's trying to put nuclear in Nevada so he had plenty of information not to do what he did. Just just just withhold what he was doing until he had some evidence to show there was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This. I'll stop by just saying this. The number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree, one way or the other. But here, they all agree that transportation of nuclear waste cannot be done safely.
+And so Time Magazine has gone into a review as to what money President Bush took in soft money, and $25,000 we know that he took from the Nuclear Energy Institute, the same group of people that's trying to put nuclear waste in Nevada. So he had plenty of information not to do what he did. Just withhold what he was doing until he had some evidence to show there was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This. I'll stop by just saying this. The number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree, one way or the other.
+
+[00:09:30] Art Bell:  
+Right.
+
+[00:09:30] Harry Reid:  
+But here, they all agree that transportation of nuclear waste cannot be done safely.
 
 [00:09:35] Art Bell:  
 What are the options? What else could be done besides sending it out here to us?
@@ -2307,13 +2313,13 @@ Mean to reduce the impact of radiation?
 To actually reduce, yes, radiation in this material.
 
 [02:30:23] Harry Reid:  
-There are really some interesting things going on, and that's why I mentioned Domenici and I are going to spend some of our taxpayers' monies during the next couple years to find out about them. They're all they're as a result of the Star Wars program. There's been a lot of work done by CERN dealing with accelerators, and they believe that there's every there's there's no question in my mind that the scientists are right who say that we no longer have to worry about nuclear waste the way we did in the past because through the accelerators that have already been developed you can knock out a lot of the bad things in nuclear waste within a matter of days not 10,000 years and so that we're going to work on that that transmutation is one of the things that's called
+There are really some interesting things going on, and that's why I mentioned Domenici and I are going to spend some of our taxpayers' monies during the next couple years to find out about them. They're all- they're- as a result of the Star Wars program, there's been a lot of work done by scientists dealing with accelerators, and they believe that there's every- there's no question in my mind that the scientists are right who say that we no longer have to worry about nuclear waste the way we did in the past because, through the accelerators that have already been developed, you can knock out a lot of the bad things in nuclear waste within a matter of days, not 10,000 years. And so that- we're going to work on that. That's- transmutation is one of the things it's called.
 
 [02:31:10] Art Bell:  
-Yes
+Yes.
 
 [02:31:10] Harry Reid:  
-There are a number of other programs there's something that from that a number of Russian scientists have developed I met with them and my science advisor last week in Washington they there is a product called thorium there's thorium every place it's like it's almost as as is available as sand on the beach, and they believe through using thorium, you can also get rid of a lot of the bad things in nuclear waste.
+There are a number of other programs. There's something that from- that a number of Russian scientists have developed. I met with them and my science advisor last week in Washington. They- there is a product called thorium. There's thorium every place. It's like- it's almost as available as sand on the beach, and they believe through using thorium, you can also get rid of a lot of the bad things in nuclear waste.
 
 [02:31:38] Art Bell:  
 What about power in America, Senator? Our nuclear power plants, which already were sort of on the line of being financially viable, they really weren't all that financially viable. Now face an additional expense because they're going to have to be guarded. The security of nuclear plants is going to have to go way up because they're obvious targets. So doesn't that make nuclear plants, new ones, for example, all the less viable?

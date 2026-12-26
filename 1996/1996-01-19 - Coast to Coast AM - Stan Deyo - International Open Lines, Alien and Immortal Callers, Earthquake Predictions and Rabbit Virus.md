@@ -3617,49 +3617,61 @@ Have you? Have you? Have you met others?
 No, I haven't. But I know that there are beings out there that want to destroy us, and I have had some near fatal experiences with these beings. And I reluctantly, I don't want to tell you where I am.
 
 [03:02:05] Art Bell:  
-No, don't. That's fine. You don't have to. I, I am curious. You're not in Trump, are you?
+No, don't. That's fine. You don't have to.
+
+[03:02:07] Caller 32 (Gabriella):  
+And-
+
+[03:02:07] Art Bell:  
+I am cur- you're not in Pahrump, are you?
 
 [03:02:09] Caller 32 (Gabriella):  
-No. All right.
+No.
 
 [03:02:11] Art Bell:  
-Well,
+All right. Well-
 
 [03:02:11] Caller 32 (Gabriella):  
-If I was Trump, I'd probably have to come out and visit you or something. But no.
+If I was Pahrump- if I was Pahrump, I'd probably have to come out and visit you or something. But no, I'm not.
 
 [03:02:15] Art Bell:  
-All right. Can can you be killed? Can you die? Yes. These
+All right. Can you be killed? Can you die-
+
+[03:02:19] Caller 32 (Gabriella):  
+Yes.
+
+[03:02:19] Art Bell:  
+A physi- you can die a physical death?
 
 [03:02:20] Caller 32 (Gabriella):  
-Beings have. I. These beings have the powers who destroy me. I know this. I don't really know how. It's somewhat of a mystery to me. I don't know why I've been made this way. I don't know why I was chosen. I use my wealth to educate myself, and all right, there is
+These beings have- I- these beings have the power to destroy me. I know this. I don't really know how. It's somewhat of a mystery to me. I don't know why I've been made this way. I don't know why I was chosen. I use my wealth to educate myself, and-
 
-[03:02:40] Art Bell:  
-One
-
-[03:02:40] Caller 32 (Gabriella):  
-Other
-
-[03:02:41] Art Bell:  
-Eternally good good word important question to ask a person like yourself, and that is: Is your status, in your opinion, a blessing or a curse?
+[03:02:39] Art Bell:  
+All right. There is one other eternally- good, good word- important question to ask a person like yourself, and that is: Is your status, in your opinion, a blessing or a curse?
 
 [03:02:52] Caller 32 (Gabriella):  
-It is a bit of both. It's very lonely having the ones you love die on you. I loved both the men I married very much, and they both outlived me, and it was
+It is a bit of both. It's very lonely having the ones you love die on you. I loved both the men I married very much, and they both outlived me, and it was very painful.
 
 [03:03:03] Art Bell:  
 No, you outlived both of them.
 
 [03:03:04] Caller 32 (Gabriella):  
-I'm sorry. Yes, excuse me. I outlived both of them, and it was very, very painful. But of course, it is eternal youth. You know, I look like a 22-year-old woman, constantly. Great, that's about the right time to be. And I'm quite attractive, so I say it's you know a plus on that hand. But
+I'm sorry. Yes, excuse me. I outlived both of them, and it was very, very painful. But of course, it is eternal youth. You know, I look like a 22-year-old woman, constantly.
+
+[03:03:16] Art Bell:  
+Must be great. That's about the right time to be frozen.
+
+[03:03:18] Caller 32 (Gabriella):  
+And I'm quite attractive, so I say it's, you know, a plus on that hand. But-
 
 [03:03:22] Art Bell:  
-Will you will you marry again?
+Will you- will you marry again?
 
 [03:03:26] Caller 32 (Gabriella):  
-It it I don't as far as the wealth as far as my money is concerned, no. but if I'm it's hard to say. It's very painful to have to go through seeing.
+It- I don't- as far as the wealth, as far as my money is concerned, no. But if I'm- it's hard to say. It's very painful to have to go through seeing someone you love die like that.
 
 [03:03:37] Art Bell:  
-So now do you do you get do you are you now at the point where you avoid relationships?
+So now, do you get- do you- are you now at the point where you avoid relationships, per-
 
 [03:03:42] Caller 32 (Gabriella):  
 Exactly.
@@ -3668,7 +3680,7 @@ Exactly.
 Really?
 
 [03:03:44] Caller 32 (Gabriella):  
-Yes.
+Yes. Yes.
 
 [03:03:45] Art Bell:  
 See, that's very sad.

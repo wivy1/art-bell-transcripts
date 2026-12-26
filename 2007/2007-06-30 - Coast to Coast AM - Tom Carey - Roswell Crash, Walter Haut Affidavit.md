@@ -818,25 +818,31 @@ Of course, yes.
 Not those days anymore.
 
 [01:36:09] Art Bell:  
-Although one has to wonder if there is something beyond what you know and and and I know now tonight that they may have found out that caused them to keep this secret. In other words, more than just building on a lie or holding on to a lie. Maybe there's something that they found out some technology that you know was back engineered. I don't know.
+Although one has to wonder if there is something beyond what you know and and and I know now tonight that they may have found out that caused them to keep this secret. In other words, more than just building on a lie or holding on to a lie.
+
+[01:36:26] Tom Carey:  
+Well-
+
+[01:36:26] Art Bell:  
+Maybe there's something that they found out some technology that you know was back engineered. I don't know.
 
 [01:36:32] Tom Carey:  
-The only other thing that makes quasi sense is that in the early '60s, the Brookings Institution
+The only other thing that makes quasi sense is that in the early '60s, the Brookings Institution-
 
 [01:36:40] Art Bell:  
-Oh yes
+Oh, yes.
 
 [01:36:41] Tom Carey:  
-Conducted a study of the potential effects of
+Conducted a study of the potential effects of-
 
 [01:36:46] Art Bell:  
-Disclosure
+Disclosure.
 
 [01:36:46] Tom Carey:  
-Contact with an extraterrestrial civilization and all the potential effects were bad-the destruction of our financial institutions or collapse of our financial institutions, our religious institutions, and our social institutions. So,
+Contact with an extraterrestrial civilization, and all the potential effects were bad: destruction of our financial institutions or collapse of our financial institutions, our religious institutions, and our social institutions. So-
 
 [01:37:02] Art Bell:  
-Tom, you'll never know. I have quoted Brookings to the point of nausea. You know, as what I believe to be still the reason that we keep this secret. Now,
+Tom, you'll never know. I have quoted Brookings to the point of nausea. You know, as what I believe to be still the reason that we keep this secret. Now-
 
 [01:37:14] Tom Carey:  
 Certainly, we believe it's certainly still a factor, but the other factor is is that you said the perpetuation of a lie. We think it's those two.
@@ -1301,25 +1307,37 @@ Ah, he told me pretty much what Walter Haut had said. Walter and and my dad were
 Wow!
 
 [02:07:10] Caller 8 (John):  
-So I've known that since 1989.
+So I've known that since 1989, and-
 
 [02:07:13] Art Bell:  
-And your your dad was now. Let me get this straight. Your dad was a witness to the same thing that Walter Haut was.
+Your dad was- now, let me get this straight. Your dad was a witness to the same thing that Walter Haut was?
 
 [02:07:21] Caller 8 (John):  
 No, he didn't. He didn't ever say he saw the bodies. He just saw the material being loaded onto the B-29.
 
-[02:07:28] Tom Carey:  
+[02:07:28] Art Bell:  
 Okay.
 
 [02:07:29] Caller 8 (John):  
-He but Walter had Walter had talked to my dad and told him about the bodies and about the other things and there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
+He- but Walter had talked to my dad and told him about the bodies and about the other things. And there were a lot of people that, you know, they didn't- they kept it all pretty close to the vest. Nobody wanted to get in trouble, and-
+
+[02:07:44] Art Bell:  
+Mm-hmm.
+
+[02:07:44] Caller 8 (John):  
+They were all- they were all very strict military men. They lived up to their oath of silence. They didn't want to mess it up. I mean, they were stand-up guys. And anybody that'll do a little homework- I know I have some friends that think I'm just- you know, they just go, "Okay, great," you know. And I go, "Okay, well, do a little research."
+
+[02:08:07] Art Bell:  
+Mm-hmm.
+
+[02:08:07] Tom Carey:  
+They were men of America's greatest generation.
 
 [02:08:11] Art Bell:  
-Yeah, I was going to say it's a very different generation we're in now
+Yeah, I was going to say it's a very different generation we're in now.
 
 [02:08:14] Caller 8 (John):  
-Well there's just so many people. I have the same name as my father. I'm a junior, so after this broke, I was getting phone calls from all over the place, and I finally just had to get an answering machine. Because
+Well, there's just so many people. I have the same name as my father. I'm a junior, so after this broke, I was getting phone calls from all over the place, and I finally just had to get an answering machine because-
 
 [02:08:25] Tom Carey:  
 Is your father in Houston now?
@@ -1598,34 +1616,40 @@ Hi.
 How are you?
 
 [02:27:02] Caller 14 (David):  
-I'm very, very good. I was listening to your story this morning, and I've followed the Roswell incident for many years. And it seems like the water's really muddy on this case here. You get so many different conflicting reports about what they look like, what the craft is, how many craft there were. I mean, I've got everything from an ET looking like a CT looking for the one in the movie ET, Steven Spielberg's looking like that, all the way from children-like. So it's really hard to figure out what's going on. But I worked on a stealth fighter F-117A project. If you're familiar with that at all.
+I'm very, very good. I was listening to your story this morning, and I've followed the Roswell incident for many years. And it seems like the water's really muddy on this case here. You get so many different conflicting reports about what they look like, what the craft is, how many craft there were. I mean, I've got everything from an ET looking like- ET looking for the one in the movie ET, Steven Spielberg's looking like that, all the way from children-like. So it's really hard to figure out what's going on. But I worked on a stealth fighter F-117A project. If you're familiar with that at all.
 
 [02:27:35] Art Bell:  
 Yes.
 
 [02:27:36] Tom Carey:  
-The was it the Nighthawk or
+The- was it the Nighthawk or-
 
 [02:27:40] Art Bell:  
-The F-117 stealth? Yeah,
+The F-117 stealth bomb-
 
 [02:27:42] Caller 14 (David):  
-That's correct. Yeah, it was built in
+Yeah, that's correct. Yeah, it was built in Cali-
 
 [02:27:43] Art Bell:  
 Stealth aircraft. Are you talking about the bomber or the fighter?
 
 [02:27:47] Caller 14 (David):  
-The fighter, the
+The fighter, the fighter.
 
 [02:27:48] Art Bell:  
 Fighter, one seventeen. Okay.
 
 [02:27:49] Caller 14 (David):  
-The one that has the irregular shape edges and stops.
+The one that has the irregular-
+
+[02:27:50] Art Bell:  
+Yeah.
+
+[02:27:50] Caller 14 (David):  
+Shaped edges and stuff. Looks sort of-
 
 [02:27:52] Art Bell:  
-Yeah, yeah,
+Yeah, yeah, yeah.
 
 [02:27:52] Tom Carey:  
 Triangular shape.

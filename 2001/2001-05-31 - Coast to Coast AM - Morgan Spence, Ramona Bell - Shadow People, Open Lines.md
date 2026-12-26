@@ -1001,13 +1001,31 @@ And given that fact, 11 dimensions, that's quite a few more than three. And I'm 
 Would you imagine it would be true that as we can see in three dimensions, somebody living in a fourth dimension would be able to see in four dimensions?
 
 [01:22:23] Morgan Spence:  
-Exactly, and they might not see things the way we do, but they would certainly be able to detect certain energies. I believe that they would probably there would probably be a color or a vibration or some sort of sensory input that we don't even have words for because we've never encountered it that they would be able to perceive and you know then you're getting into an area of who knows how many dimensions they see and who knows how you get into the various dimensions
+Exactly, and they might not see things the way we do, but they would certainly be able to detect certain energies. I believe that they would probably- there would probably be a color or a vibration or some sort of-
+
+[01:22:33] Art Bell:  
+Hmm.
+
+[01:22:34] Morgan Spence:  
+Sensory input that we don't even have words for because we've never encountered it, that they would be able to perceive. And, you know, then you're getting into an area of who knows how many dimensions they see and who knows-
+
+[01:22:46] Art Bell:  
+Right.
+
+[01:22:46] Morgan Spence:  
+How you get into the various dimensions.
 
 [01:22:47] Art Bell:  
-Right, but you know, one night we did a show on shadow people, and we had people all night long send in drawings of what they had seen, and I hope that you've been on my website and I've seen some. Oh, you've seen them.
+Right, but you know, one night we did a show on shadow people, and we had people all night long send in drawings of what they had seen, and I hope that you've been on my website and have seen some.
+
+[01:23:01] Morgan Spence:  
+I have.
+
+[01:23:01] Art Bell:  
+Oh, you've seen them. Good.
 
 [01:23:02] Morgan Spence:  
-I've looked at all of them
+I've looked at all of them.
 
 [01:23:03] Art Bell:  
 All right. There's a great range of things that they have seen. There's obvious commonalities, big time, in what they've seen, but all the way up to what seem to be demons and awful things that you would not really, you know, if you die. I mean, most of us wouldn't would not want to imagine that we would pass into a world with beings sharing the world with beings that looked like that list that we saw there.

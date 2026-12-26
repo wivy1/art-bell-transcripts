@@ -895,11 +895,11 @@ And no one's touching bases on equal force here. You know, the use of first befo
 [01:17:50] Alexander Jason:  
 Well, not really. In terms of if your life is in danger, it doesn't have to be. If a guy has a knife,
 
-[01:17:57] Unknown Speaker 1:  
-Yeah,
+[01:17:57] Art Bell:  
+Yeah, that's what I was gonna say.
 
 [01:17:57] Alexander Jason:  
-That's necessary. He's threatening you with a knife, says I want to kill you, and he's towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the situation.
+And he's threatening you with a knife, says, "I want to kill you," and he's advancing towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the situation.
 
 [01:18:07] Caller 3:  
 If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's?
@@ -1094,7 +1094,13 @@ Yeah. Well, I can just say this. Look, all the stuff about bullets and this bull
 That's true.
 
 [01:36:57] Alexander Jason:  
-A bullet that suffers your spinal cord is going to be a bullet that suffers your spinal cord. You're going to fall down, and that's it. Doesn't matter what kind of bullet is or anything else. So it's not that important. I mean, should you pick the best thing available? Yes, but it's not like this bullet won't hurt someone and this one will. There's a very little difference once you have a basic functioning bullet.
+A bullet that severs your spinal cord is going to be a bullet that severs your spinal cord. You're going to fall down, and that's it. Doesn't matter what kind of bullet it is or anything else.
+
+[01:37:03] Art Bell:  
+Mm-hmm.
+
+[01:37:04] Alexander Jason:  
+So it's not that important. I mean, should you pick the best thing available? Yes, but it's not like this bullet won't hurt someone and this one will. There's a very little difference once you have a basic functioning bullet.
 
 [01:37:15] Art Bell:  
 Well, I think there's two things you consider, right? Mass and velocity.
@@ -1205,15 +1211,33 @@ Hi, Kevin.
 Well, I'm really enjoying the show tonight. Your guest has given us a lot of really good information and advice. And I agree with just about everything you said tonight, excluding the issue of velocity.
 
 [01:47:22] Art Bell:  
-All right, and this would come up, of course.
+All right.
+
+[01:47:23] Caller 7 (Kevin):  
+And-
+
+[01:47:23] Alexander Jason:  
+I knew this would come up.
+
+[01:47:24] Art Bell:  
+Of course.
+
+[01:47:25] Alexander Jason:  
+Go ahead.
 
 [01:47:25] Caller 7 (Kevin):  
-Well, I have I own a couple handguns, and I'm in the security business, and I typically carry a Corbin 135 grain hollow points in my Glock 23. And if I happen to be carrying my 357, I carry 125 grains in my jacketed hollow points by either Remington or Federal. And I'm sure you're familiar with both of these rounds.
+Well, I have- I own a couple handguns, and I'm in the security business, and I typically carry a Corbon 135-grain hollow points in my Glock 23.
+
+[01:47:39] Alexander Jason:  
+Mm-hmm.
+
+[01:47:39] Caller 7 (Kevin):  
+And if I happen to be carrying my 357, I carry 125 grains in my jacketed hollow points by either Remington or Federal. And I'm sure you're familiar with both of these rounds.
 
 [01:47:47] Alexander Jason:  
 That's all hype. That's not true.
 
-Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet. So you write down what that was a super duper bullet that whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the. I'm talking about mass
+Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, "Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet." So you write down what that was, a super-duper bullet that- whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave him a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the. I'm talking about mass
 
 [01:48:42] Caller 7 (Kevin):  
 Opuses. I'm sure you're familiar with Evan Marshall and the fraud I U. These are actual shootings. These are you know they're
@@ -1225,7 +1249,7 @@ No no
 They're
 
 [01:48:49] Alexander Jason:  
-Not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases, he said, and this with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes. The important thing is where did it hit him?
+Not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases and said, "And this- with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes." The important thing is where did it hit him?
 
 [01:49:06] Caller 7 (Kevin):  
 Sure, sure.
@@ -1246,7 +1270,7 @@ So, well-
 It's placement. It's what the bullet does. So that's the important thing.
 
 [01:49:21] Caller 7 (Kevin):  
-That's correct. And earlier you were talking about the separation of the jacket and the core of the bullet. And Corbin has the. This is the first time I've ever heard anybody say that Evan Marshall is a hoax.
+That's correct. And earlier you were talking about the separation of the jacket and the core of the bullet. And Corbon has the- this is the first time I've ever heard anybody say that Evan Marshall is a hoax.
 
 [01:49:32] Alexander Jason:  
 Oh, I know. I know him for 20 years or something like that.
@@ -1288,7 +1312,13 @@ You want bullet placement is the most important thing, placement and penetration
 All right, makes sense. Wildcard line, you're on the air with Alex Jason. Hi.
 
 [01:52:53] Caller 8:  
-Hello, Art. Hi. Thanks for another great program.
+Hello, Art.
+
+[01:52:54] Art Bell:  
+Hi.
+
+[01:52:54] Caller 8:  
+Thanks for another great program.
 
 [01:52:55] Art Bell:  
 Sure.
@@ -1296,50 +1326,74 @@ Sure.
 [01:52:56] Caller 8:  
 And Mr. Jason, it's a privilege to talk to you.
 
-[01:52:58] Art Bell:  
+[01:52:58] Alexander Jason:  
 Well, thank you.
 
 [01:52:59] Caller 8:  
-I've been a firearms instructor for security in Las Vegas for about 14 years, and I've got a burning question for you. I need to preface it real quick. We teach our officers that to have a justifiable homicide, you have to have four elements. That would be ability, opportunity, manifest intent, and then preclusion. And I'm sure you're familiar with all those terms. We teach our officers that a primary objective in using deadly forces to incapacitate an opponent. And my question is, we also train them to use a two round incapacitation tat. What's your take on that?
+I've been a firearms instructor for security in Las Vegas for about 14 years, and I've got a burning question for you. I need to preface it real quick. We teach our officers that to have a justifiable homicide, you have to have four elements. That would be ability, opportunity, manifest intent, and then preclusion. And I'm sure you're familiar with all those terms.
+
+[01:53:24] Alexander Jason:  
+Mm-hmm.
+
+[01:53:25] Caller 8:  
+We teach our officers that a primary objective in using deadly force is to incapacitate an opponent. And my question is, we also train them to use a two-round incapacitation tap. What's your take on that?
 
 [01:53:44] Alexander Jason:  
-Well, the second shot is for insurance. So, well, the first of all, as you say, police and and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him. take away his capacity to do you great bodily injury, yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that's justified. And I testified in cases where the police have shot people, and they say, "Well, we shot them five times. Isn't that excessive force?" No, I don't think so.
+Well, the doctrine that-
+
+[01:53:46] Caller 8:  
+We teach them that the second shot is for insurance, so-
+
+[01:53:48] Alexander Jason:  
+Uh-huh. Well, the- first of all, as you say, police and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him.
+
+[01:54:00] Caller 8:  
+Take away his capacity to do you great bodily injury.
+
+[01:54:02] Alexander Jason:  
+Yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that's justified.
+
+[01:54:43] Caller 8:  
+Mm-hmm.
+
+[01:54:44] Alexander Jason:  
+And I testified in cases where the police have shot people, and they say, "Well, we shot them five times. Isn't that excessive force?"
+
+[01:54:50] Caller 8:  
+I have students-
+
+[01:54:50] Alexander Jason:  
+No, I don't think so. You just shoot-
 
 [01:54:51] Caller 8:  
-I always have a student ask me, "What's that second shot for?" And what we tell them is that
-
-[01:54:57] Alexander Jason:  
-In the heat of combat,
-
-[01:54:59] Alexander Jason:  
-If you're going to have to draw and fire quickly, the second shot is to ensure that
-
-[01:55:06] Unknown Speaker 2:  
-You get one end where it's supposed to go because the first one may not go where it's supposed
+I always have a student ask me, "What's that second shot for?" And what we tell them is that in the heat of combat, if you're going to have to draw and fire quickly, the second shot- excuse me- is to ensure that, you know, you get one in where it's supposed to go because the first one may not go where it's supposed to go.
 
 [01:55:11] Alexander Jason:  
-Go. Well, sure, but I think you should continue to shoot. Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. And she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited because she did her thing. Fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again before he died. Killed her.
+Well, sure, but I think you should continue to shoot. Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. And she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited. Okay, she did her thing, fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again-
+
+[01:55:38] Caller 8:  
+Oh, yeah.
+
+[01:55:38] Alexander Jason:  
+Before he died. Killed her.
 
 [01:55:39] Caller 8:  
-We tell him two rounds center mass, then the pelvic girdle, and then the last shot
-
-[01:55:42] Alexander Jason:  
-Would be a head
-
-[01:55:43] Unknown Speaker 3:  
-Shot.
+We tell them two rounds center mass, then the pelvic girdle, and then the last choice would be a head shot.
 
 [01:55:44] Alexander Jason:  
-Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a piece of glass. That's complete nonsense. You should do. You just keep shooting at somebody until they're no longer a threat. Generally, that means when they've fallen over. And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing. We teach them that, but initially the two-round tap, and then.
+Listen, this pelvic girdle is a nonsense thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a piece of glass. That's complete nonsense. You should do. You just keep shooting at somebody until they're no longer a threat. Generally, that means when they've fallen over.
+
+[01:56:11] Caller 8:  
+Uh-huh.
+
+[01:56:12] Alexander Jason:  
+And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing. We teach them that, but initially the two-round tap, and then.
 
 [01:56:21] Art Bell:  
-All right, so no hard and fast rule. Keep shooting until they're down. That
+All right, so no hard and fast rule. Keep shooting until they're down. That-
 
 [01:56:25] Alexander Jason:  
-Until they're not doing what they're,
-
-[01:56:27] Art Bell:  
-What they've threatened to do.
+Until they're not doing what they're- what they've threatened to do.
 
 [01:56:28] Art Bell:  
 All right, that certainly makes sense. East of the Rockies, you're on the air with Alex Jason. Good morning.
@@ -1598,18 +1652,18 @@ Right.
 Be impractical. So there are vests and there are vests. Now, the vests that stop rifle bullets have to have, by current technology, steel or ceramic in them. They can't be the Kevlar, polyaramid type fibers alone. They have to have something more than that, but for handgun bullets, you can generally stop almost all handgun bullets. The normal handgun bullets with fabric.
 
 [02:12:52] Caller 11 (John):  
-Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls.
+Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls. I mean-
 
 [02:13:33] Alexander Jason:  
-Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
+Well, that could be a hazard too, can't it? If you have- if you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
 
 [02:13:50] Caller 11 (John):  
-You know, .22
+No, that's true.
 
 [02:13:51] Alexander Jason:  
-Handgun.
+.22 handgun.
 
-[02:13:52] Unknown Speaker 4:  
+[02:13:52] Caller 11 (John):  
 You know.
 
 [02:13:53] Art Bell:  
@@ -1829,19 +1883,25 @@ Yeah, I've got to say I'm getting similar messages. People saying, "Gosh, you kn
 Oh.
 
 [02:24:27] Art Bell:  
-And and I've seen the tape, and it's it really is incredible. So I'm getting a lot of comment.
-
-[02:24:32] Unknown Speaker 5:  
-Yeah,
+And and I've seen the tape, and it's it really is incredible. So I'm getting a lot of comment like that.
 
 [02:24:32] Caller 14:  
-It's a great tape. But I have actually a few questions. Okay. I've been in a few precarious situations here recently, as of Christmas time in Seattle. I live in Spokane. I went. I had a gentleman jump in the front seat of my car at a gas station.
+Yeah, it's a great tape. But I have actually a few questions.
+
+[02:24:34] Alexander Jason:  
+Okay.
+
+[02:24:34] Caller 14:  
+I've been in a few precarious situations here recently, as of Christmas time in Seattle. I live in Spokane. I went. I had a gentleman jump in the front seat of my car at a gas station.
 
 [02:24:45] Art Bell:  
-What. Hold hold that thought. Okay. Let let us finish after the break. Stay right where you are, both of you.
+I'll tell you what. Hold, hold that thought.
 
-[02:25:29] Unknown Speaker 6:  
-Your man.
+[02:24:47] Caller 14:  
+Okay.
+
+[02:24:47] Art Bell:  
+Let us finish after the break. Stay right where you are, both of you.
 
 [02:26:57] Art Bell:  
 It is indeed. In a moment, we will randomly into the waiting gene pool and see what's out there. From the high desert, talk radio all the evening long. Stay right there. Well, all right, back we go to Alex Jason, my guest, and our caller. Caller, sorry to hold you over, but you know the clock and all that. So go ahead.

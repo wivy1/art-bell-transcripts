@@ -587,13 +587,25 @@ Hello, Joe from Niles.
 Hey, Art, what is your correct address out there?
 
 [00:57:49] Art Bell:  
-A mailing.
+A mailing?
 
 [00:57:50] Caller 11 (Joe):  
-Yes, a mailing. Because I called the WKBN and they gave me Central. Point, Oregon.
+Yes, a mailing.
+
+[00:57:51] Art Bell:  
+Uh-huh.
+
+[00:57:51] Caller 11 (Joe):  
+Because I called the WKBN and they gave me Central Point, Oregon. I said-
 
 [00:57:57] Art Bell:  
-Well, that's for the network. My mailing address is Art Bell, Post Office Box 4755
+Well, that's for the network.
+
+[00:57:59] Caller 11 (Joe):  
+Oh.
+
+[00:57:59] Art Bell:  
+My mailing address is Art Bell, Post Office Box 4755.
 
 [00:58:08] Caller 11 (Joe):  
 4755.
@@ -611,28 +623,40 @@ Isn't that what I was just doing?
 I didn't hear you.
 
 [00:58:16] Art Bell:  
-All right, I'm going to do it again. P. Now shh. P A H R
+All right, I'm going to do it again. P.
+
+[00:58:18] Caller 11 (Joe):  
+All right.
+
+[00:58:18] Art Bell:  
+Now shh. P A H R.
 
 [00:58:23] Caller 11 (Joe):  
-B A H
+B A H.
 
 [00:58:25] Art Bell:  
-R
+R.
 
 [00:58:25] Caller 11 (Joe):  
-R U U
+R.
+
+[00:58:26] Art Bell:  
+U.
+
+[00:58:26] Caller 11 (Joe):  
+U.
 
 [00:58:27] Art Bell:  
-M
+M.
 
 [00:58:28] Caller 11 (Joe):  
-M
+M.
 
 [00:58:28] Art Bell:  
-P
+P.
 
 [00:58:29] Caller 11 (Joe):  
-P
+P.
 
 [00:58:30] Art Bell:  
 Nevada.
@@ -641,25 +665,25 @@ Nevada.
 Nevada. And your ZIP?
 
 [00:58:32] Art Bell:  
-eight nine
+Eight nine.
 
 [00:58:33] Caller 11 (Joe):  
-eight nine
+Eight nine.
 
 [00:58:34] Art Bell:  
-zero
+Zero.
 
 [00:58:35] Caller 11 (Joe):  
-zero
+Zero.
 
 [00:58:36] Art Bell:  
-four
+Four.
 
 [00:58:37] Caller 11 (Joe):  
-four
+Four.
 
 [00:58:38] Art Bell:  
-one
+One.
 
 [00:58:39] Caller 11 (Joe):  
 one. Reason why I'm asking for it is because I listen to you all the time, and I'm sending you a letter with a self-addressed stamped envelope. And what I'd like you to do, if it's possible, is send me a picture of you and your wife.
@@ -668,16 +692,28 @@ one. Reason why I'm asking for it is because I listen to you all the time, and I
 Ah, Joe. I'm sorry, I can't do it.
 
 [00:58:56] Caller 11 (Joe):  
-You can't.
+You can't?
 
 [00:58:57] Art Bell:  
-No, I did that. I'll tell you a little story, Joe. I did that about five years ago. Huh. I told one person on the air, just like you, like right now.
+No, I did that. I'll tell you a little story, Joe. I did that about five years ago.
+
+[00:59:04] Caller 11 (Joe):  
+Uh-huh.
+
+[00:59:04] Art Bell:  
+I told one person on the air, just like you, like right now.
 
 [00:59:07] Caller 11 (Joe):  
 Yeah.
 
 [00:59:08] Art Bell:  
-“Okay, sure. Send me a self-addressed stamped envelope.” Joe, I got hundreds, thousands.
+“Okay, sure. Send me a self-addressed stamped envelope.”
+
+[00:59:11] Caller 11 (Joe):  
+Huh.
+
+[00:59:12] Art Bell:  
+Joe, I got hundreds, thousands.
 
 [00:59:15] Caller 11 (Joe):  
 Oh my!
@@ -890,49 +926,61 @@ Yeah.
 Very well made. It's true. There was a time when our bodies were tougher because we were we lived with the elements, and I'm one of those people. I depend on air conditioning. If my air conditioning failed, I'd have to close up the house and go to a motel for a couple of days. Well, it get look it gets to be 115, 116 degrees, and so it must work.
 
 [01:07:50] Caller 14 (Randy):  
-Yeah, absolutely. A couple other things. One, you know, I listened to you on the, two, yeah, Dream World, what the other night,
+Yeah, absolutely. A couple other things. One, you know, I listened to you on the, two, yeah, Dream World, what the other night, right?
 
 [01:08:02] Art Bell:  
-right?
+Dream-
 
 [01:08:02] Caller 14 (Randy):  
-Dream
+And someone-
 
 [01:08:02] Art Bell:  
-Land,
+Dreamland.
 
 [01:08:03] Caller 14 (Randy):  
-Dreamland,
+Dreamland.
 
 [01:08:04] Art Bell:  
-Yeah,
+Dreamland.
 
 [01:08:04] Caller 14 (Randy):  
-Okay. You know, and you just talking about your sister who how she sleepwalk, you know, with this other caller.
+Yeah, okay.
+
+[01:08:05] Art Bell:  
+Yes.
+
+[01:08:06] Caller 14 (Randy):  
+You know, and you just talking about your sister, who- how she sleptwalk, you know, with that-
+
+[01:08:11] Art Bell:  
+Yes.
+
+[01:08:11] Caller 14 (Randy):  
+Other caller?
 
 [01:08:12] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:08:12] Caller 14 (Randy):  
 But you also talked was talking to someone the other night on the thing how you know they were talking about channelers, and you said your sisters claimed to be a channeler.
 
 [01:08:21] Art Bell:  
-I have two two sisters, sir.
+I have two, two sisters, sir.
 
 [01:08:23] Caller 14 (Randy):  
 Oh, two sisters, different ones.
 
 [01:08:24] Art Bell:  
-That's right. I have
+That's right. I have-
 
 [01:08:25] Caller 14 (Randy):  
-Oh, I was thinking, I said maybe sleepwalkers
+Oh, I was thinking, I said maybe sleepwalkers-
 
 [01:08:26] Art Bell:  
-One one one
+One, one, one-
 
 [01:08:27] Caller 14 (Randy):  
-They're not
+They're not-
 
 [01:08:27] Art Bell:  
 One of my sisters is two years younger, and the other is four years younger. The one who is four years younger was the sleepwalker.
