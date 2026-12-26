@@ -4306,7 +4306,7 @@ Yeah.
 [03:07:58] Caller 39 (Nan):  
 And I got pulled over by a black 5.0 and a black Jeep Cherokee, Grant. It was kind of crazy, Art. And they pulled me over, pulled me out of the car, and put me on the ground, handcuffed me. Didn't read me any rights or anything. Asked them what the problem was, and they told me that I fit the description, and went through all this.
 
-And usually, when you get pulled over or or handcuffed or anything like that, you know they'll read you your rights or or give you kind of an idea. But these guys are very you know very stern and-
+And usually, when you get pulled over or handcuffed or anything like that, you know they'll read you your rights or give you kind of an idea. But these guys are very you know very stern and-
 
 [03:08:35] Art Bell:  
 Not when you get pulled over by the black helicopter, please.

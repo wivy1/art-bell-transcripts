@@ -829,7 +829,7 @@ Right. What we find is that is that because this is a clandestine phenomenon, an
 Does it suddenly become darker when you do hypnosis? Do you find?
 
 [01:31:10] David Jacobs:  
-Yeah, sometimes no, sometimes yes, but but but for sure it becomes different. And so and the problem then is that when people stake everything on their conscious memories, there they might be a little bit on thin ice, and they and I just advise people just to be real careful because what you remember is one thing, but if we do, you know, with competent hypnosis, it might turn out not to be exactly as you remember it, and in fact, it might turn out to be a lot stranger, which it usually does.
+Yeah, sometimes no, sometimes yes, but for sure it becomes different. And so and the problem then is that when people stake everything on their conscious memories, there they might be a little bit on thin ice, and they and I just advise people just to be real careful because what you remember is one thing, but if we do, you know, with competent hypnosis, it might turn out not to be exactly as you remember it, and in fact, it might turn out to be a lot stranger, which it usually does.
 
 [01:31:40] Art Bell:  
 Well, with the technological level that human beings have right now, we know enough about genetics to know where that science is going. So then, if your model is that the people that are taking, doing these abductions are far ahead of us in these sciences, which by extension they would be, then the things that they could do with bodily fluids and the other things that are taken, the reproductive organs that are studied, well, there's no limit, is there?
@@ -1315,7 +1315,7 @@ Yeah, you know, I fantasized about what's going to happen in the future and how 
 That's right. Well, that's absolutely right. I just I I hope you're wrong, but I have this. I've always had since I talked to you the very first time. I had this nagging, terrible feeling that you were right. And again, that goes back to the question I asked at the beginning of the half hour. If you really feel you're right, and I can sense you feel that way, even if you're not willing to get out there as strongly as I am, then then what about this screaming from the top of the lungs thing?
 
 [02:19:42] David Jacobs:  
-Right, and and the question then is is I sure I can scream from the top of my lungs, and everybody will think I'm crazy, and all the rest of that stuff. Of course, they think I'm crazy anyway. But but but in the end, the question then is so what? So so if I do scream and people do take cognizance of it and all that, you know, is it too late? I have is has too much happened? Does it really even matter anymore?
+Right, and and the question then is is I sure I can scream from the top of my lungs, and everybody will think I'm crazy, and all the rest of that stuff. Of course, they think I'm crazy anyway. But in the end, the question then is so what? So so if I do scream and people do take cognizance of it and all that, you know, is it too late? I have is has too much happened? Does it really even matter anymore?
 
 [02:20:06] Art Bell:  
 Well, there's the question for you. Let's address that. It's a little more narrow, but it's an interesting question. If that you know you laid down some timelines for us. How frequently it's happening, the way it multiplies, and the number of years that you think it's been going on, based on all of that, is it too too late?

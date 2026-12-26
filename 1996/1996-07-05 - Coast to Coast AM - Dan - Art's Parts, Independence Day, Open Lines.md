@@ -931,7 +931,7 @@ Well, you know that's interesting. That's what my roommate and I discussed. It w
 Sure.
 
 [01:14:23] Caller 7 (Gordon):  
-You know the thing is, if if somebody was to break into your house and then they get caught, I don't think the police are going to care one way or the other if they were there to read you a bedtime story or there to kill you. I think the point is they broke in, and you really give a lot of slack to these people that you know. I mean, it's cool that they dig Bill Clinton, I guess, but you know you got to just learn when to. By the way, it's not the Republicans that put the name gate behind everything; it's the media. Media,
+You know the thing is, if somebody was to break into your house and then they get caught, I don't think the police are going to care one way or the other if they were there to read you a bedtime story or there to kill you. I think the point is they broke in, and you really give a lot of slack to these people that you know. I mean, it's cool that they dig Bill Clinton, I guess, but you know you got to just learn when to. By the way, it's not the Republicans that put the name gate behind everything; it's the media. Media,
 
 [01:14:54] Art Bell:  
 No, that's right.

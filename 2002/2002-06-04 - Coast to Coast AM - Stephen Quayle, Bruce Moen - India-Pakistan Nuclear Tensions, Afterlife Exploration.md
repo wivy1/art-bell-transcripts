@@ -1280,7 +1280,7 @@ It's an interesting world we have right now, and we may not be headed toward thi
 Well, we certainly have had our awareness opened to a number of things that we didn't really know about before, haven't we?
 
 [01:38:15] Art Bell:  
-Yes, yes. But but but as this momentum is underway, there's also this other force that seems to be pressing in very hard right now. That could result in our utter destruction. Yeah. So you think physical destruction? Physical destruction. Yes. Well, which do you think more likely to occur first? The general acceptance of unconditional love as we pass through this cloud, opening it all up for us, or utter destruction?
+Yes, yes. But as this momentum is underway, there's also this other force that seems to be pressing in very hard right now. That could result in our utter destruction. Yeah. So you think physical destruction? Physical destruction. Yes. Well, which do you think more likely to occur first? The general acceptance of unconditional love as we pass through this cloud, opening it all up for us, or utter destruction?
 
 [01:38:48] Bruce Moen:  
 Oh, my strongest desire is that that this process we're going through leads us all to understand that. are all members of the same species, we are all members of the same group, and that nuking each other is counterproductive. My money's on unconditional love.

@@ -958,7 +958,7 @@ Well, they need a story.
 There was no National Enquirer in the truck that day, you know.
 
 [00:48:49] Art Bell:  
-Oh, really? Now, see, that- had I been you, Travis, or or you, Mike, I'd have been really angry about that because the clear implication was you guys were sitting around the truck, yucking it up, drinking some beer or something, and read this story and decided to perpetrate a hoax. That was the clear implication, wasn't it?
+Oh, really? Now, see, that- had I been you, Travis, or you, Mike, I'd have been really angry about that because the clear implication was you guys were sitting around the truck, yucking it up, drinking some beer or something, and read this story and decided to perpetrate a hoax. That was the clear implication, wasn't it?
 
 [00:49:07] Travis Walton:  
 Yeah. Well, you know, that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and threw in a lot of suspicious things that never really even happened.

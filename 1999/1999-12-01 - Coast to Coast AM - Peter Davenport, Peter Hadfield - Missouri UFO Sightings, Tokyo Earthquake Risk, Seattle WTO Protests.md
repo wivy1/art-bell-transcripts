@@ -1636,7 +1636,7 @@ Then there are the peaceful.
 Yeah.
 
 [02:44:38] Caller 12:  
-People, you know, telling the WTO, you know, where where pretty much where they stand and what what they think that should be going on. Do you think that that's that's the way to present a solution to the problem with the WTO or or what?
+People, you know, telling the WTO, you know, where where pretty much where they stand and what what they think that should be going on. Do you think that that's that's the way to present a solution to the problem with the WTO or what?
 
 [02:44:58] Art Bell:  
 Yeah, I think the yes, I do. I think the dissent is absolutely legitimate, with the exception of that tiny percentage. The rest of it is legit, and the crime is that none of the issues are being talked about. It's just coverage of the you know the tiny percentage, and the issues really need to be talked about. We're not going to stop this one-world economy. It's already here, but it really has got to be. I should play that song for you again, dedicating it to the WTO. It's really got to be tempered this this trade discussion with human issues. And right now we just have two groups at complete loggerheads. in Seattle, that's all we've got, and you know it's not going to settle anything. They're going to have to listen. They're going to have to throw up their hands and say, "Okay, let's have a dialogue about this. Include the human elements in what we're doing. I think it's legit. You bet, I think it's legit. East of the Rockies, you're on the air, huh?

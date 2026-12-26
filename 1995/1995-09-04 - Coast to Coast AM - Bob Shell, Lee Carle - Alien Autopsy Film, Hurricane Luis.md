@@ -1593,7 +1593,7 @@ Without naming names, can you give us any idea of the content of those conversat
 [01:35:34] Bob Shell:  
 Well, there's a tremendous amount of interest in this because a lot of the people in various government agencies and government contracting agencies know that something is there. They've heard enough through the pipeline to know that there's something really going on, but they've been kept out of the loop, and they see this as a chance to find out what has been going on all this time.
 
-I'm hoping- if, if the person doesn't get too frightened, I'm hoping to talk to somebody this week who may have actually had hands-on experience with these boxes that were taken from the alien- by aliens.
+I'm hoping- if the person doesn't get too frightened, I'm hoping to talk to somebody this week who may have actually had hands-on experience with these boxes that were taken from the alien- by aliens.
 
 [01:36:19] Art Bell:  
 And again, for the late listeners, some of the film includes photographs of the boxes. You actually saw- did you see that?

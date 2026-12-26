@@ -1318,7 +1318,7 @@ If somebody needs something done, Evelyn, would they be better off trying to lea
 I prefer people to have the knowledge themselves, once gained, they can use it in other areas.
 
 [01:40:34] Art Bell:  
-Well, I hear you saying what you would prefer. I'm just saying that if you want something done, something big in business, or somebody who has wronged you, or you know, it's going to be a major operation of some sort, is this something an amateur really can tackle, or or not?
+Well, I hear you saying what you would prefer. I'm just saying that if you want something done, something big in business, or somebody who has wronged you, or you know, it's going to be a major operation of some sort, is this something an amateur really can tackle, or not?
 
 [01:40:55] Evelyn Paglini:  
 Most amateurs cannot. You will have to seek out a practitioner, and you would have to seek out one that is trustworthy, one that has a background of balance in order to help you or to assist you. I still would recommend that the person learn how to protect themselves or how to learn the magic for themselves. I only because I've heard horror stories. Art

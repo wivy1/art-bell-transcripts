@@ -134,7 +134,7 @@ No other simple explanation.
 I sort of don't. I don't think I believe that George Bush, because he couldn't make the announcement, or because there were leaks, or because we talked about it, or anything else, would change his mind. I don't think I believe that.
 
 [00:10:49] Richard C. Hoagland:  
-Well, let me tell you how the logic might work. If if you're the White House and you're planning to make this major announcement, you don't even want the press discussing legitimately a man mission at this point. You don't want it legitimized. You don't want it. You know, you don't want Dan Rather sitting there with Peter Jennings saying NASA spokesman today said this. You know, you know what I mean. So the way to, I mean, in the past history of politics,
+Well, let me tell you how the logic might work. If you're the White House and you're planning to make this major announcement, you don't even want the press discussing legitimately a man mission at this point. You don't want it legitimized. You don't want it. You know, you don't want Dan Rather sitting there with Peter Jennings saying NASA spokesman today said this. You know, you know what I mean. So the way to, I mean, in the past history of politics,
 
 [00:11:12] Art Bell:  
 So then they're going to stick their heads in the sand,

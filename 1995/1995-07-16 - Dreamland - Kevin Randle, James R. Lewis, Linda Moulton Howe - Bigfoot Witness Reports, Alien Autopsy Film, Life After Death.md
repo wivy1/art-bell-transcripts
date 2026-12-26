@@ -709,7 +709,7 @@ Yeah.
 But how in your studies, what do you conclude?
 
 [00:48:46] James R. Lewis:  
-Well, I've gone and listened to quite a few New Age channels, and whenever I do, I think of this very amusing thing that I heard the Swami say. The Swami said, "If all of these the channel entities are so such highly evolved beings, how come they never seem to be able to speak English right?" And which is which is not to ridicule the whole phenomenon, but but a lot of it is strikes me as very carnival-like, and I and and that's not to say that people can't be mediums or can't be channels for people on the other side because a part of me is inclined to think that that they can.
+Well, I've gone and listened to quite a few New Age channels, and whenever I do, I think of this very amusing thing that I heard the Swami say. The Swami said, "If all of these the channel entities are so such highly evolved beings, how come they never seem to be able to speak English right?" And which is which is not to ridicule the whole phenomenon, but a lot of it is strikes me as very carnival-like, and I and and that's not to say that people can't be mediums or can't be channels for people on the other side because a part of me is inclined to think that that they can.
 
 But when I look at the New Age channeling business, I'm just-I mean, underlying business. I mean, I went and saw this gentleman who claimed to channel. No kidding, dolphins.
 

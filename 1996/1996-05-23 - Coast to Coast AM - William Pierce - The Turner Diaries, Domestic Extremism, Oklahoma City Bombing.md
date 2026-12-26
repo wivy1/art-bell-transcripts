@@ -478,7 +478,7 @@ computers were in the basement of the FBI headquarters, and so that's why they p
 Actually, almost a Unabomber kind of message, really.
 
 [00:51:28] William Pierce:  
-Well, I guess it depends upon how you look at it. I think that the Unabomber was not trying to stop any particular program or something. I think maybe he was just trying to say, "Hey, I'm here. I've got some real concerns. Listen to me." But I don't think that he hoped to stop some of these industrial programs he saw as life-threatening by killing some forestry official or some professor at a university or or what have you.
+Well, I guess it depends upon how you look at it. I think that the Unabomber was not trying to stop any particular program or something. I think maybe he was just trying to say, "Hey, I'm here. I've got some real concerns. Listen to me." But I don't think that he hoped to stop some of these industrial programs he saw as life-threatening by killing some forestry official or some professor at a university or what have you.
 
 [00:52:00] Art Bell:  
 All right, Timothy McVeigh. For a second aside, how do you feel about the fact that your book has been embraced as sort of a bible of the extreme right? Is that upsetting to you? Pleasing to you? How do you feel about that?

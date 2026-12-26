@@ -839,7 +839,7 @@ That's correct.
 I didn't know that. That's all right. I'll understand that because I would like to correspond or to be in contact with you, if I may. And I suppose I'll find it some in California. I'll better find you.
 
 [01:18:38] Edward A. Dames:  
-I'll make that connection, and Art will be our middleman. I was going to ask you that perhaps we could corroborate in the future, or is there a case that an exorcist case in the past that you found intractable or or or irresolvable that perhaps my company could turn its attention to?
+I'll make that connection, and Art will be our middleman. I was going to ask you that perhaps we could corroborate in the future, or is there a case that an exorcist case in the past that you found intractable or irresolvable that perhaps my company could turn its attention to?
 
 [01:19:03] Malachi Martin:  
 There, there, there, there may well be, and I think we should talk about that between the two of us outside of the

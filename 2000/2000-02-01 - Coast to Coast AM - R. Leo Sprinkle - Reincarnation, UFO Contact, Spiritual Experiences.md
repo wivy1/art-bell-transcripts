@@ -266,7 +266,7 @@ Have a sense of time when, when.
 Yes, everything,
 
 [00:34:03] R. Leo Sprinkle:  
-I mean, future or past or or present.
+I mean, future or past or present.
 
 [00:34:06] Art Bell:  
 Ah, it's in different times, but that's all. It's like I'm dropped into it, wherever it is, whenever it is. I'm dropped into it, and everything is as it should be.
@@ -338,7 +338,7 @@ Yes, I've seen the TV announcement. I haven't seen the program.
 Right. Is there a barrier, in your opinion, between the living and between those who have passed away? Is there a period of time between lives, a period of time when one might be on what we call the other side, or in some great celestial waiting room of souls, or something like that? In other words, the nature, I guess, of this multiple life thing.
 
 [00:41:39] R. Leo Sprinkle:  
-Yes, there seems to be a lot of evidence to support that. I was thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called "Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or or perspective than what we have in our generally day-to-day human life.
+Yes, there seems to be a lot of evidence to support that. I was thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called "Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or perspective than what we have in our generally day-to-day human life.
 
 [00:43:08] Art Bell:  
 There are people who claim that they have some knowledge or contact on the other side. Have you looked into these people?

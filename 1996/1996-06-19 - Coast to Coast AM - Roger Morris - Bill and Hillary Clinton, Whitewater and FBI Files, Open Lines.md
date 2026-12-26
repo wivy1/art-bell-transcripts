@@ -825,7 +825,7 @@ I see.
 Well, you asked, what is it going to take for him to get out of this?
 
 [01:37:36] Caller 13 (Mark):  
-Yes, and another question: If if all these allegations and these accusations were wrong about him, what would America think of Bill Clinton? Then, would they support him?
+Yes, and another question: If all these allegations and these accusations were wrong about him, what would America think of Bill Clinton? Then, would they support him?
 
 [01:37:51] Art Bell:  
 I would rather think so. Yes. Thank you very much. In other words, the economy is rolling along on a fairly even keel. The market's up. Interest rates are not outrageous; they remain low. Jobs, though people complain and worry, are fairly plentiful. So I would think yes, minus the kind of scandals that are developing, plural certainly. Bill Clinton would be an easy ride into the White House. I still believe he will win. But like Mr. Morris, I think shortly after the election there is going to be quite a ride. West of the Rockies, you're on the air. Hello. Hello there. No, you're not. Wildcard line, you're on the air. Good morning.

@@ -908,7 +908,7 @@ Very good question.
 Will they be encumbered?
 
 [01:27:48] Dr. Brian O'Leary:  
-Protected by the patent system, but unfortunately, the patent system has been very biased against these kinds of developments in this country. So it's been extremely difficult to successfully consummate a patent in this field in this country and not run the risk of either having your device confiscated by the Department of Defense, such as what happened with Adam Trombley, or or or to have your the patent law make it such that a big boy could buy you out, make a minor modification, and then run with the money. Sure. That's part of what's happening here. Is that there's a lot of greed and competitiveness, and that's bottling up the system. It's like there's a big log jam here. All right. bringing forward free energy, whereas Japan is moving right ahead with it.
+Protected by the patent system, but unfortunately, the patent system has been very biased against these kinds of developments in this country. So it's been extremely difficult to successfully consummate a patent in this field in this country and not run the risk of either having your device confiscated by the Department of Defense, such as what happened with Adam Trombley, or to have your the patent law make it such that a big boy could buy you out, make a minor modification, and then run with the money. Sure. That's part of what's happening here. Is that there's a lot of greed and competitiveness, and that's bottling up the system. It's like there's a big log jam here. All right. bringing forward free energy, whereas Japan is moving right ahead with it.
 
 [01:28:33] Art Bell:  
 You know, that's a good and bad answer. West of the Rockies, you're on the air with Doctor O'Leary. Hello.

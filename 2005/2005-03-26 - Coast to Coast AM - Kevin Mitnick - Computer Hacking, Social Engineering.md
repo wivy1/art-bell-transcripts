@@ -1745,7 +1745,7 @@ P. And now that's like like after the fact checking. What it does is it scans th
 Better later than never,
 
 [02:05:17] Kevin Mitnick:  
-Right? But then there's another utility that I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
+Right? But then there's another utility that I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
 
 [02:05:41] Art Bell:  
 And one obvious giant sign to any user would be that their computer starts sort of getting sluggish and slower and slower and slower, and you might not even notice it as these data miners dig in and they're using more and more packets. And even if it's all fairly benign and is being used for ad marketing or whatever. It still slows down your computer,

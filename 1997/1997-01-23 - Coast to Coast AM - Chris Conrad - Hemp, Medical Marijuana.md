@@ -1181,7 +1181,7 @@ All right. Hi. Hi. How you doing? Fine. Why don't we look at the big picture, Ar
 Well, we've been talking about that.
 
 [02:01:49] Caller 10:  
-You know, I mean, if if if they legalize just the hemp part, the commercial use of it, it would mess up the whole economy. You know, Dow Jones, all you know, all that.
+You know, I mean, if they legalize just the hemp part, the commercial use of it, it would mess up the whole economy. You know, Dow Jones, all you know, all that.
 
 [02:02:01] Art Bell:  
 Well, all right, that's a good question, Chris. What about that? The impact on our economy? Forget the marijuana part of it, but just the industrial use part of it. What would that do to our economy and to existing corporations?

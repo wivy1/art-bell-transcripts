@@ -1135,7 +1135,7 @@ You know, it's funny. I never, other than the Christopher Walken series of movie
 Secret covenants.
 
 [01:08:18] Art Bell:  
-Yeah, covenant, but but but nothing so direct as a man in a suit offering you a better life. But you're saying that really happened, now.
+Yeah, covenant, but nothing so direct as a man in a suit offering you a better life. But you're saying that really happened, now.
 
 [01:08:27] Kathleen A. Keating:  
 That's what this woman said, and the reason I guess that he could not enter into the house was because her soul was with God at that point. She was in a state of grace, and he couldn't get into the house if he tried. Apparently, she was being protected by the good side.
@@ -1299,7 +1299,7 @@ Did you recognize who he was?
 Yes, I did. Yes, I did.
 
 [01:20:21] Art Bell:  
-I mean, did you recognize? In other words, you knew you this was the Antichrist. But did when I say recognize who he was, I mean actually recognize the person, so as to be able to name that a name, if if if you were allowed to.
+I mean, did you recognize? In other words, you knew you this was the Antichrist. But did when I say recognize who he was, I mean actually recognize the person, so as to be able to name that a name, if you were allowed to.
 
 [01:20:38] Kathleen A. Keating:  
 Let me just say that I recognized him as the person who people have said is the Antichrist. I have seen pictures of him, and I think more than that, I think my soul recognized him. I don't know how else to describe it. I think it it was a core feeling that you get, and it wasn't a good feeling. There is power there in that man. Strange power, and I, you're not immune to it. And when you see it face to face like that, there's no way to describe it.

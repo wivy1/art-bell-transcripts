@@ -1177,7 +1177,7 @@ Well, I have pretty strong feelings on this, and again, I don't want to sound li
 
 However, I've got to say that there are a lot of things in psychology and psychiatry that are mislabeled. A lot of the schizophrenia and psychosis, other forms of psychosis, including, of course, multiple personality, I think speaks more to possession and spiritual problems than to something, quote, psychological, unquote. And I think that calling it a psychological term like schizophrenia is a smokescreen that prevents us from solving the problem.
 
-If we would look at the spiritual roots of a lot of the problems in our society, whether it's drug use or or crime or whatever, then I think we could make real progress. And the same with somebody who is, quote, mentally ill, unquote.
+If we would look at the spiritual roots of a lot of the problems in our society, whether it's drug use or crime or whatever, then I think we could make real progress. And the same with somebody who is, quote, mentally ill, unquote.
 
 [01:48:38] Art Bell:  
 Therefore, Michael, what is a psychiatrist doing?
@@ -1205,7 +1205,7 @@ Yeah, it's a good question. What is it now? 1.5 or 6 million abortions a year, M
 
 But I'll tell you, I mean, you get this constantly through these Marian apparitions, and the most credible ones. If we don't stop this blood practice, which is really nearly a blood sacrifice, unknowingly, it's an unknowing blood sacrifice. If we don't stop this practice, then I think you can expect some truly, truly major events to happen, including in Western Europe, with a natural event, and in the former republics of the Soviet Union, with warfare and natural disasters.
 
-Here in America, we're starting to see with Hurricane Andrew, with these bizarre storms that have hit the East Coast. We're always hearing "storm of the century," "storm of the century." It's true. California earlier this week, "storm of the century" geographically, with so many counties involved. How many storms of the century do we need? Holland, Holland, which is one of the most liberal countries on earth, just was flooded out. I mean, we're constantly hearing about the Mississippi flooding, or the Rhine flooding, or, or like I said, the earthquake in Colombia, or volcanoes and so forth.
+Here in America, we're starting to see with Hurricane Andrew, with these bizarre storms that have hit the East Coast. We're always hearing "storm of the century," "storm of the century." It's true. California earlier this week, "storm of the century" geographically, with so many counties involved. How many storms of the century do we need? Holland, Holland, which is one of the most liberal countries on earth, just was flooded out. I mean, we're constantly hearing about the Mississippi flooding, or the Rhine flooding, or like I said, the earthquake in Colombia, or volcanoes and so forth.
 
 When are we going to wake up and realize that something is fundamentally wrong, and that these events are going to increase in frequency and intensity until we wake up? And if we don't wake up, then we're going to see something of global proportions. We're going to see some type of nearly cosmic event.
 

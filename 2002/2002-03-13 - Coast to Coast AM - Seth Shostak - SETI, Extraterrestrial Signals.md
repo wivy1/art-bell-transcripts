@@ -408,7 +408,7 @@ But the kind of tail that you would need as a human to actually be a stabilizing
 Yeah, and different raptors have like the accipiters have a real long tail because they're forest dwelling raptors and so they need to negotiate through the trees.
 
 [00:39:20] Art Bell:  
-Well, all right. If if if you could get wings that would allow flight, would you be willing to go for a tail?
+Well, all right. If you could get wings that would allow flight, would you be willing to go for a tail?
 
 [00:39:27] Caller 7 (Monteen):  
 Hell yeah.

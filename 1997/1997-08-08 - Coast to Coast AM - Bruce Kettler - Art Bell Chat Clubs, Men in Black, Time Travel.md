@@ -2828,7 +2828,7 @@ which is German for warrior.
 Why did they consider, consider you to be a warrior? Because of your size?
 
 [02:11:03] Caller 20 (Christopher):  
-Well, I found without able to speak a language, not knowing where I was, disoriented. I no skills to speak of. Completely disoriented, I found myself in a situation where I was a slave, and the only skill, the markable skill I had at the time, was was my skills as a fighter. They certainly didn't understand like concepts of current day martial arts or or boxing.
+Well, I found without able to speak a language, not knowing where I was, disoriented. I no skills to speak of. Completely disoriented, I found myself in a situation where I was a slave, and the only skill, the markable skill I had at the time, was was my skills as a fighter. They certainly didn't understand like concepts of current day martial arts or boxing.
 
 [02:11:38] Art Bell:  
 So, in other words, to make a living, you had to beat people up.

@@ -287,7 +287,7 @@ That's right.
 As defects all their life.
 
 [00:28:05] Caller 3:  
-That's right, because because that, and I'm not saying it's 100, but but but mutations happen all the time, and the reason they're not more more common is because often the DNA catches the mistake and corrects it.
+That's right, because because that, and I'm not saying it's 100, but mutations happen all the time, and the reason they're not more more common is because often the DNA catches the mistake and corrects it.
 
 [00:28:19] Art Bell:  
 Well, what what where where would you doc where would you document a genetic improvement?

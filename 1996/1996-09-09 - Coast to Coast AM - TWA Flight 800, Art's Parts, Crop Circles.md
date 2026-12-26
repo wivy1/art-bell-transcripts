@@ -1977,7 +1977,7 @@ Oh.
 They're not telling. They're not telling us the whole story.
 
 [01:59:53] Caller 25:  
-Let me ask you: if if there are men that are suspicious, why don't they put out some composite sketches where you know they could help with you know witnesses identifying?
+Let me ask you: if there are men that are suspicious, why don't they put out some composite sketches where you know they could help with you know witnesses identifying?
 
 [02:00:02] Art Bell:  
 Well, I think the answer is they don't have they haven't gotten to that stage. Thank you. They don't have anybody like that, or they would have certainly done so by now. Or at least one would hope they would have done so by now. Wildcard line, you're on the air. Hi.

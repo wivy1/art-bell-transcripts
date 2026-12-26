@@ -41,7 +41,7 @@ Well, you know, it was very interesting because when I first heard it, I, the th
 How? First of all, how much confidence do you now have that the story is true? I mean, I listen to various talk shows, and on a lot of them, people are so shocked they're calling in and saying it's a hoax.
 
 [00:11:06] Kevin FitzGerald:  
-Well, you know, that's that's you always want to see something like this repeated, especially by another lab. Now, my guess is as soon as the story broke, because when the story broke, they told them a little bit about how it had been done, and I'm sure as soon as that happened, there were places around the world where people who had been working on this thing said, "This is the way we're going to go," and we've got to change direction here and try this technique or try this pattern of of techniques. And so, I wouldn't be surprised to hear within a few months if it has been repeated or not. People, if if they're not able to repeat it, people are going to start questioning. Now, when you look at the data itself, though, that was presented in this paper, they show everybody is familiar. Most people are familiar these days with the concept of DNA fingerprinting. A lot of the trials have given us that general knowledge, and they have DNA fingerprinted this young lamb. And when you look at the DNA fingerprint, it is exactly the same as the donor, the lamb, the sheep, excuse me, that donated the cell. So I mean that that in itself is pretty compelling evidence.
+Well, you know, that's that's you always want to see something like this repeated, especially by another lab. Now, my guess is as soon as the story broke, because when the story broke, they told them a little bit about how it had been done, and I'm sure as soon as that happened, there were places around the world where people who had been working on this thing said, "This is the way we're going to go," and we've got to change direction here and try this technique or try this pattern of of techniques. And so, I wouldn't be surprised to hear within a few months if it has been repeated or not. People, if they're not able to repeat it, people are going to start questioning. Now, when you look at the data itself, though, that was presented in this paper, they show everybody is familiar. Most people are familiar these days with the concept of DNA fingerprinting. A lot of the trials have given us that general knowledge, and they have DNA fingerprinted this young lamb. And when you look at the DNA fingerprint, it is exactly the same as the donor, the lamb, the sheep, excuse me, that donated the cell. So I mean that that in itself is pretty compelling evidence.
 
 [00:12:27] Art Bell:  
 Hard evidence.
@@ -427,7 +427,7 @@ Yeah. All right, You're right. We have a responsibility as Christians to use thi
 [00:58:29] Kevin FitzGerald:  
 Right.
 
-I mean, of course, we've all heard those sort of scenarios, you know, in the futuristic literature and whatnot. The difficulty with that is a difficulty that even cloning animals is going to bring to the fore, and that is when you clone any individual, as I've mentioned, what you're getting is sort of a delayed identical twin. Well, whatever susceptibilities that particular animal or or person would have to disease or a particular susceptibility to weakness within an environmental situation or whatever, you are going to multiply that. So if you went and tried to clone an entire army, what you would get actually an army, or people who may you may look at and say, "Gosh, look at they're all you know the same super build and everything like that." But they all have the same weaknesses genetically. They'll all have the same weaknesses. So of course, if I, if you're coming up against me, and I'm on the other side, and I'm saying I'm sending against you a my army, which has got just the whole mishmash of everybody from my population in it, I'm going to target
+I mean, of course, we've all heard those sort of scenarios, you know, in the futuristic literature and whatnot. The difficulty with that is a difficulty that even cloning animals is going to bring to the fore, and that is when you clone any individual, as I've mentioned, what you're getting is sort of a delayed identical twin. Well, whatever susceptibilities that particular animal or person would have to disease or a particular susceptibility to weakness within an environmental situation or whatever, you are going to multiply that. So if you went and tried to clone an entire army, what you would get actually an army, or people who may you may look at and say, "Gosh, look at they're all you know the same super build and everything like that." But they all have the same weaknesses genetically. They'll all have the same weaknesses. So of course, if I, if you're coming up against me, and I'm on the other side, and I'm saying I'm sending against you a my army, which has got just the whole mishmash of everybody from my population in it, I'm going to target
 
 [00:59:46] Art Bell:  
 The weakness.
@@ -1566,7 +1566,7 @@ Right.
 Why don't they just put their special phone on the internet? You know.
 
 [02:45:18] Art Bell:  
-Well, I would think actually that could be done, and thank you. And maybe somebody will do that. I would. I think that could be done, but why couldn't you just as easily, if if if in effect it's converting the spoken word to something that a person who is deaf can read, you could do that from the radio as well, or from a satellite feed, or from anything else. You wouldn't need the internet. That would be but one source. East of the Rockies, you're on the air. Hi.
+Well, I would think actually that could be done, and thank you. And maybe somebody will do that. I would. I think that could be done, but why couldn't you just as easily, if in effect it's converting the spoken word to something that a person who is deaf can read, you could do that from the radio as well, or from a satellite feed, or from anything else. You wouldn't need the internet. That would be but one source. East of the Rockies, you're on the air. Hi.
 
 [02:45:54] Caller 16 (John):  
 Yes, sir. This is John in Peoria.
@@ -1914,7 +1914,7 @@ Well, he may already be there.
 Yeah.
 
 [03:00:12] Art Bell:  
-You know. I mean, if if if what he said about the way this got resolved is true, then the taxpayers are sponsoring Mel's comfortable retirement to a small Australian town, probably unnamed.
+You know. I mean, if what he said about the way this got resolved is true, then the taxpayers are sponsoring Mel's comfortable retirement to a small Australian town, probably unnamed.
 
 [03:00:24] Caller 23 (Bill):  
 Well, you know, I bet you P. T. Barnum is smiling down from the great beyond someplace on the Art Bell show and the story of Mel and his hole.

@@ -736,7 +736,7 @@ And then she stopped and folded her hands thoughtfully. And later, a few weeks a
 Well, if something like that wouldn't change your life forevermore, I cannot think of anything that would.
 
 [01:14:36] John Hogue:  
-Well, and what I try to do in applying it to this book is that taking the personal experience to the impersonal, to the collective. If, if, if the prophets are indicating that all humanity is going to have a brush with sudden death in the coming decades on a collective level, a global level, hopefully we can use that as the same shock to change the way we live.
+Well, and what I try to do in applying it to this book is that taking the personal experience to the impersonal, to the collective. If the prophets are indicating that all humanity is going to have a brush with sudden death in the coming decades on a collective level, a global level, hopefully we can use that as the same shock to change the way we live.
 
 [01:15:01] Art Bell:  
 Maybe it will take that, and one can only wonder about the form it will take. Look, I've got several several questions, so we've got to try to run through them quickly and then get the lines open at the top of the hour. Right. All right.
@@ -2428,7 +2428,7 @@ By 700 years from now, we will be- the whole world will be an enlightened paradi
 I see at the bottom of each one of those cycles you're talking about. I see one of those doors.
 
 [03:18:17] John Hogue:  
-Oh, yes! Oh, absolutely! I mean, there is a choice for extinction or, or to continue. Definitely, it's almost like if it's a person who's like kind of the Peter Pan syndrome. You know, the human race is like a person- can be described as like a person who's never really wanted to grow up, and now is facing the issues of adulthood, and on some level reaches a crisis where they either go, “I'm going to commit suicide,” or “I'm going to grow up and, and deal with my problems.”
+Oh, yes! Oh, absolutely! I mean, there is a choice for extinction or to continue. Definitely, it's almost like if it's a person who's like kind of the Peter Pan syndrome. You know, the human race is like a person- can be described as like a person who's never really wanted to grow up, and now is facing the issues of adulthood, and on some level reaches a crisis where they either go, “I'm going to commit suicide,” or “I'm going to grow up and, and deal with my problems.”
 
 And I think on the collective level, the human race is really looking like that Peter Pan, going, “Well, you know, I could always be divided against myself and fight my little wars and abuse the Earth, but now, now I've become so big on this planet, and that the world has become small in comparison to my bigness and my power. And now I'm poised to destroy myself if I just keep going down the road I've been going.” And we may destroy civilization. That is an option, but I think it's going to be a personal choice of each human being on the planet to say, “Well, do I want to say yes to change and growing, or do I want to hold on to stuff that's fossilized about my life?”
 

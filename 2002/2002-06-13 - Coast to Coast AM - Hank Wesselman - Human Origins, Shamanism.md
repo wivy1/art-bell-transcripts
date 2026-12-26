@@ -295,7 +295,7 @@ I heard her say the Zetans, Zetans.
 Zeta Reticuli, the aliens from that planet system.
 
 [00:28:28] Caller 3 (Paul):  
-Like physically or or channeled.
+Like physically or channeled.
 
 [00:28:30] Art Bell:  
 Physically.

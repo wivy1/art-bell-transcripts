@@ -3159,7 +3159,7 @@ Out.
 So it'd be very simple. We just well,
 
 [03:05:53] Caller 53 (Brian):  
-It depends too on whether you're Canadians from Newfoundland, from Quebec, or from British Columbia, because a lot of people from British Columbia sound like people from Oregon or or Washington.
+It depends too on whether you're Canadians from Newfoundland, from Quebec, or from British Columbia, because a lot of people from British Columbia sound like people from Oregon or Washington.
 
 [03:06:02] Art Bell:  
 Like that, that's true.

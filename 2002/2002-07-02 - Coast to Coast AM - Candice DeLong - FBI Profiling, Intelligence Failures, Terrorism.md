@@ -865,7 +865,7 @@ There are three things that I think are are very much contribute to the problem 
 Yes,
 
 [01:30:39] Candice DeLong:  
-I mentioned I was a nurse for almost a decade. I specialized in psychiatry most of my career, and I did spend some time in substance abuse. After about six or seven years, I wanted to be head nurse, and I applied for a position in psychiatry when one became available. It's the only position, and the hospital was one of the largest private hospitals in the world in Chicago. If if there had been an opening in pediatrics for head nurse, they wouldn't have even taken my application. They would have said, "Candice, you're a psych nurse. You don't know anything about peds. Take your application, go away." And that's how it is, I think, in most other fields. Now, let's say somebody wants to be an FBI supervisor, and there's an opening on a drug desk. That's what they call them, a desk.
+I mentioned I was a nurse for almost a decade. I specialized in psychiatry most of my career, and I did spend some time in substance abuse. After about six or seven years, I wanted to be head nurse, and I applied for a position in psychiatry when one became available. It's the only position, and the hospital was one of the largest private hospitals in the world in Chicago. If there had been an opening in pediatrics for head nurse, they wouldn't have even taken my application. They would have said, "Candice, you're a psych nurse. You don't know anything about peds. Take your application, go away." And that's how it is, I think, in most other fields. Now, let's say somebody wants to be an FBI supervisor, and there's an opening on a drug desk. That's what they call them, a desk.
 
 [01:31:29] Art Bell:  
 Right.

@@ -140,7 +140,7 @@ Yes,
 They were promised all kinds of things. They've gotten nothing, and you know there's nothing to give. I mean, we're last year we had a surplus of over $4 trillion. We're now we we now have a deficit of zero zip nothing. Where is the money going to come from? Nevada's going to get nothing for this, and that's why we shouldn't get nuclear waste.
 
 [00:19:04] Art Bell:  
-So you don't you you don't even entertain that discussion. If if if all finally became lost, would you at that point work for Nevada to receive something for what it has to what it's going to be put through?
+So you don't you you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to what it's going to be put through?
 
 [00:19:17] Harry Reid:  
 I'm a realist, and my realism tells me there is nothing there. What there's nothing to give us. Well, why why in the world would would who would give it to us? I mean, the president already has told us how he feels about Nevada. You know, he he's got problems with education and all kinds of things. He's not going to give any money for Nevada. We get. I mean, it just is a question without an answer that makes any sense. The answer is
@@ -2242,7 +2242,7 @@ Yes,
 They were promised all kinds of things. They've gotten nothing, and you know there's nothing to give. I mean, we're last year we had a surplus of over $4 trillion. We're now we we now have a deficit of zero zip nothing. Where is the money going to come from? Nevada's going to get nothing for this, and that's why we shouldn't get nuclear waste.
 
 [02:22:07] Art Bell:  
-So you don't you you don't even entertain that discussion. If if if all finally became lost, would you at that point work for Nevada to receive something for what it has to what is going to be put through?
+So you don't you you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to what is going to be put through?
 
 [02:22:20] Harry Reid:  
 I'm a realist, and my realism tells me there is nothing there. What there's nothing to give us. What why why in the world would would who would give it to us? I mean, the president already has told us how he feels about Nevada. You know, he he's got problems with education and all kinds of things. He's not going to give any money for Nevada. We get. I mean, it just is a question without an answer that makes any sense. The answer is

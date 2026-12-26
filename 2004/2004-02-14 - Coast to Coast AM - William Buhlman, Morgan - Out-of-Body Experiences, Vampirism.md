@@ -432,7 +432,7 @@ Okay.
 There have been vampires who have gotten in trouble with the law, and that's why we're very careful.
 
 [00:17:29] Art Bell:  
-Do vampires more than not have families, or or not?
+Do vampires more than not have families, or not?
 
 [00:17:33] Morgan:  
 Yes.

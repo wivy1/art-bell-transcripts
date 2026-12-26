@@ -957,7 +957,7 @@ Certainly, certainly, some of these people are willing to die for their cause. Y
 Vectoring martyrs. That's a terrible phrase and a terrible thought. So, you know, with that with those things in mind, and I don't see how you cannot have them in mind. Shouldn't there be United Nations forces surrounding this area, preventing people from getting in?
 
 [01:34:04] Ronald Klatz:  
-Well, I don't know that you really can prevent people because they don't know where the viruses is. It would be nice if if if the virus was confined to a nice, clean, small area, but it's already around in several countries. It's in Angola and in several surrounding countries as well. So it's not that nice and neat a deal, and that's really the problem.
+Well, I don't know that you really can prevent people because they don't know where the viruses is. It would be nice if the virus was confined to a nice, clean, small area, but it's already around in several countries. It's in Angola and in several surrounding countries as well. So it's not that nice and neat a deal, and that's really the problem.
 
 [01:34:34] Art Bell:  
 Well, if people who can write novels think about these things, and talk hosts can think about these things, I imagine these inventive terrorists have thought of it long ago. So we may face something like this in the very near future.

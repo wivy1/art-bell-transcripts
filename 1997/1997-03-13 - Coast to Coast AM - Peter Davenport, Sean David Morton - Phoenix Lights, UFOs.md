@@ -810,7 +810,7 @@ And if the electromagnetic polar shift does occur, that what will happen is, and
 Are some very bright timelines inevitable, unavoidable, absolute?
 
 [01:23:58] Sean David Morton:  
-Yes. I think that I think the global consciousness is inevitable, absolute. I think that the the right now, the antichrist character that Nostradamus talks about, you know, quite so much in his quatrains. I don't see anything diffusing that. Some some grand Islamic leader that eventually links Iran and Iraq and those two countries then coming together, then forming the Islamic Jihad, the entire Islamic Republic. The timeline we're on is we'll see the rise of Islam and the eventual destruction, or should I say, decay of the Western nations, specifically Europe. And I do still think that there's going to be a major, major global conflict between the Islamic nations and the United States. We haven't done anything to avert that timeline. If if if anything, we're the Clinton administration and the Israelis are just exacerbating it.
+Yes. I think that I think the global consciousness is inevitable, absolute. I think that the the right now, the antichrist character that Nostradamus talks about, you know, quite so much in his quatrains. I don't see anything diffusing that. Some some grand Islamic leader that eventually links Iran and Iraq and those two countries then coming together, then forming the Islamic Jihad, the entire Islamic Republic. The timeline we're on is we'll see the rise of Islam and the eventual destruction, or should I say, decay of the Western nations, specifically Europe. And I do still think that there's going to be a major, major global conflict between the Islamic nations and the United States. We haven't done anything to avert that timeline. If anything, we're the Clinton administration and the Israelis are just exacerbating it.
 
 [01:24:51] Art Bell:  
 And I understand. All right, stay right where you are, Sean David Morton is my guest. Intrigued? Yeah, I bet. Stay right where you are. We will be back. This is CBC.
@@ -891,7 +891,7 @@ Jokingly said that in the in the newsletter on March 29th of '96 that we get to 
 No, speaker of the house.
 
 [01:38:24] Sean David Morton:  
-Of the speaker of the house, so it is Newt Gingrich. The second aspect of this is is that if if Clinton does in fact step down and Gore steps up, it has been my prediction for many years that it would be Jay Rockefeller who would then become the vice president of the United States, and then something would then happen to Gore and Jay Rockefeller. Then, under the influence of Laurance Rockefeller, would then have something to do with the federal bankruptcy, and that bankruptcy would then consolidate the Rockefellers' power over the United States, Canada, and South America, which has a lot to do with the new currency.
+Of the speaker of the house, so it is Newt Gingrich. The second aspect of this is is that if Clinton does in fact step down and Gore steps up, it has been my prediction for many years that it would be Jay Rockefeller who would then become the vice president of the United States, and then something would then happen to Gore and Jay Rockefeller. Then, under the influence of Laurance Rockefeller, would then have something to do with the federal bankruptcy, and that bankruptcy would then consolidate the Rockefellers' power over the United States, Canada, and South America, which has a lot to do with the new currency.
 
 [01:38:58] Art Bell:  
 So you see a gigantic financial crisis ahead?

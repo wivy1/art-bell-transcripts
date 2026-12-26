@@ -2444,7 +2444,7 @@ They could look like bugs.
 Yes, but why? Why are all the stories they say they look like humans?
 
 [03:22:46] Art Bell:  
-I don't know. I mean, if if if there was an alien bug, you'd probably step on it, wouldn't even know about it, huh? Maybe. Maybe is right. So you recognize what your mind has a reference for, and that's a humanoid figure.
+I don't know. I mean, if there was an alien bug, you'd probably step on it, wouldn't even know about it, huh? Maybe. Maybe is right. So you recognize what your mind has a reference for, and that's a humanoid figure.
 
 [03:23:00] Caller 18:  
 Yes, I'm. I'm. I'm saying that's that. That that shouldn't be true, is what I'm saying.

@@ -5418,7 +5418,7 @@ Ammo? Huh? Yep. That's a good field.
 I build the munitions that go on the airplanes.
 
 [03:25:50] Art Bell:  
-You actually build the munitions, or, or what?
+You actually build the munitions, or what?
 
 [03:25:54] Caller 75 (Heavy Barrel):  
 Well, they come in different components and stuff, and we assemble them.

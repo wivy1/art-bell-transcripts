@@ -43,7 +43,7 @@ Even admiring yourself. My God, I look good here. Look at me.
 Yeah. If you will, so I just, you know, just happened to look down at my face and, you know, my shoulders and everything. I was wiping my shoulders and everything off with my towel, and just happened to look back up in the mirror, and I wasn't looking at myself.
 
 [00:22:14] Art Bell:  
-What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. Holy moly! Was it a previous image or or what?
+What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. Holy moly! Was it a previous image or what?
 
 [00:22:36] Caller 1 (Sandy):  
 I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, was that a you know been?"
@@ -2121,7 +2121,7 @@ Huh.
 And then I started thinking about just trying to see it on my own.
 
 [02:17:40] Art Bell:  
-Yeah, but you see, if if if this is some little tunnel into infinity, infinity may traverse time, and it may well be that you were seeing yourself old.
+Yeah, but you see, if this is some little tunnel into infinity, infinity may traverse time, and it may well be that you were seeing yourself old.
 
 [02:17:53] Caller 26:  
 Yeah, it looked exactly like me, except with long, you know, the same type of hair I have, but with you know, it was gray and old and, but anyway, the rest of the story is that I started trying to do it on my own without it being an accident.

@@ -1031,7 +1031,7 @@ Sure.
 So that these paths will move along parallelly, and I can't overemphasize that enough because there's always a lot of discussion about machines being smarter than us. But in fact, it may go along in parallel that humans will become enhanced at similar rates that machines become intelligent, and hopefully, this may lead us to a place where the machines don't have to look at us and say, "Why are they contravening their own rules all the time?" So, the way to combat this very serious problem and this potential that you have brought up, these evil things occurring, is to look at ways that we can also enhance ourselves as humans, and we can move into a new era. And one of the things I say in the book over and over again is, I certainly don't have the answers, but it's time we started asking the right questions. And there is a chapter in the book called "The Right Questions."
 
 [02:26:36] Art Bell:  
-Well, one of the right questions would be, in your view, if if if Al Qaeda had in their hands something that should they release it would kill all the Caucasians in the world, would they release it?
+Well, one of the right questions would be, in your view, if Al Qaeda had in their hands something that should they release it would kill all the Caucasians in the world, would they release it?
 
 [02:26:52] Douglas Mulhall:  
 Release it. Or.

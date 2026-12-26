@@ -1508,7 +1508,7 @@ Well, it's a name that people can relate to, and I understand the idea of public
 It is what it is.
 
 [01:17:31] Bruce Goldberg:  
-It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if if if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is the label, and you? Well,
+It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is the label, and you? Well,
 
 [01:18:00] Art Bell:  
 Good enough. All right, East of the Rockies. You're on the air with Dr. Bruce Goldberg. Where are you calling from, please?

@@ -761,7 +761,7 @@ Effective radiated power.
 Right, that's right, exactly right.
 
 [00:55:16] Art Bell:  
-Wow, that is really impressive. So if if if you were to put a serious transmitter up with oh I don't know about a hundred thousand watts say, you would have a really strong signal, wouldn't you?
+Wow, that is really impressive. So if you were to put a serious transmitter up with oh I don't know about a hundred thousand watts say, you would have a really strong signal, wouldn't you?
 
 [00:55:32] Seth Shostak:  
 Well, that'd be the equivalent of 10 billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
@@ -1691,7 +1691,7 @@ If you could marshal that kind of energy, yes, I think you could. And so the que
 Oh, not necessarily, not yet. You never know when that signal might arrive. In other words, if they could send the signal, and there's still lots of targets out there, and it doesn't mean they've gotten around all the targets yet.
 
 [01:55:22] Seth Shostak:  
-Well, that's true. That may be. But the thing is to see that the problem is only that if you say, "Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or or did something, or put a big shell around a lot of stars.
+Well, that's true. That may be. But the thing is to see that the problem is only that if you say, "Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or did something, or put a big shell around a lot of stars.
 
 [01:55:44] Art Bell:  
 Yes.
@@ -2144,7 +2144,7 @@ Did I get the question right?
 Absolutely.
 
 [02:23:50] Seth Shostak:  
-Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
+Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from a hundred light years away, or other numbers on your side?

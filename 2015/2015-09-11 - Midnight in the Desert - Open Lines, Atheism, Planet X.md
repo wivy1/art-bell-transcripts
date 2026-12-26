@@ -348,13 +348,13 @@ Yeah, but it's civilians. It's managing civilians. It's managing you know on the
 I'm not saying I don't think that they're in place to protect from the asteroid. I think they're in place to handle the aftermath of the impact.
 
 [00:21:27] Caller 7 (Michelle):  
-But if what you're saying is you know near extinction level ice age and all that kind of stuff, that they're not going to do anything. If if if they're the government and they know this is going to happen, what they're going to do is they're going to get their butt off the planet. They're not going to fool around with Jade Helm.
+But if what you're saying is you know near extinction level ice age and all that kind of stuff, that they're not going to do anything. If they're the government and they know this is going to happen, what they're going to do is they're going to get their butt off the planet. They're not going to fool around with Jade Helm.
 
 [00:21:43] Caller 5 (Ronald):  
 How are they going to get off the planet?
 
 [00:21:45] Caller 7 (Michelle):  
-Well, I mean, if if if we're going on these conspiracies and all this kind of stuff that they know that this asteroid is coming and they're doing all this preparing and all this stuff, don't you think that they would? If all this is true, don't you think that they have some sort of method to get off the planet?
+Well, I mean, if we're going on these conspiracies and all this kind of stuff that they know that this asteroid is coming and they're doing all this preparing and all this stuff, don't you think that they would? If all this is true, don't you think that they have some sort of method to get off the planet?
 
 [00:22:01] Caller 5 (Ronald):  
 Oh, I certainly agree that they're 50 years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why-

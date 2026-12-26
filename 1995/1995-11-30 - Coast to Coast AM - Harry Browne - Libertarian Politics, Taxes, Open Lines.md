@@ -1235,7 +1235,7 @@ Man for the job.
 Yeah, I hit him with all kinds of rapid fire questions for about an hour. As a matter of fact, you can get a copy of that program, sir.
 
 [02:15:56] Caller 12:  
-Well, I've got it. I've got this and copied down here on C-SPAN, and I really it was it was everything. All right. I mean, you know, there's so many people say, "Well, yeah, I like Pat," but I don't know if he could win. Well, Mike Gottfried, if all the people who like Pat and know he's the only real man for the job would just get out and vote for him. He couldn't lose. It's that good. I mean, it's that simple. He's the only real man of the thing that hasn't got a flaw in him, as far as I'm concerned, about any doctrine or or any issue that should come up.
+Well, I've got it. I've got this and copied down here on C-SPAN, and I really it was it was everything. All right. I mean, you know, there's so many people say, "Well, yeah, I like Pat," but I don't know if he could win. Well, Mike Gottfried, if all the people who like Pat and know he's the only real man for the job would just get out and vote for him. He couldn't lose. It's that good. I mean, it's that simple. He's the only real man of the thing that hasn't got a flaw in him, as far as I'm concerned, about any doctrine or any issue that should come up.
 
 [02:16:29] Art Bell:  
 No, I disagree with that.

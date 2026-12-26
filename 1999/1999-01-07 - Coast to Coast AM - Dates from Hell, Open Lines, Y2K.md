@@ -2644,7 +2644,7 @@ Your horn is frozen. Oh God. See you later, sir.
 Okay. Have a good night.
 
 [01:56:12] Art Bell:  
-Good night. I didn't know they could freeze, but if if if a big eighteen-wheeler's horn can freeze, think what it could do to you.
+Good night. I didn't know they could freeze, but if a big eighteen-wheeler's horn can freeze, think what it could do to you.
 
 [01:57:09] Art Bell:  
 Remember this, guys. If she's goo— uh, too good to be true, uh, then she probably is.

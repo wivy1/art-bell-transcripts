@@ -948,7 +948,7 @@ This next pass will be one of those times, and that's why biblical prophets 2,50
 Saying you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
 
 [01:16:41] Edward A. Dames:  
-That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
+That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if you will, passing in the inner solar system, caused the Earth to not just precess but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
 
 [01:17:13] Art Bell:  
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?
@@ -2145,7 +2145,7 @@ Would it be possible to remote view the resurrection and or ascension?
 We've tried it and we can't make sense out of it. There's no frame of reference that we have in our experience in our experience to make sense out of it. We don't know what we're describing.
 
 [02:36:32] Caller 15 (Terry):  
-Would that sort of be a confirmation or or no?
+Would that sort of be a confirmation or no?
 
 [02:36:36] Edward A. Dames:  
 It may be that I'm not smart enough to understand, or that I just don't have any frame of reference. I don't know what it means.

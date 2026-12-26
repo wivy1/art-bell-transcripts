@@ -1415,7 +1415,7 @@ Well, I'm not saying it would be a non-event. I am definitely
 For humanity. It would be a gigantic event, whether there was a paranormal event connected with it or not, or a spiritual event.
 
 [01:52:41] Edward A. Dames:  
-Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or or or not? So that has to go through that kind of process too.
+Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or not? So that has to go through that kind of process too.
 
 [01:53:09] Art Bell:  
 If you did more than put a big red X down and tell the world where it is, and you actually went to that location and found which I might

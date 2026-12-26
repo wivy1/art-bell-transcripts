@@ -1892,7 +1892,7 @@ Well, you know, Art, you tapped on something important here because in any consp
 That's right.
 
 [02:16:27] Richard C. Hoagland:  
-There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being attacked or or or assaulted. And in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
+There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being attacked or assaulted. And in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
 
 [02:17:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Richard C. Hoagland, and not a lot of time. Hello,
