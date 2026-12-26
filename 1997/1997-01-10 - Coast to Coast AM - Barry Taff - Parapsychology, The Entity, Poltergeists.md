@@ -553,7 +553,7 @@ Now, on the last night we were at this house, which was October 31st of 1974, an
 You saw that yourself?
 
 [00:59:40] Barry Taff:  
-Being pulled off, and the poster board flew through the room and hit the woman being haunted in the head. Land, you know, just bang right in her head.
+Yes. Being pulled off, and the poster board flew through the room and hit the woman being haunted in the head. Land, you know, just bang right in her head.
 
 [00:59:49] Art Bell:  
 Oh my God!

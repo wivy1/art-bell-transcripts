@@ -1584,7 +1584,16 @@ What?
 My wildest dreams.
 
 [01:34:45] Art Bell:  
-My wildest dreams. Huh. Do you remember that one?
+My wildest dreams.
+
+[01:34:46] Caller 8:  
+Mm-hmm.
+
+[01:34:48] Art Bell:  
+Huh.
+
+[01:34:49] Caller 8:  
+Do you remember that one?
 
 [01:34:51] Art Bell:  
 I'm trying to remember. I.
@@ -1599,10 +1608,10 @@ Huh.
 I love the Moody Blues. I'm like.
 
 [01:35:02] Art Bell:  
-Oh, I do too. I always. Or
+Oh, I do too. I always-
 
 [01:35:04] Caller 8:  
-Something.
+Or something.
 
 [01:35:04] Art Bell:  
 I always liked them.
@@ -3868,7 +3877,13 @@ Now, can I tell you what I think you are?
 What do you think I am?
 
 [03:03:38] Caller 51:  
-What? Are you Hawaiian?
+Your nationality?
+
+[03:03:38] Art Bell:  
+What?
+
+[03:03:39] Caller 51:  
+Are you Hawaiian?
 
 [03:03:40] Art Bell:  
 No.

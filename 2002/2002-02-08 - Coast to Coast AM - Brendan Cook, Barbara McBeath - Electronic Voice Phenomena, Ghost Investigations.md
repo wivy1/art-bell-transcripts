@@ -628,7 +628,7 @@ Ha ha ha ha. Okay.
 And we were leaving, and you will hear Jenny. In fact, GIS member Jenny recorded this voice as we were leaving, and you will hear her say thank you. And it sounds like a child's voice that says bye bye.
 
 [00:57:25] Art Bell:  
-Really.
+Really. All right.
 
 [00:57:26] Barbara McBeath:  
 And we never have children at a place when we're doing it. If they have children, we'll always ask them to have them over at their grandparents or someplace else because children have a tendency to become afraid because we do this in the dark, you know, most of the time. And we do not want children to become afraid, so we always ask them to have the children someplace else when we're there.

@@ -2068,10 +2068,19 @@ All right, well that that doesn't sound like what that lady was talking about be
 [02:54:16] Caller 16:  
 Yeah, actually, my question was, what connections to the domestic or military intelligence communities does your guest have? His sensitives, and does he predict in our lifetime that George Bush will ever serve any time in prison?
 
-[02:54:29] Art Bell:  
-Good one. All right, are you in the CIA?
+[02:54:32] Sean David Morton:  
+Good one. One can only-
+
+[02:54:32] Art Bell:  
+All right, are you in the CIA?
 
 [02:54:34] Sean David Morton:  
+One can only hope.
+
+[02:54:35] Art Bell:  
+NSA?
+
+[02:54:35] Sean David Morton:  
 No, I've never been in the CIA. I've never been in the military. You know, the closest I've ever gotten in the military was basically climbing up on top of a hill that looks down on Area 51, and you know we certainly pissed off a lot of people in the military when I was working for Geraldo. And, you know, I'm basically just a, you know, I'm a good researcher, an investigative reporter that's done a lot of television, you know, who happens to be a sensitive that has a lot of spiritual training both theological and monasterial in Tibetan disciplines and Western theology. But no, I have no connections to any military organization, trust me.
 
 [02:55:13] Art Bell:  

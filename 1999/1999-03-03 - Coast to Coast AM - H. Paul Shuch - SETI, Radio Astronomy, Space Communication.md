@@ -230,10 +230,28 @@ All I could do was say to myself as I watched, at the end of it all,
 Who cares?
 
 [00:34:56] Art Bell:  
-Oh my God, who cares? And we spent a year on this as a nation, diverted from all the important things in life. Damnest thing I ever saw. Appalling! Yeah, appalling.
+Oh my God, who cares? And-
+
+[00:34:58] Caller 3 (Andrew):  
+Yeah.
+
+[00:34:58] Art Bell:  
+And we spent a year on this as a nation, diverted from all the important things in life.
+
+[00:35:03] Caller 3 (Andrew):  
+Appalling.
+
+[00:35:03] Art Bell:  
+Damnest thing I ever saw. Appalling! Yeah, appalling is right.
 
 [00:35:05] Caller 3 (Andrew):  
-It's a waste of our time. In the truest sense, I mean, we've got an environment that's dying off all around us, and we're sitting here worried about this, you know, this whole thing with the president. I mean, you know, trivial. You know, trivial. We have real things we need to accomplish here. You know, what are we doing?
+It's a waste of our time. In the truest sense, I mean, we've got an environment that's dying off all around us, and-
+
+[00:35:12] Art Bell:  
+I know.
+
+[00:35:13] Caller 3 (Andrew):  
+And we're sitting here worried about this, you know, this whole thing with the president. I mean, you know, trivial. You know, trivial. We have real things we need to accomplish here. You know, what are we doing? Right?
 
 [00:35:28] Art Bell:  
 What we did was almost unforgivable, and I wonder if we would do it again. In other words, if something else like it cropped up with this president or a future president, would we really allow ourselves to be diverted for that kind of period of time again?

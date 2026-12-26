@@ -852,7 +852,13 @@ Yeah, I'm not usually big on special effects, but that one, wow.
 Oh, baby, you know it's worth. It just came out on DVD, folks, and believe me, this audience is going to eat it up.
 
 [01:02:05] Edward A. Dames:  
-Yeah, yeah, sort of. But anyway, a beam director is the actual the operating end, the business end of the weapon. After all of the capacitors start firing and things like that. When the final protons or whatever you're shooting come out of, it could be an X-ray laser too. But any directed energy weapon, the beam director can telescope up above the crater wall, fire towards Earth, either at the ground or to something orbiting Earth, and then pop back down. So that's what. That's what we want.
+Yeah, yeah, sort of. But anyway, a beam director is the actual the operating end, the business end of the weapon. After all of the capacitors start firing and things like that. When the final protons or whatever you're shooting come out of, it could be an X-ray laser too. But any directed energy weapon, the beam director can telescope up above the crater wall, fire towards Earth, either at the ground or to something orbiting Earth, and then pop back down. So that's what-
+
+[01:02:39] Art Bell:  
+That's what we want, huh?
+
+[01:02:40] Edward A. Dames:  
+That's what we want.
 
 [01:02:40] Art Bell:  
 Now the Chinese have already announced they're going to the moon, manned mission to the moon. What are the? You're sort of a Chinese expert, Ed. What are the Chinese up to?

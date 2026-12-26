@@ -725,13 +725,19 @@ Mars, from the mid-1970s to 1997, on the Hubble telescope website, the director 
 At a couple hundred miles altitude.
 
 [01:13:46] Art Bell:  
-And there's nothing to account for these changes in this dimension. In other words, we can't look at the sun and see more output, or is there anything? I'm looking for physical things that we can say account for this change. For example, in Mars, I've even heard there's global warming going on on Mars.
+And there's nothing to account for these changes in this dimension. In other words, we can't look at the sun and see more output, or is there anything? I'm looking for physical things that we can say account for this change. For example, in Mars, I've even heard there's global warming going on
+
+[01:14:05] David Wilcock:  
+That's correct.
+
+[01:14:06] Art Bell:  
+On Mars. That is-
 
 [01:14:07] David Wilcock:  
 Yeah, I mean, the irony is that all of this data is being released with conventional sounding explanations.
 
 [01:14:15] Art Bell:  
-Right. What would be a conventional sounding explanation for global warming on Mars? I'd be very interested in that.
+All right. What would be a conventional sounding explanation for global warming on Mars? I'd be very interested in that.
 
 [01:14:22] David Wilcock:  
 It has to do with the ice caps, the regions that are at the poles being tilted more towards the sun, and they claim that because that's going on, that it warms up the planet and melts the ice caps.
@@ -1946,7 +1952,7 @@ Yeah, the other subjects of this experiment said these exact same words.
 Okay, when you focused the consciousness of I don't know how many of the millions of people who are listening to us tonight, unbelieving of many of the things we've been saying, when you focused all those people on me to get well, it changed. Something changed. In fact, it changed so dramatically that some of my enemies put things on web. Remember that?
 
 [02:40:17] Art Bell:  
-Richard.
+Yes. Richard.
 
 [02:40:23] Richard C. Hoagland:  
 Now here's where it gets important.

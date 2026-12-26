@@ -1015,13 +1015,13 @@ Yes, they're unbelievable.
 You're kidding?
 
 [00:58:52] Caller 15 (Mark):  
-Do we have security over there, or what? He actually didn't have a house or an apartment. He had an RV. I know there's been a lot of cutbacks, but I mean that's kind of impossible to believe. But he had top-level access. He went to Pensacola and he flew a trainer, and then he went to Corpus Christi Naval Air Station and he flew a jet down there, and he just cruised around. And I need you to do a little, you know, follow-up on that. I didn't catch it all on the news tonight, but I wanted you to be the first one to know because I know you got a lot of connections. He was that is weird.
+Do we have security over there, or what? He actually didn't have a house or an apartment. He had an RV. I know there's been a lot of cutbacks, but I mean that's kind of impossible to believe. But he had top-level access. He went to Pensacola and he flew a trainer, and then he went to Corpus Christi Naval Air Station and he flew a jet down there, and he just cruised around. And I need you to do a little, you know, follow-up on that. I didn't catch it all on the news tonight, but I wanted you to be the first one to know because I know you got a lot of connections. He was-
 
-[00:59:34] Art Bell:  
-Who? I mean, what was the object of the impersonation?
+[00:59:32] Art Bell:  
+That is weird. Who? I mean, what was the object of the impersonation? Why?
 
 [00:59:38] Caller 15 (Mark):  
-Why? I really don't know. I didn't. I didn't have the TV turned up, and I didn't get all the full story. But they went out and interviewed neighbors at the RV park.
+I really don't know. I didn't. I didn't have the TV turned up, and I didn't get all the full story. But they went out and interviewed neighbors at the RV park.
 
 [00:59:49] Art Bell:  
 Maybe he wanted to take a ride.
@@ -1033,7 +1033,7 @@ He was a wannabe. He actually had the top level security. He actually sat at the
 You're kidding.
 
 [01:00:04] Caller 15 (Mark):  
-He was right in there.
+No. He was right in there.
 
 [01:00:05] Art Bell:  
 Next thing we hear, he's going to be part of a crew in sort of a stowaway that manages to get on or something. Wouldn't that be incredible?

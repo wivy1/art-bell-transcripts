@@ -2301,7 +2301,13 @@ St. Charles, okay.
 The thing that's getting me about this whole thing and has been ever as long as I've been listening to you, Art, was the quickening and Dannion. It's like you're creating more sheep just to accept whatever comes down on them. It seems like it's a kind of a government thing to pacify people so they won't stand up and fight. I'm sure the powers that be don't give a darn about the quickening. As a matter of fact, they're creating it. They just created it for a bunch of people that have addictions and they're supposed to now snap their fingers and get over it.
 
 [03:15:42] Dannion Brinkley:  
-I agree with you. See, I'm not trying to create sheep. I'm trying to put the information out there, and try to put it in a context that we deal with our spiritual matters.
+I agree with you.
+
+[03:15:45] Caller 16 (Phil):  
+I'm sorry?
+
+[03:15:45] Dannion Brinkley:  
+See, I'm not trying to create sheep. I'm trying to put the information out there, and try to put it in a context that we deal with our spiritual matters.
 
 [03:15:54] Caller 16 (Phil):  
 Beings of light.
@@ -2310,7 +2316,13 @@ Beings of light.
 Yes.
 
 [03:15:55] Caller 16 (Phil):  
-That's the dead part. That's the dead part, the Santos.
+That's the death part.
+
+[03:15:56] Dannion Brinkley:  
+But powerful and mighty beings of light.
+
+[03:15:57] Caller 16 (Phil):  
+That's the dead part, the Santos.
 
 [03:15:58] Caller 16 (Phil):  
 I'm talking about the life part.

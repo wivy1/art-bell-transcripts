@@ -1175,13 +1175,19 @@ Exactly right. Something for people to know. It could be done again. And it's ki
 Within a matter of months, 100,000 people just shipped off to race tracks and then to these camps.
 
 [01:35:21] Art Bell:  
-You bet. And all of that somehow, Professor, all of that has got to shape you. Yes.
+You bet. And all of that somehow, Professor, all of that has got to shape you.
 
 [01:35:30] Michio Kaku:  
-However, when I was young, like I said, I was very much pro-nuclear because this was the nuclear age. Atoms for Peace was what everyone was talking about. I personally wanted to go to you know the extreme in the sense of working on Einstein's unified field theory. I mean, that to me was the ultimate atomic physics. But I was you know very much pro-nuclear in those days. But then I began as a graduate student. I began to have doubts about this technology.
+Yes. However, when I was young, like I said, I was very much pro-nuclear because this was the nuclear age. Atoms for Peace was what everyone was talking about. I personally wanted to go to you know the extreme in the sense of working on Einstein's unified field theory. I mean, that to me was the ultimate atomic physics. But I was you know very much pro-nuclear in those days.
+
+[01:35:55] Art Bell:  
+Mm-hmm.
+
+[01:35:56] Michio Kaku:  
+But then I began as a graduate student. I began to have doubts about this technology.
 
 [01:36:00] Art Bell:  
-And what fed those? In other words, what began those doubts?
+And what fed those? In other words, what began those doubts? Why?
 
 [01:36:04] Michio Kaku:  
 Well, I began to hear about these incidents. I began to hear about the fatalities, even though we were told no one has ever died in a nuclear accident. And I was just a graduate student. I had heard that you know bombs had essentially gone out of control. I had heard that workers had been blown up. You know, seven of them had been blown up in supercriticality accidents. And then when I became a professor, I have access to files. You know, I can get the files now. So I begin to realize there was this whole hidden history that nuclear power plants are quite unstable unless you are very very careful, and it's an unforgiving technology. Well, one mistake and it blows up in your face.

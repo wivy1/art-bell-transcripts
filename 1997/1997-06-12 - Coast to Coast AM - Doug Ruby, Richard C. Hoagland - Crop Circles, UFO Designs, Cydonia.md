@@ -73,16 +73,22 @@ Yeah, it's a just think of a circle, and there's one, two, three, four, five, si
 Right.
 
 [00:13:55] Doug Ruby:  
-You put 16 magnets under that pan, run around there in a geometric pattern, and you energize these with a specific frequency, which would create a harmonic. At some specific harmonic, you would create that pattern, and that's what they're telling us. Now, what does that mean?
+You put 16 magnets under that pan, run around there in a geometric pattern, and you energize these with a specific frequency, which would create a harmonic. At some specific harmonic, you would create that pattern, and that's what they're telling us. Now, what does that mean? Okay?
 
 [00:14:17] Art Bell:  
-Well, I'm sitting here thinking of what you're saying, and are you suggesting that a specific magnetic arrangement beneath the surface of the Earth is? Well, I don't know. I'm just guessing. Yeah. I'm thinking of magnets underneath, right?
+Well, I'm sitting here thinking of what you're saying, and are you suggesting that a specific magnetic arrangement beneath the surface of the Earth is? Well, I don't know. I'm just guessing.
+
+[00:14:33] Doug Ruby:  
+Yeah, okay.
+
+[00:14:34] Art Bell:  
+You know, I'm thinking of magnets underneath, right?
 
 [00:14:35] Doug Ruby:  
 Yeah. Yeah. No. No. What I'm trying to explain to you is because what I'm doing now is what I deciphered and what's in the book, The Gift, does not apply to this. There we're talking about a ship that you that come that they're showing us. What they're showing us here is part of the power plant, and what they're giving us here is a specific frequency or harmonic.
 
 [00:14:56] Art Bell:  
-Wait a minute. Wait a minute. Let me stop you. What they're showing us here part of a power plant.
+Wait a minute. Wait a minute. Let me stop you. What they're showing us here is part of a power plant?
 
 [00:15:01] Doug Ruby:  
 It is the power plant that runs a spaceship, and this, what they're giving us in this particular crop circle, is is when we energize these magnets with the harmonic, with this specific harmonic.

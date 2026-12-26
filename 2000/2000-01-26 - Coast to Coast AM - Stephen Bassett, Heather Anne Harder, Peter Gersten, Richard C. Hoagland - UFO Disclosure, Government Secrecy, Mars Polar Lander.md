@@ -463,16 +463,22 @@ You have so much fun with that.
 Yes, I do. So anyway, Richard, there you are, obviously. Peter, say hello so we know you're there.
 
 [00:55:43] Peter Gersten:  
-Good morning, Arthur.
+Good morning, Arthur. How are you?
 
 [00:55:44] Art Bell:  
 Oh, hi, Peter.
 
 [00:55:46] Peter Gersten:  
-Richard, Stephen.
+Hello, Richard, Stephen.
 
 [00:55:47] Richard C. Hoagland:  
-Good morning, Peter. Good morning, Stephen.
+Good morning, Peter.
+
+[00:55:48] Art Bell:  
+All right.
+
+[00:55:49] Richard C. Hoagland:  
+Good morning, Stephen.
 
 [00:55:50] Art Bell:  
 Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. That didn't happen, and we're all still waiting. And I guess we want to engender some kind of conversation if we can about what we think and when we think and so forth. Well,

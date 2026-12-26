@@ -1642,13 +1642,19 @@ I hate to say this, but I think JC may have passed on. Yeah, they're making all 
 Well. We've got the Sunday school teacher, and that's not me. So I understand,
 
 [01:21:24] Art Bell:  
-And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello, hello,
+And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello.
+
+[01:21:52] Caller 21 (Michael):  
+Hello, Art.
+
+[01:21:53] Art Bell:  
+Hello?
 
 [01:21:54] Caller 21 (Michael):  
-Hello. Yes,
+Hello? Can you hear me?
 
 [01:21:55] Art Bell:  
-I hear you.
+Yes, I hear you.
 
 [01:21:56] Caller 21 (Michael):  
 All right. I can't be described as a rabid atheist, but I can certainly be described as a confused one.
@@ -1909,13 +1915,19 @@ Come on now, there is no need for personal stuff here. You know his name is Matt
 There is, Art. There is. This is serious. This is serious. This man is taking the concept of our great Lord frivolously, and he's going to pay for it dearly.
 
 [01:30:42] Caller 15 (Matt):  
-But go on. I want to know what what what religion are you a part of? Are you what religion are you? Wave kind of people.
+But go on. I want to know what what what religion are you a part of? Are you one of these wave kind of people?
+
+[01:30:47] Caller 23 (His Holiness Junior):  
+What religion are you not a part of, Matt?
 
 [01:30:50] Caller 23 (His Holiness Junior):  
 What religion are you not a part of?
 
 [01:30:53] Caller 15 (Matt):  
 All of them. I'm an atheist. I'm a part of society that actually has a collective brain in this whole ordeal.
+
+[01:31:01] Caller 23 (His Holiness Junior):  
+Okay, I have a question for you.
 
 [01:31:01] Caller 15 (Matt):  
 I'm a rational person.
@@ -1938,17 +1950,23 @@ What is your Twitter name, sir?
 [01:31:13] Art Bell:  
 What difference does it make?
 
-[01:31:14] Caller 23 (His Holiness Junior):  
-On art, hold on. I believe this man is an agent of the dark side.
+[01:31:14] Caller 15 (Matt):  
+Hold on, Art. Hold on.
+
+[01:31:15] Caller 23 (His Holiness Junior):  
+I believe this man is an agent of the dark side.
 
 [01:31:18] Art Bell:  
 Well, he may be.
 
 [01:31:19] Caller 15 (Matt):  
-I even said that my name on Twitter was Devil Britson because.
+I even said that my name on Twitter was Devil Britson because I grew up in Iowa and-
 
 [01:31:24] Caller 23 (His Holiness Junior):  
-So if you don't believe in it, why don't you call yourself Jesus? They don't have a lot of atheists there.
+So if you don't believe in it, why don't you just call yourself Jesus?
+
+[01:31:27] Caller 15 (Matt):  
+They don't have a lot of atheists there.
 
 [01:31:28] Caller 23 (His Holiness Junior):  
 Call yourself Jesus.
@@ -1966,13 +1984,28 @@ Why do I want to be Jesus?
 Why do you want to be the devil?
 
 [01:31:36] Caller 15 (Matt):  
-Has a way better story and way better soundtrack.
+The devil has a way better story and way better soundtrack.
 
 [01:31:39] Art Bell:  
 Come on, he can be anybody he wants to be,
 
+[01:31:41] Caller 23 (His Holiness Junior):  
+And that's what I'm saying.
+
 [01:31:41] Caller 15 (Matt):  
-And that's what I'm saying. Let's have an actual debate. Let's stop getting into semantics here. What religion are you part of?
+Yeah, come on. Let's have an actual debate.
+
+[01:31:42] Caller 23 (His Holiness Junior):  
+So why the devil?
+
+[01:31:43] Caller 15 (Matt):  
+Let's stop getting into semantics here.
+
+[01:31:45] Art Bell:  
+Yeah, exactly.
+
+[01:31:45] Caller 15 (Matt):  
+What religion are you a part of?
 
 [01:31:46] Caller 23 (His Holiness Junior):  
 You are asking me to name my God, but you will not take a stance on your God or lack of God.

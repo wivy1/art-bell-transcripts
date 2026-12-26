@@ -1203,7 +1203,13 @@ Hi, Bob.
 Art, I'd like to criticize both of you guys for one thing, and I'd like to exalt you guys and give you credit in another. Is that okay?
 
 [02:57:03] Art Bell:  
-Fair enough. Yep.
+Abso-
+
+[02:57:03] Nicholas J. Begich:  
+Fair enough.
+
+[02:57:04] Art Bell:  
+Yep.
 
 [02:57:04] Caller 17 (Bob):  
 Okay. You guys are trying to get information that should stay in the hands of people that are that you know are our friends. See? In other words, that's why a guy should not come on the show and let you picking him, pick him, and open him up, and give that information out to the enemy. But you guys are sharp, both of you guys are. You are knowledgeable, you know. But think about it. I mean, we've got a lot of problems out here on this earth.

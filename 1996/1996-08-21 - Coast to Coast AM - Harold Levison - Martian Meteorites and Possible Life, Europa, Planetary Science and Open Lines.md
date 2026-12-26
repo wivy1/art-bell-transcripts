@@ -23,10 +23,10 @@ It's my pleasure.
 I was out of the country in Europe and Scandinavia when all of this news broke. Never fails. I go on vacation, something big happens, and so the big news that broke that I got on the ship. Here I was in the middle of the ocean, and suddenly the lead story is life on Mars.
 
 [00:06:43] Harold Levison:  
-Yeah.
+Really?
 
 [00:06:43] Art Bell:  
-So I hardly know where to start. Except, do you recall the essence of the news release, the way it first was released?
+Yeah. So I hardly know where to start. Except, do you recall the essence of the news release, the way it first was released?
 
 [00:06:54] Harold Levison:  
 Yes, I actually came home the day of the news, the press conference, and spent two hours sitting in front of my TV, watching the press conference and trying to understand exactly what these guys were claiming. The actual article didn't come out until this week, and I actually only read it this morning.
@@ -2149,10 +2149,16 @@ Okay. I was wondering because a lot of scientists think that during the Big Bang
 Well, that's a complicated question. I'm not a cosmologist, and that's not exactly a correct thing, right? That that time during the Big Bang, time and space didn't exist. It's before the Big Bang.
 
 [02:48:09] Art Bell:  
-That it would not have existed
+That it would not have existed.
 
 [02:48:11] Harold Levison:  
-Possibly, and the typical answer that I hear cosmologists give to that question is that there was no before.
+That's right.
+
+[02:48:12] Art Bell:  
+Possibly.
+
+[02:48:12] Harold Levison:  
+And the typical answer that I hear cosmologists give to that question is that there was no before.
 
 [02:48:22] Art Bell:  
 That's hard to contemplate.
