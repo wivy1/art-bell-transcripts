@@ -908,7 +908,7 @@ Yeah, this is Wayne in Austin.
 Hi, Wayne.
 
 [01:11:14] Caller 12 (Wayne):  
-Hi, Art and Keith. I just wanted to say that I visit the website almost every day, and I wanted to thank Keith for putting the link up for the Austin Chat Club. If anybody wants to attend our next meeting, they can go to that link and click on it and find out when our next meeting is. Or if they're in the Austin area, they can call six zero three chat. I wanted to mention that I happen to have web TV, excuse me, Web TV myself, and I have a fifty two inch color TV, so it's pretty convenient for that. And being a programmer, I can verify that they did a really outstanding job.
+Hi, Art and Keith. I just wanted to say that I visit the website almost every day, and I wanted to thank Keith for putting the link up for the Austin Chat Club. If anybody wants to attend our next meeting, they can go to that link and click on it and find out when our next meeting is. Or if they're in the Austin area, they can call six zero three chat. I wanted to mention that I happen to have web TV, excuse me, Web TV myself, and I have a 52 inch color TV, so it's pretty convenient for that. And being a programmer, I can verify that they did a really outstanding job.
 
 [01:11:52] Art Bell:  
 Boy, they really did. I mean, it's just amazing how good Web TV is. All right. Well, thank you very much, and I appreciate the call. East of the Rockies, you're on the air with Keith Rowland. Hi.

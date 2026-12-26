@@ -578,7 +578,7 @@ Yeah, this is the real deal. And you know, for us in the administration and runn
 How large relative to the car, and since we know the distance you claim it was about from the car, how large does that make the object? Do you have any idea?
 
 [00:59:56] George Zeiler:  
-We've estimated it to be somewhere between twenty-four and thirty feet.
+We've estimated it to be somewhere between 24 and 30 feet.
 
 [01:00:03] Art Bell:  
 Huh. It's round at the top, folks, and then at the bottom, there's a sort of a second, smaller, rounded area, and below that, what almost look like bubbles. I don't know how to describe them.

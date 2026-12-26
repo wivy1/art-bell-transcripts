@@ -347,7 +347,7 @@ You'd have to have some way of persuading it that you were a legitimate customer
 Oh, good point. All right, what are the economics of it? In other words, for example, how much would it cost to put up? How much power do you speculate or do you know that it could deliver to Earth on a regular basis? What's the deal?
 
 [00:53:40] John C. Mankins:  
-So the answer is kind of a moving target. If you tried to do it 30 years ago, when these ideas were first looked at, the answer would have been hundreds of billions of dollars to get to the first watt, which would be just outrageously expensive. These days, it's not nearly so much. It's going to depend on the on production and things like that. But it's probably I would say within 10 or 20 years, it could be cost competitive with energy that's say on the high end of the current market. High end is like ten to twenty cents a kilowatt hour.
+So the answer is kind of a moving target. If you tried to do it 30 years ago, when these ideas were first looked at, the answer would have been hundreds of billions of dollars to get to the first watt, which would be just outrageously expensive. These days, it's not nearly so much. It's going to depend on the on production and things like that. But it's probably I would say within 10 or 20 years, it could be cost competitive with energy that's say on the high end of the current market. High end is like 10¢ to 20¢ a kilowatt hour.
 
 [00:54:20] Art Bell:  
 Right.

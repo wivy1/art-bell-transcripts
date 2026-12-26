@@ -1448,7 +1448,7 @@ Right.
 Then as I get down,
 
 [01:39:37] Art Bell:  
-How long, how far are you going to fall? In other words, where do you get enough air to be able to deploy a parachute from thirty or thirty-five miles?
+How long, how far are you going to fall? In other words, where do you get enough air to be able to deploy a parachute from 30 or 35 miles?
 
 [01:39:43] Brian Walker:  
 Well, I will deploy the first parachute at around probably around 60,000 feet is when that airbag releases. It automatically pulls out a drag chute, the first drag chute, and that stays open until I reach down to an altitude of about 30,000 feet, and then that pulls out the actual pilot chute, which still has me suspended from the nose, falling tail first, and then as I reach the altitude, depending on how far off the target I am, that'll determine how high I open. If I hit some turbulent air or some winds, and I've drifted a considerable distance off target. Then I would probably open at a higher level, and I would have a greater glide ratio and a greater distance that I could cover. But once I'm ready to deploy the landing parachute, the bridle, which is the suspension line from the pilot chute, that's connected to the nose of the capsule. That is actually run. It runs along the upper top surface of the capsule to the back end. It's held in place with little stays because what I wanted to do is I wanted to be able to pull the landing parachute straight out of the back. So I go from a tail first to a nose first configuration.
@@ -2888,7 +2888,7 @@ I don't think that would happen. Listen, you good for one more hour? You want to
 Oh yeah, oh yeah, it's fun. This is fun.
 
 [02:50:49] Art Bell:  
-All right, good. Then stay right there. Brian Walker, the rocket guy, is my guest. He's getting ready to do it. Just about exactly one year from right now, thirty to thirty-five miles up. And if you want to see the rocket that he's building to do it, it's on my website right now at `artbell.com`. This is something you've got to see. Believe me. This is Coast to Coast AM.
+All right, good. Then stay right there. Brian Walker, the rocket guy, is my guest. He's getting ready to do it. Just about exactly one year from right now, 30 to 35 miles up. And if you want to see the rocket that he's building to do it, it's on my website right now at `artbell.com`. This is something you've got to see. Believe me. This is Coast to Coast AM.
 
 [02:53:01] Art Bell:  
 Incidentally, Brian, according to one of my fast blasters, has an animated demonstration of the rocket launch to landing on his website, so you might want to catch that. We'll have him for another hour. Lots of questions out there. An amazing thing this man is getting ready to do, and we'll be right back.

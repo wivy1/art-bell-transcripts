@@ -1375,7 +1375,7 @@ Oh,
 Is this really interesting, actually?
 
 [00:49:25] Mike Marcum:  
-Yeah. Well, it's like I was kind of like debating on how many. I knew it was going to be a multiple of twelve, but I didn't know whether to use twenty-four. Originally, I was going to do ninety-six, but then the ring would be a heck of five thousand watts each. Each thing then has to be pretty good size, and heck, the ring would be. She would be one hundred and fifty feet wide. That'd be too dang.
+Yeah. Well, it's like I was kind of like debating on how many. I knew it was going to be a multiple of twelve, but I didn't know whether to use twenty-four. Originally, I was going to do ninety-six, but then the ring would be a heck of five thousand watts each. Each thing then has to be pretty good size, and heck, the ring would be. She would be 150 feet wide. That'd be too dang.
 
 [00:49:46] Art Bell:  
 Yeah, I can't believe the progress you've made. And then, and then to the main unit, you're going to be applying three million volts.

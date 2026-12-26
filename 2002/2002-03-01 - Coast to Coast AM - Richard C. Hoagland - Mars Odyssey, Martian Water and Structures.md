@@ -1334,7 +1334,7 @@ Ah, this was the this is the top of we put it at the top of the page, right?
 What the hell is this?
 
 [01:40:52] Richard C. Hoagland:  
-This is a sixty-five by twenty-mile nighttime image taken in the infrared. The bright stuff is warm. The dark stuff is cold or cool.
+This is a 65 by 20-mile nighttime image taken in the infrared. The bright stuff is warm. The dark stuff is cold or cool.
 
 [01:41:06] Art Bell:  
 Wow.

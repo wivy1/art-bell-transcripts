@@ -2891,7 +2891,7 @@ And they had people come up and put their hands next to it, and nothing much hap
 Oh my!
 
 [02:45:29] Wayne Green:  
-They then had a psychic come up and put her hands next to it, and the surface tension went way down. They then showed a video taken a week later when the psychic was back home, about a thousand miles away, and they called her up and said, "You know, we'd like to run the experiment and see if you can lower the surface tension." So she said, "Fine." And they had the video camera on during all of this, and nothing happened for about a minute, and then all of a sudden, the surface tension plunged. And she called back and she says, "I apologize for the delay, but you have the unit in a different room, and I had to find it."
+They then had a psychic come up and put her hands next to it, and the surface tension went way down. They then showed a video taken a week later when the psychic was back home, about 1,000 miles away, and they called her up and said, "You know, we'd like to run the experiment and see if you can lower the surface tension." So she said, "Fine." And they had the video camera on during all of this, and nothing happened for about a minute, and then all of a sudden, the surface tension plunged. And she called back and she says, "I apologize for the delay, but you have the unit in a different room, and I had to find it."
 
 [02:46:12] Art Bell:  
 Oh, that's amazing!

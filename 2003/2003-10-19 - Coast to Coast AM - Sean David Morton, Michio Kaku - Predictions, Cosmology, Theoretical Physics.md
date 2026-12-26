@@ -659,7 +659,7 @@ Well, professor, I read something very recently. As you know, I'm a ham operator
 Well, that's right.
 
 [01:14:00] Art Bell:  
-Lately, of course, we've had satellites a million miles out or so who watch for incoming.
+Lately, of course, we've had satellites 1 million miles out or so who watch for incoming.
 
 [01:14:06] Michio Kaku:  
 Mm-hmm.
@@ -1550,7 +1550,7 @@ That's right. In fact, just two weeks ago, it was announced that the largest ice
 Yes.
 
 [02:11:45] Michio Kaku:  
-And pieces of it now are beginning to create icebergs, which could actually affect shipping in that area. And this week, it was announced that the Patagonian ice fields of South America, near the South Pole, one of the largest ice fields on the surface of the Earth, its rate of melting has doubled since the '50s, and it loses ice at the rate of ten cubic miles per year,
+And pieces of it now are beginning to create icebergs, which could actually affect shipping in that area. And this week, it was announced that the Patagonian ice fields of South America, near the South Pole, one of the largest ice fields on the surface of the Earth, its rate of melting has doubled since the '50s, and it loses ice at the rate of 10 cubic miles per year,
 
 [02:12:14] Art Bell:  
 And actually contributes to sea rise even.

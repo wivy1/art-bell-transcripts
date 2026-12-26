@@ -482,7 +482,7 @@ Doctor Jung, who coined this word that we keep mentioning, synchronicity, felt t
 What?
 
 [00:52:11] Phil Cousineau:  
-Now just imagine being somewhere a thousand miles from home and hearing Art Bell. Art Bell has a stick stuck in his head. Phil Cousineau. That would get your attention, right?
+Now just imagine being somewhere 1,000 miles from home and hearing Art Bell. Art Bell has a stick stuck in his head. Phil Cousineau. That would get your attention, right?
 
 [00:52:20] Art Bell:  
 Yes, it would.

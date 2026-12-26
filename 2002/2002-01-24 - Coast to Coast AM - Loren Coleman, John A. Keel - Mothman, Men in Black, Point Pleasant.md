@@ -500,7 +500,7 @@ Because there was a boy there who had found a cat with wings.
 A cat with wings.
 
 [00:59:44] John A. Keel:  
-Yes, and this cat was named. He named it Thomas, and it became a celebrity. And he charged ten cents to look at this cat. So all of the people in the area were paying ten cents to take a look at this winged cat.
+Yes, and this cat was named. He named it Thomas, and it became a celebrity. And he charged 10¢ to look at this cat. So all of the people in the area were paying 10¢ to take a look at this winged cat.
 
 [00:59:59] Art Bell:  
 Well, I'd sure pay ten cents.

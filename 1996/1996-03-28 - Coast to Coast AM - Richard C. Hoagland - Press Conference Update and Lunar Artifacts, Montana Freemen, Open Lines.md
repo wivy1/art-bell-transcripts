@@ -289,7 +289,7 @@ What are the odds that this streak would know where lunar vertical was? So you l
 How do you determine that it is 20 miles high?
 
 [00:24:25] Richard C. Hoagland:  
-Oh well, it's really simple. We know because the Russians gave us the specifications, the distance of the spacecraft, the lens, all those things. You look at the curvature of the horizon; you can calculate the scale. We know the size of the moon, which is two thousand one hundred and sixty miles in diameter, and by simple, very simple geometry, that any textbook in geometry in high school will give you. You simply compare the size of that spike, that tower, with the curvature of the moon, and that tells you that it's got to be about 20 miles tall.
+Oh well, it's really simple. We know because the Russians gave us the specifications, the distance of the spacecraft, the lens, all those things. You look at the curvature of the horizon; you can calculate the scale. We know the size of the moon, which is 2,160 miles in diameter, and by simple, very simple geometry, that any textbook in geometry in high school will give you. You simply compare the size of that spike, that tower, with the curvature of the moon, and that tells you that it's got to be about 20 miles tall.
 
 [00:24:57] Art Bell:  
 Okay.

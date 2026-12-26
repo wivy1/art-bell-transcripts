@@ -1939,7 +1939,7 @@ And
 In shock, probably.
 
 [02:24:43] Caller 24 (Crystal):  
-Well, yes, been many a year ago, and the amazement was so great that I think it kind of took away part of the fear. And we were traveling at about seventy-five or eighty miles an hour, and it seemed like that we continued to travel, but it was almost like we weren't on the pavement. It was almost like that we were just kind of moving, but not on the ground.
+Well, yes, been many a year ago, and the amazement was so great that I think it kind of took away part of the fear. And we were traveling at about 75 or 80 miles an hour, and it seemed like that we continued to travel, but it was almost like we weren't on the pavement. It was almost like that we were just kind of moving, but not on the ground.
 
 [02:25:11] Art Bell:  
 Yes, ma'am.

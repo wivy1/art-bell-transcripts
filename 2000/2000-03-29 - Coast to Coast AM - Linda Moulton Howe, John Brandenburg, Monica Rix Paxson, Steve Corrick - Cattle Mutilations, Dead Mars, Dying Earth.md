@@ -1031,7 +1031,7 @@ But it would not surprise me.
 It was something our submarines discovered, began to discover during the Cold War, and it was not reported until just recently. But that's a lot of ice gone.
 
 [01:28:12] John Brandenburg:  
-Well, they found that the ocean down to about a thousand feet has raised its temperature about a half a degree, and you know how much.
+Well, they found that the ocean down to about 1,000 feet has raised its temperature about a half a degree, and you know how much.
 
 [01:28:22] Art Bell:  
 Oh yes, yes, yes. That was within the last what week and a half, something like that.

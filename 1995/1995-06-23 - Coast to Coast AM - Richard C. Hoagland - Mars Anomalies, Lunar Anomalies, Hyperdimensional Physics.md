@@ -753,7 +753,7 @@ So why, if this was a problem with that more primitive version of these TWTs, di
 What was the fear?
 
 [00:45:49] Richard C. Hoagland:  
-The fear was that- this is really interesting. Some of the guys at JPL basically said, "But if you do that, you'll wipe out the mission." Now wait a minute. We have lost a spacecraft. It's not communicating. No one knows whether it's gone into orbit around Mars automatically or it's a million miles away orbiting the sun as a piece of lifeless junk.
+The fear was that- this is really interesting. Some of the guys at JPL basically said, "But if you do that, you'll wipe out the mission." Now wait a minute. We have lost a spacecraft. It's not communicating. No one knows whether it's gone into orbit around Mars automatically or it's 1 million miles away orbiting the sun as a piece of lifeless junk.
 
 And they're saying, "Oh, we can't reboot the computer because we might wipe out the mission."
 

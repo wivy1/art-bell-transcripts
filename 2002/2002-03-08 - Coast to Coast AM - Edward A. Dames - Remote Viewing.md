@@ -403,7 +403,7 @@ Now the pyramid in Giza represents the dead center of all landmass on the face o
 Well, I don't know about that.
 
 [00:38:39] Caller 5:  
-Okay. Now on the back of the one dollar bill, you see a pyramid with an eye on the top.
+Okay. Now on the back of the $1 bill, you see a pyramid with an eye on the top.
 
 [00:38:45] Art Bell:  
 Yes.

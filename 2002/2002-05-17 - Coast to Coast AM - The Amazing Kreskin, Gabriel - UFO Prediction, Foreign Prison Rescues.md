@@ -3038,16 +3038,16 @@ Hundred, five hundred, eight hundred, and a thousand. You are not sniper trained
 Really?
 
 [02:46:33] Caller 7 (Derek):  
-Why don't you tell me what the wind deflection would be at 400 yards with a 10 mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation. What is the wind deflection of a hundred sixty-eight grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the ten mile an hour wind deflection is. Say again.
+Why don't you tell me what the wind deflection would be at 400 yards with a 10 mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation. What is the wind deflection of a hundred sixty-eight grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the 10 mile an hour wind deflection is. Say again.
 
 [02:47:04] Gabriel:  
 It's what you have available.
 
 [02:47:05] Caller 7 (Derek):  
-Okay. Typically, then you're going to have a one hundred sixty-plus grain ball ammunition available from various military sources. What would be in a ten mile an hour wind. You're sniper trained, and this is they're very basic. I'm not hitting you with twenty or thirty mile an hour wind.
+Okay. Typically, then you're going to have a one hundred sixty-plus grain ball ammunition available from various military sources. What would be in a 10 mile an hour wind. You're sniper trained, and this is they're very basic. I'm not hitting you with 20 or 30 mile an hour wind.
 
 [02:47:22] Gabriel:  
-That twenty or thirty mile an hour wind, I wouldn't be shooting, sir.
+That 20 or 30 mile an hour wind, I wouldn't be shooting, sir.
 
 [02:47:25] Caller 7 (Derek):  
 Well, you can if you're a sniper trained.

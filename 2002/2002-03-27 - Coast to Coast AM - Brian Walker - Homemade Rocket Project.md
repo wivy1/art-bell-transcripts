@@ -530,7 +530,7 @@ No, no, not at all. In fact, you know, when I was out, I went to one airbase las
 Well, I would like to come up even to see your bailout at 15,000.
 
 [00:58:06] Brian Walker:  
-That's going to be a very significant event in and of itself, just because no one's ever launched himself in a private rocket. I mean, as far as oh, no, either it's either been in a Russian or American spacecraft that any human being has ever gone up in a rocket, whether it's you know 500 feet or 5,000 feet or a hundred miles.
+That's going to be a very significant event in and of itself, just because no one's ever launched himself in a private rocket. I mean, as far as oh, no, either it's either been in a Russian or American spacecraft that any human being has ever gone up in a rocket, whether it's you know 500 feet or 5,000 feet or 100 miles.
 
 [00:58:26] Art Bell:  
 Are there any laws against you're doing this?

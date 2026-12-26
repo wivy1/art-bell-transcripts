@@ -2574,7 +2574,7 @@ I was calling to give you an update on that crop circle in Butte, Nebraska.
 Oh, thank you. Yes, that apparently is being regarded, according to the newspaper article, as not a hoax.
 
 [02:30:08] Caller 40 (Brian):  
-No, that's no. What I have gathered from people who have gone there is that the man was out there doing his crops and stuff, taking care of them, and he came upon a hundred-yard strip, straight strip, where they were broken off over, like perfectly broken off, and then at the end of the strip was the circle where the craft had evidently landed.
+No, that's no. What I have gathered from people who have gone there is that the man was out there doing his crops and stuff, taking care of them, and he came upon a 100-yard strip, straight strip, where they were broken off over, like perfectly broken off, and then at the end of the strip was the circle where the craft had evidently landed.
 
 [02:30:30] Art Bell:  
 Well, I know Levengood, Doctor Levengood, has looked at it, and others, and everybody that is looked has said this is not a hoax.

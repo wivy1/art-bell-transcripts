@@ -220,7 +220,7 @@ I used to work for a big oil company for 16 years. I blended the oil for the who
 Well, I know that in Louisiana and Texas and Oklahoma, many areas in the Midwest, we capped wells some time ago. I thought that was kind of a wise move. Might as well use foreign oil for as long as we can get it. And if it ever becomes profitable to do so, and with today's oil prices, we may be about there. It would be time to reopen those wells.
 
 [00:30:57] Caller 8 (Ralph):  
-Well, the thing is that the companies; it only costs 62 cents to make, and they're jacking the price up so high. We used to turn the blenders down just to raise the price up 15 cents, and the oil industry doesn't want people to know about it. It's getting out of hand.
+Well, the thing is that the companies; it only costs 62¢ to make, and they're jacking the price up so high. We used to turn the blenders down just to raise the price up 15¢, and the oil industry doesn't want people to know about it. It's getting out of hand.
 
 [00:31:15] Art Bell:  
 What are you paying for gas where you are now?

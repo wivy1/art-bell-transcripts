@@ -495,7 +495,7 @@ Well, I don't think we should think of the disparate timelines as paradoxical pe
 Yes, but you've got change. You've got change.
 
 [01:07:55] Andrew D. Basiago:  
-According to one estimate, the multiverse contains as many timelines as would be expressed numerically by a number at twelve point type that would stretch for a hundred and thirty million miles.
+According to one estimate, the multiverse contains as many timelines as would be expressed numerically by a number at twelve point type that would stretch for 130 million miles.
 
 [01:08:10] Art Bell:  
 Okay, that's a lot. Does the end result though still tend to be the same? It must.

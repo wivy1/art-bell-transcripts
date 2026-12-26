@@ -592,7 +592,7 @@ And what I have learned is that it's community being reborn. It's people who thr
 Having said that, can you relate those golden aura areas to changes in the map?
 
 [00:53:24] Gordon-Michael Scallion:  
-They, I believe that that they are. There's a variable in the map of about fifty to a hundred miles of where these lines draw, and I never could figure out you know what that variable was.
+They, I believe that that they are. There's a variable in the map of about 50 to 100 miles of where these lines draw, and I never could figure out you know what that variable was.
 
 And I realized more recently that it has to do with with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
@@ -1439,7 +1439,7 @@ Any one force by itself would not would not function properly. You could build a
 You say you saw its construction. It seems impossible that human beings could have constructed that particular pyramid. I've heard that again and again. So if you saw how it was done, how was it done?
 
 [02:15:03] Gordon-Michael Scallion:  
-The stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
+The stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down 400 or 500 feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
 
 I was watching them cut holes, and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 

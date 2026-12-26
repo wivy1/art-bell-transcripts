@@ -17,7 +17,7 @@ Good evening, Art.
 Good evening. What do we know?
 
 [00:05:50] Peter Davenport:  
-Not enough yet, but it was. It must have been a dramatic evening over Central Texas this night. We got a call from Round Rock, Texas, at about oh, it was just before 7 o'clock this evening, Seattle time. A gentleman called and said that his son had just seen something in Round Rock, Texas. That's just north of Austin, about thirty or forty miles, according to my map. And this young fellow got on the line and he described what had happened to him. He was in the garage of his home and he walked outside and his attention apparently was drawn immediately to the night sky, close to directly overhead.
+Not enough yet, but it was. It must have been a dramatic evening over Central Texas this night. We got a call from Round Rock, Texas, at about oh, it was just before 7 o'clock this evening, Seattle time. A gentleman called and said that his son had just seen something in Round Rock, Texas. That's just north of Austin, about 30 or 40 miles, according to my map. And this young fellow got on the line and he described what had happened to him. He was in the garage of his home and he walked outside and his attention apparently was drawn immediately to the night sky, close to directly overhead.
 
 [00:06:28] Art Bell:  
 Right.
@@ -2291,7 +2291,7 @@ Well, in that case.
 And it's in the telephones, and we can't get it out of the telephones either.
 
 [02:18:16] Art Bell:  
-So that's what it's like living a thousand feet from WPHT.
+So that's what it's like living 1,000 feet from WPHT.
 
 [02:18:21] Caller 41:  
 Yep.

@@ -504,7 +504,7 @@ If I can examine one more little aspect of that, is the following. I mean, how f
 Well, I guess the conventional wisdom, Johnny, is that it would change the orbit, not much, but just enough to cause it to miss.
 
 [00:46:34] John Zajac:  
-Well, does that mean instead of hitting dead center in New York, we only hit Brooklyn with a hundred-mile impact? I mean, you see my point. We'd have to be able to see it coming, you know, from great distances. This thing's moving at close to 50,000 miles per hour. Our fastest rockets travel at 18,000 miles per hour. First of all, do we have the technology and radar to time things so perfectly that we can actually get this thing to explode 100 yards apart from this thing at speeds of fifty or sixty plus thousand miles per hour?
+Well, does that mean instead of hitting dead center in New York, we only hit Brooklyn with a 100-mile impact? I mean, you see my point. We'd have to be able to see it coming, you know, from great distances. This thing's moving at close to 50,000 miles per hour. Our fastest rockets travel at 18,000 miles per hour. First of all, do we have the technology and radar to time things so perfectly that we can actually get this thing to explode 100 yards apart from this thing at speeds of fifty or sixty plus thousand miles per hour?
 
 [00:47:03] Art Bell:  
 Very problematic.

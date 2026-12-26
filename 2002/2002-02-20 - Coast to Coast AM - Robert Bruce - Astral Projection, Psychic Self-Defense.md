@@ -1130,7 +1130,7 @@ Yeah. Oh yes.
 And this is all unknown territory. If you don't know what's happening, it is terrifying. But knowledge replaces fear. If you understand the mechanics of the process, which I focus on in my book, Astral Dynamics, it explains the process and takes a lot of the fear out of it. If you understand what's happening, and then you can go and do it and experience out of body experiences.
 
 [01:52:49] Art Bell:  
-But you know what it's like, Robert. It's like standing up on top of a cliff and looking down and seeing rocks a thousand feet below, and jumping. And you know, having someone say, "Go ahead and jump. You'll be all right. You'll be okay. Jump."
+But you know what it's like, Robert. It's like standing up on top of a cliff and looking down and seeing rocks 1,000 feet below, and jumping. And you know, having someone say, "Go ahead and jump. You'll be all right. You'll be okay. Jump."
 
 [01:53:06] Robert Bruce:  
 Yeah.

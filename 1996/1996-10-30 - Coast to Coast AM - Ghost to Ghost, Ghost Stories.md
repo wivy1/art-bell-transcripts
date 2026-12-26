@@ -3272,7 +3272,7 @@ On the fellow, he turned out to have no ID. Gave him a name, whatever the name w
 Sure.
 
 [02:41:58] Caller 36 (Forrest):  
-Yeah, he didn't necessarily search him, but he had no reason to hold him or act any further. So, about twenty or thirty miles down the road, as he was driving along, he spots another fellow standing alongside the road. This guy knew the area real well. He did not turn back on himself or get lost. He pulls over. Here we go again. The guy comes over the car. Officer rolls down the opposite window. The guy looks inside the patrolman's car, and he realizes it's the same guy.
+Yeah, he didn't necessarily search him, but he had no reason to hold him or act any further. So, about 20 or 30 miles down the road, as he was driving along, he spots another fellow standing alongside the road. This guy knew the area real well. He did not turn back on himself or get lost. He pulls over. Here we go again. The guy comes over the car. Officer rolls down the opposite window. The guy looks inside the patrolman's car, and he realizes it's the same guy.
 
 He looks at him. You know, it's kind of taken aback. Decides, hey, what's up with this? Gets out of his car, turns the lights on. You know, walks around the car, proceeds to want to interrogate this fellow further, and he's just gone. Gone. He's just not there.
 

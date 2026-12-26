@@ -287,7 +287,7 @@ That's impossible. I mean, I guess maybe it-
 I mean, I can't. I can't. You know, I can't substantiate any of that. But you know, that's just one of the many stories surrounding the hole. I would. I would have to say that there's an underwater flow or an underground flow of water somewhere.
 
 [00:10:25] Art Bell:  
-Yeah, but what? Yeah, but what could get it a hundred feet higher than the adjacent water table at the lake. I don't know. That really doesn't make sense. And they got the line down how far again without ever hitting bottom?
+Yeah, but what? Yeah, but what could get it 100 feet higher than the adjacent water table at the lake. I don't know. That really doesn't make sense. And they got the line down how far again without ever hitting bottom?
 
 [00:10:41] Robert McCallum:  
 Down to sea level, which is above 1,800 feet.

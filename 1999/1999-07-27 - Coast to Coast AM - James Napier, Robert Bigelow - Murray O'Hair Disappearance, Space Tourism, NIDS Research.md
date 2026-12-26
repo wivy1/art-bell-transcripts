@@ -905,7 +905,7 @@ Well, there's a, you know, the answer is yes and no. I think first of all, NASA 
 That's correct.
 
 [01:28:19] Robert Bigelow:  
-And even to this day, and they were reminded of that again in the middle '80s by Congress. And even to this day, 98 cents of every dollar stays right in NASA to fund its payroll of 20,000 employees, to fund its centers, its 13 centers of operation in this country.
+And even to this day, and they were reminded of that again in the middle '80s by Congress. And even to this day, 98¢ of every dollar stays right in NASA to fund its payroll of 20,000 employees, to fund its centers, its 13 centers of operation in this country.
 
 [01:28:36] Art Bell:  
 Wow.

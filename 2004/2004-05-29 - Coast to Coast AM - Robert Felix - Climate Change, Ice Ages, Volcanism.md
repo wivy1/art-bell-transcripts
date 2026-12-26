@@ -680,7 +680,7 @@ If Yellowstone should go off, I would say that we would be in an ice age in a ma
 Weeks. Explain if the caldera there let go. What would happen if Yellowstone let go? What would happen?
 
 [01:18:17] Robert Felix:  
-Oh well, for one thing, Yellowstone. The last major eruption was like 640,000 years ago, and at a magnetic reversal, by the way. But during that, when that happened, they the volcanic ash in eastern Nebraska ended up being 7 feet deep. I mean, scientists now that have done excavations, it was 7 feet deep, and there would have a volcanic eruption that size. There would be twelve to fourteen inches of volcanic ash on the Gulf Coast.
+Oh well, for one thing, Yellowstone. The last major eruption was like 640,000 years ago, and at a magnetic reversal, by the way. But during that, when that happened, they the volcanic ash in eastern Nebraska ended up being 7 feet deep. I mean, scientists now that have done excavations, it was 7 feet deep, and there would have a volcanic eruption that size. There would be 12 to 14 inches of volcanic ash on the Gulf Coast.
 
 [01:18:54] Art Bell:  
 Sounds like Vesuvius.
@@ -1229,7 +1229,7 @@ Different story there. Now, Alaska, and that gave me a problem too, Art. Is how 
 Yeah, I mean, last several years they've had trouble with the races up there, the big dog sled races. They don't have the snow and the ice to have the race.
 
 [01:55:32] Robert Felix:  
-Well, what I think is happening, I think it has to do with the warming oceans. Any landmass that is close to the warming oceans, where the breezes, the warmer breezes, are blowing over them, is going to be melting. But when you go inland, Art, that's where the difference is. When you go inland, the Antarctic ice sheet is growing thicker. The Greenland ice sheet is growing thicker. Now, the Antarctic ice sheet covers something like five million square miles. The Greenland ice sheet covers another 700,000 square miles. That is twice as big as the continental United States.
+Well, what I think is happening, I think it has to do with the warming oceans. Any landmass that is close to the warming oceans, where the breezes, the warmer breezes, are blowing over them, is going to be melting. But when you go inland, Art, that's where the difference is. When you go inland, the Antarctic ice sheet is growing thicker. The Greenland ice sheet is growing thicker. Now, the Antarctic ice sheet covers something like 5 million square miles. The Greenland ice sheet covers another 700,000 square miles. That is twice as big as the continental United States.
 
 [01:56:13] Art Bell:  
 It's big.

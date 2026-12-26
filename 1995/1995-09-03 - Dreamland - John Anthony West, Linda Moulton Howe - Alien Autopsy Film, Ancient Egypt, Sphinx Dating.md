@@ -200,7 +200,7 @@ Hello.
 Hi, John. Give us a little primer. Those of us who don't know a lot about it, what is the Sphinx?
 
 [00:25:08] John Anthony West:  
-Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, 66 feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
+Ah, what is the Sphinx? It's a gigantic statue, 240 feet long. I think it's the largest statue on Earth, 66 feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
 
 [00:25:48] Art Bell:  
 What do you lean toward?

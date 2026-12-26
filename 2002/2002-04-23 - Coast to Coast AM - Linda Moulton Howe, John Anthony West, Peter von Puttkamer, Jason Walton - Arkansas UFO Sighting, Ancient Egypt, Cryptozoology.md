@@ -1572,7 +1572,7 @@ Absolutely.
 Very very serious stories. I mean, seen again and again and again and again. So, and now in modern times, we're even seeing more of them, of these monster like things in the very deep.
 
 [02:20:29] Peter von Puttkamer:  
-Well, let me just tell you another thing about this creature that it was. There was a series of coincidental things that happened on this that were quite remarkable for me. Now we interviewed this lady that Terry Osland, who you heard first, her encounter with this creature. It was she was walking her dog and she came down to the beach and this animal was on the beach, thirty to forty feet long. The neck was up 15 feet in the air, staring at her.
+Well, let me just tell you another thing about this creature that it was. There was a series of coincidental things that happened on this that were quite remarkable for me. Now we interviewed this lady that Terry Osland, who you heard first, her encounter with this creature. It was she was walking her dog and she came down to the beach and this animal was on the beach, 30 to 40 feet long. The neck was up 15 feet in the air, staring at her.
 
 And.
 

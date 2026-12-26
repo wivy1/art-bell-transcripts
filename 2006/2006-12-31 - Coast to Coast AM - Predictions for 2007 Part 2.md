@@ -97,7 +97,7 @@ Oh, there are so many beautiful areas to show her here, but she has gone now fro
 It's very cold over your way, isn't it?
 
 [00:14:28] Art Bell:  
-It has been. Well, the day we arrived, the winds were doing fifty-five and sixty miles an hour. The temperature was in the twenties. Try and imagine that as your first day greeting in the U.S.
+It has been. Well, the day we arrived, the winds were doing 55 and 60 miles an hour. The temperature was in the twenties. Try and imagine that as your first day greeting in the U.S.
 
 [00:14:41] Caller 3 (John):  
 Well, get the hard stuff over with, and then everything is downhill from there.

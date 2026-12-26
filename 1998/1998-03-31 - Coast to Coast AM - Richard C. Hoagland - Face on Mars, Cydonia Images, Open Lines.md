@@ -1931,7 +1931,7 @@ If I could sit down with this guy, which would be kind of a neat thing. I mean, 
 Richard. What evidence of God do you see anywhere other than Earth?
 
 [03:01:05] Richard C. Hoagland:  
-Well, I am sitting at roughly seven thousand or eight thousand feet. Right. If I were to take the phone outside on the veranda and look straight up, there are literally a million stars spangling back at me tonight. That to me is overwhelming. Remember the phrase, "The heavens declareth His handiwork."
+Well, I am sitting at roughly 7,000 or 8,000 feet. Right. If I were to take the phone outside on the veranda and look straight up, there are literally a million stars spangling back at me tonight. That to me is overwhelming. Remember the phrase, "The heavens declareth His handiwork."
 
 [03:01:26] Art Bell:  
 But you would be accused of being deceived. Yes, they are there, but you evaded my question. There is no evidence that any of those dots of light, or any of the planets that we imagine revolve around them, harbor anything that would be evidence of God's works anywhere but Earth.

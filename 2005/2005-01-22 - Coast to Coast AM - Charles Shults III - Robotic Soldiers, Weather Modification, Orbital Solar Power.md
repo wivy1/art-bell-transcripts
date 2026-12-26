@@ -1502,7 +1502,7 @@ Yep. And they can be scaled up, made much larger, and replace more of them. It's
 That's.
 
 [01:43:43] Charles Shults III:  
-And the interesting thing is, our target cost for power generation at this point is five to seven cents per kilowatt hour. But over time, after the first few become operational, that could drop to three cents per kilowatt hour.
+And the interesting thing is, our target cost for power generation at this point is 5¢ to 7¢ per kilowatt hour. But over time, after the first few become operational, that could drop to 3¢ per kilowatt hour.
 
 [01:43:54] Art Bell:  
 That's cheap. Oh boy, is that cheap! And that's a lot of power plants you'd be replacing. And what is there any estimation of the cost of construction and launching, and then the whole ball of wax, the satellite, getting it up there, the cost of the ground station, and then whatever?

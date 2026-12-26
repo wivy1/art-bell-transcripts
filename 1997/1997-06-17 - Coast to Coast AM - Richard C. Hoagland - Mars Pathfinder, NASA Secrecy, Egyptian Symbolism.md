@@ -2278,7 +2278,7 @@ Okay.
 From you. I, you know, it's very interesting that Phoenix would be chosen as a site. Phoenix is very conservative, and people here are not open to things. It's a very conservative city. Yes, it is. And there would be a great deal of fear if something like that were to come down here.
 
 [03:06:49] Richard C. Hoagland:  
-Well, I'm not saying it would come down. I'm thinking that it might be brought up. Right. In other words, if Phoenix is on a sedimentary floodplain, about a thousand feet or two thousand feet above something very interesting that's 300,000 years old and buried deeply by sedimentation below the current city, and it is still active. In other words, we're talking a technology here that actually could survive several hundred thousand years. That's the nature of hyperdimensional physics, Art.
+Well, I'm not saying it would come down. I'm thinking that it might be brought up. Right. In other words, if Phoenix is on a sedimentary floodplain, about 1,000 feet or 2,000 feet above something very interesting that's 300,000 years old and buried deeply by sedimentation below the current city, and it is still active. In other words, we're talking a technology here that actually could survive several hundred thousand years. That's the nature of hyperdimensional physics, Art.
 
 [03:07:16] Art Bell:  
 Well, you know a lot. You're not kidding, don't you?

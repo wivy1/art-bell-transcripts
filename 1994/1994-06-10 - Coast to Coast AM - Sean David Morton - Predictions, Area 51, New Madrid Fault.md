@@ -534,7 +534,7 @@ Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually
 [00:54:04] Sean David Morton:  
 So I managed to basically I just rented my house and sold a lot of stuff that I had, and I just started traveling around the world.
 
-And it was there that I traveled to India and I lived in India for a period of time, and I lived at the Dalai Lama's compound in Dharamsala, in northern India. And it was the Dalai Lama who told me to go to this monastery that I lived in called Tengboche, and Tengboche is at the foot of Ama Dablam. It's in Nepal, just about sixty miles or so from the border of Tibet.
+And it was there that I traveled to India and I lived in India for a period of time, and I lived at the Dalai Lama's compound in Dharamsala, in northern India. And it was the Dalai Lama who told me to go to this monastery that I lived in called Tengboche, and Tengboche is at the foot of Ama Dablam. It's in Nepal, just about 60 miles or so from the border of Tibet.
 
 [00:54:35] Sean David Morton:  
 You could actually see if you climb up on one of the mountains, you can you could see on a good day Mount Everest down the valley there. And I lived at this monastery for eight months, and there I specifically trained in earth healing techniques, prayer, meditation, astral travel, a lot of the things, just basically the things that they taught, the basic skills of learning how to control the mind, how to quiet the spirit, how to center oneself, and once you get to that point, you can then pick up the energy and pick up the feeling of the planet.

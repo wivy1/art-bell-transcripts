@@ -42,7 +42,7 @@ Yes. A couple of things, Art. I'd like to recommend for if you do open lines nex
 Oh, you can be sure of it, Mark. There are probably legions of hubrids out there, just probably dying to call in.
 
 [00:16:50] Caller 1 (Mark):  
-Great. And about 30 years from now, I think there'll be a fifty-kilometer no-man zone along any land bordering with the northern Pacific Ocean due to Fukushima.
+Great. And about 30 years from now, I think there'll be a 50-kilometer no-man zone along any land bordering with the northern Pacific Ocean due to Fukushima.
 
 [00:17:07] Art Bell:  
 30 years from now, Mark, do you think that Switzerland will still be a neutral country?

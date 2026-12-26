@@ -788,7 +788,7 @@ If you took out the plastic surgery and the expensive hormones. You could do a p
 No, but I wanted the whole works.
 
 [01:18:51] Ronald Klatz:  
-The whole works. Yeah, the first year, if you're going to get plastics, you know, plastics alone are going to be ten, twenty, you know, ten or twenty thousand dollars. I mean, you may get by with $5,000. Let me break it down. The nutritional, non-hormonal, non-drug therapy program of anti-aging medicine, which covers about 80% of what we do, is about two thousand to three thousand dollars a year. If you add on top of that hormones and drug therapy, you're probably looking another two thousand to three, four thousand dollars a year.
+The whole works. Yeah, the first year, if you're going to get plastics, you know, plastics alone are going to be ten, twenty, you know, ten or twenty thousand dollars. I mean, you may get by with $5,000. Let me break it down. The nutritional, non-hormonal, non-drug therapy program of anti-aging medicine, which covers about 80% of what we do, is about $2,000 to $3,000 a year. If you add on top of that hormones and drug therapy, you're probably looking another two thousand to three, four thousand dollars a year.
 
 [01:19:24] Art Bell:  
 Okay.

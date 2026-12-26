@@ -1690,7 +1690,7 @@ Pack them in. So I started just kind of wandering aimlessly around, hoping that 
 Yes.
 
 [01:40:41] Caller 16 (Peter):  
-And flies down about twenty or thirty yards and back into the trees. And I do not know why, but I followed that bird and walked down in the direction where that bird had flown. And when I got down to about where the bird had flown back into the trees, it came out again and flew another twenty, thirty yards around. And so I just kept following, and I followed it pretty much all the way around to the opposite side from where I was.
+And flies down about 20 or 30 yards and back into the trees. And I do not know why, but I followed that bird and walked down in the direction where that bird had flown. And when I got down to about where the bird had flown back into the trees, it came out again and flew another twenty, thirty yards around. And so I just kept following, and I followed it pretty much all the way around to the opposite side from where I was.
 
 [01:41:11] Art Bell:  
 Yes.

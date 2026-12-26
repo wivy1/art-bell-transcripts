@@ -1079,16 +1079,16 @@ All of this though is based on the speed of light, right? In other words, based 
 Well, there's that. There's that. But beyond that, just tuning in a signal, the guy who sent the signal doesn't know that you've tuned that in. Only if you respond to him. Now, in some sense, we have been responding with our television broadcasts, if you will, for fifty, sixty years. So, you know, they may know that we're here.
 
 [01:37:39] Art Bell:  
-So that would mean our TV signals could be fifty or sixty light years out.
+So that would mean our TV signals could be 50 or 60 light years out.
 
 [01:37:43] Seth Shostak:  
 Right.
 
 [01:37:44] Art Bell:  
-Okay, hold it right there, Seth. We're at a break point. From the high desert, I'm Art Bell with Seth Shostak. Fifty to sixty light years out. That means our signals could be that far out. In other words, 60 years of traveling at the speed of light. And I think the first broadcast, probably as noted in the movie Contact, was Hitler. I really do think it was the first. Anyway, we'll be right back.
+Okay, hold it right there, Seth. We're at a break point. From the high desert, I'm Art Bell with Seth Shostak. 50 to 60 light years out. That means our signals could be that far out. In other words, 60 years of traveling at the speed of light. And I think the first broadcast, probably as noted in the movie Contact, was Hitler. I really do think it was the first. Anyway, we'll be right back.
 
 [01:38:14] Art Bell:  
-Fifty to sixty light years out, our stuff. Seth, that three minute transmission you talked about, the one made from Arecibo, it really wasn't repeated, and there's a reason why it wasn't repeated. If I'm if I remember correctly, there were a group of scientists who got together and said, you know, this might not be such a really spiffy idea because if we send out a specific signal intended to be received by ETs, they might receive it and they might come and investigate. And actually, that is the reason that we didn't continue doing it, isn't it?
+50 to 60 light years out, our stuff. Seth, that three minute transmission you talked about, the one made from Arecibo, it really wasn't repeated, and there's a reason why it wasn't repeated. If I'm if I remember correctly, there were a group of scientists who got together and said, you know, this might not be such a really spiffy idea because if we send out a specific signal intended to be received by ETs, they might receive it and they might come and investigate. And actually, that is the reason that we didn't continue doing it, isn't it?
 
 [01:38:51] Seth Shostak:  
 Well, I don't think that that's quite true. It's

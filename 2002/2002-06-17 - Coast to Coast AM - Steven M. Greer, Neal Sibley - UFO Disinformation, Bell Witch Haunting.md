@@ -825,7 +825,7 @@ I'm in Mississippi.
 You're in Mississippi, all right.
 
 [01:16:31] Neal Sibley:  
-Madison, Mississippi. So I went to Natchez, Mississippi. Visit my partner. I told him, you know, my basic outline. I come back home. Here's his history book, and for the first time, I read the story of the Bell Witch. Well, at that point, I look on the map. I'd never heard. I mean, I couldn't believe I'm from Tennessee. I'd never heard of this thing, but I knew right away this was my story, even though it scared the Dickens out of me. I looked on the map. Adams, Tennessee. I was born less than ten or fifteen miles from that farm.
+Madison, Mississippi. So I went to Natchez, Mississippi. Visit my partner. I told him, you know, my basic outline. I come back home. Here's his history book, and for the first time, I read the story of the Bell Witch. Well, at that point, I look on the map. I'd never heard. I mean, I couldn't believe I'm from Tennessee. I'd never heard of this thing, but I knew right away this was my story, even though it scared the Dickens out of me. I looked on the map. Adams, Tennessee. I was born less than 10 or 15 miles from that farm.
 
 [01:17:02] Art Bell:  
 Oh.

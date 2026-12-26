@@ -2452,7 +2452,7 @@ Per year.
 All right.
 
 [03:21:37] Ronald Klatz:  
-That's for the diagnostics and for the you know for the medical program. If you're going to, now that doesn't include your nutrients. Most people who are on anti-aging medicine are spending about a hundred to two hundred dollars a month in nutrients.
+That's for the diagnostics and for the you know for the medical program. If you're going to, now that doesn't include your nutrients. Most people who are on anti-aging medicine are spending about $100 to $200 a month in nutrients.
 
 [03:21:50] Art Bell:  
 Okay.

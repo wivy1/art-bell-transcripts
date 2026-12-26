@@ -2279,7 +2279,7 @@ Huh.
 And at the tail end of it, it did turn green, like you've been saying. But I've seen on our news report that it looked like it was close to a lot of people, and they had dots on the map that showed that it was near Las Vegas, that it was near Napa. So I tend to believe that it was a space satellite that broke up into various pieces, and I think several people saw what seems to be the same thing.
 
 [02:16:03] Art Bell:  
-All right, I I that's also very good observation, sir. And I've not heard anybody say that it was seen anywhere near as far north as Alaska. But I try and imagine if this came down and exploded, or burned out as you suggested, ten to fifteen miles from you, then truly it would not have been seen as far north as Fairbanks, and I've got reports it was seen in Fairbanks. As a matter of fact, I guess what I ought to do is open the lines for those who have seen it and try and outline where it has been seen, because I don't think the Associated Press people completely know where. West of the Rockies, you're on the air. Hello.
+All right, I I that's also very good observation, sir. And I've not heard anybody say that it was seen anywhere near as far north as Alaska. But I try and imagine if this came down and exploded, or burned out as you suggested, 10 to 15 miles from you, then truly it would not have been seen as far north as Fairbanks, and I've got reports it was seen in Fairbanks. As a matter of fact, I guess what I ought to do is open the lines for those who have seen it and try and outline where it has been seen, because I don't think the Associated Press people completely know where. West of the Rockies, you're on the air. Hello.
 
 [02:16:53] Caller 24 (Mike):  
 Okay, is this Art Bell?

@@ -1265,7 +1265,7 @@ Yeah.
 And we had thunderstorms, and everybody got up. The whole city-Berkeley, Oakland-they all, everybody, waked everybody. They called everybody, and there was a huge all-night block party as people watched lightning and rain and heard thunder.
 
 [01:01:38] Art Bell:  
-Well, I don't have block parties here, Richard. We have it occasionally. This is the month when we get it. When you have a hundred-foot tower in your backyard during a big thunderstorm, you don't go observe the... Well, you do, but you sit out there and mostly pray, "Please don't hit my tower."
+Well, I don't have block parties here, Richard. We have it occasionally. This is the month when we get it. When you have a 100-foot tower in your backyard during a big thunderstorm, you don't go observe the... Well, you do, but you sit out there and mostly pray, "Please don't hit my tower."
 
 [01:01:54] Richard C. Hoagland:  
 I know the feeling. Remember, I'm 8,000 feet, and I have electronic gadgets like you do.
@@ -2600,7 +2600,7 @@ We see these incredible huge channels. That's why when we talked the other day a
 Yes.
 
 [01:56:08] Richard C. Hoagland:  
-Guess where they are? They're right at the edges of this ocean. They're where the waters would have rushed, for a thousand miles, 150 miles wide, and carved incredible channels in the crust because of the vacuum forces of that much water rushing at that speed over the surface under Mars gravity. And what we're now saying is that the water that we're seeing in these stains, opposite on both these poles, these tidal oceans, are the ancient seabed waters coming up from underneath the ground where there used to be the ancient oceans.
+Guess where they are? They're right at the edges of this ocean. They're where the waters would have rushed, for 1,000 miles, 150 miles wide, and carved incredible channels in the crust because of the vacuum forces of that much water rushing at that speed over the surface under Mars gravity. And what we're now saying is that the water that we're seeing in these stains, opposite on both these poles, these tidal oceans, are the ancient seabed waters coming up from underneath the ground where there used to be the ancient oceans.
 
 [01:56:49] Art Bell:  
 But doesn't it take some kind of remaining tidal pressure to force that?

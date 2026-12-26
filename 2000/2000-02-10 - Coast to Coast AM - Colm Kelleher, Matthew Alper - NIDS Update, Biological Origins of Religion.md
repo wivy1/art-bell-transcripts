@@ -226,7 +226,7 @@ It was extremely reflective. You know, it was shaped almost exactly according to
 Right.
 
 [00:26:40] Colm Kelleher:  
-The other animals were very restless, very nervous. The two the cattle and the horses, especially, were very nervous. But the object continued slowly going back and forth about thirty to forty feet, and then it would turn and go back the same way.
+The other animals were very restless, very nervous. The two the cattle and the horses, especially, were very nervous. But the object continued slowly going back and forth about 30 to 40 feet, and then it would turn and go back the same way.
 
 [00:26:56] Art Bell:  
 Holy smokes!

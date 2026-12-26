@@ -449,7 +449,7 @@ Ohio Congressman James Traficant has been convicted of bribery and corruption. H
 Of the remoras that had been attached to a shark, they swim and ride on sharks. Darted away from the group of sharks and swam either between or right behind Erich's legs. And a bull shark followed the remora and just slammed into Erich's leg.
 
 [00:48:58] Jason Walker:  
-Gasoline prices still going up. National average for a gallon of regular rising another four cents this week. Nationwide now the average $1.41 a gallon. Jason Walker with news on the USA Radio Network.
+Gasoline prices still going up. National average for a gallon of regular rising another 4¢ this week. Nationwide now the average $1.41 a gallon. Jason Walker with news on the USA Radio Network.
 
 [00:49:19] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll-free 1-888-727-5505.

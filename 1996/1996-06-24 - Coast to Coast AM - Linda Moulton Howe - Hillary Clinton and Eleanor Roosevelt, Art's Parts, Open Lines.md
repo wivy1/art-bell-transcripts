@@ -3233,7 +3233,7 @@ Where Bali Hai, they call it Bali Hai.
 Yes, I have a number of listeners there. I get postcards all the time.
 
 [02:32:32] Caller 57:  
-And then Bora Bora is about three hundred and twenty miles off the coast, off Tahiti.
+And then Bora Bora is about 320 miles off the coast, off Tahiti.
 
 [02:32:38] Art Bell:  
 Well, I'm glad you enjoyed it.

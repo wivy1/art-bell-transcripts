@@ -3229,7 +3229,7 @@ So the what you need to do is know the county they reside in, or possibly a coun
 Really?
 
 [02:41:54] Edmund Pankau:  
-In my state, Texas, for a three-dollar fee, you can run a criminal history search for any felony on anybody in the state of Texas.
+In my state, Texas, for a $3 fee, you can run a criminal history search for any felony on anybody in the state of Texas.
 
 [02:42:03] Art Bell:  
 You're kidding! I always thought this information. I used to be a police dispatcher for a 911 system, and I had access to NCIC and so forth.

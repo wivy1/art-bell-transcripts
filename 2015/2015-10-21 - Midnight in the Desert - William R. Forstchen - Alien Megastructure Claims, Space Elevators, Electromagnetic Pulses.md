@@ -734,7 +734,7 @@ Correct. Yes,
 That's just simply not the case with pillar to the sky.
 
 [01:09:41] William R. Forstchen:  
-Well, there's the beauty of it because you're overcoming gravity when you're building a building that's a thousand to three thousand feet high, but when you have a building going all the way out to geosynchronous orbit, where there is actually a counterweight that will finally be placed out beyond geosync, the rotation of the Earth imparts centrifugal force, which will keep the thing rigid. If anything, your concern is that it might split and fly up and apart rather than collapse down.
+Well, there's the beauty of it because you're overcoming gravity when you're building a building that's 1,000 to 3,000 feet high, but when you have a building going all the way out to geosynchronous orbit, where there is actually a counterweight that will finally be placed out beyond geosync, the rotation of the Earth imparts centrifugal force, which will keep the thing rigid. If anything, your concern is that it might split and fly up and apart rather than collapse down.
 
 [01:10:12] Art Bell:  
 Okay. Other than the possibility of being halfway to anywhere, which certainly you would be, what would you tout as the economic benefits of this? What else could you do with it beyond launching elsewhere?

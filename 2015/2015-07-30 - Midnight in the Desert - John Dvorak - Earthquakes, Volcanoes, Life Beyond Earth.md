@@ -73,7 +73,7 @@ Wow. Again, I guess I just object to so many movies of this kind generally destr
 Well, that's right. And there are earthquakes out there. There is an earthquake zone that runs pretty much from Reno to Las Vegas. And it can have rather large earthquakes. Not as large as the San Andreas, but you can have magnitude seven plus earthquakes there. The latest one was about 1872.
 
 [00:11:43] Art Bell:  
-Okay, maybe you can look back in records. I live in the little town called Pahrump, Nevada. We're about 65 miles west of Las Vegas and 6 miles from the California border. And a few years ago, we had a 7.3 in the desert, and let me tell you, Doctor, I've got a hundred-foot radio tower over my house, and I was sure that piece of steel was going to come cutting through the house like a knife through hot butter. You know, right? It was a big earthquake, really.
+Okay, maybe you can look back in records. I live in the little town called Pahrump, Nevada. We're about 65 miles west of Las Vegas and 6 miles from the California border. And a few years ago, we had a 7.3 in the desert, and let me tell you, Doctor, I've got a 100-foot radio tower over my house, and I was sure that piece of steel was going to come cutting through the house like a knife through hot butter. You know, right? It was a big earthquake, really.
 
 [00:12:15] John Dvorak:  
 Right. That was a Hector Mine earthquake that occurred out in the desert, and that was a magnitude seven plus earthquake.

@@ -80,7 +80,7 @@ Did you say fifty to six hundred and fifty miles?
 Yes, above the Earth's surface.
 
 [00:24:00] Art Bell:  
-Oh, that's remarkable. We have satellites that orbit the Earth at about two hundred and fifty miles, don't we?
+Oh, that's remarkable. We have satellites that orbit the Earth at about 250 miles, don't we?
 
 [00:24:08] Nicholas J. Begich:  
 Yes.

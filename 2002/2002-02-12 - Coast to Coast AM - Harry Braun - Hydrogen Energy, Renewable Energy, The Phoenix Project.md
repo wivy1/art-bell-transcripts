@@ -1606,7 +1606,7 @@ All right. So then, how do we apply pressure? Because everything in this world i
 Well, it's the Fair Accounting Act legislation that needs to be passed in the Congress and in state legislatures, which affects tax policy of fuels. We need to stop subsidizing oil, which is running out. It's highly polluting, and we have to import it. And if we're going to be subsidizing something, it should be something that can be non-polluting. We make it in our own country, and it never runs out. That's what if we're going to be subsidizing something.
 
 [01:40:37] Art Bell:  
-So sorry. So if I'm hearing you correctly, what you want to do is stop subsidizing gasoline and oil products, which would drive the price of gasoline up to, I'm sure, from your point of view, a realistic what four or five bucks a gallon.
+So sorry. So if I'm hearing you correctly, what you want to do is stop subsidizing gasoline and oil products, which would drive the price of gasoline up to, I'm sure, from your point of view, a realistic what 4 or 5 bucks a gallon.
 
 [01:40:51] Harry Braun:  
 Easy, yeah, right. Like it is in Germany, about $4 a gallon.

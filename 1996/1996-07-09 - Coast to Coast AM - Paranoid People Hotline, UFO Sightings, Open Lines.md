@@ -2849,7 +2849,7 @@ I wouldn't make the trip.
 Oh, now is that a movie review?
 
 [02:07:51] Caller 36 (Mike):  
-It was. It was okay. It was an okay movie, but I don't know. I wouldn't drive one hundred and twenty miles there to see it.
+It was. It was okay. It was an okay movie, but I don't know. I wouldn't drive 120 miles there to see it.
 
 [02:08:00] Art Bell:  
 Well, I'm not either. Plus, I know the lines are very long. The weather is hot. My temper is short, and so I haven't made the trip yet. You know, but the time will come. I'll be in town for some reason or another, and I'll go see it.

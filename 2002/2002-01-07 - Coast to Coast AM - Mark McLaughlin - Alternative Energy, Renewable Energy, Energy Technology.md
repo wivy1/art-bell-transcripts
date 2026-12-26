@@ -1505,7 +1505,7 @@ No. No. It operated just like a regular car.
 Yeah, pretty much. Yeah, I didn't. I really had no complaints. And the beauty of it is, you're looking at sixty, seventy miles to the gallon for gasoline.
 
 [01:36:06] Art Bell:  
-Sixty to seventy miles for a gallon.
+60 to 70 miles for a gallon.
 
 [01:36:09] Mark McLaughlin:  
 Yeah, and that could get better.

@@ -1022,7 +1022,7 @@ Where you think they would be from?
 [01:15:49] Kevin Randle:  
 Then- oh, I- there is nothing that we have that gives us a clue based on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
 
-The question becomes: Is- if you can travel interstellar distances, does the length of, of the, of the trip become relevant? In other words, is it as easy to travel eight or ten light years as it would be a hundred light years or two hundred light years? And if that's the case, then of course it could be from practically anywhere.
+The question becomes: Is- if you can travel interstellar distances, does the length of, of the, of the trip become relevant? In other words, is it as easy to travel eight or ten light years as it would be 100 light years or 200 light years? And if that's the case, then of course it could be from practically anywhere.
 
 If I was to speculate, I would speculate they're probably within 40 light years of Earth, and there's a number of very good star systems around or stars around that are like the Sun that would suggest that's maybe where they're from. But it's all very speculative.
 

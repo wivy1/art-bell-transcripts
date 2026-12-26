@@ -161,7 +161,7 @@ I have seen one, Jim.
 Yeah, that's right. I've heard you speak of that, and actually, a military official in Northern California admitted that the triangle is a government craft. He called it a transport. Also, according to Aviation Week in 1991, they said that diamond-shaped and triangular configurations are the trend now. Now, like I said, I'm no expert on this, but this would lead me to believe that there is a technology that we don't know about that includes this very slow-moving, huge craft, and that it's not alien.
 
 [00:21:32] Art Bell:  
-Perhaps not, but Jim, it's a big story either way. What flew over me? No, it didn't fly over me, Jim. It floated over me. What came over me was defying gravity, doing about thirty miles an hour, one hundred and fifty feet from one point of the triangle to the other, very low, about one hundred and fifty feet above, you know, classic stuff. Close encounters of the third kind. Stars blank out. Moon blanks out. This thing passes directly over our head.
+Perhaps not, but Jim, it's a big story either way. What flew over me? No, it didn't fly over me, Jim. It floated over me. What came over me was defying gravity, doing about thirty miles an hour, 150 feet from one point of the triangle to the other, very low, about 150 feet above, you know, classic stuff. Close encounters of the third kind. Stars blank out. Moon blanks out. This thing passes directly over our head.
 
 [00:22:02] Jim Keith:  
 Yeah.

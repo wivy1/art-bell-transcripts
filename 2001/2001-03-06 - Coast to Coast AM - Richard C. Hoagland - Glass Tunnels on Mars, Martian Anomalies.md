@@ -937,7 +937,7 @@ Yep.
 Okay, I have click. Oh, okay. When you click on it, then you get "Clarke Confirms." All right, all right, I've got it.
 
 [00:49:26] Richard C. Hoagland:  
-Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, a hundred miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, at the bottom of the graphic-
+Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, 100 miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, at the bottom of the graphic-
 
 [00:49:44] Art Bell:  
 Yes.

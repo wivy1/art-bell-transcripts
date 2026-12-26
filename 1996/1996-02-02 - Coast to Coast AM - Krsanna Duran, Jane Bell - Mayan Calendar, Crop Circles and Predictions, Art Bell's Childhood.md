@@ -156,7 +156,7 @@ Right, that's right. We had a report.
 Okay, and I was keeping track of crop circles and UFO activity at that time. I had a world map on the wall, and I was using pins to track activity. And I noticed that those two crop circles formed a perfect triangle with the Sun and Moon Pyramid in Mexico City.
 
 [00:23:21] Krsanna Duran:  
-And when I say perfect, I mean on the money. If you do your measurements on a globe, each leg of that triangle is two thousand one hundred and sixty miles long.
+And when I say perfect, I mean on the money. If you do your measurements on a globe, each leg of that triangle is 2,160 miles long.
 
 [00:23:32] Art Bell:  
 Wow.

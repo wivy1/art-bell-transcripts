@@ -1937,7 +1937,7 @@ No, I didn't. Because I'd like to buy one. Were they really expensive? Or
 I think it was like $1,200. It was a small remote controlled device.
 
 [02:05:29] Art Bell:  
-Oh, mine mine was a hundred and fifty feet from one point of the triangle to the other, minimum.
+Oh, mine mine was 150 feet from one point of the triangle to the other, minimum.
 
 [02:05:34] Caller 8 (Dean):  
 Yeah. Well, this was like a remote control one, but it was like it was working on that same principle. I don't know. It was. And

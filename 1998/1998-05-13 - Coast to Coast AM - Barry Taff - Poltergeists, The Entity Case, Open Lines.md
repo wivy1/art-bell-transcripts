@@ -2063,7 +2063,7 @@ SETI, SETI, you think about it. The microwave dishes are pointed out there, bill
 Yeah.
 
 [03:07:11] Caller 20 (Steve):  
-Well, what if we had a landscape of microwave dishes that just looked at fifty thousand to a hundred thousand feet above the planet Earth?
+Well, what if we had a landscape of microwave dishes that just looked at 50,000 to 100,000 feet above the planet Earth?
 
 [03:07:29] Art Bell:  
 Boy, have you just given me a good idea!

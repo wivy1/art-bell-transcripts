@@ -2036,7 +2036,7 @@ The greys, sir, in the first place, these little ones that everybody's seeing, t
 And they have no soul. These are created beings created by.
 
 [03:22:47] Red Elk:  
-They're thinking plant beings, just as most of their crafts are made out of plants and can expand or extract. Come in little at 16 feet, go out big at two hundred and fifty feet, pulling our oars.
+They're thinking plant beings, just as most of their crafts are made out of plants and can expand or extract. Come in little at 16 feet, go out big at 250 feet, pulling our oars.
 
 [03:23:05] Caller 3:  
 That's. Will we wake in the news media and the respectable people about what's going on?

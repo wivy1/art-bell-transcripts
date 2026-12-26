@@ -128,7 +128,7 @@ So that was my first rocket at age 12, and I started the whole thing, I guess, a
 So sort of, son, you need your own house. We can't use.
 
 [00:17:16] David Adair:  
-Well, as a matter of fact, my dad moved me out of the basement the very next day, and he we overhauled a big garage that was about a thousand yards from the house, and he told my mother, "Well, if anything goes bad, he won't launch and blow the house up and take us with it. It'll just be a crater where the shop was. We'll just erect a stone there. A memorial there for David. Yeah, this is where David there once was.
+Well, as a matter of fact, my dad moved me out of the basement the very next day, and he we overhauled a big garage that was about 1,000 yards from the house, and he told my mother, "Well, if anything goes bad, he won't launch and blow the house up and take us with it. It'll just be a crater where the shop was. We'll just erect a stone there. A memorial there for David. Yeah, this is where David there once was.
 
 [00:17:39] Art Bell:  
 Yeah.

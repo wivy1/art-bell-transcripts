@@ -1232,7 +1232,7 @@ Well, yeah, it would. It would. And he sort of envisioned something that was a c
 No, of course not.
 
 [02:09:13] Gene Meyers:  
-No, I would think you know that kind of thing with the Earth floating in the background, and you know, he thought that something like that might sell fifty to seventy-five million copies around the world because you know, at forty or fifty bucks a pop, which he thought would be enough to pay for that whole first habitable tank.
+No, I would think you know that kind of thing with the Earth floating in the background, and you know, he thought that something like that might sell fifty to seventy-five million copies around the world because you know, at 40 or 50 bucks a pop, which he thought would be enough to pay for that whole first habitable tank.
 
 [02:09:32] Art Bell:  
 Wow.

@@ -1241,7 +1241,7 @@ I've got somebody asking my computer, why you're only getting snatches and parts
 Well, that goes back to what I was saying earlier that I think it really takes an effort on their part to even get these few words out. Very rarely have we got anything over a sentence. In fact, I don't really think we have got anything over a sentence.
 
 [01:22:22] Art Bell:  
-You know, if I was going down the highway at about sixty or seventy miles an hour in a big eighteen wheeler and I had this show rolling right now, don't know how I'd handle that in the dark on the road in the middle of the night. All right, number nine.
+You know, if I was going down the highway at about 60 or 70 miles an hour in a big eighteen wheeler and I had this show rolling right now, don't know how I'd handle that in the dark on the road in the middle of the night. All right, number nine.
 
 [01:22:37] Brendan Cook:  
 All right, well, this gets into an interesting subject. Virtually every show we've done with you, you have asked us about a real time recorder and that we need to get one. Or

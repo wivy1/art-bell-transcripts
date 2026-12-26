@@ -719,7 +719,7 @@ Well, here's the point I want to make to you. I'll just try to wrap this up beca
 Well, maybe you were. Maybe you were assimilated. Have you thought about that?
 
 [00:50:35] Caller 9:  
-Well, I don't mean, but that's what I'm suggesting to you is they were assimilating the data for the strategy. Because come to find out, we looked into it, and the killer bees set up a hundred-yard perimeter.
+Well, I don't mean, but that's what I'm suggesting to you is they were assimilating the data for the strategy. Because come to find out, we looked into it, and the killer bees set up a 100-yard perimeter.
 
 [00:50:45] Art Bell:  
 Well, it certainly is true. We have killer bees here now.
@@ -2444,7 +2444,7 @@ Started to look. The brake just touching the brake made it go even faster. It wa
 How fast were you going?
 
 [02:08:20] Caller 30:  
-It the road was about generally a thirty-five to forty mile per hour road.
+It the road was about generally a 35 to 40 mile per hour road.
 
 [02:08:26] Art Bell:  
 Yes.

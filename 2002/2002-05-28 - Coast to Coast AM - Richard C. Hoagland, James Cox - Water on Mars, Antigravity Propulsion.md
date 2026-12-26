@@ -1295,7 +1295,7 @@ For the engines.
 Yeah, I can be up there for several hours.
 
 [01:05:14] Art Bell:  
-And you think airspeed 60 miles an hour and about a hundred and twenty miles of range?
+And you think airspeed 60 miles an hour and about 120 miles of range?
 
 [01:05:20] James Cox:  
 Yes.
@@ -3110,7 +3110,7 @@ If somebody hasn't won it already.
 No, I believe it's still available.
 
 [02:32:09] James Cox:  
-Yeah, and so I think I have a good shot at getting $10 million at the same time going into space, and I wouldn't have any problem meeting their requirements. What they're saying is, you have to do is you have to come back, and then two weeks within two weeks take three men back up to a hundred kilometers or 62 miles. That's the requirement. I don't think I'd have any problem.
+Yeah, and so I think I have a good shot at getting $10 million at the same time going into space, and I wouldn't have any problem meeting their requirements. What they're saying is, you have to do is you have to come back, and then two weeks within two weeks take three men back up to 100 kilometers or 62 miles. That's the requirement. I don't think I'd have any problem.
 
 [02:32:30] Art Bell:  
 I don't think you would either. I mean, how long would it take you to reach that kind of altitude?

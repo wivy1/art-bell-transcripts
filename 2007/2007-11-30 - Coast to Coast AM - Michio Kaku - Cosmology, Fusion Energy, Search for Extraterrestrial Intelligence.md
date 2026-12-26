@@ -1448,7 +1448,7 @@ Okay, in U.S. dollars, right now. Okay, I would imagine it would have to hit, le
 Oh, we're back to the gallon. Okay.
 
 [02:23:49] Michio Kaku:  
-Seven or eight bucks a gallon in the U.S. In the U.S. before it becomes economical to go to solar hydrogen. In other words, it's not economical at all.
+7 or 8 bucks a gallon in the U.S. In the U.S. before it becomes economical to go to solar hydrogen. In other words, it's not economical at all.
 
 [02:23:56] Art Bell:  
 Right. But between here and there, there's a lot of pain.

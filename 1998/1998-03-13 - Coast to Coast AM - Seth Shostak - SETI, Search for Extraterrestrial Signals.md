@@ -47,7 +47,7 @@ Well, that's certainly true. Unfortunately, AM radio, for example, it's good for
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
 
 [00:07:16] Seth Shostak:  
-That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of 1,000 nearby stars.
+That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out 40 or 50 light years. So that means they've reached on the order of 1,000 nearby stars.
 
 [00:07:42] Art Bell:  
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
@@ -392,7 +392,7 @@ Yeah. Yeah. I mean, you know, minute for minute, the Arecibo telescope is much b
 Twice as good as you have now.
 
 [00:27:56] Seth Shostak:  
-Well, you know, very crudely, you could say, look, it's a thousand feet across. The one we're using now is a hundred and forty feet across, so that's six times the diameter, and what's that's 36 times the area. So, you know, depending on how you want to look at it, you could say it's 36 times better, or put it another way, you could hear the same transmitter six times farther away. So,
+Well, you know, very crudely, you could say, look, it's a thousand feet across. The one we're using now is 140 feet across, so that's six times the diameter, and what's that's 36 times the area. So, you know, depending on how you want to look at it, you could say it's 36 times better, or put it another way, you could hear the same transmitter six times farther away. So,
 
 [00:28:16] Art Bell:  
 Wow.

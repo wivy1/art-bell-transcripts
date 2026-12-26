@@ -2287,7 +2287,7 @@ Yeah, but I guess we were in his way.
 You must have been disturbing a nest or something.
 
 [01:56:15] Caller 26 (Sean):  
-I don't know. It was by one of the big hotels we have here up on a Lake McDonald, which is about three hundred and eighty-two feet deep.
+I don't know. It was by one of the big hotels we have here up on a Lake McDonald, which is about 382 feet deep.
 
 [01:56:26] Art Bell:  
 I'll tell you this: any ground squirrel that attacked my boot would have the imprint of the bottom of my boot tattooed on his back.

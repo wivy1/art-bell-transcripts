@@ -1048,7 +1048,7 @@ Yes. Well, this is what the this is what the-
 It drives me nuts.
 
 [01:11:28] Larry Wilson:  
-The seismologists have concluded as a result, and they have evidence of it now. The first earthquake in recorded history that has moved the entire hemisphere happened last year. It happened down in Colombia, South America. It was about four hundred and fifty miles deep, and it was felt all the way into Canada.
+The seismologists have concluded as a result, and they have evidence of it now. The first earthquake in recorded history that has moved the entire hemisphere happened last year. It happened down in Colombia, South America. It was about 450 miles deep, and it was felt all the way into Canada.
 
 [01:11:54] Art Bell:  
 You know what I recall.

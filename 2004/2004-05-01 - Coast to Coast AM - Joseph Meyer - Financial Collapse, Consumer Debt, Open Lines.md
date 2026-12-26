@@ -797,7 +797,7 @@ I think that's a very good possibility, and I think if things even stay stable t
 Yes,
 
 [01:10:34] Joseph Meyer:  
-And it's currently now 56 cents a gallon higher than the national average.
+And it's currently now 56¢ a gallon higher than the national average.
 
 [01:10:39] Art Bell:  
 Yes,
@@ -869,7 +869,7 @@ I think it- I think, quite frankly, Art, it's going to be a combination of both 
 How will our economy be sustained if that were to occur, Joseph?
 
 [01:13:53] Joseph Meyer:  
-Well, as you know, in the 1970s, and I was certainly around those days, and I had a gas-guzzling Cadillac that had a 26-gallon gas tank, and when I bought the car, gas was 40 cents a gallon. Well, three years later, we had gas at a dollar a gallon, which everybody thought was outrageous, and where I filled up that tank for a little over $10, it was now costing me over $25. Right. So, and I remember, as I'm sure you do, when you used to go in and buy the gas with odd and even license plates, and you could get 10 gallons.
+Well, as you know, in the 1970s, and I was certainly around those days, and I had a gas-guzzling Cadillac that had a 26-gallon gas tank, and when I bought the car, gas was 40¢ a gallon. Well, three years later, we had gas at a dollar a gallon, which everybody thought was outrageous, and where I filled up that tank for a little over $10, it was now costing me over $25. Right. So, and I remember, as I'm sure you do, when you used to go in and buy the gas with odd and even license plates, and you could get 10 gallons.
 
 [01:14:30] Art Bell:  
 I remember fistfights, Joseph. I remember I had just a little inconvenience. Well, actually, a fair amount of inconvenience would break into fistfights over gasoline. Some people listening will not remember that, but I can assure you it occurred.

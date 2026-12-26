@@ -545,7 +545,7 @@ I wouldn't be talking to you on the phone anymore.
 You wouldn't?
 
 [00:42:13] Caller 9 (Tim):  
-See, Mount Hood is about forty to fifty miles east of Portland.
+See, Mount Hood is about 40 to 50 miles east of Portland.
 
 [00:42:18] Art Bell:  
 Did you ever? There was a movie I can't remember what the name is right now. But the way they knew that an atomic bomb went off in New York was that they were talking to this guy in New York City, and they could hear this high squealed sound when the phone melted, and that's how they knew a nuclear device had gone off in New York City.

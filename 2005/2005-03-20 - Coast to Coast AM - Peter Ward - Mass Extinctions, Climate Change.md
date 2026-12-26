@@ -2189,7 +2189,7 @@ Are you okay with this so far, Peter?
 No, I'm going to disagree gently, but go ahead. Let's finish up.
 
 [02:26:57] Caller 14 (Paul):  
-Okay. The second point is about three or four months ago, I read letters by two scientists to the industrial physicist, where they said that in the geologic record, it shows that carbon dioxide lags global warming rather than leads global warming. And the third point I had to make is, back in 1954, I was paying between 25 and 30 cents a gallon for my gasoline. At the time, I was making $1 an hour. That same job pays at least $20 an hour now, so it's 20 times as much. And yet, the price of gasoline is only eight times as much, which means it's probably a much better bargain.
+Okay. The second point is about three or four months ago, I read letters by two scientists to the industrial physicist, where they said that in the geologic record, it shows that carbon dioxide lags global warming rather than leads global warming. And the third point I had to make is, back in 1954, I was paying between 25¢ and 30¢ a gallon for my gasoline. At the time, I was making $1 an hour. That same job pays at least $20 an hour now, so it's 20 times as much. And yet, the price of gasoline is only eight times as much, which means it's probably a much better bargain.
 
 [02:27:42] Art Bell:  
 Do you work for Exxon?

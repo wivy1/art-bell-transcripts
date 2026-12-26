@@ -1715,7 +1715,7 @@ It took 100,000 years to get here, so this is kind of old news. But for us, it's
 Right.
 
 [01:57:31] Seth Shostak:  
-So, in some sense, the speed of transmission is not a big concern, except if you want to have a conversation. And if you want to have a conversation, and these guys are say a thousand light years away, you say hello, and then 2,000 years you get back. You know, repeat that.
+So, in some sense, the speed of transmission is not a big concern, except if you want to have a conversation. And if you want to have a conversation, and these guys are say 1,000 light years away, you say hello, and then 2,000 years you get back. You know, repeat that.
 
 [01:57:46] Art Bell:  
 Hello there.

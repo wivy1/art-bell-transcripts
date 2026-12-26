@@ -1983,7 +1983,7 @@ Yes,
 Have you had it? I'm just asking you straight out now. Have you personally gone up on a hill or wherever you were, and have you seen somebody make a ten-acre, a complicated, precise monster the likes of which we've all seen? Have you seen humans do that or not?
 
 [02:39:34] Simeon Hein:  
-I haven't seen a ten-acre one.
+I haven't seen a 10-acre one.
 
 [02:39:36] Art Bell:  
 Not the little ones, Doctor.

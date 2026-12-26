@@ -547,7 +547,7 @@ That I hope Zahi makes it back alive.
 Actually, I hope I make it back alive.
 
 [01:05:03] Sean David Morton:  
-The only area or location that that is of interest now is that there is sort of a diamond shaped crack in the floor in the Sphinx Temple complex, not by the Sphinx, but actually to the right of the Sphinx's paw, down a couple of hundred yards or so. There's a locked gate where actually got access into this locked gate, and you know they just have a big rock on top of it, and you move this rock, and there's a it's about the size of a manhole where you can actually go down into this. When I was there in December of '96, it had actually been flooded out. They'd had some flooding in Cairo, so you couldn't get down into it. But this was the area where Zahi Hawass went down. You can go towards the pyramid about a hundred yards or so, right? And there's a big sort of red block like a stone door, and this is where Zahi made his famous videotape where he's standing in front of this stone block, saying, "Oh, Indiana Jones would wish that he would be here."
+The only area or location that that is of interest now is that there is sort of a diamond shaped crack in the floor in the Sphinx Temple complex, not by the Sphinx, but actually to the right of the Sphinx's paw, down a couple of hundred yards or so. There's a locked gate where actually got access into this locked gate, and you know they just have a big rock on top of it, and you move this rock, and there's a it's about the size of a manhole where you can actually go down into this. When I was there in December of '96, it had actually been flooded out. They'd had some flooding in Cairo, so you couldn't get down into it. But this was the area where Zahi Hawass went down. You can go towards the pyramid about 100 yards or so, right? And there's a big sort of red block like a stone door, and this is where Zahi made his famous videotape where he's standing in front of this stone block, saying, "Oh, Indiana Jones would wish that he would be here."
 
 [01:06:03] Art Bell:  
 I have that tape.
@@ -1191,7 +1191,7 @@ Yeah. If you're not well, and also the Mormons save more food. I think isn't the
 No, I listen. I agree with Sean. You're a lot better off there. Imagine being in L.A. and having, oh my God, Social Security stop.
 
 [02:09:41] Caller 7 (Helen):  
-Well, but wouldn't you be better off in a very small town, sixty or seventy miles from a big city?
+Well, but wouldn't you be better off in a very small town, 60 or 70 miles from a big city?
 
 [02:09:47] Sean David Morton:  
 Well, yes and no. I mean, it depends. I mean, it's it depends on whether or not you're growing your own food and you know you have access to a rural agricultural area or not. You know, and I don't think it's you know once again it's all going to sort of collapse. You know, it's all going to sort of fall apart rather slowly. I think, and the major cities like Los Angeles are going to be hit the worst because

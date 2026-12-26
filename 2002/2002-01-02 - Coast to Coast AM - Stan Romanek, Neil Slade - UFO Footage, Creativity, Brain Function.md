@@ -242,7 +242,7 @@ And I had my video camera with me, and I also had binoculars underneath the seat
 Oh, really?
 
 [00:19:55] Stan Romanek:  
-Now the interesting thing was this thing would hide behind. We there were those little small little puffy clouds out. Beautiful day, but just you know a few little clouds here and there, and it would hide behind these clouds and then come popping out again. And we noticed as we went forward, we went actually through three states, and this thing stayed ahead of us through three states. Now we tried pulling over to get a better shot because when you have autofocus on your camcorder, it doesn't work very well when you're doing sixty to seventy miles in a car.
+Now the interesting thing was this thing would hide behind. We there were those little small little puffy clouds out. Beautiful day, but just you know a few little clouds here and there, and it would hide behind these clouds and then come popping out again. And we noticed as we went forward, we went actually through three states, and this thing stayed ahead of us through three states. Now we tried pulling over to get a better shot because when you have autofocus on your camcorder, it doesn't work very well when you're doing 60 to 70 miles in a car.
 
 [00:20:26] Art Bell:  
 All right.

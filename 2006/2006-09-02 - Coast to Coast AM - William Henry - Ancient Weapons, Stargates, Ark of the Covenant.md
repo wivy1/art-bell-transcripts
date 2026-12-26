@@ -1081,7 +1081,7 @@ I have a question tonight pertaining back to the Nazis, I'd like you to possibly
 Thank you so much. Thank you. William?
 
 [02:27:05] William Henry:  
-Right, of course. Yeah, the Nazis were masters of propaganda and the use of symbolism. They understood the power of a symbol, using the lightning bolt to energize themselves, the swastika originally being a symbol of prosperity, which then they turned and inverted. It's it just sparked this whole incredible notion about what was going on at that time. We have to remember that at the same time the Nazis are invoking their symbols in 1935 is when FDR put the all seeing eye on the back of the one dollar bill.
+Right, of course. Yeah, the Nazis were masters of propaganda and the use of symbolism. They understood the power of a symbol, using the lightning bolt to energize themselves, the swastika originally being a symbol of prosperity, which then they turned and inverted. It's it just sparked this whole incredible notion about what was going on at that time. We have to remember that at the same time the Nazis are invoking their symbols in 1935 is when FDR put the all seeing eye on the back of the $1 bill.
 
 [02:27:39] Art Bell:  
 That's right.

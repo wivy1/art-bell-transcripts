@@ -629,7 +629,7 @@ Well, I think probably because it's again, and this is going to sound pretty off
 Yeah, a lot of people, by the way, who don't believe the good feeling guys on TV are going down to Mexico and buying the antibiotic. I saw a story the other night, and they were going to just start taking the antibiotic. Now that's stupid. Another
 
 [01:06:22] Stephen Quayle:  
-That is stupid. But here's the deal: you can get, and by the way, there are other antibiotics that work on anthrax and bubonic plague, which are both bacterias. For instance, doxycycline, penicillin, pen VK, you know, amoxicillin, a lot of the penicillin derivatives. So Cipro is absolutely not for kids. They don't recommend anyone under 19 take it because it interferes with the growth plates and the child's body, but the other reason is that Cipro is phenomenally expensive. I mean, in the United States and on the internet, goes for four to eight dollars, you know, per pill, and you're talking about needing, according to the experts, 60 days worth twice a day.
+That is stupid. But here's the deal: you can get, and by the way, there are other antibiotics that work on anthrax and bubonic plague, which are both bacterias. For instance, doxycycline, penicillin, pen VK, you know, amoxicillin, a lot of the penicillin derivatives. So Cipro is absolutely not for kids. They don't recommend anyone under 19 take it because it interferes with the growth plates and the child's body, but the other reason is that Cipro is phenomenally expensive. I mean, in the United States and on the internet, goes for $4 to $8, you know, per pill, and you're talking about needing, according to the experts, 60 days worth twice a day.
 
 [01:07:00] Art Bell:  
 Yeah, very, very expensive.

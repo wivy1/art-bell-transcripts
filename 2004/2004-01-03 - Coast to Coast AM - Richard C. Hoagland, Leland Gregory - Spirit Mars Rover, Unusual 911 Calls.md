@@ -623,7 +623,7 @@ Yeah.
 Why would they? Most of the workers didn't speak English. Why would they?
 
 [00:31:55] Art Bell:  
-Why would they be worried about digging something up if they're like a hundred or two hundred miles from the closest house?
+Why would they be worried about digging something up if they're like 100 or 200 miles from the closest house?
 
 [00:32:01] Caller 5:  
 What they told all the workers is they didn't want us to break a cord or a pipe that's already been laid.

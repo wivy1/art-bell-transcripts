@@ -443,7 +443,7 @@ CBS News has learned that federal prosecutors plan to indict 13 men in connectio
 Although it will contain numerous references to Iran and its radical Revolutionary Guard, it will not name any Iranian official as either an indicted or unindicted co-conspirator. Such a finding appears to directly contradict previous conclusions reached by the FBI's own investigation, and comes at a time when the U.S. is eager to improve relations with oil-rich Iran, following the re-election there last week of President Mohammad Khatami, a political moderate.
 
 [00:55:27] Jim Chenevey:  
-The Bush administration taking political heat in California after the EPA announced it will not relax clean air rules to allow the Golden State to stop using an expensive oxygen carrying additive in gasoline. Now California banned the use of MTBE designed to improve emissions because it's been linked with water pollution. As a result, the state is forced to use ethanol, which could hike gas prices by fifty cents a gallon. Meantime, the Bush administration may be ready to relax its opposition to caps on wholesale electricity prices in the West. Sources telling CBS News the Federal Energy Regulatory Commission will consider price mitigation, effectively price controls without calling them as much. Governor Gray Davis.
+The Bush administration taking political heat in California after the EPA announced it will not relax clean air rules to allow the Golden State to stop using an expensive oxygen carrying additive in gasoline. Now California banned the use of MTBE designed to improve emissions because it's been linked with water pollution. As a result, the state is forced to use ethanol, which could hike gas prices by 50¢ a gallon. Meantime, the Bush administration may be ready to relax its opposition to caps on wholesale electricity prices in the West. Sources telling CBS News the Federal Energy Regulatory Commission will consider price mitigation, effectively price controls without calling them as much. Governor Gray Davis.
 
 [00:56:07] Gray Davis:  
 We're trying to fix the part we can with record supply coming online and record conservation. The federal government has to fix the part they can, which is price.
@@ -979,7 +979,7 @@ Indictments are expected in the 1996 terror bombing of a U.S. military barracks 
 This is a way for them to get around the word price cap or cost-based rate and say it's mitigation. That's all right with me. I don't much care what they call it as long as they get the job done,
 
 [01:55:29] Jim Chenevey:  
-The EPA has refused to relax clean air rules for California, which would allow it to do without some gasoline additives. Governor Gray Davis says it could cost California another fifty cents a gallon. Burger King has agreed to replace the netting it uses to enclose its playgrounds at some 650 restaurants. This after a four-year-old boy became entangled and died. Jane Francis of the Consumer Product Safety Commission.
+The EPA has refused to relax clean air rules for California, which would allow it to do without some gasoline additives. Governor Gray Davis says it could cost California another 50¢ a gallon. Burger King has agreed to replace the netting it uses to enclose its playgrounds at some 650 restaurants. This after a four-year-old boy became entangled and died. Jane Francis of the Consumer Product Safety Commission.
 
 [01:55:53] Jane Francis:  
 They're going to install no-climb netting that'll prevent any access to no-climb areas, prevent kids from climbing up the net, and prevent kids from getting into areas of the play structure that could be dangerous to them.
@@ -1511,7 +1511,7 @@ President Bush due to arrive in Brussels within the hour, the second stop on his
 In arguing for the idea of a missile defense shield, Mr. Bush intends to tell the other leaders of NATO that the alliance must abandon what he describes as a Cold War mentality. He says a missile shield is needed not to defend against Russia, but against the 21st century threat posed by nuclear missiles in the hands of rogue nations and terrorist groups.
 
 [02:55:28] Jim Chenevey:  
-The EPA has refused to ease clean air rules for California to help keep the price of gasoline down. That means refiners will have to begin using ethanol as an oxygenate to help lower vehicle emissions. Governor Gray Davis says it could add another fifty cents to the price of gas per gallon. CBS News has learned that the Federal Energy Regulatory Commission is ready to consider at least some level of price controls for wholesale electricity. Congresswoman Maxine Waters.
+The EPA has refused to ease clean air rules for California to help keep the price of gasoline down. That means refiners will have to begin using ethanol as an oxygenate to help lower vehicle emissions. Governor Gray Davis says it could add another 50¢ to the price of gas per gallon. CBS News has learned that the Federal Energy Regulatory Commission is ready to consider at least some level of price controls for wholesale electricity. Congresswoman Maxine Waters.
 
 [02:55:53] Maxine Waters:  
 Prices are outrageous, and I believe that even with what we're doing, blackouts are predicted. So we need to find a way to buy energy at a reasonable cost and stop the bleeding.

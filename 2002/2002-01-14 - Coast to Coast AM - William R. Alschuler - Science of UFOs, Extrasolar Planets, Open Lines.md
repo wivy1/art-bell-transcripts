@@ -1082,7 +1082,7 @@ Yes, but what about the pulsed radar? That really might have a shot at making it
 Those, I guess, are probably 30 or 40 light years out, something like that.
 
 [01:08:22] Art Bell:  
-Thirty or forty light years, and what is within 30 or 40 light years that might suddenly be out there going, "Oh my God, look at this!"
+30 or 40 light years, and what is within 30 or 40 light years that might suddenly be out there going, "Oh my God, look at this!"
 
 [01:08:31] William R. Alschuler:  
 Well, there are actually hundreds of star systems that are hundreds of stars that are more or less like the sun, and of these, we now know, as I mentioned, something like 70 systems which are known to have planets.

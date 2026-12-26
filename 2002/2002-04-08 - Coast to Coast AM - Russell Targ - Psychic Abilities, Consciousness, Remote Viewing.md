@@ -506,7 +506,7 @@ It's neither sacred nor satanic. It's just an ability. Our contribution is to gi
 Through what medium do you believe the information is being gleaned or the ability is being exercised? Through what medium?
 
 [00:52:21] Russell Targ:  
-I think that we live in a non-local world. That is to say, you and I are separated in the physical plane by fifteen hundred miles, but in consciousness, I think that there is no separation. So, if I were a young physicist today, going into research, I would probably be doing research in non-local physics, that is, exploring the extent to which things that appear to be separated are actually connected.
+I think that we live in a non-local world. That is to say, you and I are separated in the physical plane by 1,500 miles, but in consciousness, I think that there is no separation. So, if I were a young physicist today, going into research, I would probably be doing research in non-local physics, that is, exploring the extent to which things that appear to be separated are actually connected.
 
 [00:52:50] Art Bell:  
 Are you aware, Doctor, of the experiments being done at Princeton? Do you know all about that with the computer they have there, and then what they call these eggs all over the world?

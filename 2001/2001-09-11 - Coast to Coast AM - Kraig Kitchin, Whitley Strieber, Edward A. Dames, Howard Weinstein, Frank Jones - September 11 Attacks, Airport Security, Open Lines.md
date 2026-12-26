@@ -1689,7 +1689,7 @@ Yeah, I understand that in some areas, in a kind of a spotty way, it's as high a
 Well, this major truck stop-I won't mention the name-but it's got a notice on the door of it telling why they've increased the fuel prices because they shut down all the refineries in that and all the ports from letting the fuel come in.
 
 [02:19:49] Art Bell:  
-Now I'm trying to be kind. I mean, we're talking about an industry that, as the Labor Day holiday begins, prices rise ten or twenty cents a gallon, and as the weekend ends, the prices go back down again. So I'm being probably too charitable, but there is a supply and demand aspect to it for sure.
+Now I'm trying to be kind. I mean, we're talking about an industry that, as the Labor Day holiday begins, prices rise 10¢ or 20¢ a gallon, and as the weekend ends, the prices go back down again. So I'm being probably too charitable, but there is a supply and demand aspect to it for sure.
 
 [02:20:10] Caller 28 (Richard):  
 Yes, yeah, yeah. That's what they're saying is because the supply is going to be low because they shut down their refineries internally and through the ports. That's the reason for their fuel increase, but it's definitely going up all over. From I know, but we're hearing what I'm seeing.

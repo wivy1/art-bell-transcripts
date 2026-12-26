@@ -1358,7 +1358,7 @@ It's hard to imagine what this would cause as it went through. I think you know 
 Right?
 
 [03:08:45] Jeanne Cavelos:  
-And this is something that's so, so, so tiny that even being an inch away from it could, you know, seem to be like the equivalent of being, you know, a hundred million miles from the sun. So I think it would have very strong effects, but just over a, probably over a very tiny area.
+And this is something that's so, so, so tiny that even being an inch away from it could, you know, seem to be like the equivalent of being, you know, 100 million miles from the sun. So I think it would have very strong effects, but just over a, probably over a very tiny area.
 
 [03:09:07] Art Bell:  
 Okay, first time caller line. You're on the air with Jeanne Cavelos. Hi.

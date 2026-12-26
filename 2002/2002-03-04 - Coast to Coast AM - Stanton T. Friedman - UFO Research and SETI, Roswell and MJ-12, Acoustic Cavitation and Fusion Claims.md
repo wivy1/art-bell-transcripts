@@ -647,7 +647,7 @@ Don't need to go into that.
 Yes.
 
 [00:55:27] Stanton T. Friedman:  
-But I'm focused on our local neighborhood. By that I mean within fifty-four light years of here.
+But I'm focused on our local neighborhood. By that I mean within 54 light years of here.
 
 [00:55:33] Art Bell:  
 Okay.

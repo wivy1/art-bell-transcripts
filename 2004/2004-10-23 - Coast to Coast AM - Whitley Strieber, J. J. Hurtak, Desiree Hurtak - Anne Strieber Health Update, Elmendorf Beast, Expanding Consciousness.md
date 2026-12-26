@@ -483,7 +483,7 @@ Or ground penetrating
 Radar, GPR, as it's called. And when they were using that, they confirmed what you had seen. How had you recorded what you had seen? In what way, at the time you saw all this, had you documented it?
 
 [00:55:17] J. J. Hurtak:  
-I made basic schematics or line drawings, and then I shared this with colleagues and having the opportunity to work some thirty to thirty-three meters down beneath the sands of Giza, I was able to physically take pictures in the initial phase of uncovering this particular object called the lid of the Osiris tomb.
+I made basic schematics or line drawings, and then I shared this with colleagues and having the opportunity to work some 30 to 33 meters down beneath the sands of Giza, I was able to physically take pictures in the initial phase of uncovering this particular object called the lid of the Osiris tomb.
 
 [00:55:41] Art Bell:  
 Doctor, as the physical reality began to sink in when you were in Egypt, I mean, you realized there must have been that instant when you realized, "Oh my God, I really saw it because here it is." I mean, there must have been that instant.

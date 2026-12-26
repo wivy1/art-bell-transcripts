@@ -545,7 +545,7 @@ It takes eight or nine hundred watts to get that thing up to full intensity.
 That's right.
 
 [00:38:16] Ted Randall:  
-I can't imagine something that could light it up at twenty five or thirty feet, much less a mile.
+I can't imagine something that could light it up at 25 or 30 feet, much less a mile.
 
 [00:38:21] Art Bell:  
 You don't want to imagine that because whatever is lighting that up is also irradiating you and everything else. And I can't imagine. I have no idea what happened to you, Ted, but it was big and mysterious. And I'm sure you guys are kind of on edge now, aren't you?
@@ -879,7 +879,7 @@ Well, I was about to ask, what was the what do you imagine the FAA attitude if y
 That's exactly right. Now the air safety issue has not come up on the radar screen, excuse the pun, in the United States to the same extent as South America. We know that, for example, in addition to Mexico, the Chilean Air Force and airlines in the past couple of decades have had a couple of near misses, and that has prompted the Chilean government to take UFOs extremely seriously. They formed an organization called CEFAA, and we our organization's in touch with CEFAA for that reason. There's a big air safety issue in our opinion with the multiple low flying triangular aircraft that have been seen and documented over the United States airspace in the last 10 years, and that's one of the features that we've really focused on in the last year or year and a half since our hotline opened. We've had over a hundred, between a hundred and one hundred fifty calls reports of extremely low flying triangular objects. We think that the kinds of altitudes that are being reported by with these triangular craft are unsafe, and they may constitute a safety hazard.
 
 [01:07:19] Art Bell:  
-Well, the one that came over my wife and myself was one hundred and fifty feet or so in the air. That was really low, and I-
+Well, the one that came over my wife and myself was 150 feet or so in the air. That was really low, and I-
 
 [01:07:25] Colm A. Kelleher:  
 Was silent?

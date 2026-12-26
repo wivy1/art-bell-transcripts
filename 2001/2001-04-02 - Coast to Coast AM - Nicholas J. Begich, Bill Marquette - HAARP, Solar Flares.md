@@ -290,7 +290,7 @@ Right.
 And that's what they're doing. "Do they know what they're doing?" is the question.
 
 [00:55:06] Nick Begich:  
-Yeah. There's actually a number of things that have come from this research over the last seven or eight years, and the things that jump out that really stand out are the first desired outcomes by the military was to enhance communications with submarines. They were able to prove that they could do that using this system on the ground, stimulating the ionosphere, this layer that begins about thirty or forty miles above the earth's surface.
+Yeah. There's actually a number of things that have come from this research over the last seven or eight years, and the things that jump out that really stand out are the first desired outcomes by the military was to enhance communications with submarines. They were able to prove that they could do that using this system on the ground, stimulating the ionosphere, this layer that begins about 30 or 40 miles above the earth's surface.
 
 [00:55:30] Art Bell:  
 That would be doing the same thing as a sun flare, ultimately does, right?

@@ -1233,7 +1233,7 @@ That's total known right now. That's all sizes. But the ones that are one kilome
 Oh. One-
 
 [01:19:24] Roy A. Tucker:  
-Of a total. There should be a total of about 2,000. But the correction. Let me correct that. That's potentially hazardous asteroids. I need to introduce another concept here. The potentially hazardous asteroids are those that of the Earth-approaching asteroids that are known to present hazard because they get fairly close, within about five million miles or so. Now, the total number of asteroids, near-Earth asteroids that are larger than one kilometer is 377. But of those, only 76 are recognized as potentially hazardous asteroids. So we have a population of approximately 2,000 objects larger than a kilometer or thereabouts. And when you start going to the smaller sizes, objects down to about 100 meters or so, or slightly smaller. For example, Tunguska was about 60 meters in size. You can expect that there may be in the vicinity of the Earth. Some estimates indicate there might be over a million, although many estimates indicate some hundreds of thousands.
+Of a total. There should be a total of about 2,000. But the correction. Let me correct that. That's potentially hazardous asteroids. I need to introduce another concept here. The potentially hazardous asteroids are those that of the Earth-approaching asteroids that are known to present hazard because they get fairly close, within about 5 million miles or so. Now, the total number of asteroids, near-Earth asteroids that are larger than one kilometer is 377. But of those, only 76 are recognized as potentially hazardous asteroids. So we have a population of approximately 2,000 objects larger than a kilometer or thereabouts. And when you start going to the smaller sizes, objects down to about 100 meters or so, or slightly smaller. For example, Tunguska was about 60 meters in size. You can expect that there may be in the vicinity of the Earth. Some estimates indicate there might be over a million, although many estimates indicate some hundreds of thousands.
 
 [01:20:35] Art Bell:  
 So anywhere from hundreds of thousands-
@@ -1959,7 +1959,7 @@ A mile-sized object, basically two and a half, or pardon me, 1.6 kilometers woul
 Mm-hmm.
 
 [02:15:08] Roy A. Tucker:  
-And you can expect that tsunamis up to several meters in height could be raised at a distance of a thousand kilometers or more. So, yeah, I think they did their homework right, and that that was a moderately realistic depiction of what could happen.
+And you can expect that tsunamis up to several meters in height could be raised at a distance of 1,000 kilometers or more. So, yeah, I think they did their homework right, and that that was a moderately realistic depiction of what could happen.
 
 [02:15:24] Art Bell:  
 Even that monster, thousand-foot thing coming toward shore?

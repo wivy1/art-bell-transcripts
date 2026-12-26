@@ -959,7 +959,7 @@ Nope. And basically, as far as why, I'm thinking has something to do with the Ea
 So. Well, that's interesting. And they were they would show up how far away from the test point?
 
 [00:54:47] Michael Marcum:  
-Ah, between fifty and one hundred fifty yards.
+Ah, between 50 and 150 yards.
 
 [00:54:50] Art Bell:  
 So people had to go out and hunt for these things.

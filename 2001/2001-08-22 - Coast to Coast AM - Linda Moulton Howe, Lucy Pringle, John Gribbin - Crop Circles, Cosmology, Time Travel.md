@@ -702,7 +702,7 @@ If, Professor, you were the one to perhaps, with others, make this discovery, yo
 My instinct would be to tell the world at once, because I've got great faith in human nature, and I think that although it's correct for people to worry about the problems, I think that people would rise to the occasion, and it would be, I mean, an uplifting experience for everybody to know that we're not alone. In the same way that the pictures that came back from the Apollo missions showed us the Earth as a little oasis in space, and that was a profound experience, which was basically beneficial to humankind. I think knowing we're not alone would be equally beneficial.
 
 [01:40:49] Art Bell:  
-Well, I guess it would depend. If what we found was a hundred light years away, I think people could handle that news. If what we found was, for example, much closer, let's say we detected a spacecraft on the way or something like that.
+Well, I guess it would depend. If what we found was 100 light years away, I think people could handle that news. If what we found was, for example, much closer, let's say we detected a spacecraft on the way or something like that.
 
 [01:41:05] John Gribbin:  
 Oh, yeah, no,

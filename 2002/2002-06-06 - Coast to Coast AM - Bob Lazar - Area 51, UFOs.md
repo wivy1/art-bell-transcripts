@@ -1964,7 +1964,7 @@ A hiss, like a high voltage hiss. If you ever been around, you know, high voltag
 Of course.
 
 [01:44:38] Bob Lazar:  
-And you know, you have that familiar high voltage hiss. And you had a corona discharge. A corona discharge, which is kind of not a St. Elmo's fire, but a blue glow that you typically see again around high voltage systems. And what's happening in the air is breaking down and emitting photons, and you know it glows. It's the same reason why lightning bolts are visible. So, but that it was obvious there was high voltage on the skin of the craft, and obviously it was leaking off because that sound is unmistakable. As the craft lifted off higher, you know, and approached twenty or thirty feet, the sound disappeared. So it was obviously interacting with the ground.
+And you know, you have that familiar high voltage hiss. And you had a corona discharge. A corona discharge, which is kind of not a St. Elmo's fire, but a blue glow that you typically see again around high voltage systems. And what's happening in the air is breaking down and emitting photons, and you know it glows. It's the same reason why lightning bolts are visible. So, but that it was obvious there was high voltage on the skin of the craft, and obviously it was leaking off because that sound is unmistakable. As the craft lifted off higher, you know, and approached 20 or 30 feet, the sound disappeared. So it was obviously interacting with the ground.
 
 [01:45:24] Art Bell:  
 Fascinating.

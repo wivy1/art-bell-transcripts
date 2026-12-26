@@ -2422,7 +2422,7 @@ No, I do. I do, and I balance myself in a lot of different ways, ma'am. And I do
 Well, I'm worried about the tsunami that we're going to get here in Oregon.
 
 [02:37:51] Art Bell:  
-Well, all right. I've been prepared. Tsunami? That's another good thing. If a hundred-foot wave is going to come washing over your head,
+Well, all right. I've been prepared. Tsunami? That's another good thing. If a 100-foot wave is going to come washing over your head,
 
 [02:37:58] Caller 26:  
 You don't have a chance anyway.

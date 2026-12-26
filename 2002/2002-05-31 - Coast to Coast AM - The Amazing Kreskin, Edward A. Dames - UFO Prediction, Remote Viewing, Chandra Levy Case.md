@@ -1780,7 +1780,7 @@ Oh, you're local. So there's it's not like the ocean's going to come in. There's
 Times time is closing in, sir.
 
 [02:07:24] Caller 9 (Don):  
-I see water under the eaves of the roof, and I realize later on that dream was showing me that there's going to be a tidal bore. I'm about 2 miles from the ocean. That's going to pull the ocean in here up ten to fifteen feet higher.
+I see water under the eaves of the roof, and I realize later on that dream was showing me that there's going to be a tidal bore. I'm about 2 miles from the ocean. That's going to pull the ocean in here up 10 to 15 feet higher.
 
 [02:07:36] Art Bell:  
 Oh yeah, yeah. So water at the eaves of the roofs. Ed, how much of a part do you think that you know mass dreams and mass feelings of impending doom and catastrophic event right there on the horizon? How much weight should be put to all of that?

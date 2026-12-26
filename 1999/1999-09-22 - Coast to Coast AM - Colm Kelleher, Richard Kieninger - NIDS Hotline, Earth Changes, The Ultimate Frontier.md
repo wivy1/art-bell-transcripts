@@ -1140,7 +1140,7 @@ Better not say any more,
 Huh?
 
 [01:49:40] Caller 1:  
-Well, there's one more thing I wanted to run by you guys. You know, on our one dollar bill, we've got that pyramid on it, right?
+Well, there's one more thing I wanted to run by you guys. You know, on our $1 bill, we've got that pyramid on it, right?
 
 [01:49:45] Art Bell:  
 That's correct, with the eye,

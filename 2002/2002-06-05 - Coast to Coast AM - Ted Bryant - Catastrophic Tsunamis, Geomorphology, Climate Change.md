@@ -376,7 +376,7 @@ It is incredibly scenic.
 Huh?
 
 [00:43:34] Ted Bryant:  
-It's I've traveled on lots of coastline, and this coastline it has a coastal plain that goes from a couple hundred meters to about five kilometers, and it has this escarpment behind it that's about three hundred to four hundred meters high. And when we're in drought and it's sunny and the ocean's blue and unpolluted, it is incredibly scenic.
+It's I've traveled on lots of coastline, and this coastline it has a coastal plain that goes from a couple hundred meters to about five kilometers, and it has this escarpment behind it that's about 300 to 400 meters high. And when we're in drought and it's sunny and the ocean's blue and unpolluted, it is incredibly scenic.
 
 [00:43:56] Art Bell:  
 It sounds beautiful, but you know, then it's possible the last beautiful scene you would see would be a hundred foot wall of water coming right at you, and you'd go, "Oh man, that is beautiful." That would be your last set of words.

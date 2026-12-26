@@ -767,7 +767,7 @@ Very briefly, a satellite in geosynchronous orbit, whether it's a gigantic solar
 It's true.
 
 [01:04:44] David Kagan:  
-In that region, which we're talking about, which is 22,300 miles above that area, they are exposed to sunlight 24 hours a day, regardless of ground conditions. Whether it's night or day on Earth, it makes no difference. These satellites are constantly exposed to sunlight, as you mentioned at the beginning of the program. It's because such a satellite in geostationary orbit, the speed, its velocity in space precisely matches the orbital speed of the Earth, which is at that altitude, three thousand five hundred and eighty miles an hour.
+In that region, which we're talking about, which is 22,300 miles above that area, they are exposed to sunlight 24 hours a day, regardless of ground conditions. Whether it's night or day on Earth, it makes no difference. These satellites are constantly exposed to sunlight, as you mentioned at the beginning of the program. It's because such a satellite in geostationary orbit, the speed, its velocity in space precisely matches the orbital speed of the Earth, which is at that altitude, 3,580 miles an hour.
 
 [01:05:31] Art Bell:  
 All right, let's try this one out. Why do we need to go to space to harness electricity? Can that not be done here on Earth? As you know, they're experimenting with cold fusion and all these other processes, zero point energy they talk about, and

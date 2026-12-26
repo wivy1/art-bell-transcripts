@@ -95,7 +95,7 @@ Got life plus sixteen for 40 grams of marijuana, an ounce and a half.
 Good Lord.
 
 [00:14:13] Peter Gorman:  
-And he wasn't selling it. He was actually out driving his car when some a snitch turned over and said, "Well, I think he's got it." And when they went to his house, the guy couldn't identify his house, but nonetheless, they finally narrowed it down by looking at mailboxes. And when they entered the house, yeah, there was 42 grams of pot. About you know, depending on how good the quality was, maybe a hundred to two hundred dollars worth of pot.
+And he wasn't selling it. He was actually out driving his car when some a snitch turned over and said, "Well, I think he's got it." And when they went to his house, the guy couldn't identify his house, but nonetheless, they finally narrowed it down by looking at mailboxes. And when they entered the house, yeah, there was 42 grams of pot. About you know, depending on how good the quality was, maybe $100 to $200 worth of pot.
 
 [00:14:38] Art Bell:  
 Yeah.

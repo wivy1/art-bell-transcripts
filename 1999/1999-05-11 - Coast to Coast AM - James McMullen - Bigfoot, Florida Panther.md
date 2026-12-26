@@ -823,7 +823,7 @@ No.
 No. Give me an example.
 
 [00:34:22] Caller 14:  
-Okay, I go to a store and they have a little card. It's, you know, a little card there, and it costs $1.69 if you don't have that card, so they run that card through the computer and they sell it to you for 99 cents.
+Okay, I go to a store and they have a little card. It's, you know, a little card there, and it costs $1.69 if you don't have that card, so they run that card through the computer and they sell it to you for 99¢.
 
 [00:34:41] Art Bell:  
 You mean like if you're a member of their little club?

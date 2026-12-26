@@ -434,7 +434,7 @@ Well, I think also they would not want him sitting in a prison somewhere where h
 Sure. Imagine how much of a martyr as you point out, he would be if we actually had him in a jail somewhere. My God, no! I think he should be dead.
 
 [01:03:06] Christopher Ruddy:  
-Well, you know, there's an executive statute, executive order that bans assassinations, and I think that that is a bad executive order. I think the U.S. government should be able to get bad guys like this, and they should also be able to offer rewards. There's a former State Department official named Chuck Luhum that has been proposing for some time, even before September 11, that we put 100 million to a billion dollars on the head of Osama bin Laden, and see if we can get one of his intimates to turn him over.
+Well, you know, there's an executive statute, executive order that bans assassinations, and I think that that is a bad executive order. I think the U.S. government should be able to get bad guys like this, and they should also be able to offer rewards. There's a former State Department official named Chuck Luhum that has been proposing for some time, even before September 11, that we put $100 million to $1 billion on the head of Osama bin Laden, and see if we can get one of his intimates to turn him over.
 
 [01:03:40] Art Bell:  
 Isn't that executive order under review right now?

@@ -363,7 +363,7 @@ I am. Yes.
 Yeah, and I hope Airyn adapts to North American life. And this is a little ice age we're having, by the way. So does global warming.
 
 [00:38:59] Art Bell:  
-A little ice age. Yeah. It was quite a greeting for her. And again tonight, yeah, we're having. Listen, we're having weather into the upper twenties, along with twenty and thirty mile an hour winds tonight.
+A little ice age. Yeah. It was quite a greeting for her. And again tonight, yeah, we're having. Listen, we're having weather into the upper twenties, along with 20 and 30 mile an hour winds tonight.
 
 [00:39:12] Caller 7 (Michael):  
 Ooh,

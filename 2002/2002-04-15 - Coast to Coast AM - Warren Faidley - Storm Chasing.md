@@ -224,7 +224,7 @@ I batten down as best I could, but I wasn't expecting that.
 Nobody could have expected that, sir. Something really happened. Either the jet stream dipped down, or we had the most severe pressure gradient difference that the world has ever seen.
 
 [00:21:56] Caller 4 (Jason Crow):  
-Yeah, that was. I mean, I couldn't see a hundred yards, man. I mean, that's how bad the sand was.
+Yeah, that was. I mean, I couldn't see 100 yards, man. I mean, that's how bad the sand was.
 
 [00:22:01] Art Bell:  
 I know. Well, at times driving, we couldn't see at all. In fact, we had to on the way we had to stop the car in the middle of the road simply because you couldn't even see your hood.

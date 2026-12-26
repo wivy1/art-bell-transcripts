@@ -492,7 +492,7 @@ Another one is Voice of the Tiki, which features nothing but Polynesian music-th
 All of these wannabe broadcasters-well, I guess I shouldn't say wannabe-they're doing it are potential targets for the Federal Communications Commission, who really doesn't like that kind of thing, right?
 
 [00:31:16] Harry Helms:  
-Yes, indeed, they are running a major risk. I mean, I think the current thing is 10 years imprisonment, possibly ten thousand dollar fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
+Yes, indeed, they are running a major risk. I mean, I think the current thing is 10 years imprisonment, possibly $10,000 fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
 
 The thing with the FCC is that a lot of these pirates operate sporadically, so that by the time the FCC has found a location for them,
 

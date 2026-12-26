@@ -1784,10 +1784,10 @@ So you're going to do this much the way they explore in Egypt.
 Oh yes, very carefully, Art.
 
 [01:51:13] Art Bell:  
-Very, very careful. What? What about the water table in the area? I notice two hundred and fifty feet deep.
+Very, very careful. What? What about the water table in the area? I notice 250 feet deep.
 
 [01:51:18] Glenn Kimball:  
-Now that does alter because these are limestone rocks here, and the if you know anything about underground water, it does go up and it does go down. But in this particular region, it's two hundred and fifty feet down.
+Now that does alter because these are limestone rocks here, and the if you know anything about underground water, it does go up and it does go down. But in this particular region, it's 250 feet down.
 
 [01:51:30] Art Bell:  
 So you're probably safe.
@@ -2243,7 +2243,7 @@ Interested is like the euphemism of the universe here. And by the way, everyone 
 Yeah, yeah. Are they able to tell how much of a space is represented there? Not, in other words, you've given us a scale, but I mean, how much of a real opening is there?
 
 [02:05:15] Glenn Kimball:  
-We're talking. We're not talking more than twelve or fourteen feet here. Once again, remember that fat area that we were talking about on the original map.
+We're talking. We're not talking more than 12 or 14 feet here. Once again, remember that fat area that we were talking about on the original map.
 
 [02:05:23] Art Bell:  
 Yes. Yes.

@@ -228,7 +228,7 @@ Well, the actual fractal arrays are they emulate what happens actually within a 
 Really?
 
 [00:25:23] David Pares:  
-We I've gone back, you know, over fourteen years of research of pilots' claims of being having a linear displacement, and which is they get involved into a thunderstorm, and they get popped out, and they're a hundred to three hundred miles downrange of where they were supposed to be.
+We I've gone back, you know, over fourteen years of research of pilots' claims of being having a linear displacement, and which is they get involved into a thunderstorm, and they get popped out, and they're 100 to 300 miles downrange of where they were supposed to be.
 
 [00:25:43] Art Bell:  
 Really,
@@ -288,7 +288,7 @@ That's correct.
 Okay.
 
 [00:30:16] David Pares:  
-All right. Well, a typical flight that he would do is about two hundred and ten miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about two hundred and fifty miles. However, the typical flight would take 75 minutes, and his flight on that day, 4 December 1970, took 47 minutes, so there was a 28-minute delta time difference.
+All right. Well, a typical flight that he would do is about 210 miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about 250 miles. However, the typical flight would take 75 minutes, and his flight on that day, 4 December 1970, took 47 minutes, so there was a 28-minute delta time difference.
 
 [00:30:48] Art Bell:  
 Right,
@@ -306,7 +306,7 @@ So when he hit up into the Bimini Island region, there were the clouds, the thun
 Right.
 
 [00:31:53] David Pares:  
-And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a twenty second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a 30-foot diameter, from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to twenty-five to thirty miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
+And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a twenty second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a 30-foot diameter, from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to 25 to 30 miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
 
 [00:33:02] Art Bell:  
 That's what I was going to ask about the instruments.

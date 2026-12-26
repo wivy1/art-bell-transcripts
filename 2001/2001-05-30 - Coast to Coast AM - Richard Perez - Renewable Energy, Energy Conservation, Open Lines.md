@@ -1472,7 +1472,7 @@ And that's in a small independent system. The three cent a kilowatt hour figure 
 Okay.
 
 [01:35:25] Richard Perez:  
-But in a home size system, it'll be between seven and fifteen cents a kilowatt hour, which makes it currently competitive with sticker price on electric power in many states in many areas. And the solar is expensive, but you know when you asked me in the previous hour how much is it going to cost to do the average American home, and I told you about as much as buying a luxury Mercedes.
+But in a home size system, it'll be between 7¢ and 15¢ a kilowatt hour, which makes it currently competitive with sticker price on electric power in many states in many areas. And the solar is expensive, but you know when you asked me in the previous hour how much is it going to cost to do the average American home, and I told you about as much as buying a luxury Mercedes.
 
 [01:35:49] Art Bell:  
 That's right.

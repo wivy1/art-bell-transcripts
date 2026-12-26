@@ -1698,7 +1698,7 @@ Uh huh. Have you ever heard of that?
 No, not specifically.
 
 [02:14:33] Caller 25:  
-Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over a hundred miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
+Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over 100 miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
 
 [02:15:04] Art Bell:  
 Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that that you heard about last night. Yeah.

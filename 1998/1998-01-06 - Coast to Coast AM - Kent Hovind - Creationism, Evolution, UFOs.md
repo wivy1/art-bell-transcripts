@@ -536,7 +536,7 @@ That would be like having points A and B one foot apart and point C 6.2 miles aw
 So what you're saying is it is impossible for them to measure?
 
 [00:50:50] Kent Hovind:  
-That's absolutely correct. Nearly all astronomy books will say that using parallax trigonometry, the only real hard science to measure these distances, will give you a maximum of a hundred light years. I think even a hundred light years is stretching it as far as being able to prove anything, you know, accurately because you're dealing with such minute measurements. You're dealing this out, you know, fifteen decimal places as far as measuring your angle. I just think can't be done. Okay, even that doesn't- I'm not saying the stars aren't that far away. They might be, but I think modern scientists have this tendency to want to make everybody think, "Hey, we're smart. We know everything," and that's simply not true. This is an awfully big universe.
+That's absolutely correct. Nearly all astronomy books will say that using parallax trigonometry, the only real hard science to measure these distances, will give you a maximum of 100 light years. I think even 100 light years is stretching it as far as being able to prove anything, you know, accurately because you're dealing with such minute measurements. You're dealing this out, you know, fifteen decimal places as far as measuring your angle. I just think can't be done. Okay, even that doesn't- I'm not saying the stars aren't that far away. They might be, but I think modern scientists have this tendency to want to make everybody think, "Hey, we're smart. We know everything," and that's simply not true. This is an awfully big universe.
 
 [00:51:28] Art Bell:  
 So you're not completely discounting.

@@ -421,7 +421,7 @@ I thought so.
 [00:28:39] Peter Davenport:  
 The Thursday before Martin Luther King weekend, Art, I was sitting around saying to myself, you know, given all the hardware, all the satellites, all the detection systems we have on this planet today, there has to be at least one out there which inadvertently, even, is recording the presence of UFOs.
 
-I thought back to my experience in the venture capital industry about a decade ago up here in Seattle. One of the companies that caught our interest back then is a company up here in Kent, just south of Seattle, called Meteor Communications. Meteor builds radio telemetry systems, which bounce low-priority data off the ionized tails behind meteorites. Oh, about sixty or seventy miles up in the air, bounces a signal over the horizon to another receiver.
+I thought back to my experience in the venture capital industry about a decade ago up here in Seattle. One of the companies that caught our interest back then is a company up here in Kent, just south of Seattle, called Meteor Communications. Meteor builds radio telemetry systems, which bounce low-priority data off the ionized tails behind meteorites. Oh, about 60 or 70 miles up in the air, bounces a signal over the horizon to another receiver.
 
 [00:29:28] Art Bell:  
 Right, it's called meteor scatter.

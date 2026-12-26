@@ -1157,7 +1157,7 @@ Well, I just I'm lucky. I live in an area where we have both lots of wind and lo
 How noisy do you find your wind generators?
 
 [01:35:01] Art Bell:  
-They're not the first ones I had. They were horrible. I mean, oh my God! You'd get thirty or forty mile an hour winds out there, and it sounded like the devil was coming down on the neighborhood. I scared people in the neighborhood. Now I have new composite blades and a very different kind of generator, and these new composite blades are just as quiet as you will. The other ones would go supersonic, and when they went supersonic, oh, my God, what a noise. I mean, people would come out of their homes. They go, "Oh my God, what's that?" So these newer composite blades are very quiet, is the answer.
+They're not the first ones I had. They were horrible. I mean, oh my God! You'd get 30 or 40 mile an hour winds out there, and it sounded like the devil was coming down on the neighborhood. I scared people in the neighborhood. Now I have new composite blades and a very different kind of generator, and these new composite blades are just as quiet as you will. The other ones would go supersonic, and when they went supersonic, oh, my God, what a noise. I mean, people would come out of their homes. They go, "Oh my God, what's that?" So these newer composite blades are very quiet, is the answer.
 
 [01:35:37] Donald Wulfinghoff:  
 So they're not bothering the neighbors now?
@@ -1352,7 +1352,7 @@ Sure, sure.
 You want to drive down the price curve by volume, and in photovoltaics, there is still, I think, considerable opportunity for driving down the price on photovoltaics. Wind, I'm not so sure, but wind is starting to be economical on its merits already.
 
 [01:54:22] Art Bell:  
-Yeah, on a scale, it's like 3 cents a kilowatt-hour, isn't it?
+Yeah, on a scale, it's like 3¢ a kilowatt-hour, isn't it?
 
 [01:54:25] Donald Wulfinghoff:  
 That's correct, provided that you put the wind generators where there is, in fact, wind. Unfortunately, right now, about 70% of all wind generator installations are put in under mandates from public utility commissions, typically who are folks that have very little technical grounding, and you end up with silly things like putting in wind generators in central Pennsylvania where there is no wind. And so what happens is, and this is where Denis Hayes and I disagree, and it's worth noting that there is disagreement among people about this. I say, Denis, the single, the largest single thing that's holding us back in our going to alternative energy is this continual doing of stuff that's not economical, making stupid mistakes. We can't afford stupid mistakes anymore. We could afford it 30 years ago when we were in the exploratory stage, but wind energy, for example, isn't exploratory anymore. It's here, and as you were saying with your wind generator, we've even got them to the point where the noise doesn't drive people out of the neighborhood.
@@ -1922,7 +1922,7 @@ Better,
 It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with 5 miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of 5 miles an hour or more that will produce about 2 kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
 
 [02:34:48] Art Bell:  
-All right, well that's not sufficient. You're talking, thank you, about efficient wind generation, and I think we've already said quite clearly tonight that that is probably right now the best economic alternative at about 3 cents per kilowatt-hour with the modern stuff. That's probably what we should be looking at first. Yes, Don.
+All right, well that's not sufficient. You're talking, thank you, about efficient wind generation, and I think we've already said quite clearly tonight that that is probably right now the best economic alternative at about 3¢ per kilowatt-hour with the modern stuff. That's probably what we should be looking at first. Yes, Don.
 
 [02:35:08] Donald Wulfinghoff:  
 Yeah, I think we're there with wind regarding the efficiency in any particular type of wind generator. There's a thing called the Betz coefficient, which is, as I recall, it's been years, but it's about 0.67 or something like that. The Betz coefficient is the maximum fraction of the kinetic energy of air that you can suck out of it with a wind turbine, and the machine that you've got at your place approaches the Betz coefficient. So the good news is that the efficiency of wind turbines is approaching the theoretical maximum, and since it is a theoretical limit, not a practical limit, I don't expect anything radically better is going to come.

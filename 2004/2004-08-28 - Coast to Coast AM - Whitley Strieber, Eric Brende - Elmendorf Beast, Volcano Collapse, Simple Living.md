@@ -1838,7 +1838,7 @@ One of the passengers may pedal if he or she chooses.
 Yeah. Okay.
 
 [02:36:57] Eric Brende:  
-Sitting beside the driver, and sometimes I take my son out, who's eleven, and put him in that seat and give him 50 cents a ride. He's my assistant when I do that.
+Sitting beside the driver, and sometimes I take my son out, who's eleven, and put him in that seat and give him 50¢ a ride. He's my assistant when I do that.
 
 [02:37:07] Art Bell:  
 Do you take calls like a taxi company? Yeah. Well, I rickshaw over here at so and so.

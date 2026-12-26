@@ -2636,7 +2636,7 @@ So the air was crisp and clean and no, I didn't notice that at all. But when I c
 But you have seen an entire Sasquatch family?
 
 [03:48:06] Caller 17:  
-Entire family. Entire family but I want to tell you more what I did. As soon as I knew and I got past the place where they had went up the hill, I went twenty-five to fifty feet ahead and I thought, "This is an opportunity of a lifetime." So I spun my car around and turned it right toward the bank, put my headlights on high beam and shown it up the hill. I'm quite adventurous, I guess.
+Entire family. Entire family but I want to tell you more what I did. As soon as I knew and I got past the place where they had went up the hill, I went 25 to 50 feet ahead and I thought, "This is an opportunity of a lifetime." So I spun my car around and turned it right toward the bank, put my headlights on high beam and shown it up the hill. I'm quite adventurous, I guess.
 
 [03:48:37] Art Bell:  
 And?

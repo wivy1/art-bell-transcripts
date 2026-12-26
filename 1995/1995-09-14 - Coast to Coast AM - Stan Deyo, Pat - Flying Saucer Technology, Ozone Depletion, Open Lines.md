@@ -25,7 +25,7 @@ Well, first of all, I went to the Air Force Academy as a cadet, and while I was 
 All right, all right. Already, Stan, you're going to get ahead of me. Now we've got to reduce this down to what the average person can understand. I'm a little technically minded, but when you begin talking about new propulsion systems, explain to a layman how that might work.
 
 [00:12:32] Stan Deyo:  
-Well, all right. Most aircraft have to race down a runway until they can get the relative airspeed up to the point that it lifts the craft off the ground, reducing the pressure over the top of the wing. of craft that I was designing did not have to have a runway. They were like a vertical takeoff device that would whirl the air around them in a vortex out the center and around and underneath. And like a bumblebee, they would then lift into the air and fly by pulling a vacuum in front of them. They never pushed their way through the air. They could go very fast, somewhat like a smoke ring at twenty thousand miles an hour.
+Well, all right. Most aircraft have to race down a runway until they can get the relative airspeed up to the point that it lifts the craft off the ground, reducing the pressure over the top of the wing. of craft that I was designing did not have to have a runway. They were like a vertical takeoff device that would whirl the air around them in a vortex out the center and around and underneath. And like a bumblebee, they would then lift into the air and fly by pulling a vacuum in front of them. They never pushed their way through the air. They could go very fast, somewhat like a smoke ring at 20,000 miles an hour.
 
 [00:13:12] Art Bell:  
 Oh my God! Can you tell us where this research took place?

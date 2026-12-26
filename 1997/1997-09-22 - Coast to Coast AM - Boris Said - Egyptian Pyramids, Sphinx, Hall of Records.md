@@ -2756,7 +2756,7 @@ Okay. I was just listening tonight, and I had not heard that, and I was just the
 Yes.
 
 [03:14:43] Caller 26 (Scott):  
-And I've been a Mason since I was 21. I've been a Mason for about 15 years. And just for edification, the little eye on the back of the one dollar bill is emblematic of the all-seeing eye or the eye of God, and it comes from Masonry, which a lot of our forefathers were members of that fraternity.
+And I've been a Mason since I was 21. I've been a Mason for about 15 years. And just for edification, the little eye on the back of the $1 bill is emblematic of the all-seeing eye or the eye of God, and it comes from Masonry, which a lot of our forefathers were members of that fraternity.
 
 [03:14:59] Art Bell:  
 Mm-hmm.

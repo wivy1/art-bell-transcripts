@@ -1218,7 +1218,7 @@ It would be using roughly 15 to 20 years old, roughly four times that amount of 
 Four times.
 
 [01:19:22] Richard Perez:  
-Yes, and you know, this see the grid and America's energy infrastructure has lulled us into thinking, well, you know, a kilowatt hour of energy. National average is about 7.5 or so cents per kilowatt hour. So, you know, to run that refrigerator, our new energy efficient model is about a dime a day on grid. Okay, and say to run Aunt Millie's old Kelvinator, well, you know, it's forty cents a day.
+Yes, and you know, this see the grid and America's energy infrastructure has lulled us into thinking, well, you know, a kilowatt hour of energy. National average is about 7.5 or so cents per kilowatt hour. So, you know, to run that refrigerator, our new energy efficient model is about a dime a day on grid. Okay, and say to run Aunt Millie's old Kelvinator, well, you know, it's 40¢ a day.
 
 [01:19:51] Art Bell:  
 A dime a day to forty cents a day, and then multiply this by all these light bulbs and all these dryers and washers and refrigerators and all the rest of it. Yeah, and then you're also talking about heat, the amount of heat. So this Energy Star thing is no joke. It's a real McCoy, huh?

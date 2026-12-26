@@ -452,7 +452,7 @@ It appeared to be about 200 feet in diameter.
 Filling up how much of the sky?
 
 [00:32:09] Mark Farner:  
-Oh, it was huge, because it was only a hundred yards away from us. I mean, it was just over across the street in the field, and the full moon had it just illuminated. And like I said, it had this haze around it. Oh, and one thing: when it took off, Art, the haze that was surrounding this saucer,
+Oh, it was huge, because it was only 100 yards away from us. I mean, it was just over across the street in the field, and the full moon had it just illuminated. And like I said, it had this haze around it. Oh, and one thing: when it took off, Art, the haze that was surrounding this saucer,
 
 [00:32:27] Art Bell:  
 Yes.

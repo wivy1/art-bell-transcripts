@@ -1025,7 +1025,7 @@ I'm from Longyearbyen, which
 Is where.
 
 [01:16:18] Caller 9:  
-It's about a hundred and fifty miles north of Norway.
+It's about 150 miles north of Norway.
 
 [01:16:22] Art Bell:  
 Wow. And how are you managing to hear us that far away?
