@@ -1909,8 +1909,11 @@ Boy, has it ever?
 [02:27:45] Caller 14:  
 And our modern agriculture, it's totally dependent on fossil fuel energy, and our fertilizers are made all from natural gas. But I haven't noticed a huge spike in food prices since natural gas started going up. I was wondering if you had any explanation for that.
 
+[02:28:04] Matt Savinar:  
+Hello?
+
 [02:28:04] Art Bell:  
-Hello, that's you, Matt.
+That's you, Matt.
 
 [02:28:05] Matt Savinar:  
 Yeah. Why it hasn't gone up more than it has? That I don't know why it hasn't gone up more. But you know, it's sort of like the like I was saying earlier. Our anything with our economy is sort of like the turning around the Titanic. You know, there's a certain amount of momentum. So even if the engine shut down today, the ship's going to still keep on going. There's somewhat of a lag between when you see the rises in the price of oil, natural gas, and when you see the you know things rise at the you know consumer goods.
@@ -1922,10 +1925,13 @@ So he's saying it just may be a gap.
 Right.
 
 [02:28:39] Art Bell:  
-I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but I think it's about six weeks. I think
+I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but-
+
+[02:28:47] Matt Savinar:  
+I think it's about six weeks. I think.
 
 [02:28:49] Art Bell:  
-Six weeks. All right, and further down the economy, the gap would be greater.
+Six weeks. All right, and further down the economy, the gap would be greater as-
 
 [02:28:55] Matt Savinar:  
 It's just going to yeah it'll keep going up. Oh, I mean, yeah, there will always be somewhat of a gap.
@@ -1937,7 +1943,13 @@ Caller,
 Yeah, few Americans realize just how much fossil fuel we use just in producing our food.
 
 [02:29:06] Matt Savinar:  
-Yeah, nine out of ten calories that you eat come from hydrocarbon energy. Oil comes. Wow. Pesticides are produced from petrochemicals from oil, like the caller said, natural gas is where we get ammonia from. That's where we how we produce fertilizer, and then the average piece of food is transported 1,400 miles. That, of course, consumes oil, and all of our farm equipment is run on fossil fuels.
+Yeah, nine out of ten calories that you eat come from hydrocarbon energy. Oil comes-
+
+[02:29:10] Art Bell:  
+Wow.
+
+[02:29:11] Matt Savinar:  
+Pesticides are produced from petrochemicals from oil, like the caller said, natural gas is where we get ammonia from. That's where we how we produce fertilizer, and then the average piece of food is transported 1,400 miles. That, of course, consumes oil, and all of our farm equipment is run on fossil fuels.
 
 [02:29:28] Art Bell:  
 All right.

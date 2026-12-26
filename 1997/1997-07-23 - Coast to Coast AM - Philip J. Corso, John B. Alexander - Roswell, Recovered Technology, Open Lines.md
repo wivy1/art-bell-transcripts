@@ -1220,13 +1220,25 @@ Officers. And they confirmed. Two colonels confirmed to me that this was true. T
 In uniform.
 
 [01:29:32] Philip J. Corso:  
-Yeah, I don't want to say where it was because I don't want anybody looking into it. And they verified this to me, just two ten days ago.
+Yeah, I don't want to say where it was because I don't want anybody looking into it. And they verified this to me, just two- ten days ago.
 
 [01:29:40] Art Bell:  
 They're not prepared to come forward, though.
 
 [01:29:42] Philip J. Corso:  
-Oh, and I did get a letter from, and I don't think he's-if I tell his name-he's McDonald's son, a scientist, and he confirmed to me in the letter he wrote to me before I left home when he sent me this letter. He talked to people. He was on the Jason committee, and he said that Hughes, North American, and Wright Pat people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives. John just came to me in a letter a few days ago.
+No, and I did get a letter from, and I don't think he's-if I tell his name-he's McDonald's son, a scientist, and he confirmed to me in the letter he wrote to me before I left home when he sent me this letter. He talked to people. He was on the Jason committee, and he said that Hughes, North American,
+
+[01:30:04] Art Bell:  
+Mm-hmm.
+
+[01:30:05] Philip J. Corso:  
+And Wright Pat people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives.
+
+[01:30:16] Art Bell:  
+John-
+
+[01:30:16] Philip J. Corso:  
+It just came to me in a letter a few days ago.
 
 [01:30:18] Art Bell:  
 John Alexander, Doctor Alexander, with what resources you've had, what aspects of this have you been able to confirm?

@@ -2523,16 +2523,22 @@ Boy, what a laser beam that thing is,
 And I hear you every day quite clearly. I want to make a quick point about the cloning of the sheep. I don't think it's quite the same as a degenerating copy, like on analog tape, and it keeps on degrading as you go along.
 
 [03:17:56] Art Bell:  
-Boy, it sure sure how. Okay,
+Boy, it sure, sure- how-
+
+[03:17:58] Caller 15:  
+I-
+
+[03:17:59] Art Bell:  
+Okay.
 
 [03:17:59] Caller 15:  
-I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a 3-year-old cell when the mother was three years old. So now the offspring of that
+I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a 3-year-old cell when the mother was three years old. So now the offspring of that-
 
 [03:18:20] Art Bell:  
-is catching up.
+Is catching up.
 
 [03:18:21] Caller 15:  
-Is aging is aging at the age? It's because it started at the age of three.
+Is aging, is aging at the age- it's because it started at the age of three.
 
 [03:18:25] Art Bell:  
 Uh huh.

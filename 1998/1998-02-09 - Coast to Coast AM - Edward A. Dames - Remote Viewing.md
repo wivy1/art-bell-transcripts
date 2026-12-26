@@ -173,10 +173,10 @@ About two years ago, we were talking about that-that that we were going to becom
 We should be doing that now, I guess.
 
 [00:27:33] Ed Dames:  
-Yes, we should. In order for the technologies to do it to mature enough to be economically feasible, also the weather results, as we know, are going to break the bank in many states. Economies statewise are going to be going critical quite soon.
+Yes, we should. In order for the technologies to do it to mature enough to be economically feasible, also the weather results, as we know, are going to break the bank in many states. Economies statewise are going to be going critical quite soon because-
 
 [00:27:49] Art Bell:  
-So is there going to be more of it? I mean, we've got ninety hundred mile an hour winds in Northern California, knocking redwoods down like cordwood. Is the dam to sing, Ed?
+So is there going to be more of it? I mean, we've got ninety, hundred-mile-an-hour winds in Northern California, knocking redwoods down like cordwood. It's the damnedest thing, Ed.
 
 [00:27:58] Ed Dames:  
 Well, I mentioned about the winds about a year ago that that the jet streams are becoming erratic, starting to slip and slide and drop down, and the winds would that the winds would be very high.
