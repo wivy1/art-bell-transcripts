@@ -1838,7 +1838,7 @@ I believe he's nice, and I'm sure he's a great showman. But he didn't come acros
 Okay, but that doesn't negate my remarks. That doesn't negate my remarks. It simply confirms that you had that view of the debate. I think you're actually correct in that view, but it doesn't negate my remarks because they're based on a total picture, not just one debate.
 
 [03:00:46] Caller 5 (Galana):  
-No, it doesn't. And plus, I don't think he had such a terribly high pitched voice.
+No, it doesn't. And plus, I don't think he had such a terribly high-pitched voice.
 
 [03:00:50] Art Bell:  
 All right. Well,

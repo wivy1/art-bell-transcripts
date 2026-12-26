@@ -1767,7 +1767,7 @@ Well,
 I'll fight the guys in the suits. No problem. You send me a picture. I'll put it up there.
 
 [02:55:41] Caller 20 (Cody):  
-Hey, that's what's gonna do. I tell you what, it's a good clear picture of it, and oh boy, you can just see it splitting the air in two. I tell you, high speed photography.
+Hey, that's what's gonna do. I tell you what, it's a good clear picture of it, and oh boy, you can just see it splitting the air in two. I tell you, high-speed photography.
 
 [02:55:50] Art Bell:  
 Well,

@@ -632,7 +632,7 @@ That is weird.
 Yeah, that is a totally-
 
 [00:27:25] Art Bell:  
-Let me ask you this, Mel. It's pretty wide hole, 9 feet. Could you take a real high powered light?
+Let me ask you this, Mel. It's pretty wide hole, 9 feet. Could you take a real high-powered light?
 
 [00:27:30] Mel Waters:  
 Yes, I did shine lights down there and really didn't get very far with the lights that I had.

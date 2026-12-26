@@ -1435,7 +1435,7 @@ And I can't say if this actually happened or not because in my life, when it com
 Karl was like a shadow person story in a way, and a lot of things like that seen in the twilight. I don't know. How would you know if you were in throes of obsession, Sergeant? How would you know?
 
 [01:53:01] Ralph Sarchie:  
-Well, you know, you would have to look and see basically how your life has been running. If you've been, you've always had, you know, a steady way about yourself, and you didn't suffer from any kind of mental problem, and all of a sudden you start to get these overwhelmingly powerful thoughts into your mind. You know, I would just start to pray. Basically, the prayer that I would use is the Rosary. It's very powerful, a very powerful prayer, especially in time of trouble. But you know, you would basically want to see if there were other things taking place in your life. Maybe some outward manifestation. It can be where the demonic will skip that stage of infestation and skip all outward manifestations and just attack internally enough to break down. You will. I actually had a case of that nature where it started out as a form of obsession and wound up moving into a full blown possession. But at that point, you would really have to stop praying and seek somebody's help.
+Well, you know, you would have to look and see basically how your life has been running. If you've been, you've always had, you know, a steady way about yourself, and you didn't suffer from any kind of mental problem, and all of a sudden you start to get these overwhelmingly powerful thoughts into your mind. You know, I would just start to pray. Basically, the prayer that I would use is the Rosary. It's very powerful, a very powerful prayer, especially in time of trouble. But you know, you would basically want to see if there were other things taking place in your life. Maybe some outward manifestation. It can be where the demonic will skip that stage of infestation and skip all outward manifestations and just attack internally enough to break down. You will. I actually had a case of that nature where it started out as a form of obsession and wound up moving into a full-blown possession. But at that point, you would really have to stop praying and seek somebody's help.
 
 [01:54:24] Art Bell:  
 Sergeant, what- is Catholicism the only Western religion that recognizes possession of this sort and does exorcism?
@@ -1456,7 +1456,7 @@ That sounds really fascinating. I mean, I think most Americans, along with me, w
 Well, it's a problem that attacks all different religions and all different races and creeds. As Father Martin said, he had done a study of about 800 exorcisms, and there was not one identifying factor that would relate to why a person would become possessed. In other words, we cannot say, you see that person over there, that a perfect candidate to be possessed. The demonic do not discriminate. That's the best way that I can put it.
 
 [01:56:10] Art Bell:  
-So it could happen to a young person, an old person, a middle aged person, a Catholic, a Muslim, whatever?
+So it could happen to a young person, an old person, a middle-aged person, a Catholic, a Muslim, whatever?
 
 [01:56:17] Ralph Sarchie:  
 Yes, most definitely.

@@ -62,7 +62,7 @@ Well, I went around about things. I guess you would say happened right for me. T
 Really,
 
 [00:08:58] Merle Haggard:  
-Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the script writing, and it's going to be a you know a full blown major motion picture of my life or a period of my life. And I guess if you could paint a picture of a guy that was supposed to be a country artist, it would things happen to me that didn't happen to President Lincoln. You know, it was like it was all forethought out. If you believe in predestination, it's it proves itself almost every day to me. I my father passed away when I was nine, and I had an older brother and sister, but they were already busy with their lives, so it left me with a an older mother. And I was it wasn't long from nine until about eleven, and I felt out of place, and I started leaving home when I was that young. I started riding freight trains, and I eventually got into trouble and wound up in San Quentin when I was 19 years old.
+Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the script writing, and it's going to be a you know a full-blown major motion picture of my life or a period of my life. And I guess if you could paint a picture of a guy that was supposed to be a country artist, it would things happen to me that didn't happen to President Lincoln. You know, it was like it was all forethought out. If you believe in predestination, it's it proves itself almost every day to me. I my father passed away when I was nine, and I had an older brother and sister, but they were already busy with their lives, so it left me with a an older mother. And I was it wasn't long from nine until about eleven, and I felt out of place, and I started leaving home when I was that young. I started riding freight trains, and I eventually got into trouble and wound up in San Quentin when I was 19 years old.
 
 [00:10:15] Art Bell:  
 Nineteen,
@@ -1433,7 +1433,7 @@ You know, I wouldn't recommend what I did to anybody or how it happened for me, 
 Yeah.
 
 [02:16:09] Merle Haggard:  
-And was able to write about, and we're going to be able to tell about it in a full blown motion picture. And there's a lot of child abuse and things that will come to surface, and that that exists and goes on right now in California.
+And was able to write about, and we're going to be able to tell about it in a full-blown motion picture. And there's a lot of child abuse and things that will come to surface, and that that exists and goes on right now in California.
 
 [02:16:32] Art Bell:  
 You mean in the movie about you?

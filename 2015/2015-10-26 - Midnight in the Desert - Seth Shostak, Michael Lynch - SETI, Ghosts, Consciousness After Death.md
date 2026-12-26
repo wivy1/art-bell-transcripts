@@ -517,7 +517,7 @@ And she says, and she says in a very elderly voice, she says, "No, I don't want 
 Yikes!
 
 [00:49:26] Michael Lynch:  
-Now she says that is clear, but she's not talking to us, even though we're talking about going back downstairs and doing another invest, you know, a full blown investigation with video equipment, audio equipment, still photography, and things like that. So, so she is talking to another entity. She is talking to another entity while we're talking about going back down and rethinking our strategy.
+Now she says that is clear, but she's not talking to us, even though we're talking about going back downstairs and doing another invest, you know, a full-blown investigation with video equipment, audio equipment, still photography, and things like that. So, so she is talking to another entity. She is talking to another entity while we're talking about going back down and rethinking our strategy.
 
 [00:49:52] Art Bell:  
 Was this EVP recorded?

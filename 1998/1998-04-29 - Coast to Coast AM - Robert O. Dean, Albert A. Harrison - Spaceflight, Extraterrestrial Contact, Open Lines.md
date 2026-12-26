@@ -1982,7 +1982,7 @@ Ah well, what would you have expected him to say? He deals not with sightings an
 I know that. But I they observed us apparently, flying alongside both sides of the enemies and you know along the Allies and the Axis and so forth, and I just wondered if. Well,
 
 [02:57:41] Art Bell:  
-would would that surprise you? I mean, think about it a little bit. Think about it now. That that would certainly would not be a surprise to me if we were in a full fledged war. In fact, if we were being observed by some other race and we were in a world war,
+would would that surprise you? I mean, think about it a little bit. Think about it now. That that would certainly would not be a surprise to me if we were in a full-fledged war. In fact, if we were being observed by some other race and we were in a world war,
 
 [02:57:58] Caller 22 (Bud):  
 Yeah.

@@ -602,7 +602,7 @@ My, all right, Doctor. Hold on a moment. We're going to break here at the bottom
 All right, again, these are developing events, and I want to be careful. You never know for sure about these things. I mean, this is momentous news to say the least, and I suppose there could be inaccuracies in it. So I want you to be careful with regard to what you're hearing. I'm sure Professor Brown doesn't feel that way. As a matter of fact, let's find out, Professor. Are you there?
 
 [01:00:53] Courtney Brown:  
-Well, actually, Art, what I want to say is that I am sharing our data. This is these are three studies. These are three remote viewing probes that were just done literally this evening. It's not a full blown study, but these are very good remote viewers. And so I'm just sharing the data for whatever it's worth.
+Well, actually, Art, what I want to say is that I am sharing our data. This is these are three studies. These are three remote viewing probes that were just done literally this evening. It's not a full-blown study, but these are very good remote viewers. And so I'm just sharing the data for whatever it's worth.
 
 [01:01:09] Art Bell:  
 And I appreciate that, and I know the audience does. And the photograph is also very, very new. So we're dealing with just you know a breaking story here, and I want to be careful because this is almost War of the Worlds kind of information. Not that anybody out there in New Jersey is being gobbled up right now, but there are some who will react to it that way, Doctor.

@@ -401,7 +401,7 @@ Oh yes, they are very good. They clean up a wound better than anything. It's all
 So, so in the United States, if they look at a cow that's died, and they see a malformed prion, and it doesn't match the malformed prion in Europe where they know they have mad cow disease, they say, well, it's not the same thing.
 
 [00:32:26] Lorraine Day:  
-Well, they're not really looking at a malformed prion because you can't really see those well the way they're looking at them. You can on high powered microscopes that others outside of orthodox medicine have invented. But what they're really looking for is the gross pathological changes. And gross, I don't mean grotesque. I mean the macro instead of microscopic. They'll look at a cow's brain, and if it doesn't have the holes in it like a sponge, like it does in Britain, they'll say this cow doesn't have mad cow disease. That's what they're doing.
+Well, they're not really looking at a malformed prion because you can't really see those well the way they're looking at them. You can on high-powered microscopes that others outside of orthodox medicine have invented. But what they're really looking for is the gross pathological changes. And gross, I don't mean grotesque. I mean the macro instead of microscopic. They'll look at a cow's brain, and if it doesn't have the holes in it like a sponge, like it does in Britain, they'll say this cow doesn't have mad cow disease. That's what they're doing.
 
 [00:33:03] Art Bell:  
 How would you imagine that the British form of mad cow could come to the U.S. or did come to the U.S. Depending on what you believe.

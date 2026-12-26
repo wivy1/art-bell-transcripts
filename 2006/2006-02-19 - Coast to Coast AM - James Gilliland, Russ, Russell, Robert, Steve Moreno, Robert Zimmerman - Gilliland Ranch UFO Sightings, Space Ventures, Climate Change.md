@@ -461,7 +461,7 @@ Well, actually, we had Steven Greer up here, and he came and did one of his trai
 Ah, so you got this from Steven Greer?
 
 [00:30:01] James Gilliland:  
-Yeah. Well, we've been doing it here for probably I don't know how many years. We've had full blown contact going on for over 10 years here. And so, you know, the flashlights. I think it's more consciousness than the flashlights. The lights help.
+Yeah. Well, we've been doing it here for probably I don't know how many years. We've had full-blown contact going on for over 10 years here. And so, you know, the flashlights. I think it's more consciousness than the flashlights. The lights help.
 
 [00:30:20] Art Bell:  
 The intent.

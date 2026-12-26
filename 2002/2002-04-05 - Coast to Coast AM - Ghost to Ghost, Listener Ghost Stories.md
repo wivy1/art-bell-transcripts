@@ -214,7 +214,7 @@ Can I ask a stupid? Can I ask a stupid question?
 Sure.
 
 [00:42:32] Art Bell:  
-Lieutenant, in those firehouses, you know, the old fashioned thing was that there was this sliding pole between one floor and another, and you would see firemen sliding down it. Did that exist?
+Lieutenant, in those firehouses, you know, the old-fashioned thing was that there was this sliding pole between one floor and another, and you would see firemen sliding down it. Did that exist?
 
 [00:42:45] Caller 2 (Pat):  
 Oh, sure, of course.

@@ -514,7 +514,7 @@ Almost. I'm going to go a step further.
 Oh. All right.
 
 [00:49:37] Caller 8:  
-China and the United States will be in full blown war.
+China and the United States will be in full-blown war.
 
 [00:49:43] Art Bell:  
 Oh, brother.

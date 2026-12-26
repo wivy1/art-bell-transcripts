@@ -236,7 +236,7 @@ Right? They're eyeball to eyeball, and they have nuclear weapons, and they are o
 Wow, Mumbai has about you know I've obviously watching the last several days had 19 million people in its environs. That's a lot of people, and then when you imagine a nuclear device, it's truly unthinkable. Wouldn't it be virtual suicide for one to begin lobbing big nukes at the other? Or
 
 [00:46:48] Michio Kaku:  
-Yeah, well, see, it's suicide if you wait too long, and that blip on the radar screen happens to be a full fledged attack. So it's suicide either way. So that's why launch on warning is so dangerous because you get so little warning, and you're a dead man if you make a mistake and you guess wrong, and that big bird that you see on the radar screen is actually a full fledged nuclear attack, and they came very close to a nuclear exchange several years ago.
+Yeah, well, see, it's suicide if you wait too long, and that blip on the radar screen happens to be a full-fledged attack. So it's suicide either way. So that's why launch on warning is so dangerous because you get so little warning, and you're a dead man if you make a mistake and you guess wrong, and that big bird that you see on the radar screen is actually a full-fledged nuclear attack, and they came very close to a nuclear exchange several years ago.
 
 [00:47:18] Art Bell:  
 Right.

@@ -563,7 +563,7 @@ Einstein was productive into his seventies, even though a lot of biographers, yo
 A lot of controversy about that, right?
 
 [00:57:22] Michio Kaku:  
-That's right. A lot of people thought that he was over the hill after age 40 or so, and you know, now we have space satellites, laser beams, gravity wave detectors, high speed computers that can test many of the predictions that Einstein made later in life that people laughed at because you know there was no way to test some of his later predictions, and so that's why you know that's one of the reasons why I wrote Einstein's Cosmos to correct this mistaken opinion of biographers that he was over the hill.
+That's right. A lot of people thought that he was over the hill after age 40 or so, and you know, now we have space satellites, laser beams, gravity wave detectors, high-speed computers that can test many of the predictions that Einstein made later in life that people laughed at because you know there was no way to test some of his later predictions, and so that's why you know that's one of the reasons why I wrote Einstein's Cosmos to correct this mistaken opinion of biographers that he was over the hill.
 
 [00:57:52] Art Bell:  
 And how were you able to assess, in your mind, for writing the book, that in fact he was not over the hill? That some of his greatest insights came later.

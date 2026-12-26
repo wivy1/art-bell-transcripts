@@ -811,7 +811,7 @@ Yeah.
 So, is that normal? In other words, this whole thing is by mind reading by intent.
 
 [01:18:19] James Gilliland:  
-Well, there's different ways. We actually have lasers here that we shoot up to them and let them know. You know, we're here. We have other really high powered lights that we use sometimes to signal them. I had a woman here and a couple doctors here. One was a dentist and one was an MD, and she's actually given testimony on the show. She's called in and talked about it. But we had a big ship come in just over the trees, and I had a spotlight on it. Her name's Mona Lay. If you hear from her, but
+Well, there's different ways. We actually have lasers here that we shoot up to them and let them know. You know, we're here. We have other really high-powered lights that we use sometimes to signal them. I had a woman here and a couple doctors here. One was a dentist and one was an MD, and she's actually given testimony on the show. She's called in and talked about it. But we had a big ship come in just over the trees, and I had a spotlight on it. Her name's Mona Lay. If you hear from her, but
 
 [01:18:50] Art Bell:  
 Okay,

@@ -171,7 +171,7 @@ Yeah, yeah.
 After the laughing, they informed me that no matter what was in the sky at that time, their radar would not confirm nor deny that there was anything there, due to the fact that if it had no transponder on it, that it wouldn't register on FAA radar.
 
 [00:13:37] Art Bell:  
-Interesting, Peter. Help me out here, Peter. I know you know a lot about aviation. Are most airports equipped with both transponder receiving radar and the good old fashioned reflective bounce type radar as secondary capability, or what?
+Interesting, Peter. Help me out here, Peter. I know you know a lot about aviation. Are most airports equipped with both transponder receiving radar and the good old-fashioned reflective bounce type radar as secondary capability, or what?
 
 [00:13:56] Peter Davenport:  
 My understanding is they should be. Art, the U.S. is, to the best of my knowledge, completely covered with radar coverage and with transponder capability. Transponder capability meaning that the airplane carries a radio, and if the ground signals the radio, the radio sends out a coded signal that identifies that airplane positively.

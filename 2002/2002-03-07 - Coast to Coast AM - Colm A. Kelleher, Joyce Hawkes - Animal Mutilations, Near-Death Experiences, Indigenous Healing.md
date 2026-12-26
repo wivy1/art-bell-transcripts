@@ -674,7 +674,7 @@ Oh, here's tonight's story, dated today. New Scientist: Chinese scientists are c
 Right.
 
 [01:00:29] Art Bell:  
-And I, you know, I guess the question is, can we afford not to? It's the age old question. I know.
+And I, you know, I guess the question is, can we afford not to? It's the age-old question. I know.
 
 [01:00:39] Joyce Hawkes:  
 Exactly.

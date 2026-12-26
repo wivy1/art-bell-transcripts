@@ -683,7 +683,7 @@ Well, it's the you understand what they're flying is a scale model to demonstrat
 Understood.
 
 [00:56:39] Jerry Pournelle:  
-But a full fledged single stage to orbit ship basically puts up somewhere between nine and twenty thousand pounds in orbit, essentially for the price of the fuel.
+But a full-fledged single stage to orbit ship basically puts up somewhere between nine and twenty thousand pounds in orbit, essentially for the price of the fuel.
 
 [00:56:53] Jerry Pournelle:  
 Which is to say, unlike the shuttle, where the flights are in the order of between $500 million and $1 billion a flight for 35,000 pounds to orbit.

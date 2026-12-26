@@ -766,7 +766,7 @@ You may hear a roaring wind. Like there's a loud loud noise going on inside of y
 What is that? The beginning of the paralysis?
 
 [01:14:56] Albert Taylor:  
-The beginning of the disconnection process. And or you may hear a whistle or a tone, high pitched tone,
+The beginning of the disconnection process. And or you may hear a whistle or a tone, high-pitched tone,
 
 [01:15:04] Art Bell:  
 Right?

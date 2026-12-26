@@ -1036,7 +1036,7 @@ What do you think about my idea of you know really looking at physical evidence 
 Well, I think it's a superb idea. It takes money.
 
 [01:50:28] Roger Leir:  
-Yeah. Well, I've got several ways of doing that. One is another crazy thing I'm doing, which I'm going to do a movie, a full fledged entertainment film.
+Yeah. Well, I've got several ways of doing that. One is another crazy thing I'm doing, which I'm going to do a movie, a full-fledged entertainment film.
 
 [01:50:38] Art Bell:  
 Oh.
@@ -1302,7 +1302,7 @@ Okay, I just have two questions for the doctor. The space shuttle produces the s
 All right. Well, two actually good questions with regard to the sonic boom. We all hear sonic booms all the time, and rarely do we know what they came from. So, I guess I'll leave that one there. I mean, how many of us really understand the source of the sonic boom unless we know the shuttle's coming in and we actually hear the boom, which I've heard several times, and I'm sure many of you have. Otherwise, we hear sonic booms all the time, and we don't know where they come from. So, how do we know what they're from? Now, you want to add anything to that, Doctor? He mentioned satellites too, and why don't we get clear photographs? I would think even if the government had a satellite up there that took a clear photograph of a UFO, certainly they're not going to hand us the footage. The closest we get to that is the STS missions, which have cameras focused down on the Earth, and we've got a lot of weird footage from that.
 
 [02:18:19] Roger Leir:  
-We got a lot of weird footage from the GOES satellites, and in reference to the sonic boom issue, I don't think that the form or modus operandi of the transportation is linear. You know, if now several scientists and I even understand there's been some change in opinion of quantum physicists that believe that black holes do exist and can transport us through various areas of a multiverse, and so when we see an object in one spot and then we instantaneously see it in another, that doesn't mean that it traveled from point A to point B. They may have a way of doing it, and we may also have back engineered that technology where right angle high speed turns did not create any kind of a linear drag on the atmosphere that would cause a sonic boom.
+We got a lot of weird footage from the GOES satellites, and in reference to the sonic boom issue, I don't think that the form or modus operandi of the transportation is linear. You know, if now several scientists and I even understand there's been some change in opinion of quantum physicists that believe that black holes do exist and can transport us through various areas of a multiverse, and so when we see an object in one spot and then we instantaneously see it in another, that doesn't mean that it traveled from point A to point B. They may have a way of doing it, and we may also have back engineered that technology where right angle high-speed turns did not create any kind of a linear drag on the atmosphere that would cause a sonic boom.
 
 [02:19:26] Art Bell:  
 That's a good point. Very quickly, west of the Rockies, Chris, you're on with Dr. Leir from New Mexico.

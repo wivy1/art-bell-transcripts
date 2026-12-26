@@ -104,7 +104,7 @@ I've heard of the eye flutter, which is a little bit of what you're doing, right
 Well, the reason, like I said before, EMDR seems to work is it greatly accelerates the brain's ability to process information. It just makes things move much, much quicker,
 
 [00:14:51] George Noory:  
-Almost like a high speed computer in your head.
+Almost like a high-speed computer in your head.
 
 [00:14:53] Allan Botkin:  
 Yes, and we do know that when people dream at night, their eyes dart back and forth, and that's called rapid eye movement sleep or REM sleep. Okay, what we know about REM sleep is that the brain is in a very high processing mode when we dream. It's in a higher processing mode than when we're awake, and it's generally thought that it's the increased processing that occurs during dreaming causes the eyes to shift back and forth, sort of as a byproduct of the high processing. The discovery of EMDR seems to be that if you force the eyes to shift in a particular rhythmic pattern when a person's wide awake, it causes the brain to go into that real high processing mode. Okay, see what I'm saying?

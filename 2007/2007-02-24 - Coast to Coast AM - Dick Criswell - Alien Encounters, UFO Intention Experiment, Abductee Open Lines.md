@@ -2012,7 +2012,7 @@ Who is? Are you Art?
 Yes.
 
 [02:21:07] Caller 33 (Annie):  
-Hi. I have a story about in oh around 1982. I was reading a book called Star People, Francie and Brad Steiger, and so I was thinking about UFOs and so on at that time. And I sat down to meditate one evening, and I heard a high pitched tone that wasn't like inner sounds that you sometimes hear in meditation, or it wasn't like an outer sound, but it was something kind of in between that. And so I'd had no hesitation whatsoever. I just knew I was supposed to go with the sound, and I went with it. And I found myself inside a ship, which was a saucer-type ship. And it felt like to me it was hovering over the. I couldn't really see outside, but it felt like it was hovering over the vineyard, which was next door to me.
+Hi. I have a story about in oh around 1982. I was reading a book called Star People, Francie and Brad Steiger, and so I was thinking about UFOs and so on at that time. And I sat down to meditate one evening, and I heard a high-pitched tone that wasn't like inner sounds that you sometimes hear in meditation, or it wasn't like an outer sound, but it was something kind of in between that. And so I'd had no hesitation whatsoever. I just knew I was supposed to go with the sound, and I went with it. And I found myself inside a ship, which was a saucer-type ship. And it felt like to me it was hovering over the. I couldn't really see outside, but it felt like it was hovering over the vineyard, which was next door to me.
 
 [02:22:12] Art Bell:  
 Right.

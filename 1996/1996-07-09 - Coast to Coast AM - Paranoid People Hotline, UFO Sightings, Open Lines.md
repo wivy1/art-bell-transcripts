@@ -2474,7 +2474,7 @@ All right. Thank you.
 Thank you, and I'll look forward to that. Yes, I wanted to see that. I sat there, and it was sort of a little interesting, but you know, it's kind of would the people in the front all move toward the back, please, and you know that kind of thing, and fill out forms, and we're handing out these forms, and you can only watch that so long, so I missed the good part. Wildcard line, you're on the air.
 
 [01:53:54] Caller 33 (Charlie Liberal):  
-Hi. It's Charlie, liberal in California. Let me tell you something. A, I don't think you're the Antichrist. I want you to know that right off the bat. And B, let me tell all these alien nuts out there. Let me just tell you something. If I were an alien, and I'm serious, if I were an alien, the Earth is the last place I'd want to settle. A, you've got some highly developed, well, semi highly developed primate dominating a middle aged star that lacks a lot of the natural minerals that it had just a few million years ago. It's not well, yes, not a good planet.
+Hi. It's Charlie, liberal in California. Let me tell you something. A, I don't think you're the Antichrist. I want you to know that right off the bat. And B, let me tell all these alien nuts out there. Let me just tell you something. If I were an alien, and I'm serious, if I were an alien, the Earth is the last place I'd want to settle. A, you've got some highly developed, well, semi highly developed primate dominating a middle-aged star that lacks a lot of the natural minerals that it had just a few million years ago. It's not well, yes, not a good planet.
 
 [01:54:32] Art Bell:  
 It may be that compared to other planets, we are still mineral rich, particularly deep down.

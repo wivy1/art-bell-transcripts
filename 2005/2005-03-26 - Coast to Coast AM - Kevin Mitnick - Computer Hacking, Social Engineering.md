@@ -1334,7 +1334,7 @@ And
 What's most interesting is that these kids were willing to do it.
 
 [01:44:04] Art Bell:  
-Yeah. Well, I don't know if that's as much of a wow as the possibility of the whole thing being a sting. Now you know in this modern day and age, I would say that our you know our CIA and FBI. I have to be as good as or better than the hackers that are out there. This is a full blown war, isn't it?
+Yeah. Well, I don't know if that's as much of a wow as the possibility of the whole thing being a sting. Now you know in this modern day and age, I would say that our you know our CIA and FBI. I have to be as good as or better than the hackers that are out there. This is a full-blown war, isn't it?
 
 [01:44:24] Kevin Mitnick:  
 You're talking about cyber warfare.

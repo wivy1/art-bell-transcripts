@@ -1031,7 +1031,7 @@ Yeah,
 You're out of your mind. Where were you driving these things?
 
 [00:54:04] Bob Lazar:  
-Well, the high speed run was done at El Mirage Dry Lake in California, and the car was pretty much retired after that because it was a unibody construction and the whole car started pretty much bending from all the forces.
+Well, the high-speed run was done at El Mirage Dry Lake in California, and the car was pretty much retired after that because it was a unibody construction and the whole car started pretty much bending from all the forces.
 
 [00:54:19] Art Bell:  
 What? But I mean, the only reason I brought up the whole jet car thing was that you were the driver, right?
@@ -2012,7 +2012,7 @@ These do the exact opposite, and my best analogy for it is the old rubber sheet 
 Absolutely.
 
 [01:47:37] Bob Lazar:  
-So this is exactly what they're doing. The craft is standing, using one gravity emitter, standing on a gravitational wave, and they're using the other two essentially to make a little divot, a gravity well in front of the craft, and it just it rolls forward. Can I? And it's why they look so ridiculous when they're in that low speed mode because it's an unstable form of flight.
+So this is exactly what they're doing. The craft is standing, using one gravity emitter, standing on a gravitational wave, and they're using the other two essentially to make a little divot, a gravity well in front of the craft, and it just it rolls forward. Can I? And it's why they look so ridiculous when they're in that low-speed mode because it's an unstable form of flight.
 
 [01:48:01] Art Bell:  
 Well, that was going to be my question. When they do the vertical lift, I wonder how. Of course, I don't understand how that energy is distributed, but I wonder how the craft is stable as it goes vertical. It's

@@ -435,7 +435,7 @@ Right?
 What would the result of that be?
 
 [00:57:47] Sean Carroll:  
-It would be a mess. However, you said, you know, could these things exist? And I said yes. But the number of these things is going to be much less than the number of good old fashioned planet sized things, planet sized planets in the galaxy and in the universe. And if another Earth sized planet ran into us, it would be equally, if not more, disastrous to the Earth.
+It would be a mess. However, you said, you know, could these things exist? And I said yes. But the number of these things is going to be much less than the number of good old-fashioned planet sized things, planet sized planets in the galaxy and in the universe. And if another Earth sized planet ran into us, it would be equally, if not more, disastrous to the Earth.
 
 [00:58:12] Art Bell:  
 Really,

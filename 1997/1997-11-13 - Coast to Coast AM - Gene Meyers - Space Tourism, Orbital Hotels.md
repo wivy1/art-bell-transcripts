@@ -1487,7 +1487,7 @@ That's what bungee cords are for.
 Bungee cords, huh? Listen, Gene, I had a question about the logistics of the turnaround time. I know with a shuttle, I remember right, it takes about seven months or almost up to a year to turn one shuttle around. Is that right?
 
 [02:33:21] Gene Meyers:  
-It's pretty long, and they've gotten it down now to about four. I think four or five months is the shortest for each one of the four shuttles that they have. But that's one of the reasons I keep talking about the second generation shuttles. They know exactly why it takes so long to you know recondition these things and get them ready for flight, and they would design a lot of those time consuming operations out of the second generation shuttles. Well, the goal would be to have a turnaround time of one to two weeks.
+It's pretty long, and they've gotten it down now to about four. I think four or five months is the shortest for each one of the four shuttles that they have. But that's one of the reasons I keep talking about the second generation shuttles. They know exactly why it takes so long to you know recondition these things and get them ready for flight, and they would design a lot of those time-consuming operations out of the second generation shuttles. Well, the goal would be to have a turnaround time of one to two weeks.
 
 [02:33:50] Caller 5 (Dave):  
 As far as I know, I thought that the turnaround time was just that the shuttle has to land horizontally, then they have to take that shuttle to the assembly building, stand it upright, attach the boosters to the tank, attach the whole thing to the tank, move this, and then move it out of the assembly building to the launch pad. Just that process is what takes so much time.

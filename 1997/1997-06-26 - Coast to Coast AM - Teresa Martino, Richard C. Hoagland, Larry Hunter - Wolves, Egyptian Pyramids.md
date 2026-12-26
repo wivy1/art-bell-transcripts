@@ -62,7 +62,7 @@ Full blown, full blooded wolves?
 I have two that are pure, and I have one that's a hybrid, that's a part bred.
 
 [00:05:56] Art Bell:  
-Well, let me begin by asking a full blown wolf, Teresa, is that an animal that is ever in any sense domestic?
+Well, let me begin by asking a full-blown wolf, Teresa, is that an animal that is ever in any sense domestic?
 
 [00:06:08] Teresa Martino:  
 No, and they're not. They're not good pets.

@@ -464,7 +464,7 @@ Thank you. This is science. This is not magic. This is not channeling. This is n
 Right.
 
 [00:54:25] Richard C. Hoagland:  
-That good old fashioned thinking is passe. That we are somehow slaves to an authoritarian pyramid where the only way you can ever know something is if somebody who knows more than you do tells you.
+That good old-fashioned thinking is passe. That we are somehow slaves to an authoritarian pyramid where the only way you can ever know something is if somebody who knows more than you do tells you.
 
 [00:54:38] Art Bell:  
 Yes.

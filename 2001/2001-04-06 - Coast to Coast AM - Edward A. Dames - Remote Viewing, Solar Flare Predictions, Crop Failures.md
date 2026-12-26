@@ -1409,7 +1409,7 @@ Maybe. I'm holding some aces, but you know I can use those aces up.
 Yeah, I understand. Barry from San Rafael, California, asks via Fast Blast: Have you ever looked at the concept of Adam and Eve, you know, the whole creation, Genesis concept. Have you ever looked at that?
 
 [01:49:37] Edward A. Dames:  
-I have not. That would be a full blown project, Art, technical remote viewing project. I have not mounted a project like that.
+I have not. That would be a full-blown project, Art, technical remote viewing project. I have not mounted a project like that.
 
 [01:49:45] Art Bell:  
 All right.

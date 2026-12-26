@@ -868,7 +868,7 @@ Here, yeah. And I'm not saying that Gnosis does that because I don't want to sel
 Philip, have you ever had this experience yourself?
 
 [01:34:53] Philip Gardiner:  
-No, I've had mini ones. You know, I can't say to you that I have had this full blown out-of-body experience, but I've had moments where I have sat there and I have just completely known, and within a second it's gone, and it's felt so incredibly profound that you know exactly what I mean by that.
+No, I've had mini ones. You know, I can't say to you that I have had this full-blown out-of-body experience, but I've had moments where I have sat there and I have just completely known, and within a second it's gone, and it's felt so incredibly profound that you know exactly what I mean by that.
 
 [01:35:15] Art Bell:  
 That's one all right.

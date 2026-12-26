@@ -1096,7 +1096,7 @@ You know, you've got to wonder if you'd had this report and the news conference 
 They probably wouldn't have. And you know the funny thing is, a number of people said, "Well, Mrs. Foster has identified the note." Well, as the experts pointed out, the English expert was telling a number of funny stories where people believed the family members believed they had actual documents when they really had forgeries of loved ones and things like this. That a family doesn't have a particularly trained eye, and if a forger is a good forger, they can fool anyone.
 
 [01:17:08] Art Bell:  
-Well, except I guess the full blown experts. I mean, there have been people in museums fooled by forged artwork, but then there are levels of experts they can bring in that absolutely determine this is either the real McCoy or a fake,
+Well, except I guess the full-blown experts. I mean, there have been people in museums fooled by forged artwork, but then there are levels of experts they can bring in that absolutely determine this is either the real McCoy or a fake,
 
 [01:17:30] Christopher Ruddy:  
 Right?

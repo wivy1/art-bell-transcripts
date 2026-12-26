@@ -335,7 +335,7 @@ That's right.
 And but I'm glad I got a chance to participate tomorrow night. But another topic: whatever happened with all the weird stuff in Antarctica that was going on the beginning of the year?
 
 [00:31:23] Art Bell:  
-Well, like every other story that we have not had time to pay attention to, it's dropped off the edge of the Earth, sir. The I'll tell you the best reading I had on what went on in Antarctica, and they're not admitting it. But what I believe went on was a good old fashioned fight. I mean, they had a real roundhouse down there. People came out injured, and that's my take on what happened. You're not going to hear it from them, I'm sure, but that's exactly what I believe happened.
+Well, like every other story that we have not had time to pay attention to, it's dropped off the edge of the Earth, sir. The I'll tell you the best reading I had on what went on in Antarctica, and they're not admitting it. But what I believe went on was a good old-fashioned fight. I mean, they had a real roundhouse down there. People came out injured, and that's my take on what happened. You're not going to hear it from them, I'm sure, but that's exactly what I believe happened.
 
 [00:31:56] Caller 6:  
 An embarrassing brawl. They didn't know how to cover up.

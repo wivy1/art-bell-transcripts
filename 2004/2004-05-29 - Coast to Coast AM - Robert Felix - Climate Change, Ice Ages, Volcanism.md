@@ -1376,7 +1376,7 @@ Yeah, little private greenhouses, I think, will be a great idea for somebody.
 Would it be that bad? I mean, would agriculture otherwise in all the good, familiar breadbasket kind of areas of the U.S. be not longer any longer possible?
 
 [02:06:01] Robert Felix:  
-Well, you know, you don't need a full fledged ice age. You know, if snow should remain on the ground in Canada, let's just say 8 inches of snow remains on the ground through one growing season.
+Well, you know, you don't need a full-fledged ice age. You know, if snow should remain on the ground in Canada, let's just say 8 inches of snow remains on the ground through one growing season.
 
 [02:06:14] Art Bell:  
 That would definitely ruin it.

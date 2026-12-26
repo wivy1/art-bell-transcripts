@@ -879,7 +879,7 @@ Well, we haven't done it yet, but I work with people who have been doing researc
 Right.
 
 [02:04:51] Dean Radin:  
-Is it telepathy from the sitter, or is it actually from a departed person? And so these the line of experimentation now, and there are not very many people doing this, but this particular set of experiments. It's a place called the Windbridge Institute. They're very clever in trying to piece apart where the information is coming from for a medium, and if it turns out that as we get closer and closer to answering that question, we'll finally, I think, be able to start answering this age old question of when you die, what happens? And so that's this is something I have not been previously involved in, but I plan to do so because it's really a fascinating area.
+Is it telepathy from the sitter, or is it actually from a departed person? And so these the line of experimentation now, and there are not very many people doing this, but this particular set of experiments. It's a place called the Windbridge Institute. They're very clever in trying to piece apart where the information is coming from for a medium, and if it turns out that as we get closer and closer to answering that question, we'll finally, I think, be able to start answering this age-old question of when you die, what happens? And so that's this is something I have not been previously involved in, but I plan to do so because it's really a fascinating area.
 
 [02:05:36] Art Bell:  
 Well, it's the biggest question in human existence, of course. What happens after we die? So that's coming up, I guess. You're, as a matter of fact, speaking of coming up, you're writing a new book.

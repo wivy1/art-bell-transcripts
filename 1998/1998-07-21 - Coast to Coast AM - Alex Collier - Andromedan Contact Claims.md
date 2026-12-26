@@ -82,7 +82,7 @@ No, it's no.
 Anyway, I'm sorry. I just I can't get over this.
 
 [00:14:44] Caller 1 (Dan):  
-Well, what if we were to take one of those and hook that up to a specially high powered telescope? Would wouldn't we be able to see what was on the dark side?
+Well, what if we were to take one of those and hook that up to a specially high-powered telescope? Would wouldn't we be able to see what was on the dark side?
 
 [00:14:52] Art Bell:  
 No.

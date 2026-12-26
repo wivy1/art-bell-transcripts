@@ -2156,7 +2156,7 @@ Yeah, and I think that also John Muir about 100 and something years ago came up 
 No, no, no, no, no, no. No, no, no. She was talking about things like the appendix.
 
 [02:25:57] Caller 11:  
-Right. Exactly. Well, I was going to use your what you spoke about. The appendix was actually very brilliant in a way because if you look at the appendix as an analogy, a lot of from a lot of old fashioned viewpoints, they used to be viewed Antarctica or the Arctic as wastelands. They were sort of useless, or volcanoes and earthquakes were just useless and terrifying things that served no purpose, and now we can see that Antarctica regulates our climate. Now we can see that volcanoes actually created our climate. We wouldn't breathe if it weren't for volcanoes.
+Right. Exactly. Well, I was going to use your what you spoke about. The appendix was actually very brilliant in a way because if you look at the appendix as an analogy, a lot of from a lot of old-fashioned viewpoints, they used to be viewed Antarctica or the Arctic as wastelands. They were sort of useless, or volcanoes and earthquakes were just useless and terrifying things that served no purpose, and now we can see that Antarctica regulates our climate. Now we can see that volcanoes actually created our climate. We wouldn't breathe if it weren't for volcanoes.
 
 [02:26:26] Art Bell:  
 And so, why in God's name are we ruthlessly ripping the appendices out?

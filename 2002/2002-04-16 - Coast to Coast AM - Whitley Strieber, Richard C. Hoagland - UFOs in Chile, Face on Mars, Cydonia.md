@@ -3260,7 +3260,7 @@ Oh, look, O'Keefe reiterated again today at a press conference at 8:30 this morn
 Oh yes, I heard that.
 
 [03:38:25] Richard C. Hoagland:  
-Send Barbara, who was her backup. She's now a full fledged astronaut. So
+Send Barbara, who was her backup. She's now a full-fledged astronaut. So
 
 [03:38:30] Art Bell:  
 Yeah, she's going to go.

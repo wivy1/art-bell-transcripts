@@ -317,7 +317,7 @@ Kind of like that. If you're a terrorist, why would you pick targets one person 
 Gotcha. All right, then back to profiling. What about the victims so far? Now, profiling, I would imagine, in a case like this, was would also certainly attempt to extend to the victims as well. Do you see any commonality? Is there any anything at all linking the victims? I guess you always try to look for that, right?
 
 [00:24:33] Candice DeLong:  
-Right. Try to look for that. Doesn't seem to be anything linking them. It almost seems to me like the killer is making sure that he has a crossbreed of victims. He has both genders. He has a variety of races. I think Caucasian, Hispanic, Black, to my knowledge, and he has youthful. You know, he's got the 13-year-old, and he's got young adults, and he has middle aged people. It almost seems like he's going overboard to say I can get anyone, which would also go along with his godlike behavior. If we're all God's children, then he can call kill any of us, men, women, and children.
+Right. Try to look for that. Doesn't seem to be anything linking them. It almost seems to me like the killer is making sure that he has a crossbreed of victims. He has both genders. He has a variety of races. I think Caucasian, Hispanic, Black, to my knowledge, and he has youthful. You know, he's got the 13-year-old, and he's got young adults, and he has middle-aged people. It almost seems like he's going overboard to say I can get anyone, which would also go along with his godlike behavior. If we're all God's children, then he can call kill any of us, men, women, and children.
 
 [00:25:11] Art Bell:  
 But isn't that like the central core tenet of terrorism itself that you can be randomly picked off? And I understand that the magnitude of the crime is not what you'd expect of people who knock down buildings in New York and killed thousands, but still, it sure is terrorism. And I just can't even imagine what's going through the minds of people and families with children in school in Virginia and Maryland, D.C. in that area. Did you know there was a, and I can't remember whether it was NYPD Blue or one of those shows that depicted exactly this in a drama?
@@ -928,7 +928,7 @@ That would make sense.
 The photo band gap material is able to, in a first bias state, an electronic bias state, emit, and in another bias state, it's able to receive electromagnetic radiation.
 
 [01:11:32] Art Bell:  
-So that works with audio. For example, you can take on an old fashioned telephone, you can take the receiver, the headpiece on telephone. I'm taking mine apart right now. Here it is. You can take that and you can listen to somebody talking to you. It acts as a speaker, or if you want to wire it in a different fashion, it acts as a microphone. So for audio, it works exactly the same way.
+So that works with audio. For example, you can take on an old-fashioned telephone, you can take the receiver, the headpiece on telephone. I'm taking mine apart right now. Here it is. You can take that and you can listen to somebody talking to you. It acts as a speaker, or if you want to wire it in a different fashion, it acts as a microphone. So for audio, it works exactly the same way.
 
 [01:12:02] Ray Alden:  
 This has a different mechanism behind it, but it does work that way.

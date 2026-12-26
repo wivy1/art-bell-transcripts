@@ -789,7 +789,7 @@ X rays are pretty energetic, and that's why they can go right through your shoe 
 But a specific spot at the North Pole with gigawatts of X rays.
 
 [01:11:24] Seth Shostak:  
-So that's the clue to me: the fact that it's near the North Pole, because you see, Jupiter has a very strong magnetic field. The Earth has a magnetic field. Other other bodies in the solar system have magnetic fields. Not too many of them, actually, but Jupiter certainly does. It has a very strong magnetic field, and in fact, it may be that that magnetic field helps to possibly support some life on some of its moons. We might come back to that. But if you have a strong magnetic field, one thing it's going to do is it's going to channel incoming cosmic rays. These are you know high speed particles that just cruise through the galaxy, and in fact, a whole bunch of them are going through your body as we're talking right now-cosmic rays.
+So that's the clue to me: the fact that it's near the North Pole, because you see, Jupiter has a very strong magnetic field. The Earth has a magnetic field. Other other bodies in the solar system have magnetic fields. Not too many of them, actually, but Jupiter certainly does. It has a very strong magnetic field, and in fact, it may be that that magnetic field helps to possibly support some life on some of its moons. We might come back to that. But if you have a strong magnetic field, one thing it's going to do is it's going to channel incoming cosmic rays. These are you know high-speed particles that just cruise through the galaxy, and in fact, a whole bunch of them are going through your body as we're talking right now-cosmic rays.
 
 [01:12:06] Art Bell:  
 Right. Sure.

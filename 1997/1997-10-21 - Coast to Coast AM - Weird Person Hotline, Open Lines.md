@@ -1339,7 +1339,7 @@ But you spent five hours following an ant.
 I thought it was very stimulating. I felt there was something to they're going somewhere. They're very busy. I just wanted to know where, but he did get away from me. And apparently, it's a long trip just across the yard. So, maybe they don't get too much accomplished, but they are very busy.
 
 [01:19:16] Art Bell:  
-Well, how are you able to devote so much time to the faces of death twenty seven times, collecting toenails, following ants? I mean, these are time consuming things.
+Well, how are you able to devote so much time to the faces of death twenty seven times, collecting toenails, following ants? I mean, these are time-consuming things.
 
 [01:19:26] Caller 13 (Teddy):  
 Yes, it is. Matter of fact, I do sacrifice a lot of sleep. Of course, I do listen to your show and so that takes a lot of my time, and gives me a chance also to engage in these activities because I have a portable radio and headphones and such. So you do kind of ride along with me now. That I think is weird, but
@@ -1591,7 +1591,7 @@ And was using was on one of those ferry boat rides.
 Yes.
 
 [01:34:13] Caller 15 (Dakota):  
-And was using high speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it.
+And was using high-speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it.
 
 [01:34:32] Art Bell:  
 Yeah.

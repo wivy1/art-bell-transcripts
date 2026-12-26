@@ -469,7 +469,7 @@ For those witnesses who were not prepared, probably so.
 Wow! All right, so there we are. We've got one successful test, and then I assume the armed services get really interested.
 
 [00:30:27] Al Bielek:  
-Oh yes, yes. The Navy took the project over, assigned headquarters for the operation in the Philadelphia Navy Yard to continue the organization of the test, the preparation for further testing, and for eventually going to full blown systems in the Philadelphia Navy Yard. The theoretical work was still done at the Institute for Advanced Study, so Duncan and I were shuttling back and forth on a regular basis.
+Oh yes, yes. The Navy took the project over, assigned headquarters for the operation in the Philadelphia Navy Yard to continue the organization of the test, the preparation for further testing, and for eventually going to full-blown systems in the Philadelphia Navy Yard. The theoretical work was still done at the Institute for Advanced Study, so Duncan and I were shuttling back and forth on a regular basis.
 
 [00:30:52] Art Bell:  
 Was Einstein involved still at this point?

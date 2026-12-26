@@ -350,7 +350,7 @@ According to Governor Rauschning of Danzig, Germany, who knew Hitler early in hi
 All right, well that's Germany harder to trace. What about here? What about President Kennedy's assassination?
 
 [00:41:44] Jim Keith:  
-Well, you know there are a lot of men in black occurrences that are centered around the Kennedy assassination. Apparently, on one of the films taken of the motorcade, there is a man in black with a black cape and some old fashioned hat standing right there at the motorcade. I mean, perhaps it's just a coincidence. There's another case that is perhaps even more interesting, and that is of a fellow named Castillo who was apprehended in the late 1960s in the Philippines, apparently involved in an assassination attempt on Marcos.
+Well, you know there are a lot of men in black occurrences that are centered around the Kennedy assassination. Apparently, on one of the films taken of the motorcade, there is a man in black with a black cape and some old-fashioned hat standing right there at the motorcade. I mean, perhaps it's just a coincidence. There's another case that is perhaps even more interesting, and that is of a fellow named Castillo who was apprehended in the late 1960s in the Philippines, apparently involved in an assassination attempt on Marcos.
 
 [00:42:23] Art Bell:  
 Oh.

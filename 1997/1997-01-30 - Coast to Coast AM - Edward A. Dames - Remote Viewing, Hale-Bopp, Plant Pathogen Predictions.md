@@ -431,7 +431,7 @@ It can be done, Art. It can be done. I am not. Look at the position I'm in. This
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
 
 [00:46:43] Ed Dames:  
-It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as my employees have.
+It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full-blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as my employees have.
 
 [00:47:04] Art Bell:  
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
@@ -1009,7 +1009,7 @@ I think the excitement, the absolute-it's such an incredible thing. About day th
 Far how far out were they thrown?
 
 [01:40:02] Ed Dames:  
-They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full blown problem. They if they were working a 45-minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
+They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full-blown problem. They if they were working a 45-minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
 
 [01:40:29] Art Bell:  
 Don't you give really stern warnings about this, about adhering to the protocols? I mean, you do it on my program, so I can only imagine, in person with your students, it must be the holy grail.

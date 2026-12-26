@@ -1738,7 +1738,7 @@ Only, well, the ones that David writes about the Sirian theory. Those are benevo
 Doctor Greer thinks we're crazy to be developing space-based weapons systems, and he thinks we've been shooting at these things.
 
 [02:43:32] Dan Aykroyd:  
-Well, there is that footage, David, that you showed me of some kind of a high speed craft coming towards Earth, and then a beam comes up from the plant from Earth, and it misses it, and then the thing makes a right angle turn and kind of
+Well, there is that footage, David, that you showed me of some kind of a high-speed craft coming towards Earth, and then a beam comes up from the plant from Earth, and it misses it, and then the thing makes a right angle turn and kind of
 
 [02:43:53] David B. Sereda:  
 Yeah, I actually have a lot of research, and I didn't go into it into this investigation of what are known as ultraviolet light weapons, which would attack them in their frequency. But the Undersecretary of Defense for Acquisition and Technology, a wealth of information in that agency as to the most advanced defense capabilities we have, I'm very well aware of

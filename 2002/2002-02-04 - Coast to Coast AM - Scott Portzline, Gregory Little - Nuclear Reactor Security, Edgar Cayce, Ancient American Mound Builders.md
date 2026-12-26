@@ -508,7 +508,7 @@ I understand what you're saying. Actually, technically, those are not sparks. Yo
 By the way, with respect to your Life Saver thing, people are fast-blasting me saying yes, that does work, but only with Wint-O-Green flavor.
 
 [00:35:44] Gregory Little:  
-Well, actually, you can't. I was thinking on break that actually it does work with others, but you can't use the breath the Life Savers breath mints. The best ones are the clear Life Savers, the old fashioned kind that you can almost see through.
+Well, actually, you can't. I was thinking on break that actually it does work with others, but you can't use the breath the Life Savers breath mints. The best ones are the clear Life Savers, the old-fashioned kind that you can almost see through.
 
 [00:36:02] Art Bell:  
 Oh, huh, huh.

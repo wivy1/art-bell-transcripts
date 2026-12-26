@@ -1025,7 +1025,7 @@ Well, maybe we need de testifying or something.
 What do you think about that business of only men on the jury?
 
 [01:07:57] Caller 14:  
-Ah, that's a well, yeah, that's it's just it's really back where it's really you know a backwoods kind of old fashioned thing. You know, it's just another long line of ridiculous you know things going on with these freemen, they just you know they're in a different world, and it's it's. I really feel for the people trying to negotiate with these guys. I mean,
+Ah, that's a well, yeah, that's it's just it's really back where it's really you know a backwoods kind of old-fashioned thing. You know, it's just another long line of ridiculous you know things going on with these freemen, they just you know they're in a different world, and it's it's. I really feel for the people trying to negotiate with these guys. I mean,
 
 [01:08:24] Art Bell:  
 I do too, because they're living in the shadow of Waco and Ruby Ridge. They don't want anything to happen. They're being they're walking on, pins and needles.

@@ -127,7 +127,7 @@ Yes, San Jose Mercury News.
 Yeah.
 
 [00:32:59] Art Bell:  
-What did you think about that? Well, I knew that there was smuggling going on. I've said it for years. I don't think that it was a full blown policy. I think that pilots brought back, took down guns and brought back cocaine. I've always known that went on, and so I'm not surprised.
+What did you think about that? Well, I knew that there was smuggling going on. I've said it for years. I don't think that it was a full-blown policy. I think that pilots brought back, took down guns and brought back cocaine. I've always known that went on, and so I'm not surprised.
 
 [00:33:18] Caller 3 (Joe):  
 Isn't isn't that just sick that through that whole "just say no" era, they're bringing in and they're selling the drugs, they're selling the drugs to us?

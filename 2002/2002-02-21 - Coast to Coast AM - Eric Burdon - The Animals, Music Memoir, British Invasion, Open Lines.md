@@ -863,7 +863,7 @@ Uh, yeah, my first band, the very first band that I had before the Animals, we h
 That must have been a lot of influence on you then, musically, a lot of influence on you.
 
 [00:48:44] Eric Burdon:  
-Well, yeah, I would follow them down to Manchester and get into a full blown ghetto situation where you know where everybody was from Africa. They were all Africans or West Indians, and they had nearly influence on me. My first girlfriend was African too.
+Well, yeah, I would follow them down to Manchester and get into a full-blown ghetto situation where you know where everybody was from Africa. They were all Africans or West Indians, and they had nearly influence on me. My first girlfriend was African too.
 
 [00:49:04] Art Bell:  
 Oh, was she?

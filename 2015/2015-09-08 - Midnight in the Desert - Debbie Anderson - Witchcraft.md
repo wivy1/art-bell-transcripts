@@ -1459,7 +1459,7 @@ In fact, to the entire listening community.
 Yes,
 
 [01:32:28] Caller 9:  
-I know you're going through some growing pains a little bit with the technical aspects. You probably have high speed connection and can get all the bandwidth you need, but then the people calling in or the guests might not have the same bandwidth, so you get bad connection. But when I worked at headquarters, Special Operations Command is the data manager of the Special Operations Joint Interagency Collaboration Center. MITRE organization is working for Google to meta-tag the entire internet, which they are now controlling. I would love for you and your allies to get together and create a new internet for the people, because the government is now actually the United States Corporation, because they're not a government; they're just posing as a government.
+I know you're going through some growing pains a little bit with the technical aspects. You probably have high-speed connection and can get all the bandwidth you need, but then the people calling in or the guests might not have the same bandwidth, so you get bad connection. But when I worked at headquarters, Special Operations Command is the data manager of the Special Operations Joint Interagency Collaboration Center. MITRE organization is working for Google to meta-tag the entire internet, which they are now controlling. I would love for you and your allies to get together and create a new internet for the people, because the government is now actually the United States Corporation, because they're not a government; they're just posing as a government.
 
 [01:33:06] Art Bell:  
 Okay, sir. Our time is very nearly up. We're at a break,

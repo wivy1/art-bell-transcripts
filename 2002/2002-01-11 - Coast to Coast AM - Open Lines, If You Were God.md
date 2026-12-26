@@ -2880,7 +2880,7 @@ This is Keith from Hamilton, Ontario.
 Yes.
 
 [02:22:11] Caller 50 (Keith):  
-I'd soak in if I was God. I'd soak in what's been going on, the progression of life, and notice there's no more, or there's more bad in the world than there is good, so I'd call out Satan and have a good old fashioned back alley fistfight.
+I'd soak in if I was God. I'd soak in what's been going on, the progression of life, and notice there's no more, or there's more bad in the world than there is good, so I'd call out Satan and have a good old-fashioned back alley fistfight.
 
 [02:22:26] Art Bell:  
 You mean you'd start the world into a giant fistfight?

@@ -168,7 +168,7 @@ Well, no, more like a flashlight.
 Yeah. Okay.
 
 [00:11:57] Art Bell:  
-You know the old fashioned flashlights.
+You know the old-fashioned flashlights.
 
 [00:11:59] Caller 3:  
 Yeah. Yeah.
@@ -2253,7 +2253,7 @@ Because there's nothing like that on the spacecraft, and it would it didn't the 
 Right, I saw the simulation, and what I'm asking is how do you know that some little piece of something didn't break off? There'd be no way to not know that. And
 
 [02:22:51] Richard C. Hoagland:  
-Well, this is not little. This is about the size of a telephone, one of those old fashioned rotary phones.
+Well, this is not little. This is about the size of a telephone, one of those old-fashioned rotary phones.
 
 [02:22:59] Art Bell:  
 Right.

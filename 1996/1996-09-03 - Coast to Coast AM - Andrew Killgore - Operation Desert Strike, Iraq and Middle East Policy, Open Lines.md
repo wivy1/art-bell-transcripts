@@ -1892,7 +1892,7 @@ No, that's pretty obvious by now.
 I think it's time that we take him out, law or no law. I think we can bend the laws to do whatever we seem to think we should be done.
 
 [02:23:04] Art Bell:  
-Well, I watched. I watched interviews done in Jordan and interviews done in Iraq yesterday, and the average person in Baghdad or other spots in Iraq thinks what we just did is a big joke, that it's just domestic American politics, that it's not going to affect Saddam, and they're right, it's not. It's going to make them angry, and it's maybe going to get us into a full fledged war. I don't know. I I just I haven't put all this together yet. It's obvious we're not doing this for humanitarian reasons to save the Kurds. Otherwise, we would have gone up north where the Kurds are having the battles and done it there, not down south. So we got something else in mind. The question is, what?
+Well, I watched. I watched interviews done in Jordan and interviews done in Iraq yesterday, and the average person in Baghdad or other spots in Iraq thinks what we just did is a big joke, that it's just domestic American politics, that it's not going to affect Saddam, and they're right, it's not. It's going to make them angry, and it's maybe going to get us into a full-fledged war. I don't know. I I just I haven't put all this together yet. It's obvious we're not doing this for humanitarian reasons to save the Kurds. Otherwise, we would have gone up north where the Kurds are having the battles and done it there, not down south. So we got something else in mind. The question is, what?
 
 [02:23:49] Caller 20:  
 I wish they'd let us in on it.

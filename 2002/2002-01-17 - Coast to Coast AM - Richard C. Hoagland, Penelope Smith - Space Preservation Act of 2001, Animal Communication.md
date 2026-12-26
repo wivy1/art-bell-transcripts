@@ -1056,7 +1056,7 @@ Oh yeah.
 I mean, there's no question about it. They know you're sick.
 
 [01:27:30] Penelope Smith:  
-Can I tell you a story about that? That I was very moved by. I had foot surgery, and it was excruciatingly painful. And one of my cats, I had four cats at the time, also. And one of my cats, she did not like high pitched sounds. She didn't even like whistles, and I was howling. I was crying so hard, I hurt so bad, and she came up on my chest. And she, who did not like to be even near a little squeak, she patted my tears on my face and licked my face. And then my dog came running in and heard me crying. Came over to me and said, "Okay, I know what will cheer you up. You need a walk." And I laughed so hard because of course he was giving me his solution for cheering up, which was a walk, which I couldn't do.
+Can I tell you a story about that? That I was very moved by. I had foot surgery, and it was excruciatingly painful. And one of my cats, I had four cats at the time, also. And one of my cats, she did not like high-pitched sounds. She didn't even like whistles, and I was howling. I was crying so hard, I hurt so bad, and she came up on my chest. And she, who did not like to be even near a little squeak, she patted my tears on my face and licked my face. And then my dog came running in and heard me crying. Came over to me and said, "Okay, I know what will cheer you up. You need a walk." And I laughed so hard because of course he was giving me his solution for cheering up, which was a walk, which I couldn't do.
 
 [01:28:20] Art Bell:  
 Yeah, sure.

@@ -1226,7 +1226,7 @@ That's exactly right. I didn't have a there's no problem that I was trying to co
 Okay, so the connections are not only melding themselves in the direction of your arm, but in the direction of your brain at the same time.
 
 [01:28:01] Kevin Warwick:  
-Exactly. Yeah. The nerves are a bit. It's a bit like a freeway to the brain, or in this case, from the brain down to the hand. That's exactly what it is. Very high speed route.
+Exactly. Yeah. The nerves are a bit. It's a bit like a freeway to the brain, or in this case, from the brain down to the hand. That's exactly what it is. Very high-speed route.
 
 [01:28:11] Art Bell:  
 Now, do we know for a fact? We know so little about nerves. Do we know for a fact? And I know we touched on this in the last program, but it's so intriguing to me that the nerves that go or make their way from the brain to the hand and the arm are only pathways that have to do with the movement of the fingers and the arm and the articulation and all the rest of it, or is it somewhat possible that the neural connections that you're establishing that are going to your brain could deliver messages in a bidirectional manner that would have nothing at all to do with your hand or your arm?

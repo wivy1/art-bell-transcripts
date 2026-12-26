@@ -1352,7 +1352,7 @@ Oh yeah,
 On the head of that pen, and I'm just sitting there trying. How you can't even imagine that, and that was back in the '80s. So that you can imagine how our ability for storage is tremendous. But I'll let you go, and I just wanted to.
 
 [02:40:46] Art Bell:  
-All right, all right. Thank you very much, Professor. Where are we with storage? Most of us are still using ye old fashioned disk drive.
+All right, all right. Thank you very much, Professor. Where are we with storage? Most of us are still using ye old-fashioned disk drive.
 
 [02:40:57] Bart Kosko:  
 Yes, we are, and with the micro technology, it's doing very good. It's coming upon its limits. The prototype chip, nanotube chip, alleges that once it gets going, it could increase storage at a millionfold. So we have tera or tera bit, trillions of bits of information, which is a big jump where we are from now.

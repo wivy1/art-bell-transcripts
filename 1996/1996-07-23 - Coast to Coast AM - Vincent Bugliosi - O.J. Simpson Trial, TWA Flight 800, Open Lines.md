@@ -271,7 +271,7 @@ I think all judges are afraid of that. I think he was democratic in his incompet
 All right. How much general blame do you lay on the LAPD?
 
 [00:35:34] Vincent Bugliosi:  
-Not that much. They did an adequate job. They could have been better, no question about it. But the media, they somehow thought that the LAPD lost this case before it came to trial. I don't believe that for a moment. You put any case under a high powered microscope, particularly when you have all of this scientific evidence, all the blood, all the physical evidence, and so many people involved. You're going to inevitably have a few discrepancies here and there, incompetence, slip-ups, unanswered questions, but they don't add up to a hill of beans.
+Not that much. They did an adequate job. They could have been better, no question about it. But the media, they somehow thought that the LAPD lost this case before it came to trial. I don't believe that for a moment. You put any case under a high-powered microscope, particularly when you have all of this scientific evidence, all the blood, all the physical evidence, and so many people involved. You're going to inevitably have a few discrepancies here and there, incompetence, slip-ups, unanswered questions, but they don't add up to a hill of beans.
 
 [00:36:05] Art Bell:  
 Fine. If you pull Fuhrman out of the case altogether, is there a conviction?

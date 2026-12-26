@@ -1535,13 +1535,13 @@ They saw the money trails. They saw the affluence. They he was afraid. I'm assum
 Oh my! Hold on, hold on. We'll get right back to you, Glenn. Glenn Kimball is my guest. I'm Art Bell. I tell you, you might want to take a look. Go to my website in case you're wondering how do I get there? How do I see the photographs? Everybody always asks. Go to my website `artbell.com`. All right, and go to program, second item down. Tonight's guest info. You'll see the name Glenn Kimball, and you'll see a link that says photos of artifacts and analysis. You'll also see a website for `ancientamerican.com`, but click on the first link, and then sort of proceed down. Take a look at the first photos. Go to the second page, second photo down, and you'll see overhead scan. And I'll be damned if it does not look like a mummy. It looks like a mummy suspended for all intents and purposes in air. The way we're looking at it here, it really does look like a mummy. Once again, Glenn Kimball. Glenn, when are you going to get into? Do you have permission to proceed to open this cave to dig?
 
 [01:37:59] Glenn Kimball:  
-Well, most certainly, Art. This is a professional organization. We have a full fledged professional, licensed archaeologist for the state of Illinois. He does not live there. He lives in Wisconsin. We have a full fledged team, experienced team of manuscript experts, which we want to talk about what they're going to find in the cave.
+Well, most certainly, Art. This is a professional organization. We have a full-fledged professional, licensed archaeologist for the state of Illinois. He does not live there. He lives in Wisconsin. We have a full-fledged team, experienced team of manuscript experts, which we want to talk about what they're going to find in the cave.
 
 [01:38:22] Art Bell:  
 All right.
 
 [01:38:23] Glenn Kimball:  
-We have a full fledged team of equipment specialists. That's Discovery Resources. Those are the boys with the big toys. Wayne May is coordinating the event.
+We have a full-fledged team of equipment specialists. That's Discovery Resources. Those are the boys with the big toys. Wayne May is coordinating the event.
 
 [01:38:34] Art Bell:  
 Where's all the money for this coming from?

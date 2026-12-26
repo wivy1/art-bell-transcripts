@@ -203,7 +203,7 @@ Okay, then in fall of '70, they took us to the General Manufacturing Company, th
 So, being able to watch the future or the past-was it actually controllable? Could you design what you would see, or was it random?
 
 [00:32:10] Andrew D. Basiago:  
-Well, the chronovisors were still experimental when I was brought into the project in officially in fall of 1969, the beginning of my third grade year, and they were trying to just focus the holograms. It was sort of like trying to focus an old fashioned television image. They were going on the blink a lot. They were kind of wobbling and then blinking out.
+Well, the chronovisors were still experimental when I was brought into the project in officially in fall of 1969, the beginning of my third grade year, and they were trying to just focus the holograms. It was sort of like trying to focus an old-fashioned television image. They were going on the blink a lot. They were kind of wobbling and then blinking out.
 
 [00:32:34] Art Bell:  
 Got you.

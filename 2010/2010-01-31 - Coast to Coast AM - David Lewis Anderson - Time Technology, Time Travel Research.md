@@ -684,7 +684,7 @@ Oh yeah, actually, we've had a number of people sending emails to us on the subj
 Doctor, you're using- I'm sorry, you're using electromagnetic fields modulated by lasers or controlled by lasers. How would you put it?
 
 [02:34:12] David Lewis Anderson:  
-Well, the control systems are pretty complicated. The easiest definition is we have a control chamber, a controlled environment with a chemical reagent. We use high powered lasers and rotating electromagnetic fields to inject or initiate a field. Once the field starts, depending on whether it's a standalone time warp field generator, whether it's a time reactor, how we control it is very complex, Art. The number of subsystems and controllers that go into making this happen is quite diverse. And there's a couple of those, I'll say, controllers that do use elements of superconductivity.
+Well, the control systems are pretty complicated. The easiest definition is we have a control chamber, a controlled environment with a chemical reagent. We use high-powered lasers and rotating electromagnetic fields to inject or initiate a field. Once the field starts, depending on whether it's a standalone time warp field generator, whether it's a time reactor, how we control it is very complex, Art. The number of subsystems and controllers that go into making this happen is quite diverse. And there's a couple of those, I'll say, controllers that do use elements of superconductivity.
 
 [02:34:50] Art Bell:  
 Okay. All right, Loriane on the international line. Loriane, I don't know where you are. Where are you?

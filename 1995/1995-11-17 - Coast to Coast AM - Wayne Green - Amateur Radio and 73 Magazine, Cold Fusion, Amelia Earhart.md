@@ -1189,7 +1189,7 @@ It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazin
 Hi, Art.
 
 [01:20:17] Art Bell:  
-Oh, good. I'm sorry. The good old fashioned phone company. Thank you very much.
+Oh, good. I'm sorry. The good old-fashioned phone company. Thank you very much.
 
 [01:20:23] Caller 2 (John):  
 Indeed.

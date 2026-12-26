@@ -2812,7 +2812,7 @@ Well, so then the Poindexter example stands more as an example of why it's bad t
 Yeah, exactly, and so that's the major disincentive is is the getting caught part.
 
 [02:20:23] Art Bell:  
-You and I talked about something on the air, off the air, briefly before we went on, and because I was talking about the weather. I mean, they're having you know like tornadoes and Wisconsin. We are having weather that is outrageously wrong. 80s along the east coast in winter. I mean, just a full blown tornado season all winter long in the American South. It's been blanking believable, and you had a comment or two about that. You want to?
+You and I talked about something on the air, off the air, briefly before we went on, and because I was talking about the weather. I mean, they're having you know like tornadoes and Wisconsin. We are having weather that is outrageously wrong. 80s along the east coast in winter. I mean, just a full-blown tornado season all winter long in the American South. It's been blanking believable, and you had a comment or two about that. You want to?
 
 [02:21:02] John A. Nolan:  
 Yeah, I and frankly, I only know on the periphery. I don't even know that I know. I know. I know that I've been told by people who claim to have knowledge of some advanced climatological research and applications of some of the research done by various countries in order to wreak havoc with another country's crops, for example, in a particular

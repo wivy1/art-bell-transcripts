@@ -1590,7 +1590,7 @@ Okay, I'll be real specific. They are specific outlined areas on the planet. The
 
 Now, vortexian energy is a real fascinating energy to be in, and I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortices as given in this prophecy. And you really have to go and experience them yourself.
 
-But what I've noticed is that the energy is always very, very high when you're in one. A lot of times, people will hear a real high pitched ring.
+But what I've noticed is that the energy is always very, very high when you're in one. A lot of times, people will hear a real high-pitched ring.
 
 [01:39:47] Art Bell:  
 Yes.

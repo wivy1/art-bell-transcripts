@@ -1672,7 +1672,7 @@ It's like a way station. It maybe it's you know when people suffer traumas durin
 So you've actually been able to visit, you know.
 
 [01:44:34] Albert Taylor:  
-Yes, definitely, and that's amazing because, like I said, why would there even be a physical place there? But it makes sense because, you know, we are human and our experiences and everything are drawn on the human experience. So when you get on the other side, it's very it would be very disorienting to all of a sudden thrust us into a full blown spiritual reality.
+Yes, definitely, and that's amazing because, like I said, why would there even be a physical place there? But it makes sense because, you know, we are human and our experiences and everything are drawn on the human experience. So when you get on the other side, it's very it would be very disorienting to all of a sudden thrust us into a full-blown spiritual reality.
 
 [01:44:56] Art Bell:  
 Of course, it would.

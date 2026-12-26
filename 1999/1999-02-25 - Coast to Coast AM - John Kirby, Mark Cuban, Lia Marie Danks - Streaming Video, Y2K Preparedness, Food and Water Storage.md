@@ -2574,7 +2574,7 @@ Well, ham radio, ham radio, even CB, but mostly ham radio, shortwave, will be a 
 How long does that take for certification? That
 
 [02:10:50] Art Bell:  
-Well, ham radio requires a license, but if there were a full blown emergency, to hell with the license, you know. I mean, if you happen to have the equipment, you just use it. And I'm dispensing advice I ought not be dispensing here, but it's the obvious.
+Well, ham radio requires a license, but if there were a full-blown emergency, to hell with the license, you know. I mean, if you happen to have the equipment, you just use it. And I'm dispensing advice I ought not be dispensing here, but it's the obvious.
 
 [02:11:05] Caller 11 (Rob Allen):  
 All right.

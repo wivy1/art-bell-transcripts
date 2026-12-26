@@ -658,7 +658,7 @@ Oh, the LED light! Aren't they amazing?
 They are so. This is the best gift I've ever gotten, and ever since you have been talking about it, I've bugged. My birthday just passed, and I've bugged my twin brother to death to get me this radio while they still had it for $99.95.
 
 [00:56:32] Art Bell:  
-Good for you. They're gone now, so you got one while they were hot and there. Thank you, my friend. Take care. Yes, they are amazing. LED lights are amazing. Period. I think that very soon the old fashioned flashlight is just going to pass from existence. You know the bulbs, the big current draw, the batteries, all the rest of it is just going to sort of pass from existence, and people will no longer use them. West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+Good for you. They're gone now, so you got one while they were hot and there. Thank you, my friend. Take care. Yes, they are amazing. LED lights are amazing. Period. I think that very soon the old-fashioned flashlight is just going to pass from existence. You know the bulbs, the big current draw, the batteries, all the rest of it is just going to sort of pass from existence, and people will no longer use them. West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
 
 [00:57:04] Caller 9:  
 Yes, that would be me. How you doing?
@@ -718,7 +718,7 @@ It was meant to be, and that was their time. And if you've got a very good point
 Thank you.
 
 [00:59:19] Art Bell:  
-Take care. Very good point. Everything may have a predestination to it. Now, I've always wondered about that. Who are we to know? Everything may be, in a sense, predestined. And if it is not predestined to be your time, virtually no matter what happens, it's not going to be your time. I guess that's an age old thought, huh? But does that translate to virtual unbreakability? And in some very rare cases, possibly immortality. Could be. First-time caller line. You're on the air. Hello.
+Take care. Very good point. Everything may have a predestination to it. Now, I've always wondered about that. Who are we to know? Everything may be, in a sense, predestined. And if it is not predestined to be your time, virtually no matter what happens, it's not going to be your time. I guess that's an age-old thought, huh? But does that translate to virtual unbreakability? And in some very rare cases, possibly immortality. Could be. First-time caller line. You're on the air. Hello.
 
 [00:59:52] Caller 10 (Alan):  
 Hello, Art.
