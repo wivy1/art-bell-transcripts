@@ -665,16 +665,19 @@ Actually, the largest live overnight talk program in America. My guest is one of
 Yes.
 
 [01:24:35] Art Bell:  
-Great, welcome back. Now, Harry, there is a currency change on the way. They've already shown us the form of the new hundred dollar bill,
+Great, welcome back. Now, Harry, there is a currency change on the way. They've already shown us the form of the new $100 bill.
+
+[01:24:44] Harry Browne:  
+Mm-hmm.
 
 [01:24:44] Art Bell:  
 And they say the other denominations are going to follow. Can you give us any information on this?
 
 [01:24:50] Harry Browne:  
-Yes, I have to say that I believe that the government is telling the truth in this case. There is a problem with counterfeiting because of the technological changes that have taken place in the last couple of decades in copying machines, printing machines, and
+Yes, I have to say that I believe that the government is telling the truth in this case. There is a problem with counterfeiting because of the technological changes that have taken place in the last couple of decades in copying machines, printing machines, and so on.
 
 [01:25:05] Art Bell:  
-So on. Sure, it is true.
+Sure. It is true.
 
 [01:25:06] Harry Browne:  
 And so, new currency with things like metal strips in it are necessary. Now, what may be done on top of that? If the metal strip may eventually carry information in it as to where the dollar has been
@@ -683,10 +686,10 @@ And so, new currency with things like metal strips in it are necessary. Now, wha
 Mm-hmm.
 
 [01:25:22] Harry Browne:  
-And something like that, I can't really say. I wouldn't know. All I can tell you is, elect me president, and I'll see to it that your money does not have any secret things inside of it. I don't know what else to say. All right.
+And something like that, I can't really say. I wouldn't know. All I can tell you is, elect me president, and I'll see to it that your money does not have any secret things inside of it. I don't know what else to say. I'm sorry.
 
 [01:25:36] Art Bell:  
-Here is kind of an interesting fax from Bill in Seattle. "Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much rein he thinks industry should have. Many of the regs over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of 2¢ an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?"
+All right. Here is kind of an interesting fax from Bill in Seattle. "Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much rein he thinks industry should have. Many of the regs over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of 2¢ an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?"
 
 [01:26:03] Harry Browne:  
 We all need regulation in some form or another. The question is, should the government do it and force it upon us and tell us that this is going to be your regulator, whether you like it or not, or should we each be able to choose whom we want to regulate us and to decide which products are safe, which are safe enough for us to use, and which we should stay away from? And I favor the latter route because any time you force everybody to abide by one particular way, then this becomes a political football. And then Jesse Helms and Teddy Kennedy and Robert Dole and Robert Byrd and all of these other wise people in Washington sit down and they figure out what's good for you, and that just doesn't work. It hasn't worked. It never worked. It never will work. But in the areas where we make choices for ourselves, we rely on magazines, we rely on books, we rely on advisors that we hire, we rely on our insurance companies to tell us which cars are safer than others by the prices that they charge us for the insurance on the different types of cars and so on, we have a multitude of choices available to us. Now, are we going to throw that away and have the government force one choice on us? Most of the regulations did not come about in the first place because of terrible conditions, as much as they did because the people who were already in business saw those regulations as an opportunity to keep upstarts out of their business. That's the way the railroad regulation started, which was the first regulation that we had in this country in the late 19th century, and it went from there to the oil industry and the other big industries where the some companies wanted to keep new companies out of the markets, and it's always been thus. That's why we have licensing laws and other things.

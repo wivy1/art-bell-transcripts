@@ -493,13 +493,13 @@ No,
 I never have. It's just that the skeptics always use that as the big, the big challenge to anybody claiming psychic ability. Well, then why aren't you predicting the stock market? Well, you have.
 
 [00:25:08] Beverly Jaegers:  
-Yeah, we have. We do, and it's for nine years I've been doing a thing for a gentleman in New York who does a newsletter called Financial Foresight. He has me run the Dow for each month of the following year, and he has sent out a letter all over Heaven's Gone that I have a ninety percentile correct ratio on that.
+Yeah, we have. We do, and it's for nine years I've been doing a thing for a gentleman in New York who does a newsletter called Financial Foresight. He has me run the Dow for each month of the following year, and he has sent out a letter all over Heaven's Gone that I have a 90 percentile correct ratio on that.
 
 [00:25:35] Art Bell:  
-Ninety percent.
+90%?
 
 [00:25:36] Beverly Jaegers:  
-Nine nine years of it.
+Nine, nine years of it.
 
 [00:25:39] Art Bell:  
 Wow.

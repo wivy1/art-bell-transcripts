@@ -188,13 +188,55 @@ You understand how Kathy felt? You know, to be told that you've got maybe six we
 Mm.
 
 [00:14:13] Bob Guccione:  
-She said, "I'm not about to put poison into my body to clear up another poisonous situation." And she was right because 25% of all people who take chemotherapy die from the chemotherapy. Never mind the cancer; it's a very devastating treatment, and you have a terrible quality of life while you're on chemotherapy. She didn't want to know about it, and we have been writing in Penthouse. We have been writing about a cancer therapy called hydrazine sulfate for 18 years. We've been following the career of Dr. Joe Gold, who's the head of the Syracuse Cancer Research Center, and we've had a lot of investigative reporters on it. We've done a lot of work in the cancer area with other therapies as well, and we believed over the years that Gold was really onto something. And while we were watching Gold's studies with hydrazine sulfate, we entered into a joint venture with the Soviet Academy of Sciences. Something entirely unrelated. We became very friendly with the academicians, and when they came to the states as they did rather frequently to visit with the American Academy and the New York Academy, they would stay with us. So we had a constant flow of Russian, very senior Russian scientists, who when they came to New York would stay with us for a few days, or at least have dinner with us, and then go on to wherever they were going. We got to know them all very well, and I went. I sat down with the president of the Russian Academy one afternoon at lunch here at the house, and I said to him, "What do you?" And his name was Rem, and he's the most senior immunologist in Russia. I said to him, "Have you people ever worked with hydrazine sulfate?" And he said, "Oh yes." He says we've had seven. This is the story. They've been conducting human trials for 17 years. Well, they are so taken with hydrazine sulfate because it is so cheap. What is the communist regime? That's what they want.
+She said, "I'm not about to put poison into my body to clear up another poisonous situation." And she was right because 25% of all people who take chemotherapy die from the chemotherapy. Never mind the cancer; it's a very devastating treatment, and you have a terrible quality of life while you're on chemotherapy. She didn't want to know about it, and we have been writing in Penthouse. We have been writing about a cancer therapy called hydrazine sulfate for 18 years. We've been following the career of Dr. Joe Gold, who's the head of the Syracuse Cancer Research Center, and we've had a lot of investigative reporters on it. We've done a lot of work in the cancer area with other therapies as well, and we believed over the years that Gold was really onto something. And while we were watching Gold's studies with hydrazine sulfate, we entered into a joint venture with the Soviet Academy of Sciences. Something entirely unrelated. We became very friendly with the academicians, and when they came to the states as they did rather frequently to visit with the American Academy and the New York Academy, they would stay with us. So we had a constant flow of Russian, very senior Russian scientists, who when they came to New York would stay with us for a few days, or at least have dinner with us, and then go on to wherever they were going. We got to know them all very well, and I went. I sat down with the president of the Russian Academy one afternoon at lunch here at the house, and I said to him, "What do you?" And his name was Rem, and he's the most senior immunologist in Russia.
+
+[00:16:03] Art Bell:  
+Mm-hmm.
+
+[00:16:04] Bob Guccione:  
+I said to him, "Have you people ever worked with hydrazine sulfate?" And he said, "Oh yes." He says, "We've had seven-" And this is the story. They've been conducting human trials for 17 years.
+
+[00:16:16] Art Bell:  
+Wow.
+
+[00:16:17] Bob Guccione:  
+They are so taken with hydrazine sulfate because it is so cheap.
+
+[00:16:21] Art Bell:  
+What is-
+
+[00:16:22] Bob Guccione:  
+For a communist regime, that's what they want.
 
 [00:16:23] Art Bell:  
 Right. What is hydrazine sulfate?
 
 [00:16:25] Bob Guccione:  
-Well, it was originally developed as an industrial If you wanted to clean the Alaska pipeline, you used hydrazine sulfate. Hydrazine sulfate is also a component in rocket fuel. So every time something takes off at Cape Kennedy, it's being powered by among other things hydrazine sulfate. But at the same time, it has a certain medicinal value and has been listed in the pharmacopoeia for 55 years as a medicine. And Gold was experimenting with hydrazine sulfate to prevent cachexia. Cachexia and not cancer is the thing that kills you. Cachexia is that stage of cancer, the late stage when the body begins to wither away. Yes. When the tumors start to cannibalize the body because they've already eaten all of the. They've already robbed you of all the nutrition that you take into your body. Now they start on the body itself. Sure, and they kill the immune system, and that's what you die of, cachexia. So Gold developed hydrazine sulfate as a cure for cachexia. And when the Russians said to me that they were using it, and the Russians don't have a problem with hydrazine sulfate, the problem here is that it's so cheap nobody can make any money out of it, and that's why we can't get the government to get over its fat behind and do something about it because we feel that there is you know some shenanigans going on between people who are highly placed in the National Cancer Institute and some of the big pharmaceutical companies that spend three to four hundred million dollars to get something akin to an aspirin through the they don't want to see a drug for cancer that costs a dollar fifty. I mean three dollars a week or a hundred and fifty dollars a year. Now, when the average American family goes on chemotherapy, or the average American family is treating a cancer victim, a father or a mother or a sister or brother, whatever, given that they have full insurance coverage, the fullest possible insurance coverage, it still costs the average American family between thirty and forty thousand dollars a year to treat cancer in the classical way, in the normal way. With hydrazine sulfate, it costs $150 a year. And believe me, my wife, in her own right, entirely without me, without the company behind, it afford any medicine in the world. Sure, if she wanted to bring five senior physicians from Tokyo and put them up at the Plaza Hotel and have them do nothing but look after her for two years, she can afford to do it. But she opted to put her life where our mouth was. When we talked about hydrazine sulfate, Kathy believed that that was the way to go. So she began. We investigated. We talked about it, and she chose that route. Thank God that she did, because she's not only alive today; she's in complete remission. She's as healthy as ever. She's even weighs more today than she used to weigh. She looks terrific.
+Well, it was originally developed as an industrial cleaner. If you wanted to clean the Alaskan pipeline, you used hydrazine sulfate. Hydrazine sulfate is also a component in rocket fuel. So every time something takes off at Cape Kennedy, it's being powered by among other things hydrazine sulfate. But at the same time, it has a certain medicinal value and has been listed in the pharmacopoeia for 55 years as a medicine. And Gold was experimenting with hydrazine sulfate to prevent cachexia. Cachexia and not cancer is the thing that kills you. Cachexia is that stage of cancer, the late stage when the body begins to wither away.
+
+[00:17:09] Art Bell:  
+Yes.
+
+[00:17:10] Bob Guccione:  
+When the tumors start to cannibalize the body because they've already eaten all of the. They've already robbed you of all the nutrition that you take into your body. Now they start on the body itself.
+
+[00:17:20] Art Bell:  
+Sure.
+
+[00:17:20] Bob Guccione:  
+And they kill the immune system, and that's what you die of, cachexia. So Gold developed hydrazine sulfate as a cure for cachexia. And when the Russians said to me that they were using it, and the Russians don't have a problem with hydrazine sulfate, the problem here is that it's so cheap nobody can make any money out of it, and that's why we can't get the government to get off its fat behind and do something about it because we feel that there is you know some shenanigans going on between people who are highly placed in the National Cancer Institute and some of the big pharmaceutical companies that spend three to four hundred million dollars to get something akin to an aspirin through the FDA. And they don't want to see a drug for cancer that costs a dollar fifty. I mean three dollars a week or a hundred and fifty dollars a year. Now, when the average American family goes on chemotherapy, or the average American family is treating a cancer victim, a father or a mother or a sister or brother, whatever.
+
+[00:18:18] Art Bell:  
+Mm-hmm.
+
+[00:18:19] Bob Guccione:  
+Given that they have full insurance coverage, the fullest possible insurance coverage, it still costs the average American family between thirty and forty thousand dollars a year to treat cancer in the classical way, in the normal way. With hydrazine sulfate, it costs $150 a year. And believe me, my wife, in her own right, entirely without me, without the company behind her, could afford any medicine in the world.
+
+[00:18:47] Art Bell:  
+Sure.
+
+[00:18:47] Bob Guccione:  
+If she wanted to bring five senior physicians from Tokyo and put them up at the Plaza Hotel and have them do nothing but look after her for two years, she can afford to do it. But she opted to put her life where our mouth was. When we talked about hydrazine sulfate, Kathy believed that that was the way to go. So she began. We investigated. We talked about it, and she chose that route. Thank God that she did, because she's not only alive today; she's in complete remission. She's as healthy as ever. She's even weighs more today than she used to weigh. She looks terrific.
 
 [00:19:25] Art Bell:  
 A complete remission. And this has been for how long?

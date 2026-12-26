@@ -1328,28 +1328,34 @@ You're absolutely right, and I commend you for what you're doing. All right, tha
 Thank you, God, Joyce. A lot of people are going to sit out there and say, "All right, look, we're beginning. This is some sort of mass psychological rushion in of information. Everybody's everybody's got a little ill here and there. Somebody knew somebody was in the Gulf War, and it's all a bunch bunch psychological mumbo jumbo. How do you, other than the evidence that you have about what went over there, absolutely prove conclusively, numerically, statistically that this is not so much psychological mumbo jumbo?
 
 [01:47:38] Joyce Riley:  
-Well, Dr. Nicholson has tested over 10,000 Gulf War veterans and found about 65% of them positive with the Mycoplasma incognitus. This is really our basis of information. Getting the letters from the Gulf War veterans, and many of them send totally unsolicited letters, not knowing anything about the Gulf War illness, not knowing anybody else that served, but their stories are all alike. Another thing is that we have a study from the Veterans Administration that was essentially smuggled out to us that shows that there has been a 600% increase in tumors in the active duty military from ninety one to ninety
+Well, Dr. Nicholson has tested over 10,000 Gulf War veterans and found about 65% of them positive with the Mycoplasma incognitus. This is really our basis of information. Getting the letters from the Gulf War veterans, and many of them send totally unsolicited letters, not knowing anything about the Gulf War illness, not knowing anybody else that served, but their stories are all alike. Another thing is that we have a study from the Veterans Administration that was essentially smuggled out to us that shows that there has been a 600% increase in tumors in the active duty military.
+
+[01:48:16] Art Bell:  
+God.
+
+[01:48:16] Joyce Riley:  
+From '91 to '94.
 
 [01:48:17] Art Bell:  
-Four. What?
+What?
 
 [01:48:18] Joyce Riley:  
-Yes, a six
+Yes, a 600% increase.
 
 [01:48:19] Art Bell:  
-Hundred percent increase. Yeah, let's slow down there. You have something you claim this is from the vet inside the Veterans Administration.
+Yeah, let's slow down there. You have something you claim this is from the vet inside the Veterans Administration.
 
 [01:48:25] Joyce Riley:  
 That's correct.
 
 [01:48:26] Art Bell:  
-Showing a 600% increase in tumors in how many years? From
+Showing a 600% increase in tumors in how many years? In-
 
 [01:48:31] Joyce Riley:  
-'91 through '94. Yes, I do. Representative Shays also.
+From '91 through '94. Yes, I do. Representative Shays also was-
 
 [01:48:37] Art Bell:  
-Can you get wait a minute, Joyce? Can you get me copies of that?
+Can you get- Wait a minute, Joyce. Can you get me copies of that?
 
 [01:48:40] Joyce Riley:  
 Yes, I can.
