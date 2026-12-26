@@ -356,7 +356,7 @@ I'll tell you something very interesting. A piece of trivia that you probably do
 Wow.
 
 [00:39:42] Jane Seymour (recording):  
-And Sir Run Run Shaw, who owns the theatre chain out there, said I didn't understand why. So he invited me out, and I met him, and he wanted to see, you know, was it me? What? Why was this film doing so well? And in the history of Chinese cinema, never since Gone with the Wind had anything played so consistently. And he took it off, and when it was still playing to packed houses, and put it back on again six months later, and it packed them out again. So he said never they've never had a film that did that.
+And Sir Run Run Shaw, who owns the theatre chain out there, said I didn't understand why. So he invited me out, and I met him, and he wanted to see, you know, was it me? What? Why was this film doing so well? And in the history of Chinese cinema, never since Gone with the Wind had anything played so consistently. And he took it off, and when it was still playing to packed houses, and put it back on again six months later, and it packed them out again. So he said, never- they've never had a film that did that.
 
 [00:40:09] Art Bell (recording):  
 That's remarkable.

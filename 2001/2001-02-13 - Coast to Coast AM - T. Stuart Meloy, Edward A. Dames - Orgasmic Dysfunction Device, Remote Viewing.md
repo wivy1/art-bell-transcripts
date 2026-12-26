@@ -1373,7 +1373,7 @@ Same reason, another motivation.
 Wow. Boy, I'll tell you this, Ed. Even if you sit here and say that just can't be true, some of the stuff you say is just the most interesting stuff. The Loch Ness monster is a dinosaur ghost, and now intervention to allow the balance to be reached to get the balance of terror. It makes so much sense. That is the kind of intervention I suppose one might do if you could not directly intervene. You would do that if you really wanted to keep things going down here when they might not otherwise.
 
 [01:45:01] Ed Dames:  
-There is, I think, Jacques Vallée was really the first person who, not as a non remote viewer, a non professional remote viewer, was able to deduce that this was going on. That something like this was going on. That there is something that is steering human society, the trajectory of culture and societies. Something in the background that occasionally intervenes when it has to.
+There is, I think, Jacques Vallée was really the first person who, not- as a non remote viewer, a non professional remote viewer, was able to deduce that this was going on. That something like this was going on. That there is something that is steering human society, the trajectory of culture and societies. Something in the background that occasionally intervenes when it has to.
 
 [01:45:31] Art Bell:  
 Wow.

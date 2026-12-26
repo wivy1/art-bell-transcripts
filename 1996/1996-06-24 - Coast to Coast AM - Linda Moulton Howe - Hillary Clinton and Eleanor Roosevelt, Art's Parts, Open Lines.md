@@ -3140,10 +3140,10 @@ Yes.
 What did you study?
 
 [02:29:24] Art Bell:  
-Oh, just not nothing that would fascinate you-no astrophysics or anything like that. Oh,
+Oh, just nothing that would fascinate you-no astrophysics or anything like that.
 
 [02:29:30] Caller 56 (George):  
-I no, I'm very easily amused as things. I just wondered what you know what was your major or
+Oh, I know. I'm very easily amused at things. I just wondered what you know what was your major or
 
 [02:29:37] Art Bell:  
 Well

@@ -130,10 +130,16 @@ Well, we have concluded number one that the that those officers did see an objec
 Would it be your view, Colm, that you know? I understand that we have secret programs. I we all live near Area 51 here, where they do a lot of the secret stuff. So I understand that. I mean, we have reasons to have ongoing black budget programs. I'm sure I'm comfortable with that. If the government would come back and say, "Yes, we understand the sightings of these objects, but it's a matter of national security," that might be all right. But they're saying, "Oh no, we've never seen, nor do we know anything about, or have any object of this sort in our arsenal." Period. End of story.
 
 [00:16:28] Colm Kelleher:  
-Yeah. Well, it it there does seem to be a an inconsistency there with the way this the numbers of reports that we've got for the last several weeks seems to mitigate against a military program in that the craft is taking these enormous risks in crashing. Yeah,
+Yeah. Well, it it there does seem to be a an inconsistency there with the way this the numbers of reports that we've got for the last several weeks seems to mitigate against a military program in that the craft is taking these enormous risks
+
+[00:16:50] Art Bell:  
+Yeah.
+
+[00:16:50] Colm Kelleher:  
+in crashing.
 
 [00:16:52] Art Bell:  
-I mean, if they do have it, they're flying it like idiots.
+Yeah, I mean, if they do have it, they're flying it like idiots.
 
 [00:16:55] Colm Kelleher:  
 And they're also making absolutely no attempt to hide it. It's a very interesting conundrum.

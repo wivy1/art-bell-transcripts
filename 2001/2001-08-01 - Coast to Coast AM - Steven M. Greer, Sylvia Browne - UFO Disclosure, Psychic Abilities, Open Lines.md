@@ -599,7 +599,7 @@ He made Adam.
 Right.
 
 [01:00:52] Sylvia Browne:  
-But you see, is the Bible holy? Is it a beautiful word? Of course it is, because it was trying to show man the analogy of the rebuttal of the Egyptian gods. You know that we were the monotheistic group, and we had to have a god that was more ferocious than any other god. And I understand that. See, our Bible is not new. It was actually taken from the Babylonian text almost verbatim. And if anybody, I say to people, don't accept my word for it. Research, read the Babylonian and the Sumerian texts. Have Jonah and the whale, Noah and the ark. You know this is no not a new story.
+But you see, is the Bible holy? Is it a beautiful word? Of course it is, because it was trying to show man the analogy of the rebuttal of the Egyptian gods. You know that we were the monotheistic group, and we had to have a god that was more ferocious than any other god. And I understand that. See, our Bible is not new. It was actually taken from the Babylonian text almost verbatim. And if anybody, I say to people, don't accept my word for it. Research. Read. The Babylonian and the Sumerian texts have Jonah and the whale, Noah and the ark. You know, this is no- not a new story.
 
 [01:01:33] Art Bell:  
 All right, well, you are right up there at the very elite top of those who are thought to be psychics in the world right now. How did you get there? Why did you get there?

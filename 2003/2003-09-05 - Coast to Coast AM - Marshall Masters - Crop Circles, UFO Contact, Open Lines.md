@@ -2667,7 +2667,7 @@ Well, I tell you, I got a story about I was I was visited by aliens. Last summer
 Yes, sir.
 
 [02:35:11] Caller 32 (Frank):  
-And and these guys came out and they were gray. They, I tell you, these were the grays, and they came out and they went up to me, and I swear to goodness, I was scared and I didn't know what to do. I thought they were going to hurt me or something, and take me away in their ship. And you know, I got things to do, you know. So so I mean so anyway, there they were and they were pointing at me, and they're talking amongst themselves in kind of a threatening manner, and I didn't know what to do. I didn't have no my shotgun with me, so I just pulled out eyes and pepper spray, you know. And they got them big old eyes.
+And and these guys came out and they were gray. They, I tell you, these were the grays, and they came out and they went up to me, and I swear to goodness, I was scared and I didn't know what to do. I thought they were going to hurt me or something, and take me away in their ship. And you know, I got things to do, you know. So so I mean so anyway, there they were and they were pointing at me, and they're talking amongst themselves in kind of a threatening manner, and I didn't know what to do. I didn't have no- my shotgun with me, so I just pulled out- I had some pepper spray, you know. And they got them big old eyes, you know.
 
 [02:35:51] Art Bell:  
 You pepper sprayed grays?

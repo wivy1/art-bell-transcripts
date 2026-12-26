@@ -179,7 +179,7 @@ Well, what's bizarre along those lines is that we tried when we got these indepe
 Remote viewers claim varying degrees of success. Many of them claim high degrees of success, maybe too high. What do you think? Is there any claim that you can validate?
 
 [00:25:39] Barry Taff:  
-Well, it varies depending on the people you're working with and depending on the situation. We've seen- we saw sessions where we were getting almost 100% accuracy. We saw other sessions where it was zero. Zero. The only variable we saw that affected performance in a longitudinal sense, strangely enough, and this was looking backwards on the data. Not this was not with an a priori anticipation. The only thing that we saw that consistently produced a diminution in results across the board was the phases of the moon.
+Well, it varies depending on the people you're working with and depending on the situation. We've seen- we saw sessions where we were getting almost 100% accuracy. We saw other sessions where it was zero. Zero. The only variable we saw that affected performance in a longitudinal sense, strangely enough, and this was looking backwards on the data. Not- this was not with an a priori anticipation. The only thing that we saw that consistently produced a diminution in results across the board was the phases of the moon.
 
 [00:26:14] Art Bell:  
 The phases of the moon?

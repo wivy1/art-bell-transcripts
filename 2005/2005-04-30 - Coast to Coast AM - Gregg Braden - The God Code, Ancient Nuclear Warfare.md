@@ -1382,7 +1382,7 @@ Well, we don't know that.
 Well, you did say radioactive areas.
 
 [02:02:24] Gregg Braden:  
-It is. It's radioactive, and what's interesting is scholars up until the mid twentieth century there was nothing in technology that could describe what they found. On the one hand, on the other hand, in this part of the world there are traditions that have always held that there was an ancient battle that occurred in that part of the world that no nobody won, and that the battle when you read the translations in the text of the Mahabharata, for example, a 100,000-line text that describes this battle and it talks about the waters boiling and elephants bursting in the flames when they walked across the sands, and birds turning to ash and falling from the sky.
+It is. It's radioactive, and what's interesting is scholars up until the mid twentieth century there was nothing in technology that could describe what they found. On the one hand, on the other hand, in this part of the world there are traditions that have always held that there was an ancient battle that occurred in that part of the world that nobody won, and that the battle when you read the translations in the text of the Mahabharata, for example, a 100,000-line text that describes this battle and it talks about the waters boiling and elephants bursting in the flames when they walked across the sands, and birds turning to ash and falling from the sky.
 
 [02:03:07] Art Bell:  
 Sounds like nuclear conflict to me, or a nuclear accident, or who knows?

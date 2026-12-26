@@ -371,10 +371,16 @@ So, yeah, without information, more information, it's hard to comment. But if it
 How does that happen? I mean, that's a depravity with an individual. This doesn't have to do with being a policeman. Somebody, if this happened the way it was supposedly described, and all of those things are in place, I feel very bad that it did, and somebody was a policeman that did it. But he was not a policeman when he did it. If you know what I mean, this was something that was a deep seated rage or something. I don't even know. I wish I could say something that would sound very intelligent and explain how somebody could go from an arrest to basically raping somebody with a plunger. I don't know. I can't imagine it, I guess. And I would hope it would not be, but it appears by all evidence that I've heard that it did.
 
 [00:44:38] Art Bell:  
-So, thin blue line was a really good title. It is a really thin line, and there really are bad cops, and there really is a thing among cops that, to a pretty good degree, they'll protect each other. There's no absolutely no question about it. I mean, they'll cover for each other in code silence. Absolutely. It's real.
+So, thin blue line was a really good title. It is a really thin line, and there really are bad cops, and there really is a thing among cops that, to a pretty good degree, they'll protect each other. There's no- absolutely no question about it. I mean, they'll cover for each other in-
+
+[00:44:59] Mark Fuhrman:  
+Mean code of silence?
+
+[00:45:01] Art Bell:  
+Yeah, absolutely. It's real.
 
 [00:45:03] Mark Fuhrman:  
-What you know? What's funny about it is, there is no such thing, and I'll tell you why. Because if there's a code of silence on the police department, then every mother that goes to court and testifies and gives her son an alibi, that's a code of silence. The neighbor that looks out the window and won't talk to the police, that's a code of silence. Even though their relatives are the victims of those very suspects.
+You know what's funny about it is, there is no such thing, and I'll tell you why. Because if there's a code of silence on the police department, then every mother that goes to court and testifies and gives her son an alibi, that's a code of silence. The neighbor that looks out the window and won't talk to the police, that's a code of silence. Even though their relatives are the victims of those very suspects.
 
 [00:45:25] Art Bell:  
 That's true.

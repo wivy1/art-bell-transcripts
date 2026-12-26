@@ -2462,7 +2462,7 @@ Oh, it is. It is. It's bad. You don't mess around with that stuff.
 You don't mess around with that. And I'm not surprised. I really thank you for that story, and I'm sure that you never touched it again.
 
 [02:09:06] Caller 27 (Heather):  
-Yeah, not especially not in that way.
+Yeah, not- especially not in that way.
 
 [02:09:08] Art Bell:  
 I appreciate it, dear.

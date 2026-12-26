@@ -596,7 +596,7 @@ Oh, okay.
 So, so the case is still essentially open. Unsolved.
 
 [00:49:25] Art Bell:  
-That is, nevertheless, a remarkable story, and it leads me to ask you the question that I ask a lot of people, and it's going to call for your giving an opinion, and you certainly don't have to. But when you're talking about ghosts or apparitions, it is central to one of the great questions that mankind has before him now, and may always have. We may never answer it, and that is whether there is a life, an actual consciousness that extends beyond the one we have right now. What happens when we die? Now, there are a couple of theories regarding apparitions, ghosts. One that they are actual remnants, actual souls who are bound for some unknown reason to Earth and not have not gone on, and that frequently happens in cases of murder, in cases of unrequited love, in cases of unexpected death and murder with or suicide, that kind of thing. And the other, Sue, is that these apparitions are simply echoes of what once was, repeating in a kind of an endless loop, and they're not really the souls of the departed. Do you have a theory of which you think it is?
+That is, nevertheless, a remarkable story, and it leads me to ask you the question that I ask a lot of people, and it's going to call for your giving an opinion, and you certainly don't have to. But when you're talking about ghosts or apparitions, it is central to one of the great questions that mankind has before him now, and may always have. We may never answer it, and that is whether there is a life, an actual consciousness that extends beyond the one we have right now. What happens when we die? Now, there are a couple of theories regarding apparitions, ghosts. One that they are actual remnants, actual souls who are bound for some unknown reason to Earth and not- have not gone on, and that frequently happens in cases of murder, in cases of unrequited love, in cases of unexpected death and murder with or suicide, that kind of thing. And the other, Sue, is that these apparitions are simply echoes of what once was, repeating in a kind of an endless loop, and they're not really the souls of the departed. Do you have a theory of which you think it is?
 
 [00:50:55] Sue Kovach:  
 Well, what I was told in my research is that what you've just described are two entirely separate phenomena,
@@ -1337,10 +1337,16 @@ A remarkable story, particularly with reference to the night vision and then rad
 Almost makes me wonder if cats would see it.
 
 [01:35:33] Art Bell:  
-I wonder if night vision should be a tool of any paranormal investigator. Yeah. Have you ever seen night vision, Sue?
+I wonder if night vision should be a tool of any paranormal investigator.
+
+[01:35:40] Sue Kovach:  
+Yeah.
+
+[01:35:41] Art Bell:  
+Have you ever seen night vision, Sue?
 
 [01:35:44] Sue Kovach:  
-No, I haven't. I mean, not I haven't personally used it, but I've certainly talked with people who have.
+No, I haven't. I mean, not- I haven't personally used it, but I've certainly talked with people who have.
 
 [01:35:53] Art Bell:  
 All right, east of the Rockies. You're on the air with Sue Kovach and Art Bell.

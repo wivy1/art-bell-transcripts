@@ -2311,13 +2311,25 @@ And she was waving her arms like to stop me.
 Right.
 
 [01:56:51] Caller 25:  
-Well, I couldn't just slam on the brakes, so not you don't do that with a big rig. No, you don't. Kill the guy in the back and throw him through the windshield if you do. So I, by the time I got up there, I was just about level with where she should have been. I got it stopped, and I got out of the truck. I walked all the way around the truck, and I couldn't see anything. And when I got back in the truck, I thought I scratched my head. You know, I thought I'm not tired. There's nothing wrong. What's going on here? There's no gal. Well, then about my dad said, "What's going on?" I said, "Nothing. Go back to sleep, Dad." I thought I saw something in the road. He says, "Well, are you tired?" I said, "No." He said, "Okay." He rolled over, went back to sleep. Well, I drove about four more hours, and the same thing happened again. I saw way out there. I saw this lady, small little woman with a long white dress on.
+Well, I couldn't just slam on the brakes, so, not- you don't do that with a big rig.
+
+[01:56:55] Art Bell:  
+No, you don't.
+
+[01:56:55] Caller 25:  
+Or you kill the guy in the back and throw him through the windshield if you do. So I, by the time I got up there, I was just about level with where she should have been. I got it stopped, and I got out of the truck. I walked all the way around the truck, and I couldn't see anything. And when I got back in the truck, I thought I scratched my head. You know, I thought I'm not tired. There's nothing wrong. What's going on here? There's no gal. Well, then about- my dad said, "What's going on?" I says, "Nothing. Go back to sleep, Dad. I thought I saw something in the road." He says, "Well, are you tired?" I said, "No." He said, "Okay." He rolled over, went back to sleep. Well, I drove about four more hours, and the same thing happened again. I saw way out there. I saw this lady, small little woman with a long white dress on.
 
 [01:57:43] Art Bell:  
 Yes.
 
 [01:57:44] Caller 25:  
-And her arms like mad, and then I haven't had things like this happen. So I thought, you know, what is going? Anyway, by the time I got the truck stopped again, I should have just passed where she was at. I got out of the truck, walked back around the truck, looked everywhere because it's pretty well lit out there. There, there's like lights, you know, along that stretch of highway. Sure. And there was nothing there, nothing anywhere. I got back in the truck and my dad said, "What's going on?" I said, "You know, Dad, maybe you ought to get up." So he got up and I told him what was going on and he said, "Are you tired?" I said, "No, Dad, I'm not. I'm getting there, but I'm not tired yet." And he said, "Well, I feel pretty good. Why don't I take over?" I says, "Well, okay, but I'm not going to go to bed. I'm going to sit up for a while."
+And waving her arms like mad, and then I haven't had things like this happen. So I thought, you know, what is going? Anyway, by the time I got the truck stopped again, I should have just passed where she was at. I got out of the truck, walked back around the truck, looked everywhere because it's pretty well lit out there. There, there's like lights, you know, along that stretch of highway.
+
+[01:58:08] Art Bell:  
+Sure.
+
+[01:58:09] Caller 25:  
+And there was nothing there, nothing anywhere. I got back in the truck and my dad said, "What's going on?" I said, "You know, Dad, maybe you ought to get up." So he got up and I told him what was going on and he said, "Are you tired?" I said, "No, Dad, I'm not. I'm getting there, but I'm not tired yet." And he said, "Well, I feel pretty good. Why don't I take over?" I says, "Well, okay, but I'm not going to go to bed. I'm going to sit up for a while."
 
 [01:58:35] Art Bell:  
 Okay, we don't have much time here.

@@ -667,10 +667,10 @@ Let me make a remark about that. Perfect possession is consequent on a very cons
 Yeah, Hollywood,
 
 [00:40:47] Malachi Martin:  
-That's right, and Goethe's Faust. It's not that. It's a gradual thing that the person slowly but surely cedes, concedes, surrenders their will, every fiber of their will, and therefore their being, and acquiesces closely in it, and are rewarded by their master. And utterly conscious. There's no nothing implicit about it. There's nothing. Nothing. It doesn't slid by them.
+That's right, and Goethe's Faust. It's not that. It's a gradual thing that the person slowly but surely cedes, concedes, surrenders their will, every fiber of their will, and therefore their being, and acquiesces closely in it, and are rewarded by their master. And utterly conscious. There's no- nothing implicit about it. There's nothing. Nothing. It isn't slid by them.
 
 [00:41:26] Art Bell:  
-You're saying I would know it if that.
+You're saying I would know it if that was-
 
 [00:41:27] Malachi Martin:  
 Oh yes, you'd know it a mile away. You'd know it a mile away.

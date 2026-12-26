@@ -431,10 +431,34 @@ Well, I don't even know about cold fusion. I've heard six stories from Sunday.
 Of course,
 
 [01:00:16] Art Bell:  
-Pons and Fleischmann, they're out of the country. Yep, cold fusion's out of the country. It works in one university. It doesn't work in another university. It's getting bad publicity. It now it's flying under the radar, and nobody's hearing about cold fusion. That's right. Because of what? Because it doesn't work, or because what?
+Pons and Fleischmann, they're out of the country.
+
+[01:00:19] Eugene Mallove:  
+Yep.
+
+[01:00:19] Art Bell:  
+Cold fusion's out of the country. It works in one university. It doesn't work in another university. It's getting bad publicity.
+
+[01:00:25] Eugene Mallove:  
+Yep. 'Course.
+
+[01:00:26] Art Bell:  
+It- now it's flying under the radar, and nobody's hearing about cold fusion.
+
+[01:00:29] Eugene Mallove:  
+That's right.
+
+[01:00:30] Art Bell:  
+Because of what? Because it doesn't work, or because what?
 
 [01:00:32] Eugene Mallove:  
-It's exactly like the transistor. Precisely like the transistor. It's a solid state phenomenon, typically a catalytic phenomenon. You can look up in any chemistry book, and you can look into the standard catalysis processes that are used in industry. Ask any industrial chemist about catalysis, and you'll find out that catalysis in chemical energy, of course, is itself a very difficult thing. But the transistor-suppose you'd had a transistor announcement, and you had a small group, not a large group, with billions behind it, and you had to develop a semiconductor industry while a you had no virtually no money. All right, millions have been spent on cold fusion, without question, tens of millions have been spent, but at the same time you spent the tens of millions, you had peer-reviewed journals having literally an index as they have for such things as Mars surface artifacts and so forth, in which it is impossible even to have a technical article reviewed on the subject. So you can't even, for example, submit a highly qualified, excellent, bulletproof article showing helium correlation with the excess heat in cold fusion, as has happened.
+It's exactly like the transistor. Precisely like the transistor. It's a solid state phenomenon, typically a catalytic phenomenon. You can look up in any chemistry book, and you can look into the standard catalysis processes that are used in industry. Ask any industrial chemist about catalysis, and you'll find out that catalysis in chemical energy, of course, is itself a very difficult thing. But the transistor-suppose you'd had a transistor announcement, and you had a small group, not a large group, with billions behind it, and you had to develop a semiconductor industry while, A, you had no- virtually no money. All right, millions have been spent on cold fusion, without question, tens of millions have been spent.
+
+[01:01:15] Art Bell:  
+Mm-hmm.
+
+[01:01:15] Eugene Mallove:  
+But at the same time you spent the tens of millions, you had peer-reviewed journals having literally an index as they have for such things as Mars surface artifacts and so forth, in which it is impossible even to have a technical article reviewed on the subject. So you can't even, for example, submit a highly qualified, excellent, bulletproof article showing helium correlation with the excess heat in cold fusion, as has happened.
 
 [01:01:45] Art Bell:  
 Doctor, are you telling me cold fusion works?
