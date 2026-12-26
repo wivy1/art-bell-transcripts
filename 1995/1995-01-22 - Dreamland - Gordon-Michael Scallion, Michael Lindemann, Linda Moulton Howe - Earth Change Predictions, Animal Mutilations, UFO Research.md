@@ -372,7 +372,7 @@ What we also need to know is that with probably most of your listeners and most 
 Sure.
 
 [00:34:32] Gordon-Michael Scallion:  
-And and then and so, for example, at Ground Zero, the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of an impact.
+And and then and so, for example, at Ground Zero, the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a 50- to a 100-mile radius, we would see that kind of an impact.
 
 I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as that at all. What I actually see happening is the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 

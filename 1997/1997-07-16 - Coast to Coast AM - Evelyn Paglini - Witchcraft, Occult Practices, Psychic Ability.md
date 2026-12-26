@@ -1867,7 +1867,7 @@ Yeah.
 Regard to what, with animals? In regard to
 
 [02:53:33] Caller 17 (Debbie):  
-Okay, I have, or possibly, I even hate to even say it. I had three cats. Two were eleven years old. One is nine. My 11-year-old male got out about a week ago and hasn't been heard or seen from since. We thought that we possibly saw him. He was so terrible by the side of the road, but he was so distorted and big and bloated. Perhaps it was denial. I don't know.
+Okay, I have, or possibly, I even hate to even say it. I had three cats. Two were 11 years old. One is nine. My 11-year-old male got out about a week ago and hasn't been heard or seen from since. We thought that we possibly saw him. He was so terrible by the side of the road, but he was so distorted and big and bloated. Perhaps it was denial. I don't know.
 
 [02:54:07] Art Bell:  
 Are you asking whether she finds lost pets?

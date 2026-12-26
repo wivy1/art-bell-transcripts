@@ -805,7 +805,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 Scientists may one day be able to permanently reverse the effects of arthritis by altering a patient's DNA. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of a sonicator, a device that breaks apart cells with high-frequency sound in order to study their DNA.
 
 [01:50:56] Paul Robbins:  
-Many patients with rheumatoid arthritis start coming down with this condition at very early ages, and will continue to have the disease for twenty or thirty or forty years, receiving drugs that have severe side effects. So a lot of people can take steroids, which actually have very good beneficial effects to the patients. However, if you take steroids for 40 years, you'll have associated liver and kidney toxicity. So we like to try to find another form of treatment, and that's the reason why we went to gene therapy, that we thought might be avoiding toxicity.
+Many patients with rheumatoid arthritis start coming down with this condition at very early ages, and will continue to have the disease for 20 or 30 or 40 years, receiving drugs that have severe side effects. So a lot of people can take steroids, which actually have very good beneficial effects to the patients. However, if you take steroids for 40 years, you'll have associated liver and kidney toxicity. So we like to try to find another form of treatment, and that's the reason why we went to gene therapy, that we thought might be avoiding toxicity.
 
 [01:51:24] Jim Metzner:  
 Paul Robbins is an assistant professor at the Pittsburgh School of Medicine. He's developing a way of altering the DNA of an arthritic patient to produce certain proteins that can block the disease.

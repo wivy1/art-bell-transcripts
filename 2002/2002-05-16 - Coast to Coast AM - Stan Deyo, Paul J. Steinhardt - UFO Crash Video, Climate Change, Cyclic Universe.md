@@ -521,7 +521,7 @@ I don't know, but I can sort of see the Senate hearings, which would be occurrin
 Yeah, yeah. There's been some. Look, I tell you what. We're probably running out of time tonight, but maybe another night in the next few weeks. Here, we'll get to chat. I'll share some emails and stuff we've got from folks. Been having kind of dream visions over in the East Coast of America about a big thing impacting over there in the water and raising the water level 1,200 feet for a short time.
 
 [00:41:44] Art Bell:  
-Ah, you know, I heard something about that. I believe there's a big crack out in the middle of the Atlantic somewhere, and the networks were running quite a bit on it not very long ago, and it could just you know like 200-foot wave or up to a thousand foot wave. Something awful could occur.
+Ah, you know, I heard something about that. I believe there's a big crack out in the middle of the Atlantic somewhere, and the networks were running quite a bit on it not very long ago, and it could just you know like 200-foot wave or up to a 1,000 foot wave. Something awful could occur.
 
 [00:42:01] Stan Deyo:  
 Well, if it's triggered, these people were saying something like a meteor, burning meteors fall, and then a huge one hits that, or a comet or something hits after that. It's like a, you know how that travels, an asteroid or a comet has a lot of debris ahead of it and behind it. It's not a clean travel, and so some of it would fall early, a small burning meteorite, and then they said they saw the big one hit, and there was there were some very involved dreams these people were having.

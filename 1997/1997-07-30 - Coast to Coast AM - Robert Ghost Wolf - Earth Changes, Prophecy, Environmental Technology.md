@@ -1421,7 +1421,7 @@ What then comes next is the purifier. The purifier is the red comet that will be
 Yeah, that's right.
 
 [03:41:32] Robert Ghost Wolf:  
-It's where we now going through the next stage of growth. This is where the whole new dream occurs. Perhaps everything that we've been told for the last five thousand years, especially the last 2,000 years, in sanctioned religion, perhaps has to do with a whole bigger story that is about to unfold and is unfolding as we walk through it.
+It's where we now going through the next stage of growth. This is where the whole new dream occurs. Perhaps everything that we've been told for the last 5,000 years, especially the last 2,000 years, in sanctioned religion, perhaps has to do with a whole bigger story that is about to unfold and is unfolding as we walk through it.
 
 [03:41:55] Art Bell:  
 So when you say the dream is over, you could also say, and the dream is about to begin.

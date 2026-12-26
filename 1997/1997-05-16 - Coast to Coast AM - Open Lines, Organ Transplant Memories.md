@@ -1218,7 +1218,7 @@ Okay, maybe so. But I'm a 51-year-old, soon to be 52 fifty-two-year-old man,
 Right?
 
 [01:17:16] Art Bell:  
-And if I suddenly, in essence, woke up inside the body of about an eleven or twelve-year-old girl, I'd be really ticked off.
+And if I suddenly, in essence, woke up inside the body of about an 11 or 12-year-old girl, I'd be really ticked off.
 
 [01:17:23] Caller 16 (Rebecca):  
 Well, if you believe at all in reincarnation, and I believe that you do, if you come back, you come back in the body of a baby. I know you without the knowledge that that you have been here before immediately, but at any rate, another possibility is that I have heard people who have talked about having near-death experiences, and they remain near the body, even though they are out of that body, and they feel an attachment to the body and a sense of wanting to take care of that body. And suppose he has, you know, he has moved out, but he is remaining there or has remained there because she did say that as the years went by, that a lot of this has diminished, and so maybe you know he has gradually withdrawn himself from her.

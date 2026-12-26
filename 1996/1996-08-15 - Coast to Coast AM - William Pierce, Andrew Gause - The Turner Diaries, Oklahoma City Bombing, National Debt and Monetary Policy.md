@@ -1373,7 +1373,7 @@ Yes,
 And your reasons?
 
 [02:04:33] Andrew Gause:  
-Well, Richard Lugar is the only candidate that's talked about an honest system of taxation. You know, we're not going to get anywhere in this country until we stop taxing production and start taxing consumption. This notion that you continually tax an average wage worker-you know, if he works forty hours, he gets one paycheck. If he works 45 hours, he might make less than he got for 40 hours.
+Well, Richard Lugar is the only candidate that's talked about an honest system of taxation. You know, we're not going to get anywhere in this country until we stop taxing production and start taxing consumption. This notion that you continually tax an average wage worker-you know, if he works 40 hours, he gets one paycheck. If he works 45 hours, he might make less than he got for 40 hours.
 
 [02:04:56] Art Bell:  
 Right.
