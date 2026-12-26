@@ -223,7 +223,7 @@ Well, things that we call classical novas might be actually planets orbiting oth
 That's right.
 
 [00:20:27] Richard C. Hoagland:  
-Like one night you see and you see a spectra, and it looks like a perfectly ordinary, average, run-of-the-mill star. The next night it's a thousand times brighter, and then the next night it's five hundred times brighter than that, etc., etc. Astronomy, because you can't see most of what's beyond the solar system, is what we would call model-driven. You make pictures in computers, you know, ideas, put equations together, create you know, plastic models. Now you would call them, you know, from Star Trek.
+Like one night you see and you see a spectra, and it looks like a perfectly ordinary, average, run-of-the-mill star. The next night it's 1,000 times brighter, and then the next night it's 500 times brighter than that, etc., etc. Astronomy, because you can't see most of what's beyond the solar system, is what we would call model-driven. You make pictures in computers, you know, ideas, put equations together, create you know, plastic models. Now you would call them, you know, from Star Trek.
 
 [00:20:56] Unknown Speaker 1:  
 Mm-hmm.

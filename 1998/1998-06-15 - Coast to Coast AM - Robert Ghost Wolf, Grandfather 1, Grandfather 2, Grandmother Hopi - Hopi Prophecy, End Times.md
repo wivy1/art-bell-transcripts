@@ -5,7 +5,7 @@
 **Topics:** Hopi Prophecy, End Times  
 
 [00:00:00] Art Bell:  
-There were two events. Matt Drudge reported an 8.4 earthquake. You may recall that it raced across the Internet, but it was NOT an 8.4 earthquake, we now think. It was something else. Linda Moulton-Howe will have the details coming up in a moment. Also, just a few days ago, I began to receive reports of radiation levels a thousand times above normal across Europe. Switzerland, Spain, France, and we're going to find out about that. I think the word may be that they don't know what it is, and I don't know if I believe that, but that's just me. So, Linda Moulton-Howe with a report on all of this, kind of an ongoing report.
+There were two events. Matt Drudge reported an 8.4 earthquake. You may recall that it raced across the Internet, but it was NOT an 8.4 earthquake, we now think. It was something else. Linda Moulton-Howe will have the details coming up in a moment. Also, just a few days ago, I began to receive reports of radiation levels 1,000 times above normal across Europe. Switzerland, Spain, France, and we're going to find out about that. I think the word may be that they don't know what it is, and I don't know if I believe that, but that's just me. So, Linda Moulton-Howe with a report on all of this, kind of an ongoing report.
 
 [00:00:46] Art Bell:  
 To Philadelphia, Pennsylvania and our Science Reporter, General Reporter, Investigator into Crop Circles and Animal Mutilations, award-winning Documentary Producer, you should know her well by now. Here is Linda Moulton-Howe. Linda, hi.

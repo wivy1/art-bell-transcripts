@@ -1412,7 +1412,7 @@ We've taken that for granted.
 All right, so how much better is Hubble, given its date of birth and technological improvements since? How much better is Hubble than ground telescopes?
 
 [01:47:28] Robert Zimmerman:  
-There's no comparison. First of all, Hubble is not the instrument that was fixed in 1993 because of the manned servicing missions. They have now replaced almost every instrument on that telescope has been replaced in the ensuing years and made each time ten times better. And there's been several multiple replacements, so the actual optical camera is ten times ten times ten better than the first camera they put in.
+There's no comparison. First of all, Hubble is not the instrument that was fixed in 1993 because of the manned servicing missions. They have now replaced almost every instrument on that telescope has been replaced in the ensuing years and made each time 10 times better. And there's been several multiple replacements, so the actual optical camera is 10 times 10 times 10 better than the first camera they put in.
 
 [01:47:52] Art Bell:  
 And the mirror?

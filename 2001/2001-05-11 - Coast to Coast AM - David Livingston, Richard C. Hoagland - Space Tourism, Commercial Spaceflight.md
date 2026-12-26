@@ -1070,7 +1070,7 @@ Now think about this: we're paying these people eighty-two, sixty-five, somewher
 Right?
 
 [01:43:12] Richard C. Hoagland:  
-That's two hundred times ten thousand. Somebody do that quickly. In other words, it's expensive to put a person in orbit. The idea that you would keep them doing essentially nothing for a week while a visitor was there, who pays his own way, by the way,
+That's 200 times 10,000. Somebody do that quickly. In other words, it's expensive to put a person in orbit. The idea that you would keep them doing essentially nothing for a week while a visitor was there, who pays his own way, by the way,
 
 [01:43:27] Art Bell:  
 Yeah,

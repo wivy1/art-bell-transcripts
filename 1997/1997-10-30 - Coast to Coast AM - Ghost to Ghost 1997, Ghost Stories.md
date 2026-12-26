@@ -2217,7 +2217,7 @@ Mold. And this little gray thing about I'd say four two, four foot two.
 Oh.
 
 [04:19:11] Caller 27:  
-Come running through, limping. Honestly, I never believed in ghosts. And I had a great day, and then he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes thirteen times. If you go by army time, would be 1 o'clock.
+Come running through, limping. Honestly, I never believed in ghosts. And I had a great day, and then he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes 13 times. If you go by army time, would be 1 o'clock.
 
 [04:19:34] Art Bell:  
 Right.

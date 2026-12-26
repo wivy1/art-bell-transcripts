@@ -1839,7 +1839,7 @@ Yeah, or shoot them.
 Or shoot them.
 
 [02:09:24] Caller 7 (Gerald):  
-A man the other day shot his ninety times because it wouldn't run.
+A man the other day shot his 90 times because it wouldn't run.
 
 [02:09:29] Art Bell:  
 He put, he emptied three, thirty round clips of an AK-47 into it.
