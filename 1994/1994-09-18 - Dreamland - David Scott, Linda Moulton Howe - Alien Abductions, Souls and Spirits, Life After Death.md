@@ -1436,7 +1436,7 @@ Yeah, you're seeing a light that's so much brighter than any neon sign. That wou
 And yet, though, sir, people have described the operating room revival efforts.
 
 [01:46:32] Caller 16 (Martin):  
-Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is, is doing all of this and wants us to- to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
+Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is doing all of this and wants us to- to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
 
 [01:47:04] Art Bell:  
 All right, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as- as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.

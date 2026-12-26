@@ -182,7 +182,7 @@ Yeah, dry land.
 Animals? Have you lost your mind? That's right. All right. Somebody named Bill in Rockport, Missouri, sent a fax just now and said, "Art, ask Philip. Does his perspective on the future reflect generally the current views of Elizabeth Clare Prophet?"
 
 [00:19:08] Philip Hoag:  
-I'm not sure what he's referring to as the present views of Elizabeth Clare Prophet. I think that, from my understanding of her views, that she is concerned about the situation of the communist threat, but I don't think her concern is is limited solely to the communist threat. I think she's also concerned about the potential for disruption of what I would call natural earth changes. And you know, I am concerned about all of this.
+I'm not sure what he's referring to as the present views of Elizabeth Clare Prophet. I think that, from my understanding of her views, that she is concerned about the situation of the communist threat, but I don't think her concern is limited solely to the communist threat. I think she's also concerned about the potential for disruption of what I would call natural earth changes. And you know, I am concerned about all of this.
 
 [00:19:47] Art Bell:  
 So the answer really is yes, to some degree. Do you know Elizabeth Clare?
@@ -398,7 +398,7 @@ I remember that.
 Yeah. And that people were pounding, "Let us in. Have you no mercy?" That's what would happen to you.
 
 [00:42:37] Philip Hoag:  
-Well, you know, I can talk about that. Number one, if you build a shelter, you really need to consider the security factor because a shelter is a very vulnerable thing. I mean, you can make strong doors on it, but no matter how well you design your system, your air supply is is very vulnerable. When you're in a shelter, you're like being under the water with a snorkel, and so you know this is something you have to look at. And now, a lot of times when you make security preparations, people will accuse you of being anti-government.
+Well, you know, I can talk about that. Number one, if you build a shelter, you really need to consider the security factor because a shelter is a very vulnerable thing. I mean, you can make strong doors on it, but no matter how well you design your system, your air supply is very vulnerable. When you're in a shelter, you're like being under the water with a snorkel, and so you know this is something you have to look at. And now, a lot of times when you make security preparations, people will accuse you of being anti-government.
 
 [00:43:14] Art Bell:  
 Yep.

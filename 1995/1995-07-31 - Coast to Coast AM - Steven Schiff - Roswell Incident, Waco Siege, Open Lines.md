@@ -236,7 +236,7 @@ I don't even know. I don't even know if you reuse them. You don't do - Right.
 [00:18:00] Steven Schiff:  
 I wouldn't know, but I don't think you have the number of people who said security was stopping people on the roads going towards the crash site, and that doesn't happen for weather balloon, and so that part of it didn't surprise me.
 
-What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is is greatly larger than a weather balloon because it's intended for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
+What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is greatly larger than a weather balloon because it's intended for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
 
 Again, as I understand it, and and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and and just to again briefly state this, because I know many of your listeners are not from New Mexico.
 

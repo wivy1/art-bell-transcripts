@@ -15,7 +15,7 @@ Some pretty incredible news, and I'm just going to give you this much. And then,
 
 Now, here's what he said in his fax, in part: “Timothy McVeigh's defense.” Timothy McVeigh, the man alleged or arrested for the bombing in Oklahoma City. He said, “Timothy's current lawyers want to be off the case. I would gladly defend Timothy, and I have so informed his current lawyers and the magistrate. Timothy is a soldier in a de facto war. He was making a statement, just like the older patriots who dumped tea. Hey, women and children were killed at Waco because their men exercised their Second Amendment rights. If you were more courageous” (meaning me), “you would take a stronger stand on this issue. Women and children always get killed in war. Nonetheless, we don't kill prisoners of war. In a larger war, we simply don't know if the prisoners killed anybody, and that is why we never get to the issue of whether they should live after killing. Instead of rising to an intelligent level of discussion, you and Nick” (I don't know who Nick is) “are mucking around trying to decide the worst punishment. Realize that punishment is meant to send a message. Realize that Timothy knows what we want to tell him. He also has sent us a message, and we will receive it whether Janet Reno wants to or not. No more Wacos.”
 
-And so here is an attorney who would like to defend Timothy McVeigh, Douglas Palaschak. Douglas, is, is that correct?
+And so here is an attorney who would like to defend Timothy McVeigh, Douglas Palaschak. Douglas, is that correct?
 
 [00:04:53] Douglas Palaschak:  
 That's correct.
@@ -100,7 +100,7 @@ All right.
 So basically, I represent other lawyers.
 
 [00:10:53] Art Bell:  
-So now let's get down to it. Let's assume that your motion to suppress is, is thrown out, like it likely would be, and the trial begins. How in the world would you endeavor or even begin to defend this man?
+So now let's get down to it. Let's assume that your motion to suppress is thrown out, like it likely would be, and the trial begins. How in the world would you endeavor or even begin to defend this man?
 
 [00:11:11] Douglas Palaschak:  
 Well, let's, let's cut to the chase here. If the facts are as you have stated that they are, it seems to me that factually, he may be convicted. The question then is- or, or factually, it may be proved that he did the requisite acts. The question then is, should he be held as a murderer? You know, there are many people who kill, but aren't deemed to deserve the punishment of murder.
@@ -1226,7 +1226,7 @@ Let's end the war and send the only prisoner home.
 What makes you think that he would think that the war is over just because he's sent home?
 
 [01:12:17] Douglas Palaschak:  
-No, I think if the president properly dealt with the situation and fired Janet Reno and accelerated the investigation of Waco, but the news that Art just told us really is is flabbergasting to me. I think we see what side the president is on now. He's trying to cover this thing up as much as possible.
+No, I think if the president properly dealt with the situation and fired Janet Reno and accelerated the investigation of Waco, but the news that Art just told us really is flabbergasting to me. I think we see what side the president is on now. He's trying to cover this thing up as much as possible.
 
 [01:12:39] Caller 20:  
 But it seems it would take a lot more than just McVeigh being let go for the war to be over. I mean, it would take the end of the drug war, like you were saying. It would take the end of the war on guns. It would take the end of a whole lot of things, which are well. The least is unlikely. The end is McVeigh being let go.

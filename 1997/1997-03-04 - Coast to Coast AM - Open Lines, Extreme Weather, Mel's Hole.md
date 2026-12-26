@@ -1545,7 +1545,7 @@ That I would like to see photographic proof of that claim.
 We all would like photographs.
 
 [01:24:43] Caller 25:  
-Now, how did did he say this?
+Now, how did he say this?
 
 [01:24:44] Art Bell:  
 I want more than that. I want to go up there and gaze into Mel's hole.

@@ -113,7 +113,7 @@ And I think people need to really let Senator Dole know that we want the new Con
 You are correct again. The same Time magazine article I read said the reason that Bill Clinton is in such a hurry for GATT is that the real spendable income of the average U.S. citizen was reduced by something in the order of about $200 this last year, and you see it goes to the reason why I think this president is in so much trouble. They say the economy is okay, but individually, people in the country don't feel okay, and it's because, in fact, they are not okay. They're just, they're barely treading water and maybe losing a little bit of ground, and that's the real truth, and that's the reason that Mr. Clinton wants to hurry GATT on along.
 
 [00:29:34] Caller 1 (Bryce):  
-Well, I also think that GATT is is promoted by the major multinationals, and there's a lot of big money behind it pushing it.
+Well, I also think that GATT is promoted by the major multinationals, and there's a lot of big money behind it pushing it.
 
 [00:29:42] Art Bell:  
 Oh, I'm sure.

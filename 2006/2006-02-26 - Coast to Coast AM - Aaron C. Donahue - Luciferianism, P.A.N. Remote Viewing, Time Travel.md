@@ -545,7 +545,7 @@ And so, in what way is what you're doing now different?
 Yes, this is a base remote viewing. Have to remember, is a base program. We have base programs in computer technology, and that we advance into more sophisticated, more useful programs. We make things more efficient with time, and that's what PAN is. PAN is a rung on the spiritual ladder. It's a source of information that takes you into the higher levels of truth. And there are four levels of truth. Remote viewing will barely get you into the first level of truth. PAN will allow you into the second level, and sometimes the third level of truth. There are four levels.
 
 [00:45:39] Art Bell:  
-Does PAN have the same kind of strict? I don't know oversight in a way. In other words, is is there a way to have oversight on what you're doing with PAN?
+Does PAN have the same kind of strict? I don't know oversight in a way. In other words, is there a way to have oversight on what you're doing with PAN?
 
 [00:45:49] Aaron C. Donahue:  
 Very strict. We have a strict set of protocols, which are a lot different than the protocols you'd find in remote viewing. These protocols cannot be broken so easily as they are in remote viewing. Now these protocols. what they do is they allow you to work faster, more efficiently, because you see, if I'm talking to you about something, my mind is thinking much faster than I can speak.
@@ -917,7 +917,7 @@ Yes, and this is a good thing, because it, you know, and then we have this other
 So you welcome the well, communism's fading fast. You welcome a one-world government with open arms, huh?
 
 [01:11:47] Aaron C. Donahue:  
-You bet. I have been a one-worlder all my life. I believe in it. I believe in a one a global village. The whole all this language is is all leading us into a new way of living, and it's wonderful. We've got to allocate dwindling resources, or we're going to go extinct. We're going to kill each other off. Their only chance.
+You bet. I have been a one-worlder all my life. I believe in it. I believe in a one a global village. The whole all this language is all leading us into a new way of living, and it's wonderful. We've got to allocate dwindling resources, or we're going to go extinct. We're going to kill each other off. Their only chance.
 
 [01:12:05] Art Bell:  
 Yes.
@@ -1448,7 +1448,7 @@ Yes.
 There's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States. Right. When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
 
 [01:51:37] Art Bell:  
-All right. So you're saying the the mutation is is going to occur in 2008.
+All right. So you're saying the the mutation is going to occur in 2008.
 
 [01:51:41] Aaron C. Donahue:  
 In 2008, yes, it will occur then. That's when your highest probability is that the mutation will occur because I see people dying in large numbers after 2008.

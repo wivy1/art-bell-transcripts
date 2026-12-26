@@ -545,7 +545,7 @@ Any of you see Contact with Jodie Foster by now? I think most of you probably ha
 All right. Since Doctor Livingston did his doctoral dissertation on outer space commerce, its history and prospects, he's obviously, probably one of the better people qualified to comment on what's going on right now or what should be going on right now. And you said NASA is doing this because it's their own; they don't want to give up their own little private domain. And I would say their own little private domain that we are financing.
 
 [01:00:28] David Livingston:  
-Well, that's exactly right. And I think there are several dimensions to properly respond to your question. And the first dimension is is what I like to call the superficial level, and this is probably also equivalent to the mainstream level, what most people see, what most people probably believe, certainly what the mainstream press reports, and this is reflected in statements by people in Congress, because the United States has paid the bulk of the cost of the International Space Station.
+Well, that's exactly right. And I think there are several dimensions to properly respond to your question. And the first dimension is what I like to call the superficial level, and this is probably also equivalent to the mainstream level, what most people see, what most people probably believe, certainly what the mainstream press reports, and this is reflected in statements by people in Congress, because the United States has paid the bulk of the cost of the International Space Station.
 
 [01:01:04] Art Bell:  
 Right.
@@ -1175,7 +1175,7 @@ And these people happen to have top secret clearances and happen to have been in
 Well, he forgot to include that part.
 
 [01:50:45] Richard C. Hoagland:  
-Well, but that's the reality. My point is that if in fact the station is is an outpost on that phenomenon in orbit, because you've seen all the shuttle videos, you know, both of you probably STS-48, STS-80.
+Well, but that's the reality. My point is that if in fact the station is an outpost on that phenomenon in orbit, because you've seen all the shuttle videos, you know, both of you probably STS-48, STS-80.
 
 [01:51:01] Art Bell:  
 Correct, absolutely.
@@ -1583,7 +1583,7 @@ Well, as I pointed out, everything that goes on the Antarctic continent is suppo
 And we support our government, so we're paying for it. In other words, we're paying for it. So you're paying for it
 
 [02:20:12] Richard C. Hoagland:  
-Because the money goes from the Congress to the National Science Foundation, the National Science Foundation then turns around and contracts, in this case, with Raytheon for the workers and the logistics and the supply people and all that. So every one of these people who came out was there on our nickel, came out on our nickel, and the idea that the doctor has his medical history blasted all over the world, and these 11 people get to tiptoe out with no one knowing why they had to leave is is weird.
+Because the money goes from the Congress to the National Science Foundation, the National Science Foundation then turns around and contracts, in this case, with Raytheon for the workers and the logistics and the supply people and all that. So every one of these people who came out was there on our nickel, came out on our nickel, and the idea that the doctor has his medical history blasted all over the world, and these 11 people get to tiptoe out with no one knowing why they had to leave is weird.
 
 [02:20:43] Art Bell:  
 Well, this is why we're asking questions. All right. Well, you got some emails briefly. So what's the update? What do you know?
@@ -1898,7 +1898,7 @@ And it's possible. This is not pie in the sky, and we're not talking about anyth
 Go ahead, David.
 
 [02:43:33] David Livingston:  
-We're talking about precedents earlier about what the U.S. has done to help industries get off the ground. This is a prime example of how our government could use its money to help a space transportation system get off the ground that could help produce this industry that would be worth billions of dollars a year in 10 years and would produce a return, create jobs. I mean, it would just be an incredible plus. And the technology is here, the designs are here, and there's absolutely no help from the government and no support from NASA. And again, I go back to these questions: Why is it that to get humans off this planet, we are treated differently. This industry is treated differently than every other new kind of industry that the U.S. government has stepped up to the plate and helped develop. It's mind-boggling to me that this is is going on and that nothing happened.
+We're talking about precedents earlier about what the U.S. has done to help industries get off the ground. This is a prime example of how our government could use its money to help a space transportation system get off the ground that could help produce this industry that would be worth billions of dollars a year in 10 years and would produce a return, create jobs. I mean, it would just be an incredible plus. And the technology is here, the designs are here, and there's absolutely no help from the government and no support from NASA. And again, I go back to these questions: Why is it that to get humans off this planet, we are treated differently. This industry is treated differently than every other new kind of industry that the U.S. government has stepped up to the plate and helped develop. It's mind-boggling to me that this is going on and that nothing happened.
 
 [02:44:32] Art Bell:  
 Well, I go back to what Eisenhower said about the military-industrial complex. I think that's why and that's what's going on.

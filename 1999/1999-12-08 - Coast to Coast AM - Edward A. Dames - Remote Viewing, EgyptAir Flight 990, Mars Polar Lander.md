@@ -530,7 +530,7 @@ It does it does to me um
 Is the idea that peter russell and others have of and uh of Gaia or Gaia.
 
 [01:00:09] Edward A. Dames:  
-Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We we really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities. So then,
+Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We we really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities. So then,
 
 [01:01:12] Art Bell:  
 Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct? Yes,
@@ -548,7 +548,7 @@ I say to them reassess the priorities in their lives.
 Yeah, that's a good thing to say to them.
 
 [01:03:09] Edward A. Dames:  
-And and I think that this is you know all of this doom and gloom is is not necessarily a bad thing. It might be a wake up call.
+And and I think that this is you know all of this doom and gloom is not necessarily a bad thing. It might be a wake up call.
 
 [01:03:18] Art Bell:  
 I know that's what the Hopi say too.
@@ -1250,7 +1250,7 @@ No, he indicated a higher that this would you know he found something that we wo
 Ed?
 
 [01:56:17] Edward A. Dames:  
-Essentially, it's something that I think that individuals sporadically have known throughout history. And if one were to think about what it would be like to dump their ego completely, all the conceptions of what you think you are, and if you could look and perceive your own soul, just focus on that, your own soul. Get rid of all of your ego and all your preconceived notions about who you think you are. The soul is is an embryo, like a baby. We think that we're this flesh and blood thing, this thinking mind. But the only thing is that's lasting is that soul. And if you expose that soul to its creator, if you can actively do this, using your heart and your mind, so to speak, expose it to the creator's love. We are pure light. We're like a star. We're almost as bright as a star. And I'll leave it at that for right now. But the potential is amazing. Has nothing to do with remote viewing. Has to do with an indomitable will to dump your ego and expose your soul to the creator, God, if you will.
+Essentially, it's something that I think that individuals sporadically have known throughout history. And if one were to think about what it would be like to dump their ego completely, all the conceptions of what you think you are, and if you could look and perceive your own soul, just focus on that, your own soul. Get rid of all of your ego and all your preconceived notions about who you think you are. The soul is an embryo, like a baby. We think that we're this flesh and blood thing, this thinking mind. But the only thing is that's lasting is that soul. And if you expose that soul to its creator, if you can actively do this, using your heart and your mind, so to speak, expose it to the creator's love. We are pure light. We're like a star. We're almost as bright as a star. And I'll leave it at that for right now. But the potential is amazing. Has nothing to do with remote viewing. Has to do with an indomitable will to dump your ego and expose your soul to the creator, God, if you will.
 
 [01:57:43] Art Bell:  
 All right, that's West of the Rockies, you're on the air with Major Ed Dames.

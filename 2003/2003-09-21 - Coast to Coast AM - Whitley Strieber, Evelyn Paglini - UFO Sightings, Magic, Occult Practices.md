@@ -1186,7 +1186,7 @@ Oh yes.
 Okay. After a half an hour to 45 minutes of always not feeling what you want to feel, how you feel toward that person, but how you want that person to respond and to act toward you. That's very important.
 
 [01:34:22] Art Bell:  
-Isn't isn't a person likely to overdo it? I mean, you gave us cautions there. You don't want to end up, you said, with a robot. But when you're visualizing a love and you have a passion, and you-that's almost what you're going to wish, isn't it? It's almost what you're going to visualize. It's almost what you're going to project. Don't you have to be awfully careful? I mean, how-if you do it wrong, how wrong can it go?
+Isn't a person likely to overdo it? I mean, you gave us cautions there. You don't want to end up, you said, with a robot. But when you're visualizing a love and you have a passion, and you-that's almost what you're going to wish, isn't it? It's almost what you're going to visualize. It's almost what you're going to project. Don't you have to be awfully careful? I mean, how-if you do it wrong, how wrong can it go?
 
 [01:34:52] Evelyn Paglini:  
 You're not going to do it wrong because if you're coming from love, if you're coming from spirit, if you're coming from essence and balance, then what you are going to say to that person is that when you come to me, there is safety, there is goodness, there is protection, there is understanding, there is humor. In other words, you're drawing that person to you because you care, because you know you love them, and you want them to not have fear of being in love with you. So it's not going to go wrong unless you are forcing that individual.
@@ -1728,7 +1728,7 @@ Michael.
 Michael.
 
 [02:01:30] Caller 2 (Michael):  
-Yes. Yeah. My question is related to, in the word usage of hex. I understood from a person who is both a physicist and into the mystical areas, and he tells me that the word hex has been misused. That it was actually a protective device, and that's been used only about 14 times since the beginning. It's his knowledge that the word hex is is a term which has been misused, and people thought it was something evil. Is that true?
+Yes. Yeah. My question is related to, in the word usage of hex. I understood from a person who is both a physicist and into the mystical areas, and he tells me that the word hex has been misused. That it was actually a protective device, and that's been used only about 14 times since the beginning. It's his knowledge that the word hex is a term which has been misused, and people thought it was something evil. Is that true?
 
 [02:02:08] Evelyn Paglini:  
 Remember when I had mentioned that knowledge is a double-edged sword. I can place a hex that is a repellent, and therefore it would be a protectant agent. But I can also place a hex, which is like the evil eye, okay, on a person, and therefore I am casting a negative or a negative spell. So the terminology can be used either or; both are correct, sir.
@@ -2455,7 +2455,7 @@ Oh.
 [02:41:19] Evelyn Paglini:  
 In other words, once they are exposed to magic correctly, they can not only use it for the benefit of themselves and their family and their friends, but for mankind, for this nation. And so, to me, it's untapped potential.
 
-And the experience of tapping into the divine and the empowerment of yourself is is truly a wonderful awakening.
+And the experience of tapping into the divine and the empowerment of yourself is truly a wonderful awakening.
 
 [02:41:43] Art Bell:  
 Well, that's very kind. I would rather be called untapped potential. All right, I want to do this for you again. Again, you've got the accoutrements that go with what you're hearing tonight, and you've got a website and you've got a telephone number, and I'd sure like to be able to promote it for you. It's what you do, after all, and the telephone number, if you're interested in obtaining some of the accoutrements or whatever, is area code eight one eight four zero seven one nine five one. That's area code eight one eight four zero seven one nine five one. It'll help a lot if you write that down, folks. We don't have to answer so much email. There is an address, Evelyn. You want to give that again slowly?

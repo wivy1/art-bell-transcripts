@@ -305,13 +305,13 @@ Oh,
 Is that accurate?
 
 [00:44:43] Bruce Goldberg:  
-As a matter of fact, it's not only accurate, but here's the point of how it ties into out of body experiences. You see, out of body experiences, if you do that correctly, meaning that with control and with positivity, they're always safe. They establish the life after death paradigm. That's the whole point of it. You can't have reincarnation without out-of-body experiences. How does the soul get back into another body? So the point of life is not what people think. Most people think life is suffering and you know another day deeper in death, and that is not my paradigm. I'm one of those you know positive campers that say the purpose of life is spiritual growth, and that's it. Everything else is is secondary to that.
+As a matter of fact, it's not only accurate, but here's the point of how it ties into out of body experiences. You see, out of body experiences, if you do that correctly, meaning that with control and with positivity, they're always safe. They establish the life after death paradigm. That's the whole point of it. You can't have reincarnation without out-of-body experiences. How does the soul get back into another body? So the point of life is not what people think. Most people think life is suffering and you know another day deeper in death, and that is not my paradigm. I'm one of those you know positive campers that say the purpose of life is spiritual growth, and that's it. Everything else is secondary to that.
 
 [00:45:18] Art Bell:  
 All right. Let's discuss out of body. Look, I believe without question, and I don't say this about many things. I believe that out-of-body experiences are absolutely flat-out real. I've interviewed enough people like yourself, experts, and a million listeners who have told me they have done it. So I believe it's real. What I'm not as sure about is that it's safe.
 
 [00:45:44] Bruce Goldberg:  
-All right. Well, let me give you an example of not only the thousands of patients that I have worked with. Nobody has ever died from an out of body experience. Now, you may say the near death experience is is a clinical death for a short period of time.
+All right. Well, let me give you an example of not only the thousands of patients that I have worked with. Nobody has ever died from an out of body experience. Now, you may say the near death experience is a clinical death for a short period of time.
 
 [00:45:54] Art Bell:  
 No, I wouldn't say that. I'd say, how do you know?

@@ -2972,7 +2972,7 @@ Alaska. Yes, sir.
 Yes, I've got a couple questions. I'll make this brief. I'd like your opinion of the MJ-12 report, Majestic 12 report, given to Eisenhower. I'm sure you're familiar with that. And also, Bill Cooper. What you think of the information he released? And the third thing would be what your personal opinion of who Jesus Christ is. Thank you.
 
 [03:46:44] John Lear:  
-The MJ-12 report. The information I believe is essentially true. Whether that document that Bill Moore passed around is is legitimate or not, I don't know. But I think the information is true. As far as Bill Cooper, he got more into the conspiracy part of this than I did. So you know, I don't have any comment there. I did talk to him the other day, and he seems to believe that the Masonic Lodge is behind all this stuff, and aliens don't exist, and there are no no saucers.
+The MJ-12 report. The information I believe is essentially true. Whether that document that Bill Moore passed around is legitimate or not, I don't know. But I think the information is true. As far as Bill Cooper, he got more into the conspiracy part of this than I did. So you know, I don't have any comment there. I did talk to him the other day, and he seems to believe that the Masonic Lodge is behind all this stuff, and aliens don't exist, and there are no no saucers.
 
 [03:47:15] Art Bell:  
 But well, that's a new direction. And finally, John, and most importantly, please now reveal to us who Jesus Christ really is.

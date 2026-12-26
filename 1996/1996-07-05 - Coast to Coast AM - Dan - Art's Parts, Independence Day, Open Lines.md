@@ -2396,7 +2396,7 @@ The one thing he said though is that he had been visited earlier in the day by t
 Yes.
 
 [02:28:56] Caller 31:  
-So they would immediately know who he was because I'm sure that you know any type of radio broadcast is is monitored. You know, all all of it is is is somebody's listening to everything.
+So they would immediately know who he was because I'm sure that you know any type of radio broadcast is monitored. You know, all all of it is is is somebody's listening to everything.
 
 [02:29:07] Art Bell:  
 Well, all right. He has not been on the air. His name has not been on the air. We have been in private communication with him for quite some time now. The only way that they could have known who he was is by monitoring the communications that he had either with me by fax or Linda Moulton Howe by telephone.

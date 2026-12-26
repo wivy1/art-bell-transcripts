@@ -1799,7 +1799,7 @@ But we can, though, cause something that would make make us perhaps need that ki
 Well, yes. I mean, and who's to say next century that we won't get closer? But I think we overestimate what we will be able to do with genetic engineering. I mean, anything as radical as giving us back gills, taking us back to a fish ancestry, would involve such a huge portion of the genome. And much of what genes are doing, we now know, it isn't simply one-to-one gene makes a protein. It is that genes are really involved in producing proteins that regulate things. They're kind of the hand on the faucet that itself has a downstream consequence.
 
 [02:36:27] Art Bell:  
-How far ahead is is science of the social ability to handle these advances? How big a gulf are we getting here?
+How far ahead is science of the social ability to handle these advances? How big a gulf are we getting here?
 
 [02:36:40] Peter D. Ward:  
 Well, I was really struck by the movie Gattaca because that movie a couple years ago in which you had a group of people that are genetically enhanced and a group that aren't seems to me to be the only reasonable way of producing a new human species and the whole reasoning goes like this that let's say we can genetically engineer somebody who lives to be 150 years old they could have kids for say 120 of that 150 years and let's say we engineer them with a high IQ as well well somebody lives 150 years think of the wealth they could amass just you have a longer time for your investments to do better and you've got a whole bunch of kids

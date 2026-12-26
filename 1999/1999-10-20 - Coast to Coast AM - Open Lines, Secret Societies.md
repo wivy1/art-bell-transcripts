@@ -1553,7 +1553,7 @@ The very beginning.
 Well, that explains a lot then.
 
 [01:23:29] Caller 9:  
-Yeah. So being a Master Mason really is is saying nothing.
+Yeah. So being a Master Mason really is saying nothing.
 
 [01:23:33] Art Bell:  
 Have you heard of the Snakes and the Dragons?

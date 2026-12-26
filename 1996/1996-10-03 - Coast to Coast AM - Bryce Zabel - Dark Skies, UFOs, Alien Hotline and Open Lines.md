@@ -800,7 +800,7 @@ Well, so far, you know, it seems to be that way. And I also you know think that.
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.
 
 [01:00:02] Bryce Zabel:  
-There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
+There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
 
 [01:00:45] Art Bell:  
 What about mini skirts?
@@ -1331,7 +1331,7 @@ So that's how much we to start with, you know, the best material for the fans.
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
 
 [01:32:05] Bryce Zabel:  
-Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the '90s a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
+Well, I do think that the time is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the '90s a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
 
 [01:32:29] Art Bell:  
 Look they were feeding plutonium to people they

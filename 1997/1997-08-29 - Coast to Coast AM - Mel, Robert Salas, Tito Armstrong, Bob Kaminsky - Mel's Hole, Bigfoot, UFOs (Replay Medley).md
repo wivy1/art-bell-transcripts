@@ -2897,7 +2897,7 @@ Yes, that's correct.
 So let's begin this way. What the hell is this thing, and what does it look like? Can you describe it as best you can without being able to show people a picture? If you just close your eyes and describe it, what does this creature look like?
 
 [02:16:16] Tito Armstrong:  
-Okay. Well, according to most eyewitness accounts or most reports, this creature supposedly has the shape of a small kangaroo, but is is sort of reptilian in nature, with two large red eyes, and so basically it would look like a cross between a small kangaroo and a small dinosaur. That's I think the best way to describe it. And it has allegedly some spines growing out of its back.
+Okay. Well, according to most eyewitness accounts or most reports, this creature supposedly has the shape of a small kangaroo, but is sort of reptilian in nature, with two large red eyes, and so basically it would look like a cross between a small kangaroo and a small dinosaur. That's I think the best way to describe it. And it has allegedly some spines growing out of its back.
 
 [02:16:49] Art Bell:  
 I was going to ask you about that. It looks scaly on its back.
@@ -2921,7 +2921,7 @@ Well, I mean, I think the most logical thing to assume is that this sort of thin
 Well, now wait a minute. I'm not sure about that, Hector or Tito. I'm sorry, we'll call you Tito, because I watch the news very carefully for things like this, and we have not been getting reports other than an occasional cattle mutilation of chickens and goats with the blood drained from their bodies and two marks on the outside and four marks on the inside. It's we've not been getting those reports. This is fairly recent. Okay.
 
 [02:18:35] Tito Armstrong:  
-Well, then that that means that that definitely something stranger is is going on. I mean, my explanation would sound logical, but I guess that if we haven't been hearing about stuff like that, then this is even more mysterious than we previously had thought.
+Well, then that that means that that definitely something stranger is going on. I mean, my explanation would sound logical, but I guess that if we haven't been hearing about stuff like that, then this is even more mysterious than we previously had thought.
 
 [02:18:52] Art Bell:  
 Right, which is very interesting indeed. It is, and it seems to be spreading quickly. If you had to make a guess, or maybe I had to ask you, Tito, what is the best guess about where this thing comes from?
@@ -2939,7 +2939,7 @@ I mean, by that I mean that that, for example, the chemical composition of blood
 Well, the theories I get, Tito, are that it may have come through a veil, through an opening from another dimension. It may have come. It may be something new. Maybe it's something from one of our labs. You know, we're doing a lot of genetic tampering about these days. So you think, though, that it comes from off world?
 
 [02:20:40] Tito Armstrong:  
-Well, I mean, basically, one one of the major theories is is of course related to the alien theory, especially alien crossbreeding experiments. That's a pretty popular theory currently, and it posits that that this creature was created and then somehow either let loose or some of the thing on in Puerto Rico and elsewhere. I mean, and then this creature has become a native species to the earth.
+Well, I mean, basically, one one of the major theories is of course related to the alien theory, especially alien crossbreeding experiments. That's a pretty popular theory currently, and it posits that that this creature was created and then somehow either let loose or some of the thing on in Puerto Rico and elsewhere. I mean, and then this creature has become a native species to the earth.
 
 [02:21:11] Art Bell:  
 Then you think it began in Puerto Rico?
@@ -3305,7 +3305,7 @@ Right, right. That's where it was then, and that's in the Minuteman system. The 
 All right. Is it the old picture? Is it like in the movies, Robert, where you wear a gun, the other guy wears a gun? You've got to put in keys simultaneously and turn them. I mean, is the movie depiction of the way it is roughly correct?
 
 [02:44:34] Robert Salas:  
-Again, we're talking back 1967 period time. Right. Yeah, we wore weapons down there, and we had keys, and you know all of this, I believe is is public information.
+Again, we're talking back 1967 period time. Right. Yeah, we wore weapons down there, and we had keys, and you know all of this, I believe is public information.
 
 [02:44:53] Art Bell:  
 Correct.

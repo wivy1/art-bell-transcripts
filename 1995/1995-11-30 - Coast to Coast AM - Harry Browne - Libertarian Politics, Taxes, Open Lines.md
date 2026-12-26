@@ -722,7 +722,7 @@ Yeah, it's vintage Ross Perot.
 So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all 50 states. I have no doubt that the Libertarian Party will be on the ballot in all 50 states, as we were in nineteen ninety-two. We are running a first-class campaign.
 
 [01:32:39] Art Bell:  
-Okay, wouldn't wouldn't it be a natural appeal for you, Harry, to appeal to the disaffected who have seen Ross come and go and come and go and come and go?
+Okay, wouldn't it be a natural appeal for you, Harry, to appeal to the disaffected who have seen Ross come and go and come and go and come and go?
 
 [01:32:48] Harry Browne:  
 Oh, definitely. And a lot of those people are more libertarian than they are reformist.
@@ -899,7 +899,7 @@ Yes, because we would want to get the highest value possible. And before, when w
 And being from California, how would you handle FEMA?
 
 [01:47:10] Harry Browne:  
-All right. Well, it seems to me ludicrous that the people of Florida send money to the people of California when there's an earthquake in California, and then six months later the people of California send the money back to Florida when there's a hurricane in Florida, and of course it's not just those two places. There are all the flood victims in the Midwest, and and on and on and on, and the money just gets passed around and it gets wasted so badly. The horror stories of people who rush in and set up businesses on the spot in order to qualify to be contractors for this federal money that's tossed around. The waste is is just unbelievable in these emergency management programs. I would get rid of all of those. If certainly the people of California, if they think that there should be some kind of governmental function, can at least keep it to the people in California.
+All right. Well, it seems to me ludicrous that the people of Florida send money to the people of California when there's an earthquake in California, and then six months later the people of California send the money back to Florida when there's a hurricane in Florida, and of course it's not just those two places. There are all the flood victims in the Midwest, and and on and on and on, and the money just gets passed around and it gets wasted so badly. The horror stories of people who rush in and set up businesses on the spot in order to qualify to be contractors for this federal money that's tossed around. The waste is just unbelievable in these emergency management programs. I would get rid of all of those. If certainly the people of California, if they think that there should be some kind of governmental function, can at least keep it to the people in California.
 
 [01:47:56] Art Bell:  
 All right, Harry, I've got one for you. Pat Buchanan would build a fence on our southern border. Dean Compton would take a quarter million men down there to stand and protect it. Our government does not seem to be protecting its own borders. And if there is a proper charge of the federal government, you would think it would be to protect the borders. Where do you stand on that?

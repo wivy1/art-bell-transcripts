@@ -194,7 +194,7 @@ He's in Iran now, and we need to start focusing on Iran because Iran is going to
 Gee whiz, Iran said that all they're doing is keeping these people in custody. Not like that, huh?
 
 [00:24:45] Sean David Morton:  
-Right. Well, it's it'd be interesting to see which way Israel jumps because right now Israel is is doing some of the United States's dirty work in Syria, and I talked about the that the weapons of mass destruction that they were looking for the dirty nuclear devices that were smuggled out of Iraq were somewhere in the Bekaa Valley, in between Lebanon and Syria. So that's why, and I said that actually on Coast to Coast back in August that we would have Syria in the crosshairs and we would see attacks on Syria.
+Right. Well, it's it'd be interesting to see which way Israel jumps because right now Israel is doing some of the United States's dirty work in Syria, and I talked about the that the weapons of mass destruction that they were looking for the dirty nuclear devices that were smuggled out of Iraq were somewhere in the Bekaa Valley, in between Lebanon and Syria. So that's why, and I said that actually on Coast to Coast back in August that we would have Syria in the crosshairs and we would see attacks on Syria.
 
 [00:25:14] Art Bell:  
 Sure.
@@ -242,7 +242,7 @@ So in New York next year, 2004. Doesn't give us doesn't give a specific date, bu
 That's right.
 
 [00:28:52] Sean David Morton:  
-And we put in the word Denver, and actually it comes out Denver possible second U.S. capital beginning 2005. So very interesting that two words in there, not only Denver but also Omaha. Of course, Denver is where NORAD is based out of, and Omaha is where Strategic Air Command, I believe, is is based out of Omaha. So these two cities are going to play very, very big roles, not only in the government, but also the economic future of the United States.
+And we put in the word Denver, and actually it comes out Denver possible second U.S. capital beginning 2005. So very interesting that two words in there, not only Denver but also Omaha. Of course, Denver is where NORAD is based out of, and Omaha is where Strategic Air Command, I believe, is based out of Omaha. So these two cities are going to play very, very big roles, not only in the government, but also the economic future of the United States.
 
 [00:29:22] Art Bell:  
 Well, that's terrible news because you'd have to imagine the size of the catastrophic event that would move our nation's capital that far west. It would be really bad.

@@ -251,7 +251,7 @@ That's a nuance inside of us I think understands it, you know. There's no master
 I will bring. I'll tell you what I'll do. I'll bring that up. Whitley's coming on. All right, he's coming on in about 18 minutes, so we'll talk to him about that.
 
 [00:23:13] Caller 4:  
-In Canada, we love your show. We have freedom of thought here. We live it every day, and your show is is just a monument to American freedom.
+In Canada, we love your show. We have freedom of thought here. We live it every day, and your show is just a monument to American freedom.
 
 [00:23:19] Art Bell:  
 Thank you, my friend.

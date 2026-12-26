@@ -715,7 +715,7 @@ And I was wondering, have you been able to talk to Richard Hoagland privately ab
 Yesterday. Yes.
 
 [00:58:33] Caller 12:  
-I was wondering, did did you perhaps ask him if besides the structures on the moon, are there any noticeable footprints or wheel prints or equipment left behind or anything like that?
+I was wondering, did you perhaps ask him if besides the structures on the moon, are there any noticeable footprints or wheel prints or equipment left behind or anything like that?
 
 [00:58:50] Art Bell:  
 I've heard separate stories about equipment supposedly left behind, and I don't know a word about. He hasn't said a word. Look, what he said to me privately is no different than what he said publicly.
@@ -2729,7 +2729,7 @@ Yeah, if you can, no, if you if you can get your thumb out, you know, 90 degrees
 Right.
 
 [02:38:51] Caller 42:  
-Which is is not easy in the Willamette Valley with all the clouds we had. I was waiting for a break in the clouds to get a glimpse of it.
+Which is not easy in the Willamette Valley with all the clouds we had. I was waiting for a break in the clouds to get a glimpse of it.
 
 [02:38:59] Art Bell:  
 Well, it's going to be brighter over the next few days, and brighter and brighter, and then it's headed north. And we're going to be getting calls, I'm sure, from people saying, "This is it! It's coming!"

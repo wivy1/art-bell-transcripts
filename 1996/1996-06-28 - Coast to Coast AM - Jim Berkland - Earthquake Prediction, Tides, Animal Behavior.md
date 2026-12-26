@@ -736,7 +736,7 @@ It is huge. Yes, yes, it'll be quite a bit larger. In fact, that's the only time
 Right.
 
 [00:45:53] Jim Berkland:  
-But if the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
+But if the moon is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
 
 [00:46:50] Art Bell:  
 All right, look, let's get back to it because they want to hear it. So you've given us a window now through the 6th of July, a particularly dangerous time, and you predict to occur within this time the following:
@@ -1558,7 +1558,7 @@ And including those in Harrisburg.
 Right. So everybody needs to understand that your window applies not just to the Ring of Fire, not just to California, not just to the West Coast, but anywhere subject to earthquakes.
 
 [01:44:30] Jim Berkland:  
-Well, by inspection, you can find that the Salton Sea trough is is out of phase, and that many east-west structures like the Pyrenees Mountains and the Kamchatka area where the faults are moving.
+Well, by inspection, you can find that the Salton Sea trough is out of phase, and that many east-west structures like the Pyrenees Mountains and the Kamchatka area where the faults are moving.
 
 [01:44:42] Art Bell:  
 Boy, it's been really moving over there. Jim, hold on, we're at the bottom of the hour. We'll be right back. Retired California geologist Jim Berkland, my guest.
@@ -1797,7 +1797,7 @@ And it went down through the upper Paleozoic rocks down into the basement below,
 All right, let me talk for a second because I promised to do it about Stan Deyo in Australia. Stan has stayed very close to us. He's a great guy. He has been looking at these naval satellite photographs, heat imaging photographs, and he has been making predictions based on what he calls heat plumes that show up on the satellite imagery, and inevitably, where it gets hot and then hotter and hotter, he predicts a quake, and sure enough, something happens on a fairly regular basis. His prediction, even though he's not been doing it for a long time, he's been very accurate. Would you think there might be something to that?
 
 [02:00:28] Jim Berkland:  
-Well, something we know that subsea volcanoes cause thermal currents, and sometimes the ash and steam that come to the surface and create new islands. We know the oceanic ridges are the source of the new magma coming up. I would think that, on a worldwide basis, and 70% of the world is is water.
+Well, something we know that subsea volcanoes cause thermal currents, and sometimes the ash and steam that come to the surface and create new islands. We know the oceanic ridges are the source of the new magma coming up. I would think that, on a worldwide basis, and 70% of the world is water.
 
 [02:00:47] Art Bell:  
 That's right,
@@ -2135,7 +2135,7 @@ Well, it sets you up for reinfiltration when the rains hit again.
 Yes.
 
 [02:18:39] Jim Berkland:  
-And this extra loading. Remember, every foot of water is nearly 1 million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
+And this extra loading. Remember, every foot of water is nearly 1 million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is the big problem. It's not so much the drying up, although that does often cause the land surface to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
 
 [02:19:18] Art Bell:  
 There was one not long ago in a very weird place like in West Texas or something.
@@ -2809,7 +2809,7 @@ Aha.
 And the last name of When the Snakes Awake, it was Helmut.
 
 [02:50:39] Jim Berkland:  
-Helmut Tributsch, and he actually he lectured here at Stanford for a semester, and I didn't find out about it until he left. I'm just kicking myself I didn't get a chance to talk to him because he is is just a classic scientist and took an awful lot of guff from people that had no right to.
+Helmut Tributsch, and he actually he lectured here at Stanford for a semester, and I didn't find out about it until he left. I'm just kicking myself I didn't get a chance to talk to him because he is just a classic scientist and took an awful lot of guff from people that had no right to.
 
 [02:50:58] Caller 19:  
 Would

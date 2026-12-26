@@ -308,7 +308,7 @@ I wanted to say something about Art Bell After Dark
 Yes.
 
 [00:30:33] Caller 5 (Robert):  
-Newsletter. Yes. Well, for everyone that listens to your show, if they don't subscribe to it, I'm telling you that to me it's like the National Geographic. You keep those there. Each one is is a keepsake.
+Newsletter. Yes. Well, for everyone that listens to your show, if they don't subscribe to it, I'm telling you that to me it's like the National Geographic. You keep those there. Each one is a keepsake.
 
 [00:30:47] Art Bell:  
 Well, it's the National Geographic of the unusual.
@@ -809,7 +809,7 @@ Corrupted,
 Corrupted people, and with direct links with organized crime groups in Russia.
 
 [01:01:25] Art Bell:  
-Oh, that's a very good answer, actually. Were you a member? I'm sure you were of the Communist Party, right? Yes. Now that Russia is supposedly has many reforms and is is much freer. Well, that's what they say. That's what they know. It's even worse than it was when you defected, and now the mafia in Russia seems to control almost everything. So, as bad as it was when you defected, now I think it is even worse. Do you agree?
+Oh, that's a very good answer, actually. Were you a member? I'm sure you were of the Communist Party, right? Yes. Now that Russia is supposedly has many reforms and is much freer. Well, that's what they say. That's what they know. It's even worse than it was when you defected, and now the mafia in Russia seems to control almost everything. So, as bad as it was when you defected, now I think it is even worse. Do you agree?
 
 [01:02:05] Stanislav Lunev:  
 I agree, Art, and you are right because I, in my memory, I return back from time to the mid of eighties, beginning of nineties, and I remember all our hopes for the future changes in Russia about some kind of reforms which could change Russian economy and change way of life for Russian people, but unfortunately nothing happened, and just now situation is becoming more and more difficult for Russian people, and actually much much more dangerous for the international community. Danger which is coming from Russian Federation government activity.

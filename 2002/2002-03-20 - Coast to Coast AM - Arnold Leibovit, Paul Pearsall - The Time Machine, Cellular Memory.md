@@ -620,7 +620,7 @@ And you know what was strange? In 1966, think how long ago this was. In the jour
 Oh yes, indeed. Sure.
 
 [00:49:54] Paul Pearsall:  
-It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists were able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and then move toward food.
+It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists were able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and then move toward food.
 
 [00:50:33] Art Bell:  
 Right.
@@ -1492,7 +1492,7 @@ I should finish the tape part because the recipient's father. Then remember, I t
 Interesting. I guess that's mild. Good enough. Yes. You know, then that brings up this question. Somebody asked it on the computer. I've got a computer next to me, and they pepper me with questions. These-that's a lovely story, of course, but not all donors are nice people.
 
 [01:54:10] Art Bell:  
-Uh-huh. Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is is not welcome because the person who made the donation wasn't a good person?
+Uh-huh. Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is not welcome because the person who made the donation wasn't a good person?
 
 [01:54:40] Paul Pearsall:  
 Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, "Give me a kidney."

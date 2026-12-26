@@ -51,7 +51,7 @@ And among those are: What is all the black stuff at the impact sites? It might b
 Linda, one thing that a lot of people are asking, I'm asking in my own mind with regard to the dark spots. Richard C. Hoagland, incidentally, thinks they're carbon, but whatever they are, Jupiter has a very violent atmosphere, and it's surprising that in effect they have not been quickly erased.
 
 [00:05:13] Linda Moulton Howe:  
-Yeah, and everyone is, is tracing that.
+Yeah, and everyone is tracing that.
 
 And in fact, I'm going to play an excerpt from an interview here from Dr. Andrew Ingersoll, who is professor of planetary science at the California Institute of Technology in Pasadena. He is going to be summarizing all of the 70-some Jupiter studies for a major scientific review in Bethesda, Maryland, in October.
 
@@ -748,7 +748,7 @@ Yeah. It- yeah, it gives us a scale.
 [01:04:26] John Zajac:  
 Yeah. Another example, you could take all the masonry required to build a highway lane from San Francisco to New York, 8 feet wide and 6 inches thick, and put it inside the Great Pyramid.
 
-In fact, when, when we look at New York with all its tall skyscrapers, we're reminded that it's built on Manhattan Island because Manhattan is, is rock, and we needed a good base, if you will, to hold up the weight of those large structures. But when you consider that even the Twin Tower is only 4 feet 10 inches tall next to the Great Pyramid, you gotta wonder what's under the Great Pyramid.
+In fact, when, when we look at New York with all its tall skyscrapers, we're reminded that it's built on Manhattan Island because Manhattan is rock, and we needed a good base, if you will, to hold up the weight of those large structures. But when you consider that even the Twin Tower is only 4 feet 10 inches tall next to the Great Pyramid, you gotta wonder what's under the Great Pyramid.
 
 Well, the first coincidence, and I'm very willing to accept it as a coincidence, is that only a few places on Earth could hold the Great Pyramid, and the Great Pyramid just happens to be built on a flat granite mountain, the height of which is the same height as the sand, so that the pyramid could be built on top of it at what we would call ground level, and that that would represent the foundation of the Great Pyramid.
 

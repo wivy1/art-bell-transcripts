@@ -800,13 +800,13 @@ That appears to be the kind of thing, the kind of events that are about to take 
 We're the cancer?
 
 [01:09:12] Edward A. Dames:  
-Yeah, it appears that and that's one analogy. One analogy. It's hard and cold in terms of us, but as individuals, who are we? You know, we're just you know dust specks, and the planet is is a garden. It grows a lot of souls, and these last few generations are have really have really prevented or or we're destroying the environment, and we know that we are.
+Yeah, it appears that and that's one analogy. One analogy. It's hard and cold in terms of us, but as individuals, who are we? You know, we're just you know dust specks, and the planet is a garden. It grows a lot of souls, and these last few generations are have really have really prevented or or we're destroying the environment, and we know that we are.
 
 [01:09:45] Art Bell:  
 Can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
 
 [01:10:12] Edward A. Dames:  
-I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
+I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
 
 [01:10:36] Art Bell:  
 John, I've got to say you've been rock steady, going back at least 18 months, if not more, when everybody was concerned about Y2K, and because frankly nobody knew what was going to happen with Y2K, nobody knew. Even the experts, the government experts, they didn't know.
@@ -949,7 +949,7 @@ I go back to about 1980.
 He's a he's the real McCoy, no question about that. I know his background, and he's as real as it gets. His first wife experienced a miraculous recovery from cancer after you remote viewed her problem. What happened?
 
 [01:23:26] Edward A. Dames:  
-That is something that is very personal, Art, and it is is not connected with remote viewing per se. That was a spontaneous healing that is.
+That is something that is very personal, Art, and it is not connected with remote viewing per se. That was a spontaneous healing that is.
 
 [01:23:40] Art Bell:  
 Okay, then let's.

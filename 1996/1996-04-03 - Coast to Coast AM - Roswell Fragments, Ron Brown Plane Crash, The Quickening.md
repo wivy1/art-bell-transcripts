@@ -2021,7 +2021,7 @@ Well, there's one little problem with that.
 What?
 
 [02:31:28] Art Bell:  
-Today's army, navy, air force, marines-all are very technically oriented. A, you have to speak English. You generally have to have an education in technical areas. You have to be capable of going through tech school, and lots of other things that an alien just entering the country-most of them, anyway. Perhaps from Britain, that might be different, but most of them wouldn't wouldn't be able to do that.
+Today's army, navy, air force, marines-all are very technically oriented. A, you have to speak English. You generally have to have an education in technical areas. You have to be capable of going through tech school, and lots of other things that an alien just entering the country-most of them, anyway. Perhaps from Britain, that might be different, but most of them wouldn't be able to do that.
 
 [02:31:55] Caller 26 (Marilyn):  
 Ah, well, that was our only solution.

@@ -1771,7 +1771,7 @@ Apparently, the only species that don't get it are anybody in the bird family. S
 I, you know, I'm hearing about a lot of creepy things going on. Here's one of them. In China right now, they're starting to think that maybe this bird flu is mixing with something else. I'm not with maybe the latest. They're worried it might be mixing with the latest flu form,
 
 [02:07:32] Tess Gerritsen:  
-Oh, recombinating with with you know that would be a disaster. That would truly be a disaster because we already know the bird flu is is fatal.
+Oh, recombinating with with you know that would be a disaster. That would truly be a disaster because we already know the bird flu is fatal.
 
 [02:07:41] Art Bell:  
 Oh, quite yes.

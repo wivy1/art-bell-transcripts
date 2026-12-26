@@ -166,7 +166,7 @@ Is more. There is more. Supposedly more, but this is what they have to work with
 Huh.
 
 [00:13:38] René Barnett:  
-So they've created a documentary, which I believe is is either finished or nearly finished, and should fairly soon be available in the home video market. All right. However, Strange Universe is going to be previewing a small portion of this on, and we're doing something on Strange Universe that we've never done before, and that is that we're devoting a whole show this coming Monday.
+So they've created a documentary, which I believe is either finished or nearly finished, and should fairly soon be available in the home video market. All right. However, Strange Universe is going to be previewing a small portion of this on, and we're doing something on Strange Universe that we've never done before, and that is that we're devoting a whole show this coming Monday.
 
 [00:14:08] Art Bell:  
 This Monday, the fourteenth.
@@ -538,7 +538,7 @@ I was afraid to get too many people on. I oh no, I mean
 I think you should have him on on his own, just to talk about his experiences with implants.
 
 [00:34:04] Art Bell:  
-Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is is a genuine article. In fact, more so than the film that you saw and he didn't get to see it. And let me tell you what his comment was. He said, "Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, "I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
+Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is a genuine article. In fact, more so than the film that you saw and he didn't get to see it. And let me tell you what his comment was. He said, "Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, "I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
 
 [00:34:57] Whitley Strieber:  
 Different things in terms of nomenclature. I've heard them called the kids because there's something very childlike about their affect. Fierce children would be one way of describing them. The way they come on at times. I don't know of any official nomenclature. I know extraterrestrial biological entity E was a type of nomenclature used at one point.

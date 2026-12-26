@@ -1735,7 +1735,7 @@ Well, see, for the whole state to kill a person is just group killing. Group kil
 No, there's killing. No, there's kill. No, there dear, there is murder, and then there is killing. You might say the state is killing, ah, but you wouldn't say that the state is murdering.
 
 [02:26:25] Caller 15:  
-I would. I would say that the state is, is committing a murder, and that makes everybody who is participating in the state's murder
+I would. I would say that the state is committing a murder, and that makes everybody who is participating in the state's murder
 
 [02:26:33] Art Bell:  
 Guilty.

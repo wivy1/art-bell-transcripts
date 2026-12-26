@@ -47,7 +47,7 @@ That's an excellent question. You know, I ask myself that question every day.
 Well, it it's a is a good question and it deserves a good answer. In other words, are you as convinced today as you have been, or how's it gone? In fact, that's a better question. Over the 35 years, there've been I'm sure peaks and valleys in your own personal doubts and hopes and what you think is.
 
 [00:10:49] David M. Jacobs:  
-Well, there has been in terms of my personal opinion about this subject. I tend to, you know, everybody these days is is a skeptic or a debunker or good on UFOs and bad on abductions or whatever, and if I stay away from abductees for a long period of time, I begin to think, well, you know, maybe I should, maybe I was been barking up the wrong tree. Maybe my life has been totally wasted. For example, but these thoughts kind of come into me, and then I get back to the data, I get back to abductees, and I get back to testimony, and I think, no, no, no, no, no, I did the right thing, as far as I'm concerned. There's, I, I'm always have doubts, of course, but the evidence just overwhelms it. So every time I go back to it, so, so I'm pretty much, as I said for the Threat, it's a downright embarrassing book, and I am embarrassed by it, but at the same time, I'm really quite confident.
+Well, there has been in terms of my personal opinion about this subject. I tend to, you know, everybody these days is a skeptic or a debunker or good on UFOs and bad on abductions or whatever, and if I stay away from abductees for a long period of time, I begin to think, well, you know, maybe I should, maybe I was been barking up the wrong tree. Maybe my life has been totally wasted. For example, but these thoughts kind of come into me, and then I get back to the data, I get back to abductees, and I get back to testimony, and I think, no, no, no, no, no, I did the right thing, as far as I'm concerned. There's, I, I'm always have doubts, of course, but the evidence just overwhelms it. So every time I go back to it, so, so I'm pretty much, as I said for the Threat, it's a downright embarrassing book, and I am embarrassed by it, but at the same time, I'm really quite confident.
 
 [00:11:59] Art Bell:  
 Why you? Why are you embarrassed by it?
@@ -371,7 +371,7 @@ Well, we don't know that exactly. We just don't know why it's not completely ran
 It could just be genetic follow up.
 
 [00:47:11] David M. Jacobs:  
-It could be that. It could be that. But I think there might be a little bit more more to it, but the point is though that that in some towns which are more isolated, for example in Brazil or whatever, there'll be a lot of UFO activity and people will start saying that there's a lot of UFOs in this town in the middle of nowhere, you know. And what has happened? My guess is, and once again, I'm speculating here, but I think I'm I might be right about this. I don't know, but is that if the abduction phenomenon is is intergenerational, what happens is the people who grow up in this town tend to marry into each other. They marry people down the block, and they, you know, and then they and everybody eventually becomes sort of semi-related; they're cousins and this and that, and they have large, large, large extended families. And you get a very rapid growth of abduction activity in that town, and abductees tend to see UFOs in extremely high numbers compared to non-abductees, right? And so that's where you get these little hot spots in the middle of nowhere that makes no sense otherwise.
+It could be that. It could be that. But I think there might be a little bit more more to it, but the point is though that that in some towns which are more isolated, for example in Brazil or whatever, there'll be a lot of UFO activity and people will start saying that there's a lot of UFOs in this town in the middle of nowhere, you know. And what has happened? My guess is, and once again, I'm speculating here, but I think I'm I might be right about this. I don't know, but is that if the abduction phenomenon is intergenerational, what happens is the people who grow up in this town tend to marry into each other. They marry people down the block, and they, you know, and then they and everybody eventually becomes sort of semi-related; they're cousins and this and that, and they have large, large, large extended families. And you get a very rapid growth of abduction activity in that town, and abductees tend to see UFOs in extremely high numbers compared to non-abductees, right? And so that's where you get these little hot spots in the middle of nowhere that makes no sense otherwise.
 
 [00:48:29] Art Bell:  
 Ah, okay. Well, preparation. Are we talking about something that you believe is a many generations long project before culmination? Is there a culmination to all of this?
@@ -485,7 +485,7 @@ And it's hard to build a society from what you see inside a hospital, you know, 
 So in such a society, there would be no secrets.
 
 [00:58:21] David M. Jacobs:  
-There would yeah. It depends on the degree of telepathy and how open the society is. But certainly the whole concept of secrecy and privacy would be extremely different than the kind that society we have, and the group ethic is is all important. And when we take a look at these aliens or of any sort, they all pretty much look alike, you know. They and they act alike, and they pretty much think alike. And you don't see rebels and that sort of stuff.
+There would yeah. It depends on the degree of telepathy and how open the society is. But certainly the whole concept of secrecy and privacy would be extremely different than the kind that society we have, and the group ethic is all important. And when we take a look at these aliens or of any sort, they all pretty much look alike, you know. They and they act alike, and they pretty much think alike. And you don't see rebels and that sort of stuff.
 
 [00:58:51] Art Bell:  
 You know, it starts to sound an awful lot like communism.
@@ -761,7 +761,7 @@ Well, I'm waiting for other people to come forward and sort of verify and valida
 You're really interesting to listen to. I mean, on the one hand, very self-deprecating all the time. Here, I'm crazy. Not I'm crazy. It's crazy. It's crazier to say this, but you obviously firmly believe it.
 
 [01:31:07] David M. Jacobs:  
-Well, I do, and I think that that I let's put it this way: I'm persuaded by the evidence. I think that the evidence is is fairly strong, and for what I found, and I haven't found anything to go back on. In other words, in Secret Life, which came out in 1992, it's been 9 years since that book came out. We've learned an awful lot since that book came out, and I look at that book and I say, you know, that's a pretty good book. There's a few things I changed in that book, but not much else. In other words, my own research and the research of others has not found much of anything that would take that book in a very different direction.
+Well, I do, and I think that that I let's put it this way: I'm persuaded by the evidence. I think that the evidence is fairly strong, and for what I found, and I haven't found anything to go back on. In other words, in Secret Life, which came out in 1992, it's been 9 years since that book came out. We've learned an awful lot since that book came out, and I look at that book and I say, you know, that's a pretty good book. There's a few things I changed in that book, but not much else. In other words, my own research and the research of others has not found much of anything that would take that book in a very different direction.
 
 [01:31:47] Art Bell:  
 In other words, it's held up what you thought and wrote about then holds up today.
@@ -1172,7 +1172,7 @@ Well, that's the societal, the whole general thing about it. But for individuals
 That's the only thing you can do.
 
 [02:02:08] David M. Jacobs:  
-Right. My responsibility is is to help them as much as possible. That's first and foremost, and if I get to the point where they get sick of it and they don't ever want to see me again, I figure that's great. That's exactly what I want.
+Right. My responsibility is to help them as much as possible. That's first and foremost, and if I get to the point where they get sick of it and they don't ever want to see me again, I figure that's great. That's exactly what I want.
 
 [02:02:22] Art Bell:  
 All right, west of the Rockies, you're on the air with Professor Jacobs.

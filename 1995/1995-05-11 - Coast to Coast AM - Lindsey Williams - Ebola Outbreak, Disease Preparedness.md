@@ -251,7 +251,7 @@ Well, quarantining Africans, Zaires, is quite a different story too. Now you mus
 Right.
 
 [00:28:17] Lindsey Williams:  
-We're dealing with - you see, I was a pastor for many years prior to becoming an author, and I heard many stories from the missionaries of what the African people are like. I mean, they walk by foot. They walk at night. They can disappear into the woodwork. They can go into the jungle. To quarantine a country of 6 million people is is really a joke because these people don't do like we do. Whereby, if you don't, if you want people to stay inside of a city, you just block off all the roads going out of the city. No, it doesn't quite work that way in Africa. We're dealing with another culture.
+We're dealing with - you see, I was a pastor for many years prior to becoming an author, and I heard many stories from the missionaries of what the African people are like. I mean, they walk by foot. They walk at night. They can disappear into the woodwork. They can go into the jungle. To quarantine a country of 6 million people is really a joke because these people don't do like we do. Whereby, if you don't, if you want people to stay inside of a city, you just block off all the roads going out of the city. No, it doesn't quite work that way in Africa. We're dealing with another culture.
 
 And also the question was raised on the talk show this morning. You remember when Desert Storm took place and our troops arrived on the beach?
 

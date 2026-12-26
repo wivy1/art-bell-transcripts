@@ -390,7 +390,7 @@ I'm sorry, but
 The... it doesn't matter. The contention was, the fact was, that as you crossed the Atlantic Ocean in an airplane, there comes a point, or did then, when a little light would come on on the control panel, indicating you had gone past the point of no return. In other words, no matter what happened, no matter what you did, you do not have enough fuel to return to your base. You must go forward or go down. Now, have we, in your opinion, past the point of no return with regard to the circle you spoke of?
 
 [00:55:35] Robert Morning Sky:  
-Oh, absolutely. We're in the final descent stage, and we need to decide where we're going to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the point of no return that analogy absolutely is is correct.
+Oh, absolutely. We're in the final descent stage, and we need to decide where we're going to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the point of no return that analogy absolutely is correct.
 
 We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this madness that we are responsible for to continue, or for the sake of our children and our grandchildren, make some changes for their sake.
 
@@ -465,7 +465,7 @@ That's correct.
 And is that how you read them, or is there a deeper?
 
 [01:11:19] Robert Morning Sky:  
-Oh no, no. I would suggest that, that is my initial inclination, and that is perhaps as blatant as some of these signs get. Certainly, the Mandelbrot set, that fractal set, crop circle is is incredible. But in the most basic of the primitive societies, the savage societies, I love that word savage. These symbols are replete, and you have the open circles with the line. And I am going to suggest that you're absolutely correct that there is a femininity assigned to some crop circles and a masculinity assigned to others.
+Oh no, no. I would suggest that, that is my initial inclination, and that is perhaps as blatant as some of these signs get. Certainly, the Mandelbrot set, that fractal set, crop circle is incredible. But in the most basic of the primitive societies, the savage societies, I love that word savage. These symbols are replete, and you have the open circles with the line. And I am going to suggest that you're absolutely correct that there is a femininity assigned to some crop circles and a masculinity assigned to others.
 
 And again, my mind races back to the Faxer, and I'm sure he's not going to like that, but I believe that those which have feminine marks certainly have a message or lean towards giving or passing on and a feeling information to the female females of our world, and then the reverse, which is male symbols, are assigned for the males of our planet.
 
@@ -476,7 +476,7 @@ Well, a contemporary ism here. In order to understand the life of Mother Earth o
 I would suggest that it is probably easier to get in touch with a female essence if you are in touch with your own female essence. I mean, if we apply that to male female relationships within human beings, I would suggest that the man who has or is in touch with his own femininity is more likely to more quickly or more readily have a relationship with a female. Though it's not necessary, it certainly gives you an advantage.
 
 [01:13:16] Art Bell:  
-And well, is, is femininity even the right term? Maybe just not in intuition or the intuitive ability.
+And well, is femininity even the right term? Maybe just not in intuition or the intuitive ability.
 
 [01:13:24] Robert Morning Sky:  
 That's... I really, I think you're correct. I think that's true. I really have a tough time with the labels male, female, femininity, and certainly passive and aggressive, the intuitive and and the logical, those kind of things. I think are appropriate. So I do agree with that. Yes.

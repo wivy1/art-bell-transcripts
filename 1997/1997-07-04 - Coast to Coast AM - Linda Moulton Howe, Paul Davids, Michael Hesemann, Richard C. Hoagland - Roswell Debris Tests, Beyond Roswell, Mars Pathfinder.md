@@ -176,7 +176,7 @@ Yes.
 And the trail leading to where it came from is on the way to being.
 
 [00:24:09] Paul Davids:  
-Well, yeah, yeah. I mean, they're you know the person who has provided the piece for scientific, who got it out there for the scientific analysis is is privy to the origins of the piece. And. And
+Well, yeah, yeah. I mean, they're you know the person who has provided the piece for scientific, who got it out there for the scientific analysis is privy to the origins of the piece. And. And
 
 [00:24:25] Art Bell:  
 It involves a retired military person.

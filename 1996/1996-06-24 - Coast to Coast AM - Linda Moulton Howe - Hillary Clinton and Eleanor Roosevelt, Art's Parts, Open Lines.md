@@ -2667,7 +2667,7 @@ Hey. Hey. Carmel Stock in California.
 All right.
 
 [02:15:49] Caller 49:  
-Hey, you do sound a lot different on the phone as a trip. So, but I was wondering, is is Bob Crane still selling those cordless phones, or those gone?
+Hey, you do sound a lot different on the phone as a trip. So, but I was wondering, is Bob Crane still selling those cordless phones, or those gone?
 
 [02:15:57] Art Bell:  
 Mm. He's still got them, but not for much longer. Stock on these is almost gone.

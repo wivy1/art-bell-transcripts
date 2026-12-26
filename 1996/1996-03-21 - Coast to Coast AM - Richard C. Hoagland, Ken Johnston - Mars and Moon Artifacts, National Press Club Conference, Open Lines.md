@@ -2816,7 +2816,7 @@ Well, a lot of drugs are very evil, sir.
 No, we approach them evilly. No, we approach them evilly.
 
 [03:24:42] Art Bell:  
-We don't have a context for them. I don't care whether you want to attribute the evil part of it to that which is within us that causes us to use them, but as substances, their use is is evil. No,
+We don't have a context for them. I don't care whether you want to attribute the evil part of it to that which is within us that causes us to use them, but as substances, their use is evil. No,
 
 [03:24:57] Caller 31 (Amson):  
 Now you have drugs every day. I'm

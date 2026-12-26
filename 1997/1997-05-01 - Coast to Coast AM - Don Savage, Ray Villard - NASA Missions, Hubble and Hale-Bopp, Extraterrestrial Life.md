@@ -278,7 +278,7 @@ Yes, we're in very good shape. All the instruments, electronics are working well
 Well, we're all looking forward to that. A lot of people feel that NASA at its beginnings is not the NASA NASA of today. That in the beginning of the very beginnings of NASA, there was a lot more openness than there is today. For example, with regard to the photographs that come in, at one time they used to come in in real time. And now I refer to photography or imaging coming back from the shuttle or from our probes. And these days, we hear stories that there is a proprietary period of time. For example, with probes that are sent out, where scientists are able to view this and have the data all to themselves for some period of time, six months or whatever, before it's released to the public. Is that a change?
 
 [00:31:32] Don Savage:  
-Well, let me start with that, and then Ray can also talk about how how that works on Hubble. But in fact, proprietary periods have been around for a long time. But specifically for the images, there there is a difference. I guess in the last six or seven years, roughly, I don't know exactly how long. But in the past, most of the imaging instruments have been what we call facility instruments, which are they were provided by like the Jet Propulsion Laboratory or one of the other NASA centers. So they were not provided by a principal investigator, or we call them PI, which is a scientist from. instance, Arizona State or Stanford or other institutions that propose to put their instrument on a particular spacecraft because they want to study, you know, gamma rays or the magnetic field around Saturn, something like that. They would propose an instrument. They would build. They would fund that instrument out of the grants and put together a team and do do all the work. So that's why you'd have a proprietary period. Okay,
+Well, let me start with that, and then Ray can also talk about how how that works on Hubble. But in fact, proprietary periods have been around for a long time. But specifically for the images, there there is a difference. I guess in the last six or seven years, roughly, I don't know exactly how long. But in the past, most of the imaging instruments have been what we call facility instruments, which are they were provided by like the Jet Propulsion Laboratory or one of the other NASA centers. So they were not provided by a principal investigator, or we call them PI, which is a scientist from. instance, Arizona State or Stanford or other institutions that propose to put their instrument on a particular spacecraft because they want to study, you know, gamma rays or the magnetic field around Saturn, something like that. They would propose an instrument. They would build. They would fund that instrument out of the grants and put together a team and do all the work. So that's why you'd have a proprietary period. Okay,
 
 [00:32:45] Art Bell:  
 But that that still is when you're talking talking about grants. That's public money, yes.
@@ -296,7 +296,7 @@ To study a particular problem.
 Yes, oh, I do understand.
 
 [00:33:21] Don Savage:  
-To have the first crack at looking at this data and publishing a paper before someone else can just can can grab the stuff and publish something that they have toiled their entire life to do. That in other words, it's a brief period of time, and then all of that that data is is available to the scientific community worldwide, and the raw data. Anyone, it's in the data archives for anyone that you know has an interest in that
+To have the first crack at looking at this data and publishing a paper before someone else can just can can grab the stuff and publish something that they have toiled their entire life to do. That in other words, it's a brief period of time, and then all of that that data is available to the scientific community worldwide, and the raw data. Anyone, it's in the data archives for anyone that you know has an interest in that
 
 [00:33:52] Art Bell:  
 To go research it. Okay, but Don, from a public relations point of view, do you understand the public's complaint that that is grant money that goes to those scientists, public money? You are a public organization, and the public, you know, is going to be suspicious of these six month to one year periods of exclusivity when they don't get to see the images. I mean, do you understand why the public has questions about that?
@@ -575,7 +575,7 @@ How far?
 Well, that depending on the actual expansion rate of the universe, that could be about twelve or thirteen billion light years. Okay,
 
 [01:19:33] Don Savage:  
-And there is some controversy, I might add, about just how old the universe is, and Hubble is is helping to try to resolve that. And we hope in a few years maybe we will have a pretty good answer. Is the universe you know 8 billion years old? Is it twelve? Is it fifteen? So you know that's that bears on your question. In fact,
+And there is some controversy, I might add, about just how old the universe is, and Hubble is helping to try to resolve that. And we hope in a few years maybe we will have a pretty good answer. Is the universe you know 8 billion years old? Is it twelve? Is it fifteen? So you know that's that bears on your question. In fact,
 
 [01:19:53] Art Bell:  
 All right, my question continues in this way. What is NASA doing to test challenges to the Big Bang? For example, Markarian two hundred five is a high redshift quasar with an apparent luminous bridge to a low redshift galaxy, and has the potential to falsely even the basic idea that the universe is expanding. Why is that luminous bridge not yet inspected with the Hubble telescope to determine?
@@ -737,7 +737,7 @@ So what we're doing is working using the partnerships with Air Force, with a num
 Don, if something like Shoemaker Levy nine had been headed at Earth instead of Jupiter, could we have stopped it? Do we have that technology now?
 
 [01:47:24] Don Savage:  
-Well, I think that we possibly do. The question of whether we would be able to or not is is difficult to answer because something like Shoemaker-Levy, of course, being broken into so many pieces makes it extremely troublesome. Because it's you know they were hitting Jupiter every you know a couple of them every day for a period of a week.
+Well, I think that we possibly do. The question of whether we would be able to or not is difficult to answer because something like Shoemaker-Levy, of course, being broken into so many pieces makes it extremely troublesome. Because it's you know they were hitting Jupiter every you know a couple of them every day for a period of a week.
 
 [01:47:46] Art Bell:  
 Yes.
@@ -776,7 +776,7 @@ Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely agai
 Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
 
 [01:53:16] Ray Villard:  
-Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
+Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
 
 [01:53:57] Art Bell:  
 Understand?

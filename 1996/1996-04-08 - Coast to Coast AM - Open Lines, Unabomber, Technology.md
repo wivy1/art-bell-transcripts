@@ -2290,7 +2290,7 @@ If you want to, just an example.
 If you want to,
 
 [02:18:02] Art Bell:  
-Right. Well, well, do do people generally take the easy path or the hard path? Which path is more likely?
+Right. Well, well, do people generally take the easy path or the hard path? Which path is more likely?
 
 [02:18:11] Caller 29:  
 Well, the easy one.

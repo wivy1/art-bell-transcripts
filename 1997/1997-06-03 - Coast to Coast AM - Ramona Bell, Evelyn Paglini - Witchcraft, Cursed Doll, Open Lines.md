@@ -1085,7 +1085,7 @@ I guess commercials
 good.
 
 [01:35:18] Art Bell:  
-Yeah. Everybody says that. Not only do do they say that, but they say they think it's a plot that that we somehow faded out at the most interesting parts. I get a lot of letters like that.
+Yeah. Everybody says that. Not only do they say that, but they say they think it's a plot that that we somehow faded out at the most interesting parts. I get a lot of letters like that.
 
 [01:35:29] Caller 9:  
 Yeah, it does. It really does. Every once in a while, it's taken me three weeks to get this number so that I could call.

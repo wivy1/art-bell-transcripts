@@ -533,7 +533,7 @@ I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for 
 Lori, where will be will there be a safe place?
 
 [00:51:08] Lori Toye:  
-Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
+Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be part of the spiritual awakening that is prophesied during the golden age. So their purpose is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:52:34] Art Bell:  
 Okay. I begin to have a hard time grasping why the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
@@ -1256,7 +1256,7 @@ Ted Daniels is doing that work.
 Really?
 
 [01:36:02] Lori Toye:  
-Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of as much information as possible. I think that you're speaking about something that is is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
+Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of as much information as possible. I think that you're speaking about something that is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
 
 [01:36:33] Art Bell:  
 That's what I would like.
@@ -2066,7 +2066,7 @@ Yes, sir.
 And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about two and a half hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
 
 [02:27:07] Lori Toye:  
-Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is is flooded over during the times of changes and so is Montreal, and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
+Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is flooded over during the times of changes and so is Montreal, and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
 
 [02:28:08] Caller 19:  
 Yeah, I realize that the climactic change and everything else, but I'm sitting here at 263 feet above Lake Huron and I can't seem to imagine that coming up that high is just incredible.
@@ -2231,7 +2231,7 @@ Definitely consider New Mexico, and I would tend more towards the Albuquerque si
 What about Santa Fe?
 
 [02:32:56] Lori Toye:  
-Santa Fe is is not in the vortex area; it's just north of it. But all that I have seen in respect to the maps is that Santa Fe does exist after the times of changes.
+Santa Fe is not in the vortex area; it's just north of it. But all that I have seen in respect to the maps is that Santa Fe does exist after the times of changes.
 
 [02:33:08] Caller 22:  
 And what about El Paso, Texas, right on the border of Mexico?

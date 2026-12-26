@@ -1420,7 +1420,7 @@ No, I don't.
 [02:12:30] Caller 20:  
 Okay.
 
-Well, now in relation to the Unabomber, obviously, I mean, I've faxed you before about this a number of times. I think the guy is is kind of insane because of his violent tendencies, but I think the revulsion that he has for modern techno society is pretty genuine.
+Well, now in relation to the Unabomber, obviously, I mean, I've faxed you before about this a number of times. I think the guy is kind of insane because of his violent tendencies, but I think the revulsion that he has for modern techno society is pretty genuine.
 
 And I have a lot of neighbors. I'm living in Madison, but I have a farm 100 miles from here, and all my neighbors up there are Amish. And Art, you can't believe what a pleasant lifestyle they have. I mean, they don't agree with any technology, and they have no crime, and no violence, and no divorce, and no abortions. And I mean, you can look at their lifestyle from one end to the other and see nothing but a serene, yeah, but spiritual life. Yeah, but I'm not saying we all need to be Amish, Art, but I'm saying no. Look,
 
@@ -2134,7 +2134,7 @@ Yeah, you know it's amazing. All these, these federal agents taking oath to upho
 Listen, you know the terrible predicament our president is in. What do you think he will do?
 
 [03:15:59] Caller 28:  
-Over the base or over Pakistan? I think Pakistan is, is the more, more dangerous.
+Over the base or over Pakistan? I think Pakistan is the more, more dangerous.
 
 [03:16:04] Art Bell:  
 Well, you're right. Actually, it's the same kind of decision in a lot of ways. No matter which way you go, your goose is cooked.
@@ -2906,7 +2906,7 @@ Good morning, Art. This is the Bob in Las Vegas.
 Bob in Las Vegas.
 
 [03:51:00] Caller 39 (Bob):  
-I've been pins and needles here all night. Did did the poor cat get to eat the tuna that you left there to catch him?
+I've been pins and needles here all night. Did the poor cat get to eat the tuna that you left there to catch him?
 
 [03:51:11] Art Bell:  
 No, you know what happened? Just before I could get the cat, a big dog ate it.

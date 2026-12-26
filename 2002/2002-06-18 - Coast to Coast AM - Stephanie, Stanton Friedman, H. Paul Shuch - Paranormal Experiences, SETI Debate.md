@@ -2084,7 +2084,7 @@ Even, or even the son of a bush.
 Well, I, I... I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
-Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
+Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
 
 [02:21:58] Stanton Friedman:  
 Yeah, I agree. Interesting speculation. I am not with Steve when it comes to the notion that the government's got free energy technology and a whole bunch of other things that they're covering up.

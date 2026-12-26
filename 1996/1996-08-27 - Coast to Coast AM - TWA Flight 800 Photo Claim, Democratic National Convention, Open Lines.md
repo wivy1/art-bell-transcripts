@@ -2948,7 +2948,7 @@ Yeah.
 There's compassion in my heart. McDonnell Douglas, they do wonderful things for us. They give us airplanes that we can fly in. They give the military airplanes to defend our nation with. And they, they, I have compassion for them.
 
 [03:16:42] Caller 49:  
-Yes, but the nation is is in bad shape because of the wealth all belongs to a few people.
+Yes, but the nation is in bad shape because of the wealth all belongs to a few people.
 
 [03:16:48] Art Bell:  
 It does,

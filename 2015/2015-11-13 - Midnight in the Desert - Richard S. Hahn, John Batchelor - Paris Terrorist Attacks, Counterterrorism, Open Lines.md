@@ -521,7 +521,7 @@ Well, that's exactly why I did a show recently on global thermonuclear warfare, 
 Our Pentagon now. I did a report last week with Josh Rogin of Bloomberg View. I was a young correspondent, great sources, works in intelligence. There was a conference recently in Washington, attended by Secretary Carter and some very big brains at the DOD. They have a concept that is in the think tank part of the DOD. It's called third offset. Third offset. The first two offsets were in the 20th century, and they describe how America's technology upped the game, so we overwhelmed our adversaries. They're now talking about the third offset because they're anticipating that the Chinese and the Russians have caught us, and they have area-denial weapons and ability to fight in air, land, sea, and low Earth orbit. So we need a leap, and they can't describe what it is. It's some leap into the future. I think that that is probably what the Pentagon is also thinking about in combating the jihadists, a third offset, some magical way of defeating the enemy, knowing they're coming for us. I don't believe it. I think it's a sales device in Washington right now. You cannot beat an idea that means to destroy itself and you with it. You can't beat that. You have to kill it.
 
 [00:57:23] Art Bell:  
-Yeah, there we absolutely agree. Anything willing to give its life to take another is is going to nearly always succeed. And
+Yeah, there we absolutely agree. Anything willing to give its life to take another is going to nearly always succeed. And
 
 [00:57:33] John Batchelor:  
 Therefore there's this, and this is not acceptable in conversation in the U.S. We need allies who live there, and the first ally, the important ally, is Moscow. We need it.
@@ -1736,7 +1736,7 @@ I know it's political. Look, the whole thing is idiotic. If you look around, ind
 Well, getting back, and that's true. And getting back, but
 
 [02:21:23] Art Bell:  
-But wait, one more thing. Even more important than any of that is the record of people who are who have received instruction and received carry permits is is very very exemplary.
+But wait, one more thing. Even more important than any of that is the record of people who are who have received instruction and received carry permits is very very exemplary.
 
 [02:21:36] Caller 26:  
 Yeah, from what I've heard, yes.

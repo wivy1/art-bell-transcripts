@@ -56,7 +56,7 @@ They involved everything. They involved boxes in the sky that looked down and th
 Right, and and so I guess that brings us to at some point, you got converted from that sort of intelligence work to what we know as and will explain in a moment, a remote viewing. How in the world can you talk about how that project got started-the genesis of it?
 
 [00:08:19] Edward A. Dames:  
-Yes, I can in both a general and a specific way, but the specifics aren't aren't that interesting. Essentially, the CIA and the Army saw some promise in using naturally gifted psychics to explore remotely-that is, at a distance-foreign intelligence problems. And an experiment was begun at Stanford Research Institute in the late 1970s under the auspices of Dr. Harold Puthoff and the Remote Viewing Laboratory there to take a look at the performance of some of these natural psychics. And it was deemed by the CIA and later by the Army that there was something worthy of being looked at, so money was thrown at that-a few million dollars a year, actually a couple of million dollars a year for the first several years. And what we were looking for was one, proof that the capability existed, and two, validation that it could be useful against in intelligence operations. And that's essentially where the money began to flow.
+Yes, I can in both a general and a specific way, but the specifics aren't that interesting. Essentially, the CIA and the Army saw some promise in using naturally gifted psychics to explore remotely-that is, at a distance-foreign intelligence problems. And an experiment was begun at Stanford Research Institute in the late 1970s under the auspices of Dr. Harold Puthoff and the Remote Viewing Laboratory there to take a look at the performance of some of these natural psychics. And it was deemed by the CIA and later by the Army that there was something worthy of being looked at, so money was thrown at that-a few million dollars a year, actually a couple of million dollars a year for the first several years. And what we were looking for was one, proof that the capability existed, and two, validation that it could be useful against in intelligence operations. And that's essentially where the money began to flow.
 
 [00:09:29] Art Bell:  
 All right, I saw Stansfield Turner, former CIA head, affirm on a videotape that you sent. It was a Seattle story, I think. He affirmed, "Yes, this works." Yes, he said. We had one psychic, for example, that described specific military installations inside the Soviet Union, information that turned out to be in detail correct. So, so he said it works. And then there was the head of the Navy, at the time they interviewed as well, and he said, "Yes, there is such an operation underway. No, I won't talk about it, and I can't talk about it." So everybody way up is affirming that all this went on, but they still won't talk about it, will they?
@@ -406,7 +406,7 @@ And but their story is very interesting, and I think I'll illustrate it with a s
 Really?
 
 [00:48:00] Edward A. Dames:  
-Yes, I like that. Yeah, it's about eleven or twelve years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien, must be right. Automatically,
+Yes, I like that. Yeah, it's about eleven or twelve years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien, must be right. Automatically,
 
 [00:49:25] Unknown Speaker 1:  
 Sure.
@@ -438,7 +438,7 @@ This Spinning, this vortex, and the angle of the vortex is very important to thi
 Wow! And that's where my parts came from.
 
 [00:52:00] Edward A. Dames:  
-It would appear that your parts fit a class of objects that we and my company know to be those things. Yes. Time travel, by the way, is is quite a real thing out there in the cosmos, as far as we're concerned. You know, having had about 15 years of experience looking at things for NASA and NORAD that they don't talk about vehicles, races that use time travel and teleportation, they need time standards, as you know, if you're traveling along a gravity wave or along a gravity surface, and you pop in somewhere, you need to know not only where you are, but what time it is. So pulsars and things similar to pulsars are are used to to as a galactic time standard, if you will, to know when you are rather than just where you are. In addition to where you are, crop circles, for instance, are specifically used for on the ground registration marks. The crop circles that we talk about they're so enigmatic to most people. For us in the in PSI TECH, we know what they are. They're purposely put in perishable media, ephemeral media to last only one day, so that you know on the ground, right there in a local environment, a tactical environment, if you will, what day it is.
+It would appear that your parts fit a class of objects that we and my company know to be those things. Yes. Time travel, by the way, is quite a real thing out there in the cosmos, as far as we're concerned. You know, having had about 15 years of experience looking at things for NASA and NORAD that they don't talk about vehicles, races that use time travel and teleportation, they need time standards, as you know, if you're traveling along a gravity wave or along a gravity surface, and you pop in somewhere, you need to know not only where you are, but what time it is. So pulsars and things similar to pulsars are are used to to as a galactic time standard, if you will, to know when you are rather than just where you are. In addition to where you are, crop circles, for instance, are specifically used for on the ground registration marks. The crop circles that we talk about they're so enigmatic to most people. For us in the in PSI TECH, we know what they are. They're purposely put in perishable media, ephemeral media to last only one day, so that you know on the ground, right there in a local environment, a tactical environment, if you will, what day it is.
 
 So that when you transit time again and you see that specific crop circle that's in a registration book of some type, you know what day you are in.
 
@@ -676,7 +676,7 @@ Not sure. Just storms, vicious storms, and chaos. I would not take too much of a
 Key phrase is chaos. Then.
 
 [01:18:12] Edward A. Dames:  
-Key phrase is survival. We need to be able to plan for survival. Food growing food the way we do now is is not survival oriented anymore.
+Key phrase is survival. We need to be able to plan for survival. Food growing food the way we do now is not survival oriented anymore.
 
 [01:18:22] Art Bell:  
 So rather than worrying about storing food up and having a big cache of food, as people would be tempted to do, you're more inclined to advise people to devise devise safe and new ways to grow that food because you're going to have to last a long time.
@@ -918,7 +918,7 @@ All I can say. Watch Mars.
 We'll watch Mars. All right. I do have some really interesting questions for somebody like you. One of them is, do you have anything to say about the nature of our soul? He who looks at the kinds of things you look at might be able to answer that question. Do we, as humans, have a soul? Do we have something that lives past the physical life? Do you believe?
 
 [01:39:51] Edward A. Dames:  
-Yes, that that field these days, the buzzword is is continuity of consciousness.
+Yes, that that field these days, the buzzword is continuity of consciousness.
 
 [01:39:58] Art Bell:  
 Yes,
@@ -1044,7 +1044,7 @@ You're thinking of the KT.
 KT event, yes.
 
 [01:46:55] Edward A. Dames:  
-Event, yes. It looks as if the KT event did did kill off the dinosaurs or possibly lots of things during the Jurassic. But it did something else too that's very interesting. It appears to have sideswiped Mars to the point where it really disabled the atmosphere and sort of set into motion a dynamic, which robbed Mars of its atmosphere.
+Event, yes. It looks as if the KT event did kill off the dinosaurs or possibly lots of things during the Jurassic. But it did something else too that's very interesting. It appears to have sideswiped Mars to the point where it really disabled the atmosphere and sort of set into motion a dynamic, which robbed Mars of its atmosphere.
 
 [01:47:23] Art Bell:  
 There is thought to be, and I had a physicist on the show last night. I know you heard

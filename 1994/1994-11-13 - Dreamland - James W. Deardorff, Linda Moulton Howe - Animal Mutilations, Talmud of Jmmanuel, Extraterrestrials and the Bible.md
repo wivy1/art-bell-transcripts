@@ -688,7 +688,7 @@ I've been listening to some of the comments made by Jim Deardorff.
 Yes.
 
 [00:53:40] Caller 1 (Emily):  
-Huh. I, I need to mention or preface that I am a parapsychologist, a ufologist, and a contactee, and I do need to say that his research, in my estimation, is is not foreign to me. I really accept the fact that Jesus is an alien. In fact, I would go so far as to say that Mother Mary may have been a abductee who may have been implanted with a-
+Huh. I, I need to mention or preface that I am a parapsychologist, a ufologist, and a contactee, and I do need to say that his research, in my estimation, is not foreign to me. I really accept the fact that Jesus is an alien. In fact, I would go so far as to say that Mother Mary may have been a abductee who may have been implanted with a-
 
 [00:54:21] Art Bell:  
 Listen. Even even abductees have to turn their radios off when they get on the air. So.

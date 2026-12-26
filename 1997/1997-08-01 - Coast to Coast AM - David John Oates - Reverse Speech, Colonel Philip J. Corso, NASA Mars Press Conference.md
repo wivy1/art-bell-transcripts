@@ -994,7 +994,7 @@ Oh, absolutely. And it's more than just believing; it's far more than that. This
 Oh, I agree.
 
 [01:17:23] David John Oates:  
-It really is, and I have two emotions running at once. One is just incredible fascination and intrigue, and the other is is just deep anger at the government and the authorities who are not only covering this up but blatantly lying to us and treating these creatures and with just contempt, quite frankly. Based on the reversals I played on your program.
+It really is, and I have two emotions running at once. One is just incredible fascination and intrigue, and the other is just deep anger at the government and the authorities who are not only covering this up but blatantly lying to us and treating these creatures and with just contempt, quite frankly. Based on the reversals I played on your program.
 
 [01:17:48] Art Bell:  
 All right, more Corso.

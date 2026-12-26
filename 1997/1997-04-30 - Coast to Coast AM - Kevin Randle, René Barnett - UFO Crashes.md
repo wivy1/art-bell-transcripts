@@ -143,7 +143,7 @@ René, you you've brought up a million things we could expand on, Kevin. But Ren
 That's tomorrow night.
 
 [00:11:39] Art Bell:  
-Tomorrow night, May first. May first. That's right. And people want to know. Every time I have somebody on, as a matter of fact, you did did a piece on Heaven's Gate Monday.
+Tomorrow night, May first. May first. That's right. And people want to know. Every time I have somebody on, as a matter of fact, you did a piece on Heaven's Gate Monday.
 
 [00:11:49] René Barnett:  
 Yeah.
@@ -272,7 +272,7 @@ To prove the case.
 That's true.
 
 [00:19:17] Kevin Randle:  
-There is no doubt in my mind that bodies were recovered at Roswell. Once we have that in our possession, once we know what's going on based on that, then then subsequent cases are not nearly as important, other than their corroborative value. I think this list is put together much in the same way I put together the chronology for a history of UFO crashes, in that I accepted all the information, looked at all the information, and put it in the book whether I believed it to be accurate or not, because I felt we ought to put that much information out. There's always a possibility I was I had made a mistake. I might think that a case is is a hoax or a misidentification, and in fact be wrong about that. So I thought it sort of using the the Len Stringfield idea that let's put as much information out there as we can, and maybe it'll key a memory or it'll key something from someone else, and we'll put the whole thing together for us.
+There is no doubt in my mind that bodies were recovered at Roswell. Once we have that in our possession, once we know what's going on based on that, then then subsequent cases are not nearly as important, other than their corroborative value. I think this list is put together much in the same way I put together the chronology for a history of UFO crashes, in that I accepted all the information, looked at all the information, and put it in the book whether I believed it to be accurate or not, because I felt we ought to put that much information out. There's always a possibility I was I had made a mistake. I might think that a case is a hoax or a misidentification, and in fact be wrong about that. So I thought it sort of using the the Len Stringfield idea that let's put as much information out there as we can, and maybe it'll key a memory or it'll key something from someone else, and we'll put the whole thing together for us.
 
 [00:20:14] Art Bell:  
 All right. for us. All right. Well, there are two famous now pieces of video. One, the Roswell autopsy, supposed, and the latest being the supposed interrogation of an alien at Area 51, which, by the way, ran on Strange Universe as well. I'm not going to ask you, Renee, because it's just too tempting to try to get to the top ten, and I know you don't want to give them all away because you got a show to do tomorrow night.
@@ -1078,7 +1078,7 @@ With any luck at all.
 All right. Here's a question for you. When talking with someone who has worked at a place like Area 51 or other highly sensitive sites, there seems to be one common thread. The first thing the person says is, "Look, I signed a National Security Act, and I could go to prison for even talking about what I did or saw." Is Kevin aware of anybody, anybody who has ever been put in prison or claims to have been put in prison because they violated that act in relation to UFOs?
 
 [01:39:42] Kevin Randle:  
-No. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's seven years or 10 years or 12 years is is pretty standard, especially with dealing with classified top secret material, because the stuff, frankly, is perishable. I mean, after the argument against, for example, an experimental aircraft crashing at Roswell. What could we possibly be experimenting with in 1947 that is not going to be seriously outclassed by the latest generation of military aircraft?
+No. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's seven years or 10 years or 12 years is pretty standard, especially with dealing with classified top secret material, because the stuff, frankly, is perishable. I mean, after the argument against, for example, an experimental aircraft crashing at Roswell. What could we possibly be experimenting with in 1947 that is not going to be seriously outclassed by the latest generation of military aircraft?
 
 [01:40:40] Art Bell:  
 Well, they claimed it was a balloon train designed to look for Russian nuclear testing.

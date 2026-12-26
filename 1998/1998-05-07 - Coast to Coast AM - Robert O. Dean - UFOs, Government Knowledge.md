@@ -473,7 +473,7 @@ Oh yeah.
 Well, thanks very much, Art.
 
 [00:38:37] Art Bell:  
-All right, thank you and take care. Oh yes, I love it. Night vision is is fun. You know, I thought I was going to buy it because I needed it, you know, for security, that kind of thing. And as I've said many times, it went from that point to when I finally got it. Oh man, this is fun. East of the Rockies, you're on the air.
+All right, thank you and take care. Oh yes, I love it. Night vision is fun. You know, I thought I was going to buy it because I needed it, you know, for security, that kind of thing. And as I've said many times, it went from that point to when I finally got it. Oh man, this is fun. East of the Rockies, you're on the air.
 
 [00:38:57] Caller 5:  
 Hi. Art.

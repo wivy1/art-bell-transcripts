@@ -3054,7 +3054,7 @@ And you know where Point Conception is?
 Sure.
 
 [02:12:39] Caller 44 (Alan):  
-Okay, Point Conception is is called the Western Gate. It's the departing place for souls.
+Okay, Point Conception is called the Western Gate. It's the departing place for souls.
 
 [02:12:46] Art Bell:  
 It is.

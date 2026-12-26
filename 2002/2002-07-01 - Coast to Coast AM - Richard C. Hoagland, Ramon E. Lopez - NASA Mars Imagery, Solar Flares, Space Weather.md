@@ -740,7 +740,7 @@ Jupiter is by far the largest planet, more massive than all of the planets.
 Right.
 
 [00:57:34] Ramon E. Lopez:  
-But still, the sun is is orders of magnitude greater
+But still, the sun is orders of magnitude greater
 
 [00:57:37] Art Bell:  
 Greater

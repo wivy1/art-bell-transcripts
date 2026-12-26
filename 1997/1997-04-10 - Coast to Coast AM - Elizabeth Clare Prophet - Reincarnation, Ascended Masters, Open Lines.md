@@ -110,7 +110,7 @@ It is not endless. We come to this world, and this world is a schoolroom. We lea
 There are a lot of obvious questions about reincarnation, and I guess they're answered by karma. But I've never fully understood them. For example, it seems as though people in this life, a lot of them, the bad guys, get to live long, luxurious, wealthy lives and a lot of poor people who are do-gooders seem to suffer, and they are the poor and the starving all over the world. It just sort of doesn't make sense to me.
 
 [00:12:15] Elizabeth Clare Prophet:  
-Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is is not even the type of people that that most people are on Earth. These these are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
+Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is not even the type of people that that most people are on Earth. These these are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
 
 [00:13:27] Art Bell:  
 Oh,
@@ -143,7 +143,7 @@ That that still is in the minds of adversaries in the United States and througho
 Certainly is. I have written a book myself. You've got a brand new book. I wrote a book, and I'll just briefly tell you about it and see if I can get a comment from you. It's called The Quickening, Elizabeth. And I've spent about thirteen years in this incarnation of this radio show, and during that time, every day, religiously, I study the news. And I have noticed over the last decade or so that events in every single area of human endeavor-social, political, geophysical, economic-every in every endeavor of human activity, events appear to be accelerating at an exponential rate. And I just call it the quickening. It's just a name I gave to it. But it seems to me that we are headed for an event. I am not a prophet, and I don't know what that event would be. But I see us racing toward something At an ever increasing speed. What might that be?
 
 [00:16:36] Elizabeth Clare Prophet:  
-We move in cycles, so we are at the conclusion of the Piscean age. The cycles are approximately 2,150 years. And for instance, during the age of Pisces, we have reincarnated again and again, and some of us have sown well and reaped well, and others of us have gotten into all kinds of different practices in the Middle Ages, of witchcraft, black magic, and so forth. What's happening is when you come to the end of an age, there is a recompense, and all of us who have been in the age of Pisces need to balance the karma we made in that age, the good karma and the bad karma. And if we come out on top with more good karma than bad karma, that's good. But many times, because people do not have real spiritual teachers, they don't have guides, they don't have prophets, and the dark ages descend, the people do not know the way to go. And so we find ourselves making karma when we should be balancing karma. So the karma of the Piscean age has fallen due, and it is accelerated, and it is is coiling down into the physical plane. It started out in the etheric level, then it goes to the mental belts, then it goes to the desire body of the earth, and then it finally hits the earth body itself, and that's when diseases come about, all kinds of wars, all kinds of tornadoes, hurricanes, upheavals, deaths, all kinds of strange things start happening because individual karma is being visited upon each one of us.
+We move in cycles, so we are at the conclusion of the Piscean age. The cycles are approximately 2,150 years. And for instance, during the age of Pisces, we have reincarnated again and again, and some of us have sown well and reaped well, and others of us have gotten into all kinds of different practices in the Middle Ages, of witchcraft, black magic, and so forth. What's happening is when you come to the end of an age, there is a recompense, and all of us who have been in the age of Pisces need to balance the karma we made in that age, the good karma and the bad karma. And if we come out on top with more good karma than bad karma, that's good. But many times, because people do not have real spiritual teachers, they don't have guides, they don't have prophets, and the dark ages descend, the people do not know the way to go. And so we find ourselves making karma when we should be balancing karma. So the karma of the Piscean age has fallen due, and it is accelerated, and it is coiling down into the physical plane. It started out in the etheric level, then it goes to the mental belts, then it goes to the desire body of the earth, and then it finally hits the earth body itself, and that's when diseases come about, all kinds of wars, all kinds of tornadoes, hurricanes, upheavals, deaths, all kinds of strange things start happening because individual karma is being visited upon each one of us.
 
 [00:18:27] Art Bell:  
 Well, that's exactly what I see coming. I've got a kind of a favorite analogy, maybe not a very good one, but I think an accurate one. There was a time in this country when if somebody wanted to rob a little Seven Eleven or a convenience store, you know, they'd go in with a gun and say, "Give me your money," and they'd put it in the bag and back out the door, get in the car and speed away. Today's robbery seems to include going in with a gun, saying "Give me your money," and then, as an afterthought, on the way out, with no regard for life whatsoever, killing the guy behind the counter, then speeding off. In other words, there has been a cheapening of life. It doesn't mean what it once did.
@@ -152,7 +152,7 @@ Well, that's exactly what I see coming. I've got a kind of a favorite analogy, m
 I agree with you, and totally. It's frightening, and I think it starts with mothers going to work, and mothers have to be home with their children. Otherwise, they don't have that nurturing, and that sense of reverence for life.
 
 [00:19:30] Art Bell:  
-In your view, Elizabeth, is there any turning back, or is is our course in this acceleration of events unalterable?
+In your view, Elizabeth, is there any turning back, or is our course in this acceleration of events unalterable?
 
 [00:19:46] Elizabeth Clare Prophet:  
 Did you say unalterable?
@@ -188,7 +188,7 @@ Suicide is not an out, and in reality, those who commit suicide find out very qu
 They don't move.
 
 [00:23:36] Elizabeth Clare Prophet:  
-Yes, they do not have the skill of locomotion. They have a soul, but they no longer have a functioning body. They have a mind, but they cannot use the physical body any longer. So the first thing they find out when they commit suicide is that they can't get anywhere. They're stuck. So whereas this group of individuals thought that they were going somewhere or other to a better place. They did not really know the rule or the law of suicide. Where I've seen it over and over and over again, the person who commits suicide, his astral body, the part of him that is is not physical, simply gets stuck there. So, what I see happening in this house as this event unfolds and takes place is that these individuals woke up to the fact after they committed suicide that they have gotten nowhere, zilch. They're not going anywhere. So now, as they have discovered that suicide is not the answer, they're engaged in arguing, fighting with each other. They're not touching each other, but they are reaching a level of being absolutely furious because they've been duped, and now they can't get back into their bodies. I don't, I don't, I don't believe in Kavorkian or anybody else's reasons for suicide. I think it's really playing with life and death. So what we have here is a group of souls who are stuck.
+Yes, they do not have the skill of locomotion. They have a soul, but they no longer have a functioning body. They have a mind, but they cannot use the physical body any longer. So the first thing they find out when they commit suicide is that they can't get anywhere. They're stuck. So whereas this group of individuals thought that they were going somewhere or other to a better place. They did not really know the rule or the law of suicide. Where I've seen it over and over and over again, the person who commits suicide, his astral body, the part of him that is not physical, simply gets stuck there. So, what I see happening in this house as this event unfolds and takes place is that these individuals woke up to the fact after they committed suicide that they have gotten nowhere, zilch. They're not going anywhere. So now, as they have discovered that suicide is not the answer, they're engaged in arguing, fighting with each other. They're not touching each other, but they are reaching a level of being absolutely furious because they've been duped, and now they can't get back into their bodies. I don't, I don't, I don't believe in Kavorkian or anybody else's reasons for suicide. I think it's really playing with life and death. So what we have here is a group of souls who are stuck.
 
 [00:25:21] Art Bell:  
 They don't reincarnate.
@@ -392,7 +392,7 @@ The violet flame is the flame of the Holy Spirit. It is the color of violet. Man
 Oh yes, auras.
 
 [00:41:09] Elizabeth Clare Prophet:  
-Yes, and so when the aura is is in that level of the violet flame, it's highly attuned to the Holy Spirit.
+Yes, and so when the aura is in that level of the violet flame, it's highly attuned to the Holy Spirit.
 
 [00:41:17] Art Bell:  
 All right, take a good rest. We're at the top of the hour, and we'll be back shortly. And we'll be joined at that time by Los Angeles and San Francisco. My guest is Elizabeth Clare Prophet. It's going to be an interesting morning, so stay right where you are.
@@ -743,7 +743,7 @@ All right, we talked, Elizabeth, about cloning, and you said that a clone may we
 True.
 
 [01:13:38] Art Bell:  
-Therefore, is is science a blessing as well as a great danger for us? Is there a danger in the path we're on right now, scientifically?
+Therefore, is science a blessing as well as a great danger for us? Is there a danger in the path we're on right now, scientifically?
 
 [01:13:51] Elizabeth Clare Prophet:  
 Well, for one thing, we don't know. But what scientists of Atlantis were already cloning before Atlantis sank.
@@ -1616,7 +1616,7 @@ With varying opinions, but none of them said that there was any problem when the
 Well, yes. They. It's again an inner strength.
 
 [02:10:52] Art Bell:  
-So it's not that. But what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't doesn't quite work that way. People just don't walk out when they want to.
+So it's not that. But what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't quite work that way. People just don't walk out when they want to.
 
 [02:11:03] Caller 17:  
 Well, I don't know how many have walked out because we could have stayed for dinner, but these people donate all their services and are some very intelligent

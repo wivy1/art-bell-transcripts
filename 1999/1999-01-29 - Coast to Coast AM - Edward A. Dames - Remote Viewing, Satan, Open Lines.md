@@ -290,7 +290,7 @@ We're going down. Ecologically,
 Yeah, we are. It's just that this is, you know, every day it's being fed to us, a little piece at a time. It just doesn't seem to me you need to be a rocket scientist nor even a remote viewer if you simply stand back and read these stories and look at what's going on in the oceans with our wildlife. It's beginning to move up the chain.
 
 [00:35:49] Edward A. Dames:  
-Yeah, it's a confluence of events now. There's no need to really do any predictive work anymore. It's because it's an in-your-face thing now. And then I've already moved. My company is is almost completely moved.
+Yeah, it's a confluence of events now. There's no need to really do any predictive work anymore. It's because it's an in-your-face thing now. And then I've already moved. My company is almost completely moved.
 
 [00:36:03] Art Bell:  
 Yeah, I'm aware of it.
@@ -608,7 +608,7 @@ Have just taken the photograph of the millennium. It's on my webcam right now. N
 Way, this is not my original Millennium Master costume. That was just a quick throw together. This one is the official Millennium Master costume? I mean, this one's really done up. We took it during this last news break, and I'm going to leave it up there for a while, giving the authorities time to get it. I'm having so much fun with this. All right, back now to a very, very serious topic. In a lot of ways, Satan. Satan is, first of all, I guess I would say this: remote viewing. I believe takes place in the realm. I'm going to have to ask you about this, Ed. But when you remote view anything at all. You are. Where are you? Are you in?
 
 [01:24:00] Edward A. Dames:  
-You're in the unconscious part of mind, and your own unconscious is part of a collective, a universal mind, and that universal mind has access to higher truths and expanded meanings. It may not mean that you can download it because we were limited in terms of our hardware, our bicameral brain, but that's where you're operating, and the technical remote viewing technique, the one that was used to do this study, and the one that was that originated in the military team, 15 years ago, that those techniques provide the rigor and the protocols to accurately download from unconscious data in terms of words and sketches that is is concomitant with those higher truths. So that's why I've stuck with this with remote viewing for so long because I do not trust my own mind, my own decisions, and especially the emotions that are attendant with some of those decisions. Witness the toaster disaster. Well, so this is a way of bypassing that and getting straight to higher truths.
+You're in the unconscious part of mind, and your own unconscious is part of a collective, a universal mind, and that universal mind has access to higher truths and expanded meanings. It may not mean that you can download it because we were limited in terms of our hardware, our bicameral brain, but that's where you're operating, and the technical remote viewing technique, the one that was used to do this study, and the one that was that originated in the military team, 15 years ago, that those techniques provide the rigor and the protocols to accurately download from unconscious data in terms of words and sketches that is concomitant with those higher truths. So that's why I've stuck with this with remote viewing for so long because I do not trust my own mind, my own decisions, and especially the emotions that are attendant with some of those decisions. Witness the toaster disaster. Well, so this is a way of bypassing that and getting straight to higher truths.
 
 [01:25:14] Art Bell:  
 Right, but when you were talking about remote viewing Satan, it occurred to me that instead of being on your turf, you would, in effect, when you remote view, be on his turf.
@@ -854,7 +854,7 @@ The commander-in-chief's goal is to achieve total destruction of mankind, and th
 That's pretty good.
 
 [01:53:32] Edward A. Dames:  
-Because if the fate of these principles is is as outlined, and I don't know that it is, by the way, is as outlined in the world's religions, that is annihilation. Then what I do know is that they are seeking to take as many with them as they can. That is the seed to it. That as many souls are extinguished as possible, men souls. So if they can't rule this world, nobody will. And that's it. It's to prevent the system from harvesting souls. It's like pure spite and hatred. So, if Armageddon is foreordained, and this is really important, if all of this is foreordained, it's going to happen in spite of anything that men do. The number of casualties is not foreordained; otherwise, there would be no true freedom of choice, right?
+Because if the fate of these principles is as outlined, and I don't know that it is, by the way, is as outlined in the world's religions, that is annihilation. Then what I do know is that they are seeking to take as many with them as they can. That is the seed to it. That as many souls are extinguished as possible, men souls. So if they can't rule this world, nobody will. And that's it. It's to prevent the system from harvesting souls. It's like pure spite and hatred. So, if Armageddon is foreordained, and this is really important, if all of this is foreordained, it's going to happen in spite of anything that men do. The number of casualties is not foreordained; otherwise, there would be no true freedom of choice, right?
 
 [01:54:21] Art Bell:  
 That's true.
@@ -1046,7 +1046,7 @@ At the state level who the devil is manipulating like a puppet, and this person 
 Aware of this?
 
 [02:06:02] Edward A. Dames:  
-About a week and a half ago. No, two weeks ago. Two weeks ago, I had to work it a number of times to make sure it was correct. So there'll be this would result in a sympathetic detonation, you know, in Indonesia is 90% Muslim, and the point here, and this individual's mind, and he doesn't realize that it's not his idea. Satan wants to promote an unholy war before the holy war against Israel is is really carried out, because the Muslim people are not united in their hatred against Israel. Allah did not preach hatred. The Prophet did not preach the kind of the hatred that only the extremists. The extremists have to unite the Muslim people in their hatred. That's why I, and this is my term, by the way, I am saying that the devil is promoting an unholy war first to inflame the situation, so that the Muslim peoples become at least reach a threshold amount of hatred, so that the holy war, the other jihad, can be finally mounted against Israel. Otherwise, it will fail.
+About a week and a half ago. No, two weeks ago. Two weeks ago, I had to work it a number of times to make sure it was correct. So there'll be this would result in a sympathetic detonation, you know, in Indonesia is 90% Muslim, and the point here, and this individual's mind, and he doesn't realize that it's not his idea. Satan wants to promote an unholy war before the holy war against Israel is really carried out, because the Muslim people are not united in their hatred against Israel. Allah did not preach hatred. The Prophet did not preach the kind of the hatred that only the extremists. The extremists have to unite the Muslim people in their hatred. That's why I, and this is my term, by the way, I am saying that the devil is promoting an unholy war first to inflame the situation, so that the Muslim peoples become at least reach a threshold amount of hatred, so that the holy war, the other jihad, can be finally mounted against Israel. Otherwise, it will fail.
 
 [02:07:14] Art Bell:  
 All right, hold on. What kind of a brilliant strategy? Hold it right there. We'll be right back. I think this is Coast to Coast AM. I'm Art Bell.
@@ -1643,7 +1643,7 @@ I think it comes down to it's all it's mind choices, and knowledge has a great d
 Right.
 
 [03:33:00] Edward A. Dames:  
-That's how the soul is is built on that kind of character. The bigger the choice, the more the boost. I think.
+That's how the soul is built on that kind of character. The bigger the choice, the more the boost. I think.
 
 [03:33:10] Caller 3:  
 So it's not, again, in your view, it's not necessarily fundamentalist Christianity that would be the winning choice, so to speak.

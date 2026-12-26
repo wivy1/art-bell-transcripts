@@ -374,7 +374,7 @@ Now,
 Vern Atkinson, who is not living anymore, was a hell of a neat guy. It's so funny because he went in the garage and his wife came out and she made him strip naked in the garage and wouldn't let him in the house.
 
 [00:30:14] Art Bell:  
-Now, you know, you're looking back at this, and it's obvious you can laugh. But on the day that it actually happened, did did people at that moment see the really see the humor in this? Or I'm talking about the group that was actually there and had all this stuff falling on them. They probably weren't laughing.
+Now, you know, you're looking back at this, and it's obvious you can laugh. But on the day that it actually happened, did people at that moment see the really see the humor in this? Or I'm talking about the group that was actually there and had all this stuff falling on them. They probably weren't laughing.
 
 [00:30:34] Walt Umenhofer:  
 It wasn't funny at all, and it's absolutely amazing that no one was seriously injured. I mean, and that's what I tried to tell this guy when he was doing it, and and port commissioner and Vernon told me it was none of my business, this guy going to kill somebody, you know. And as luck has it, it turned out to be a funny story. But thank God.
@@ -1821,7 +1821,7 @@ Well, who cares? You guys are drawing conclusions. I mean, you guys, every time 
 Know. Doc, this is not a conspiracy theory.
 
 [02:22:25] Caller 20 (Doctor Democrat):  
-Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is is finished. But otherwise, until then, it's just a you know gossip. But no, no,
+Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is finished. But otherwise, until then, it's just a you know gossip. But no, no,
 
 [02:22:53] Art Bell:  
 Doc, doc, doc. It is not gossip. Well, you know,

@@ -1905,7 +1905,7 @@ Yeah.
 [01:22:31] Art Bell:  
 You know, there are a lot of people listening, or who would fax me or write to me or you, and would say you're crazy as a loon. What What would you say to them? How would you defend that?
 
-Now, technically, you have a lot of details, and I am impressed by that. But some of it is is quite, admittedly, pretty fantastic stuff.
+Now, technically, you have a lot of details, and I am impressed by that. But some of it is quite, admittedly, pretty fantastic stuff.
 
 [01:22:53] Preston Nichols:  
 It's very fantastic stuff. The first thing I would mention is people used to say to me they remembered me from the Montauk base. I didn't remember them until I broke the memory blocks I had. This stuff is highly possible. We have a lot of witnesses. I think we have to look at can a thousand Frenchmen be wrong?

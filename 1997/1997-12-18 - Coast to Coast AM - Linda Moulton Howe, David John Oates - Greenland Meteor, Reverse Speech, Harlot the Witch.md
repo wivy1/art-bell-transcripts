@@ -1601,7 +1601,7 @@ And the only thing that seems to make sense because even when I was just first s
 Yeah.
 
 [02:00:02] Caller 4:  
-Because I really believe this woman to be, you know, a Satan worshipper, and I am not, you know, by any stretch of the imagination. So it's really freaking me out. I'd also like to add that I really 100% believe, you know, that this technology is is definitely going to make a lot of headway as well. You know, in how we examine ourselves and so forth. I believe that that we have to have some communication with our brain in some way while we're speaking, because you know, when we're speaking, we don't hear that inner voice that we all hear. It goes away.
+Because I really believe this woman to be, you know, a Satan worshipper, and I am not, you know, by any stretch of the imagination. So it's really freaking me out. I'd also like to add that I really 100% believe, you know, that this technology is definitely going to make a lot of headway as well. You know, in how we examine ourselves and so forth. I believe that that we have to have some communication with our brain in some way while we're speaking, because you know, when we're speaking, we don't hear that inner voice that we all hear. It goes away.
 
 [02:00:39] David John Oates:  
 Yeah.

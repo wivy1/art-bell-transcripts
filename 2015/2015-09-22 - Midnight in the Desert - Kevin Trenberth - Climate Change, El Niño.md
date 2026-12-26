@@ -1035,7 +1035,7 @@ I know Richard Lindzen, but yeah, most of those people who have signed that thin
 Caller, hold on. Let him finish.
 
 [02:15:04] Kevin Trenberth:  
-Well, all right. Let me comment on Richard Lindzen. Richard Lindzen is a professor at MIT, although he is now retired. He's probably the I suppose we should call him a skeptic scientist who is is best known, and he certainly has some excellent credentials in some areas. But he also has an ideology which is very much opposed to anything relating to climate change, and he also has made some other peculiar decisions in his life. He is grossly overweight and he smokes, for instance. And so,
+Well, all right. Let me comment on Richard Lindzen. Richard Lindzen is a professor at MIT, although he is now retired. He's probably the I suppose we should call him a skeptic scientist who is best known, and he certainly has some excellent credentials in some areas. But he also has an ideology which is very much opposed to anything relating to climate change, and he also has made some other peculiar decisions in his life. He is grossly overweight and he smokes, for instance. And so,
 
 [02:15:49] Art Bell:  
 Well, that's ad hominem, kind of.

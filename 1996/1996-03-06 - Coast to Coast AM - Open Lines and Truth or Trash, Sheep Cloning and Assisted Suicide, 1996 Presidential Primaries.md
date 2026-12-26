@@ -2701,7 +2701,7 @@ I'm sorry, I I missed that right story.
 All right. Well, thanks for the call then. And we'll go to the Wildcard line. You're on the air. Milo's story, Truth or Trash?
 
 [02:22:53] Caller 67:  
-Fascinating. Obviously the man is is full of trash.
+Fascinating. Obviously the man is full of trash.
 
 [02:22:57] Art Bell:  
 Really? Okay. Thank you very much. He trashed Milo's story. West of the Rockies, you're on the air. Truth or Trash?

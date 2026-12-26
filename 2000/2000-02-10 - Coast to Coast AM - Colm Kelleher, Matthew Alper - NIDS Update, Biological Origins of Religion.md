@@ -184,7 +184,7 @@ Then we've got another four who who talked about exactly the same thing on the n
 Well, see, now that's dumb and dumber because again, if it was our government, assuming they were dumb enough to fly it once in front of witnesses, then you get the mainstream press running stories on it because cops saw it. You certainly wouldn't come back in successive days and do it again.
 
 [00:22:57] Colm Kelleher:  
-Well, that's the intriguing thing. And these eyewitnesses, we've tracked a few of them, and they're high credibility people who work at NASDAQ and stock exchange, that kind of thing. And by and large, a lot of them are saying exactly the same thing. This thing was moving just over the treetops, and we verified that they were talking about the night of the seventh and the sixth, rather than the fifth, which is the same night the police officers saw it. So, we think we have a very similar-looking craft in roughly the same area, within a 50-mile radius of the same area, traveling on three subsequent nights, and and that is is fairly consistent in terms of multiple eyewitnesses.
+Well, that's the intriguing thing. And these eyewitnesses, we've tracked a few of them, and they're high credibility people who work at NASDAQ and stock exchange, that kind of thing. And by and large, a lot of them are saying exactly the same thing. This thing was moving just over the treetops, and we verified that they were talking about the night of the seventh and the sixth, rather than the fifth, which is the same night the police officers saw it. So, we think we have a very similar-looking craft in roughly the same area, within a 50-mile radius of the same area, traveling on three subsequent nights, and and that is fairly consistent in terms of multiple eyewitnesses.
 
 [00:23:42] Art Bell:  
 This seems pretty convincing to me, and it sure does point away from the military. And the alternative is, well,
@@ -2147,7 +2147,7 @@ For one of the most primal of all reasons, callers, survival.
 That's right,
 
 [02:40:57] Caller 6:  
-Survival. Why? Why is is survival a tangible concept?
+Survival. Why? Why is survival a tangible concept?
 
 [02:41:03] Art Bell:  
 Oh yes,

@@ -337,7 +337,7 @@ The cost to the consumers in identity theft is going to be many many times the s
 How hard, in your estimation, is this going to be to fix, John?
 
 [00:33:56] John McAfee:  
-Well, it depends on what you mean fix. A person could make it run in a couple of months, but that's not fixed. It will be so full of holes that that the security will be even worse. The architecture is is simply not sound. The basic structure of the software is not sound. It needs to be thrown out and start over. But you know, the administration said by the end of November we'll have it up and running. Well, sure, that that would be easy to do if you have a system that doesn't crash and allows you to log on. However, it's going to be so easy to hack that a child could do it.
+Well, it depends on what you mean fix. A person could make it run in a couple of months, but that's not fixed. It will be so full of holes that that the security will be even worse. The architecture is simply not sound. The basic structure of the software is not sound. It needs to be thrown out and start over. But you know, the administration said by the end of November we'll have it up and running. Well, sure, that that would be easy to do if you have a system that doesn't crash and allows you to log on. However, it's going to be so easy to hack that a child could do it.
 
 [00:34:35] Art Bell:  
 It sounds as though you should be employed by the administration. I suppose that's probably not going to happen now. But sounds like you could fix it up.
@@ -809,7 +809,7 @@ It could very well dwarf Chernobyl because-
 Dwarf it?
 
 [01:51:18] Paul Gunter:  
-Dwarf it because it would involve multiple meltdowns and more particularly, you know, again, the scenario that we see and are concerned with is radioactive contamination that first precludes human intervention at Fukushima Daiichi, and then, you know, 30 miles down closer to Tokyo, you've got Fukushima Daini. And if the concentrations of fallout then spread down the coast to Fukushima Daini, then you have exclusion zones where human activity is restricted. And if the fallout, if the groundshine is is high enough, if you're getting enough gamma radiation out of it that it would preclude human entry, you know. These, this is what, this is the domino theory that prompted Donal or Naoto Kan to begin thinking about evacuating 35 million people from Tokyo.
+Dwarf it because it would involve multiple meltdowns and more particularly, you know, again, the scenario that we see and are concerned with is radioactive contamination that first precludes human intervention at Fukushima Daiichi, and then, you know, 30 miles down closer to Tokyo, you've got Fukushima Daini. And if the concentrations of fallout then spread down the coast to Fukushima Daini, then you have exclusion zones where human activity is restricted. And if the fallout, if the groundshine is high enough, if you're getting enough gamma radiation out of it that it would preclude human entry, you know. These, this is what, this is the domino theory that prompted Donal or Naoto Kan to begin thinking about evacuating 35 million people from Tokyo.
 
 [01:52:51] Art Bell:  
 Unimaginable.
@@ -859,7 +859,7 @@ But in 1952, the Atomic Energy Commission, in papers with Dow, Monsanto, Detroit
 Wow.
 
 [02:00:09] Paul Gunter:  
-Chernobyl again. Chernobyl's on the proportions of about $600 billion after 26 years, and so you know. But the Fukushima accident is is still accelerating, and certainly don't think that Chernobyl couldn't rear its head again.
+Chernobyl again. Chernobyl's on the proportions of about $600 billion after 26 years, and so you know. But the Fukushima accident is still accelerating, and certainly don't think that Chernobyl couldn't rear its head again.
 
 [02:00:35] Art Bell:  
 It could, yes.

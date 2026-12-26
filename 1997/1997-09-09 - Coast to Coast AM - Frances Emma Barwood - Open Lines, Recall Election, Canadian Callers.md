@@ -2351,7 +2351,7 @@ Well, to a certain degree, but when it gets to be forty below for six weeks in a
 it gets to be a drag.
 
 [02:16:03] Caller 27 (Mike):  
-Anything anything under that is is balmy. Have you ever been around when it's forty below?
+Anything anything under that is balmy. Have you ever been around when it's forty below?
 
 [02:16:10] Art Bell:  
 As a matter of fact, yes.

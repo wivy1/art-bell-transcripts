@@ -1868,7 +1868,7 @@ Well, I actually use OpenBSD, so I do like it.
 Okay.
 
 [02:14:41] Kevin Mitnick:  
-More. By the way, for the listeners, OpenBSD is is a Linux variant.
+More. By the way, for the listeners, OpenBSD is a Linux variant.
 
 [02:14:48] Art Bell:  
 Yes.
@@ -2198,7 +2198,7 @@ Oh, hi. I just had a real quick question. I'm calling from Winnipeg, Manitoba.
 Okay.
 
 [02:26:47] Caller 7:  
-It's a simple question. It's just I was wondering if your ISP is is capable of monitoring what you search on like a search engine.
+It's a simple question. It's just I was wondering if your ISP is capable of monitoring what you search on like a search engine.
 
 [02:26:55] Art Bell:  
 Okay, that's absolutely a good question, and we sort of answered it, but Kevin.

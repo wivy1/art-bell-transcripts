@@ -986,7 +986,7 @@ Oh sure. And what an exciting place that is too right now!
 An exciting place to be. Do you? Where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
 
 [01:05:27] Bill Miller:  
-Well, when you look at Florida, Gulf Breeze is up in the curve as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
+Well, when you look at Florida, Gulf Breeze is up in the curve as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
 
 [01:05:51] Art Bell:  
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.

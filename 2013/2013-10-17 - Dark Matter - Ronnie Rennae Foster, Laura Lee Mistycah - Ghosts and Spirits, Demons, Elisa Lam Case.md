@@ -1742,7 +1742,7 @@ Exactly
 You know as a demon anyway, if it's in your world to do that, if you're a very religious person, you're going to look at it that way.
 
 [02:19:35] Laura Lee Mistycah:  
-Exactly, people are so predisposed to that and so judgmental that they perceive everything that they don't understand is is bad and dark and evil, and sometimes it is, sometimes it's not.
+Exactly, people are so predisposed to that and so judgmental that they perceive everything that they don't understand is bad and dark and evil, and sometimes it is, sometimes it's not.
 
 [02:19:48] Art Bell:  
 All right, well here's another one.

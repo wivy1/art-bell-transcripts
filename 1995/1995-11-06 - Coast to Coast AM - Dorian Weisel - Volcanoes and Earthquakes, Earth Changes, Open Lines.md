@@ -1153,7 +1153,7 @@ Okay. My opinion, and that's an interesting word.
 Yes.
 
 [01:24:54] Dorian Weisel:  
-Is that we're all here to go through this together, and that I'm astounded that we're having such a flood of people being born. I mean, I actually think this is is the most wonderful thing we can all do together somehow, and and that's
+Is that we're all here to go through this together, and that I'm astounded that we're having such a flood of people being born. I mean, I actually think this is the most wonderful thing we can all do together somehow, and and that's
 
 [01:25:12] Art Bell:  
 Boy, you sound like Chet Snow on Sunday.
@@ -1339,7 +1339,7 @@ Okay, well that's kind of what he just touched on, Dorian. You want to underscor
 Well, of course.
 
 [01:43:14] Dorian Weisel:  
-Well, the main component of ozone depletion is is chlorine, and it's a main component of the exhaust of the solid rocket boosters of the space shuttle. The there have been many groups outside of the United States who have begged our government through the auspices of the United Nations to stop the space shuttle program until we figure out another fuel.
+Well, the main component of ozone depletion is chlorine, and it's a main component of the exhaust of the solid rocket boosters of the space shuttle. The there have been many groups outside of the United States who have begged our government through the auspices of the United Nations to stop the space shuttle program until we figure out another fuel.
 
 [01:43:37] Art Bell:  
 I thought it was supposed to be CFCs from coolant.
@@ -2440,7 +2440,7 @@ Yeah, all we're actually all I would say I was trying to do by sitting here talk
 Right. All right. Well, that's you mean kind of like where you live?
 
 [02:53:08] Dorian Weisel:  
-Well, no, where you live, where everyone lives, whether the timescale of its movement or the catastrophicness of any given part of its movement is is a variable, but the Earth is alive. And
+Well, no, where you live, where everyone lives, whether the timescale of its movement or the catastrophicness of any given part of its movement is a variable, but the Earth is alive. And
 
 [02:53:23] Art Bell:  
 I will tell you this, Gordon Michael Scallion, upon the occasion of his last interview, at the end of the interview, like we're at right now, said, "Follow your gut, follow your instinct." Absolutely, and you agree with that?

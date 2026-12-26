@@ -695,7 +695,7 @@ Well, it sounds like you did you did the right thing. You handled it correctly. 
 All right, let's move away from the gun for a second.
 
 [01:06:54] Alexander Jason:  
-One other thing, Art. When people talk about training, they always say, "All you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is is important, as the officer said.
+One other thing, Art. When people talk about training, they always say, "All you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is important, as the officer said.
 
 [01:07:18] Art Bell:  
 No, I think it's a very good point. Art, please ask your guest about using a baseball bat on an intruder in your home. Also, I once heard an expert on self defense recommend using an oven cleaner spray as on an intruder's face. In other words, I guess a baseball bat can be, if it kills, a deadly weapon as can a gun. But is there a distinction?
@@ -905,7 +905,7 @@ That's necessary. He's threatening you with a knife, says I want to kill you, an
 If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's?
 
 [01:18:14] Alexander Jason:  
-Oh yes, if you had another alternative method, that's what I mean. The central point of what I'm trying to convey to all your listeners is that you can only use deadly force if there's no other alternative. That's the way to keep safe. If you can say, look, I tried to get away, I tried to move over here, I tried to block him from coming in, whatever, and this is my last resort. If you can convey that effect that I didn't want to shoot him, and my dog wouldn't wouldn't attack him when I told him to, or whatever, you try everything else, then you're going to be generally in very safe ground.
+Oh yes, if you had another alternative method, that's what I mean. The central point of what I'm trying to convey to all your listeners is that you can only use deadly force if there's no other alternative. That's the way to keep safe. If you can say, look, I tried to get away, I tried to move over here, I tried to block him from coming in, whatever, and this is my last resort. If you can convey that effect that I didn't want to shoot him, and my dog wouldn't attack him when I told him to, or whatever, you try everything else, then you're going to be generally in very safe ground.
 
 [01:18:46] Art Bell:  
 Well, yeah, you get down to the point where, you know, that that fellow was seemed to be saying, if somebody's coming at you with a knife, use a knife. You can't use a gun. That's silly. In a knife fight, I'd much rather have a gun. And I, you know, I think that's reasonable. I mean, the the old thing about
@@ -2103,7 +2103,7 @@ Am I justified in shooting him?
 Oh yeah.
 
 [02:43:26] Caller 20 (Tina):  
-You know what happens is if my husband is is five foot nine and weighs 195 pounds, and this man is let's say five eight and weighs 150 pounds. He may not be justified, but I may be.
+You know what happens is if my husband is five foot nine and weighs 195 pounds, and this man is let's say five eight and weighs 150 pounds. He may not be justified, but I may be.
 
 [02:43:40] Alexander Jason:  
 He may be, but here's the question that they want to answer: Why did you shoot the guy? Now that's the key thing, and how you respond to that question is going to make the difference between your whether you're justified or not. And you know what happens is if you find out who this guy is, if he's the mayor's son, or if he's the guy who was chasing a basketball and you you missed the turf of the way he was doing, or or if he's a crazed maniac from the mental institution just got out and he got a big machete, then that's something else. But they're going to take a hard look at what happened here. Why did you shoot him? Why did you think you had to? Maybe you did have to, but they want to know that, so you have to be able to discuss that.

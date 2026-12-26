@@ -2264,7 +2264,7 @@ I know that you do it's the gag one the guy's gagged and he's calling nine one o
 We'll get to that, folks. Hang in there. All right, what have we got coming up?
 
 [01:36:04] Leland Gregory:  
-Let's see. Okay, speaking of itching, this is another traffic stop, and the man is is arrested for public drunkenness, and is giving a being given a field sobriety test and a questionnaire. But he has a problem with a part of his body that's itching and keeps asking for help.
+Let's see. Okay, speaking of itching, this is another traffic stop, and the man is arrested for public drunkenness, and is giving a being given a field sobriety test and a questionnaire. But he has a problem with a part of his body that's itching and keeps asking for help.
 
 [01:36:26] Art Bell:  
 Here we go.

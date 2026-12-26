@@ -410,7 +410,7 @@ And there needed to be that. That's why the X-rays are so critical in a case lik
 In the pelvis area. And so, in other words, obviously in the chest and the pelvis, somewhere a bone or a large a portion of our lower anatomy could have stopped the bullet.
 
 [00:35:10] Christopher Ruddy:  
-Well, sure. I mean, the flesh and all of that does slow the bullet considerably. For it to get as far as the pelvis is is very unusual. Usually, it goes about 15 to 20 inches. So it should have been somewhere in the neck or chest or somewhere like that. It could also have exited the body and created a small exit wound out of an armpit or in the crotch or something like that. You have to look, and Cogswell claims that they didn't really look carefully. I don't think they wanted to find something.
+Well, sure. I mean, the flesh and all of that does slow the bullet considerably. For it to get as far as the pelvis is very unusual. Usually, it goes about 15 to 20 inches. So it should have been somewhere in the neck or chest or somewhere like that. It could also have exited the body and created a small exit wound out of an armpit or in the crotch or something like that. You have to look, and Cogswell claims that they didn't really look carefully. I don't think they wanted to find something.
 
 [00:35:40] Art Bell:  
 That's astounding, Chris. You're going to have a press conference later today, Washington time. Where and when?
@@ -1874,7 +1874,7 @@ You know our brains are amazing computers. We have something between 10 billion 
 Okay.
 
 [02:09:33] Neil Slade:  
-And the processing ability of the human brain is is incredible. Now, probably what happens is, in the case of déjà vu, is you computed the probabilities of an event before coming to that event. You may have thought precognition.
+And the processing ability of the human brain is incredible. Now, probably what happens is, in the case of déjà vu, is you computed the probabilities of an event before coming to that event. You may have thought precognition.
 
 [02:09:58] Art Bell:  
 Precognition, right?
@@ -2642,7 +2642,7 @@ About Neil's, the one thing that you had a problem with Neil's theory was that h
 That's correct.
 
 [03:05:48] Caller 19 (Mike):  
-And I think the problem there is is maybe just that Neil hasn't really investigated that area too much, and certainly would like to believe that it's used for good because the power is is basically good but not in the human sense.
+And I think the problem there is is maybe just that Neil hasn't really investigated that area too much, and certainly would like to believe that it's used for good because the power is basically good but not in the human sense.
 
 [03:06:03] Art Bell:  
 I thought the rest of his presentation was right on the money.

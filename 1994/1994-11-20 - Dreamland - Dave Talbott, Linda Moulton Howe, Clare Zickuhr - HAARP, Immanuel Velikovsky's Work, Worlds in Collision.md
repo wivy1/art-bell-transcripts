@@ -125,7 +125,7 @@ But this HAARP site lies 140 miles north of the town of Cordova on Prince Willia
 
 And one further question, which I'm hoping that listeners will actually write their congressional representatives in whatever state and ask about this project, HAARP, because according to one DOD consultant named Robert Windsor, they that even if HAARP's beam were to be primarily at the ionosphere, people on the ground would still have reason to be concerned. On clear, damp nights, when there's moisture in the air, downdraft, temperature inversions, it can cause something that's like a ducting or a super refracting. It can send energy beams streaming back to the earth with a, and this is the quote, a significant up to tenfold increase in field intensity from what may be being beamed to the ionosphere.
 
-It seems to me that this is an area of many unknowns, and nothing has been answered. And people who are living in Alaska who have tried to find out the details have been sort of given a runaround. And this is is being paid for by tax dollars, and this is one area where, in the United States of America, we could at least maybe have a leverage point on where some of our money is going.
+It seems to me that this is an area of many unknowns, and nothing has been answered. And people who are living in Alaska who have tried to find out the details have been sort of given a runaround. And this is being paid for by tax dollars, and this is one area where, in the United States of America, we could at least maybe have a leverage point on where some of our money is going.
 
 [00:12:10] Art Bell:  
 Let's see if we can put a little pressure on and find out. If that's fascinating, Linda, fascinating. All right, where will you be next week?
@@ -401,7 +401,7 @@ What would Earth have been like, Dave, with Saturn in that position?
 [00:52:12] Dave Talbott:  
 Well, I'm not able to address myself the dynamic issues or the meteorological issues from any scientific vantage point. I can only talk about the apparent themes of a collective recollection. Now, the recollection is it was an age before seasons. It was an age before cosmic cycles. There was no clear distinction of day and night. 
 
-So I have supposed that we were part of a primitive planetary system in which we were moving through some diffused gaseous envelope, perhaps extending out from Saturn, and so that we were not experiencing the normal cosmic cycles. There was more of a greenhouse effect, perhaps, and that general diffusion of light tended to subdue the normal clear distinction between day and night. But in a subsequent period, that that idyllic setting on planet Earth is is ruptured.
+So I have supposed that we were part of a primitive planetary system in which we were moving through some diffused gaseous envelope, perhaps extending out from Saturn, and so that we were not experiencing the normal cosmic cycles. There was more of a greenhouse effect, perhaps, and that general diffusion of light tended to subdue the normal clear distinction between day and night. But in a subsequent period, that that idyllic setting on planet Earth is ruptured.
 
 [00:53:11] Art Bell:  
 Well, you suggest idyllic, but by today's ecological standards, under those conditions, life as we know it might not even be possible.

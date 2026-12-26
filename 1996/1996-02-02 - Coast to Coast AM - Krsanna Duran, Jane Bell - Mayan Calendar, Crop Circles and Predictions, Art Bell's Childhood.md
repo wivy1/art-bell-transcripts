@@ -696,7 +696,7 @@ Well, that was we what we have to look forward to from the best that I can tell 
 Yes.
 
 [00:52:27] Krsanna Duran:  
-In the last in the twenty first chapter of Revelations, and the last cycle of the Mayan calendar is is symbolized by the sun. So what we're getting is a shift in solar activity, and you know that solar flares affect magnetics.
+In the last in the twenty first chapter of Revelations, and the last cycle of the Mayan calendar is symbolized by the sun. So what we're getting is a shift in solar activity, and you know that solar flares affect magnetics.
 
 [00:52:45] Art Bell:  
 Oh boy, do I look! I'm a ham radio operator. I monitor solar flares. I monitor solar storms. I monitor the the A and K index. I that that part of it I pay attention to, and I'm telling you right now it's really weird out there.
@@ -768,7 +768,7 @@ Right, there are things you can do. You see, once you understand what the proces
 Right.
 
 [00:56:26] Krsanna Duran:  
-And the whole environment is is saturated with sodium sulfate, which is different than sodium chloride. And Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt.
+And the whole environment is saturated with sodium sulfate, which is different than sodium chloride. And Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt.
 
 [00:56:47] Art Bell:  
 Well, salt certainly is a conductor.
@@ -840,7 +840,7 @@ They and they show the relationship of sun and moon. And see, we keep getting th
 Right.
 
 [00:59:32] Krsanna Duran:  
-So what it's telling us is sun and moon function, and but there's another reason for it, which is I've done a couple of maps, and and I've done maps. If you know, like I'm trying to think. If you know where your stress points are, and you know the geometry of how stress is is released, because because the whole point, I mean, you know, that's the whole process of change is is building up stress and then finding points of release for it.
+So what it's telling us is sun and moon function, and but there's another reason for it, which is I've done a couple of maps, and and I've done maps. If you know, like I'm trying to think. If you know where your stress points are, and you know the geometry of how stress is released, because because the whole point, I mean, you know, that's the whole process of change is is building up stress and then finding points of release for it.
 
 [01:00:03] Art Bell:  
 That's right.

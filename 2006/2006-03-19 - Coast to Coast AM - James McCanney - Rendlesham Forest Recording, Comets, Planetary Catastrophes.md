@@ -1353,7 +1353,7 @@ Yeah, it is.
 And what's the probability that when we found Sedna, that's the only one out there? You know that, or that's the biggest one, or it's the smallest one. The if you look at the statistics of I call it the size distribution of objects, we have grain size stuff in the solar system and asteroids and moons and planets, and the bigger you get, the fewer there are. But outside there, you're. That's exactly right. We don't know.
 
 [01:33:44] Art Bell:  
-Is is a rogue planet possible? A total rogue planet, and by that I mean not captured by any sun or not captured by anything, but rather as a rogue traveling through the universe.
+Is a rogue planet possible? A total rogue planet, and by that I mean not captured by any sun or not captured by anything, but rather as a rogue traveling through the universe.
 
 [01:33:57] James McCanney:  
 Well, supposedly NASA has discovered some of these, and it was actually Frank Drake took this information of the Drake equation, which deals with the statistical probability of life in the universe, and they updated that equation a number of years ago based on that fact that they were finding these rogue planets.

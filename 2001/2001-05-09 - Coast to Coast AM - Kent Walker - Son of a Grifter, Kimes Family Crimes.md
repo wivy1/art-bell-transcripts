@@ -1265,7 +1265,7 @@ It does in a way. But you have to realize, my stepfather was worth about $20 mil
 Do you have any idea what that was?
 
 [01:35:51] Kent Walker:  
-I don't. I have some theories and some ideas. You know, before that, to qualify this, they had a house in Las Vegas, Nevada, right? And David Kazdin's murder is is related to this because his name was on the deed. Didn't know it, and they'd taken out a loan for $280,000, I believe, on the home, in David Kazdin's name, and cash the check, and that's the motive for David Kazdin's murder. Then they went to New York and pulled this deal off. And in 1996, they were in the Bahamas a lot, and there's a lot of banks down there where a lot of money goes to.
+I don't. I have some theories and some ideas. You know, before that, to qualify this, they had a house in Las Vegas, Nevada, right? And David Kazdin's murder is related to this because his name was on the deed. Didn't know it, and they'd taken out a loan for $280,000, I believe, on the home, in David Kazdin's name, and cash the check, and that's the motive for David Kazdin's murder. Then they went to New York and pulled this deal off. And in 1996, they were in the Bahamas a lot, and there's a lot of banks down there where a lot of money goes to.
 
 [01:36:32] Art Bell:  
 That's right. Yes.
@@ -2321,7 +2321,7 @@ My experience tells me different. Be honest with you.
 Really?
 
 [02:45:31] Kent Walker:  
-Yeah, she was pretty. She had a good insight of people that. Yeah, I mean, I don't doubt the statement under normal circumstances, but the history that I lived is is not normal, and I didn't see that.
+Yeah, she was pretty. She had a good insight of people that. Yeah, I mean, I don't doubt the statement under normal circumstances, but the history that I lived is not normal, and I didn't see that.
 
 [02:45:47] Art Bell:  
 Yeah, not even close. How you've turned out the way you have is amazing enough.

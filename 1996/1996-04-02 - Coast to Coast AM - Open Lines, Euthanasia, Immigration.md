@@ -1205,7 +1205,7 @@ I thought that changed the testosterone levels, the hormones.
 Yeah, but let us first step back a little bit and see why he's committing these crimes. In other words, is it because of a sexual drive, or is it a mental aberration that doesn't have a whole lot to do with sexual drive? That's a very important question.
 
 [01:18:52] Caller 15 (Andreas):  
-Yeah. Well, wouldn't, wouldn't counseling find that out if he went into therapy?
+Yeah. Well, wouldn't counseling find that out if he went into therapy?
 
 [01:18:58] Art Bell:  
 I don't-I really don't have answers to all of this. I think that the state of Washington had the answer, and I know it sounds awful, but they gave people like that man indeterminate sentences. In other words, they would just keep them in jail for as long as they thought they were a threat. Now that sounds like a horrible thing. I know.
@@ -1422,7 +1422,7 @@ All right. Well, thank you very much for the call. We may do a debate on that su
 
 "Art, love the show. Why are you upside down on your web page? How odd!" Well, my web page people turned me upside down as our little April Fool's joke, and I had about a million messages yesterday about that, so that's the name of that tune. Presumably, I'm right side up again today, unless they forgot.
 
-Speaking of internet humor, here's some material for the show. These are the best and worst of country song titles. Note, all of them are real. "Do You Love as Good as You Look?" Or how about this one? "Drop Kick Me Jesus Through the Goalposts of Life." Is, is there really a song by that name? "Drop Kick Me Jesus Through the Goalposts of Life." Oh, "Get Your Tongue Out of My Mouth, Cause I'm Kissing You Goodbye."
+Speaking of internet humor, here's some material for the show. These are the best and worst of country song titles. Note, all of them are real. "Do You Love as Good as You Look?" Or how about this one? "Drop Kick Me Jesus Through the Goalposts of Life." Is there really a song by that name? "Drop Kick Me Jesus Through the Goalposts of Life." Oh, "Get Your Tongue Out of My Mouth, Cause I'm Kissing You Goodbye."
 
 East of the Rockies, you're on the air. Hi.
 

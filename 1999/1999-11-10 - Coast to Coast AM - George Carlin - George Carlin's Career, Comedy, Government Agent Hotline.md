@@ -1237,7 +1237,7 @@ Well, well, but the I think the veneer is very thin. I mean, I think there's so
 Do I.
 
 [01:36:44] George Carlin:  
-Yeah, the barbarism is is less than a generation away. I really think that. I don't mean it's coming. I mean under certain circumstances, it could be less than a generation away.
+Yeah, the barbarism is less than a generation away. I really think that. I don't mean it's coming. I mean under certain circumstances, it could be less than a generation away.
 
 [01:36:55] Art Bell:  
 The Mad Max thing.
@@ -1414,7 +1414,7 @@ But they evolved to the left and to the right, not always in a straight line. I 
 I'll tell you something you can think about disaster-wise. This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
 
 [01:49:24] George Carlin:  
-Well, does does that explain the iridium level? Because that's the
+Well, does that explain the iridium level? Because that's the
 
 [01:49:28] Art Bell:  
 It might.
@@ -1765,7 +1765,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?

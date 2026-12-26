@@ -1281,7 +1281,7 @@ Hi, Chris.
 A couple of quick comments. I think Dole would stand a chance if he turned around and changed the direction of his campaign, and at the convention, nominated his wife for vice president. She's a very capable person. She's held cabinet posts. She's run the American Red Cross wonderfully for a couple of years now, and changed the point of campaign to being: Do you want those people, or do you want us with our family values and track record?
 
 [01:33:03] Art Bell:  
-Wouldn't wouldn't you think the Democrats would say nepotism?
+Wouldn't you think the Democrats would say nepotism?
 
 [01:33:07] Caller 23 (Chris):  
 Let them. I mean, you got Hillary running that thing now. Yeah. You know, I mean, she Hillary stepped in and you know, without any authority whatsoever, and did the healthcare disaster.

@@ -960,7 +960,7 @@ Yes. Okay. Can I just ask you one quick question?
 Go ahead.
 
 [01:49:04] Caller 3 (Bob):  
-All right. Is it within the church's laws? Like, is is it possible to have maybe one of your relatives who died and who's maybe now a saint in heaven come to you and tell you something in the manner of a dream, but a very, very
+All right. Is it within the church's laws? Like, is it possible to have maybe one of your relatives who died and who's maybe now a saint in heaven come to you and tell you something in the manner of a dream, but a very, very
 
 [01:49:18] Malachi Martin:  
 Oh yes, oh yes, quite feasible, quite feasibly, quite feasibly. You must be very careful with your imagination, of course. You must be, you know, not to be deceived. And then you need a spiritual guide for judging those things.

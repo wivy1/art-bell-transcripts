@@ -2200,7 +2200,7 @@ No.
 Well, look. You know, you can look at the nose and the eyes and the chin.
 
 [02:26:52] Art Bell:  
-The nose is is colored with the rest of the face, and it is a dark lizard-like color. The eyes are wide, without pupil and solid black, and the fangs are. Where's the human here?
+The nose is colored with the rest of the face, and it is a dark lizard-like color. The eyes are wide, without pupil and solid black, and the fangs are. Where's the human here?
 
 [02:27:06] Caller 33 (Dan):  
 Oh no, no, I'm not saying it looks exactly like human, but a little bit.
@@ -2320,7 +2320,7 @@ Well, look.
 There may be a few more out there seeing that way too.
 
 [02:30:52] Art Bell:  
-So. Well, I give everybody. Did did anybody screen your call before you came on?
+So. Well, I give everybody. Did anybody screen your call before you came on?
 
 [02:30:58] Caller 35:  
 No.

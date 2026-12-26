@@ -2947,7 +2947,7 @@ Okay, a progression of events. Yeah. That's fair, I guess, but it still doesn't 
 It would seem to me that eventually we will be able to figure that out. However, I think it may take us a while.
 
 [04:48:47] Art Bell:  
-Well, but here's the hook. If we're eventually going to be able to figure it out, even if it's 1,000 years in our future, then if the nature of time is is like that, that means there are already people traveling back in time.
+Well, but here's the hook. If we're eventually going to be able to figure it out, even if it's 1,000 years in our future, then if the nature of time is like that, that means there are already people traveling back in time.
 
 [04:49:06] Caller 25:  
 Quite possibly, so.

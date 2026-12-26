@@ -1170,7 +1170,7 @@ I haven't.
 Yeah. Oh, I seriously recommend it. Okay. If you haven't seen it, we can't talk about it. It's too easy to give it away and ruin it for people, so I won't say anything. But the fact that Hollywood is beginning to deal more and more with these topics is that bringing bringing society in general along.
 
 [01:53:49] Larry Dossey:  
-Yeah, I think so. I think this is part and parcel of a social movement, a vast cultural movement, which I think is is absolutely profound and which reaches to the foundations of our society. I think, particularly, you see this in alternative medicine, where in any given year, the majority of the American adult population uses some sort of alternative therapy. This is one of the most massive social shifts at the end of the 20th century, and I think you're seeing this reflected not just in medicine, alternative medicine, but as you imply, in the arts and entertainment as well.
+Yeah, I think so. I think this is part and parcel of a social movement, a vast cultural movement, which I think is absolutely profound and which reaches to the foundations of our society. I think, particularly, you see this in alternative medicine, where in any given year, the majority of the American adult population uses some sort of alternative therapy. This is one of the most massive social shifts at the end of the 20th century, and I think you're seeing this reflected not just in medicine, alternative medicine, but as you imply, in the arts and entertainment as well.
 
 [01:54:23] Art Bell:  
 Mm-hmm. All right. Wildcard line, you're on the air with Dr. Dossey. Hi.

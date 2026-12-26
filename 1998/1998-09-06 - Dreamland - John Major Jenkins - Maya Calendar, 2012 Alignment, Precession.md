@@ -125,7 +125,7 @@ They were interested in the sky as well. You bet. They were very interested in t
 Did the Maya believe in what we call creation? Did they have a view?
 
 [00:17:00] John Major Jenkins:  
-Yes, yes, but like I was sketching earlier, their idea is is very alien and strange to us in many ways because they believe that creation or birth happens at the end of a process.
+Yes, yes, but like I was sketching earlier, their idea is very alien and strange to us in many ways because they believe that creation or birth happens at the end of a process.
 
 [00:17:14] Art Bell:  
 Oh, that's not really so alien. Everything is a cycle of life and death. Everything is that, and so why not truly everything, and including everything that we regard around us? Sure, I can understand that. It's not so alien.
@@ -308,7 +308,7 @@ Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the gal
 But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something? Uh huh. All right, so we're talking about a 26,000 year cycle of which the Maya only had a very very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
 
 [00:36:11] John Major Jenkins:  
-Well, they were challenged to interpret it, and I think the interpretation is is sort of straightforward. Like even if we don't know anything about it, if we know that the galactic center is the heart and source, the Maya called it the womb of the Great Mother.
+Well, they were challenged to interpret it, and I think the interpretation is sort of straightforward. Like even if we don't know anything about it, if we know that the galactic center is the heart and source, the Maya called it the womb of the Great Mother.
 
 [00:36:28] Art Bell:  
 Right.
@@ -347,7 +347,7 @@ Oh, me too.
 What is life on Earth? What is our purpose? Is George Bush a human being? You know, these profound questions. And so I try to interpret this galactic alignment.
 
 [00:40:50] Art Bell:  
-I've wondered the same thing about George Bush, actually. All right, I see getting more serious for a second. I could run through which I will not bore my audience with this long litany of environmental degradation that's going on right now, that seems to be accelerating at a pace. I'm not one of those who thinks the Earth will go away because the Earth will keep spinning. But at present rates of deterioration in the environment, I would say that our chance of continuing to spin upon it is is getting slimmer by the day. You know, big chunks of the Antarctic breaking off, ice caps melting, glaciers retreating, global warming, and all the rest of it. All the problems in the ocean right now, the dying of the fish, the waters where there's virtually well, scientists are saying devoid of life. Things are occurring at a rate now that would seem to indicate that the oh moment is not very far away.
+I've wondered the same thing about George Bush, actually. All right, I see getting more serious for a second. I could run through which I will not bore my audience with this long litany of environmental degradation that's going on right now, that seems to be accelerating at a pace. I'm not one of those who thinks the Earth will go away because the Earth will keep spinning. But at present rates of deterioration in the environment, I would say that our chance of continuing to spin upon it is getting slimmer by the day. You know, big chunks of the Antarctic breaking off, ice caps melting, glaciers retreating, global warming, and all the rest of it. All the problems in the ocean right now, the dying of the fish, the waters where there's virtually well, scientists are saying devoid of life. Things are occurring at a rate now that would seem to indicate that the oh moment is not very far away.
 
 [00:42:04] John Major Jenkins:  
 Yeah, that's a scary thing to consider. This might, in fact, be a situation in which the Earth has to go through a dying, and whatever survives after that is where the long journey to spiritual unfolding picks up the game again. That's a little daunting.

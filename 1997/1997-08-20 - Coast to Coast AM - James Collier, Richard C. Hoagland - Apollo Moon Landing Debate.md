@@ -46,7 +46,7 @@ Disposed of, killed by stoning.
 Yes, And that the Bible was quoted directly there, and this disturbs me because it's not.
 
 [00:08:23] Art Bell:  
-Now this appeared. Everybody should know this appeared in a very, very mainstream kind of news group called UFO Updates, which is quite well respected and is is moderated. It's a very, very good news group, and so that's why I started getting a million copies of this. Now, naturally, people like myself are a little concerned about that because the more radical of those who believe out there might take a statement like the one Mister Robertson made too much to heart and decide that Art Bell should be disposed or Linda Moulton Howe, or anybody else who investigates this kind of thing-is that about your take?
+Now this appeared. Everybody should know this appeared in a very, very mainstream kind of news group called UFO Updates, which is quite well respected and is moderated. It's a very, very good news group, and so that's why I started getting a million copies of this. Now, naturally, people like myself are a little concerned about that because the more radical of those who believe out there might take a statement like the one Mister Robertson made too much to heart and decide that Art Bell should be disposed or Linda Moulton Howe, or anybody else who investigates this kind of thing-is that about your take?
 
 [00:09:07] Skipp Porteous:  
 Yeah, I received calls today about this from people who are UFO enthusiasts, and they were really afraid. They said they're not throwing rocks through windows yet, but we're a little bit afraid of this. I got calls from Virginia and North Carolina, places close to Robertson, and you know it's irresponsible for him to do this on national television. But this is the way he does it. He doesn't, in my opinion, accept responsibility, and he uses the Bible and says God says, and it leaves him off the hook.
@@ -133,7 +133,7 @@ He knows that a lot of credence is given to his words. I have to say one thing t
 Yes, well, he said that because they apparently had the graphic to go up on the screen as he was.
 
 [00:16:39] Danuta Soderman:  
-That is, that graphic comes on after the live show is done, and then the show is is taped live.
+That is, that graphic comes on after the live show is done, and then the show is taped live.
 
 [00:16:46] Art Bell:  
 Ah.
@@ -253,7 +253,7 @@ Okay,
 I think James was in the final preparations for his book, and he and I talked, and I had pointed him to some references regarding this question. And we never got a chance to really get together for me to show him some of the data that we've been working on. And so the book has come out, and unfortunately, I have not seen a copy. I've only heard about it, but I've not seen the book.
 
 [00:29:36] Art Bell:  
-James? Is is your book out?
+James? Is your book out?
 
 [00:29:38] James Collier:  
 No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a guy.

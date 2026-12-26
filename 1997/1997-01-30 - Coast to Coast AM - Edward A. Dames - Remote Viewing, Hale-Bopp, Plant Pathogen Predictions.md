@@ -1057,7 +1057,7 @@ Can I just? Can you give me two minutes? Yep. I just want to just in a generic s
 Right.
 
 [01:47:13] Ed Dames:  
-I want to comment that they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's inability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
+I want to comment that they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's inability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
 
 [01:48:06] Art Bell:  
 When did you find this?
@@ -1390,7 +1390,7 @@ Okay.
 Two questions, if there's time. The first question being, I thought I heard a reference to something I read in Robert Monroe's books.
 
 [02:08:14] Caller 4 (Robin):  
-What that about humanity being more or less part of a garden, and our soul is is kind of the fruit of that garden?
+What that about humanity being more or less part of a garden, and our soul is kind of the fruit of that garden?
 
 [02:08:26] Ed Dames:  
 I mentioned that it appears to me that we're being harvested. I knew Bob Bob Monroe, but I don't remember him saying that.

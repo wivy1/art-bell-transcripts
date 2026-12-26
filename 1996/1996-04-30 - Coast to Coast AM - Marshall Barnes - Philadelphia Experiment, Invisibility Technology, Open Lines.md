@@ -259,7 +259,7 @@ Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, 
 Okay, how do how do you know that? How do you know they had those people working on this?
 
 [00:26:45] Marshall Barnes:  
-Well, because for example, it's some people claim that there are records that show Einstein worked for them for the Navy, but I found in two separate articles from Time Magazine, one was July five, nineteen forty three, the other one was August, I believe, 9th, 1943, mentioning that Einstein was working for the Navy and he was working on quote mathematical problems unquote. Also, there's all kinds of records about John von Neumann's involvement with various branches of the military and intelligence community, both during World War II and after. So I mean, we know those guys are around. There's no question about that. So you know, when you talk about people of that caliber, I mean, it seems to me they would have been able to figure out at least how to get to the point where they could try to do that with a boat. Now there was problems that happened when they tried to do it because of the crew, but with in terms of the the you know the idea, the idea it worked. It just wasn't safe to do do it around human beings.
+Well, because for example, it's some people claim that there are records that show Einstein worked for them for the Navy, but I found in two separate articles from Time Magazine, one was July five, nineteen forty three, the other one was August, I believe, 9th, 1943, mentioning that Einstein was working for the Navy and he was working on quote mathematical problems unquote. Also, there's all kinds of records about John von Neumann's involvement with various branches of the military and intelligence community, both during World War II and after. So I mean, we know those guys are around. There's no question about that. So you know, when you talk about people of that caliber, I mean, it seems to me they would have been able to figure out at least how to get to the point where they could try to do that with a boat. Now there was problems that happened when they tried to do it because of the crew, but with in terms of the the you know the idea, the idea it worked. It just wasn't safe to do it around human beings.
 
 [00:27:41] Art Bell:  
 Do you know was it the Eldridge that was involved?
@@ -2287,7 +2287,7 @@ Oh, of course.
 Sure.
 
 [02:24:58] Art Bell:  
-Sure. Don't don't we represent a threat to anything that is different? Look at the world all around you, sir.
+Sure. Don't we represent a threat to anything that is different? Look at the world all around you, sir.
 
 [02:25:05] Caller 33:  
 Sure.
@@ -2545,7 +2545,7 @@ Comet allows me to put food down an inch away from him.
 Ah.
 
 [02:33:58] Art Bell:  
-Which is is progress, but he still he doesn't like it if you look at him. He'll come into the room and he'll actually turn on his back and play as a cat plays now. So he's obviously relaxing. But if you look at him, he gets nervous and he goes back up in one of my drawers.
+Which is progress, but he still he doesn't like it if you look at him. He'll come into the room and he'll actually turn on his back and play as a cat plays now. So he's obviously relaxing. But if you look at him, he gets nervous and he goes back up in one of my drawers.
 
 [02:34:15] Caller 36 (Andy):  
 Ah.

@@ -701,7 +701,7 @@ I think that it's very possible that that nanotechnology could bring about a wor
 Well, the entire definition of productivity is would likely change, wouldn't it?
 
 [00:53:09] Elton Elliott:  
-Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of creativity. I think creativity is is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
+Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of creativity. I think creativity is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
 
 [00:53:32] Art Bell:  
 No, and let's get to that in just one second. I do want to welcome again because I think they joined in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff.
@@ -1192,7 +1192,7 @@ Well, one of the things that that over the years, science fiction writers, of wh
 Yes.
 
 [01:28:38] Elton Elliott:  
-This this was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't wouldn't you like to be a world class mathematician or a world class scientist or a world class, you know, whatever.
+This this was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't you like to be a world class mathematician or a world class scientist or a world class, you know, whatever.
 
 [01:29:17] Art Bell:  
 In other words, in other words, integrating a nanotechnological computer with a biological unit, i.e., human being.

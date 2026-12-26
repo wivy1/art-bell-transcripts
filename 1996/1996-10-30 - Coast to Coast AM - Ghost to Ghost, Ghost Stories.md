@@ -2812,7 +2812,7 @@ Real quickly, this reminds me of something I almost forgot about. A few years ag
 Oh yes.
 
 [02:21:05] Caller 31:  
-And from my vantage point, right across is is a restaurant which we shared the property with, and they were already closed. But there was one man left in there, and he was cleaning up. And there is a phone link. Like you hit three numbers, and we could call each other back and forth if we need to during the day.
+And from my vantage point, right across is a restaurant which we shared the property with, and they were already closed. But there was one man left in there, and he was cleaning up. And there is a phone link. Like you hit three numbers, and we could call each other back and forth if we need to during the day.
 
 [02:21:22] Art Bell:  
 Gosh.

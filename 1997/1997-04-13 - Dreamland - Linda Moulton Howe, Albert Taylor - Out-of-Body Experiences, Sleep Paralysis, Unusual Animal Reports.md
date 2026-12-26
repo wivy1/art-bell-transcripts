@@ -1184,7 +1184,7 @@ Yeah. Fascinating.
 It works.
 
 [01:44:24] Art Bell:  
-All right, I'll tell you. I have a very weird sleep pattern, as follows. I sleep for about three hours in the morning, and then I get up for the day, and then I sleep sometimes like two or three hours, or even four sometimes if I'm really tired in the late afternoon to early evening. And I have noticed a number of things, Albert. My sleep in the morning is much lighter, much less restful than my sleep in the afternoon. My sleep in the afternoon is is much deeper and more comprehensive. I'm probably doing a terrible thing by splitting my sleep patterns this way, but they're definitely different types of sleep. Which type of sleep would lend itself more easily to soul travel?
+All right, I'll tell you. I have a very weird sleep pattern, as follows. I sleep for about three hours in the morning, and then I get up for the day, and then I sleep sometimes like two or three hours, or even four sometimes if I'm really tired in the late afternoon to early evening. And I have noticed a number of things, Albert. My sleep in the morning is much lighter, much less restful than my sleep in the afternoon. My sleep in the afternoon is much deeper and more comprehensive. I'm probably doing a terrible thing by splitting my sleep patterns this way, but they're definitely different types of sleep. Which type of sleep would lend itself more easily to soul travel?
 
 [01:45:15] Albert Taylor:  
 Not not the one where you sleep very heavy, not the one where in the beginning of the sleep period, like in the first four hours, because that part of the sleep period you're going to go into a deep REM state, and you're not, and chances are you may not remember a lot of what goes on.

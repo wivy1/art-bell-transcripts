@@ -2312,7 +2312,7 @@ Well, I mean, you wouldn't be intimidated by a men in white.
 Well, yeah, I know. I understand that part of it, but I mean, actually intimidating them, or worse yet, breaking into a place and stealing evidence and that sort of thing. How do you sleep at night? How do you live with yourself?
 
 [01:54:39] Caller 19:  
-Well, well, because basically, you know, from our point of view, we feel that national security of the United States is is our prime motive.
+Well, well, because basically, you know, from our point of view, we feel that national security of the United States is our prime motive.
 
 [01:54:48] Art Bell:  
 Oh my God! There's been so much done in the name of national security, though.
@@ -2342,7 +2342,7 @@ Well, we may or may not. I mean, you know, there's certain of us that that work 
 Figures.
 
 [01:55:29] Caller 19:  
-And there's certain of us that work for insurance companies, protect their interests. There's certain of us that work for energy companies, and you know, in fact, nuclear power is is one of the interests that we try to go against because basically you know you can go through.
+And there's certain of us that work for insurance companies, protect their interests. There's certain of us that work for energy companies, and you know, in fact, nuclear power is one of the interests that we try to go against because basically you know you can go through.
 
 [01:55:44] Art Bell:  
 In other words, you're on the side of the oil company and you see nuclear power as a threat to the oil industry and you're acting in behalf of the oil industry.
@@ -2810,7 +2810,7 @@ which is German for warrior.
 Why did they consider, consider you to be a warrior? Because of your size?
 
 [02:11:03] Caller 20 (Christopher):  
-Well, I found without able to speak a language, not knowing where I was, disoriented. I no skills to speak of. Completely disoriented, I found myself in a situation where I was a slave, and the only skill, the markable skill I had at the time, was was my skills as a fighter. They certainly didn't didn't understand like concepts of current day martial arts or or boxing.
+Well, I found without able to speak a language, not knowing where I was, disoriented. I no skills to speak of. Completely disoriented, I found myself in a situation where I was a slave, and the only skill, the markable skill I had at the time, was was my skills as a fighter. They certainly didn't understand like concepts of current day martial arts or or boxing.
 
 [02:11:38] Art Bell:  
 So, in other words, to make a living, you had to beat people up.

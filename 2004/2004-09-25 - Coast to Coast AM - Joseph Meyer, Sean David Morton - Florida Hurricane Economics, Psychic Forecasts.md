@@ -1524,7 +1524,7 @@ Once again, I asked him. I asked him that same question. He said because the Uni
 You know, and I asked him every question that you're asking me. I said, "Why aren’t they spouting this from the rooftops?" And he said, "Because the bottom line is that everything I'm telling you is the best our intel can offer, but we can't prove it." And but
 
 [02:07:58] Art Bell:  
-Isn't isn't there increasing political pressure on the administration to get Bin Laden? And all the time they know he's dead anyway.
+Isn't there increasing political pressure on the administration to get Bin Laden? And all the time they know he's dead anyway.
 
 [02:08:06] Sean David Morton:  
 Already, well, it still gives us an excuse to actually be certain places and kick in doors and still run around and pretend we're chasing certain people. Although I believe that in Pakistan, and remember the Pakistanis have to come up with some sort of big win, which I think might be the second in command, al-Zawahiri. I'm sorry,

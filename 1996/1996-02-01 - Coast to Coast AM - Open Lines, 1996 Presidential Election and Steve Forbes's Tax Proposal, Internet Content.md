@@ -2609,7 +2609,7 @@ Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of peo
 No, that's not true, Charlie. The average family making around 40 grand would pay less, not more.
 
 [02:05:36] Caller 26 (Charlie):  
-Well, I think what I think what you have to do is you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
+Well, I think what I think what you have to do is you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is the better candidate.
 
 [02:05:48] Art Bell:  
 He's not, Charlie.

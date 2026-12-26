@@ -1480,7 +1480,7 @@ Mm. I don't know.
 Actually never cured a virus. I don't know. I- Cured. Even the even the common cold.
 
 [01:14:07] Ken Goddard:  
-Well, yeah. I mean, because the virus is is really a pretty simple creature. It's a you know kind of protein sheath with some genetic material in the middle that you know attaches on.
+Well, yeah. I mean, because the virus is really a pretty simple creature. It's a you know kind of protein sheath with some genetic material in the middle that you know attaches on.
 
 [01:14:16] Art Bell:  
 Can you think of one we've cured?

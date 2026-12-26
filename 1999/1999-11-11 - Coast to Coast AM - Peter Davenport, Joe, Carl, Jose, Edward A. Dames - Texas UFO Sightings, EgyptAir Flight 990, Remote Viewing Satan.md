@@ -723,7 +723,7 @@ Certainly would. Sure, of course, if they were military airplanes and they were 
 And if not, then they could be at least painted with radar, regular radar.
 
 [00:51:01] Captain Carl:  
-Well, you'll have to talk to the air traffic control experts about that. Believe it or not, a lot of the data received by the guys at the center is is transmitted by the transponders themselves, which really enhances the target imaging.
+Well, you'll have to talk to the air traffic control experts about that. Believe it or not, a lot of the data received by the guys at the center is transmitted by the transponders themselves, which really enhances the target imaging.
 
 [00:51:20] Jose:  
 Well, they've had to do a lot with the between aircraft. The ATC will not be able to see that.
@@ -798,7 +798,7 @@ We're about in the same ballpark.
 Okay. And from our perspective, it was moving a little bit faster from the position of where you guys were and where we were. It was moving a little bit faster. I would have thought initially, what are fighters doing up here, torching their afterburners and moving so fast in the formation? And they did start to move forward. in a faster manner than us, and we're only going point eight. And their movement would indicate to me at least that they were at least going point nine for a fighter, and that's what initially we thought they were.
 
 [00:55:01] Art Bell:  
-Did did either one of you see the formation break? In other words, we were discussing whether it might be a single aircraft or several aircraft. One might imagine you'd see some change in the formation indicating somebody was moving out of position. Did you see that?
+Did either one of you see the formation break? In other words, we were discussing whether it might be a single aircraft or several aircraft. One might imagine you'd see some change in the formation indicating somebody was moving out of position. Did you see that?
 
 [00:55:17] Jose:  
 No, it
@@ -1301,13 +1301,13 @@ Well, first I'd like to express my condolences to to the to those who lost loved
 That's absolutely what you said. Yes, and that
 
 [01:41:27] Edward A. Dames:  
-Full report, along with our diagrams and descriptions, is is available on our website, as well as media that you can view if you're interested in it.
+Full report, along with our diagrams and descriptions, is available on our website, as well as media that you can view if you're interested in it.
 
 [01:41:39] Art Bell:  
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
 
 [01:41:49] Edward A. Dames:  
-Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
+Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is retrieved,
 
 [01:43:04] Art Bell:  
 Wow,
@@ -1345,7 +1345,7 @@ Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice 
 You never you never fail to blow me away. Every time you're on this program, I think you're going one place and you go someplace altogether different.
 
 [01:45:18] Edward A. Dames:  
-Well, it's just direct knowledge. We all have these conspiracy theories, and we think we mind tries to figure it out. But the truth is always very simple, very direct. That's why I love my work. Remote viewing is is a great tool. It gets right to the answers. Nothing hides. Even more interesting is to turn the tool onto oneself. Take a look at those unanswered questions that in your own life.
+Well, it's just direct knowledge. We all have these conspiracy theories, and we think we mind tries to figure it out. But the truth is always very simple, very direct. That's why I love my work. Remote viewing is a great tool. It gets right to the answers. Nothing hides. Even more interesting is to turn the tool onto oneself. Take a look at those unanswered questions that in your own life.
 
 [01:45:45] Art Bell:  
 Well, I know that certainly in all the early years you worked with real nuts and bolt stuff. I mean, remote viewing can be called nuts and bolts; it really can't. But I mean, looking for gas canisters or looking for biological development areas or that sort of thing for our government. And now, at some point there, you began to see anomalous phenomena, various sorts of anomalous phenomena, which began leaking into the information retrieval. That actually began even during the military aspect of what you did, and certainly has followed on and even gone a lot further. I think with SciTech and when was it that began to happen? And how how did you handle that?
@@ -1817,7 +1817,7 @@ Taken off
 And really taken off.
 
 [02:23:49] Edward A. Dames:  
-Yes. Yeah. If you're interested in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
+Yes. Yeah. If you're interested in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
 
 [02:24:11] Art Bell:  
 We've got a link up. We've got a link.
@@ -1856,7 +1856,7 @@ I think he'll be very happy. Yes, we look at we we seem to be bored in America. 
 We're about to get kicked.
 
 [02:26:20] Edward A. Dames:  
-Yeah, we look around and the globe, and you've got a lot of suffering. Mother Nature is is doing its best to crush a lot of populations right now. We've been fairly fortunate, but I think there's something knocking on our door. Post haste here in America.
+Yeah, we look around and the globe, and you've got a lot of suffering. Mother Nature is doing its best to crush a lot of populations right now. We've been fairly fortunate, but I think there's something knocking on our door. Post haste here in America.
 
 [02:26:41] Art Bell:  
 You have talked about something called the kill shot from the sun.
@@ -2239,7 +2239,7 @@ All that that's happening. I'm not as concerned about that because that is a fai
 Really. By the way, before we get onto that, it's really odd, Ed. You know, if a cyclone hits India and tens of thousands die, we hear it almost as a byline in this country. You know, if tens of thousands of people died in the West or in Europe or in America, oh, it would be the size of that tragedy and the way it would be reported can't even be calculated, but in India, we sort of just mention it on the news.
 
 [02:55:35] Edward A. Dames:  
-I think there is an interesting thing occurring here that I'm beginning to notice, that the kinds of cataclysms, cataclysmic events of a geological, geophysical nature that we see occur in the southern hemisphere, it has an antithesis in the northern hemisphere that you are about to see, and that is large terrorist events. This is one of the things that I'm looking at now. In fact, I put together using members of the old military remote viewing unit a counter nuclear terrorism task force, where I only use alpha team members, the original team members on this, because it's such a dicey thing, we're looking at the real probability of nuclear terrorism, and that is is in its own way cataclysmic in the northern hemisphere.
+I think there is an interesting thing occurring here that I'm beginning to notice, that the kinds of cataclysms, cataclysmic events of a geological, geophysical nature that we see occur in the southern hemisphere, it has an antithesis in the northern hemisphere that you are about to see, and that is large terrorist events. This is one of the things that I'm looking at now. In fact, I put together using members of the old military remote viewing unit a counter nuclear terrorism task force, where I only use alpha team members, the original team members on this, because it's such a dicey thing, we're looking at the real probability of nuclear terrorism, and that is in its own way cataclysmic in the northern hemisphere.
 
 [02:56:30] Art Bell:  
 Well, we know there are a lot of Russian suitcase nuclear devices missing, gone, gone, gone. We know that's true.

@@ -153,7 +153,7 @@ May I stop you and ask you, do you think that that lack of remembrance or the fo
 Well, it's probably a little of each.
 
 [00:26:54] Budd Hopkins:  
-But I do think that there is is a very human built-in device which says I don't want to really remember this. And the thing was, John wasn't paying too much attention to this. But when we first with that particular incident, but that was the first one we decided to look into, and we explored it first with as much information as he could recall. Then when we did hypnotic regression, out came a pretty disturbing experience, which he can tell you about.
+But I do think that there is a very human built-in device which says I don't want to really remember this. And the thing was, John wasn't paying too much attention to this. But when we first with that particular incident, but that was the first one we decided to look into, and we explored it first with as much information as he could recall. Then when we did hypnotic regression, out came a pretty disturbing experience, which he can tell you about.
 
 [00:27:25] Art Bell:  
 All right, John, what did you?
@@ -536,7 +536,7 @@ We thought well over a week ago. Not because they sent us any, but copies. We ha
 I see.
 
 [01:11:58] Caller 2 (Tim):  
-And to John, I'm really intrigued. I've never experienced anything like what you have gone through. However, I don't doubt it in any way. I think that a lot of people experience this. But how personally, how does your family deal with it? How do you deal with your friends? I mean, is is it a topic of discussion on a relatively normal basis in your life, or is it something that it was hard for you to come out with? And always come here. Thanks, Art.
+And to John, I'm really intrigued. I've never experienced anything like what you have gone through. However, I don't doubt it in any way. I think that a lot of people experience this. But how personally, how does your family deal with it? How do you deal with your friends? I mean, is it a topic of discussion on a relatively normal basis in your life, or is it something that it was hard for you to come out with? And always come here. Thanks, Art.
 
 [01:12:26] John Velez:  
 Yes, sure. It's. I would imagine it's the same kind of a thing for a rape victim to come forward, or you know something similar. Is that the only thing I could compare it to? And as far as dealing with friends and family coming forward publicly, kind of put an end to my choice to as to who I talk, I talked to or told about it, or who I didn't. I'm kind of out there now. I have nothing to hide. I use my real name. I don't hide behind dots or anything.

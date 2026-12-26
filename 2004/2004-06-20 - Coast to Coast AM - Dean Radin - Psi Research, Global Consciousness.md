@@ -1224,7 +1224,7 @@ As a matter of fact, on a prior show, we actually made an attempt. I believe we 
 The possibility of an effect.
 
 [01:24:34] Art Bell:  
-Yes. Huh. And of course, the it just went. I say I exaggerate, but it went right off the charts at the 9/11 event. And there's some things about it that bear discussion. For example, the fact that it seemed to begin to go off the charts-my words-prior to the actual event itself. Is-is that right?
+Yes. Huh. And of course, the it just went. I say I exaggerate, but it went right off the charts at the 9/11 event. And there's some things about it that bear discussion. For example, the fact that it seemed to begin to go off the charts-my words-prior to the actual event itself. Is that right?
 
 [01:24:55] Dean Radin:  
 That is right. Three to four hours before the events unfolded, there began to be a very striking change in the random numbers.

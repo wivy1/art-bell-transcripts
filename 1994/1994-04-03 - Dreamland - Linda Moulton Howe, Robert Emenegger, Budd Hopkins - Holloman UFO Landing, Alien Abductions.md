@@ -1308,7 +1308,7 @@ All right, caller, thank you. Well, is there any?
 [01:36:25] Budd Hopkins:  
 The list is. I mean, a lot of the things you said are very important. Now, the issue of unsubstantiated intelligence, we have to also know. I've got what case of a man who was abducted who was severely retarded. I also have cases. One of the most bizarre things I've ever heard of: two people who were comatose in a hospital, who had been in a comatose state for a long time, evidently after a UFO visit to the hospital, showed puncture marks in the abdomen of the woman and an incision on the underside of the penis of the man. And these are people who hadn't been conscious for months. So it's hard to know.
 
-Now, also the substance abuse issue does come up because these are very psychologically undermining experiences. One is thrown into self doubt from the beginning. Am I crazy? What's going on here? This can't be real, et cetera, et cetera. And this can lead to that sort of problem. So much of what you said is is accurate.
+Now, also the substance abuse issue does come up because these are very psychologically undermining experiences. One is thrown into self doubt from the beginning. Am I crazy? What's going on here? This can't be real, et cetera, et cetera. And this can lead to that sort of problem. So much of what you said is accurate.
 
 [01:37:25] Art Bell:  
 So, is there any

@@ -806,7 +806,7 @@ I can tell you, you're you're talking about your phone. What you hear every nigh
 Would you say these are dangerous times in America?
 
 [01:17:00] Charles Duke:  
-I think they are very dangerous times, and they're tenuous times. They're times to move cautiously, and they're times to move with purpose, and they're times to move with vision. And I think there you must have determination, and you must have faith. And the one thing that I have faith in is not only the Lord, of course, but the Constitution of the United States is is still, as far as I'm concerned, sacred. Every legislator in this nation, state or federal, swears an oath to uphold that Constitution before God.
+I think they are very dangerous times, and they're tenuous times. They're times to move cautiously, and they're times to move with purpose, and they're times to move with vision. And I think there you must have determination, and you must have faith. And the one thing that I have faith in is not only the Lord, of course, but the Constitution of the United States is still, as far as I'm concerned, sacred. Every legislator in this nation, state or federal, swears an oath to uphold that Constitution before God.
 
 [01:17:37] Art Bell:  
 Of course, representative in most civil wars, both sides always claim to be upholding the Constitution or fighting for the sovereignty of the Constitution, whatever it happens to be. They always claim that, don't they?
@@ -1359,7 +1359,7 @@ And I don't want any heavy lobbying coming from our senators or our representati
 All right. Well, here's a hard question for you. You'll remember the Graham-Rudman effort, I'm sure, and it passed, and then nothing really happened. Is there a possibility that this could happen with your resolution? In other words, it's passed. There you have it. You've reaffirmed your right, but in fact, nothing ever comes of it.
 
 [01:50:52] Charles Duke:  
-Well, you know, if Colorado is the only state to pass it, then probably something similar to Gramm-Rudman is is going to happen. Actually, something very significant did happen with Gramm-Rudman. They moved most of the accounting off budget, and that's what was one of the great outrages of our time, I think.
+Well, you know, if Colorado is the only state to pass it, then probably something similar to Gramm-Rudman is going to happen. Actually, something very significant did happen with Gramm-Rudman. They moved most of the accounting off budget, and that's what was one of the great outrages of our time, I think.
 
 But in any case, we need to have other people offer this in their state legislatures as well. As I say, I know absolutely for certain that it will be offered in California next week. I don't want to break the news for anybody, but I have reason to believe that it's going to be introduced in Pennsylvania.
 

@@ -757,7 +757,7 @@ Layers.
 There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered. Well, Ken, you pick up the story.
 
 [01:33:11] Ken Johnston:  
-Okay, Neil Armstrong Jr. is is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
+Okay, Neil Armstrong Jr. is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
 
 [01:33:41] Art Bell:  
 Oh my!

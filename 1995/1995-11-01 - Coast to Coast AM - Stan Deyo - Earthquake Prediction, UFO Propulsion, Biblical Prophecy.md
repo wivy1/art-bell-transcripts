@@ -3138,7 +3138,7 @@ I know, I know, I can't believe that.
 And here we've got the presidents of these, some of them, frankly, to be indicted war criminals. I suspect sitting down at a table at a place where it is said we have collected, who knows what at Wright Patt. I believe that to be the case. I do believe that myself. Yeah, me too. What do you think's going on there?
 
 [03:15:58] Stan Deyo:  
-Well, look. Obviously, they're having a peace talk. The housing accommodations for the delegates is is military and Spartan. I think they have cable TV in the rooms and Air Force Chow and whatever. But it is not your normal billet for heads of state and you know wonderful relaxed talks.
+Well, look. Obviously, they're having a peace talk. The housing accommodations for the delegates is military and Spartan. I think they have cable TV in the rooms and Air Force Chow and whatever. But it is not your normal billet for heads of state and you know wonderful relaxed talks.
 
 [03:16:17] Art Bell:  
 Right.

@@ -672,7 +672,7 @@ So the theory is that they came to Earth to crossbreed with us so that they can 
 
 And the reasons for why they think this is because they're crossbreeding with thousands, if not hundreds of thousands, of American women. They'll be pregnant. They think they'll be pregnant for the first trimester, and then all of a sudden the fetus will be gone, and they don't know where it went. They have definitely confirmed as being pregnant, but the fetus is gone.
 
-And then some of them will be under regressive hypnosis and remember being in a craft and seeing what they are told is is their child, and they'll see a child that looks part human but also looks part alien. So that's where where that theory.
+And then some of them will be under regressive hypnosis and remember being in a craft and seeing what they are told is their child, and they'll see a child that looks part human but also looks part alien. So that's where where that theory.
 
 [01:06:41] Art Bell:  
 Again, I've talked to a number of people in the past weeks, John, that are confirming that as well, that a lot of fetuses simply disappear.
@@ -1027,7 +1027,7 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:26:21] John Lear:  
-Yeah, element 115 is is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion.
+Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very very large explosion.
 
 And what they do is they control this explosion to create heat, and also out of this reaction they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
@@ -1578,7 +1578,7 @@ What can I ask one more question?
 Yeah, very quickly.
 
 [01:49:28] Caller 21:  
-Yeah, do do you think that anything will come of this Roswell investigation?
+Yeah, do you think that anything will come of this Roswell investigation?
 
 [01:49:31] Art Bell:  
 All right, and yes, Representative Schiff, of course, is off and running on the investigation, as you know, John.

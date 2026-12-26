@@ -42,7 +42,7 @@ Well, no, I'm serious now. You said the cradle. That is the cradle of civilizati
 Well, that's the civilized spot is Bethlehem, Jerusalem, that area.
 
 [00:28:38] Art Bell:  
-Well, that's a Christian. That's a Christian center. But there, you know, a lot of people argue that Saddam's homeland is is really the center, the cradle of civilization.
+Well, that's a Christian. That's a Christian center. But there, you know, a lot of people argue that Saddam's homeland is really the center, the cradle of civilization.
 
 [00:28:49] Caller 1 (Fritz):  
 But when this scenario should replay, and I hope it will, there will be so much attention given. All the jets will fly around the Israeli jets. Imagine the Star of Bethlehem reappearing at the same spot like 2,000 years ago and shining a light down. I mean, nobody be thinking about shooting at it because it'd be it's a symbolism of the whole cradle of civilization.

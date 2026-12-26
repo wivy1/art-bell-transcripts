@@ -318,7 +318,7 @@ I mean, why would there, in law enforcement today in this country, federal, stat
 Wait a minute, Jordan. Wait a minute. Why would a Criminal Conspiracies Division imply that that group themselves was a criminal conspiracy? In other words, they are organized to try and find criminal conspiracies, and it doesn't take too much imagination to know that criminals conspire.
 
 [00:32:18] Jordan Maxwell:  
-Well, then you've just answered what I said. I'm not saying that the entire world is is in the hands of one group or one one group of societies, but I'm saying that the concept of a criminal conspiracy is something that we have always dealt with. There have always been brotherhoods and secret societies and fraternal orders, the assassins and and the religious orders. We know that these things go on throughout the world. They always have.
+Well, then you've just answered what I said. I'm not saying that the entire world is in the hands of one group or one one group of societies, but I'm saying that the concept of a criminal conspiracy is something that we have always dealt with. There have always been brotherhoods and secret societies and fraternal orders, the assassins and and the religious orders. We know that these things go on throughout the world. They always have.
 
 I'm just saying that it's logical to me that if there are many other smaller societies manipulating or causing chaos or causing disruption, why couldn't there be an organized effort on the part of very powerful people who have the money and the background and the experience to frighten people into doing things that they would not ordinarily do? All right. We know Hitler did that.
 
@@ -366,7 +366,7 @@ Yeah, the local lodges. I'm talking about occult Freemasonry, those societies wi
 All right, how does all of this, or even the higher realms of the Freemasons, connect to anything beyond the human race?
 
 [00:37:07] Jordan Maxwell:  
-Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of these symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
+Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of these symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
 
 [00:37:41] Jordan Maxwell:  
 And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with plaster and cement and bricks. So that when you were even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.

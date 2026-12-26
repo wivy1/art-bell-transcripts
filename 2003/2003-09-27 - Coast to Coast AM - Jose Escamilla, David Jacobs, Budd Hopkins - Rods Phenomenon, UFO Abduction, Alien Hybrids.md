@@ -455,7 +455,7 @@ No, you weren't. All right, I'm going to give you a few of these things very qui
 Budd. Why don't you take that first?
 
 [00:53:16] Budd Hopkins:  
-Well, is the first of all the descriptions is certainly accurate. That's the kind of description we get over and over and over again, have for decades. Whether or not the inferences as to what they imply are accurate or not is is another story. There are certainly logical inferences that a person could make, but they're not necessarily accurate. We don't really know.
+Well, is the first of all the descriptions is certainly accurate. That's the kind of description we get over and over and over again, have for decades. Whether or not the inferences as to what they imply are accurate or not is another story. There are certainly logical inferences that a person could make, but they're not necessarily accurate. We don't really know.
 
 [00:53:39] Art Bell:  
 Right,
@@ -476,7 +476,7 @@ In one of the cases I deal with in Sight Unseen, there seems to be a kind of nur
 We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
 
 [00:55:57] David Jacobs:  
-I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and and it leads you to one place. I think.
+I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and and it leads you to one place. I think.
 
 [00:56:45] Budd Hopkins:  
 Yeah, Art, I've been asked about that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.

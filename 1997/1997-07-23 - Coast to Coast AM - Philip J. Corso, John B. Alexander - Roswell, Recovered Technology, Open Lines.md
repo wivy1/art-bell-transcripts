@@ -2083,7 +2083,7 @@ In the sense that both involve amplification.
 Oh, you know, well, yeah, it is.
 
 [02:30:41] Caller 8:  
-Obviously, one involves solid state, and the other is is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented?
+Obviously, one involves solid state, and the other is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented?
 
 [02:31:07] Art Bell:  
 Did you not hear Colonel Corso say that they were encouraged to file patents on this technology that was developed with budget money that he supplied?

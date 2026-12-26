@@ -895,7 +895,7 @@ That would be equivalent to what Gautama Buddha was talking about, the state of 
 
 So, yes, in Scientology, that concept of clear, and in Dianetics, is the first time that concept came up. It is definitely a part of it.
 
-In terms of concept of evolution, No, I don't know that you know evolution is is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
+In terms of concept of evolution, No, I don't know that you know evolution is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
 
 The other thing I always find interesting is where the scientists say that you know a bunch of molecules got together and said, "Hey, listen, what do you think, Harry? Let's just become some genetic material, and we'll grow into something.
 

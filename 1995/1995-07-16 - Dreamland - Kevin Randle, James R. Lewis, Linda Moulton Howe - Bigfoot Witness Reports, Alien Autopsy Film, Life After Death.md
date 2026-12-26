@@ -289,7 +289,7 @@ What I would like to do, I think what's critical is we get a number of experts i
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I think we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's on the debris field. Is he in fact in the film?
+I think we need to establish the precise date, the precise location of the crash, as identified from the materials. Is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.

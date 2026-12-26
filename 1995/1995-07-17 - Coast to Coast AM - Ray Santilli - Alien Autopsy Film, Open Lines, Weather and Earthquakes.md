@@ -881,7 +881,7 @@ This is Randy. Hey, I had a couple things here. One, you know, on the heat and t
 Yes.
 
 [01:07:17] Caller 14 (Randy):  
-When temperatures do, but our bodies don't don't adapt as they did maybe fifty or a hundred years ago.
+When temperatures do, but our bodies don't adapt as they did maybe fifty or a hundred years ago.
 
 [01:07:23] Art Bell:  
 Your point is well made.
@@ -1611,7 +1611,7 @@ Well, now don't tell us the whole plot.
 I want to tell you the whole plot. Well, anyhow, I just didn't think it was right the way he.
 
 [01:40:39] Art Bell:  
-All right, all right, all right. Let's hold it there. Did did people die harder in the movie?
+All right, all right, all right. Let's hold it there. Did people die harder in the movie?
 
 [01:40:44] Caller 22 (Wayne):  
 No, not really.
@@ -1749,7 +1749,7 @@ Well, I got kind of sneaky. I was disappointed about not feeling any here in Las
 Yes, I know.
 
 [01:46:25] Caller 24:  
-I can tell by the movement of the pendulums, but otherwise I wouldn't, wouldn't even notice them.
+I can tell by the movement of the pendulums, but otherwise I wouldn't even notice them.
 
 [01:46:30] Art Bell:  
 Okay, thank you. Yeah, that man made, made an earthquake detector, which you can do electrically. In other words, you just hang something from the ceiling with some weight to it, and put it, put a circle around it, and make it a conductive circuit so that when, when it moves and touches the ring, it sets off an alarm. So you can make yourself a cute little earthquake detector that way if you really want to know. Now I'm not sure how that would react for a pure upward thrust, but for most earthquakes, I think it would register.
@@ -2102,7 +2102,7 @@ You didn't go.
 No way.
 
 [01:59:34] Art Bell:  
-Did, did anything happen to the place?
+Did anything happen to the place?
 
 [01:59:37] Caller 28 (Ken):  
 No.
@@ -2559,7 +2559,7 @@ I would,
 I would, listen, Ray. I also want to say to you that I don't blame you a bit. If I had film like that, you're not a ufologist. Your life is not devoted to trying to prove or disprove this one way or the other. And I don't blame you. I mean, if you can make some dollars from this, you paid dollars for it. There's nothing wrong with that.
 
 [02:30:39] Ray Santilli:  
-No, I, you know, there are a couple of things. Firstly, you know, there are elements of the UFO community that are very upset that you know that we have the film because we're a commercial organisation. Well, you know, we haven't spent you know years in the library or you know going through various books and researching the subject, and you know, so I can understand that you know that us having the film is is probably not the ideal situation for them. But you know, if we hadn't been a commercial company, we wouldn't have found it in the first place.
+No, I, you know, there are a couple of things. Firstly, you know, there are elements of the UFO community that are very upset that you know that we have the film because we're a commercial organisation. Well, you know, we haven't spent you know years in the library or you know going through various books and researching the subject, and you know, so I can understand that you know that us having the film is probably not the ideal situation for them. But you know, if we hadn't been a commercial company, we wouldn't have found it in the first place.
 
 [02:31:06] Unknown Speaker 6:  
 That's

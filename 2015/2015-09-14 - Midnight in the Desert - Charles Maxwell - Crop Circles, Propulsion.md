@@ -683,7 +683,7 @@ They're not theoretical physicists.
 For the record, I don't interview people who channel at all.
 
 [01:15:48] Charles Maxwell:  
-I didn't didn't think you did, sir.
+I didn't think you did, sir.
 
 [01:15:50] Art Bell:  
 No, I don't. Kelsey on Skype. Hello. Hello. Hello.
@@ -803,7 +803,7 @@ I'm going to be brutally honest with you now. The first of all, I didn't mention
 Right.
 
 [01:20:30] Charles Maxwell:  
-Going to Chilbolton, the antenna. I really don't know. I can tell you that the disc, the ASCII disc in the face, as much as people have fallen in love with that thing, is fake. It came down over three days, and I know this because Andreas Mueller went down there to Chilbolton and talked to a farm manager, and he said, clear as day, it was a three-day formation. So, the ASCII disc that everyone goes nuts about, with the alien, the typical grey, holding that disc is is undoubtedly fake.
+Going to Chilbolton, the antenna. I really don't know. I can tell you that the disc, the ASCII disc in the face, as much as people have fallen in love with that thing, is fake. It came down over three days, and I know this because Andreas Mueller went down there to Chilbolton and talked to a farm manager, and he said, clear as day, it was a three-day formation. So, the ASCII disc that everyone goes nuts about, with the alien, the typical grey, holding that disc is undoubtedly fake.
 
 [01:21:00] Caller 4:  
 Thank you.

@@ -764,7 +764,7 @@ We almost always do it together because we're joined by seven chords of energy. 
 Well, that's really interesting. Yeah, very, very interesting. Have you gone through any studies? Has any university come to you and sort of put you through a bunch of testing?
 
 [01:00:36] Unknown Speaker 2:  
-We, I think, we were tested when we were students of painting in Italy. We went to the Gemelli Institute, and they took pictures, and we saw twins in jars and things like that, but you know, we were never really given the psychological tests by anyone. No, and never since we became professional psychics have we been approached, which I think is is very interesting.
+We, I think, we were tested when we were students of painting in Italy. We went to the Gemelli Institute, and they took pictures, and we saw twins in jars and things like that, but you know, we were never really given the psychological tests by anyone. No, and never since we became professional psychics have we been approached, which I think is very interesting.
 
 [01:00:56] Art Bell:  
 Do you ever see things that scare you?
@@ -887,7 +887,7 @@ I'm not sure. I try to, you know, abstain from judgment in the whole thing, but 
 Wow, now that's really interesting. A lot of my guests feel that UFOs and other phenomena that we discuss on this program are commonly sourced in the astral realm, and we've always wondered when there will be, and if there ever could be a breakdown between the two, or even a communication established between the two. And you're telling me by 2030, we will have accomplished that.
 
 [01:12:16] Unknown Speaker 2:  
-Yes, we will. It's going to be quite exciting, and I believe that most of the energy that we do receive from UFOs, high and you know higher intelligence, is is benevolent. Been you know we don't see it as particularly harmful or evil. Some we do, yes, certainly, but I think by and large we will see a fairly Friendly communication overall.
+Yes, we will. It's going to be quite exciting, and I believe that most of the energy that we do receive from UFOs, high and you know higher intelligence, is benevolent. Been you know we don't see it as particularly harmful or evil. Some we do, yes, certainly, but I think by and large we will see a fairly Friendly communication overall.
 
 [01:12:47] Art Bell:  
 Well, while it's true that most of what we don't understand scares the you know what out of us, the fact of the matter is there have been accounts of abductions that don't sound really friendly.

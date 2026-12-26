@@ -36,7 +36,7 @@ Yeah, probably a quick program changer. Also, did you happen to see or catch any
 No.
 
 [00:25:01] Caller 1:  
-It was amusing because or interesting, I should say, because George Carlin spoke quite in detail about him feeling that something is is definitely going on, that the world is, as he said, heading quickly towards the drain. Really. And basically, he was explaining the quickening without using the terms.
+It was amusing because or interesting, I should say, because George Carlin spoke quite in detail about him feeling that something is definitely going on, that the world is, as he said, heading quickly towards the drain. Really. And basically, he was explaining the quickening without using the terms.
 
 [00:25:24] Caller 1:  
 Huh. And from George Carlin, I thought that was real interesting.

@@ -231,7 +231,7 @@ Yeah. As a matter of fact, AT&T does have underground installations all across t
 Aha.
 
 [00:33:23] Richard Sauder:  
-Most of them in isolated rural areas, and actually, in my book, I give a location of three of them: one in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
+Most of them in isolated rural areas, and actually, in my book, I give a location of three of them: one in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
 
 [00:33:50] Art Bell:  
 And what is it you think they do in these?
@@ -1004,7 +1004,7 @@ And the following comes from Marc Davenport, who of course is himself a research
 One is from John Rhodes himself, a researcher and previous guest on Dreamland. "Art, please ask Richard about the use of gravity anomaly maps in determining the location of underground facilities. I've used them in my own research and found them invaluable. Hi to Richard." What do you think?
 
 [01:32:41] Richard Sauder:  
-Sure, I think you have to use what works, and looking for geophysical anomalies is- is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a slightly different tack in my research, social scientists are very prone to just going right to the government documents and looking for information.
+Sure, I think you have to use what works, and looking for geophysical anomalies is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a slightly different tack in my research, social scientists are very prone to just going right to the government documents and looking for information.
 
 By training and by inclination, that's what we do, and that's what I did. And I dug up quite a lot of, as it turned out. I, by no means, wish to say that this is the only way to approach the issue. There's more than one way to skin a cat.
 

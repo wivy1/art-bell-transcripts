@@ -2480,7 +2480,7 @@ I hope this question's relevant. It seems like it might be in the field of John'
 Interesting question.
 
 [03:22:11] John Hogue:  
-Yes, there are, and also, there are many virgin births. Quetzalcoatl, the Messiah of the Indians, the Red Indians, was also born of a virgin. So Jesus's particular special role in the history of gynecology is, is not singular, but plural.
+Yes, there are, and also, there are many virgin births. Quetzalcoatl, the Messiah of the Indians, the Red Indians, was also born of a virgin. So Jesus's particular special role in the history of gynecology is not singular, but plural.
 
 [03:22:32] Art Bell:  
 Remarkable. On the toll-free line, you're on the air with John Hogue. Hello.

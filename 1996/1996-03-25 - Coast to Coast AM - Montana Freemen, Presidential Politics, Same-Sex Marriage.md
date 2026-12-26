@@ -596,7 +596,7 @@ Hi. I have my own theory about what's causing the sperm count to drop.
 What do you think it is?
 
 [01:09:45] Caller 11:  
-I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is is kind of wearing thin. You know, I mean, used out. So that it-
+I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is kind of wearing thin. You know, I mean, used out. So that it-
 
 [01:10:13] Art Bell:  
 Well, you know, we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God.
@@ -1496,7 +1496,7 @@ No, I didn't claim I was a Christian. I said I have a whole different take on it
 Oh, sorry about that. I misunderstood.
 
 [01:43:32] Caller 17 (Anson):  
-No, I don't want to claim to be something. But didn't you say that you go to a church? Christianity is is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what? The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love. But
+No, I don't want to claim to be something. But didn't you say that you go to a church? Christianity is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what? The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love. But
 
 [01:43:51] Caller 18 (Alice):  
 That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
@@ -1708,7 +1708,7 @@ Well, we've been there, done that. A lot of waste of money. The attorneys won. T
 Well. Yes, but you must have certain visitation rights.
 
 [01:53:16] Caller 20 (Scott):  
-On paper, I do. The thing is, the you know the boy is is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
+On paper, I do. The thing is, the you know the boy is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
 
 [01:53:32] Art Bell:  
 I hear you.

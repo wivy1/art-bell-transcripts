@@ -2254,7 +2254,7 @@ I mean that looks like that's going to break wide open.
 I know
 
 [03:20:13] John Hogue:  
-that is a very serious thing. I've been warning about that for about eight years. That the Trans-Caucasian region, as well as Turkey and Greece and that area, is are the trigger points. Fortunately, we got away with this week by the Balkans, which I estimated back eight years ago, 98, 99 would see a war there, the next Balkan war. And seems like we've missed the bullet on that and keep that because really the future of world wars is is about Balkanization.
+that is a very serious thing. I've been warning about that for about eight years. That the Trans-Caucasian region, as well as Turkey and Greece and that area, is are the trigger points. Fortunately, we got away with this week by the Balkans, which I estimated back eight years ago, 98, 99 would see a war there, the next Balkan war. And seems like we've missed the bullet on that and keep that because really the future of world wars is about Balkanization.
 
 [03:20:45] Caller 18:  
 Yeah.

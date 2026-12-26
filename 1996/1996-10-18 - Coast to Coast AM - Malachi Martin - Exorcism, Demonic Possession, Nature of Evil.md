@@ -1216,7 +1216,7 @@ So human love by itself is insufficient.
 It's insufficient. It can be ridiculed and mocked and imitated and reproduced falsely. When it is an echo of divine love, then it's divine.
 
 [02:19:19] Art Bell:  
-Speaking of false things, Doctor, is it possible or probable that a person taking drugs is is more susceptible to the possibility of possession?
+Speaking of false things, Doctor, is it possible or probable that a person taking drugs is more susceptible to the possibility of possession?
 
 [02:19:31] Malachi Martin:  
 Yes, yes. In fact, there's a twist to that I'd like to give to it. You can, through exorcism, be rid of a drug habit, because many, in many cases, not all, I'm sure, but in many cases, the lapse into a drug habit, the adoption of a drug habit, is the result of satanic influence, demonic activity. What you can get rid of it.

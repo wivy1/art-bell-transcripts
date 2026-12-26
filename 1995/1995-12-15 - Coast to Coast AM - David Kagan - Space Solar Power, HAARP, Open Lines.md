@@ -701,7 +701,7 @@ Right?
 And within the somewhat limited framework of even a major Hollywood production, it's a realistic, practical telling of Sunstroke to the film medium.
 
 [00:57:40] Art Bell:  
-Sunstroke envisions an accident where the satellite begins to go wild And begins to cut across the land, but wouldn't wouldn't another scenario be the military use of the technology?
+Sunstroke envisions an accident where the satellite begins to go wild And begins to cut across the land, but wouldn't another scenario be the military use of the technology?
 
 [00:57:56] David Kagan:  
 Yes,
@@ -1157,7 +1157,7 @@ That, in order, that depends. However, the efficiency. Let's talk about that. Th
 Oh, I see.
 
 [01:34:59] David Kagan:  
-This is the problem. And in regards to using the Schaffy field against the Germans, now the caller is is correct in making the proper analysis that the solar power satellite's microwave beam is of such a great intensity that yes, even if you hit beneath such a field, such a reflector, the beam, the microwaves from the beam would impinge on each other, impinge on all reflective surfaces, and eventually would would reach. Unfortunately,
+This is the problem. And in regards to using the Schaffy field against the Germans, now the caller is correct in making the proper analysis that the solar power satellite's microwave beam is of such a great intensity that yes, even if you hit beneath such a field, such a reflector, the beam, the microwaves from the beam would impinge on each other, impinge on all reflective surfaces, and eventually would would reach. Unfortunately,
 
 [01:35:34] Art Bell:  
 So so even if you were shielded, in other words, directly above you, there would be reflections that would be occurring from every angle.

@@ -532,7 +532,7 @@ Yeah, whatever.
 When you're in the bus, are you pretty much you know, everybody else has gone to Motel. I mean, you're in there alone.
 
 [00:38:18] Willie Nelson:  
-Well, right now, my sister who plays piano in the band and is is here, and she has some earphones on and she's listening to us talk. And David Anderson, who I think emailed to your address, some information. He's here listening. And Gator has got his earphones on listening.
+Well, right now, my sister who plays piano in the band and is here, and she has some earphones on and she's listening to us talk. And David Anderson, who I think emailed to your address, some information. He's here listening. And Gator has got his earphones on listening.
 
 [00:38:37] Art Bell:  
 I see. How does it work in such close quarters all the time? I mean, you got to be almost well. Actually, some of some people are your family, but aside from that, it's got to be almost like a family, doesn't it?

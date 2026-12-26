@@ -53,7 +53,7 @@ That's what I was just told by the VFW. 200,000 out of the 700,000 troops are no
 Holy mackerel!
 
 [00:07:12] Joyce Riley:  
-It's phenomenal. It is phenomenal to believe that we could have such a huge problem, such a huge impact, that we are not seeing the truth right before our eyes. Every nearly every Gulf War veteran I talk to is ill. Nearly every one complains of not just minimal problems but serious problems, and yet we're still answering back, doing hearings, sending out questionnaires, and there is no treatment going on. Art, that is the sad part. All of this stuff that's happening is is resulting in no treatment.
+It's phenomenal. It is phenomenal to believe that we could have such a huge problem, such a huge impact, that we are not seeing the truth right before our eyes. Every nearly every Gulf War veteran I talk to is ill. Nearly every one complains of not just minimal problems but serious problems, and yet we're still answering back, doing hearings, sending out questionnaires, and there is no treatment going on. Art, that is the sad part. All of this stuff that's happening is resulting in no treatment.
 
 [00:07:44] Art Bell:  
 I saw an interview on CNN with a Gulf War vet who was quite ill and who had gone to the Veterans Administration, and everybody could go to. And what they essentially told him was, "You're concentrating on your health problems too much. Get a life."
@@ -513,7 +513,7 @@ Well, penicillin. Now, let me first of all here give the disclaimer. I am not a 
 Yes. Okay. Actually, I'm still on active duty. I was going to active duty doctors, and the one doctor that I was going to, who was kind of in charge of the, there was quite a few people that were sick in my group, and he was kind of in charge of it. And he was apparently on the board in Washington, and what he had told us is that he'd pretty much made it known. Yeah, we know that you were exposed. We're not exactly sure what it is, and it doesn't really matter. We're just going to treat it with a bunch of antibiotics and try and kill it.
 
 [01:11:00] Joyce Riley:  
-Well, the doxycycline is is the effective agent for the mycoplasma. Okay. So I'll simply say that, and you may have to go to a private doctor to get that because DOD facilities are not allowed to use doxycycline right now. But please contact me. I'd like to give you the video. It's free of charge to Gulf War veterans. I'd like to get you the doxynet package and the information that we have on the doxycycline to provide for you.
+Well, the doxycycline is the effective agent for the mycoplasma. Okay. So I'll simply say that, and you may have to go to a private doctor to get that because DOD facilities are not allowed to use doxycycline right now. But please contact me. I'd like to give you the video. It's free of charge to Gulf War veterans. I'd like to get you the doxynet package and the information that we have on the doxycycline to provide for you.
 
 [01:11:20] Art Bell:  
 Let's get it to everybody. Now you say it's free of charge to Gulf War vets, and I guess everybody else can also get it, right?
@@ -1145,7 +1145,7 @@ Sure, and you're like most of the guys, really, because when these little things
 That's what happened to me. They keep coming back, or it leaves a scar, a real hard scar.
 
 [02:03:01] Joyce Riley:  
-That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600% increase in the tumor rates in the active duty military from '91 to '94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
+That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600% increase in the tumor rates in the active duty military from '91 to '94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is it biological? Is it chemical? Is it depleted uranium? I don't know.
 
 [02:03:34] Caller 15 (Mike):  
 What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my whole arm is just numb.

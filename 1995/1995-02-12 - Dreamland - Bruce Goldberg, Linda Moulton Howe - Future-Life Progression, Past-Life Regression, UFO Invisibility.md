@@ -459,7 +459,7 @@ Well, actually, I tell you, when I do the regression, I can't speak for anyone e
 
 In fact, I've had people who just used my past life regression tape. Here's a very interesting woman who shared me on a radio show out of Boston, and she ordered this tape and she went into a past life that took her into North Carolina in the late 1600s, where she was working on a farm, a plantation of cotton or whatever it was. And she then took a vacation, decided to check this out, went into the court records, and by the way, the court records on the East Coast do have inventory going back to the 1600s. They're actually kept on court files, and in fact, it turned out that the number of bushels of cotton that she read out in trance that she remembered was actually on the court records, and that her name, the date, the family that she had, all that verified. So she literally documented her life just by playing a past life regression tape, and she'd never been south of the Mason-Dixon line in her life. She was a good old New Englander from heart, and so here's an example of another case of people actually validating it.
 
-So I think the information, if properly done, we're assuming the person is a competent therapist, we're assuming that the patient trusts the therapist, and that this isn't some sort of a game or joke, and that there is, you know, the person is is in a decent level of trance. That really isn't difficult at all, and I think the information, properly done, is extremely valid.
+So I think the information, if properly done, we're assuming the person is a competent therapist, we're assuming that the patient trusts the therapist, and that this isn't some sort of a game or joke, and that there is, you know, the person is in a decent level of trance. That really isn't difficult at all, and I think the information, properly done, is extremely valid.
 
 So valid that not only am I, but my colleagues are, as a forensic consultant, hypnosis, age regression, just age regression, not past life, is used in all major police departments in this country. Every LAPD, NYPD, all of them, they all have either people like me, outside consultants, or captains, or sergeants, or lieutenants, etc. People who are trained to use investigative hypnosis to go back to get data that can be corroborated in the penalty in their investigation, and it's done all the time.
 
@@ -1141,7 +1141,7 @@ But the contacts, we're still going to have many contacts as we do now occasiona
 Do you believe that our government now knows they exist?
 
 [01:30:43] Bruce Goldberg:  
-Oh, absolutely. Are you kidding? I mean, between between the I mean, if the incidents in New Mexico don't don't scare people, or or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
+Oh, absolutely. Are you kidding? I mean, between between the I mean, if the incidents in New Mexico don't scare people, or or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
 
 [01:31:19] Art Bell:  
 Well, I'll give you this, doctor. If our government was able to keep secret the fact that they fed radiation in milk to six-year-old children, they could certainly keep the other secret.
@@ -1338,7 +1338,7 @@ All right.
 [01:42:34] Bruce Goldberg:  
 Well, the devil really, you know, we don't really have any evidence of a devil other than certain reports and things of theological nature. Basically, what the devil could represent is the negative thoughts people have when they read too many newspaper articles that are negative, or when they watch the eleven o'clock news too many times, or just listen to the naysayers that say the world's going to end and the sky is going to fall and all that kind of stuff. The devil really doesn't exist. The God concept does exist as perfect energy, but I'm not a believer in the demonic aspects or the devil. I've never seen it.
 
-Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
+Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is just in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
 [01:43:28] Art Bell:  
 All right. What about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it demonic?
@@ -1481,7 +1481,7 @@ Well, this is like this is
 [01:49:16] Bruce Goldberg:  
 Like a medium of communication. Apparently, I think what you're having here is a little bit different than your usual dream.
 
-I think this person is is actually quite possibly trying to communicate with you. What, what I can suggest, there is an out-of-body experience tape that- if you call my 1-800-527-6248 number-
+I think this person is actually quite possibly trying to communicate with you. What, what I can suggest, there is an out-of-body experience tape that- if you call my 1-800-527-6248 number-
 
 [01:49:34] Art Bell:  
 Slower, slower.

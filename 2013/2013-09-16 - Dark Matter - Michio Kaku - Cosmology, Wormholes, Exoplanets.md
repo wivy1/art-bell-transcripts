@@ -293,7 +293,7 @@ Well, that's what we're fearful of. You know, cesium, strontium, and iodine occu
 Okay, professor, if you were a one man committee in charge of deciding what the world needs to do with nuclear power and nuclear power plants, and where we go as a world from here for energy, what would your advice to the world be with respect to nuclear power?
 
 [00:57:31] Michio Kaku:  
-Well, I think every country has to decide for itself, but the Germans have decided, and they've thrown in the towel. Nuclear power is going to be phased out in Germany. Also, Switzerland; they both have phased out nuclear energy. Italy is is teetering. Japan. Every poll shows that the people do not want nuclear,
+Well, I think every country has to decide for itself, but the Germans have decided, and they've thrown in the towel. Nuclear power is going to be phased out in Germany. Also, Switzerland; they both have phased out nuclear energy. Italy is teetering. Japan. Every poll shows that the people do not want nuclear,
 
 [00:57:49] Art Bell:  
 Right.
@@ -449,7 +449,7 @@ Yes,
 I'm sorry, I had to throw that in. Okay, so anyway, I guess there's a lot of planets out there, and we're looking. I guess we're looking harder and harder. What's the deal with Kepler?
 
 [01:06:34] Michio Kaku:  
-Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know 1% or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
+Yeah, well, unfortunately, Kepler is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know 1% or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
 
 [01:07:30] Art Bell:  
 It could, but again, where are they? I mean, I want radio or TV or some. For example, will we ever have an instrument even in space delicate enough to detect any sign at all of civilization, even if they're not trying to communicate?
@@ -956,7 +956,7 @@ You know, one day someone's going to have a suitcase bomb, and you know, put it 
 Professor? Were those real?
 
 [01:58:53] Michio Kaku:  
-Suitcase bombs are actually real. In that sense, you can get a credible nuclear device that's quite small and compact that will do a considerable amount of damage, and that's what we have to worry about. You know, people worry about missiles, but a suitcase bomb is is in some sense worse.
+Suitcase bombs are actually real. In that sense, you can get a credible nuclear device that's quite small and compact that will do a considerable amount of damage, and that's what we have to worry about. You know, people worry about missiles, but a suitcase bomb is in some sense worse.
 
 [01:59:08] Art Bell:  
 There was always sort of a debate about whether that was science fiction or it was real, and you're saying it's real?
@@ -1088,7 +1088,7 @@ But apparently, NASA will bypass the moon. The Chinese will be on the moon aroun
 Well, I would say that ultimately it would be to our advantage on Earth to begin to place humans, wouldn't it, on other planets? Difficult as it may be, just in case.
 
 [02:13:00] Michio Kaku:  
-Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, 6 miles across, can wipe out all life as we know it. Yes. And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is is one possibility. And
+Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, 6 miles across, can wipe out all life as we know it. Yes. And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is one possibility. And
 
 [02:13:37] Art Bell:  
 Well, they're always talking about you know. Yesterday we had this close call with an asteroid.

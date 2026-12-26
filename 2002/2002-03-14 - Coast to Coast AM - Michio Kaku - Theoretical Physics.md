@@ -566,7 +566,7 @@ Computers don't ask that question yet, right?
 Not yet.
 
 [00:37:19] Michio Kaku:  
-Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or atomic consciousness. They won't think like us. Our thinking is is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
+Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or atomic consciousness. They won't think like us. Our thinking is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
 
 [00:37:58] Art Bell:  
 Can we imagine how that might be?

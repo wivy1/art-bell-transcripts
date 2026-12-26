@@ -1167,7 +1167,7 @@ Okay. Roughly this it works off the Einsteinian E=mc squared, and the way that I
 You know, I was going to guess that.
 
 [01:20:37] Caller 14 (Mike):  
-Uh huh. Now, are you familiar with this process? This is based off of the Erwin Schröd, excuse me, not Erwin Schrödinger. I can't remember the name for it. But the way it works is you take a calcite crystal and firing the laser a laser into it that creates a calcium vapor in a vacuum. Now, when a photon beam is is fired through this, it creates two identical neutrino rays.
+Uh huh. Now, are you familiar with this process? This is based off of the Erwin Schröd, excuse me, not Erwin Schrödinger. I can't remember the name for it. But the way it works is you take a calcite crystal and firing the laser a laser into it that creates a calcium vapor in a vacuum. Now, when a photon beam is fired through this, it creates two identical neutrino rays.
 
 [01:20:58] Art Bell:  
 Yes.

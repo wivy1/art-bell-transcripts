@@ -919,7 +919,7 @@ He's going to give you an honest test.
 [00:47:40] Mike Rogers:  
 Yeah, exactly, and that's the way he presented this to me.
 
-So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
+So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in and everybody got done. It didn't finish until late that night because it took so long for each one.
 
 [00:47:56] Art Bell:  
 Ooh, that's a big process.
@@ -1606,7 +1606,7 @@ Okay. How has this experience affected your life? In other words, spiritually, e
 You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:22:12] Art Bell:  
-Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
+Would you say the same thing, Mike? In other words, did your life from that moment on change forever?
 
 [01:22:17] Mike Rogers:  
 Oh yeah, what you described there is perfect. That's really the way it is.
@@ -1812,7 +1812,7 @@ No, that's right.
 They that by the way they did it.
 
 [01:32:46] Art Bell:  
-Yeah, they showed her crying as though she couldn't, couldn't say, "Yes, I believe you," or something like that.
+Yeah, they showed her crying as though she couldn't say, "Yes, I believe you," or something like that.
 
 [01:32:50] Mike Rogers:  
 Right, but she did have an awful hard time with the community, and she was in a personal crisis as a result of that, and that was instrumental in our divorce.

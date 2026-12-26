@@ -1271,7 +1271,7 @@ Well, the answer is yes. You mentioned early on baby steps, and that's something
 So you might end up cooking a mouse, for example.
 
 [01:06:33] David Anderson:  
-Exactly, or radiating the mouse is maybe a better way to put it. But we know we can solve this problem, and when we solve this problem, the impact this technology could have on research, you know, finding cures for diseases like heart disease, cancers, diabetes, and AIDS is is absolutely profound. And eventually, when we can use this on a living person, the science fiction days of stasis fields or disease regression fields might not be science fiction anymore.
+Exactly, or radiating the mouse is maybe a better way to put it. But we know we can solve this problem, and when we solve this problem, the impact this technology could have on research, you know, finding cures for diseases like heart disease, cancers, diabetes, and AIDS is absolutely profound. And eventually, when we can use this on a living person, the science fiction days of stasis fields or disease regression fields might not be science fiction anymore.
 
 [01:07:01] Art Bell:  
 What do you believe stands between you and the ability to subject biological entities to this? In other words, what in the manner that you now create the field, there's going to have to be a whole new manner of the creation of that field to avoid the effect on biological organisms, isn't there?
@@ -1343,7 +1343,7 @@ Oh wow, that's such a hard question because there's so much information on the s
 I wish I could. My area. Hey, who knows? But I'm saying, based on what you know now about what you have done, if they had been doing what was described at that time, is it possible they would have done great biologic injury to, you know, the volunteers?
 
 [01:14:16] David Anderson:  
-I think again, the technology that we're using is is drastically different. But I think the answer to that is yes. I think you're pretty familiar with the dangers of electromagnetic radiation. Was this due to a rip or tear in time, or was it due to the radiation effect, or a little of both? A little of both.
+I think again, the technology that we're using is drastically different. But I think the answer to that is yes. I think you're pretty familiar with the dangers of electromagnetic radiation. Was this due to a rip or tear in time, or was it due to the radiation effect, or a little of both? A little of both.
 
 [01:14:36] Art Bell:  
 I mean, you'd sure you'd be cooking people with immense amounts of RF, rotating RF fields, as was described in that experiment, and so it could have been a little bit of both.
@@ -2144,7 +2144,7 @@ Well, it's a two-part answer, Scott. If, as I mentioned, that there are two thin
 Don't tell me it was four or five. Actually, it was a hundred and something, 130 or 40 megahertz, I believe, and then later 400 megahertz.
 
 [02:18:04] David Anderson:  
-Yeah. What's interesting, as I mentioned before, though, Scott, is that the frequency that we use, or just the fact that we're inducing the rotational electromagnetic field, is is important for stability, but it's not a key fundamental thing. The other place where frequency plays a role, as I mentioned, was in the Doppler effect on whatever we place inside the field and what's outside the field, how it, you know, when it passes through the boundary layer, how it gets Dopplered up or down. Did I answer your question, Scott?
+Yeah. What's interesting, as I mentioned before, though, Scott, is that the frequency that we use, or just the fact that we're inducing the rotational electromagnetic field, is important for stability, but it's not a key fundamental thing. The other place where frequency plays a role, as I mentioned, was in the Doppler effect on whatever we place inside the field and what's outside the field, how it, you know, when it passes through the boundary layer, how it gets Dopplered up or down. Did I answer your question, Scott?
 
 [02:18:32] Caller 8 (Scott):  
 Yeah. Well, theoretically, would time travel be able to let you get eight hours of sleep in four hours?
@@ -2537,7 +2537,7 @@ That is correct.
 Can you explain at a very simple model level, like take a single atom? What did those three things do to the protons, neutrons, and electrons to like a single atom? How does that? How does the or does the effect happen totally outside of the atom, like the space around the atom, like maybe the zero point field or some other field of energy, a sea of energy around us?
 
 [02:49:23] David Anderson:  
-I think it's the latter. I think it's the same example, and I always fall back to because it's an easier example. The twin paradox. That that twin traveling in a high-speed spaceship is is experiencing a relativistic effect within you know the object that is traveling at that high speed. And it's the same within our time warp field. Anything within that boundary layer is seeing a relativistic effect. And it's more of a relativistic effect than a quantum effect.
+I think it's the latter. I think it's the same example, and I always fall back to because it's an easier example. The twin paradox. That that twin traveling in a high-speed spaceship is experiencing a relativistic effect within you know the object that is traveling at that high speed. And it's the same within our time warp field. Anything within that boundary layer is seeing a relativistic effect. And it's more of a relativistic effect than a quantum effect.
 
 [02:49:52] Caller 12:  
 Can you explain what the three components do to the space? I mean, theoretically, around the or inside the field. What do the lasers and the gas and the rotating electromagnetic field actually do theoretically to the space around or to the sea of energy around the object?

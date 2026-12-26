@@ -796,7 +796,7 @@ So you know you really get grilled, and so you don't just go through the thing o
 He was going to give you an honest test.
 
 [00:50:19] Mike Rogers:  
-Yeah, exactly, and that's the way he presented this to me. So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in, and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
+Yeah, exactly, and that's the way he presented this to me. So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in, and everybody got done. It didn't finish until late that night because it took so long for each one.
 
 [00:50:36] Art Bell:  
 Ooh, that's a big process.
@@ -1439,7 +1439,7 @@ Okay. How has this experience affected your life? In other words, spiritually, e
 You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:27:33] Art Bell:  
-Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
+Would you say the same thing, Mike? In other words, did your life from that moment on change forever?
 
 [01:27:38] Mike Rogers:  
 Oh yeah, what you described there is perfect. That's really the way it is.
@@ -1643,7 +1643,7 @@ No, that's right.
 They believe that by the way they did it.
 
 [01:38:08] Art Bell:  
-Yeah, they showed her crying as though she couldn't couldn't say yes, I believe you or something like that.
+Yeah, they showed her crying as though she couldn't say yes, I believe you or something like that.
 
 [01:38:12] Mike Rogers:  
 Right, but she did have an awful hard time with the community, and she was in a personal crisis as a result of that, and that was instrumental in our divorce.
@@ -2569,7 +2569,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -2617,7 +2617,7 @@ Well, I was hesitant, you know, because you know the imperfections in the scienc
 You weren't, you were not worried. It was a some kind of a setup.
 
 [02:50:26] Travis Walton:  
-No, you know, this guy is is impeccable credentials wise. He was the state police polygraph expert for many years, and now that he's in private practice, police departments and judges and lawyers still come to him. That's almost his entire clientele.
+No, you know, this guy is impeccable credentials wise. He was the state police polygraph expert for many years, and now that he's in private practice, police departments and judges and lawyers still come to him. That's almost his entire clientele.
 
 [02:50:45] Art Bell:  
 So he's good. They you went did this in Phoenix,
@@ -2700,7 +2700,7 @@ Yeah. And up to that point, I was just just so incredibly traumatized. I hadn't 
 I remember the last time, in fact, we did an interview with you. You could barely get it out, Travis.
 
 [02:54:19] Travis Walton:  
-Yeah, you know, the longer goes, the easier it is, you know. But this has taken many years. I mean, it's it still is is not easy to talk about.
+Yeah, you know, the longer goes, the easier it is, you know. But this has taken many years. I mean, it's it still is not easy to talk about.
 
 [02:54:27] Mike Rogers:  
 I sound quite a bit more relaxed and little a little more able to talk about it as time goes by. I can see I can see that growing.
@@ -3095,7 +3095,7 @@ Why do I think there's another book somewhere in you, Travis?
 Nah, I got no no no intention of going beyond.
 
 [03:21:09] Art Bell:  
-When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did did you get to see it before everybody else?
+When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did you get to see it before everybody else?
 
 [03:21:22] Travis Walton:  
 Well, I attended a screening with the actors. Ah, Hollywood.
@@ -3137,7 +3137,7 @@ You do have to give the movie credit for one thing. Above all, it did allow the 
 Right?
 
 [03:23:16] Mike Rogers:  
-And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, back to certain specific individuals who were very harsh on us, this just doesn't doesn't occur anymore. It created a large believability in
+And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, back to certain specific individuals who were very harsh on us, this just doesn't occur anymore. It created a large believability in
 
 [03:23:34] Travis Walton:  
 Sure

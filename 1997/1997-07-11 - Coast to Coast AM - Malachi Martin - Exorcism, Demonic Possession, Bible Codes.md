@@ -758,7 +758,7 @@ Yes, but you have their prior consent. At some given moment, they've said yes. T
 Violating their civil rights.
 
 [01:15:21] Malachi Martin:  
-Yes, because I mean, if we suspect that John X is possessed, if we have strong reasons for thinking so, unless we have John's general consent or his particular consent, and John is is over eighteen; he's an adult. We just can't agress him and tie him down. Not in this day and age.
+Yes, because I mean, if we suspect that John X is possessed, if we have strong reasons for thinking so, unless we have John's general consent or his particular consent, and John is over eighteen; he's an adult. We just can't agress him and tie him down. Not in this day and age.
 
 [01:15:46] Art Bell:  
 So you can only exorcise those who are less than perfectly possessed.

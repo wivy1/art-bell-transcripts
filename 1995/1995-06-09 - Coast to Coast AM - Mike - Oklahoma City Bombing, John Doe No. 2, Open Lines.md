@@ -1577,7 +1577,7 @@ I- there's, there's things in this investigation I cannot say, but I can tell yo
 All right. Why hasn't the FBI moved, picked him up? Best guess.
 
 [01:57:25] Mike:  
-I don't know. I think the scope of the investigation is, is wider than just him. You know, when you think the last report was anywhere from three to five individuals.
+I don't know. I think the scope of the investigation is wider than just him. You know, when you think the last report was anywhere from three to five individuals.
 
 [01:57:33] Art Bell:  
 So in other words, they might be waiting for him to make contact and lead them further down the trail,
@@ -2323,7 +2323,7 @@ I've always wondered why would he bomb a building in Oklahoma if he was retaliat
 Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
 
 [02:41:54] Caller 26 (Steve):  
-Well, I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
+Well, I don't know about that, but if the guy here does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
 
 [02:42:04] Art Bell:  
 It's another good point. Yeah,

@@ -2479,7 +2479,7 @@ And I totally respect him. I think there are people around him that are absolute
 And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."
 
 [02:28:50] Kathleen A. Keating:  
-That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their group is is so entrenched that they've got a lot of connections and a lot of things they can do to people.
+That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their group is so entrenched that they've got a lot of connections and a lot of things they can do to people.
 
 [02:29:09] Art Bell:  
 Kathleen, I always at this juncture in the program, I know you're in Nebraska. You're a time zone or two away.
@@ -2721,7 +2721,7 @@ First of all, I'd like to say I enjoy listening to your show, Art. But I can't h
 Okay, is a contradiction.
 
 [02:41:54] Kathleen A. Keating:  
-Yeah, and I think it's all interrelated. I think that all of this is is so complicated that every piece belongs to the puzzle, and it's not going to be a perfect picture yet. We don't have the whole glimpse, but it's all related. Yes, we do condemn ourselves by our actions, but God is going to clean house. There's no doubt about it.
+Yeah, and I think it's all interrelated. I think that all of this is so complicated that every piece belongs to the puzzle, and it's not going to be a perfect picture yet. We don't have the whole glimpse, but it's all related. Yes, we do condemn ourselves by our actions, but God is going to clean house. There's no doubt about it.
 
 [02:42:17] Art Bell:  
 It's just that we're the ones with the brooms.
@@ -3331,7 +3331,7 @@ You have Lucifer's side of the story. You've got Lucifer's side here on Earth. Y
 Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, "Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
 
 [03:05:52] Kathleen A. Keating:  
-Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.
+Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.
 
 [03:06:17] Caller 19:  
 Well, my personally, having been all my life told as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my 20 year old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.

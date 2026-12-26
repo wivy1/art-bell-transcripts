@@ -914,7 +914,7 @@ Mm-hmm. Okay. But
 Any any other photograph that you hit, you'll get a full screen blow up.
 
 [01:03:37] Art Bell:  
-All right. I'm to the point where I see the skulls, and it says click to the site. So I should do do that.
+All right. I'm to the point where I see the skulls, and it says click to the site. So I should do that.
 
 [01:03:44] Lloyd Pye:  
 Click to the site. Exactly.
@@ -1595,7 +1595,7 @@ Right. Okay, well, whether you're talking about myth of that long ago which you 
 Modern day abductions.
 
 [02:04:34] Art Bell:  
-Does does myth and legend tell us anything about motive, and or anything else? Does it give us? As
+Does myth and legend tell us anything about motive, and or anything else? Does it give us? As
 
 [02:04:41] Paula Gunn Allen:  
 A matter of fact, the majority of our our stories, our our oral traditions,

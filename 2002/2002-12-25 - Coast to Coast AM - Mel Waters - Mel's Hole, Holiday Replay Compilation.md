@@ -3278,7 +3278,7 @@ And at that point I assume that it sunk even deeper than it you know than it was
 Hey, Mel, I wonder if this is the way the holes got made in the first place.
 
 [02:17:12] Mel Waters:  
-I again, I do do not know what you know. What the mechanism here is?
+I again, I do not know what you know. What the mechanism here is?
 
 [02:17:18] Art Bell:  
 Because so far, what you've described sounds like it's making a new hole.

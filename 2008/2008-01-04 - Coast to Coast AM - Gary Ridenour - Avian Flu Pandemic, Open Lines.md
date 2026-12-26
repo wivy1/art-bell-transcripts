@@ -950,7 +950,7 @@ Well, it's because the people that live there live in close proximity to chicken
 Actually, I don't think they even know where the Ebola virus comes from or what brings it around at any given moment. Do they?
 
 [01:20:37] Gary C. Ridenour:  
-No, there's multiple variations of it. A lot of it's circumstantial. It popped up about 1976, and they have looked around. They found that the bat bats will carry it, but nothing else seems to be too interested in it. Whereas going and looking at the avian flu, the viral mass of the avian flu is just so huge that the possibility for mutation is is very easy. I mean, that's the way evolution happened: is that you had to get a huge mass of animals for a slight change to happen. Because this viral mass is so huge, Europe just announced that by spring the avian flu will be endemic in their country. I mean, in Europe, in other words, the entire all of Europe will be saturated with it.
+No, there's multiple variations of it. A lot of it's circumstantial. It popped up about 1976, and they have looked around. They found that the bat bats will carry it, but nothing else seems to be too interested in it. Whereas going and looking at the avian flu, the viral mass of the avian flu is just so huge that the possibility for mutation is very easy. I mean, that's the way evolution happened: is that you had to get a huge mass of animals for a slight change to happen. Because this viral mass is so huge, Europe just announced that by spring the avian flu will be endemic in their country. I mean, in Europe, in other words, the entire all of Europe will be saturated with it.
 
 [01:21:33] Art Bell:  
 So, with that much viral load everywhere, the possibility for a mutation-I'm sure they can do the numbers on it.

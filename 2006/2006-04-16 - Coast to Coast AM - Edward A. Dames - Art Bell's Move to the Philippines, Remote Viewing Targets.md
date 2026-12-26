@@ -584,7 +584,7 @@ Well, once you streamline the process, it we know exactly what to do. For instan
 To. You mean you mean virtually get in the murderer's mind?
 
 [00:50:47] Edward A. Dames:  
-No, no. No. We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
+No, no. No. We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
 
 [00:51:57] Art Bell:  
 Well, over
@@ -656,7 +656,7 @@ Yeah. So her disposition and many of my students in my last workshop in Las Vega
 And
 
 [00:56:11] Edward A. Dames:  
-Now with this technique, this precise technique, The technique is is independent of topography or terrain. We open water, tundra, you name it, desert. We can pinpoint an ancient city as well as a body in the water.
+Now with this technique, this precise technique, The technique is independent of topography or terrain. We open water, tundra, you name it, desert. We can pinpoint an ancient city as well as a body in the water.
 
 [00:56:28] Art Bell:  
 Do you believe her body will be located in the manner, you know, in the manner that you just suggested? It'll be found.

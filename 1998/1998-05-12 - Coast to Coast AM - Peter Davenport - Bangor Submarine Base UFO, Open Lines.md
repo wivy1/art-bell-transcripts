@@ -359,7 +359,7 @@ And he gave us the standard. I asked him if there are were nuclear devices there
 To be expected, I think.
 
 [00:43:30] Art Bell:  
-Yeah, to be expected. A very interesting call. Now, let's refresh the audience. A lot of them have not heard, even some of your own Washington residents have called, and they didn't even know what the heck happened in Washington. So let's begin at the beginning and do do a couple of the audio clips.
+Yeah, to be expected. A very interesting call. Now, let's refresh the audience. A lot of them have not heard, even some of your own Washington residents have called, and they didn't even know what the heck happened in Washington. So let's begin at the beginning and do a couple of the audio clips.
 
 [00:43:46] Peter Davenport:  
 Yeah, I'd be happy to do that. Why don't we give our listeners a minute or two to get up to the website? I think it would be very interesting to them to look at the image that was sent to us by the witness over in Poulsbo, Washington. That's about 20 miles to the west of Seattle. We'll give them a minute or two to get to that website and pull up the picture, and then we'll play the minute or minute and a half audio cut that we have of this gentleman reporting what he saw that had just gone over Bangor submarine base, and if it doesn't raise goose flesh on the people who are looking at that image, well,

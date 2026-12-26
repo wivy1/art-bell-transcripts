@@ -784,7 +784,7 @@ Yourself?
 Huh. Yeah.
 
 [00:29:10] Art Bell:  
-So again, well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is is time linear in every dimension, as he suggested?
+So again, well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is time linear in every dimension, as he suggested?
 
 [00:29:23] Caller 5:  
 Yeah.
@@ -1201,7 +1201,7 @@ Then we have an injector system that establishes a special environment, and then
 You betcha! I was going to just stop you right there, and I was going to say, do you realize what you just described is so close to what I've interviewed people supposedly involved in the Philadelphia experiment? They gave technical details, and they had large electromagnetic fields along with rotating RF fields. And and that's starting to sound an awful like what you just said.
 
 [00:50:19] David Anderson:  
-Actually, actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia experiment, the stories, the Montauk project, that was a key critical element.
+Actually, actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia experiment, the stories, the Montauk project, that was a key critical element.
 
 [00:51:07] Art Bell:  
 But you don't necessarily rule out the possibility that in what was described in the Philadelphia experiment, or even in just very large electromagnetic fields, that anomalous things might be observed.
@@ -1672,7 +1672,7 @@ Which is very harmful to a living organism.
 Yeah. Well, when you tried it with plants, and then you said an organism, what what happened?
 
 [01:32:38] David Anderson:  
-Well, what was interesting when we first did did our experiment with plants, you know, we have a spherical field. When initially, when we started our experiment, only those seedlings that were located at the very core of the field survived the experiment. Now, as we get better and better with the field, you know, when we did our first test, we put we we used a set of seedlings that had a very predictable germination and life cycle, and we were able to demonstrate, you know, the acceleration and slowdown factor. But we also, at the same time, destroyed 90% of the sampling of seedlings that were inside the field, almost in every experiment.
+Well, what was interesting when we first did our experiment with plants, you know, we have a spherical field. When initially, when we started our experiment, only those seedlings that were located at the very core of the field survived the experiment. Now, as we get better and better with the field, you know, when we did our first test, we put we we used a set of seedlings that had a very predictable germination and life cycle, and we were able to demonstrate, you know, the acceleration and slowdown factor. But we also, at the same time, destroyed 90% of the sampling of seedlings that were inside the field, almost in every experiment.
 
 [01:33:12] Art Bell:  
 But in the 10%, you did not destroy. What were you able to demonstrate?

@@ -659,7 +659,7 @@ But typically, when we get hit by a coronal mass ejection, you know that it real
 Okay, but again, my question was, what is the difference between what
 
 [00:54:50] Charles Cagle:  
-The difference between a coronal mass ejection and a flare is that that one is is more or less confined. A coronal mass ejection tends to hang together. It acts like it is a very large magnetotoroid that's been ejected from the sun. In fact, there's pictures that show exactly that.
+The difference between a coronal mass ejection and a flare is that that one is more or less confined. A coronal mass ejection tends to hang together. It acts like it is a very large magnetotoroid that's been ejected from the sun. In fact, there's pictures that show exactly that.
 
 [00:55:10] Art Bell:  
 Is there a parallel to ball lightning? In other words, is it like a piece of ball lightning from the sun?
@@ -695,7 +695,7 @@ Yeah. So this thing comes out, and it can hit the Earth. But a flare is just a. 
 Right.
 
 [00:56:09] Charles Cagle:  
-Is like some hundred million you know hydrogen bombs going off, and so and the other one is is also quite violent, but it is ejected and it is relatively confined. Now the interesting thing is, is that they leave the sun. You can't see them, so you just kind of project it. It looked like it was coming this way. You can't typically see them, but if you happen to have a spacecraft out there that has a magnetometer on board, then what they'll see as it passes through is go. You know the meter goes flip flip flip flip, and they says what was that? That looked like we went through a magnetosphere,
+Is like some hundred million you know hydrogen bombs going off, and so and the other one is also quite violent, but it is ejected and it is relatively confined. Now the interesting thing is, is that they leave the sun. You can't see them, so you just kind of project it. It looked like it was coming this way. You can't typically see them, but if you happen to have a spacecraft out there that has a magnetometer on board, then what they'll see as it passes through is go. You know the meter goes flip flip flip flip, and they says what was that? That looked like we went through a magnetosphere,
 
 [00:56:49] Art Bell:  
 Yeah,

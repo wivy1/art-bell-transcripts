@@ -596,7 +596,7 @@ Crazy. So the point is that certain forecasts actually have come true, and other
 Well, with regard to nanotechnology, we can look at what was promised. I can recall talking to people like yourself a few years ago, and at that point, nanotechnology was the gleam in the eye of a person like yourself. And now we have practical application already, so it does look like this is taking off quick.
 
 [00:58:54] Douglas Mulhall:  
-The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
+The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
 
 [00:59:31] Art Bell:  
 Yes. Yes.
@@ -680,7 +680,7 @@ We're starting to talk about something that is practical now. Why is this import
 Oh, absolutely. Why is it important? My God, if you could take an elevator into geosync orbit, holy mackerel, holy mackerel! That would change everything. To even contemplate something like that is just-it seems like it's totally beyond-and it is beyond anything I understand. But again, so you would have strength, and then what about the weight of such a substance?
 
 [01:10:44] Douglas Mulhall:  
-Well, this stuff is is super light to its strength. It's basically a factor of thirty to one to steel, for example.
+Well, this stuff is super light to its strength. It's basically a factor of thirty to one to steel, for example.
 
 [01:10:50] Art Bell:  
 Wow!

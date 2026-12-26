@@ -1171,7 +1171,7 @@ The fax on red mercury. I just sent you that.
 Oh, great! Thank you.
 
 [01:40:15] Caller 8 (John):  
-What I wanted to say was it's a cheap man's way of making neutron bombs, and the stuff really does exist. But I'd like to ask Mr. Lindemann a question in that regard: Is that you think that some of this weapons development is, is still based on some perhaps malevolent intentions on the visitors from wherever they may be?
+What I wanted to say was it's a cheap man's way of making neutron bombs, and the stuff really does exist. But I'd like to ask Mr. Lindemann a question in that regard: Is that you think that some of this weapons development is still based on some perhaps malevolent intentions on the visitors from wherever they may be?
 
 [01:40:40] Art Bell:  
 It is a good question. It's kind of a natural extension of what you were saying earlier, Michael.

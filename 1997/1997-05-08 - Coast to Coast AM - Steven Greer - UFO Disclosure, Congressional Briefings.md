@@ -263,7 +263,7 @@ It was from out in space, and it did not appear to be a natural or a man-made si
 Three dozen.
 
 [00:44:21] Steven Greer:  
-Astronomer who was there, who has been one of the editors for Sky & Telescope and Astronomy Magazine, was present at the facility when one of these came in. And again, as I said, his testimony is is the very tip of a very large iceberg of information that was presented to the people gathered there on April 9th in Washington.
+Astronomer who was there, who has been one of the editors for Sky & Telescope and Astronomy Magazine, was present at the facility when one of these came in. And again, as I said, his testimony is the very tip of a very large iceberg of information that was presented to the people gathered there on April 9th in Washington.
 
 [00:44:43] Art Bell:  
 Who handles this information, Doctor? When when when you talk about dozens of signals, it's incredible to me that we've got to hear this from Doctor Greer that we can't hear it from Tom Brokaw. Well,

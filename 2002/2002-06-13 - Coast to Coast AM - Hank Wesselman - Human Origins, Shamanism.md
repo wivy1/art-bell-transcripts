@@ -1903,7 +1903,7 @@ Is it really?
 Yes, it is. W y r r d. Weird. Wow. Celtic word. That's the great web that connects everything everywhere. It's the great web of life.
 
 [02:03:38] Art Bell:  
-Is is this also what scientists are now beginning to call This non-locality-I hear a lot of talk about non-locality, the concept that everything is connected to everything, and that people like remote viewers and others extract information from what they call the non-locality. It's just words for connected everything, consciousness connected.
+Is this also what scientists are now beginning to call This non-locality-I hear a lot of talk about non-locality, the concept that everything is connected to everything, and that people like remote viewers and others extract information from what they call the non-locality. It's just words for connected everything, consciousness connected.
 
 [02:04:05] Hank Wesselman:  
 Well, it's a very interesting question. I suspect that you know changes, recent changes to quantum theory, current discoveries in neurobiology, reveal something very interesting about the human brain, and it hinges on this question: the human brain seems to organize information holographically, and it functions very much like a massively parallel quantum computer, with the microtubules in the neurons of the brain most likely being the quantum hologram receptors. Now, it has been suggested that the quantum hologram, and that's what we're talking about in terms of the grid. The grid is really a kind of quantum hologram. It's the wave portion of the wave-particle duality for macro-scale objects. Are you guys still with me?

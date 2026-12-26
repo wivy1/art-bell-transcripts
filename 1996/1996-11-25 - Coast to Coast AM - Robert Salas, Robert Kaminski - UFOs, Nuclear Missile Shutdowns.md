@@ -116,7 +116,7 @@ Right
 Yeah
 
 [00:05:19] Robert Salas:  
-We wore weapons down there and we had keys and and you know all all of this I believe is is public information
+We wore weapons down there and we had keys and and you know all all of this I believe is public information
 
 [00:05:32] Art Bell:  
 Correct

@@ -883,7 +883,7 @@ And then when the, the- all the guys, most of NASA, frantically tries to get it 
 Right.
 
 [00:52:19] Richard C. Hoagland:  
-And the fact that they never rebooted the backup computer is a very important piece of circumstantial evidence. Remember, we're now in the world of circumstantial evidence. That, in fact, this weird scenario is is possibly not as weird as you might think.
+And the fact that they never rebooted the backup computer is a very important piece of circumstantial evidence. Remember, we're now in the world of circumstantial evidence. That, in fact, this weird scenario is possibly not as weird as you might think.
 
 [00:52:35] Art Bell:  
 Well, when they rebooted the main computer, did it come back up properly?

@@ -581,7 +581,7 @@ Well, the book is basically a compilation of our research and my research, prima
 Well, it appears to us, with regard to these shadow beings, you know, as magic. It's like magic, after all, beings that appear and disappear. That's magic to us.
 
 [00:50:06] Morgan Spence:  
-Well, in my opinion, all magic is is science that we don't yet understand.
+Well, in my opinion, all magic is science that we don't yet understand.
 
 [00:50:11] Art Bell:  
 Precisely.
@@ -1199,7 +1199,7 @@ I believe it's possible. I believe that's also. I believe they study us, and I b
 Yes,
 
 [01:40:57] Morgan Spence:  
-They're going to manifest and sort of take advantage of your fear, so that you produce more fear, and that sort of is is fun. And it's interesting because we're addicted to fear ourselves. We're sort of psychic vampires ourselves.
+They're going to manifest and sort of take advantage of your fear, so that you produce more fear, and that sort of is fun. And it's interesting because we're addicted to fear ourselves. We're sort of psychic vampires ourselves.
 
 [01:41:11] Art Bell:  
 Absolutely. Why do you think we like scary movies?

@@ -2446,7 +2446,7 @@ Yeah, I got a question and a comment. The comment is that you know that Cambrian
 yes,
 
 [02:35:03] Caller 8 (John):  
-the pole axis of rotation shifted. Those scientists who did that-they said that took between 10 and 50 million years, so it wasn't wasn't rapid in any sense other than geological.
+the pole axis of rotation shifted. Those scientists who did that-they said that took between 10 and 50 million years, so it wasn't rapid in any sense other than geological.
 
 [02:35:16] Art Bell:  
 Well, there is, of course, some controversy about how long it took.

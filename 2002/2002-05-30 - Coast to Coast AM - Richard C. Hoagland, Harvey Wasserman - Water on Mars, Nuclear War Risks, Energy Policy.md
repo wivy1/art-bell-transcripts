@@ -1035,7 +1035,7 @@ Listen, hold on, Harvey. We may talk a little more about this actually. I'm Art 
 Frank from Houston, commenting on Harvey Wasserman, who's the senior advisor to Greenpeace, what he just said said this from a Greenpeace guy: We're all gonna die. This from a Greenpeace guy: We're all gonna die. Harvey, let me paint a bit of a different picture here, though, and see how you react to that. You know, we're faced with this big problem. I mean, we have these people who. don't really want anything from us? They're radical to the degree that all they want is us dead, and they've already proven that with 9/11. And there is the possibility of a threatened either nuclear or more likely biological attack on the U.S. Now, our president and the administration have begun to shift nuclear policy in this country, frankly, a little bit, and they've loosened up the reins a little bit on the concept of a tactical nuke if the situation arose. Who knows where? Maybe in the Bokan Valley. Maybe near India and Pakistan against Al Qaeda. Who knows where? We're fighting a war, and it could even come to that for us. Of course, it would be not the dirty nuclear exchange that they're talking about, but it would be the use of a nuclear weapon. I mean, if we're attacked biologically, I think there are a lot of people in this country. I'd be one of them, Harvey, who would say, "You bet, war. They want to kill us. Sorry, we're going to kill you." And so, wonder what you got to say to that.
 
 [01:03:28] Harvey Wasserman:  
-Well, Art, with all due respect, the use of a nuclear weapon anywhere on the planet-and that's you know-I engaged in a hyperbole there-but the use of a nuclear weapon anywhere on the planet by anybody is is suicidal.
+Well, Art, with all due respect, the use of a nuclear weapon anywhere on the planet-and that's you know-I engaged in a hyperbole there-but the use of a nuclear weapon anywhere on the planet by anybody is suicidal.
 
 [01:03:43] Art Bell:  
 Suicidal, yeah. But Harvey, but
@@ -1674,7 +1674,7 @@ And so, hey, what are we doing here? But in terms of hemp as an industrial crop,
 Yeah, it was really weird.
 
 [01:47:46] Harvey Wasserman:  
-It was really weird, and you know, it was kind of the right wing got bored after prohibition and didn't didn't know what else to do, so they took up after pot. There are those who believe that the real reason pot was made illegal was actually because of industrial hemp, one of the conspiracy theories that I've heard most often is that pot became illegal because William Randolph Hearst owned, you know, the newspaper baron owned all these forests for trees, and was actually afraid of industrial hemp putting him out of business as a paper source.
+It was really weird, and you know, it was kind of the right wing got bored after prohibition and didn't know what else to do, so they took up after pot. There are those who believe that the real reason pot was made illegal was actually because of industrial hemp, one of the conspiracy theories that I've heard most often is that pot became illegal because William Randolph Hearst owned, you know, the newspaper baron owned all these forests for trees, and was actually afraid of industrial hemp putting him out of business as a paper source.
 
 [01:48:15] Art Bell:  
 Could be.
@@ -2043,7 +2043,7 @@ Power. Nuclear power.
 No rational power producer thinks that biomass, solar, or wind power are going to replace fossil fuels and nuclear. Well,
 
 [02:09:16] Harvey Wasserman:  
-You're just wrong about that. And nuclear, nuclear will be the first to go. Nuclear is is gone. It's obsolete. It's out of the question. No one, and I will, and I'll tell you, I'll go on a limb on this, and people in the anti-nuclear movement hate it when I say this, but I'm going to tell you right now: there will never be another nuclear plant built in this country. Nuclear power is finished. It is as dead as the horse and buggy. And what's going to happen is wind power, solar power, fuel cells. Forget about nukes. Find yourself another profession.
+You're just wrong about that. And nuclear, nuclear will be the first to go. Nuclear is gone. It's obsolete. It's out of the question. No one, and I will, and I'll tell you, I'll go on a limb on this, and people in the anti-nuclear movement hate it when I say this, but I'm going to tell you right now: there will never be another nuclear plant built in this country. Nuclear power is finished. It is as dead as the horse and buggy. And what's going to happen is wind power, solar power, fuel cells. Forget about nukes. Find yourself another profession.
 
 [02:09:44] Caller 1 (Brian):  
 See now, here's one thing. Here's one thing where you're going to be
@@ -2390,7 +2390,7 @@ Harvey, the same way that the mob had a clean house every thirty, forty years, t
 Well, I tried to make this case a little earlier. Suicide bombers, yeah, you respond conventionally, and that's what Israel has been doing. And they're saying now that homicide bombers, really, are coming to this country. And I'm sure that we will respond conventionally. But if Harvey, if somebody attacks us with a biological weapon that kills millions of Americans, I promise you, there will be no choice.
 
 [02:33:49] Harvey Wasserman:  
-Well, who's going to do it? I mean, this again is is not my realm. But who is going to do this attack, and how are we going to get back at them? I mean, the problem is that the whole matrix of warfare has changed.
+Well, who's going to do it? I mean, this again is not my realm. But who is going to do this attack, and how are we going to get back at them? I mean, the problem is that the whole matrix of warfare has changed.
 
 [02:34:02] Art Bell:  
 Well, they've already said it, Harvey. They've already said it that if we find, for example, that a biological weapon has been put in the hands of terrorists who use it in this country, and it came from say, Baghdad. Then, in my estimation, Baghdad would soon cease to exist, and that is reality. I think.

@@ -1608,7 +1608,7 @@ Energy. I can't do it. It can't be done.
 Yeah, he was asking if there's any way you can send back information.
 
 [01:47:06] Michael Marcum:  
-I haven't really looked into that. I mean, I've heard of basically. I've heard of other people basically like like this one guy supposedly made a TV that can see the like see the future or whatever, but they haven't haven't figured out how to do that yet. So
+I haven't really looked into that. I mean, I've heard of basically. I've heard of other people basically like like this one guy supposedly made a TV that can see the like see the future or whatever, but they haven't figured out how to do that yet. So
 
 [01:47:23] Art Bell:  
 What would really bother me is to lose you. I mean, really lose you. I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.

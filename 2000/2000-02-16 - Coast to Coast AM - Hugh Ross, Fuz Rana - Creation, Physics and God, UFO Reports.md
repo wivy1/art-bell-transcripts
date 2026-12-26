@@ -963,7 +963,7 @@ Signs not work that way.
 Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had ten, twenty years ago.
 
 [01:50:40] Art Bell:  
-One category of murder, though, that is not down, is children killing children. A phenomena that is is just plain inexplicable. The tragedy in Colorado and so many other places. It's impossible to comprehend why children would slaughter slaughter other children and then take their lives as though their own life meant absolutely.
+One category of murder, though, that is not down, is children killing children. A phenomena that is just plain inexplicable. The tragedy in Colorado and so many other places. It's impossible to comprehend why children would slaughter slaughter other children and then take their lives as though their own life meant absolutely.
 
 As a matter of fact, I saw a gang member on TV, doctors, and he looked right in the screen several years ago, and it impressed me and stays with me to this moment. And he said, "I don't give a damn about my own life, so you can imagine how I feel about yours." Right. And we have so many people that seem to not have any value for life whatsoever, theirs and certainly anybody else's. And we've got this phenomena of children killing children. Bad sign.
 

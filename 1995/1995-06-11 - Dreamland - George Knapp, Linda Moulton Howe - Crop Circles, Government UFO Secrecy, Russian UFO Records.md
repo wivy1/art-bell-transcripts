@@ -419,7 +419,7 @@ That's going to be my next question. Yeah, it happened here as well. If they're 
 [00:39:17] George Knapp:  
 Exactly. According to documents that were squeezed out of the Pentagon through the Freedom of Information Act in 1975, UFOs were sighted over five bases in a two-week period along the U.S.-Canadian border.
 
-These are nuclear bases, and the same sort of thing happened. The launch control instructions came from somewhere, and the launch codes were changed. Our government is is not saying a whole heck of a lot about that, but we know it happened and it was real.
+These are nuclear bases, and the same sort of thing happened. The launch control instructions came from somewhere, and the launch codes were changed. Our government is not saying a whole heck of a lot about that, but we know it happened and it was real.
 
 [00:39:47] Art Bell:  
 All right. One of the things that the government has always said, you remember Project Blue Book and all the rest of it. The end conclusion was always: UFOs may exist, but they constitute no threat to national security.
@@ -455,7 +455,7 @@ Well, it's a military mentality that's, you know, been perpetuated since the beg
 Well, you know, in some ways I understand that. I mean, in other words, even though the Cold War is supposedly over, it's not exactly, and we are developing new aircraft. And how do you react if I were to say, well, we've got to have an area like Area 51 or an area like it, someplace where we do our secret testing? How do you react to a statement like that?
 
 [00:42:38] George Knapp:  
-Well, I agree completely. I mean, I think most of the work that's done out at Area 51 is is valuable and important to national security, and they do need an area like that. But I think they could acknowledge the existence of the base. I mean, so you know, their denial in federal court that that they even have a name for the base is patently ridiculous.
+Well, I agree completely. I mean, I think most of the work that's done out at Area 51 is valuable and important to national security, and they do need an area like that. But I think they could acknowledge the existence of the base. I mean, so you know, their denial in federal court that that they even have a name for the base is patently ridiculous.
 
 [00:42:56] Art Bell:  
 In other words, we ought to at least be able to know what the Russians already know and have known for a long time.

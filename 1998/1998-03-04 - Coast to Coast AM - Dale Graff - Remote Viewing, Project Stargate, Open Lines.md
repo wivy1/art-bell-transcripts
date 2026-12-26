@@ -2012,7 +2012,7 @@ Well, let me put it this way: there was one event, to the best of my knowledge, 
 Uh huh.
 
 [02:43:44] Dale Graff:  
-But I assume, for the moment, that the initial event did did in fact represent something like that interaction psychokinesis. One would have to say that there, there really was a demonstration that mental interaction could affect this very sensitive device. And there are other experiments in the community that continue to support that sort of contention.
+But I assume, for the moment, that the initial event did in fact represent something like that interaction psychokinesis. One would have to say that there, there really was a demonstration that mental interaction could affect this very sensitive device. And there are other experiments in the community that continue to support that sort of contention.
 
 [02:44:07] Art Bell:  
 The Russians did many of that of those sorts of experiments. Videotaped many of them.

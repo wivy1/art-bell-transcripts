@@ -812,7 +812,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he wanted me to take one, and I and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
+That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he wanted me to take one, and I and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -854,7 +854,7 @@ Well, I was hesitant, you know, because you know the imperfections in the scienc
 You weren't you were not worried. It was a some kind of a setup.
 
 [01:02:40] Travis Walton:  
-No, you know this guy is is impeccable credentials wise. He was the state police polygraph expert for many years, and now that he's in private practice, police departments and judges and lawyers still come to him. That's almost his entire clientele.
+No, you know this guy is impeccable credentials wise. He was the state police polygraph expert for many years, and now that he's in private practice, police departments and judges and lawyers still come to him. That's almost his entire clientele.
 
 [01:02:59] Art Bell:  
 So he's good. They you went did this in Phoenix,
@@ -935,7 +935,7 @@ Yeah, and and up to that point, I was just just so incredibly traumatized. I had
 I remember the last time, in fact, we did an interview with you. You could barely get it out, Travis.
 
 [01:06:33] Travis Walton:  
-Yeah, you know, the longer it goes, the easier it is, that you know. But this has taken many years. I mean, it's it still is is not easy to talk about.
+Yeah, you know, the longer it goes, the easier it is, that you know. But this has taken many years. I mean, it's it still is not easy to talk about.
 
 [01:06:41] Mike Rogers:  
 I sound quite a bit more relaxed and a little a little more able to talk about it as time goes by. I can see that growing.
@@ -1325,7 +1325,7 @@ Why do I think there's another book somewhere in you, Travis?
 Nah, I got no no no intention of going beyond that.
 
 [01:31:49] Art Bell:  
-When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did did you get to see it before everybody else?
+When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did you get to see it before everybody else?
 
 [01:32:02] Travis Walton:  
 Well, I attended a screening with the actors in Hollywood.
@@ -1367,7 +1367,7 @@ You do have to give the movie credit for one thing. Above all, it did allow the 
 Right.
 
 [01:33:57] Mike Rogers:  
-And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, respect certain specific individuals who were very harsh on us. This just doesn't doesn't occur anymore. It it created a large believability in
+And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, respect certain specific individuals who were very harsh on us. This just doesn't occur anymore. It it created a large believability in
 
 [01:34:15] Travis Walton:  
 Sure

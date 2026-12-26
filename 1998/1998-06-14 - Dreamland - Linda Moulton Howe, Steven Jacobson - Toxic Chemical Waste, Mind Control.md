@@ -771,7 +771,7 @@ Pardon?
 It's very low right now.
 
 [01:17:32] Steven Jacobson:  
-Yeah, and this is the reason why this kind of manipulation of its value. The goldsmith, the unscrupulous goldsmith, seeing that very few people would come in and claim the real wealth on deposit, he began issuing receipts for more gold than he had in the vault. And by when he created his first receipt for gold that didn't exist, he created both credit and inflation. They're both the same thing. Illustrating that there has to be that one-to-one relationship between the money substitute, the paper currency, and what is being held in the vault. Once you get off that one-to-one standard, the system is is ripe for total manipulation. And this allowed the goldsmith of the Middle Ages to manipulate the economic activity of his community and artificially create depressions and then stimulate.
+Yeah, and this is the reason why this kind of manipulation of its value. The goldsmith, the unscrupulous goldsmith, seeing that very few people would come in and claim the real wealth on deposit, he began issuing receipts for more gold than he had in the vault. And by when he created his first receipt for gold that didn't exist, he created both credit and inflation. They're both the same thing. Illustrating that there has to be that one-to-one relationship between the money substitute, the paper currency, and what is being held in the vault. Once you get off that one-to-one standard, the system is ripe for total manipulation. And this allowed the goldsmith of the Middle Ages to manipulate the economic activity of his community and artificially create depressions and then stimulate.
 
 [01:18:28] Art Bell:  
 Oh, yeah! I'm going to stipulate all of this, Steven, so that we don't have to go through it. How do we get from there to children taking guns into school and killing their classmates and teachers?
@@ -1064,7 +1064,7 @@ That is correct. A lot of things working together. A key element of programming 
 Well, if you're not understanding it, you must be suggesting that though your conscious mind is not understanding it, your subconscious is receiving the message.
 
 [01:47:03] Steven Jacobson:  
-Oh, that's the point. It's that information is getting lodged in the subconscious, and we're not adding our file information. We're not coding it with whether or not we accept or reject it, someone else is is coding it, and that means it can be triggered, activated at a later time.
+Oh, that's the point. It's that information is getting lodged in the subconscious, and we're not adding our file information. We're not coding it with whether or not we accept or reject it, someone else is coding it, and that means it can be triggered, activated at a later time.
 
 [01:47:22] Art Bell:  
 Yeah, I don't reject that concept at all. West of the Rockies, you're on the air with Steven Jacobson. Hello.

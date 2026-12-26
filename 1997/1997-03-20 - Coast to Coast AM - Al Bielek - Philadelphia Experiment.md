@@ -1593,7 +1593,7 @@ Well, you know what you're doing. You're going to stand the hair up on the back 
 That's right. There's only at certain locations this system would work, and it had to be over some of the old Atlantean crystal formations.
 
 [01:49:19] Art Bell:  
-And the other thing, Al, that will stand hair up on the back of necks is that the entire description you've given us of how this was done-the electric, magnetic, gravitic, and RF fields-all of that technology, Al, is is damn close to the technology that Bob Lazar and a lot of other people have described as a propulsion systems in extraterrestrial craft.
+And the other thing, Al, that will stand hair up on the back of necks is that the entire description you've given us of how this was done-the electric, magnetic, gravitic, and RF fields-all of that technology, Al, is damn close to the technology that Bob Lazar and a lot of other people have described as a propulsion systems in extraterrestrial craft.
 
 [01:49:49] Al Bielek:  
 Mm-hmm. Yes, of course. There's been a lot of back engineering. That's a totally different story. Back engineering of captured craft. Absolutely,

@@ -823,7 +823,7 @@ That contact that night gave me the hope and the courage to go on living, and to
 Well, and taken with all the rest of it, too. Why are you? Why? How are you still alive today?
 
 [01:15:29] Joel Rothschild:  
-Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and and I think a lot of it is is miraculous.
+Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and and I think a lot of it is miraculous.
 
 [01:16:05] Art Bell:  
 Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends, you obviously had a different mental state. Right.
@@ -1068,7 +1068,7 @@ Meaning and purpose. Purpose in the suffering. In every moment of life, and and 
 You know, that's not the message I would have expected from him. I mean, he took his own life. So, the message I would have expected, or I would have expected, let's put it this way, your mind to generate, would have been one that justified his death. But that statement doesn't necessarily justifies death at all. To suggest that every moment of life, good, bad, or ugly, is precious and important. Well,
 
 [01:34:59] Joel Rothschild:  
-Maybe he was. Well, he was telling me and giving me hope to go forward because at that time I was suicidal. And so what he was trying to instill in me is a sense of hope that there was a meaning and there was a purpose in this. And if I could have experienced that knowing from someone departed who I shared this great friendship and this great love with, I would have that seed of hope in my heart, and you know, hope is is an amazing thing. I mean, ultimately, you asked me earlier how am I still here. I have to say that a big chunk of it is hope,
+Maybe he was. Well, he was telling me and giving me hope to go forward because at that time I was suicidal. And so what he was trying to instill in me is a sense of hope that there was a meaning and there was a purpose in this. And if I could have experienced that knowing from someone departed who I shared this great friendship and this great love with, I would have that seed of hope in my heart, and you know, hope is an amazing thing. I mean, ultimately, you asked me earlier how am I still here. I have to say that a big chunk of it is hope,
 
 [01:35:37] Art Bell:  
 Hope and improved medicines, no doubt. But I mean, you at this
@@ -1826,7 +1826,7 @@ Hello. Hi, Art, and hi, Joel. I've got one comment. Well, actually, two. First o
 Well, you remind me of your story. Reminds me of my favorite book of all time, and which sort of says the same thing that you said. There was a Holocaust survivor, Viktor Frankl, wrote a book called *Man's Search for Meaning*. Greatest book I've ever read in my life, and actually my inspiration for putting this thing on paper because I didn't want to share these stories even though friends were telling me to share these stories and and his courage in telling his Holocaust story is what encouraged me to do this and I couldn't agree with you more I mean there there is there's a solidification there's people coming together there's lessons to be learned here lessons about hope lessons about love I mean there's so many lessons that are learned in this suffering I mean AIDS for example we're all going to die I mean we're all dying and one of the things that AIDS did for me which was a gift is stripped away my natural human denial of my own death so that I was able to live in the moment which was actually a gift
 
 [02:30:53] Art Bell:  
-Yeah actually in a way, it was because a lot of people have absolutely no warning of their demise whatsoever. They never get to considerate life and the meaning of life and the value of life versus what they're facing. They just get sort of they just blink out, you know, instantly. So in a way, knowing or facing your own mortality is is a kind of a gift in a way, and it lets you get square with yourself and a lot of other things. So
+Yeah actually in a way, it was because a lot of people have absolutely no warning of their demise whatsoever. They never get to considerate life and the meaning of life and the value of life versus what they're facing. They just get sort of they just blink out, you know, instantly. So in a way, knowing or facing your own mortality is a kind of a gift in a way, and it lets you get square with yourself and a lot of other things. So
 
 [02:31:20] Joel Rothschild:  
 Absolutely,

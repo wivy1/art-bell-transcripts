@@ -493,7 +493,7 @@ Hi. I'd like to make a comment about the men that are holding out.
 Yes.
 
 [00:49:24] Caller 10 (Kate):  
-I have a theory about that. I think the federal government is is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they don't make peace, I think they'll move in and they'll really lower the boom on them.
+I have a theory about that. I think the federal government is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they don't make peace, I think they'll move in and they'll really lower the boom on them.
 
 [00:49:43] Art Bell:  
 There are initial signs that that may be close to occurring, because public sentiment seems to have shifted and a lot of the public is beginning to get impatient. I mean, there is the law, you know, and and you know damn well if you broke it, they wouldn't think twice about moving in on you.

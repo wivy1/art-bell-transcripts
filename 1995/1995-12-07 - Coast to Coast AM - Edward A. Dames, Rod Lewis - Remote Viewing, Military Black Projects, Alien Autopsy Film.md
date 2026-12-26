@@ -886,7 +886,7 @@ My doctorate is in dentistry, and I also have a master's degree in psychology.
 Mm-hmm. What in the world led you from that to this?
 
 [01:32:55] Dr. Rod Lewis:  
-Well, actually, of course, my background is is virtually all research oriented. I did practice clinical dentistry for about 10 years, and I decided to take a one-year sabbatical to do some research and writing because I've always had a passion and a love for journalism, and I just kind of fell into this thing, and my life has never been the same since.
+Well, actually, of course, my background is virtually all research oriented. I did practice clinical dentistry for about 10 years, and I decided to take a one-year sabbatical to do some research and writing because I've always had a passion and a love for journalism, and I just kind of fell into this thing, and my life has never been the same since.
 
 [01:33:22] Art Bell:  
 Same since. Um, all right, you're right. He only, and very carefully, sort of confirmed between the lines a lot of what Gordon Michael Scallion has been saying regarding Earth changes. He just rendered a simple yes, and to a great amount of pain before any gain for the human race, or even the an area where you apparently know more, or are willing to talk about more than he was. Is that correct?
@@ -1225,7 +1225,7 @@ And it was all over in a matter of days. So science does have a habit of changin
 What is interesting to me is, and I don't mind, I've been delving into these areas for years, and colleagues, other talk show hosts, use it as a way to take shots at me. I don't care. But for somebody with you know strong academic credentials, I can understand that you might have reason to worry, John Mack, Professor Mack, of course, because of his affiliation with the institution. But still, today things are changing, Doctor, and now we've got Nightline, and we've got a million programs, and a million movies, and a million mainstream media beginning to talk about all of this. Is this all one big orchestration?
 
 [01:57:21] Dr. Rod Lewis:  
-I don't know so much that it's orchestration. I think it's just a matter of the natural evolution of the scientific process, and I think principally because of the computer that we're able to model a lot of things that we haven't been able to model before. And I think this has been a wonderful instrument in terms of us being able to look into mathematical concepts, being able to look in sort of a multi-dimensional way. The technology is there. It's just that that our knowledge is is so far lacking because principally we're still rooted in this idea of a Newtonian universe, and that is radically changing. And they're calling this the new science.
+I don't know so much that it's orchestration. I think it's just a matter of the natural evolution of the scientific process, and I think principally because of the computer that we're able to model a lot of things that we haven't been able to model before. And I think this has been a wonderful instrument in terms of us being able to look into mathematical concepts, being able to look in sort of a multi-dimensional way. The technology is there. It's just that that our knowledge is so far lacking because principally we're still rooted in this idea of a Newtonian universe, and that is radically changing. And they're calling this the new science.
 
 [01:58:03] Art Bell:  
 Beginning to crumble.
@@ -1279,7 +1279,7 @@ Right, but weather modification was one of the. In fact, they called local weath
 Well, you know, I talked to Alaskans. We're on the air all over Alaska right right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
 
 [02:00:50] Dr. Rod Lewis:  
-Well, there's no doubt about it, Arthur. The world, the global weather situation is is changing, and and I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
+Well, there's no doubt about it, Arthur. The world, the global weather situation is changing, and and I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
 
 [02:01:28] Art Bell:  
 We are.
@@ -1297,7 +1297,7 @@ And I'm not sure
 Because everything is, in effect, is stabilizing, which is another word for chaos.
 
 [02:01:38] Dr. Rod Lewis:  
-Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is is a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
+Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
 
 [02:02:26] Art Bell:  
 When you refer to human beings in the way you did earlier, would you think that that is or the process of acceleration we're now experiencing is a result of so many more human beings being on the planet. In other words, a function of numbers, or our behavior, or I'm reaching here trying to come up with a reason for what seems to be occurring.
@@ -1900,7 +1900,7 @@ Exactly, exactly. And you know, another thing too is sometimes sit down. I think
 Oh, me too. I'm fifty.
 
 [02:38:51] Dr. Rod Lewis:  
-No, just, you know, fun, fun kind of stuff. But now it's almost all very post-apocalyptic. There's a lot of post-apocalyptic themes that that the world is is subjugated. That that it's not a very pleasant place to live, and there's just this theme of despair. And
+No, just, you know, fun, fun kind of stuff. But now it's almost all very post-apocalyptic. There's a lot of post-apocalyptic themes that that the world is subjugated. That that it's not a very pleasant place to live, and there's just this theme of despair. And
 
 [02:39:09] Art Bell:  
 So these, these children that don't believe they have a future-
@@ -2533,7 +2533,7 @@ To kind of pick up where we left off, I mean, during the course of what you've b
 Apparently so, and even my last guest, who expanded on what the major said, still held back. Absolutely. And what's out there seems close and dark.
 
 [03:04:37] Caller 27 (Clayton):  
-Well, now that as they say, there's two sides to every story, you know, and where there's a dark side, that all it means is hasn't been lit up yet, and it is not dark as far as we think of demonic possession. I mean, what it is is just it's out there, it's unknown to us, and that's where this research is is so inevitable. And well,
+Well, now that as they say, there's two sides to every story, you know, and where there's a dark side, that all it means is hasn't been lit up yet, and it is not dark as far as we think of demonic possession. I mean, what it is is just it's out there, it's unknown to us, and that's where this research is so inevitable. And well,
 
 [03:04:58] Art Bell:  
 I'll just follow it. Well,

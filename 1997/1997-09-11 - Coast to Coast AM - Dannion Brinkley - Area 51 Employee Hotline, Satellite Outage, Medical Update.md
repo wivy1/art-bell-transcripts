@@ -611,7 +611,7 @@ The rail launcher.
 That's a gun.
 
 [00:48:29] Caller 1 (Steve):  
-No, no, no! The rail launcher is is a shuttle type vehicle that was abandoned, and it's sitting on this rail inside a fortress.
+No, no, no! The rail launcher is a shuttle type vehicle that was abandoned, and it's sitting on this rail inside a fortress.
 
 [00:48:40] Art Bell:  
 A fortress. A fortress. This is a lot of the kind of stuff that David Oates talked about when he reversed the speech of the NASA guys.
@@ -2030,7 +2030,7 @@ No, it was actually really, really cool. It's some dreams, you know, are just th
 Uh huh. And I've had several out-of-body experiences myself listening to Richard.
 
 [01:45:25] Caller 12 (Rich):  
-Yeah, definitely, definitely. Yeah, listening to you guys is is always really nice.
+Yeah, definitely, definitely. Yeah, listening to you guys is always really nice.
 
 [01:45:30] Art Bell:  
 I've actually felt myself float to the ceiling and look down, and I was. It was one of those frustrating moments with Richard when you're trying to ask a second level question and he's not giving you a second level answer.
@@ -2042,7 +2042,7 @@ Right.
 A first level answer, and he keeps going and going and going.
 
 [01:45:52] Caller 12 (Rich):  
-Well, my dream started. I was in my bed, and I kind of I got pulled out of my body by aliens, actually, and they kind of looked like ET, which is is kind of weird. They looked, they were short and they had long necks and the kind of ET shaped head. And the this is the weird part. They took me to this planet that they said was where the asteroid belt is now, beyond Mars.
+Well, my dream started. I was in my bed, and I kind of I got pulled out of my body by aliens, actually, and they kind of looked like ET, which is kind of weird. They looked, they were short and they had long necks and the kind of ET shaped head. And the this is the weird part. They took me to this planet that they said was where the asteroid belt is now, beyond Mars.
 
 [01:46:17] Art Bell:  
 Xenon.
@@ -4226,7 +4226,7 @@ Wow, that's pretty intense. That yeah, you got cut off there. I was thinking tha
 Frankly, I don't know which is weirder: the call we had or the story that GE Americom is trying to tell us about what happened.
 
 [03:11:00] Caller 38 (Paul):  
-Yes. Well, well, if it is real, then we should all pray that the that you know that if he's been cleaned or whatever, that he is is in the bosom of a friendly God. And if it and if it's fake, I think we're all relatively intimidated, so I shall choose not to be intimidated. But well, if it's fake,
+Yes. Well, well, if it is real, then we should all pray that the that you know that if he's been cleaned or whatever, that he is in the bosom of a friendly God. And if it and if it's fake, I think we're all relatively intimidated, so I shall choose not to be intimidated. But well, if it's fake,
 
 [03:11:19] Art Bell:  
 If it's fake, the timing was unbelievable.

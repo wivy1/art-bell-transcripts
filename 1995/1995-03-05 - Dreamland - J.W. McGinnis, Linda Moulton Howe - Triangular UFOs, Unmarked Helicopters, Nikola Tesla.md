@@ -342,7 +342,7 @@ Well, it completes a circuit. We have a negative charge coming from the ground p
 From a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
 
 [00:30:58] J.W. McGinnis:  
-No, simply the Earth is is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
+No, simply the Earth is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
 
 [00:31:13] Art Bell:  
 Okay, but but again, you you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?

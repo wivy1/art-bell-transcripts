@@ -908,7 +908,7 @@ That it's more typical, at least from the information I got from this fellow I i
 Oh.
 
 [01:17:25] Bruce Moen:  
-The man at the door is is obviously a master thief who's trying to lull him into a false sense of security by acting as a bumbling thief.
+The man at the door is obviously a master thief who's trying to lull him into a false sense of security by acting as a bumbling thief.
 
 [01:17:35] Art Bell:  
 Uh huh.
@@ -1187,7 +1187,7 @@ Yes. I see that, in my view, from what I've found, I would say that, first of al
 Okay,
 
 [01:36:39] Bruce Moen:  
-And that a beam of this energy is is passing through space, a rather large beam, and thinking of it in this way, I would say that for at least the last 10 years, this place we live has been passing into that energy, and that it's begun to open people's awareness automatically. That that this is part of the reason that, as you said, this veil seems to be dropping more and more. That seems to be happening, and that and that in answer to your question, yes, I believe that.
+And that a beam of this energy is passing through space, a rather large beam, and thinking of it in this way, I would say that for at least the last 10 years, this place we live has been passing into that energy, and that it's begun to open people's awareness automatically. That that this is part of the reason that, as you said, this veil seems to be dropping more and more. That seems to be happening, and that and that in answer to your question, yes, I believe that.
 
 [01:37:12] Art Bell:  
 Well, all forms of the supernatural, Bruce, seem to be on the increase. I mean, seriously, on the increase. So, so that might underline that a little bit.
@@ -1379,7 +1379,7 @@ Sure.
 I really, I know you've written books, and you've been kind enough to come on. I need to give you. I let. I want to let you promote your books. Your latest book is Voyages into the Unknown, Exploring the Afterlife series.
 
 [01:50:41] Bruce Moen:  
-It's called the Exploring the Afterlife series, and Voyages into the Unknown is the first of four. And that book is is sort of my early experience learning how to do this.
+It's called the Exploring the Afterlife series, and Voyages into the Unknown is the first of four. And that book is sort of my early experience learning how to do this.
 
 [01:50:53] Art Bell:  
 Okay, then your latest would be Voyages into the Afterlife.

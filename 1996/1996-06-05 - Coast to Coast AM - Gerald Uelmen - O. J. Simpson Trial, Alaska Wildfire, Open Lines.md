@@ -110,7 +110,7 @@ Well, I'm going to try a question on you, and maybe you can and can't answer it.
 I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to the criminal trial with the LAPD leaking a lot of information.
 
 [00:15:49] Art Bell:  
-Speaking of reluctance, did did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
+Speaking of reluctance, did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
 
 [00:16:03] Gerald Uelmen:  
 That's one reason I ultimately concluded that the television cameras were a mistake. It really affected the willingness of witnesses to come in and testify for fear of the notoriety that would accompany their testimony, and other witnesses testified like like they were doing a gig. I think when the cameras start to have that impact on what actually is going on in the courtroom, that's the time that the cameras should be put out.
@@ -178,7 +178,7 @@ Listen, there was a big brouhaha over the use of the so-called race card, and it
 Well, there was never really any explosive blow up within the team. I think that all happened after the trial was over, and I think Bob stands alone on that issue. I certainly disagree in terms of the criticism of Cochran's closing argument. I thought the argument was right right on point, and what was being played was was not a race card. It was a credibility card that the racial attitudes of Detective Fuhrman were an issue that had to be confronted. It had to be talked about. It had to be squarely faced.
 
 [00:24:39] Art Bell:  
-The burden of proof in a civil trial is is quite a bit less. Do you have any predictions regarding the outcome of that ongoing,
+The burden of proof in a civil trial is quite a bit less. Do you have any predictions regarding the outcome of that ongoing,
 
 [00:24:49] Gerald Uelmen:  
 Well, you know, despite the fact that they will not have to prove their case beyond a reasonable doubt, and they will not have to convince all of the jurors, even because in California a civil verdict can be returned by nine of the twelve jurors. I think that the probability is that the case will come out the same because there's one big difference on the defense side, and that is that O.J. will testify, and I think his testimony will be quite credible and quite persuasive.

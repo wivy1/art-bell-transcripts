@@ -2140,7 +2140,7 @@ I wouldn't say reluctant, but she was certainly very thoughtful.
 Oh, I'm so looking forward to this. Anyway, back to the subject at hand: vampires. By the way, before we do, when and where is this going to be? Is this the kind of thing the public can come to,
 
 [01:53:01] J. Gordon Melton:  
-Or the public is is certainly invited. We are in the midst of the event right now. This coming weekend, we will about two thirds of it's left on Saturday and Sunday. Full day programming both days.
+Or the public is certainly invited. We are in the midst of the event right now. This coming weekend, we will about two thirds of it's left on Saturday and Sunday. Full day programming both days.
 
 [01:53:17] Art Bell:  
 Where?
@@ -2164,7 +2164,7 @@ The Transylvanian Society of Dracula has sent seven people from Romania to be a 
 Huh.
 
 [01:54:19] J. Gordon Melton:  
-And so we're having an all night party and masquerade and the like Saturday night. Well, the public is is fully invited to come.
+And so we're having an all night party and masquerade and the like Saturday night. Well, the public is fully invited to come.
 
 [01:54:29] Art Bell:  
 How does a man of the cloth rationalize becoming involved in such an event, Praytel?
@@ -3403,7 +3403,7 @@ Good God!
 Taken right off the streets of New Orleans, but the police will not talk about it.
 
 [02:39:35] Art Bell:  
-Well, of course not. Do do vampires know that there are people like you out there?
+Well, of course not. Do vampires know that there are people like you out there?
 
 [02:39:41] Caller 29:  
 Oh yes, and they know that we're after them as much as they're after everyone else. As far as the person who called said he had a girlfriend.

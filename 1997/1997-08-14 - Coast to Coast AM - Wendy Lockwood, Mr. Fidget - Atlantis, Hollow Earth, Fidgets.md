@@ -800,7 +800,7 @@ Well, there's a lot more than that, really.
 Well, isn't there something like three hundred and sixty-five altogether?
 
 [00:54:41] Wendy Lockwood:  
-I've never heard any number named, but I know that there are thousands of them in Tibet and in the Valley of Life, where the story of Lost Horizons was designed after, which is off limits to the outer world. But there are those there are thousands in the world now who are becoming incarnate also, who are are are taking up bodies again, and immortality itself is is a lesser thing. But there's a lot of them who are great prophets. But there's a lot of people all over the world who are becoming prophetic now. It's becoming more of a common quality in people.
+I've never heard any number named, but I know that there are thousands of them in Tibet and in the Valley of Life, where the story of Lost Horizons was designed after, which is off limits to the outer world. But there are those there are thousands in the world now who are becoming incarnate also, who are are are taking up bodies again, and immortality itself is a lesser thing. But there's a lot of them who are great prophets. But there's a lot of people all over the world who are becoming prophetic now. It's becoming more of a common quality in people.
 
 [00:55:25] Caller 4 (Mickey):  
 Now you were talking about you were saying something about the fourth level. One of my beliefs is that there are twelve levels. They're all going on at the same time: the past, present, and future.
@@ -2454,7 +2454,7 @@ I'm talking about. Oh yes, yes.
 Yeah.
 
 [02:17:33] Caller 16 (Bill):  
-Well, and the Theosophical Research Society has as its symbol a serpent swallowing its tail, and right above that is is the serpent.
+Well, and the Theosophical Research Society has as its symbol a serpent swallowing its tail, and right above that is the serpent.
 
 [02:17:42] Art Bell:  
 Sure. Hold on. Hold slow up. The Fidget guy wants to ask you.

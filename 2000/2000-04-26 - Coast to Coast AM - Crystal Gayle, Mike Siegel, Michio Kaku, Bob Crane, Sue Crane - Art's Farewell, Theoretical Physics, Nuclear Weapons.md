@@ -1787,7 +1787,7 @@ Well, I think that we should cut them. You know, the Russians are now saying tha
 Actually, dangerous, aren't they?
 
 [02:57:17] Michio Kaku:  
-And they're dangerous. A loose nuke is is the worst thing possible. And there have been several hundred incidences now in Germany and Czechoslovak Czech Republic of people selling nuclear materials on the black market.
+And they're dangerous. A loose nuke is the worst thing possible. And there have been several hundred incidences now in Germany and Czechoslovak Czech Republic of people selling nuclear materials on the black market.
 
 [02:57:31] Art Bell:  
 I didn't want to hear that, Doctor. Hold on, we're at the bottom of the hour. Several hundred incidents. Now, gee, I haven't read about that. Of you, Doctor Michio Kaku is here. I'm Art Bell. This is Coast to Coast AM.

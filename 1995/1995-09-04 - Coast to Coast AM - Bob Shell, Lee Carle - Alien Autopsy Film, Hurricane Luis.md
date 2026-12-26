@@ -803,7 +803,7 @@ So I'm relying on Kodak for that piece of information. If Kodak's wrong, then th
 All right. Now the possibility that a bunch of this was stored in the Arctic or the equivalent somewhere and held for all those years.
 
 [00:46:17] Bob Shell:  
-Well, actually, somebody else had asked me a while back if it had been stored in an abandoned salt mine in cryogenic condition, and under those circumstances, maybe it would still be pretty good film today. The person who, who made this comment is, is right. Old film can be used, but the faster the speed of the film, the less likely that is to work because film is all gradually fogged as it sits around by cosmic radiation, and the higher-speed films are much more sensitive to cosmic radiation than the slower films.
+Well, actually, somebody else had asked me a while back if it had been stored in an abandoned salt mine in cryogenic condition, and under those circumstances, maybe it would still be pretty good film today. The person who, who made this comment is right. Old film can be used, but the faster the speed of the film, the less likely that is to work because film is all gradually fogged as it sits around by cosmic radiation, and the higher-speed films are much more sensitive to cosmic radiation than the slower films.
 
 [00:46:59] Art Bell:  
 That, that radiation we're all bombarded with all the time.
@@ -1254,7 +1254,7 @@ You mentioned the chemical tests on the film. What type of tests, spectroscopic 
 That's good question.
 
 [01:14:19] Bob Shell:  
-It's, it's a destruct spectroscopic analysis. A small piece of the film is, is heated up and destroyed, and then the byproducts are analyzed spectroscopically. Exactly. And Kodak does know what film of different vintages should look like when that's done to it.
+It's, it's a destruct spectroscopic analysis. A small piece of the film is heated up and destroyed, and then the byproducts are analyzed spectroscopically. Exactly. And Kodak does know what film of different vintages should look like when that's done to it.
 
 [01:14:35] Caller 5:  
 Ah, that's interesting. And also, could this film have been kept in an inert or a cold atmosphere and then exposed many years later?
@@ -3263,7 +3263,7 @@ Yes.
 And doesn't seem rather odd that they would just leave some tapes, you know, for this cameraman to just walk off with.
 
 [03:06:51] Art Bell:  
-Yes. To answer your question, it does seem odd, but, ma'am, I was in the military, and I've got to tell you, the military is is in one sense very efficient. They do their job of killing and breaking things when they must very well, but it is also a gigantic bureaucracy where snafu is more normal than not. I'll put it. I'll put it that way. So it doesn't surprise me.
+Yes. To answer your question, it does seem odd, but, ma'am, I was in the military, and I've got to tell you, the military is in one sense very efficient. They do their job of killing and breaking things when they must very well, but it is also a gigantic bureaucracy where snafu is more normal than not. I'll put it. I'll put it that way. So it doesn't surprise me.
 
 [03:07:23] Caller 27:  
 It doesn't really.

@@ -751,7 +751,7 @@ But, but, sir, if they're not, if if vets, for example, are not really doing aut
 Well, we don't.
 
 [00:52:36] Art Bell:  
-I appreciate I appreciate your expertise, and I appreciate your call. But it would appear that Ann is is largely correct. First time caller line, you're on the air with Ann Martin. Hello. Hello.
+I appreciate I appreciate your expertise, and I appreciate your call. But it would appear that Ann is largely correct. First time caller line, you're on the air with Ann Martin. Hello. Hello.
 
 [00:52:49] Caller 2:  
 Yes, sir.

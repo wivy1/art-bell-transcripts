@@ -503,7 +503,7 @@ Know, one again.
 No, wait, wait. Well, let me finish, Emanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
 
 [00:55:42] Emmanuel McLittle:  
-What you call irreconcilable differences is usually men who are not ready to realize that the reasons that he decided to marry this particular woman was in frequently too many of the wrong reasons, and she was looking for love in the wrong place and discovered earlier than him that this wasn't it. And love is absent. So irreconcilable difference is is a shallow way of describing what really takes place in the conflict between men and women. She wants genuine love.
+What you call irreconcilable differences is usually men who are not ready to realize that the reasons that he decided to marry this particular woman was in frequently too many of the wrong reasons, and she was looking for love in the wrong place and discovered earlier than him that this wasn't it. And love is absent. So irreconcilable difference is a shallow way of describing what really takes place in the conflict between men and women. She wants genuine love.
 
 [00:56:19] Art Bell:  
 Yeah, sure, but look, I'm all I'm trying to get through all of this fog is that these things that go right or go wrong can happen in a mixed marriage or a same race marriage.
@@ -1673,7 +1673,7 @@ Yes, and the executive secretary of the Oregon Education Association.
 I see.
 
 [01:57:58] Caller 9 (Pete):  
-And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff.
+And he, as a labor union leader, is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff.
 
 [01:58:13] Emmanuel McLittle:  
 Yeah.
@@ -1982,7 +1982,7 @@ Speaking about the apparent fixation.
 Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that accurate?
 
 [02:20:57] Emmanuel McLittle:  
-No, I don't see a stress in it at all. Okay, the bio is is four or five pages, and you might be reading a line or two that mentions where I currently live.
+No, I don't see a stress in it at all. Okay, the bio is four or five pages, and you might be reading a line or two that mentions where I currently live.
 
 [02:21:06] Art Bell:  
 Well,

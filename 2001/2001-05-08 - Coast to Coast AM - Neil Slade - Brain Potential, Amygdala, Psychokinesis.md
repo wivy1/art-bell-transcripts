@@ -602,7 +602,7 @@ Yes. And so, you know, it's not that common. If you have eye disorders, you'll h
 Where do they put those?
 
 [01:00:43] Neil Slade:  
-Well, you know, this. If we're looking at the video, is probably you know this needle is is placed in an area that is adjacent to the amygdala and probably you know into the rear of the eyeball as well. So this was an eye ailment that he was treated for.
+Well, you know, this. If we're looking at the video, is probably you know this needle is placed in an area that is adjacent to the amygdala and probably you know into the rear of the eyeball as well. So this was an eye ailment that he was treated for.
 
 [01:01:01] Art Bell:  
 That's right. All right, listen, Neil. We're at the bottom of the hour. Hold on. Neil Slade is my guest. Lots to talk about tonight. An incredible video at `artbell.com`. This is one you really got to see.

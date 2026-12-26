@@ -987,7 +987,7 @@ In fact, if you do it via tapes like the tapes I was talking about, there's alwa
 So you're
 
 [01:35:40] Bruce Goldberg:  
-Perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
+Perfectly safe. And like I say, the out-of-body experience tape is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
 
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 

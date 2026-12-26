@@ -1867,7 +1867,7 @@ Well, certainly George Bush is. I think. If you're a politician, I think you're 
 Trust me when I say, don't try.
 
 [02:30:05] Sean David Morton:  
-Okay, the political thing that you see on TV every day is just a is a puppet show. You know, nobody seems to look more at the guy whose hand is is up the puppet, so to speak. And my grandmother used to say, if voting really changed anything, they would have made it illegal a long time ago.
+Okay, the political thing that you see on TV every day is just a is a puppet show. You know, nobody seems to look more at the guy whose hand is up the puppet, so to speak. And my grandmother used to say, if voting really changed anything, they would have made it illegal a long time ago.
 
 [02:30:22] Art Bell:  
 All right, before you get in too much trouble, first time caller line, you're on the air with Sean Morton. Hi.

@@ -662,7 +662,7 @@ Well, when you consider the universe, we're sort of like ants. We can construct 
 Or at least not as important as we think we are.
 
 [01:07:49] John A. Keel:  
-Yes. Well, that's another problem. Man's ego is is always getting in our way. But these sightings, I as I say, I saw so many of them and signaled to them, and other people were with me when I was seeing these things, and it was a very interesting period of history, which is now almost completely forgotten, because there are new generations coming up who think it's new to them, and they see these things and think it's all brand new.
+Yes. Well, that's another problem. Man's ego is always getting in our way. But these sightings, I as I say, I saw so many of them and signaled to them, and other people were with me when I was seeing these things, and it was a very interesting period of history, which is now almost completely forgotten, because there are new generations coming up who think it's new to them, and they see these things and think it's all brand new.
 
 [01:08:23] Art Bell:  
 By the way, I want to settle something. My producers said they thought you were 80 years old.

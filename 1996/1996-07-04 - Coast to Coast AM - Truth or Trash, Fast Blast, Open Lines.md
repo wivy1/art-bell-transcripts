@@ -4168,7 +4168,7 @@ Ah, yeah. All right. I want to thank you for the show, and I want to say good ni
 West of the Rockies, your turn. You're on the air.
 
 [02:50:12] Caller 133:  
-Art Bell, the bovine hormone and genetically altered food is is far more dangerous than cigarettes. I may have seen the kubra, kubra, or whatever that bird's name is. Large, huge wings, and flying at about the high as a plane coming in to land. Saw his wings against the sky, and they swooped, and he came from the west.
+Art Bell, the bovine hormone and genetically altered food is far more dangerous than cigarettes. I may have seen the kubra, kubra, or whatever that bird's name is. Large, huge wings, and flying at about the high as a plane coming in to land. Saw his wings against the sky, and they swooped, and he came from the west.
 
 [02:50:39] Art Bell:  
 All right. What was the name of that animal again?

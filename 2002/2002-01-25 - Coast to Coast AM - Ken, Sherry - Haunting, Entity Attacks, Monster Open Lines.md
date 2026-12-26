@@ -2740,7 +2740,7 @@ They looked for it for two and a half hours. Couldn't find it.
 You talk to Janet for me, okay?
 
 [02:26:42] Caller 13 (Shane):  
-Now, anyway, the other thing I was wanting to say is I've got a theory about this. And. And I I honestly I honestly think that this is is fairly valid, given the circumstances of what I've seen. I don't think that everything that that people see as you know poltergeists, ghosts, that kind of thing, are actually dead people. I don't think that they're maybe. I'm not saying that they're not, but I don't think necessarily that they started off. They're either people or they started off as people or whatever.
+Now, anyway, the other thing I was wanting to say is I've got a theory about this. And. And I I honestly I honestly think that this is fairly valid, given the circumstances of what I've seen. I don't think that everything that that people see as you know poltergeists, ghosts, that kind of thing, are actually dead people. I don't think that they're maybe. I'm not saying that they're not, but I don't think necessarily that they started off. They're either people or they started off as people or whatever.
 
 [02:27:10] Art Bell:  
 The truth is, we don't know what these things are, sir.

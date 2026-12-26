@@ -2528,7 +2528,7 @@ I think we'd do the modern equivalent of another crucifixion. I appreciate the c
 Thank you.
 
 [02:45:39] Art Bell:  
-Thank you, and take care. So really, that says Brookings probably is is right, and that would account for why we're not being told or why this is being downplayed. Now, ask yourselves: Can you depend on a pool of reporters to ask the right questions? Is the answer- West of the Rockies, you're on the air. Hello.
+Thank you, and take care. So really, that says Brookings probably is right, and that would account for why we're not being told or why this is being downplayed. Now, ask yourselves: Can you depend on a pool of reporters to ask the right questions? Is the answer- West of the Rockies, you're on the air. Hello.
 
 [02:46:05] Caller 14 (Jesse):  
 Hey, Art. How's it going?

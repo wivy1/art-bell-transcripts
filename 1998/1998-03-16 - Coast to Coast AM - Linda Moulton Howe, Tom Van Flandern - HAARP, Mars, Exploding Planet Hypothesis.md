@@ -1590,7 +1590,7 @@ Right. And this actually a little bit smaller than a basketball, so it's it's a.
 How how could you know, for example, that it is not a volcanic?
 
 [02:53:09] Caller 9:  
-That you see, that's. I feel 98% sure that it's a meteorite, and if it's not, it's something volcanic, and this is also in this book that that this reference book. I'm not positive, but I believe volcanic is is not quite as heavy and as dense.
+That you see, that's. I feel 98% sure that it's a meteorite, and if it's not, it's something volcanic, and this is also in this book that that this reference book. I'm not positive, but I believe volcanic is not quite as heavy and as dense.
 
 [02:53:29] Art Bell:  
 Okay.

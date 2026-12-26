@@ -1547,7 +1547,7 @@ And there's just more and more of this. It never goes away. It's just the renewa
 This? What logic, though, John? Hitler just wasn't. Civilization. Hitler wasn't responding to love.
 
 [02:36:25] John Zerzan:  
-Certainly not. I'm not saying that love, in some abstract way, is is enough to stop this system.
+Certainly not. I'm not saying that love, in some abstract way, is enough to stop this system.
 
 [02:36:33] Art Bell:  
 Well, then, how would you have stopped it?

@@ -3004,7 +3004,7 @@ But you are not responding to the question she asked about seamless construction
 Well, Mike, my craft wasn't a skin, but it had no seam. It had just the entrance of the door, in which I travel in and out of.
 
 [02:10:20] Caller 32 (Karen):  
-All right, is is this a part of the nano?
+All right, is this a part of the nano?
 
 [02:10:23] Caller 34:  
 You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption. So it had to be a solid vessel.

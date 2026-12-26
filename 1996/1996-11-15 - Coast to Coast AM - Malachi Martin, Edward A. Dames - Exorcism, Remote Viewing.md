@@ -119,7 +119,7 @@ Yes. The the the main the difficulty in answering a question like that, which is
 Yes.
 
 [00:15:09] Malachi Martin:  
-And I've always understood them. Art, I may be wrong. I've always understood it that those palliatives, those drugs used to diminish pain, gradually reduce vitality, and don't don't exactly hasten death, but they don't promote life either. But they do by diminishing pain, they bring you closer in a more comfortable way. And finally, see, for a Christian, Art, a terribly important thing that any drop, any moment of human suffering, has an eternal value in the life of the sufferings of the Man God on His cross,
+And I've always understood them. Art, I may be wrong. I've always understood it that those palliatives, those drugs used to diminish pain, gradually reduce vitality, and don't exactly hasten death, but they don't promote life either. But they do by diminishing pain, they bring you closer in a more comfortable way. And finally, see, for a Christian, Art, a terribly important thing that any drop, any moment of human suffering, has an eternal value in the life of the sufferings of the Man God on His cross,
 
 [00:15:50] Art Bell:  
 Yes,
@@ -284,7 +284,7 @@ It does. It introduces a balance, not always listened to when you're 20 and 30, 
 Right, Father. The Pope recently said, surprisingly, shockingly, for a lot of Catholics and not for some, that evolution is more than just a theory, seeming to affirm the process of evolution, and that was quite a shock for many. Were you surprised?
 
 [00:30:22] Malachi Martin:  
-Not a bit. In my knowledge of the Holy Father, knowing what he is, now we better be very clear about this. This is a personal opinion of the Pope. It's not in any way connected with beliefs. He is, for various political as well as ideological reasons, in favour of regarding the the the the the. I want to call it what I think it is: the metaphysical myth of evolution, regarding it as a serious hypothesis. The reason I regard as a metaphysical myth is this: that we know that we have now reached the end of the fossil record. We know that there's no other fossil record to search any longer. And in that fossil record, since the time of Charles Darwin in 1850, we have not found one, but not one sign of evolution from the point of view of a missing link linking phylum to phylum, primate to primate. There's no such thing. It doesn't exist, and now we know it doesn't exist. So evolution is is a nice myth because it explains things. But when you look for, as a scientist, for the proof of it, concrete proof, there ain't no proof there. That's specifically. So the Pope has made of his own an opinion like that, but he has a political reason as well as an ideological reason for making that statement.
+Not a bit. In my knowledge of the Holy Father, knowing what he is, now we better be very clear about this. This is a personal opinion of the Pope. It's not in any way connected with beliefs. He is, for various political as well as ideological reasons, in favour of regarding the the the the the. I want to call it what I think it is: the metaphysical myth of evolution, regarding it as a serious hypothesis. The reason I regard as a metaphysical myth is this: that we know that we have now reached the end of the fossil record. We know that there's no other fossil record to search any longer. And in that fossil record, since the time of Charles Darwin in 1850, we have not found one, but not one sign of evolution from the point of view of a missing link linking phylum to phylum, primate to primate. There's no such thing. It doesn't exist, and now we know it doesn't exist. So evolution is a nice myth because it explains things. But when you look for, as a scientist, for the proof of it, concrete proof, there ain't no proof there. That's specifically. So the Pope has made of his own an opinion like that, but he has a political reason as well as an ideological reason for making that statement.
 
 [00:31:42] Art Bell:  
 What is the political reason?
@@ -650,7 +650,7 @@ It is when we looked at the phenomenon of channeling. I already mentioned some o
 That is very very very important. That's where the nitroglycerin aspect comes in,
 
 [01:02:37] Edward A. Dames:  
-And that is is the essence of channeling. But technical remote viewing is is essentially a mind tool where we are fully conscious and fully awake. Even in the early days of the programs where the natural psychics in the army were employed for intelligence collection purposes, that was an altered state, and there were some dangers in an altered state when we would send. I use that term loosely.
+And that is the essence of channeling. But technical remote viewing is essentially a mind tool where we are fully conscious and fully awake. Even in the early days of the programs where the natural psychics in the army were employed for intelligence collection purposes, that was an altered state, and there were some dangers in an altered state when we would send. I use that term loosely.
 
 [01:03:05] Malachi Martin:  
 Yes.
@@ -782,7 +782,7 @@ Yes, yes. That's essentially that. That was enlightenment. You still have that d
 Oh, absolutely.
 
 [01:12:14] Malachi Martin:  
-Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and harm. That's the idea of the supernatural in Christianity.
+Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and harm. That's the idea of the supernatural in Christianity.
 
 [01:13:20] Art Bell:  
 Doctor, may I ask you this?
@@ -2639,7 +2639,7 @@ Son of the dawn. His eidolon, his sidekick, was a demon whose name has tradition
 Oh, just one thing. Don't cut me off. I have one more thing to say. All right. By the way, keep going. Sorry.
 
 [02:43:31] Malachi Martin:  
-Okay. So, so Lucifer is is the chief angel, and his sign is the scorpion.
+Okay. So, so Lucifer is the chief angel, and his sign is the scorpion.
 
 [02:43:35] Caller 13 (Joe):  
 Uh huh.

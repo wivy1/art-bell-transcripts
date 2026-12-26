@@ -215,7 +215,7 @@ Yeah, it's and doesn't mean that racism and violence aren't still an issue. They
 Over two million, I think, now in prison.
 
 [00:19:03] Patch Adams:  
-You know the kinds of drugs young people are exposed to is is colossally different than when we grew up. And all of them in some way affect what's going on. I'm one of these people. When I grew up, I was concerned about the nuclear war.
+You know the kinds of drugs young people are exposed to is colossally different than when we grew up. And all of them in some way affect what's going on. I'm one of these people. When I grew up, I was concerned about the nuclear war.
 
 [00:19:26] Art Bell:  
 Yes.
@@ -1043,7 +1043,7 @@ Yeah, and most of them are over forty. What does that say? We. And yet they're d
 Because at least I guess even today, a healthy percentage of people who go into healthcare as nurses or doctors really want to perform their art, and they don't want to be in the stock market in the first year or two, and all the rest of that. The fast track that doctors have. You're saying enough of a percentage of them.
 
 [01:17:04] Patch Adams:  
-And whoever has a heart sees the intoxication of giving. That's the real secret. Why am I so high on it, Art? I'm high on it because giving, the unencumbered act of loving another person and caring for them, is- is as great as life gets, and that being in a setting where you can do that and that's your job, you're going to stay and bust your butt for nothing because it feels so good to do it.
+And whoever has a heart sees the intoxication of giving. That's the real secret. Why am I so high on it, Art? I'm high on it because giving, the unencumbered act of loving another person and caring for them, is as great as life gets, and that being in a setting where you can do that and that's your job, you're going to stay and bust your butt for nothing because it feels so good to do it.
 
 [01:17:43] Art Bell:  
 How many people?
@@ -1592,7 +1592,7 @@ Yeah, yeah. Well, that's you know I think that's good, but I just think sometime
 Well, it's okay. I'll get over on your side for just a second. There are a lot of drugs that children take that are probably overprescribed. However, in a lot of cases, the public never hears about the good they do. They only hear about, you know, the kid who takes a gun and goes to school and kills the teacher, and they say, "Aha! You see, they were on so and so, whatever drug it is." Yeah. And so you know the headlines are all they ever hear. The bad stuff's all they ever hear. They don't hear about the kids who get helped by it. It's true.
 
 [02:01:49] Caller 9:  
-Oh, it's really too bad because you know if you're there in our shoes and we see the kid who does so well from you know just a little tiny bit of medicine, they're able to their brain is able to take in the information much better. You know that's something that's incredibly rewarding. And I know that sometimes you know you get the idea of a psychiatrist they come into their office and they have, you know, and they say, "Okay, well, how are you feeling? Fine," and blah blah blah. And it's so cold, and it shouldn't be that way. Maybe we should teach our residents differently. But you know, I think that's the whole, you know, the judicious use of the correct medication is is extremely important.
+Oh, it's really too bad because you know if you're there in our shoes and we see the kid who does so well from you know just a little tiny bit of medicine, they're able to their brain is able to take in the information much better. You know that's something that's incredibly rewarding. And I know that sometimes you know you get the idea of a psychiatrist they come into their office and they have, you know, and they say, "Okay, well, how are you feeling? Fine," and blah blah blah. And it's so cold, and it shouldn't be that way. Maybe we should teach our residents differently. But you know, I think that's the whole, you know, the judicious use of the correct medication is extremely important.
 
 [02:02:36] Art Bell:  
 Well, judicious use may be the key phrase.
@@ -2432,7 +2432,7 @@ Right.
 Okay.
 
 [02:42:44] Caller 20 (Barbara Carroll):  
-And that, but by this time the community had gone through everything that I let's put it this way. Each community is is formed around different groups. You have the fundamentalist Christian. You have the
+And that, but by this time the community had gone through everything that I let's put it this way. Each community is formed around different groups. You have the fundamentalist Christian. You have the
 
 [02:43:05] Art Bell:  
 All right. You're really drifting now.

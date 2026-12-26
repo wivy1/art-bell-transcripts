@@ -3622,7 +3622,7 @@ whatever.
 The poor screeching, twitching death of a fish. He was talking about.
 
 [03:24:58] Caller 21:  
-Well, you know, that and poultry. But I don't know if you catch Doctor Wallach once in a while. But but he's a fellow that wrote "Dead Doctors Don't Lie." But in any case, he brings out that the one of the reasons that the Europeans have gotten they don't want to beef with growth hormones in it, and probably poultry for that matter either, is a fact. I mean, for instance, I mean the great incidence of prostate trouble in this country, according to him, and I think he's probably a good expert as any, is is caused by the use of great overuse of hormones in in in.
+Well, you know, that and poultry. But I don't know if you catch Doctor Wallach once in a while. But but he's a fellow that wrote "Dead Doctors Don't Lie." But in any case, he brings out that the one of the reasons that the Europeans have gotten they don't want to beef with growth hormones in it, and probably poultry for that matter either, is a fact. I mean, for instance, I mean the great incidence of prostate trouble in this country, according to him, and I think he's probably a good expert as any, is caused by the use of great overuse of hormones in in in.
 
 [03:25:32] Art Bell:  
 You know, I'll buy that, and I'll even go further. What about with respect to vegetables and grains, all the pesticides that are sprayed on them, and all the rest of that?

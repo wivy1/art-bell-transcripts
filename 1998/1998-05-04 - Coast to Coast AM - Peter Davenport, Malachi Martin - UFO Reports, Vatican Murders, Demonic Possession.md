@@ -137,7 +137,7 @@ Juveniles, but we don't know the details of it at all.
 An awful lot of that going on, if that corroborates what you were saying.
 
 [00:11:54] Malachi Martin:  
-There is, there is, and there's much more than is is reported in public by the media. And in some, in several states, there's an agreement, sort of an unwritten agreement between the police and the governor. There's an unwritten agreement that no details will ever be published without formal permission by the media or by the police of any obviously satanist or Luciferian happening.
+There is, there is, and there's much more than is reported in public by the media. And in some, in several states, there's an agreement, sort of an unwritten agreement between the police and the governor. There's an unwritten agreement that no details will ever be published without formal permission by the media or by the police of any obviously satanist or Luciferian happening.
 
 [00:12:26] Art Bell:  
 Well, I understand that on the one hand, with regard to the possibility of copycat crimes. However, if this really is on the increase in America now, shouldn't we know about it?

@@ -590,7 +590,7 @@ Well, I had a couple observations. One of which was if you took some of the dest
 Yes,
 
 [01:10:07] Brent:  
-And melted them and allow them to reform, do they come back to their normal density? And if they do, again, that it's sort of proving that you can't do something rather than saying that you can. It's the reverse of trying to prove that we that they're man made. You'd be showing that you couldn't couldn't do that step.
+And melted them and allow them to reform, do they come back to their normal density? And if they do, again, that it's sort of proving that you can't do something rather than saying that you can. It's the reverse of trying to prove that we that they're man made. You'd be showing that you couldn't do that step.
 
 [01:10:28] Linda Moulton Howe:  
 Which is a good point because we could take if Art said it was okay, one more because there were a lot of those squares. We could take one and melt it and see if we weighed it again if it did return to the weight it should be.
@@ -602,7 +602,7 @@ Yeah, the density. Yes. Well, I was thinking more of the of a sample that you've
 Okay.
 
 [01:10:49] Brent:  
-And then because that pure material is is still there, and it doesn't matter how much of a quantity you've got, you're just looking for the density.
+And then because that pure material is still there, and it doesn't matter how much of a quantity you've got, you're just looking for the density.
 
 [01:10:57] Linda Moulton Howe:  
 Right.
@@ -698,7 +698,7 @@ But not the aluminum density.
 No.
 
 [01:16:47] Art Bell:  
-The question is, do do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
+The question is, do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
 
 [01:17:04] Brent:  
 Well, there may have been 40 years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
@@ -845,7 +845,7 @@ Hi.
 I'm just jumping to the, if I may, the chupacabra photo. Right. I have some information for you on it. I believe it to be a hoax, in the sense that in 1980, been 80 or 81, there was a film made in Mexico called The Well Dwellers, and the creature in that movie looks exactly like the photo.
 
 [01:27:44] Art Bell:  
-Yeah, but you know, I've had at least ten or twelve people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is is proven.
+Yeah, but you know, I've had at least ten or twelve people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
 
 [01:28:19] Linda Moulton Howe:  
 I would agree, and art often meaning not you art, but the field of art, film, and and so forth.
@@ -2045,7 +2045,7 @@ Okay. I just met the young lady that was in the storyline over in Okinawa where 
 Well, let us ask.
 
 [02:53:07] Caller 32 (Matt):  
-But yeah, who would you say your top five are? You think as far as actresses and things like that. Who else do do you like?
+But yeah, who would you say your top five are? You think as far as actresses and things like that. Who else do you like?
 
 [02:53:17] Art Bell:  
 Jeanne Tripplehorn has my attention lately. Did you see her in Waterworld?

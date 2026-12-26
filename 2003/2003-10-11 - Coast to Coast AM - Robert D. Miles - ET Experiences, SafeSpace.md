@@ -642,7 +642,7 @@ Oh yeah, totally logically,
 Rationally. Logically, so how how can this be happening? And we're friends, she said.
 
 [00:58:55] Robert D. Miles:  
-That's right, and I think that everything we'll talk about tonight is is not going to be about a frightening experience or about despair, but rather about hope and opportunity, because that's entirely what the safe space experience was and is.
+That's right, and I think that everything we'll talk about tonight is not going to be about a frightening experience or about despair, but rather about hope and opportunity, because that's entirely what the safe space experience was and is.
 
 [00:59:15] Art Bell:  
 Okay. Well, so she's a friend. Then what?

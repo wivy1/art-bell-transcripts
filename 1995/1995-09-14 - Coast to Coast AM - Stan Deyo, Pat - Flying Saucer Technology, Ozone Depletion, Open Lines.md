@@ -523,7 +523,7 @@ Okay, I had not used terminology like Bob is doing, and I don't know Bob. But my
 Very quickly,
 
 [01:01:10] Stan Deyo:  
-Is that the the one of the three vectors of overlapping magnetic fields is is opened, and the other two cancel in two right angle fields, which produces thrust in the Earth's field. That's very it's very simplified, but I hope that says something to you.
+Is that the the one of the three vectors of overlapping magnetic fields is opened, and the other two cancel in two right angle fields, which produces thrust in the Earth's field. That's very it's very simplified, but I hope that says something to you.
 
 [01:01:29] Art Bell:  
 Well, I don't know that it said anything to me, but it sounds like if it's true that somebody's going to come and see you pretty soon with a suit on, Stan. I'm at the bottom of the hour, so hold on, down under there. All right. That's Stan Deyo in Perth, Australia. We'll come back and do another half hour with your questions.
@@ -1159,7 +1159,7 @@ And I was wondering, I'm going to be moving within the next couple of days down 
 How do you feel about going the other way? I mean, a lot of people are leaving California and going to Oregon. You're going from Oregon to California.
 
 [01:57:35] Caller 14 (Mark):  
-Well, I'm basically leaving because some of the employment where I'm at right now isn't isn't too great. So I'm probably going to be going down there to look for work. And I heard it's not too bad down there.
+Well, I'm basically leaving because some of the employment where I'm at right now isn't too great. So I'm probably going to be going down there to look for work. And I heard it's not too bad down there.
 
 [01:57:52] Art Bell:  
 Well,

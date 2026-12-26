@@ -139,7 +139,7 @@ Yeah, let's. Yeah, okay. Let's talk about what these skills are. What are we tal
 Yes, all of those. They were working very hard on all of those things, and in fact, it was apparently in reaction to what they thought we were doing in this country that it heated up so much in the '60s and ended up in the press.
 
 [00:07:58] Art Bell:  
-Well, we always reacted to each other. You know, if we thought they were doing it, then we had to do do it and do it better.
+Well, we always reacted to each other. You know, if we thought they were doing it, then we had to do it and do it better.
 
 [00:08:04] Beverly Jaegers:  
 Of course, and so I had to start with what was in the science press at the time, '61, '62, and then I had to eventually develop a tap in where I could get some stuff direct from the source.
@@ -2124,7 +2124,7 @@ It's possible. I wouldn't say it's probable, but this is what happens when a who
 Yes.
 
 [01:55:29] Beverly Jaegers:  
-Healing is is one of the most visible means of this kind of thing.
+Healing is one of the most visible means of this kind of thing.
 
 [01:55:34] Art Bell:  
 I had a very interesting interview with a man last week. You may have heard on just that subject.
@@ -2628,7 +2628,7 @@ I see.
 I didn't know the rest of his background was so interesting.
 
 [02:21:18] Caller 15 (Mike):  
-The fact that that well, I'm kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is is totally inspirational and just wonderful to listen to. And I just wanted to call.
+The fact that that well, I'm kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is totally inspirational and just wonderful to listen to. And I just wanted to call.
 
 [02:21:39] Art Bell:  
 Oh, I agree with that,

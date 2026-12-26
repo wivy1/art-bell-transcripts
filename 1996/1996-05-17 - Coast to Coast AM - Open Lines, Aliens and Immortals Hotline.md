@@ -2745,7 +2745,7 @@ Is this open line right now, or do we have a subject?
 No, it's always open line. I don't care what I'm talking about. You want to talk about something else? Call.
 
 [02:35:35] Caller 40:  
-Well, I think a great human solution or skill we have to deal with all these problems, whether they're the aliens, the Chupacabra, or here with that standoff. It's just creativity and compromise. People could say reasoning skills, but I'd say those two kind of sum it up. And anyways, evidence of the quickening along the Skallion lines of things. Fort St. John is is a small town up in northeast British Columbia, and they just had a small earthquake. They're supposedly there in that region. They're extremely rare. There have been many
+Well, I think a great human solution or skill we have to deal with all these problems, whether they're the aliens, the Chupacabra, or here with that standoff. It's just creativity and compromise. People could say reasoning skills, but I'd say those two kind of sum it up. And anyways, evidence of the quickening along the Skallion lines of things. Fort St. John is a small town up in northeast British Columbia, and they just had a small earthquake. They're supposedly there in that region. They're extremely rare. There have been many
 
 [02:36:08] Art Bell:  
 Earthquakes in unreasonable places lately. Believe me, even even in the Dakotas, which is very weird.

@@ -532,7 +532,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 ea
 It certainly is. Good morning, everybody. Good to be back. Three days off. Rarely have I done that. It's almost weird coming back after three days. Dear Art, James McDougal, guilty, eighteen counts, and eighty four possible years in jail. Susan McDougal, four counts, a possible 17 years. Source, ABC Nightline. Now, if they know something, I mean, if you were James McDougal, not that he's going to spend 84 years in jail. I mean, the guy's already, you know, whatever, old. you still, you don't want to spend the rest of your natural life in jail, do you? And so, if a DA or the federal equivalent of it, I guess actually Arkansas equivalent of it, says, look here, now, Jim, you don't have to go to jail for that long. All you've really got to do is tell us where this thing really goes. And if he's got any hot information, you know, he's going to lay it out then and there. So we will see. Right now, the perception of trouble at the White House is very strong, very strong, and I'm sure Bob Dole is quietly celebrating because he may have something to go on finally. East of the Rockies, you're on the air. Good morning.
 
 [00:45:59] Caller 9:  
-Good morning. My question is is pertaining to your little creature.
+Good morning. My question is pertaining to your little creature.
 
 [00:46:04] Art Bell:  
 All right, where are you, sir?
@@ -2880,7 +2880,7 @@ Okay, Art. This, what you said a while ago about you couldn't hold political off
 No, I said I don't want to.
 
 [02:29:08] Caller 45 (Ken):  
-Well, let me bring up a point here. Most people won't won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their profession. They were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
+Well, let me bring up a point here. Most people won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their profession. They were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
 
 [02:30:03] Art Bell:  
 I think I've got the idea.
@@ -3641,7 +3641,7 @@ I was wanting to comment to our first lady that if she wished to get pregnant an
 Well, I
 
 [03:09:03] Caller 57 (Steve):  
-And I think it's further delineated by the fact that you know the militia movement is is distancing itself from you know the the Justus Township people.
+And I think it's further delineated by the fact that you know the militia movement is distancing itself from you know the the Justus Township people.
 
 [03:09:15] Art Bell:  
 Well, it seems to be now, but it certainly was not in the beginning. I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.

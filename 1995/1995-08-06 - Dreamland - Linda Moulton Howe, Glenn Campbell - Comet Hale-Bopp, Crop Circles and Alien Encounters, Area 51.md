@@ -226,7 +226,7 @@ Well, I take it when you moved into your trailer and you began to establish you 
 Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only 20 miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
-I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
+I think that most most of the interest is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
 
 [00:23:52] Art Bell:  
 Right, right. But occasionally, I think you will admit things would pop over the hill, and so the locals in Rachel must have been treated to occasional shows of this and that, and there must be a lot of local stories.
@@ -489,7 +489,7 @@ Well, I've certainly been up there hundred hundred times, perhaps
 A hundred times,
 
 [00:45:24] Glenn Campbell:  
-And never seen anything aside from some big aircraft, which perhaps I wasn't wasn't supposed to see. Big aircraft. This is among other things, Area 51 has been where we keep our Russian arsenal, the aircraft that we have purloined in various ways from the Soviets. Our Red Hat Squadron, as it's called.
+And never seen anything aside from some big aircraft, which perhaps I wasn't supposed to see. Big aircraft. This is among other things, Area 51 has been where we keep our Russian arsenal, the aircraft that we have purloined in various ways from the Soviets. Our Red Hat Squadron, as it's called.
 
 [00:45:46] Art Bell:  
 No, I didn't know that.

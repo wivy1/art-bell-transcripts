@@ -228,7 +228,7 @@ Yeah, they were looking for a different level of universality, and the hand mode
 Right. And put more simply, there was intelligent life on Mars.
 
 [00:35:33] Stan Tenen:  
-Well, I certainly think that the evidence that Hoagland and Torun and some of the others have presented is pretty compelling. I'm a bit of a well skeptic here. I want to go back with a spade and dig the place and look for an artifact. But I think the fractal imagery that is presented, and I think it's Carlotto's book, is very compelling. And I think the redundant geometry that Hoagland and the Enterprise and the Mars Mission people have been working on is is very compelling. And when I find this textual connection on Earth to match the extraterrestrial connection on Mars, you know you have to be curious about that.
+Well, I certainly think that the evidence that Hoagland and Torun and some of the others have presented is pretty compelling. I'm a bit of a well skeptic here. I want to go back with a spade and dig the place and look for an artifact. But I think the fractal imagery that is presented, and I think it's Carlotto's book, is very compelling. And I think the redundant geometry that Hoagland and the Enterprise and the Mars Mission people have been working on is very compelling. And when I find this textual connection on Earth to match the extraterrestrial connection on Mars, you know you have to be curious about that.
 
 [00:36:11] Art Bell:  
 All right. Well, let's forget Mars for a second and just ask you: Are you certain of your work here on Earth with regard to the Bible and the code in it? Can there be any mistake?
@@ -384,7 +384,7 @@ Yeah, I'm saying in general, just about everyone's conclusions so far have been 
 All right. All right. Why is your science better? Why is your finding of the tetrahedral, for example, any more meaningful than JFK, President Dallas, killed assassinations
 
 [00:47:18] Stan Tenen:  
-Because they have different implications and they imply different things. For instance, the rabbinic scholars believe this is miraculous. I shouldn't use them as a group. There are many different people saying many different things. But the people are pushing this as prophetic think it's miraculous. I don't see anything miraculous here. What we've and once you say it's miraculous, you can't do anything with it. It's just given as a miracle. You just accept it. That doesn't seem to me to be sufficiently important. Likewise, the other groups are saying that this is just mundane. Someone just put this in, and that that the prophetic seeming stuff is is accidental.
+Because they have different implications and they imply different things. For instance, the rabbinic scholars believe this is miraculous. I shouldn't use them as a group. There are many different people saying many different things. But the people are pushing this as prophetic think it's miraculous. I don't see anything miraculous here. What we've and once you say it's miraculous, you can't do anything with it. It's just given as a miracle. You just accept it. That doesn't seem to me to be sufficiently important. Likewise, the other groups are saying that this is just mundane. Someone just put this in, and that that the prophetic seeming stuff is accidental.
 
 [00:47:54] Art Bell:  
 Accidental. Well, I certainly I understand the concept of a checksum because something is intended to travel, in effect, through the ages, you would want to be sure it was not changed. That I understand.
@@ -980,7 +980,7 @@ Thank you. What I find is that I believe Stan has put his fingers on a universal
 Oh yes, oh yes, yes, yes.
 
 [01:51:24] Caller 5 (Dan):  
-Would tie in with what his code is is describing, and this is a universal code that can be applied to, you know, the hieroglyphics, you know, in Egypt, and all the different areas, different pyramids around the world. All these crop circles-they're finding are in all the ancient discoveries that are written in text and on walls and everything else.
+Would tie in with what his code is describing, and this is a universal code that can be applied to, you know, the hieroglyphics, you know, in Egypt, and all the different areas, different pyramids around the world. All these crop circles-they're finding are in all the ancient discoveries that are written in text and on walls and everything else.
 
 [01:51:54] Art Bell:  
 All right.

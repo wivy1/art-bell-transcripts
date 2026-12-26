@@ -458,7 +458,7 @@ That's correct. Yeah, and many amateur astronomers have noted all sorts of anoma
 No.
 
 [00:53:32] Prudence Calabrese:  
-This object is is clearly something traveling with the comet. And this particular astronomer, they know they haven't seen the object every time they've looked. And there are some theories as to why that is. It could be that the object is traveling around Hale-Bopp, and so you see it only sometimes when it's in an area when you're photographing the comet, that it would be shown. Another theory is that this is some type of interdimensional object, and it's able to kind of zap in and out of the picture. It will.
+This object is clearly something traveling with the comet. And this particular astronomer, they know they haven't seen the object every time they've looked. And there are some theories as to why that is. It could be that the object is traveling around Hale-Bopp, and so you see it only sometimes when it's in an area when you're photographing the comet, that it would be shown. Another theory is that this is some type of interdimensional object, and it's able to kind of zap in and out of the picture. It will.
 
 [00:54:11] Art Bell:  
 Well, whatever it is, it's clearly in this series of high-resolution photographs.
@@ -763,7 +763,7 @@ And compare it to some of the data that we've received through our sessions,
 All right,
 
 [01:11:16] Prudence Calabrese:  
-And and the first point is that the object is is spheroid, so it it's you know it's a circular object of some sort, rounded, that it's artificial and that it's huge, and these are clearly shown in the photographs. The you can say that it's artificial because it's emitting light, and only stars and such emit light.
+And and the first point is that the object is spheroid, so it it's you know it's a circular object of some sort, rounded, that it's artificial and that it's huge, and these are clearly shown in the photographs. The you can say that it's artificial because it's emitting light, and only stars and such emit light.
 
 [01:11:42] Art Bell:  
 Is there a way from the light that it is emitting to determine that it is artificial and not a star? In other words, is there any difference between the light being emitted by this object and that of a star?
@@ -868,7 +868,7 @@ Right?
 This incredible object behind Hale-Bopp, is there any possibility that this astronomer, at this major university, has made a mistake and it is a star?
 
 [01:19:31] Prudence Calabrese:  
-It is just not possible. This object is is too large. If you look at the photographs, there are several large stars in the immediate vicinity.
+It is just not possible. This object is too large. If you look at the photographs, there are several large stars in the immediate vicinity.
 
 [01:19:41] Art Bell:  
 Yes.
@@ -1015,7 +1015,7 @@ Yeah, well, if this information is all correct, I think it's a wonderful thing. 
 I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this thing is larger than Earth. Pretty much, it's going to do what it wants to do.
 
 [01:31:36] Prudence Calabrese:  
-Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is is far beyond what our capabilities or even understanding is at this point.
+Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is far beyond what our capabilities or even understanding is at this point.
 
 [01:31:47] Art Bell:  
 All right, let's let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell.

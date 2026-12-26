@@ -1724,7 +1724,7 @@ I don't know, quite frankly, if it's possible, what I am trying to do is to, alo
 I know.
 
 [02:41:22] Don Ecker:  
-I have some things that are truly astounding. It's kind of like that letter you got from the guy that is is working at Area 51. You couldn't release everything publicly on the air, just like I can't release everything publicly before the book comes out. I mean, I'm sure you understand.
+I have some things that are truly astounding. It's kind of like that letter you got from the guy that is working at Area 51. You couldn't release everything publicly on the air, just like I can't release everything publicly before the book comes out. I mean, I'm sure you understand.
 
 [02:41:40] Art Bell:  
 Right, of course, you're not going to give the book away.
@@ -1829,13 +1829,13 @@ Okay, first off, let me say that for the almost 15 years that I've been involved
 What is your reason for staying away?
 
 [02:45:59] Don Ecker:  
-Well, the point that I'm making is I personally do not feel qualified to advise anybody on this because you're talking about not only mental processes here, and I'm certainly not a psychiatrist, a psychologist, and possibly physiological processes that are undergoing. So I've had people come to me that that have expressed concern about this. They want to proceed. They want to follow up. I have made a rule that I first will recommend to them or suggest that they consult with a family physician. If they're experiencing a lot of turmoil mentally about this, I recommend that they seek out a professional health, a mental health professional. Now I'm not suggesting that anything is is mentally wrong, but what I am saying is rule out everything else before you become firmly convinced that you're undergoing something more extraordinary, like a UFO abduction. Now I'm I have firmly.
+Well, the point that I'm making is I personally do not feel qualified to advise anybody on this because you're talking about not only mental processes here, and I'm certainly not a psychiatrist, a psychologist, and possibly physiological processes that are undergoing. So I've had people come to me that that have expressed concern about this. They want to proceed. They want to follow up. I have made a rule that I first will recommend to them or suggest that they consult with a family physician. If they're experiencing a lot of turmoil mentally about this, I recommend that they seek out a professional health, a mental health professional. Now I'm not suggesting that anything is mentally wrong, but what I am saying is rule out everything else before you become firmly convinced that you're undergoing something more extraordinary, like a UFO abduction. Now I'm I have firmly.
 
 [02:47:14] Art Bell:  
 Yeah, but all right. But having said all that, what about the described experiences of Travis Walton and all the witnesses? What about something? I mean, I mean, here we're talking about the Walton case down here on Earth, and we're talking about very strong eyewitness testimony.
 
 [02:47:33] Don Ecker:  
-Right. The Walton case is is extraordinary. I know Travis. I've talked to him about his experience. I've talked to his brother-in-law, Mike Rogers.
+Right. The Walton case is extraordinary. I know Travis. I've talked to him about his experience. I've talked to his brother-in-law, Mike Rogers.
 
 [02:47:43] Art Bell:  
 Mm-hmm. These people and his old boss.

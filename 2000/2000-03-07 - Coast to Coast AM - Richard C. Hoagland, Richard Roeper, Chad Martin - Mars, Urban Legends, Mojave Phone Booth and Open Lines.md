@@ -1220,7 +1220,7 @@ Maybe. I'm saying maybe, and it's sort of like the truth is in the eye of the be
 Well, you looked, right? So, what have you beheld?
 
 [01:27:41] Richard Roeper:  
-I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
+I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
 
 [01:28:36] Art Bell:  
 And I wonder if the animator is still at Disney.
@@ -3241,7 +3241,7 @@ Urban legends.
 Yes.
 
 [03:02:08] Caller 17 (Dago Dave):  
-The New Jersey Devil. Did did your guest touch on that at all?
+The New Jersey Devil. Did your guest touch on that at all?
 
 [03:02:11] Art Bell:  
 No, but you know, I'm not so sure that's an urban legend.

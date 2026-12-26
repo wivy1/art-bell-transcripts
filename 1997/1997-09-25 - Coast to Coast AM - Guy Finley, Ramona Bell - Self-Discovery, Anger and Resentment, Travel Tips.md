@@ -1850,7 +1850,7 @@ I heard something in what he was saying, and I'll relate it to your book, The Qu
 Okay.
 
 [02:13:43] Caller 9 (Jim):  
-What he was saying was, is that in The Quickening, you are on the right path, like we all are. There's a tremendous interest. We all see it's a moot point. We all understand the world is is going at an insane pace. Yes. There are all these things happening that, like, you know, we know that something is, you know, coming about. What he was saying was, is that there's a. If you, I'll try to give you an example. Okay. Yeah, I remember.
+What he was saying was, is that in The Quickening, you are on the right path, like we all are. There's a tremendous interest. We all see it's a moot point. We all understand the world is going at an insane pace. Yes. There are all these things happening that, like, you know, we know that something is, you know, coming about. What he was saying was, is that there's a. If you, I'll try to give you an example. Okay. Yeah, I remember.
 
 [02:14:16] Art Bell:  
 Go ahead, sir.
@@ -2024,7 +2024,7 @@ Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. Th
 It is, and you're welcome. I in a moment I'm going to bring I'm going to talk to this lady I've got on hold here in a moment. And then I'm going to do my commercial break. Then I'm going to bring Ramona on because we are headed off on a very extensive trip. She'll tell you about it. But really what she's going to tell you applies to any of you who get up and go to the other side of the world. There are a lot of hints and kinks and things you can do that will help. And so I think you'll enjoy that. She'll spend a few moments with those of you who are coming along on this massive trip. And you can either take or reject some of the ideas, but we've done it so many times now that she knows what she is doing. West of the Rockies, you're back on the air again. Thank you for holding.
 
 [02:27:54] Caller 12:  
-Oh, no problem. Yeah, what bothered me about the guest was his sweeping generalities about that we all do this whenever any of us are feeling anger that the anger's in control and that's negative. And I know a lot of people that are more emotionally mature than that. Like, for instance, if one of their children is is in danger and they're angry, that's a signal to them to do something constructive about it and help other people that are unfortunate. So.
+Oh, no problem. Yeah, what bothered me about the guest was his sweeping generalities about that we all do this whenever any of us are feeling anger that the anger's in control and that's negative. And I know a lot of people that are more emotionally mature than that. Like, for instance, if one of their children is in danger and they're angry, that's a signal to them to do something constructive about it and help other people that are unfortunate. So.
 
 [02:28:28] Art Bell:  
 Well, I couldn't agree more. I simply agree. I mean, we there are many different types of people walking the earth, and we were different type of people. That's all there is to it.

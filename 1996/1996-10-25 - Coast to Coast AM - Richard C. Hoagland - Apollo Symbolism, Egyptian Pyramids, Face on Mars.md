@@ -530,7 +530,7 @@ And the way that the instrument measures cavities versus objects in them is by m
 Sure,
 
 [00:41:00] Richard C. Hoagland:  
-And they are absorbed to varying degrees by moisture. As you know, the water table under the plateau is is rising. That's been part of the explanation for the erosion of the Sphinx, which is not correct. The Nile water table is not responsible for the massive water weathering of the Sphinx. Bob Shop put it into that discussion years ago.
+And they are absorbed to varying degrees by moisture. As you know, the water table under the plateau is rising. That's been part of the explanation for the erosion of the Sphinx, which is not correct. The Nile water table is not responsible for the massive water weathering of the Sphinx. Bob Shop put it into that discussion years ago.
 
 [00:41:20] Art Bell:  
 What is it pollution?

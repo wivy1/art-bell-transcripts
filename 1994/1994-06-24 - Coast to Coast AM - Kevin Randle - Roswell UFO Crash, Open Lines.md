@@ -2409,7 +2409,7 @@ the even.
 How about the Masons?
 
 [02:36:36] Caller 33 (Monarchist):  
-Oh, I don't know. The Masons are charming. They have that sort of that that sort of peacock 18th, 17th century flair that I think is is rather amusing, especially in a monarchy.
+Oh, I don't know. The Masons are charming. They have that sort of that that sort of peacock 18th, 17th century flair that I think is rather amusing, especially in a monarchy.
 
 [02:36:45] Art Bell:  
 Glad you're amused. So they'll be all right.

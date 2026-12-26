@@ -686,7 +686,7 @@ Yeah, and you know, you're a radio amateur. You know that at low frequencies, th
 Right.
 
 [00:52:21] Seth Shostak:  
-But it's this telescope has been continually upgraded, and in fact, the dish now, the big reflecting surface, the big radio mirror, if you will, is is aluminum panels, 18 acres of them, and they're pretty darn accurate. They're you know you're not allowed to skateboard on this antenna.
+But it's this telescope has been continually upgraded, and in fact, the dish now, the big reflecting surface, the big radio mirror, if you will, is aluminum panels, 18 acres of them, and they're pretty darn accurate. They're you know you're not allowed to skateboard on this antenna.
 
 [00:52:39] Art Bell:  
 18 acres, did you say?

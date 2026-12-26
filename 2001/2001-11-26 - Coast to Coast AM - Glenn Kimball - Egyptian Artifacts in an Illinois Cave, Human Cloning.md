@@ -659,7 +659,7 @@ Well, there's little doubt that you're that you are exactly right, Art, is that 
 How sure are you that they're wrong?
 
 [00:56:49] Glenn Kimball:  
-I am absolutely positive in my own mind. Now, if you want me to produce evidence, I can produce a mountain of evidence, but then Carl Sagan's platitude comes into being that preposterous claims or enormous claims require enormous evidence, and so we have to decide how much evidence is is definitive evidence. And I think Carl Sagan was pragmatically right, but he was certainly describing an unfair system. We don't play on the level playing field when we talk about discovery. We, when we were kids, Art, didn't you dream about being an explorer or an adventurer?
+I am absolutely positive in my own mind. Now, if you want me to produce evidence, I can produce a mountain of evidence, but then Carl Sagan's platitude comes into being that preposterous claims or enormous claims require enormous evidence, and so we have to decide how much evidence is definitive evidence. And I think Carl Sagan was pragmatically right, but he was certainly describing an unfair system. We don't play on the level playing field when we talk about discovery. We, when we were kids, Art, didn't you dream about being an explorer or an adventurer?
 
 [00:57:32] Art Bell:  
 I did.
@@ -2165,7 +2165,7 @@ Are we seeing something thrilling or what?
 All right, let's get everybody there. It's the second page of pictures. One, two, three, fourth one down. What kind of image are we looking at?
 
 [02:02:28] Glenn Kimball:  
-The equipment is is GPR equipment, but the image that big white space there
+The equipment is GPR equipment, but the image that big white space there
 
 [02:02:35] Art Bell:  
 Yes

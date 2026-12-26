@@ -44,7 +44,7 @@ All right.
 Wow.
 
 [00:05:08] Larry Gardea:  
-And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
+And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
 
 [00:05:43] Linda Moulton Howe:  
 Can you describe-
@@ -683,7 +683,7 @@ I was up at a national forest fire lookout station with binoculars up by Bowman 
 Well, he's gone now, but it certainly sounds similar. The entire vehicle lit up.
 
 [01:08:29] Richard Boylan:  
-Yeah. Well, there's some very strange stuff going on. Beale. Beale is a, you know, a highly classified base. The cover story is that, you know, they used to keep the Blackbird SR-71 reconnaissance spy plane there before they sent them down to Holloman, and now they're going back and using the U-2s. Well, there are U-2s there, but that doesn't make a whole lot of sense. There are strong indications from folks who have seen activity there that the Aurora, the plane that isn't supposed to exist, is, is being operated out of there, and there may be even more classified material going on.
+Yeah. Well, there's some very strange stuff going on. Beale. Beale is a, you know, a highly classified base. The cover story is that, you know, they used to keep the Blackbird SR-71 reconnaissance spy plane there before they sent them down to Holloman, and now they're going back and using the U-2s. Well, there are U-2s there, but that doesn't make a whole lot of sense. There are strong indications from folks who have seen activity there that the Aurora, the plane that isn't supposed to exist, is being operated out of there, and there may be even more classified material going on.
 
 There are persistent UFO sightings in the general area, and it may not be an accident that this space surveillance base, that by way of various technologies, pulls down information from the edge of space about what's going on from that vantage point, is also a place of a lot of UFO sightings.
 

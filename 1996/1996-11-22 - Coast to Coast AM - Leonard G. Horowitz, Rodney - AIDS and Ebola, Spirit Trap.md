@@ -1666,7 +1666,7 @@ Wow.
 There's a small sofa.
 
 [02:02:01] Art Bell:  
-Ah, didn't didn't you worry a little bit that there would be? I don't want to say hell to pay, but hell to pay. In other words, if you trap trapped this thing, it would get very angry and very upset, and do who knows what.
+Ah, didn't you worry a little bit that there would be? I don't want to say hell to pay, but hell to pay. In other words, if you trap trapped this thing, it would get very angry and very upset, and do who knows what.
 
 [02:02:15] Rodney:  
 I didn't give it much thought. I don't actually do the channeling myself.

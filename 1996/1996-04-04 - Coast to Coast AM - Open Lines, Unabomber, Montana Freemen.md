@@ -425,7 +425,7 @@ Hey, how's it going?
 All right.
 
 [00:48:23] Caller 7 (Matt):  
-Hey, I have a question. Wasn't wasn't there like a $1 million reward for the arrest and prosecution of the
+Hey, I have a question. Wasn't there like a $1 million reward for the arrest and prosecution of the
 
 [00:48:30] Art Bell:  
 Unabomber?

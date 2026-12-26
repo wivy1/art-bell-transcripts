@@ -89,7 +89,7 @@ Oh, no kidding.
 Yes, indeed.
 
 [00:11:34] Art Bell:  
-Now you and I are hams, so we know all about that in short wave, but a lot of listeners don't. And listen, folks, a lot of you can go acquire one place or another a short wave radio, and it will open up a whole new world to you. I mean, just the short wave portion of short wave alone is is like 30 times the size of the AM broadcast band, about 30 times as big. And so contained in there is this wonderful world of incredible stuff that you monitor, right, Harry?
+Now you and I are hams, so we know all about that in short wave, but a lot of listeners don't. And listen, folks, a lot of you can go acquire one place or another a short wave radio, and it will open up a whole new world to you. I mean, just the short wave portion of short wave alone is like 30 times the size of the AM broadcast band, about 30 times as big. And so contained in there is this wonderful world of incredible stuff that you monitor, right, Harry?
 
 [00:12:02] Harry Helms:  
 Yes, indeed. I like to see looking at the sky with your naked eye and looking at it through a telescope. Well, listening to radio when it's conventional AM and FM, and listening to it when it's on short wave, is that same level of increased things to hear, see, experience. There's so much out there that most people are totally unaware of.
@@ -781,7 +781,7 @@ Your imagination and your ego can't be in a remote viewing session, or you will 
 Can you really can you really turn ego on and off like that, Ed? Can you really?
 
 [00:54:12] Edward A. Dames:  
-Yeah, you can because your brain is is capacity constrained. If you think of a central processing unit in your computer, it can only handle so much at one time. And when you're remote viewing, your attention is so highly, precisely, knife-edged focused on the target. There is no room to call into play emotions and ego and imagination. At the end of the session, bam, it drops out, and you can re-attend to those other things that brain can process. Then.
+Yeah, you can because your brain is capacity constrained. If you think of a central processing unit in your computer, it can only handle so much at one time. And when you're remote viewing, your attention is so highly, precisely, knife-edged focused on the target. There is no room to call into play emotions and ego and imagination. At the end of the session, bam, it drops out, and you can re-attend to those other things that brain can process. Then.
 
 [00:54:43] Art Bell:  
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a 100% probability of this being accurate. Is that correct?
@@ -1833,7 +1833,7 @@ I hear it a lot.
 So do I. That's why I said perhaps you should. If you want to construct a list of things that would be good to look at, I'd love to know if there's anything to this whole Illuminati thing.
 
 [02:16:46] Edward A. Dames:  
-Well, you know, sometimes I'm a smart guy, fairly smart. I'm smart enough to know not, for instance, to look at, let's say, the Cartel's major drug transshipment points in Latin America or something else like that, because my lifespan will be very limited, very short. So if you run up against something that is is going to hurt you real bad, you know, that's this might be one of those things. I've seen it before in other ways. For instance, the Soldaten's Blut, the one that the group of soldiers that escaped from Nazi Germany with a lot of gold and ended up in South America.
+Well, you know, sometimes I'm a smart guy, fairly smart. I'm smart enough to know not, for instance, to look at, let's say, the Cartel's major drug transshipment points in Latin America or something else like that, because my lifespan will be very limited, very short. So if you run up against something that is going to hurt you real bad, you know, that's this might be one of those things. I've seen it before in other ways. For instance, the Soldaten's Blut, the one that the group of soldiers that escaped from Nazi Germany with a lot of gold and ended up in South America.
 
 [02:17:25] Art Bell:  
 Yes,

@@ -1468,7 +1468,7 @@ We really enjoy your program, and tonight I felt absolutely compelled to call be
 Yes, Beth.
 
 [01:56:41] Caller 21 (Beth):  
-And a lot of this drug use is is not new to me. It's not news breaking. The young lady who called in earlier, I believe, from the Seattle area, and said that she thought perhaps 75%.
+And a lot of this drug use is not new to me. It's not news breaking. The young lady who called in earlier, I believe, from the Seattle area, and said that she thought perhaps 75%.
 
 [01:56:56] Art Bell:  
 That's right.

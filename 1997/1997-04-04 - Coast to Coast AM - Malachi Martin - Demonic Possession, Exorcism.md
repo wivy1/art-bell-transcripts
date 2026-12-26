@@ -2864,7 +2864,7 @@ I am certain too. Is this is this? is this something that man? I mean, is there 
 Well, I'll tell you the my immediate answer. I haven't really considered it deeply, but I've given a certain amount of consideration. It's this: if I can get cloning another human being without violating the rules of morality, then in principle, I cannot see what's against this. It's like once upon a time, for instance, in the 19th century, when people proposed lessening the pains of travail in birth, they were told brusquely by the fundamentalists, hey, is she supposed to bring forth her children in pain?
 
 [03:24:49] Art Bell:  
-But is is not the purpose of sex reproduction? And if reproduction is ultimately achieved without the sex act,
+But is not the purpose of sex reproduction? And if reproduction is ultimately achieved without the sex act,
 
 [03:25:01] Malachi Martin:  
 Yes, I know, I know, I see all the difficulties, and of course, you, we come to the state that it must be regulated by teaching, by moral teaching. It won't be, just as in vitro fertilization is not.

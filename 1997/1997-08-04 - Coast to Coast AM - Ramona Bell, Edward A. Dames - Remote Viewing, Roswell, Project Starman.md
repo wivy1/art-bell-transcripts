@@ -1085,7 +1085,7 @@ But it's not logical at all, and we're going to have to get smarter in order to 
 Do we want contact? That's I mean that's a very good question. The beings that you're talking about now, that we would contact would be probably a very good possibility. They would be very much advanced beyond us. And in the movie Contact, I believe if you had one question you could ask another race, what would it be? And I think that Jodie Foster's answer was how they managed to make it past the self-destructive phase that we are in right now.
 
 [01:50:54] Ed Dames:  
-I think a good question to ask would be, "Who are we?" That would be a good question also. Arthur C. Clarke, by the way, is is really a firm believer that that we're in using lasers to communicate, and that is probably the way that advanced races, at least in the intermediate stages of evolution are communicating. There are ways to bypass space time, but let's stick with the laser idea right here. What Psi Tech is doing is something very revolutionary. We are building a facility. We're actually going to transmit a signal, a laser signal.
+I think a good question to ask would be, "Who are we?" That would be a good question also. Arthur C. Clarke, by the way, is really a firm believer that that we're in using lasers to communicate, and that is probably the way that advanced races, at least in the intermediate stages of evolution are communicating. There are ways to bypass space time, but let's stick with the laser idea right here. What Psi Tech is doing is something very revolutionary. We are building a facility. We're actually going to transmit a signal, a laser signal.
 
 [01:51:32] Art Bell:  
 Wow! Really?

@@ -236,7 +236,7 @@ Yeah, because it it would make. God, so if he do anything that didn't like, it'd
 Grumbling noises.
 
 [00:08:55] Lawrence Notts:  
-Yeah. Sort of muffled to where you couldn't couldn't understand. It sounded like it might have been either Indian or Latin or something, but it wasn't English.
+Yeah. Sort of muffled to where you couldn't understand. It sounded like it might have been either Indian or Latin or something, but it wasn't English.
 
 [00:09:05] Art Bell:  
 Oh, I see. Okay, not English.
@@ -1994,7 +1994,7 @@ Ah,
 So because
 
 [01:59:07] Katia Romanoff:  
-That would be interesting to see what you're feeling, what residue is is coming into your waking, because you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
+That would be interesting to see what you're feeling, what residue is coming into your waking, because you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
 
 [01:59:21] Art Bell:  
 Well, I'm not certain that the laughter or the moaning or the crying or whatever emotion comes out is because a dream is going on. I don't know that to be true. I just know it's happening.
@@ -2675,7 +2675,7 @@ And everybody's got to be patient because you're having a few troubles with it.
 Yes.
 
 [02:39:06] Lauri Quinn Loewenberg:  
-Yeah, there's some glitches going on there, and some images aren't aren't coming up, and the.
+Yeah, there's some glitches going on there, and some images aren't coming up, and the.
 
 [02:39:10] Art Bell:  
 Is there any other way? Email or address that people can get hold of you?

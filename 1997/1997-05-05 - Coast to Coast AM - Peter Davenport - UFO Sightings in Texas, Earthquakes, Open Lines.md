@@ -1435,7 +1435,7 @@ Not true. The but but the Fed definitely is private.
 Yeah. And last but not least, you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I can tell you. I think you already did.
 
 [01:25:49] Art Bell:  
-I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do do some color and get out there and talk it in. I think it
+I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do some color and get out there and talk it in. I think it
 
 [01:26:05] Caller 29:  
 Would be a repeat of a few months ago. Remember when you opened that phone line for God? Yes, yes,
@@ -3314,7 +3314,7 @@ Yeah, really quick, all the way across the sky. Yeah, this one moving very fast 
 About. Well, you saw apparently what a lot of people saw, my friend.
 
 [02:52:59] Caller 58 (Jay):  
-Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't wouldn't particularly want to get it for their cats because their cats would be bringing it up and leaving it on their doorstep and everything instead of eating it.
+Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't particularly want to get it for their cats because their cats would be bringing it up and leaving it on their doorstep and everything instead of eating it.
 
 [02:53:16] Art Bell:  
 Ah, you've got a good point there. Thank you.
@@ -3617,7 +3617,7 @@ First thing was sort of along the technology line. Number one, and this is Tony 
 All right.
 
 [03:05:24] Caller 64 (Tony):  
-And the second thing is going back. I've been trying to get through for quite some time. When you were talking about the suicides in Rancho Santa Fe. Oh yes. Now this is something that I deal with quite a bit. You know, it's one of those things that I have to put up with, and I deal with in my own certain way, but that night there, I noticed there were quite a few callers that just seemed very, very, I want to say, cynical towards people that have a battle with suicidal thoughts. And you know, I didn't hear you, or maybe I missed it. I didn't think I heard you stand up on behalf of those who have legitimate reasons for those thoughts. You know, do do you follow my reasoning here?
+And the second thing is going back. I've been trying to get through for quite some time. When you were talking about the suicides in Rancho Santa Fe. Oh yes. Now this is something that I deal with quite a bit. You know, it's one of those things that I have to put up with, and I deal with in my own certain way, but that night there, I noticed there were quite a few callers that just seemed very, very, I want to say, cynical towards people that have a battle with suicidal thoughts. And you know, I didn't hear you, or maybe I missed it. I didn't think I heard you stand up on behalf of those who have legitimate reasons for those thoughts. You know, do you follow my reasoning here?
 
 [03:06:09] Art Bell:  
 I do, but I disagree entirely with the concept of suicide, and I think it is. I talked extensively about it.

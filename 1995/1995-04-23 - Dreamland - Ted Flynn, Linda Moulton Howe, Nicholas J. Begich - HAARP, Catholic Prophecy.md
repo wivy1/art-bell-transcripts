@@ -399,7 +399,7 @@ It was my wife's magazine. It's called Signs of the Times, and the thing that st
 The sarin gas attacks. I mean, we could
 
 [00:43:29] Ted Flynn:  
-Go on and on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in the major religions. They're people who all throughout the world saying much of the same thing. That this material is is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an an economic crash that is going to be huge.
+Go on and on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in the major religions. They're people who all throughout the world saying much of the same thing. That this material is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an an economic crash that is going to be huge.
 
 The entire world is tied into you know each other right now, during the what was it, 1987, October '87, where the traders in New York were watching their screens of what was happening on the Nikkei and Hang Seng, and they were looking at the London Exchange. They were all around the world because our economies are all tied into each other. The major automotive companies.
 

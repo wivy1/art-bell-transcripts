@@ -1014,7 +1014,7 @@ Well, I actually remember the other question. You want to know what they looked 
 Yeah, that's- oh, that's right, that's right.
 
 [01:15:20] Kevin Randle:  
-But, but what, what was the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just one of the possibilities, and I think there's a very remote, very remote possibility that's what we're dealing with here. What else would you like to know?
+But, but what, what was the time travel aspect? The time travel aspect, I think, is one that is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just one of the possibilities, and I think there's a very remote, very remote possibility that's what we're dealing with here. What else would you like to know?
 
 [01:15:48] Art Bell:  
 Where you think they would be from?

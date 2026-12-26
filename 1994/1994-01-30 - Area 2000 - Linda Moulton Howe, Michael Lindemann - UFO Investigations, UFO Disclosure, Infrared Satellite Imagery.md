@@ -45,7 +45,7 @@ That's right. And he had given it to me a whole year and a half before the book 
 All right. Well, let's talk about the book a little bit. Tell us about the book. What's in here?
 
 [00:02:13] Linda Moulton Howe:  
-Well, part of my own frustration of the last 14 years was trying to understand, starting with the physical bodies of animals that we've discussed on Area 2000 over the last few months, where there was this mystery of no blood, no tracks, all of the odd anomalies associated with animals. When I began that and was doing it purely from a journalist's point of view of focusing on what is this and what could be doing it, and is there an environmental contamination, and all those sort of practical questions that any journalist is is confronted with, and then finding myself being led from that to the abductions.
+Well, part of my own frustration of the last 14 years was trying to understand, starting with the physical bodies of animals that we've discussed on Area 2000 over the last few months, where there was this mystery of no blood, no tracks, all of the odd anomalies associated with animals. When I began that and was doing it purely from a journalist's point of view of focusing on what is this and what could be doing it, and is there an environmental contamination, and all those sort of practical questions that any journalist is confronted with, and then finding myself being led from that to the abductions.
 
 What the abductions gave insights back to the mutilation, that leading to the whole idea that there might be more than one kind of an intelligence that's interacting with our planet. What would that that intelligence be? What might it look like? And all of the various drawings across the United States, Canada, and other parts of the world, where people are drawing very similar types, not all the same.
 
@@ -954,7 +954,7 @@ No, I don't. I'm not. I'm not counting on miracles. I really do think it's up to
 
 However, I do think that there is a first of all a gigantic resilience in the basic forms of life on this planet, including human life. People discover when they're in their worst condition just how much they can take, and it is constantly amazing what people can take.
 
-But what I think we must recognize is the amount of destruction that can come from our unwillingness to get serious. The amount of destruction is is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
+But what I think we must recognize is the amount of destruction that can come from our unwillingness to get serious. The amount of destruction is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
 
 [01:20:39] Art Bell:  
 Would you like to see a great public uprising demanding to know the answer on UFOs? If that could be generated, would you think a good idea?
@@ -1008,7 +1008,7 @@ Now Linda was quite shocked, as a matter of fact, when this man, I believe, I do
 Right.
 
 [01:26:12] Michael Lindemann:  
-But I think we have to recognize that the material is is viscerally very very agitating. I mean, it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
+But I think we have to recognize that the material is viscerally very very agitating. I mean, it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
 
 [01:26:37] Art Bell:  
 But if you look at her book carefully and you read the documentation, I understand how he came to that conclusion. There are things that are very difficult for us. Sexual organs removed from animals. I don't need to go through the list. You know what it is, and a lot of it does seem, frankly, very disturbing. I mean, would friends do that?

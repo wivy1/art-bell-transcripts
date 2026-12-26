@@ -328,7 +328,7 @@ Well, there's a tape of a Boston TV station. They go on and they're talking abou
 Yeah, I heard some rumors about that. And what did he purportedly say?
 
 [00:35:17] Caller 3 (Vince):  
-Well, now the Boston TV station is is denying that they ever made that report. But it's on tape. There is a tape. William Cooper, author Behold the Pale Horse, played the tape on his shortwave radio station tonight. And
+Well, now the Boston TV station is denying that they ever made that report. But it's on tape. There is a tape. William Cooper, author Behold the Pale Horse, played the tape on his shortwave radio station tonight. And
 
 [00:35:33] Art Bell:  
 And what did it say?
@@ -2044,7 +2044,7 @@ Probably.
 The question is, what are they doing with us? What do you think they're doing with us?
 
 [02:36:26] Ellen Crystall:  
-Well, I think the breeding is is part of it. I always thought that they had a health problem that was fatal to their species. I mean, I talk about this also in Silent Invasion, because the only reason I mean technology costs money.
+Well, I think the breeding is part of it. I always thought that they had a health problem that was fatal to their species. I mean, I talk about this also in Silent Invasion, because the only reason I mean technology costs money.
 
 [02:36:42] Art Bell:  
 That's right.

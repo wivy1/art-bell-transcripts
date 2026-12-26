@@ -1371,7 +1371,7 @@ Oh, he does. Good.
 Yeah.
 
 [02:28:05] Caller 4 (Quinton):  
-Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
+Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
 
 [02:28:32] Art Bell:  
 Well, that's subjective. Sure.
@@ -1683,7 +1683,7 @@ And that is really what I'm talking about. This reaction diffusion ether. It per
 So you might call it the Force.
 
 [02:47:49] Paul LaViolette:  
-The Force is is another word for it. I think that George Lucas was tapping into the same paradigm when he wrote that script. In fact, he was very much influenced by these same creation myths that encode this science, because he was associated with Joseph Campbell on coming up with ideas for that script.
+The Force is another word for it. I think that George Lucas was tapping into the same paradigm when he wrote that script. In fact, he was very much influenced by these same creation myths that encode this science, because he was associated with Joseph Campbell on coming up with ideas for that script.
 
 [02:48:13] Art Bell:  
 Doctor, we're at a interesting point here. I had forgotten to tell the audience: in the electronic age, you neglect these things. You are three time zones away. Where are you actually located?

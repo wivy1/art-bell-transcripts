@@ -242,7 +242,7 @@ We have to be careful, Art. I mean, I I know I know parapsychology inside out. I
 Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
 
 [00:24:33] Michael H. Brown:  
-Well, geez, to me, there's so much evidence. I guess life itself is the best indication to me. I mean, to think that all of this organization came out of chaos is is ridiculous. I mean, what are the odds that just a mass of water and soil would produce the high-level organisms that we see all around us and that we are ourselves?
+Well, geez, to me, there's so much evidence. I guess life itself is the best indication to me. I mean, to think that all of this organization came out of chaos is ridiculous. I mean, what are the odds that just a mass of water and soil would produce the high-level organisms that we see all around us and that we are ourselves?
 
 Like I said, I did a book called "A Search for Eve," which was on these theories of evolution. I went to Africa, I went to cave sites in Israel, I went to DNA laboratories in Berkeley, out in your neck of the woods, and also out to Hawaii, looking at all this evidence.
 
@@ -347,7 +347,7 @@ Something seems to be afoot, and a lot of the activity is in California. And wha
 You know, you even I even look at this earthquake in Kobe, Japan. That the name Kobe means the doorway of God. In Japan, there were 5,000 were killed, and you start to wonder. You know, is God trying to tap us on his shoulder before stronger medicine?
 
 [00:33:55] Art Bell:  
-It's a it's very good question, and I must say that a lot of us who are not gifted prophets still feel something, and there are a lot of people out in the audience who have this general sense of unease that something big is is coming soon.
+It's a it's very good question, and I must say that a lot of us who are not gifted prophets still feel something, and there are a lot of people out in the audience who have this general sense of unease that something big is coming soon.
 
 [00:34:12] Michael H. Brown:  
 I see that everywhere. We see that. I do a lot of research cross-denominationally, in not just the Catholic realm, but also the Protestant realm, and I've interviewed Jews, and I've interviewed all kinds of different people, and there is a common thread. There is this feeling, this unsettled feeling, that something is going to give soon, or a series of events are going to give soon.
@@ -815,7 +815,7 @@ I, with some hesitation, because it's a shocker, I recommend it to you.
 Now, the trumpets of Gabriel.
 
 [01:14:18] Michael H. Brown:  
-Well, I mean, biblically, whether it's in the Book of Revelation or elsewhere, the trumpet is, is used to announce something, and of course, Gabriel is, is the angel who announced the coming of Jesus to Mary.
+Well, I mean, biblically, whether it's in the Book of Revelation or elsewhere, the trumpet is used to announce something, and of course, Gabriel is the angel who announced the coming of Jesus to Mary.
 
 And is there a significance with an announcement of major events coming? I mean, the- say all these alleged hitchhikers saying that Gabriel is bringing the trumpet to his lips. Does that mean chastisement? Does that mean like what you mentioned with that with events coming in in the world? A lot of people think that we're on the verge of some type of manifestation of Christ's power, type of, perhaps, phenomenon that will bring people back. I don't know, but again, this comes- this hitchhiker phenomenon comes right from a- is, is not related at all to Marian apparitions, and yet it's part of the supernatural episode.
 
@@ -999,7 +999,7 @@ And the question I have for you, Michael, is these apparitions of the Virgin Mar
 All right.
 
 [01:34:34] Michael H. Brown:  
-Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, when we were told about sorcery and enchanters and so forth. Necromancy is is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
+Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, when we were told about sorcery and enchanters and so forth. Necromancy is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
 
 But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are quite distinct from that type of occultism.
 

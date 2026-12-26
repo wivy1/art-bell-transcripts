@@ -518,7 +518,7 @@ That's right. All right, so do witches believe in God as we traditionally think 
 No.
 
 [00:35:55] Art Bell:  
-Do do witches believe in the devil?
+Do witches believe in the devil?
 
 [00:35:59] Debbie Anderson:  
 No, the devil is very much a creation of dualistic religions like Judaism, Christianity, Islam, Zoroastrianism. You know, you've got this good-bad dichotomy going on in all of those faiths. We are, you know, there there is good and bad in all of us. The prime example that I like to use is: Are you talking about Benedict Arnold, the American traitor, or Benedict Arnold, the British hero? Same guy, same actions.

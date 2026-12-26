@@ -80,7 +80,7 @@ When you keep something in your freezer at home, nowhere near cryogenic temperat
 Right.
 
 [00:14:36] Art Bell:  
-Right. With cryonic temperatures, 320 degrees minus 320 degrees Fahrenheit, is is that kind of thing a consideration at all?
+Right. With cryonic temperatures, 320 degrees minus 320 degrees Fahrenheit, is that kind of thing a consideration at all?
 
 [00:14:48] Brian Shock:  
 No, it's not really a consideration. The reason you get freezer burn is because there is some, oh, I guess you'd say, chemical activity going on in temperatures as high as you would find in your home freezer, there are things happening. There is oxidation. There is some decay and degeneration. Basically, what's happening in freezer burn is something similar to what would happen if you just left meat out at room temperature, except it just happens more slowly. Once you take the temperature down much further, though, it'll happen so slowly that you won't see it for centuries.
@@ -533,7 +533,7 @@ Well, it's possible. There's been quite a bit of controversy about this in Orego
 Right.
 
 [01:03:23] Brian Shock:  
-And it's created quite a stir up there. But I'm not really sure there's any place in the U.S. where he could safely do this, or where we could safely do it. It's really unfortunate, I think, at least in this regard for this particular process. But again, Cryonics is is really fairly small, so there are probably larger considerations right now. The big problem is if a person commits suicide, that makes them a coroner's case almost always. And if the coroner gets a hold of you, he will perform an autopsy. And if he performs an autopsy,
+And it's created quite a stir up there. But I'm not really sure there's any place in the U.S. where he could safely do this, or where we could safely do it. It's really unfortunate, I think, at least in this regard for this particular process. But again, Cryonics is really fairly small, so there are probably larger considerations right now. The big problem is if a person commits suicide, that makes them a coroner's case almost always. And if the coroner gets a hold of you, he will perform an autopsy. And if he performs an autopsy,
 
 [01:04:03] Art Bell:  
 That's the end of that.
@@ -1050,7 +1050,7 @@ Yes.
 From patient one through today, would I, being frozen today, have a better chance because of technological advances since patient one than patient one has?
 
 [01:44:07] Brian Shock:  
-I believe so. I see a real improvement in procedure. It goes by fits and starts. It's not always possible to evaluate what we're doing better in one case than another, and every case is is still unique. There have been so few so far, it's really hard to make some overall judgment. But I would say, in general, it is improving.
+I believe so. I see a real improvement in procedure. It goes by fits and starts. It's not always possible to evaluate what we're doing better in one case than another, and every case is still unique. There have been so few so far, it's really hard to make some overall judgment. But I would say, in general, it is improving.
 
 [01:44:32] Art Bell:  
 Well, when you look at your patient inventory right now, would you say that there are some cases which you would regard as far better chances for reanimation eventually if that technology becomes available than others?
@@ -1101,7 +1101,7 @@ That's about minus 196 degrees centigrade.
 I used to be an analyzer of gas samples, low boiling point gases, methane and so forth, in a lab way back before I went into the army and finish my med training, but I'm interested in and just asking you about what happens when you freeze a body with all the water that's in the body and in the blood and everywhere. All right, doesn't that turn into ice? Two more questions, Al. After that, doesn't that don't those ice crystals destroy any possibility of any good cell life after rejuvenation?
 
 [01:53:02] Brian Shock:  
-Well, that's the big problem. That's always been the problem with freezing tissue. One of the things we do, one of the parts of our process, is to remove as much of that water as we can. It's a fairly common sort of cryobiological technique: cryopreservation, cryoprotective perfusion. We use what's been used for years, glycerol, to replace the water and to prevent as much ice crystal formation as we can. So that's how we get around that. It's obviously not perfect because we can't actually bring people back, and to some degree, glycerol is is toxic as well. But it seems to be better preservation than just a straight freeze.
+Well, that's the big problem. That's always been the problem with freezing tissue. One of the things we do, one of the parts of our process, is to remove as much of that water as we can. It's a fairly common sort of cryobiological technique: cryopreservation, cryoprotective perfusion. We use what's been used for years, glycerol, to replace the water and to prevent as much ice crystal formation as we can. So that's how we get around that. It's obviously not perfect because we can't actually bring people back, and to some degree, glycerol is toxic as well. But it seems to be better preservation than just a straight freeze.
 
 [01:53:43] Art Bell:  
 There you are.
@@ -1599,7 +1599,7 @@ I'm calling from Charlotte, North Carolina.
 Yes, sir.
 
 [02:20:05] Caller 14:  
-I just want to make a comment and get your feedback. I feel like the portion of the mind that separates us from the animals is is inextricably linked to the soul, and whenever and whenever we pass on, that that this goes with the soul, and whenever people are regenerated after being frozen, that they would be reduced to an animal-like state, that they would
+I just want to make a comment and get your feedback. I feel like the portion of the mind that separates us from the animals is inextricably linked to the soul, and whenever and whenever we pass on, that that this goes with the soul, and whenever people are regenerated after being frozen, that they would be reduced to an animal-like state, that they would
 
 [02:20:30] Art Bell:  
 Zombie. They'd be like a zombie.
@@ -1637,7 +1637,7 @@ Yes. Huh. Okay, thank you.
 You bet. We're speculating about the nature of death, and again, it's almost not worth doing because we all don't have these answers. But in a way, it's like time travel. Now, suppose somebody comes back 500 years into the future. There is going to be a culture shock and a technological shock that I'm sure Alcor must have considered. How would you reintegrate somebody into a society that they don't even recognize?
 
 [02:22:33] Brian Shock:  
-Well, the first part of that question is answered by pointing out that unless some sort of organization is is there to maintain people, then no one's going to be brought back. It's not going to be as though you can free someone, put him in a dusty corner, and forget about him, and then incidentally he's brought back later and he has no friends and so on.
+Well, the first part of that question is answered by pointing out that unless some sort of organization is there to maintain people, then no one's going to be brought back. It's not going to be as though you can free someone, put him in a dusty corner, and forget about him, and then incidentally he's brought back later and he has no friends and so on.
 
 [02:22:56] Art Bell:  
 Right.
@@ -1769,7 +1769,7 @@ Mm-hmm.
 One can only imagine the future shock involved in that.
 
 [02:31:04] Brian Shock:  
-Well, perhaps so. I mean, 500 years is is a huge amount of time for people. I mean, would they even think of us as relatives? I mean, if we look back in time now and say, well, let's see. We're do we consider people in 1497 to be our relatives? Well, I suppose we would, but I don't think we would recognize any of them. There probably would be very little family similarity and that sort of thing. So that aspect probably wouldn't be so bad.
+Well, perhaps so. I mean, 500 years is a huge amount of time for people. I mean, would they even think of us as relatives? I mean, if we look back in time now and say, well, let's see. We're do we consider people in 1497 to be our relatives? Well, I suppose we would, but I don't think we would recognize any of them. There probably would be very little family similarity and that sort of thing. So that aspect probably wouldn't be so bad.
 
 [02:31:36] Art Bell:  
 Yeah, but the temptation to find them and meet them would be irresistible, I would think.
@@ -2222,7 +2222,7 @@ Yeah, definitely. Next comment.
 Wait, wait, wait, wait. If that's true, Brian ought to know about it.
 
 [02:53:07] Brian Shock:  
-Well, I think this is is sort of a misinterpretation of some work that's been done a few years ago. There was an experiment by a company called BioTime, which received a lot of publicity. And over the years, people have really sort of misinterpreted what happened. Basically, they were reproducing some of Alcor's earlier experiments where dogs were taken very near the freezing point and then revived.
+Well, I think this is sort of a misinterpretation of some work that's been done a few years ago. There was an experiment by a company called BioTime, which received a lot of publicity. And over the years, people have really sort of misinterpreted what happened. Basically, they were reproducing some of Alcor's earlier experiments where dogs were taken very near the freezing point and then revived.
 
 [02:53:33] Caller 22 (Pat):  
 Okay.
@@ -2627,7 +2627,7 @@ I'm really not aware of anyone who feels that way.
 The Pharaoh syndrome.
 
 [03:21:51] Brian Shock:  
-Yeah, as far as I know, everyone who wants this done to them is is really hoping that they can be revived someday. So, yeah, I can't imagine anyone really spending the money and taking the time if they didn't intend for it.
+Yeah, as far as I know, everyone who wants this done to them is really hoping that they can be revived someday. So, yeah, I can't imagine anyone really spending the money and taking the time if they didn't intend for it.
 
 [03:22:09] Art Bell:  
 All right. Now, listen, everybody. He has made Brian has made a very unusual offer. He's got a magazine, a very nice magazine called Cryonics, which has a price of $4.50 on it. He will send you information and a free copy of his Cryonics. What is it? A quarterly?

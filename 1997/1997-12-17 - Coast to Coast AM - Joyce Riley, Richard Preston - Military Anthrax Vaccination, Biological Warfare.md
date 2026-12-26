@@ -59,7 +59,7 @@ Well, no, it's not.
 No, it's not
 
 [00:06:42] Joyce Riley:  
-Because the aerosolized version attacks a person in a different fashion. When you breathe in anthrax, the effect of the disease is is different than if you were to cut yourself and get anthrax. So we have a problem in that they are looking at utilizing a vaccine on our troops, willing to spend $130 million and give a questionable efficacy, questionable safety vaccine to our troops. Now here is the problem: the vaccine's effectiveness against inhaled anthrax is unknown. How do I know that? I'm reading from their own document. Now.
+Because the aerosolized version attacks a person in a different fashion. When you breathe in anthrax, the effect of the disease is different than if you were to cut yourself and get anthrax. So we have a problem in that they are looking at utilizing a vaccine on our troops, willing to spend $130 million and give a questionable efficacy, questionable safety vaccine to our troops. Now here is the problem: the vaccine's effectiveness against inhaled anthrax is unknown. How do I know that? I'm reading from their own document. Now.
 
 [00:07:22] Art Bell:  
 Oh, you're reading from their document.

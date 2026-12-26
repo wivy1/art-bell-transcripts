@@ -563,7 +563,7 @@ Well, I could only see it from one point of view though. But you helped me get i
 Oh yes,
 
 [00:49:16] Caller 2 (Lido):  
-I heard that interview in '93, and it just woke me up. I'm saying to myself, these people, there are people out there who see things that are going on, and it's coming from so many different point of views. Art, I'm telling you, the veil is is coming down quickly.
+I heard that interview in '93, and it just woke me up. I'm saying to myself, these people, there are people out there who see things that are going on, and it's coming from so many different point of views. Art, I'm telling you, the veil is coming down quickly.
 
 [00:49:30] Art Bell:  
 Oh, I know. Whether it's Native Americans, whether it's people who just are claimed to be prophets or people who have visions, and I've talked to the best of them, there is a central core of similarity to all of their messages, and that's what I find most intriguing. Either they're all listening to each other, which I sort of doubt, or there really is a central message coming through to a lot of people.
@@ -770,7 +770,7 @@ Okay, all right. I'll cut right to the chase.
 Good.
 
 [00:59:14] Caller 4:  
-When I woke up, came back. They were there. Fires signaling. Okay, they were speaking in a language that that I didn't didn't know, but I understood.
+When I woke up, came back. They were there. Fires signaling. Okay, they were speaking in a language that that I didn't know, but I understood.
 
 [00:59:23] Art Bell:  
 All right.
@@ -2559,7 +2559,7 @@ I'm sorry.
 What historical artwork?
 
 [02:31:00] Caller 30 (Ryan):  
-Gosh, well, there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
+Gosh, well, there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is a man that you've had on in the past.
 
 [02:31:16] Art Bell:  
 So you're referring to all of this old artwork that you believe depicts alien presence.

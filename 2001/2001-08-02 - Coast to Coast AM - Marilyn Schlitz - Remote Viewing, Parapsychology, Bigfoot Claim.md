@@ -1445,7 +1445,7 @@ So, in other words, that if everybody got standard care, and one group got a lit
 Is there any way you would delineate what you've done from prayer?
 
 [01:00:39] Marilyn Schlitz:  
-Well, I think prayer is is a category that we're studying. I think people call it different things in different traditions, whether it's a healing intention, or whether it's a meditation.
+Well, I think prayer is a category that we're studying. I think people call it different things in different traditions, whether it's a healing intention, or whether it's a meditation.
 
 [01:00:52] Art Bell:  
 Do you think it makes any difference in practical effect whether you call it prayer and what you do in fact is prayer, or whether you do remote healing, which is almost really remote influencing?
@@ -2336,7 +2336,7 @@ What about marks? What about the famous scoop mark that some abductees have repo
 Yeah, you know, you were right. Though it's really not my field. I don't know enough.
 
 [02:09:10] Art Bell:  
-I know that, but is is the body capable?
+I know that, but is the body capable?
 
 [02:09:13] Marilyn Schlitz:  
 Yes, I think that there are examples in terms of things like stigmata. Yes. There's a lot of indication that stigmata is a real phenomenon, and that would indicate again this way in which the mind body emotion matrix is very powerful.

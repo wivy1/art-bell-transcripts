@@ -735,7 +735,7 @@ Yes, You did.
 You sound like Ethan Allen when you talk about God, but
 
 [00:55:58] Art Bell:  
-I see. Well, no, there is. Listen, I got to run, but there, there surely is a God, a Creator. God is a name. Well, no, there is. I believe there's a Creator, and I believe you can see His force at work in the photograph just taken by Hubble. Let me get this business. I'm an atheist. I read a fax from Mark, the atheist, down Louisiana. I'm not an atheist. I don't even really believe in atheists. I think sometimes atheists just say that to get people's attention because I don't think inside they really believe it. Maybe they do. Maybe I'm not giving them proper credit. I don't know. Atheist. The only person I know on the air who says he's an atheist is, is Tom Leykis, and we talked a little bit about that when we had a debate in Bakersfield. We'll be right back.
+I see. Well, no, there is. Listen, I got to run, but there, there surely is a God, a Creator. God is a name. Well, no, there is. I believe there's a Creator, and I believe you can see His force at work in the photograph just taken by Hubble. Let me get this business. I'm an atheist. I read a fax from Mark, the atheist, down Louisiana. I'm not an atheist. I don't even really believe in atheists. I think sometimes atheists just say that to get people's attention because I don't think inside they really believe it. Maybe they do. Maybe I'm not giving them proper credit. I don't know. Atheist. The only person I know on the air who says he's an atheist is Tom Leykis, and we talked a little bit about that when we had a debate in Bakersfield. We'll be right back.
 
 [00:56:57] Art Bell:  
 All right, east of the Rockies, you're upon the air. Hello.
@@ -2990,7 +2990,7 @@ And
 I'm not going to rush into it. I'm going to take it a little bit at a time, sort of savor it like a fine wine.
 
 [03:11:00] Art Bell:  
-Well, I will ask you only this tonight: Is, is it a beautiful book or what?
+Well, I will ask you only this tonight: Is it a beautiful book or what?
 
 [03:11:05] Caller 33 (Dan):  
 Fabulously beautiful. It surpassed my expectations. When you said it was a work of art, you hit the nail on the head.

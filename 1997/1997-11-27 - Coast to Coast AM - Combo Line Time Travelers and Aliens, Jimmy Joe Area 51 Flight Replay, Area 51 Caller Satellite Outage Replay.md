@@ -2785,7 +2785,7 @@ Well, no, I wouldn't. I wouldn't. I wouldn't. I'd say that that it's a pretty ra
 About 30 or 45 minutes, somewhere between 30 and 45 minutes.
 
 [02:12:48] Caller 23:  
-Well, it shouldn't take them that long because the control uplink is is not directional, and that as directional as is that, and it should only take them a few minutes. Literally, literally a minute or two. It take them. It takes more time to figure out that you're off the air than it does to correct the problem.
+Well, it shouldn't take them that long because the control uplink is not directional, and that as directional as is that, and it should only take them a few minutes. Literally, literally a minute or two. It take them. It takes more time to figure out that you're off the air than it does to correct the problem.
 
 [02:13:06] Art Bell:  
 So you're out now.

@@ -558,7 +558,7 @@ That's right. I think we are being visited now. I think we have been visited thr
 Do you feel that their experiments? And I should tell you, we're coming close to a break here at the top of the hour. But do you feel that their interest in us is genetic?
 
 [00:52:54] Marc Davenport:  
-Well, I think the interest of some of them is is genetic because they've obviously taken lots of people aboard and subjected them to procedures that appear to have something to do with our genetics. They're taking sperm samples, they're taking eggs. They appear to be trying to interbreed with us.
+Well, I think the interest of some of them is genetic because they've obviously taken lots of people aboard and subjected them to procedures that appear to have something to do with our genetics. They're taking sperm samples, they're taking eggs. They appear to be trying to interbreed with us.
 
 [00:53:12] Art Bell:  
 Right.

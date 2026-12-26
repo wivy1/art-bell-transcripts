@@ -2384,7 +2384,7 @@ You know how Abe Lincoln felt that it was better to release five hundred guilty 
 No, I don't believe so.
 
 [02:47:34] Caller 39 (Kevin):  
-I don't believe so either. And I think this country is is abysmally failing at protecting the liberties of its citizens. The guilty guy, you're going to get another whack at him, okay?
+I don't believe so either. And I think this country is abysmally failing at protecting the liberties of its citizens. The guilty guy, you're going to get another whack at him, okay?
 
 [02:47:46] Caller 40 (Matt):  
 Mm-hmm.

@@ -1394,7 +1394,7 @@ Very good. Very good.
 And
 
 [02:15:30] Albert Taylor:  
-Yeah, I have never seen a shadow person, but I've seen spirits. But I would imagine because my five senses aren't capable of detecting the non-physical beings that are around in that area. But I would imagine, and we're not all the same. Someone who maybe turned up a little bit on the dial can sense this kind of thing. So if you turn up your dial to your sensitivity, I'm sure you're going to see images. They may not be clear, and they may seem to be darkened or whatever, or silhouettes. But I'm sure that that is is definitely possible. If you have an out when you have an out of body experience, your senses are turned up to maximum. So you literally dial in on the frequency that can perceive whatever is around you.
+Yeah, I have never seen a shadow person, but I've seen spirits. But I would imagine because my five senses aren't capable of detecting the non-physical beings that are around in that area. But I would imagine, and we're not all the same. Someone who maybe turned up a little bit on the dial can sense this kind of thing. So if you turn up your dial to your sensitivity, I'm sure you're going to see images. They may not be clear, and they may seem to be darkened or whatever, or silhouettes. But I'm sure that that is definitely possible. If you have an out when you have an out of body experience, your senses are turned up to maximum. So you literally dial in on the frequency that can perceive whatever is around you.
 
 [02:16:17] Art Bell:  
 Well, I'd like to keep my dial set below S for shadow person. Go ahead, caller.

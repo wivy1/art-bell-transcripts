@@ -1953,7 +1953,7 @@ Look, the world, sir, the world is full of examples, and even Harry Browne knows
 No, no, I realize that. But what I was going to say, to continue, I was going to say that you have to account for the time that you are spending to put it up there. If there were any countries with the intentions or even the idea of becoming a nuclear becoming in nuclear conflict with us, they would not wait for us to put up an SDI program. They would just go ahead and launch. And in all the
 
 [02:25:39] Art Bell:  
-Well, they would, but we're not facing that kind of very close to hot war situation with Russia anymore. It'd be a good time to put up a shield. And you know, if what you're saying is well, Iran wouldn't wait; they'd launch quickly as soon as they heard we were going to do do it. That's not a strong enough argument, in my opinion. To look, we need a shield, and I would like a shield. And if we can build a shield, we ought to do it. Okay,
+Well, they would, but we're not facing that kind of very close to hot war situation with Russia anymore. It'd be a good time to put up a shield. And you know, if what you're saying is well, Iran wouldn't wait; they'd launch quickly as soon as they heard we were going to do it. That's not a strong enough argument, in my opinion. To look, we need a shield, and I would like a shield. And if we can build a shield, we ought to do it. Okay,
 
 [02:26:05] Caller 23:  
 And then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a.

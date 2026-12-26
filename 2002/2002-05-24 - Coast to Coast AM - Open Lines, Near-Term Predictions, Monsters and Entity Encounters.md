@@ -736,7 +736,7 @@ Oh, rape!
 Yes, it's called what? And I don't know if you know the term phantom rape.
 
 [00:57:06] Art Bell:  
-Phantom rape. Well, I know only you know what I've read. For example, I read from a young lady earlier tonight the story that got all of this started, and I thought you know that it's a really rough subject to tackle on a you know nationwide open lines show. But number one, rapes aren't reported even when they're out in the real world. Number two, phantom rapes. What's the likelihood of those being reported? And yet abduction. You know, people who study abductions say the incidence of sexual encounter is is gigantic, but they don't talk about it.
+Phantom rape. Well, I know only you know what I've read. For example, I read from a young lady earlier tonight the story that got all of this started, and I thought you know that it's a really rough subject to tackle on a you know nationwide open lines show. But number one, rapes aren't reported even when they're out in the real world. Number two, phantom rapes. What's the likelihood of those being reported? And yet abduction. You know, people who study abductions say the incidence of sexual encounter is gigantic, but they don't talk about it.
 
 [00:57:43] Caller 8:  
 Well, I experienced phantom rape when I was like in my early twenties, and it was a really strange experience.

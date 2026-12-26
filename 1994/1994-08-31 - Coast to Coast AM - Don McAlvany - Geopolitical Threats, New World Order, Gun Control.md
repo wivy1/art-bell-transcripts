@@ -501,7 +501,7 @@ Yes.
 [00:58:08] Don McAlvany:  
 I go into a lot of details about urban self-sufficiency. If you got to live in the city, what you do, you know, number one, if you could live in the country, if you could live in a small rural town, you're going to be much better off in the coming convulsions.
 
-If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is, is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
+If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
 
 [00:58:53] Art Bell:  
 Are they going to be able to stop it?

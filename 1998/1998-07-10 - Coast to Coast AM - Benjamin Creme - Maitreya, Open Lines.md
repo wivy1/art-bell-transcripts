@@ -977,7 +977,7 @@ I'm only joking.
 I see. All right. Okay. East of the Rockies, you're on the air with Benjamin Creme. Hello. Where are you, please?
 
 [01:26:47] Caller 5 (Arnold):  
-Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy?
+Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy?
 
 [01:27:36] Art Bell:  
 But I get what you're saying. Yeah. Okay. There you are. I told you there'd be a lot of that.

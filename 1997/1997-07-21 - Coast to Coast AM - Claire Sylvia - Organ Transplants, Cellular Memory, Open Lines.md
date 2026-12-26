@@ -3463,7 +3463,7 @@ And you are dead on the money. You are dead on the money. I don't know if you've
 Which and he basically says what?
 
 [03:28:51] Caller 44 (Carrie):  
-Well, he is he's been a real pioneer in the field of cancer, but he is is one of the leaders in the realm of the mind-body connection. That whenever we decided to separate the mind from the body, we really made a mistake in how we were treating people. And that the mind and the body and the spirit, especially, that you've got to have all of that connected.
+Well, he is he's been a real pioneer in the field of cancer, but he is one of the leaders in the realm of the mind-body connection. That whenever we decided to separate the mind from the body, we really made a mistake in how we were treating people. And that the mind and the body and the spirit, especially, that you've got to have all of that connected.
 
 [03:29:14] Art Bell:  
 Well, it sounds to me like the most successful transplants are the ones that have taken that into account.

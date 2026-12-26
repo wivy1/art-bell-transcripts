@@ -2059,7 +2059,7 @@ Right, right. Can I make one more point, Art?
 Sure.
 
 [02:20:29] Caller 44 (Andy):  
-Well, I... The thing about the contract with America, I'd kind of like your input on this. I'm, you know, some things I agree with you on, and others, you know, I'm just not quite sure. But this contract with America, and I'd correct me if I'm wrong. Isn't it that when the Republicans got voted in in '94, wasn't it with only around 30% of the voters? And when you make a contract with America, a contract is a two-way thing. It's not just somebody coming in with an agenda that you know is is produced by a minority or a third of a hundred percent, you know.
+Well, I... The thing about the contract with America, I'd kind of like your input on this. I'm, you know, some things I agree with you on, and others, you know, I'm just not quite sure. But this contract with America, and I'd correct me if I'm wrong. Isn't it that when the Republicans got voted in in '94, wasn't it with only around 30% of the voters? And when you make a contract with America, a contract is a two-way thing. It's not just somebody coming in with an agenda that you know is produced by a minority or a third of a hundred percent, you know.
 
 [02:21:08] Art Bell:  
 Well, if that's the standard, then Bill Clinton should not be paid attention to because I believe he won with 43%, didn't he?

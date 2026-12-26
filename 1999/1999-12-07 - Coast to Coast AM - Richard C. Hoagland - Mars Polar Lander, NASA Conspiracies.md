@@ -296,7 +296,7 @@ Exactly.
 Which may be exactly. I mean, I can't rule out what you're saying.
 
 [00:24:14] Richard C. Hoagland:  
-Well, again, as I try to do, I try to document these outrageous, you know, assertions. And tonight I have some pretty extraordinary and outrageous documentation of the outrageous assertions. And I must tell you that the audience at the Preparedness Expo was absolutely bowled over. They were dumbfounded with what we have now been able to put together. And we worked very hard on this. I was working most of this of the summer, even during my recovery from the heart attack, to put these pieces together. Because I frankly think, as I did ten, fifteen, twenty years ago, that NASA is is our last best hope. If we do not diversify, if we don't take the lessons from the solar system, if we don't understand the planet we live on as a planet, if we don't put human beings, you know, on Mars and on the Moon and in the rest of the solar system, the things that nature itself has planned for this planet, if we don't gather enough information to swing the difference to make a difference, are going to wind up with an awful lot of us being very very very sorry with nothing we can do about it.
+Well, again, as I try to do, I try to document these outrageous, you know, assertions. And tonight I have some pretty extraordinary and outrageous documentation of the outrageous assertions. And I must tell you that the audience at the Preparedness Expo was absolutely bowled over. They were dumbfounded with what we have now been able to put together. And we worked very hard on this. I was working most of this of the summer, even during my recovery from the heart attack, to put these pieces together. Because I frankly think, as I did ten, fifteen, twenty years ago, that NASA is our last best hope. If we do not diversify, if we don't take the lessons from the solar system, if we don't understand the planet we live on as a planet, if we don't put human beings, you know, on Mars and on the Moon and in the rest of the solar system, the things that nature itself has planned for this planet, if we don't gather enough information to swing the difference to make a difference, are going to wind up with an awful lot of us being very very very sorry with nothing we can do about it.
 
 [00:25:15] Art Bell:  
 Well, Richard, right now they just reported the Arctic ice is 40% thinner than it was two decades ago. Now the New York Times is tonight reporting the North Atlantic Current may be changing now. If all of this happens, there may be indeed some very dark days ahead for Earth. Very dark days.
@@ -1265,7 +1265,7 @@ Good morning. This is Dave. I'm calling from San Jose, listening on KSFO.
 Yes, sir.
 
 [01:51:22] Caller 2 (Dave):  
-We should touch on Jack Parsons, but quickly, Richard, isn't isn't this mission the 33rd NASA attempt? And if and if you're keeping score at home, if this is Mars is winning 19 to 14 so far. Those are interesting numbers.
+We should touch on Jack Parsons, but quickly, Richard, isn't this mission the 33rd NASA attempt? And if and if you're keeping score at home, if this is Mars is winning 19 to 14 so far. Those are interesting numbers.
 
 [01:51:43] Richard C. Hoagland:  
 Now, when you say 33, do you mean in terms of all missions sent to Mars?

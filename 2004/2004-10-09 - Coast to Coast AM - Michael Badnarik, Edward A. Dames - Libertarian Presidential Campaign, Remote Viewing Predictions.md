@@ -440,7 +440,7 @@ And so, I mean, this has to make you know Americans think. I mean, certainly. In
 Yeah. Well, I mean, you know, if you don't have electricity or something, maybe you do feel that way. But it's really just nasty over there. I mean, nasty, nasty, nasty. Even the UN's afraid to be there. It's just a very hostile place that we are now occupying, and we might have to do it out here for 10 years. So,
 
 [00:36:53] Michael Badnarik:  
-And we're not doing a very good job of it. We have almost no control of Fallujah, and even Baghdad, which is supposed to be the capital city, is is not clearly in American hands. So, I mean, really, the only other choice that we would have would be to go in there with far more troops, kill everybody in Iraq, and that way we could safely say that nobody in Iraq hates us anymore.
+And we're not doing a very good job of it. We have almost no control of Fallujah, and even Baghdad, which is supposed to be the capital city, is not clearly in American hands. So, I mean, really, the only other choice that we would have would be to go in there with far more troops, kill everybody in Iraq, and that way we could safely say that nobody in Iraq hates us anymore.
 
 [00:37:15] Art Bell:  
 Oh, right, nobody's there. And then Senator Kerry, I think, brought up to the president a couple of times that we had, you know, we had Osama bin Laden trapped, and then we turned the job over to militias in Afghanistan, and we never got them. And so you'd concentrate your efforts there on getting Osama and those around him.
@@ -730,7 +730,7 @@ Yes. Yes.
 And you believe that the first of this series might begin as soon as?
 
 [01:03:20] Ed Dames:  
-I know that this is is true. When wars really begin to flare up on several continents, these wars, remember the comment that I made in the past is that all the warring parties all of a sudden look up, literally look into the sky, and then disperse because their priorities change. So, that, in other words, this would preclude the idea of a nuclear slugfest, a world nuclear war. That doesn't happen. It might happen. It might be one of those things that would happen, but this kill shot precludes that from happening.
+I know that this is true. When wars really begin to flare up on several continents, these wars, remember the comment that I made in the past is that all the warring parties all of a sudden look up, literally look into the sky, and then disperse because their priorities change. So, that, in other words, this would preclude the idea of a nuclear slugfest, a world nuclear war. That doesn't happen. It might happen. It might be one of those things that would happen, but this kill shot precludes that from happening.
 
 [01:04:06] Art Bell:  
 Wow. So the kill shot precludes it from happening because-
@@ -802,7 +802,7 @@ Well-
 I mean if I heard that, and it was close, I mean after all-
 
 [01:12:16] Ed Dames:  
-It appears to be a cyclic thing. The idea of Nibiru or Planet X with a period of 11,500 years or thereabouts that does appear to be correct. Where each 11,500 years this thing comes in to the inner orbits of the solar system and passes at some distance from the planets, Earth being one of them. This next pass, however, which we think is is pretty imminent within the next several years, at the most, is is going to be close enough to actually influence the rotational axis of the Earth. I'm not talking about the magnetic axis, magnetic field, polar shift there. I'm talking about the rotational axis of the Earth. The Earth will wobble on its axis. That is why this, at least one pass before or two passes before, this city that they're researching off the coast of Cuba at 2,200 feet under the water, suddenly made it down to 2,200 feet. It was a sudden geological shift.
+It appears to be a cyclic thing. The idea of Nibiru or Planet X with a period of 11,500 years or thereabouts that does appear to be correct. Where each 11,500 years this thing comes in to the inner orbits of the solar system and passes at some distance from the planets, Earth being one of them. This next pass, however, which we think is pretty imminent within the next several years, at the most, is going to be close enough to actually influence the rotational axis of the Earth. I'm not talking about the magnetic axis, magnetic field, polar shift there. I'm talking about the rotational axis of the Earth. The Earth will wobble on its axis. That is why this, at least one pass before or two passes before, this city that they're researching off the coast of Cuba at 2,200 feet under the water, suddenly made it down to 2,200 feet. It was a sudden geological shift.
 
 [01:13:24] Art Bell:  
 Incidentally, there's been a recent, I don't know, sort of like someone dropped the ball. There hasn't been any news about that geological discovery now in months and months, maybe a year. I mean, just no talk about it at all. It's really strange.
@@ -1504,7 +1504,7 @@ To walk right up to it.
 Right up to it.
 
 [02:05:22] Ed Dames:  
-And it has gatekeepers, by the way. But the bottom line here, the bottom line postulate is this: we think that if we develop the capacity to become aware of such a thing, and to understand what it is, and to locate it, and then to present ourselves there, then we've met the Federation or the system's evolutionary criteria or their threshold value for contact. We've demonstrated warp drive. That's what we believe, and that is why I think that this. I think that in so doing, whatever comes out of that, God only knows what it is. I don't think we can even understand what we'll be dealing with at this juncture right now, but I do believe that entry level into a federation for our children and grandchildren is is a worthwhile goal, and that that quest is very very important towards lifting ourselves up. If we have greater realities, as John Mack suggested, that might be the case. It's a humbling experience, and yet it's an it's a growth experience for us evolutionarily.
+And it has gatekeepers, by the way. But the bottom line here, the bottom line postulate is this: we think that if we develop the capacity to become aware of such a thing, and to understand what it is, and to locate it, and then to present ourselves there, then we've met the Federation or the system's evolutionary criteria or their threshold value for contact. We've demonstrated warp drive. That's what we believe, and that is why I think that this. I think that in so doing, whatever comes out of that, God only knows what it is. I don't think we can even understand what we'll be dealing with at this juncture right now, but I do believe that entry level into a federation for our children and grandchildren is a worthwhile goal, and that that quest is very very important towards lifting ourselves up. If we have greater realities, as John Mack suggested, that might be the case. It's a humbling experience, and yet it's an it's a growth experience for us evolutionarily.
 
 [02:06:29] Art Bell:  
 So then, this contact is Starman. It is the project.

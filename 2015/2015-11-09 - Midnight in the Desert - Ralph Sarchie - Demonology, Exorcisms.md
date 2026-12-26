@@ -1010,7 +1010,7 @@ Two things, real quick, Art. Write this down, and I hold you personally responsi
 Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of. I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
 
 [01:53:23] Ralph Sarchie:  
-Well, no, I believe that the UFO phenomenon is an alien is a demonic deception. Oh, these UFOs operate outside of the natural order instituted by God. I don't believe that another race of being created, can have that much power over our physical world. And you know, a lot of the phenomenon that that is explained by these people that deal with the UFOs is is extremely similar to diabolical activity.
+Well, no, I believe that the UFO phenomenon is an alien is a demonic deception. Oh, these UFOs operate outside of the natural order instituted by God. I don't believe that another race of being created, can have that much power over our physical world. And you know, a lot of the phenomenon that that is explained by these people that deal with the UFOs is extremely similar to diabolical activity.
 
 [01:54:09] Art Bell:  
 So the whole thing is demonic. If

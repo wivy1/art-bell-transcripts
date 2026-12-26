@@ -897,7 +897,7 @@ Interesting. My, I was more interested in sort of the political aspect of it. I'
 Oh yeah, yeah. He, I've watched him for quite some. He jumps on any bandwagon. You know the Polly Klaas thing. He decided to become tough on crime, and then-
 
 [01:22:09] Art Bell:  
-Now, do do you think there's any chance at all that he could be nominated by a Republican convention?
+Now, do you think there's any chance at all that he could be nominated by a Republican convention?
 
 [01:22:15] Caller 15 (Rick):  
 No, but I think there's an excellent chance he could get a vice presidential nomination.
@@ -1867,7 +1867,7 @@ Proof that we don't screen calls. Yes, Doc. What's going on?
 You know, affirmative action is not going to benefit the Republicans. It's going to benefit the Democrats. Did you see the latest polls?
 
 [02:25:16] Art Bell:  
-Well, if the original premise of affirmative action is is true, Doc, the Democrats need it.
+Well, if the original premise of affirmative action is true, Doc, the Democrats need it.
 
 [02:25:25] Caller 27 (Doctor Democrat):  
 Well, the latest polls say that 65% of the American people want to mend it, not end it, and that's exactly the position Bill Clinton took.

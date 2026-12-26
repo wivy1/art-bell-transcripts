@@ -1955,7 +1955,7 @@ That is the ideal scenario.
 Yes.
 
 [02:00:09] Richard C. Hoagland:  
-Now the reason for doing this, I am told again by our sources, is because this administration is is fearful that the United States is losing its perennial supremacy in the world.
+Now the reason for doing this, I am told again by our sources, is because this administration is fearful that the United States is losing its perennial supremacy in the world.
 
 [02:00:23] Art Bell:  
 Well, they've got good reason to worry. Look at China.
@@ -2582,7 +2582,7 @@ There was well because.
 Why is it a garden?
 
 [02:36:27] Art Bell:  
-There was a program called what was it? Planet. It was on HDTV, which I've been watching a lot of lately. The Discovery Channel, of course. And it was a Planet Storm. That was it. And they really don't know what our sun's done in the past. They certainly speculated that it could erupt enormously and at a time, for example, when a magnetic field was at a low or a switch point, and whatever atmosphere had been on Mars was suddenly vulnerable when it otherwise would not have been, you know, protected originally the way our own planet's atmosphere is is protected. That it got whacked by the sun at the wrong moment, and that is certainly scientifically plausible.
+There was a program called what was it? Planet. It was on HDTV, which I've been watching a lot of lately. The Discovery Channel, of course. And it was a Planet Storm. That was it. And they really don't know what our sun's done in the past. They certainly speculated that it could erupt enormously and at a time, for example, when a magnetic field was at a low or a switch point, and whatever atmosphere had been on Mars was suddenly vulnerable when it otherwise would not have been, you know, protected originally the way our own planet's atmosphere is protected. That it got whacked by the sun at the wrong moment, and that is certainly scientifically plausible.
 
 [02:37:16] Richard C. Hoagland:  
 The problem, Art, is that Mars got physically whacked. It got hit by a humongous amount of junk material.

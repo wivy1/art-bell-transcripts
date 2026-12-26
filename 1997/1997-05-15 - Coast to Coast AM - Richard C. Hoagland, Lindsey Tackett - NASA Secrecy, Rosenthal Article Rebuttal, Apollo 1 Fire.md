@@ -834,7 +834,7 @@ Let's say for the sake of conversation, it was one hundred. He claims that he ha
 No, sir.
 
 [01:21:39] Art Bell:  
-Or is is there any integrity all at all in requesting the very worst so you can write an article that takes a specific agenda slant. Oh,
+Or is there any integrity all at all in requesting the very worst so you can write an article that takes a specific agenda slant. Oh,
 
 [01:21:49] Lindsey Tackett:  
 That's called yellow press, and I used those exact words on him, and that's when he just he quivered because he didn't know what the heck to say. I said, Mr. Rosenthal, is that not yellow press journalism? Now I was an anchor for NTV when I was in high school, and I had a great teacher. Her name was Mrs. Briard. This is where I was living in Monroe, Louisiana.

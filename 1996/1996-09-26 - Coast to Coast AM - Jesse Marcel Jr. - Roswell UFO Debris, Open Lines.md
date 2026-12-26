@@ -362,7 +362,7 @@ Oh, I would have let somebody know that I had a piece of it. Like
 Every kid in the world would.
 
 [00:20:09] Jesse Marcel Jr.:  
-Yeah, that's right. And I, you know, I don't don't think I'd have it now.
+Yeah, that's right. And I, you know, I don't think I'd have it now.
 
 [00:20:13] Art Bell:  
 Huh. There have been stories that there were large crews that went out to, in quotes, vacuum up the area.

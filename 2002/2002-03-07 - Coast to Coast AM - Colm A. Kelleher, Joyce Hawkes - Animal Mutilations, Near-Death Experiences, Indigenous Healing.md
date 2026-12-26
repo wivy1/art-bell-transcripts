@@ -26,7 +26,7 @@ Well, there have been a few more cases, but there's really been a very large res
 All right. Well, as people listen to what you're about to say, I want them to bear in mind this possible explanation of you know satanic doings causing this, because some of the evidence that you're about to present seems to contradict that possibility. But you go right ahead and tell us about yeah.
 
 [00:05:51] Colm A. Kelleher:  
-Well, the element of ritual that I was talking about, I think, is is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic cults or whatever are involved in this.
+Well, the element of ritual that I was talking about, I think, is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic cults or whatever are involved in this.
 
 [00:06:10] Art Bell:  
 Oh, and then when you said ritual, you weren't necessarily referring to.
@@ -1517,7 +1517,7 @@ Not through necessarily having to go to a healer, but finding a way to do this f
 Well, what about bringing it mainstream? In other words, what about using scientific, the scientific method of repetition to document, even if it's only by percentage, a sufficient number of healings inexplicable healings, to bring it in to mainstream.
 
 [01:56:20] Joyce Hawkes:  
-Well, yeah, and people are doing that. You know, Caryle Hirshberg's book, Remarkable Recovery, is just huge number of case histories that Institute of Noetic Sciences collected when Brendan O'Regan was there, and so there's a ton of data that's well documented on this. The fact that it works, I think, is is pretty solid. Now we need to be at some place where someone can say, "How can we test this to find out what the where the effects are?"
+Well, yeah, and people are doing that. You know, Caryle Hirshberg's book, Remarkable Recovery, is just huge number of case histories that Institute of Noetic Sciences collected when Brendan O'Regan was there, and so there's a ton of data that's well documented on this. The fact that it works, I think, is pretty solid. Now we need to be at some place where someone can say, "How can we test this to find out what the where the effects are?"
 
 [01:56:57] Art Bell:  
 You tell me, since you were the scientist and still are, how can we test this, Doctor?

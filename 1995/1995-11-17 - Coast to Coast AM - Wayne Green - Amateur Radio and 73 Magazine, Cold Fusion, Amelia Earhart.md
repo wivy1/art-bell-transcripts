@@ -503,7 +503,7 @@ So no, that was a great catastrophe. I fought that whole thing for five years, a
 Yes.
 
 [00:31:49] Wayne Green:  
-So if you know on 20 meters, half of the band is for general class, and half is is for advanced class in the phone band,
+So if you know on 20 meters, half of the band is for general class, and half is for advanced class in the phone band,
 
 [00:31:57] Art Bell:  
 Right?

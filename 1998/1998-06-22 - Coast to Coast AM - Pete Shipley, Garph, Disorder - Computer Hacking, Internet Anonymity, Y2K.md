@@ -3263,7 +3263,7 @@ Yeah. You have any comments on this?
 I don't know. I haven't been following Mitnick's situation very much. I have followed a little bit of see was it Randal Schwartz's situation, and that's not. Basically, he was hired by, I believe, it was Intel to secure their systems, and he did some breaking in, and apparently, some bigwig at Intel saw that, and threw him in the slammer.
 
 [03:14:49] Art Bell:  
-Listen. Microsoft. You can believe that just about everybody who's anybody at Microsoft is is listening this morning. What would you say to Microsoft if you could talk to them, which you can right now,
+Listen. Microsoft. You can believe that just about everybody who's anybody at Microsoft is listening this morning. What would you say to Microsoft if you could talk to them, which you can right now,
 
 [03:15:03] Garph:  
 My word to them is, it's one of the seven seven naughty words that you can't say on the radio.

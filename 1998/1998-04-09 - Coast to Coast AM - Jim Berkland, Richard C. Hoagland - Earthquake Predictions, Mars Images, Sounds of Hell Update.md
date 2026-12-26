@@ -1133,7 +1133,7 @@ Yeah, I'm. I was the first night when that black strip came out. Everybody was. 
 Mm-hmm.
 
 [01:25:55] Art Bell:  
-And so I just I came back the following day, determined not to do do that again for my own health. And now I feel it again.
+And so I just I came back the following day, determined not to do that again for my own health. And now I feel it again.
 
 [01:26:04] Jim Berkland:  
 Yes.

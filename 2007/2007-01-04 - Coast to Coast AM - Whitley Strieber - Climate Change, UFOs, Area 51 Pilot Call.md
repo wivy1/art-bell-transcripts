@@ -965,7 +965,7 @@ Hi, hi, Whitley, and I'm so glad to hear the two of you tonight. Absolutely fasc
 All right, HAARP is an interesting subject, Whitley. It's been, as you know, taken over by DARPA. It's cranked up to incredible levels, and it's playing with the ionosphere. So,
 
 [02:06:00] Whitley Strieber:  
-Right. Yeah, HAARP is is using using essentially microwave energy or a similar energy to heat the ionosphere, with unknown results. And I can assure you that they have never done any kind of environmental impact analysis of that at all.
+Right. Yeah, HAARP is using using essentially microwave energy or a similar energy to heat the ionosphere, with unknown results. And I can assure you that they have never done any kind of environmental impact analysis of that at all.
 
 [02:06:23] Art Bell:  
 Right.

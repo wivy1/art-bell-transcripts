@@ -1930,7 +1930,7 @@ You'd see about 20 people in the back of one truck. But Art, I had another story
 Sure,
 
 [02:03:11] Caller 25 (Jerry):  
-You don't mind real quick? This one is is kind of a scary story.
+You don't mind real quick? This one is kind of a scary story.
 
 [02:03:15] Art Bell:  
 Okay, well we're coming up on a break here, so

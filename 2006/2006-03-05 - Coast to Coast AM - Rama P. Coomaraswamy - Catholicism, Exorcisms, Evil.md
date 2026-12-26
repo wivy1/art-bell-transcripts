@@ -1325,7 +1325,7 @@ So, are these not the result of a larger evil impressing itself disproportionate
 I think when you don't use the sacraments which Christ established in the way in which He established them, you open yourself up to evil influences.
 
 [01:30:44] Art Bell:  
-Wow. So, you are saying that there there is an external evil that is is visited upon those who open themselves to it. Fair?
+Wow. So, you are saying that there there is an external evil that is visited upon those who open themselves to it. Fair?
 
 [01:30:56] Rama P. Coomaraswamy:  
 Yes, yes, I would put you. I think you could put it that way.
@@ -2284,7 +2284,7 @@ Thank you for taking my call.
 Sure.
 
 [02:19:27] Caller 27 (Lorene):  
-My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for 22 years he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, "I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
+My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for 22 years he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do souls know when they're going to die? Because he was writing things like, "I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
 
 [02:20:04] Art Bell:  
 All right. Well, I guess the question on suffering is first, really.

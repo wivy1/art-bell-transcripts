@@ -497,7 +497,7 @@ Right, and the I think it's probably a three tiered answer. On the one hand, you
 And the poor little winged things.
 
 [01:12:34] John C. Mankins:  
-The studies are pretty good. Again, the intensity is fairly low. The in fact, a really fine gentleman who's no longer with us by the name of Bill Brown, who was one of the inventors of a lot of the key technologies back in the '60s. One time at a conference, he set up a little experiment in my backyard, and I stood in front of a microwave beaming transmitter. And what I felt was I felt a little warm, and that's what you feel. It's like an extremely faint microwave oven, and as long as you're running it fairly cool, then the bird flying through it is is going to feel warm, but otherwise is not going to be appreciably harmed. There've been some studies. All of them so far show that plants and animals they get a little warm, a little bit warmer than the normal temperature, but they don't have any kind of no direct ill effects. Not like going out in sunlight and getting melanoma or skin cancer from the UV in the sunlight.
+The studies are pretty good. Again, the intensity is fairly low. The in fact, a really fine gentleman who's no longer with us by the name of Bill Brown, who was one of the inventors of a lot of the key technologies back in the '60s. One time at a conference, he set up a little experiment in my backyard, and I stood in front of a microwave beaming transmitter. And what I felt was I felt a little warm, and that's what you feel. It's like an extremely faint microwave oven, and as long as you're running it fairly cool, then the bird flying through it is going to feel warm, but otherwise is not going to be appreciably harmed. There've been some studies. All of them so far show that plants and animals they get a little warm, a little bit warmer than the normal temperature, but they don't have any kind of no direct ill effects. Not like going out in sunlight and getting melanoma or skin cancer from the UV in the sunlight.
 
 [01:13:37] Art Bell:  
 But you are cooking. I mean, I used to be in cable television, and I recall working on a tower one time, and I didn't notice that I was standing directly in front of a microwave dish. And indeed, my leg began to warm up a little bit.
@@ -788,7 +788,7 @@ The coils are on the ground, and it creates a large magnetic field, which is in 
 Okay.
 
 [01:38:52] John C. Mankins:  
-And so the tube is is basically suspended by the two magnetic coils, wanting to move away from each other. And so it floats up there.
+And so the tube is basically suspended by the two magnetic coils, wanting to move away from each other. And so it floats up there.
 
 [01:39:02] Art Bell:  
 That's going to take a tremendous amount of energy,

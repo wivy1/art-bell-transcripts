@@ -914,7 +914,7 @@ Like what?
 Another video source, another video single, an original video can break up in only so many ways, and what is appearing is something from another source, not from that original video. And you will see little faces and things that have nothing to do with it.
 
 [01:34:03] William Birnes:  
-Okay, well, no, what happened was this was a section to answer how this video came to be. This was part of a 15 minute video where the first long period is literally photographing the moon. I mean, that's what this guy standing on the on a rooftop is is filming. This beautiful summer evening, beautiful moon. He films a sunset. He films the moon, and he's traversing the sky with his camera back and forth. Then, at the very end of the video, that's when he sees the contrail. What the video, what a video lab did was it cut off the first part of that because you're not going to spend 15 minutes downloading a video. And
+Okay, well, no, what happened was this was a section to answer how this video came to be. This was part of a 15 minute video where the first long period is literally photographing the moon. I mean, that's what this guy standing on the on a rooftop is filming. This beautiful summer evening, beautiful moon. He films a sunset. He films the moon, and he's traversing the sky with his camera back and forth. Then, at the very end of the video, that's when he sees the contrail. What the video, what a video lab did was it cut off the first part of that because you're not going to spend 15 minutes downloading a video. And
 
 [01:34:51] Art Bell:  
 Listen, we got a break. We got a break, gentlemen. Hold on, caller. Do you want to hold on? All right, back now to our guests, and I think our caller was in Bakersfield, right?

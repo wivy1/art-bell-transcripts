@@ -984,7 +984,7 @@ Okay, I would say this as a profiler and as a just an observer and as a woman, I
 So same reason that a lot of men wouldn't partner with a woman, huh? Right, basically.
 
 [01:41:10] Candice DeLong:  
-Yeah, absolutely. No woman can do my job. So you know that kind of attitude. So, but I feel so strongly that the anthrax bomber is is a man. Like I said, I would eat my book on national TV if it turns out I'm wrong.
+Yeah, absolutely. No woman can do my job. So you know that kind of attitude. So, but I feel so strongly that the anthrax bomber is a man. Like I said, I would eat my book on national TV if it turns out I'm wrong.
 
 [01:41:28] Art Bell:  
 You're aware of this story of the missing biochemist, right?

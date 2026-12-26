@@ -568,7 +568,7 @@ Do you think that there is any chance that they would conclude that we are not i
 Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
 
 [00:47:33] Art Bell:  
-Period. Did they suggest to you at any point how common life is everywhere? In other words, is is life all over the place? Is it a fairly rare thing? You know what?
+Period. Did they suggest to you at any point how common life is everywhere? In other words, is life all over the place? Is it a fairly rare thing? You know what?
 
 [00:47:44] Phillip H. Krapf:  
 You know what? We really didn't. I don't remember discussing that with them at all. They did say that they have there are 27,000 member species in their organization.

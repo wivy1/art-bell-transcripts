@@ -179,7 +179,7 @@ You bet. And for those out there that aren't familiar, you know, with the whole 
 I'm very well aware of that. Yes.
 
 [00:16:10] Roger Leir:  
-So as far as I'm concerned, you know, they've been very good, good friends to me, and they've pioneered some, you know, fantastic research. The Roper polls, of course, everybody knows, but there's a lot of investigation they don't know about. And of course, there's a lot of rumors that things go into a pit and it never comes out and so on. So that's far from the truth. As a matter of fact, if folks want to go up on your website or my website or the NIDS website, they'll see not only photos of this object we're talking about, but there's a complete giant DNA report of every facet that we went to. So again, on with the story. They've got the claw now, the specimens, the DNA, all the data. We have meetings. A plan of attack is is formulated, and we start getting some first confirmatory results. If you got something and you got something that's this unusual, and believe me, it was unusual. What you want to do is to get somebody else to confirm it.
+So as far as I'm concerned, you know, they've been very good, good friends to me, and they've pioneered some, you know, fantastic research. The Roper polls, of course, everybody knows, but there's a lot of investigation they don't know about. And of course, there's a lot of rumors that things go into a pit and it never comes out and so on. So that's far from the truth. As a matter of fact, if folks want to go up on your website or my website or the NIDS website, they'll see not only photos of this object we're talking about, but there's a complete giant DNA report of every facet that we went to. So again, on with the story. They've got the claw now, the specimens, the DNA, all the data. We have meetings. A plan of attack is formulated, and we start getting some first confirmatory results. If you got something and you got something that's this unusual, and believe me, it was unusual. What you want to do is to get somebody else to confirm it.
 
 [00:17:28] Art Bell:  
 That's right.
@@ -1592,7 +1592,7 @@ Well, I think it depends on a couple things. I think it depends. I don't want th
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
 
 [01:34:35] Michael Heiser:  
-Right. Well, here, here, like I've always come on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings, is is real.
+Right. Well, here, here, like I've always come on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings, is real.
 
 [01:34:49] Art Bell:  
 Me too.
@@ -1766,7 +1766,7 @@ Yes. Yes. Yes. And
 Who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years?
 
 [01:42:29] Richard C. Hoagland:  
-One of my most interesting and surprising results, data folks, real data, is when I was asked to do do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of eighty seven, spring of eighty eight, somewhere around there.
+One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of eighty seven, spring of eighty eight, somewhere around there.
 
 [01:42:53] Art Bell:  
 Yeah.
@@ -2317,7 +2317,7 @@ Not so.
 Absolutely, Mike. You want to tell them why?
 
 [02:17:04] Michael Heiser:  
-The the Koran of all the three major book religions, Judaism, Christianity, and Islam, the Koran is is probably the clearest in allowing for other worlds.
+The the Koran of all the three major book religions, Judaism, Christianity, and Islam, the Koran is probably the clearest in allowing for other worlds.
 
 [02:17:13] Richard C. Hoagland:  
 It allows for ETs, Art, right in the Koran.

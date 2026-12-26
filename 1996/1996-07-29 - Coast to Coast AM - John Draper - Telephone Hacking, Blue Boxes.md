@@ -578,7 +578,7 @@ All right, back now to the captain, Captain Crunch, who found out a way years ag
 Yes.
 
 [00:42:24] Art Bell:  
-Tell me, do do they still call you Captain today, mostly?
+Tell me, do they still call you Captain today, mostly?
 
 [00:42:29] John Draper:  
 Well, I'm. I sort of like been given the name Crunchman.
@@ -4579,7 +4579,7 @@ Right.
 But my curiosity is, what? How do rumors like that get national attention?
 
 [02:50:24] Art Bell:  
-Well, because people are crazy. I mean, it's like you hear somebody sneeze on the phone. Even me, when I hear somebody sneeze, I go, you know, came back a little bit, even though it's on the phone. That's I mean, it's just dumb stuff, sir. There's nothing to it. Obviously, anybody who can catch a cold over a phone is is a psycho case. Western Rockies, you're on the air with Captain Crunch.
+Well, because people are crazy. I mean, it's like you hear somebody sneeze on the phone. Even me, when I hear somebody sneeze, I go, you know, came back a little bit, even though it's on the phone. That's I mean, it's just dumb stuff, sir. There's nothing to it. Obviously, anybody who can catch a cold over a phone is a psycho case. Western Rockies, you're on the air with Captain Crunch.
 
 [02:50:48] Caller 33:  
 Ah, yeah, calling from Alaska, Kenai Country.
@@ -4777,7 +4777,7 @@ Now. Now these were kids. You say blind kids. You mean without sight,
 Right?
 
 [02:58:38] Art Bell:  
-So I guess a telephone to a blind person is is their connection to the world.
+So I guess a telephone to a blind person is their connection to the world.
 
 [02:58:43] John Draper:  
 This, yeah, this was like in the '60s. And in the '60s, a freak is also and also is also something

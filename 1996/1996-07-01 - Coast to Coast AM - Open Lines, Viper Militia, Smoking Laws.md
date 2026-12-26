@@ -190,7 +190,7 @@ Really great stuff.
 Thank you.
 
 [00:33:03] Caller 3:  
-I had some comments about the Republican issue. I sent you an email. I don't know if you got it about about the American distrust of the Republican Party, which I think is is the big issue that that you're kind of avoiding when you talk about you know what's wrong with the American.
+I had some comments about the Republican issue. I sent you an email. I don't know if you got it about about the American distrust of the Republican Party, which I think is the big issue that that you're kind of avoiding when you talk about you know what's wrong with the American.
 
 [00:33:18] Art Bell:  
 No, I'm not avoiding it. I I think that I I think
@@ -220,7 +220,7 @@ True. And you know, he's not the cleanest politician around. And you know, Newt 
 All right, I appreciate the call. Well, it's both, but the American people are just - they have stopped listening. That's, I think, what's happened. There has been such a consistent pounding over things that over allegations and things that really ended up going nowhere that they've just stopped listening. That's all. Am I wrong?
 
 [00:35:26] Art Bell:  
-By the way, have you noticed that with regard to Filegate, just about everything has been blamed on the dead guy, Vince Foster. Vince Foster is is now said to have been the one who hired Mr. Livingstone. There is other people running around this new book in which it is said that the first lady really is the one who did it, but actually now it's going to be Vince Foster. So just about everything in Filegate, I'm sure by the time it is over, will be Vince Foster's fault. On the first-time caller line, you're on the air.
+By the way, have you noticed that with regard to Filegate, just about everything has been blamed on the dead guy, Vince Foster. Vince Foster is now said to have been the one who hired Mr. Livingstone. There is other people running around this new book in which it is said that the first lady really is the one who did it, but actually now it's going to be Vince Foster. So just about everything in Filegate, I'm sure by the time it is over, will be Vince Foster's fault. On the first-time caller line, you're on the air.
 
 [00:36:07] Caller 4 (Bob):  
 Yeah, this is Bob, Yucca Valley.
@@ -884,7 +884,7 @@ Oh, wait till you see it. It's going to be. I think it's going to be the movie o
 Wow.
 
 [01:14:14] Art Bell:  
-And those who have called me, you know, I've got some friends in Hollywood that have been to the opening, and they're all raving about it. Ten on a scale of ten. So this is is going to be a big event.
+And those who have called me, you know, I've got some friends in Hollywood that have been to the opening, and they're all raving about it. Ten on a scale of ten. So this is going to be a big event.
 
 [01:14:26] Caller 15 (Lily):  
 Yeah, but I mean, I was really amazed at the preview. That's I mean, they took it serious. They have Whitley Strieber and all those guys on there.
@@ -2644,7 +2644,7 @@ Where are you in Mesa?
 I'm about a half a mile from Mesa Amphitheater, just going into work.
 
 [02:27:33] Art Bell:  
-All right. Well, that that means you're really in Mesa. All right. So is is what everybody's saying true?
+All right. Well, that that means you're really in Mesa. All right. So is what everybody's saying true?
 
 [02:27:38] Caller 46:  
 It sure is. The way I understand it, from reading the paper and from listening to talk radio down here. That you're got to be within. If you're within 15 feet of a public building, you can't smoke, which covers the sidewalk.

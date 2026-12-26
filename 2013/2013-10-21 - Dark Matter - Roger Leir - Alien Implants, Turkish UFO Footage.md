@@ -839,7 +839,7 @@ Now Minister Louis Farrakhan had invited me and several other guests a few years
 Okay.
 
 [01:58:36] Roger Leir:  
-Does - does the White House know?
+Does the White House know?
 
 [01:58:39] Art Bell:  
 Yeah.
