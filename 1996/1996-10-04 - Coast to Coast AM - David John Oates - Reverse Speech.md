@@ -1269,7 +1269,7 @@ Correct. I find all my examples on tape first, and then I transfer them to compu
 I've got you.
 
 [01:08:41] David John Oates:  
-Yeah. What I used to do when I did my lectures and radio interviews a few years ago, before I had the luxury of computers, I had them all in separate tapes, and I had the you know I'd have all these fifty or sixty tapes, and it was very time-consuming.
+Yeah. What I used to do when I did my lectures and radio interviews a few years ago, before I had the luxury of computers, I had them all in separate tapes, and I had the you know I'd have all these 50 or 60 tapes, and it was very time-consuming.
 
 [01:08:55] Art Bell:  
 Well, then the advent of the computer, particularly the faster computers, was important for you.

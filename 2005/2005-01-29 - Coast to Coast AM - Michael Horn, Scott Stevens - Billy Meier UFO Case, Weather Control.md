@@ -296,7 +296,7 @@ Randi retract it?
 No. Where did he? Where did all this come up, and how did it come up?
 
 [00:36:58] Michael Horn:  
-I entered into a debate, if you will, with all the professional skeptics: Michael Shermer from Skeptic Magazine, the Amazing Randi, Vaughn Rees, all these guys. And on one of their pages, iig dot com or something like that, there must be thirty or forty email exchanges. And in there, Randi, in I think it was like March of 2002 or something, or 2003. I don't have this in front of me. He says the Meier case is a farce that a child could see through, and blah blah. He goes on and on. Well, after you boot the guys off the air from CFI West, I think it's April of 2003. He claims he never said the Meier case is a hoax. Oh, so must have misunderstood me.
+I entered into a debate, if you will, with all the professional skeptics: Michael Shermer from Skeptic Magazine, the Amazing Randi, Vaughn Rees, all these guys. And on one of their pages, iig dot com or something like that, there must be 30 or 40 email exchanges. And in there, Randi, in I think it was like March of 2002 or something, or 2003. I don't have this in front of me. He says the Meier case is a farce that a child could see through, and blah blah. He goes on and on. Well, after you boot the guys off the air from CFI West, I think it's April of 2003. He claims he never said the Meier case is a hoax. Oh, so must have misunderstood me.
 
 [00:37:39] Art Bell:  
 Oh!

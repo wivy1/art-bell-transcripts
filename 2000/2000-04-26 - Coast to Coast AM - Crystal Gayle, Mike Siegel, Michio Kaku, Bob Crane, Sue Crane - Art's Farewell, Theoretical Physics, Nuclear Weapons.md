@@ -1873,7 +1873,7 @@ And the Pakistanis want a Muslim bomb.
 Precisely.
 
 [03:03:55] Michio Kaku:  
-And pretty soon, everyone's going to have their own personal bomb - a Scientology bomb or a Buddhist bomb - and where does it end? You know, it ends, of course, in a nuclear accident, or perhaps by design or by anger, and that's the fear. You know, that one little match could set this off, and we're still in the early stages of nuclear proliferation. But you see it happening now. You know, Pakistan is a very poor nation; it can barely feed itself, right? And they have atomic bombs, perhaps on the order of you know twenty to thirty atomic bombs, and that's not very comforting.
+And pretty soon, everyone's going to have their own personal bomb - a Scientology bomb or a Buddhist bomb - and where does it end? You know, it ends, of course, in a nuclear accident, or perhaps by design or by anger, and that's the fear. You know, that one little match could set this off, and we're still in the early stages of nuclear proliferation. But you see it happening now. You know, Pakistan is a very poor nation; it can barely feed itself, right? And they have atomic bombs, perhaps on the order of you know 20 to 30 atomic bombs, and that's not very comforting.
 
 [03:04:30] Art Bell:  
 Do you think, Doctor, that if an accident would occur, horrible as it would be, it would move the world toward a true comprehensive ban?

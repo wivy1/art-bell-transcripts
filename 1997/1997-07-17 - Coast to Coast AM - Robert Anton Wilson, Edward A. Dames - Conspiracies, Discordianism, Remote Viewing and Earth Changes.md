@@ -2137,7 +2137,7 @@ No, it's it doesn't have to be. It can be pressed into tablets or cakes or like 
 Yeah, burgers.
 
 [02:25:31] Ed Dames:  
-Yeah, you'll need about oh 10 or 15 grams of protein, which represents about eighty to ninety small chlorella pills, chlorella tabs.
+Yeah, you'll need about oh 10 or 15 grams of protein, which represents about 80 to 90 small chlorella pills, chlorella tabs.
 
 [02:25:46] Art Bell:  
 Great.

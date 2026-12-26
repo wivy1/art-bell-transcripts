@@ -385,7 +385,7 @@ Oh sure, yeah, yeah. It's censored, but yeah.
 It's incredible.
 
 [00:39:51] Bruce Goldberg:  
-Make something, sure. This is before she got her briefs, but the point here about dreams, what dreams are physiologically, the idea was idea was like real hard science, and what dreams are. When you have a dream, it doesn't matter what the theme is. The dream that you're having is actually a remnant of anywhere between thirty and fifty fragments of dreams. They really do mean nothing.
+Make something, sure. This is before she got her briefs, but the point here about dreams, what dreams are physiologically, the idea was idea was like real hard science, and what dreams are. When you have a dream, it doesn't matter what the theme is. The dream that you're having is actually a remnant of anywhere between 30 and 50 fragments of dreams. They really do mean nothing.
 
 Now, when they do actually come true, like a precognitive dream, or when you re-dream about a past experience that actually documents and lays out as a past life regression, that's fine. You're getting a nice scenario coming in. But most dreams are just absolute nothing. But you might say the mind doodling at night. They really don't mean- They're not necessarily the heart's want. I mean, I-
 
@@ -627,7 +627,7 @@ All right, we're almost out of time.
 [00:59:34] Bruce Goldberg:  
 Well, basically, Rod, the fact that you gave me a history of paranoid schizophrenia is a problem in the sense that the actual mechanisms of your brain's functioning with the dream is going to be a little bit distorted than others. 
 
-However, these dreams mean whatever they mean to you. Remember that these are fragments of thirty to fifty different dreams. It sounds like you're trying to make sense out of it, and what I'm saying is that enjoy the dream, or you'll go on with your life and don't put a lot of faith in it. All it is is just a dream.
+However, these dreams mean whatever they mean to you. Remember that these are fragments of 30 to 50 different dreams. It sounds like you're trying to make sense out of it, and what I'm saying is that enjoy the dream, or you'll go on with your life and don't put a lot of faith in it. All it is is just a dream.
 
 [01:00:05] Art Bell:  
 Fascinating. But you say paranoia, schizophrenia would modify the way.

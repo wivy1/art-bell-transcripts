@@ -2411,7 +2411,7 @@ My husband does not read, and he will not put the book down. That man has never 
 Well, I'm glad you're enjoying it.
 
 [02:47:59] Caller 21:  
-We really are. Now, I've got a problem. I have gone to at least fifty places to get credit. I have a bankruptcy on my credit.
+We really are. Now, I've got a problem. I have gone to at least 50 places to get credit. I have a bankruptcy on my credit.
 
 [02:48:11] Art Bell:  
 Uh huh.

@@ -1281,7 +1281,7 @@ And it mechanically seeks out these little beasties, and because they don't have
 Well, the important thing for people to understand is this is not future shock. This is not something. This is not science fiction or something we're imagining for the future. This is here now.
 
 [02:09:08] Richard C. Hoagland:  
-It is. It was. It was funded by DARPA, which is the Defense Advanced Research Projects Agency, which is a part of the DoD, the Department of Defense. It was tested by the Army a few months ago. It has not gone through FDA trials and certification, which is the huge barrier now to widespread use. It would. I mean, they're talking. We have what two million doses of this anthrax vaccine, which you could only get to a few people if there was a huge terrorist problem.
+It is. It was. It was funded by DARPA, which is the Defense Advanced Research Projects Agency, which is a part of the DoD, the Department of Defense. It was tested by the Army a few months ago. It has not gone through FDA trials and certification, which is the huge barrier now to widespread use. It would. I mean, they're talking. We have what 2 million doses of this anthrax vaccine, which you could only get to a few people if there was a huge terrorist problem.
 
 [02:09:38] Art Bell:  
 Right.

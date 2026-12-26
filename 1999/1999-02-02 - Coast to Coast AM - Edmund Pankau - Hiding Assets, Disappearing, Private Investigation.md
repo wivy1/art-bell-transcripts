@@ -1458,7 +1458,7 @@ Well, if you want to find me, one of the easiest ways is to go to my website, wh
 Oh, you should have told me that one earlier. We'll get a link up right away.
 
 [01:24:29] Edmund Pankau:  
-And you know, I answer about fifty or sixty emails a day, and you know, if I can help you with something specific like that, I'm more than happy to.
+And you know, I answer about 50 or 60 emails a day, and you know, if I can help you with something specific like that, I'm more than happy to.
 
 [01:24:40] Caller 9 (Joe):  
 Sir, I really appreciate your time.
@@ -3612,7 +3612,7 @@ Right, at AOL dot com.
 That's easy. All right.
 
 [02:58:14] Edmund Pankau:  
-And as I say, I get probably fifty to sixty emails a day. I can see I'm well over that already.
+And as I say, I get probably 50 to 60 emails a day. I can see I'm well over that already.
 
 [02:58:20] Art Bell:  
 That was yesterday.

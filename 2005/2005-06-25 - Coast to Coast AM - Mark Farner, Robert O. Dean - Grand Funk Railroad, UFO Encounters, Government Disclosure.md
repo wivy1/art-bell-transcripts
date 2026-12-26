@@ -125,7 +125,7 @@ And we have got well over 1,600 records in rotation.
 Yeah.
 
 [00:09:29] Art Bell:  
-You know, the average station has like forty or fifty records they play. Man, that's it.
+You know, the average station has like 40 or 50 records they play. Man, that's it.
 
 [00:09:33] Mark Farner:  
 I know.

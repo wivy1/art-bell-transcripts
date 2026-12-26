@@ -233,7 +233,7 @@ Well, we know reproducibly that this entire area has been the focus of a lot of 
 There, well, if that's the case, then an obvious search would be to look for commonality in these hotbed areas, some sort of commonality, any sort of commonality.
 
 [00:24:06] Colm Kelleher:  
-Yes, any kind of commonality. However, within these particular areas, the eyewitnesses that we've talked to, and we're really in one of these areas. We're talking about close to seventy to eighty incidents in a particular area. There is a huge spectrum of craft that are reported. Huge spectrum of experiences, and commonality is pretty low. So either we don't have enough data to actually generate patterns yet, or there's some interaction with the perception of the eyewitnesses,
+Yes, any kind of commonality. However, within these particular areas, the eyewitnesses that we've talked to, and we're really in one of these areas. We're talking about close to 70 to 80 incidents in a particular area. There is a huge spectrum of craft that are reported. Huge spectrum of experiences, and commonality is pretty low. So either we don't have enough data to actually generate patterns yet, or there's some interaction with the perception of the eyewitnesses,
 
 [00:24:50] Art Bell:  
 But still we do have specific areas where there's high activity and somewhere there if we dig deep enough there's got to be something common about them. I just don't see how else to go after this. I suppose if you could come up with that commonality then you could predict ultimately where such occurrences would be likely even if they hadn't occurred or been seen.

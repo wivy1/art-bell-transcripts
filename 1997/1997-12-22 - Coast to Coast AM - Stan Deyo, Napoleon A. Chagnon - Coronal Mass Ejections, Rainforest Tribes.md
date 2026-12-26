@@ -26,7 +26,7 @@ Well, we've had a quiet period of about 10 days, a relatively quiet period, and 
 That's right.
 
 [00:09:39] Stan Deyo:  
-On my site, we're linked into there, but also into the Lockheed missile data for that same satellite, which shows it in reverse and much bigger, and you can see rings, like probably thirty or forty rings around that eruption, which are light rings that formed on the plate of the satellite when the light image hit it, and this whole thing formed from whoa to go in about four hours when it zapped up.
+On my site, we're linked into there, but also into the Lockheed missile data for that same satellite, which shows it in reverse and much bigger, and you can see rings, like probably 30 or 40 rings around that eruption, which are light rings that formed on the plate of the satellite when the light image hit it, and this whole thing formed from whoa to go in about four hours when it zapped up.
 
 [00:10:04] Art Bell:  
 May I ask you, Stan? Is this? You said you used the word flare, and I'm not sure that I understand the distinction between a flare and ejecta. Is this a flare or is this ejecta, and what is the difference?

@@ -559,7 +559,7 @@ I got a written report not too long ago, and it is fascinating what they drew. I
 That's weird. I, of course, have had my own. I'm sure you've heard it if you're a listener to the show. But I've had my own sighting of a triangular object. It's the only thing I've ever seen, Peter. And it wasn't one of those things that you think you see. It was right above me. It was very real. It was very silent. It wasn't flying. It was floating, and it scared the you know what out of me.
 
 [00:38:00] Peter Davenport:  
-Yes. I have had those triangles reported to the hotline, probably from thirty or forty states. Some of the reports are just breathtaking. And we now have a number of written reports from people. We traditionally ask for a written report as a follow-up to the telephone report. Some people have been excellent about it. They have included drawings. They've included drawings from their children who saw it also, and it can no longer be denied, Art, that people are seeing the most incredible craft in the atmosphere above the United States of America.
+Yes. I have had those triangles reported to the hotline, probably from 30 or 40 states. Some of the reports are just breathtaking. And we now have a number of written reports from people. We traditionally ask for a written report as a follow-up to the telephone report. Some people have been excellent about it. They have included drawings. They've included drawings from their children who saw it also, and it can no longer be denied, Art, that people are seeing the most incredible craft in the atmosphere above the United States of America.
 
 [00:38:37] Art Bell:  
 Yes.

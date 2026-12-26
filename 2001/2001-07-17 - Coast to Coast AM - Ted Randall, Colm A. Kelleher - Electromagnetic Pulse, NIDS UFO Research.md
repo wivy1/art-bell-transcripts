@@ -1100,7 +1100,7 @@ In plain view.
 So, what did you all conclude?
 
 [01:28:47] Colm A. Kelleher:  
-We can- we had multiple scenarios where maybe somebody had crawled up an exact line with the telephone pole, so they were out of view to try to do this. But every scenario that we dreamed up was impossible because we had enough data from the video footage to rule out pretty well everything except something that was happening outside the visible range, and that's where we kept it because all of the other scenarios did not work. And that's one of between seventy and eighty separate incidents that happened on that ranch.
+We can- we had multiple scenarios where maybe somebody had crawled up an exact line with the telephone pole, so they were out of view to try to do this. But every scenario that we dreamed up was impossible because we had enough data from the video footage to rule out pretty well everything except something that was happening outside the visible range, and that's where we kept it because all of the other scenarios did not work. And that's one of between 70 and 80 separate incidents that happened on that ranch.
 
 [01:29:28] Art Bell:  
 Yeah, I was about to ask Colm any idea why this particular ranch, both before you took possession of it and after you did, was the focus of so much abnormal activity.
@@ -1118,7 +1118,7 @@ We went out to between half a mile to one mile, maybe a couple of miles, and man
 What is the present state at the ranch? Is this still going on?
 
 [01:31:17] Colm A. Kelleher:  
-There is activity still ongoing at the ranch. It's sporadic and it goes up and down, so it is completely unexpected. There are no patterns that we've been able to discern in terms of when we can predict where and when we can predict, but we do know that the if we take a look at between seventy and eighty separate incidents that have happened, the majority of the incidents that have happened are in the paranormal camp, and then there is a substantial minority where there is physical. It looks like nuts and bolts craft, and there's a variety of nuts and bolts craft have been observed by many people, including scientists, including other investigators, and including neighbors. So there's a whole bunch of different eyewitnesses that we can call on. And I've mentioned some of the incidents on previous shows with you, but they are pretty spectacular. But the bottom line is that none of them have been repeated.
+There is activity still ongoing at the ranch. It's sporadic and it goes up and down, so it is completely unexpected. There are no patterns that we've been able to discern in terms of when we can predict where and when we can predict, but we do know that the if we take a look at between 70 and 80 separate incidents that have happened, the majority of the incidents that have happened are in the paranormal camp, and then there is a substantial minority where there is physical. It looks like nuts and bolts craft, and there's a variety of nuts and bolts craft have been observed by many people, including scientists, including other investigators, and including neighbors. So there's a whole bunch of different eyewitnesses that we can call on. And I've mentioned some of the incidents on previous shows with you, but they are pretty spectacular. But the bottom line is that none of them have been repeated.
 
 [01:32:20] Art Bell:  
 Colm, how much reason would there be for people to take at least a percentage of UFO sightings and put them in the paranormal category?

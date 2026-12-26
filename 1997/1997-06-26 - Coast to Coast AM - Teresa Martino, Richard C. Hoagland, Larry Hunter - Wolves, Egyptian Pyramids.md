@@ -1148,7 +1148,7 @@ In Houston, Texas.
 Houston. All right. Good. Go ahead.
 
 [01:16:04] Caller 8 (Robert):  
-The thing is, is that we had this is back in 1968 to about 1975. We had this one highway we called the Highway Six, and when you were driving down there towards I-10 West, and you got off the freeway, and you went down this one one road. It was like a dark road back in 1968, and we were driving and we came across this one corner that my father was telling me that was called the Wolf Corner. Well, we stopped. We he parked his car and he would show us exactly what was out there, and there was everything from about thirty to thirty five dead shot wolves hanging upside down on the side of this one fence. Done. And it was dramatic. I mean, I just about fainted. I couldn't believe that there was so many wolves it was like out there in the wilderness, you know, on the side of the city of Houston.
+The thing is, is that we had this is back in 1968 to about 1975. We had this one highway we called the Highway Six, and when you were driving down there towards I-10 West, and you got off the freeway, and you went down this one one road. It was like a dark road back in 1968, and we were driving and we came across this one corner that my father was telling me that was called the Wolf Corner. Well, we stopped. We he parked his car and he would show us exactly what was out there, and there was everything from about 30 to 35 dead shot wolves hanging upside down on the side of this one fence. Done. And it was dramatic. I mean, I just about fainted. I couldn't believe that there was so many wolves it was like out there in the wilderness, you know, on the side of the city of Houston.
 
 [01:17:23] Art Bell:  
 Well, maybe.

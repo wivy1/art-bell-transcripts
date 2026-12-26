@@ -1524,7 +1524,7 @@ But these shadows can also be many different things. No single.
 No single thing. That's why you're getting all the variations of descriptions, and that's why the response of these beings, entities, and dimensional beings are different.
 
 [01:52:51] Art Bell:  
-Well, one night I had a Native American on Red Elk, and as an experiment, we asked people to draw precisely what it is that they see. And all I don't know. We came up with thirty or forty descriptions that people had drawn, and that we put on the website, and it took the man's breath away. I mean, he freaked out.
+Well, one night I had a Native American on Red Elk, and as an experiment, we asked people to draw precisely what it is that they see. And all I don't know. We came up with 30 or 40 descriptions that people had drawn, and that we put on the website, and it took the man's breath away. I mean, he freaked out.
 
 [01:53:09] Evelyn Paglini:  
 That's right.

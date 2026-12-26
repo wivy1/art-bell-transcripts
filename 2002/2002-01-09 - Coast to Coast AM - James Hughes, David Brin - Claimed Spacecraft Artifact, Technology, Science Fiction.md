@@ -427,7 +427,7 @@ Yeah, Florida Today is going to have to have a feature article, a feature,
 And they're going to have a picture of it.
 
 [00:25:36] James Hughes:  
-Well, they should because when they were at the house, they must have taken thirty or forty pictures.
+Well, they should because when they were at the house, they must have taken 30 or 40 pictures.
 
 [00:25:41] Art Bell:  
 Oh, well, so okay, it's going to be public. So, do you have any like pictures that you could send me on a computer that I could put up on a website?
@@ -1494,7 +1494,7 @@ Well, it's likely. It might look in my science fiction. I wear two hats when I t
 You don't believe that?
 
 [01:30:59] David Brin:  
-Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in 2 billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late-night talk radio host who taunts UFO aliens on the air.
+Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in 2 billion years that that means automatically that we're the first. But there are about 40 or 50 explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late-night talk radio host who taunts UFO aliens on the air.
 
 [01:31:54] Art Bell:  
 Oh, taunts them?

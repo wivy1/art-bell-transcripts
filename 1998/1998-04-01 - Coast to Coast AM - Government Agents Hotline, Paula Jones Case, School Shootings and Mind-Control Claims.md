@@ -1195,7 +1195,7 @@ Okay, because we brought in the middle of winter, we brought in a box full of ol
 Yeah.
 
 [01:11:37] Caller 12 (Trish):  
-And about two days after the box had been in the house, there were thirty or forty big fat flies flying around.
+And about two days after the box had been in the house, there were 30 or 40 big fat flies flying around.
 
 [01:11:43] Art Bell:  
 Yeah.

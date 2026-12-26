@@ -1415,7 +1415,7 @@ Okay.
 I was going to ask him if he is familiar with Billy Meier, and if so, if he's going to work Billy Meier into it, and also the Great Pyramids.
 
 [01:33:57] Bryce Zabel:  
-All right, let's take Billy Meier. I am familiar with Billy Meier, and our intent, I think, would be to try to let's face it, in the whole UFO literature, there's probably thirty or forty key player events that some of them hoaxes, some of them the real deal, some of them unknown, but all of them part of our literature. And Billy Meier happens to be one of them, and he will definitely be working when we get to that time. Of course, that also implies that we're going to broaden our or widen our net from the United States to the entire world, which is also part of our plan and success.
+All right, let's take Billy Meier. I am familiar with Billy Meier, and our intent, I think, would be to try to let's face it, in the whole UFO literature, there's probably 30 or 40 key player events that some of them hoaxes, some of them the real deal, some of them unknown, but all of them part of our literature. And Billy Meier happens to be one of them, and he will definitely be working when we get to that time. Of course, that also implies that we're going to broaden our or widen our net from the United States to the entire world, which is also part of our plan and success.
 
 [01:34:35] Art Bell:  
 Will you continue to brush up against the crop circle thing?

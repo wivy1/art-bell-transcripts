@@ -690,7 +690,7 @@ No, I didn't. I've seen UFOs in and around the Portland area before.
 So no big deal if one's out there. It's no big deal.
 
 [00:56:44] Caller 11:  
-Yeah, but you know, I've seen photographs of areas around Forest Grove where they had as many as thirty or forty UFOs in the sky.
+Yeah, but you know, I've seen photographs of areas around Forest Grove where they had as many as 30 or 40 UFOs in the sky.
 
 [00:56:54] Art Bell:  
 Well, I must say we're getting very blasé when notification of UFOs in the skies given, people don't go out take a look.

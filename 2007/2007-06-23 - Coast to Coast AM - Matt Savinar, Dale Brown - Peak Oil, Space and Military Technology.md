@@ -443,7 +443,7 @@ You mean like free energy?
 Yeah, yeah.
 
 [00:40:12] Matt Savinar:  
-I have done research. I had about thirty or forty back issues of Eugene Mallove's magazine.
+I have done research. I had about 30 or 40 back issues of Eugene Mallove's magazine.
 
 [00:40:20] Art Bell:  
 All right, next program, Matt. You and I are going to talk about that. We're out of time right now. It's been a spectacular hour. I don't know how to thank you except to say, as I just mentioned, we will have you back, and we'll have part two or three or whatever it is. Matt, thank you for being here.

@@ -1520,7 +1520,7 @@ Well, probably the closest experimental approach to that has been injecting the 
 And?
 
 [01:49:07] Dean Radin:  
-And they do. And what's interesting about that line of research, I think there've been something like forty or fifty experiments over the last two decades, all pretty much the same general idea. At a certain number of meditators in a vicinity that's filled with crime, the crime will go down if the meditators concentrate on peace.
+And they do. And what's interesting about that line of research, I think there've been something like 40 or 50 experiments over the last two decades, all pretty much the same general idea. At a certain number of meditators in a vicinity that's filled with crime, the crime will go down if the meditators concentrate on peace.
 
 [01:49:30] Art Bell:  
 Wow.

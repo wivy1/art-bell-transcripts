@@ -707,7 +707,7 @@ I haven't been to Giza, but I've been to Egypt. I spent a week, went down the Ni
 Oh yes, I'm sure.
 
 [01:09:45] Patrick Heron:  
-Absolutely amazing, and the technology and whatever tools they use to build these things are it's just mind blowing and mind boggling, and there's something else going on there. Now there are seventy or eighty pyramids in Egypt, I believe, and a lot of them are really shabby. None of them, none of them, compare with the Great Pyramid of Giza.
+Absolutely amazing, and the technology and whatever tools they use to build these things are it's just mind blowing and mind boggling, and there's something else going on there. Now there are 70 or 80 pyramids in Egypt, I believe, and a lot of them are really shabby. None of them, none of them, compare with the Great Pyramid of Giza.
 
 [01:10:06] Art Bell:  
 Yes, quite true.

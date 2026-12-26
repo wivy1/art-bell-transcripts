@@ -617,7 +617,7 @@ Well, I believe they are, and I believe that obviously they're the probably fine
 Yeah, it's like I'm feeling the other shoe is about to fall, and smallpox is well on its way. That's what it feels like when you watch the media.
 
 [01:05:11] Stephen Quayle:  
-Well, the smartest guys in the world out there, Colonel Byron Weeks. Some of the defense planners who have left the Pentagon, obviously retired, are saying that's exactly what they're getting us prepared for. And you know, there's been no smallpox vaccines given since about 1972-73. Right. Right. All of the current vaccine, which I believe is about eight million doses, are all pretty much scarfed up by the Defense Department. And the CDC will not allow any private citizen to be vaccinated with the current batch of smallpox vaccine.
+Well, the smartest guys in the world out there, Colonel Byron Weeks. Some of the defense planners who have left the Pentagon, obviously retired, are saying that's exactly what they're getting us prepared for. And you know, there's been no smallpox vaccines given since about 1972-73. Right. Right. All of the current vaccine, which I believe is about 8 million doses, are all pretty much scarfed up by the Defense Department. And the CDC will not allow any private citizen to be vaccinated with the current batch of smallpox vaccine.
 
 [01:05:46] Art Bell:  
 Why not?

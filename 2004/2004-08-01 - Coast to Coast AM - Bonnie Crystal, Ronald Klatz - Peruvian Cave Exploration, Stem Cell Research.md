@@ -1510,7 +1510,7 @@ We're going to have
 Are doing in research.
 
 [02:03:02] Ronald Klatz:  
-Fifty-two presentations, all by scientists from major universities around the world, and we're going to have 200 companies that are going to be showing their latest technologies. Everything from lasers to laboratory equipment to new pills and potions and lotions for eliminating wrinkles and making you look young and sexy and feeling young and sexy. I mean the whole nine yards, and it's a $19 deal, and they get my book for free, and they get a CD-ROM with all the copies of Anti-Aging Medical News, which is the official journal of the American Academy of Anti-Aging Medicine for the last seven years, and they get a bag full of goodies on top of it. How's that for a deal?
+52 presentations, all by scientists from major universities around the world, and we're going to have 200 companies that are going to be showing their latest technologies. Everything from lasers to laboratory equipment to new pills and potions and lotions for eliminating wrinkles and making you look young and sexy and feeling young and sexy. I mean the whole nine yards, and it's a $19 deal, and they get my book for free, and they get a CD-ROM with all the copies of Anti-Aging Medical News, which is the official journal of the American Academy of Anti-Aging Medicine for the last seven years, and they get a bag full of goodies on top of it. How's that for a deal?
 
 [02:03:47] Art Bell:  
 Pretty cool.
