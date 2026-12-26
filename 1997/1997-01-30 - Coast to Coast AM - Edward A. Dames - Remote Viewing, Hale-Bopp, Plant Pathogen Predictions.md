@@ -257,13 +257,19 @@ Quite easily, and we have what we term a deep mind probe for our advanced studen
 All right. Well, something you might want to look at. You heard the bulletin at the bottom of the hour about the FBI office in San Diego. A bomb exploded also Thursday outside a courthouse near San Francisco, blew out windows. It was the third such incident in less than a week. There are bombs beginning to go off all over the place.
 
 [00:33:38] Ed Dames:  
-We've had enough bombs. We worked the Unabomber case for the FBI, and we have two other individuals that we a project we call the other Unabomber. In fact, as I've mentioned before, the bureau has mixed and matched bombers in the Unabomber case. Kaczynski is one of three players, and it would be embarrassing for them to state that, of course. And they need they need some more evidence to to. I can't talk a lot about this. We we have a for the first time in history we have a hand receipt from the deputy director of the bureau for a Psi Tech work, but the bureau's loath to talk about their association with us, and it's a similar thing that we ran into in the military with along these lines. We're just a little bit tired of working bomb cases, and we're not going to do it.
+We've had enough bombs. We worked the Unabomber case for the FBI, and we have two other individuals that we a project we call the other Unabomber. In fact, as I've mentioned before, the bureau has mixed and matched bombers in the Unabomber case. Kaczynski is one of three players, and it would be embarrassing for them to state that, of course. And they need they need some more evidence to to. I can't talk a lot about this. We we have a for the first time in history we have a hand receipt from the deputy director of the bureau for a Psi Tech work, but the bureau's loath to talk about their association with us, and it's a similar thing that we ran into in the military with along these lines. We're just a little bit tired of working bomb cases, Art, and we're not going to do it.
 
 [00:34:25] Art Bell:  
 Really?
 
 [00:34:26] Ed Dames:  
-Yeah. A stolen a stolen nuclear weapon? Yes. Another. another bombs could go on forever, as well as missing persons. But it's better to train for our company to act as a cadre to train police forces and intelligence officials and intelligence teams to do this themselves, rather than Psi Tech capacity constrained as we are to attempt to solve all these problems. And as I'll mention later on in the program, there's a there's something else that the public will be able to bail itself up.
+Yeah.
+
+[00:34:27] Art Bell:  
+The-
+
+[00:34:27] Ed Dames:  
+A stolen, a stolen nuclear weapon? Yes. Or another- Bombs could go on forever, as well as missing persons. But it's better to train for our company to act as a cadre to train police forces and intelligence officials and intelligence teams to do this themselves, rather than Psi Tech capacity constrained as we are to attempt to solve all these problems. And as I'll mention later on in the program, there's a there's something else that the public will be able to avail itself of.
 
 [00:35:02] Art Bell:  
 What kind of targets do you like? What are your favorite kind of targets?

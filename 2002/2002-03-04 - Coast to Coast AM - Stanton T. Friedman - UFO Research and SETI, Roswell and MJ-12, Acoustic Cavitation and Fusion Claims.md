@@ -290,22 +290,34 @@ Dark matter, maybe, or something. Who knows? Okay,
 It's a mystery to pursue. But there's another area where the SETI specialists go astray. They act as if they know how aliens would behave and their motivation. Now, frankly, if you were looking for information about the motivation and behavior of earthlings, where would astronomers be on your list of specialties to go to? I mean, you've got psychiatrists, psychologists, social workers, nurses, doctors, lawyers.
 
 [00:33:18] Art Bell:  
-Yeah, but they're basing this on the fact that you know they're looking near the hydrogen frequency, so their thinking obviously revolves around the fact that beings like ourselves, with roughly the same stage of development, ah, would use the hydrogen frequency as a marker, and that was the psychology behind where they looked. Right.
+Yeah, but they're basing this on the fact that you know they're looking near the hydrogen frequency, so their thinking obviously revolves around the fact that beings like ourselves, with roughly the same stage of development, ah, would use the hydrogen frequency as a marker, and that was the psychology behind where they looked. Right?
 
 [00:33:42] Stanton T. Friedman:  
 Sure, but why would they land on the White House lawn? Does the President of the United States speak for 6 billion Earthlings?
 
 [00:33:48] Art Bell:  
-Okay, then how? Oh, all right. Then how about this one? If they're so damn advanced and they don't want us to be aware of the- of the surveillance going on.
+Well, okay, then how-
+
+[00:33:48] Stanton T. Friedman:  
+I think not.
+
+[00:33:49] Art Bell:  
+Oh, all right. Then how about this one? If they're so damn advanced and they don't want us to be aware of the-
+
+[00:33:56] Stanton T. Friedman:  
+I didn't say that.
+
+[00:33:56] Art Bell:  
+of the surveillance going on.
 
 [00:33:58] Stanton T. Friedman:  
 I didn't say that.
 
 [00:33:59] Art Bell:  
-Well, I know
+Well, I know.
 
 [00:34:00] Stanton T. Friedman:  
-We know we're here.
+They know we know we're here.
 
 [00:34:02] Art Bell:  
 Well,
@@ -326,10 +338,10 @@ Well, I'm just saying though that as you consider all these things, they do have
 How do we know they haven't? That's the first question.
 
 [00:34:43] Art Bell:  
-Well, of course we don't. That's a good point. I mean, we don't know, and it's not like our government tells us everything. We're just- See, Art.
+Well, of course we don't. That's a good point. I mean, we don't know, and it's not like our government tells us everything. We're just-
 
-[00:34:50] Stanton T. Friedman:  
-You mean they might hide stuff?
+[00:34:49] Stanton T. Friedman:  
+Gee, Art, you mean they might hide stuff?
 
 [00:34:52] Art Bell:  
 Well, you know, we're just finding out about this.

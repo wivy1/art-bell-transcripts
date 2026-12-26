@@ -2920,7 +2920,7 @@ Yeah, but otherwise, you hate my guts.
 [02:43:00] Caller 30 (Chuck):  
 No, I didn't say that.
 
-I love you, man. You know, in a special kind of way.
+I love you, man. You know, in a special kind of guy way.
 
 [02:43:05] Art Bell:  
 In a very special sort of way.
@@ -2929,10 +2929,10 @@ In a very special sort of way.
 Yeah. Listen.
 
 [02:43:08] Art Bell:  
-The way the way people love the IRS. Right.
+The way- the way people love the IRS.
 
 [02:43:11] Caller 30 (Chuck):  
-Yeah. Yeah. No, not not that not that quite that bad. Anyway. Now, Art, well, you've got to admit, we're living in a country that's become a bunch of barons and in upper nobility, and they don't answer to the law. And what the best example is what happened down there in Texas.
+Right. Yeah. Yeah. No, not not that not that quite that bad. Anyway. Now, Art, well, you've got to admit, we're living in a country that's become a bunch of barons and in upper nobility, and they don't answer to the law. And what the best example is what happened down there in Texas.
 
 [02:43:28] Art Bell:  
 How did the barons get there?

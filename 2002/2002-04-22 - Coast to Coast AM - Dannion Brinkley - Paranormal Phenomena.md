@@ -241,7 +241,13 @@ Exactly. It burned all the hair off my you know off my body. You know that story
 Yeah, actually, hair doesn't still does not grow on you, does it?
 
 [00:16:31] Dannion Brinkley:  
-Well, I have maybe, you know, in the last six years, I've grown a little hair, but I hadn't had hair on me for years and years and years. It burned all the follicles. It burnt, moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the, but only on a small patch on the side of my head, and then it burnt my beard. I had a little beard. It burnt the whole side of the beard off, and then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last 25 years of my life is I've learned to understand pain. If I was one who inflicted it, and it was the way, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse, I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was was the third near-death experience. So that's another story.
+Well, I have maybe, you know, in the last six years, I've grown a little hair, but I hadn't had hair on me for years and years and years. It burned all the follicles. It burnt, moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the, but only on a small patch on the side of my head, and then it burnt my beard. I had a little beard. It burnt the whole side of the beard off, and then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last 25 years of my life is I've learned to understand pain. If I was one who inflicted it, and it was the way, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse-
+
+[00:17:26] Art Bell:  
+Mm.
+
+[00:17:26] Dannion Brinkley:  
+I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was was the third near-death experience. So that's another story.
 
 [00:17:41] Art Bell:  
 That's another story. Let's say let's stay with this one for now. So

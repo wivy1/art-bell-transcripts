@@ -556,7 +556,13 @@ Head wounds. Again, that's a lot of relatives who are going to be requiring expl
 Well, now remember, this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
 
 [00:53:21] Art Bell:  
-So the people, the people who do these things are screened specially for this kind of work, which includes not specially-
+So the people, the people who do these things are screened specially for this kind of work, which includes not-
+
+[00:53:27] John Lear:  
+Very specially.
+
+[00:53:28] Art Bell:  
+Yeah.
 
 [00:53:28] John Lear:  
 But they also have other methods. They can go to the family and say, look, we're going to give you a you know a annual or monthly stipend, but this is you know national security and it's for God and country.

@@ -1048,25 +1048,37 @@ And I've got two questions for you.
 Fire away.
 
 [01:34:50] Caller 7 (William):  
-Okay. The first question is:
-
-[01:34:52] Caller 7 (William):  
-Do you possibly believe? Okay.
-
-[01:34:53] Caller 7 (William):  
-Now, this might sound a little crazy. That we might have actually been aliens at one time, that travelers and that actually landed on Earth, and that we adapted to Earth.
+Okay. The first question is: Do you possibly believe- Okay, now, this might sound a little crazy- that we might have actually been aliens at one time, that travelers and that actually landed on Earth, and that we adapted to Earth?
 
 [01:35:06] Art Bell:  
 In other words, are we the ancestors of what we consider ETs?
 
-[01:35:10] Kevin Randle:  
-Uh huh. Yeah.
+[01:35:09] Caller 7 (William):  
+Yes.
+
+[01:35:10] Art Bell:  
+Uh-huh.
+
+[01:35:11] Caller 7 (William):  
+Yeah.
 
 [01:35:11] Art Bell:  
-Kevin,
+Kevin?
 
 [01:35:12] Kevin Randle:  
-There have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing what the fossil record says. Yes, they do. It seems to be that there there is good solid evidence that we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series of events that are not ET driven.
+There have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing-
+
+[01:35:36] Art Bell:  
+Yeah.
+
+[01:35:36] Kevin Randle:  
+what the fossil record says. But it-
+
+[01:35:37] Art Bell:  
+Yes, they do.
+
+[01:35:38] Kevin Randle:  
+It seems to be that there, there is good solid evidence that we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series of events that are not ET driven.
 
 [01:36:03] Art Bell:  
 All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Randle. I'm Art Bell, and this is the CBC Radio

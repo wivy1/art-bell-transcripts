@@ -3309,16 +3309,22 @@ Ah, was that a slam?
 Ah, possibly. Possibly. Yeah.
 
 [02:47:46] Caller 33 (Tim):  
-You're evil. You're terrible. Ah, quick question. Ah, if a major event was to occur, ah, of you know, very newsworthy proportions, would you rather it be shortly before you went on the air, when you were on the air, or after you've gotten off the air and had most of the day to listen to it and form opinions about the event, okay?
+You're evil. You're terrible. Ah, quick question. Ah, if a major event was to occur, ah, of you know, very newsworthy proportions, would you rather it be shortly before you went on the air, when you were on the air, or after you've gotten off the air and had most of the day to listen to it and form opinions about the event?
 
 [02:48:10] Art Bell:  
-The answer, the answer is, it depends on the event.
+Okay. The answer, the answer is, it depends on the event.
 
 [02:48:13] Caller 33 (Tim):  
 It would depend.
 
 [02:48:14] Art Bell:  
-There are sometimes when events occur when I'm on the air that it's very exciting. The audience participates. I immediately get into it because we do live talk radio overnight, and we have reports here probably better than about anywhere else because we have all these people gathering information. Other kinds of things are horrible because you don't have information about them. You can't get information about them, and the minute it occurs, everybody runs away to television to try and figure out what's going on, and of course they're sitting there repeating usually senseless information over and over and over again because they don't know what's going on.
+There are some times when events occur when I'm on the air-
+
+[02:48:19] Caller 33 (Tim):  
+Mm-hmm.
+
+[02:48:20] Art Bell:  
+that it's very exciting. The audience participates. I immediately get into it because we do live talk radio overnight, and we have reports here probably better than about anywhere else because we have all these people gathering information. Other kinds of things are horrible because you don't have information about them. You can't get information about them, and the minute it occurs, everybody runs away to television to try and figure out what's going on, and of course they're sitting there repeating usually senseless information over and over and over again because they don't know what's going on.
 
 [02:48:57] Caller 33 (Tim):  
 Right.

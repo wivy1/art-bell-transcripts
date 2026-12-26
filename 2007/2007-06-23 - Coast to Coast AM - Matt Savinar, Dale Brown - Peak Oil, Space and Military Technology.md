@@ -734,7 +734,13 @@ That I think that's the most. That's what I'm really focusing on in my next seri
 Right, but that's almost a conventional war. And as you point out, we had the time to set up a massive sort of conventional war. But you know, the threats we're going to face in the future are not going to allow us that kind of luxury of set up time, are they?
 
 [01:38:07] Dale Brown:  
-Absolutely. So they will not, and and and that's what the U.S. military needs to adapt. Everybody criticized Donald Rumsfeld for the whole concept of transformation. Donald Rumsfeld was twenty years ahead of his time. He was the one who realized that the that the that the military, the post 1991 military, can't operate in today's world. It's too it's too slow. It's too cumbersome. It it it's too expensive. It's too lumbering. It can't do the job. And we saw after 9/11, we saw just an inkling of what of what a transformed military could be can do in Afghanistan in 2001 and the early parts of 2002. We actually had just 500 special operations forces operating inside Afghanistan that that were responsible for the beginning of the end of the Taliban.
+Absolutely. So they will not, and and and that's what the U.S. military needs to adapt. Everybody criticized Donald Rumsfeld for the whole concept of transformation. Donald Rumsfeld was twenty years ahead of his time. He was the one who realized that the that the that the military, the post 1991 military, can't operate in today's world. It's too it's too slow. It's too cumbersome. It it it's too expensive. It's too lumbering. It can't do the job. And we saw after 9/11, we saw just an inkling of what, of what a transformed military-
+
+[01:38:59] Art Bell:  
+Could be.
+
+[01:38:59] Dale Brown:  
+can do in Afghanistan in 2001 and the early parts of 2002. We actually had just 500 special operations forces operating inside Afghanistan that that were responsible for the beginning of the end of the Taliban.
 
 [01:39:20] Art Bell:  
 That's right. They were fast and they kicked butt.

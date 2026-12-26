@@ -863,13 +863,13 @@ Well, I'm sure there are some people, Katharina, who listen to this and think, "
 [01:12:56] Katharina Wilson:  
 Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I don't. You know, I would feel a little sad for somebody that would want that would really want this in their life.
 
-It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the biggest event that that humankind has ever had to look at.
+It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the biggest event that that humankind has ever had to look at. And-
 
 [01:13:40] Art Bell:  
-But you're you're not thoroughly convinced, are you, that it's real, or are you? I don't -
+But you're, you're not thoroughly convinced, are you, that it's real, or are you? I don't wan-
 
 [01:13:45] Katharina Wilson:  
-I am. I'm thoroughly convinced that it's real. Yes, this is 100% real to me.
+I am. I'm thoroughly convinced that it's real. Yes. And this is 100% real to me.
 
 [01:13:50] Art Bell:  
 Well, a little while ago you said you would hold your mind open.

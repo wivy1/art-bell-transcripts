@@ -1220,7 +1220,13 @@ Oh yeah, and of course, going all the way back to the infamous one about good ol
 Wait a minute, you mean he's not?
 
 [01:25:52] Richard Roeper:  
-I don't think so. Although I'd like to believe that you could pay an extra five bucks in Disneyland and maybe see Walt frozen, but he's actually, I believe, buried out in California. But the Disney company, has been the subject of so many urban legends and rumors, and some of them are internet based. For example, you often hear about the Disney company offering free vacations to the first 1,000 people who respond to an email, or $500 vouchers, et cetera, et cetera, and they're usually signed by a supposed Walt Disney Junior, Walt's son. Well, there is no Walt Disney Junior. There's a Roy Disney Junior, but of course he would be Roy's son, not Walt's son, and he was Walt's nephew. Probably more interesting and fascinating, and also more based in truth, are are some of the urban legends surrounding subliminal images in Disney films.
+I don't think so. Although I'd like to believe that you could pay an extra five bucks in Disneyland and maybe see Walt frozen, but he's actually, I believe, buried out in California. But the Disney company, has been the subject of so many urban legends and rumors, and some of them are internet based. For example, you often hear about the Disney company offering free vacations to the first 1,000 people who respond to an email, or $500 vouchers, et cetera, et cetera, and they're usually signed by a supposed Walt Disney Junior, Walt's son. Well, there is no Walt Disney Junior. There's a Roy Disney Junior, but of course he would be Roy's son, not Walt's son.
+
+[01:26:33] Art Bell:  
+I see.
+
+[01:26:33] Richard Roeper:  
+And he was Walt's nephew. Probably more interesting and fascinating, and also more based in truth, Art, are, are some of the urban legends surrounding subliminal images in Disney films.
 
 [01:26:45] Art Bell:  
 Oh yes,

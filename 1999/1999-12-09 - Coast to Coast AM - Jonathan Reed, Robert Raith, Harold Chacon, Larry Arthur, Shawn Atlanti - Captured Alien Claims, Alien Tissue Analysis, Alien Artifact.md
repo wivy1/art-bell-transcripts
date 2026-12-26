@@ -3197,7 +3197,7 @@ Manuscripts had been lost.
 Absolutely.
 
 [03:29:09] Robert Raith:  
-That man was put through absolute hell.
+I mean, that man was put through absolute hell.
 
 [03:29:11] Art Bell:  
 Oh, absolutely.
@@ -3206,7 +3206,7 @@ Oh, absolutely.
 And he has been so supportive to our cause.
 
 [03:29:15] Art Bell:  
-His house, his house, by the way, has almost burned down. I mean, he's had he's been terrorized. No question about it. And I know that to be a fact. He's a good friend. West of the Rockies, You're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
+His house, his house, by the way, has almost burned down. I mean, he's had he's been terrorized. No question about it. And I know that to be a fact. Whit's a good friend. West of the Rockies, you're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
 
 [03:29:30] Caller 9:  
 Hello, Art Bell.

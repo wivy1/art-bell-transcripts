@@ -1025,28 +1025,55 @@ Yes. We're going to do some grid engineering. We're going to reenact an ancient 
 Okay. West of the Rockies, you're on the air with Moira Timms.
 
 [01:36:03] Caller 6:  
-Hi. Ah, yes. Your guest had mentioned a Graham Hancock's book, Fingerprints of the Gods. Yes. And in that, he had mentioned, or actually, he gave a date. I believe it was
+Hi. Ah, yes. Your guest had mentioned a Graham Hancock's book, Fingerprints of the Gods. Yes. And in that, he had mentioned, or actually, he gave a date. I believe it was 2012?
 
 [01:36:17] Art Bell:  
-2012\. Yes.
+Yes.
 
-[01:36:17] Caller 6:  
-December, sometime in December. Well, you had had art a interview with Richard Hoagland, and he had said that he had gotten together with Graham Hancock and come to the conclusion that the date was inaccurate.
+[01:36:18] Caller 6:  
+December, sometime in December. Well, you had had, Art, a interview with Richard Hoagland, and he had said that he had gotten together with Graham Hancock and come to the conclusion that the date was inaccurate.
 
 [01:36:29] Art Bell:  
 By about six years, I think.
 
 [01:36:31] Caller 6:  
-Yeah, spring of '97, I believe. Right. Which is right around the time when Hale-Bopp is supposed to come around. Right again, April 1st. Yeah. Now, your guest had mentioned Your guest had mentioned that. Where was I going with this? I'm sorry. No, that's right.
+Yeah, spring of '97, I believe.
+
+[01:36:33] Art Bell:  
+Right.
+
+[01:36:34] Caller 6:  
+Which is right around the time when Hale-Bopp is supposed to come around.
+
+[01:36:37] Art Bell:  
+Right again, April 1st.
+
+[01:36:39] Caller 6:  
+Yeah. Now, your guest had mentioned- Your guest had mentioned that- Where was I going with this? I'm sorry.
+
+[01:36:51] Art Bell:  
+No, that's all right.
 
 [01:36:52] Moira Timms:  
-Just that the idea of 2012 was a consistent idea to all the civilizations of the ancient world. They did not have the Gregorian calendar, and so Mayan shamans that are very active right now give the year 2012 as the date. It was a consistent date for many of the ancient cultures. They all agreed on that. So I don't think it's for a Western student to invalidate that. You know. So there's something going on. It will be a culmination of the whole thing, and the way the prophecy goes is everything will be complete around the year 2000. And the way the Maya tell it is the additional years until 2012. They call that the beak of time. It's a sorting out period.
+Could I just address that? The idea of 2012 was a consistent idea to all the civilizations of the ancient world. They did not have the Gregorian calendar, and so Mayan shamans that are very active right now give the year 2012 as the date. It was a consistent date for many of the ancient cultures. They all agreed on that. So I don't think it's for a Western student to invalidate that. You know. So there's something going on. It will be a culmination of the whole thing, and the way the prophecy goes is everything will be complete around the year 2000. And the way the Maya tell it is the additional years until 2012. They call that the beak of time. It's a sorting out period.
 
 [01:37:33] Caller 6:  
-Well, could could this comment, in fact, be the like what the Sumerians had mentioned a long time ago, Nebru?
+Well, could, could this comet, in fact, be the- like what the Sumerians had mentioned a long time ago, Nibiru?
 
 [01:37:39] Art Bell:  
-Well, I think that if you'll recall, we've had recent guests that have called called it the harbinger. I had Zecharia Sitchin on, and he called it the harbinger, like a precursor. Yes, yes, uh huh. You may have missed that show. Would you care to comment on that, Moira? I had Zecharia Sitchin on.
+Well, I think that if you'll recall, we've had recent guests that have called called it the harbinger. I had Zecharia Sitchin on, and he called it the harbinger.
+
+[01:37:52] Caller 6:  
+Like a precursor, I guess?
+
+[01:37:53] Art Bell:  
+Yes, yes, uh-huh.
+
+[01:37:55] Caller 6:  
+Hmm.
+
+[01:37:56] Art Bell:  
+You may have missed that show. Would you care to comment on that, Moira? I had Zecharia Sitchin on.
 
 [01:38:02] Moira Timms:  
 Yes, this is possible. I think it's still the outcome is still uncertain. There have been a lot of conferences in various parts of the world on cometary collisions. It's definitely something that people have been giving attention to, and they've even been trying to get a government program together to deflect any vectors that would come too close within the Earth's orbit. So, you know, it remains to be seen what scientists had to tell us about it. But mythically, it's arriving at the right time to have some impact upon the Earth. Whether that's psychological or physical, I couldn't say.

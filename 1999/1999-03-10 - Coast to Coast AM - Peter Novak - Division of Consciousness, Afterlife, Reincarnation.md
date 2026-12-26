@@ -2024,7 +2024,7 @@ I just want to thank you. I've been listening to your show, and it's confirmed a
 [02:31:37] Art Bell:  
 In what, in what area?
 
-[02:31:37] Caller 20 (Drew):  
+[02:31:39] Caller 20 (Drew):  
 Just in everything, just in morals of society and stuff like that, and a lot. I'm really nervous right now. I'm sorry.
 
 [02:31:47] Art Bell:  
