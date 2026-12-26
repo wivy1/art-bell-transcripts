@@ -134,7 +134,7 @@ Ah, no one first, just the area code number.
 Correct, and it would re-connect you to another number.
 
 [00:25:57] Art Bell:  
-Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T.
+Cool, really cool. I don't know why people think it's cool to cheat phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T.
 
 [00:26:12] John Draper:  
 Yeah.
@@ -239,10 +239,16 @@ They use two tones out of six.
 So you began to get very interested, I presume, in, I mean, the word is hacking, in in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
 
 [00:29:10] John Draper:  
-Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I have that many people that I do
+Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I-
+
+[00:29:37] Art Bell:  
+In other words-
+
+[00:29:37] John Draper:  
+...have that many people that I knew that were long distance.
 
 [00:29:39] Art Bell:  
-The long distance. Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling them.
+Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling them.
 
 [00:29:47] John Draper:  
 Correct. So after I've talked just about everything I needed to say to all my long distance friends, which really wasn't that much, I focused a lot of my efforts on understanding the internal codes used by the operators.
@@ -521,22 +527,28 @@ Yes that's precisely it and
 I'm sure that's what your attorney told you
 
 [00:39:12] John Draper:  
-Yeah
+Yeah, of course.
 
 [00:39:13] Art Bell:  
-I mean it's very hard to sue a public person that is sue the
+I mean it's very hard to sue a public person.
+
+[00:39:16] John Draper:  
+Oh, right.
+
+[00:39:16] Art Bell:  
+Or that is, to sue somebody for slandering-
 
 [00:39:18] John Draper:  
-Same way as Henry this is the funny part my intention of course was not to sue my intention was just investigate possibilities at this point
+But here's- this is the funny part. My intention, of course, was not to sue. My intention was just investigate the possibilities at this point.
 
 [00:39:26] Art Bell:  
 Sure
 
 [00:39:27] John Draper:  
-Maybe
+Well, in my investigation-
 
 [00:39:28] Art Bell:  
-Scare scare the hell out of the guy in me
+Maybe scare- scare the hell out of the guy in me
 
 [00:39:30] John Draper:  
 Yeah in my investigation the hacker found out that I was talking about him to my attorney and got very mad and he started to monitor my mail more and he discovered through listening and reading my mail that I was in the process interviewing for jobs, found out about it, and contact these potential employers that not hire me.
@@ -1990,7 +2002,25 @@ Let's move on.
 That is indeed the classic line. I do not recall that.
 
 [01:30:27] Caller 2 (Steve):  
-Here's one. Here's one that I know you have to respond to. This is actually I don't have to respond to anything, Mr. Go Ahead. Use me. Yeah, go ahead.
+Here's one. Here's one that I know you have to respond to, and this is-
+
+[01:30:31] John Draper:  
+Actually, I don't have to respond to anything, Mr.-
+
+[01:30:33] Art Bell:  
+That's true.
+
+[01:30:33] John Draper:  
+Go ahead.
+
+[01:30:33] Caller 2 (Steve):  
+Excuse me.
+
+[01:30:34] Art Bell:  
+Yeah, go ahead.
+
+[01:30:34] Caller 2 (Steve):  
+Excuse me.
 
 [01:30:35] Art Bell:  
 That's
@@ -2392,10 +2422,10 @@ Art.
 Yes, sir.
 
 [01:43:59] Caller 5:  
-I had a couple comments for you too. I don't know if you know this, but you can still do some pretty strange tests with the phone company, and the S Blue Box can still do. Wait
+I had a couple comments for you too. I don't know if you know this, but you can still do some pretty strange stuff with the phone company, and yes, Blue Boxes still do w-
 
 [01:44:07] Art Bell:  
-A minute. We don't. We don't really want to promote the idea of doing that, do we, Captain?
+Yeah, wait a minute, wa- We don't. We don't really want to promote the idea of doing that, do we, Captain?
 
 [01:44:14] John Draper:  
 Yeah. But like like he points out, like I always keep pointing out to those people that email me, you know, I get a lot of email.
@@ -2416,7 +2446,13 @@ Oh yeah.
 Well, the old the old sidebar doesn't- crossbar doesn't work anymore, but there is a way to do it.
 
 [01:44:35] Art Bell:  
-All right. Well, I'm going to read through it. Oh, sure there is. Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a form response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
+All right. Well, I'm going to leave... right there.
+
+[01:44:36] John Draper:  
+Oh, I'm sure there is.
+
+[01:44:38] Art Bell:  
+Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a form response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
 
 [01:44:51] John Draper:  
 Oh no.
@@ -2566,13 +2602,46 @@ I suppose it would, but we are getting to the age where a lot of mass storage-tr
 Yeah, and the superfast computer he was talking about would probably make it almost feasible to pack shorter key sizes of PGP.
 
 [01:50:51] Art Bell:  
-All right, east of the Rockies, you're on the air with Captain Crunch. Hello. Good morning. Good morning. Where are you? Nashville, Tennessee. Yes, sir. Captain Crunch, sir.
+All right, east of the Rockies, you're on the air with Captain Crunch. Hello.
 
-[01:51:00] Caller 8:  
-Yes. Do you like Howard Stern? Howard Stern. Have you ever heard of Howard Stern, Captain? I've heard reports about it.
+[01:50:55] Caller 8:  
+Good morning.
 
-[01:51:12] Art Bell:  
-Good or bad? Both. Anyhow, welcome,
+[01:50:56] Art Bell:  
+Good morning. Where are you?
+
+[01:50:57] Caller 8:  
+Nashville, Tennessee.
+
+[01:50:58] Art Bell:  
+Yes, sir.
+
+[01:50:59] Caller 8:  
+Captain Crunch, sir.
+
+[01:51:00] John Draper:  
+Yes.
+
+[01:51:01] Caller 8:  
+Do you like Howard Stern?
+
+[01:51:03] John Draper:  
+Howard Stern?
+
+[01:51:06] Art Bell:  
+Have you ever heard of Howard Stern, Captain?
+
+[01:51:08] John Draper:  
+I've heard reports about it.
+
+[01:51:12] Caller 8:  
+Good or bad?
+
+[01:51:14] John Draper:  
+Both.
+
+[01:51:15] Art Bell:  
+Anyhow, well, call-
 
 [01:51:16] Caller 8:  
 Captain.
@@ -2686,7 +2755,13 @@ Exactly.
 And are they? You know, I mean, is any self-respecting terrorist going to go out there and use the telephone to brag about something that he's going to blow up?
 
 [01:54:35] Art Bell:  
-No, but he sure as hell- he sure as hell might use PGP on the internet to coordinate the thing with his buddies. I mean, let's lay it out here. Possibility. Yeah, yeah, it sure is. Well, think about that one, Captain. East of the Rockies, you're on the air with Captain Crunch. Where are you, please?
+No, but he sure as hell- he sure as hell might use PGP on the internet to coordinate the thing with his buddies. I mean, let's lay it out here.
+
+[01:54:42] John Draper:  
+That's a big possibility.
+
+[01:54:44] Art Bell:  
+Yeah, yeah, it sure is. Well, think about that one, Captain. East of the Rockies, you're on the air with Captain Crunch. Where are you, please?
 
 [01:54:51] Caller 10:  
 Calling from Galveston, Texas.
@@ -3865,10 +3940,22 @@ Well, I was kind of curious. I had a couple questions, but the first one was som
 Yeah,
 
 [02:30:24] Caller 24:  
-And that they'll begin to tape at certain words. No, I think that was already brought up earlier.
+And that they'll begin to tape at certain words.
+
+[02:30:27] Art Bell:  
+No, I think-
+
+[02:30:27] John Draper:  
+That was already brought up earlier.
 
 [02:30:29] Art Bell:  
-Yeah, and it absolutely must exist because they've got the SETI project. They can look at billions of frequencies, so you can be damn sure they've got something that can listen.
+Yeah,
+
+[02:30:29] Caller 24:  
+Oh, was it?
+
+[02:30:30] Art Bell:  
+And it absolutely must exist because they've got the SETI project. They can look at billions of frequencies, so you can be damn sure they've got something that can listen.
 
 [02:30:37] John Draper:  
 Well, it's certainly possible to do.
@@ -4540,13 +4627,19 @@ Yeah, Captain Crunch.
 Yeah.
 
 [02:48:24] Caller 31 (the Economist):  
-Forget about the- This is four hundred eight. The Economist. Forget about the commercial or forget about the phone company. What's about what about the commercial applications in terms of bypass systems, i.e. ISDN. Okay. I that's a
+Forget about the- This is four hundred eight. The Economist. Forget about the commercial or forget about the phone company. What's about what about the commercial applications in terms of bypass systems, i.e. ISDN?
 
-[02:48:41] Art Bell:  
-Subject we haven't even touched. Well, here's something I'd
+[02:48:40] Art Bell:  
+Okay. I- That's a subject we haven't even touched. ISDN.
 
 [02:48:43] John Draper:  
-Like to say about that. All all those manufacturers of ISDN equipment out there, or any other kind of network connection out there, we've got to come up with a standard connection, and it's got to have to be everywhere in order for it to really work right.
+Well, here's something I'd like to say about that.
+
+[02:48:45] Art Bell:  
+All right.
+
+[02:48:46] John Draper:  
+And all those manufacturers of ISDN equipment out there, or any other kind of network connection out there, we've got to come up with a standard connection, and it's got to have to be everywhere in order for it to really work right.
 
 [02:49:01] Art Bell:  
 Boy, do I agree.
@@ -4726,7 +4819,13 @@ Yeah,
 Really?
 
 [02:55:37] John Draper:  
-Yeah, actually, Kevin Mitnick did it. It's called social engineering. Talking to the right kind of people, convincing the person at the other end of the telephone that you are who you are, not who you are, but are somebody else. In other words, social engineering. You know, calling the switching office and say, "Hey, I got a box on this phone line. Do you have the phone number?" Say, "Let me go check."
+Yeah, actually, Kevin Mitnick did it. It's called social engineering. Talking to the right kind of people, convincing the person at the other end of the telephone that you are who you are, not who you are, but are somebody else.
+
+[02:55:52] Art Bell:  
+Huh?
+
+[02:55:52] John Draper:  
+In other words, social engineering. You know, calling the switching office and say, "Hey, I got a box on this phone line. Do you have the phone number?" Say, "Let me go check."
 
 [02:56:01] Unknown Speaker 10:  
 Ah.
@@ -4869,12 +4968,12 @@ Thank you. Oklahoma City here.
 Yes, sir.
 
 [03:02:46] Caller 37:  
-About 30 years ago, I had a problem with the phone company with the telephone call that took place on an
+About 30 years ago, I had a problem with the phone company with the telephone call that took place on an old rotary phone.
 
-[03:02:53] Art Bell:  
-Old rotary phone.
+[03:02:54] Art Bell:  
+Wow.
 
-[03:02:54] Caller 37:  
+[03:02:55] Caller 37:  
 I had called my wife, and the phone-they never picked it up off the cradle, but the line opened up, and I was able to hear everything that was going on inside the house. And I listened long enough until I finally, you know, I hung up and called back and could tell them what was being said. And my question is about the phone company's ability to say just to eavesdrop-
 
 [03:03:16] Art Bell:  
