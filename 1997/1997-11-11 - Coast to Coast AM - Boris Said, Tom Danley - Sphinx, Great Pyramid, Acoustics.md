@@ -71,7 +71,7 @@ Well, the technique that we used requires a fairly intense sound field. You can 
 And of what frequency? Of any frequency, or of a lower frequency?
 
 [00:08:18] Tom Danley:  
-Well, in the film that you saw, we were using a high frequency, around twenty-two kilohertz or twenty-two thousand vibrations a second.
+Well, in the film that you saw, we were using a high frequency, around 22 kilohertz or 22,000 vibrations a second.
 
 [00:08:29] Art Bell:  
 Oh, that would be very painful to the human ear, wouldn't it?

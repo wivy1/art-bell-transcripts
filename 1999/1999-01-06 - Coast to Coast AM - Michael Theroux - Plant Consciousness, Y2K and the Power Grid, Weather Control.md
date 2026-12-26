@@ -1537,7 +1537,7 @@ Yeah, that's a good question. I, you know, I don't think that the HAARP Project,
 Important qualification.
 
 [02:05:38] Michael Theroux:  
-Yeah, I haven't been there. They do have an open house every year, so people can go through and look. But you know, when you're looking at that and you look at the technology and you say, well, yeah, that makes sense if you have a background in radio engineering, it makes a lot of sense. They're transmitting between two and ten megacycles. The their you know output power right now is only 360 kilowatts.
+Yeah, I haven't been there. They do have an open house every year, so people can go through and look. But you know, when you're looking at that and you look at the technology and you say, well, yeah, that makes sense if you have a background in radio engineering, it makes a lot of sense. They're transmitting between 2 and 10 megacycles. The their you know output power right now is only 360 kilowatts.
 
 [02:06:04] Art Bell:  
 I know. As a matter of fact, they had hams monitoring the output of HAARP, and I heard HAARP. I monitored, yeah, here at my house. And frankly, it was a kind of a puny little signal.
