@@ -1109,7 +1109,7 @@ I recall yes,
 And it was so. And I actually was at a friend of mine's house when I had this vision, and my friend Julia who's standing there saying, "Oh my God!" and she saw it too. She saw the two of us actually saw what looked like a huge blue man with these multiple arms that was holding. It was basically Shiva. It looked to me like the god Shiva, and was holding what looked like missiles and a trident and all these things and he said now is the beginning now the needles of Shiva are unleashed and Julie was English she's going oh my God is I'm seeing this blue man in front of me and it was the night before the attack on the Afghanistan supposedly chemical weapons factory and a number of things happened number one this is when Osama bin Laden said we're going to get the United States I want volunteers for the Al Qaeda network and it really started to bloom then and he got a hundred thousand Afghanis to then join the Al Qaeda network to you know start training to go after the Great Satan the second one is is that two cruise missiles were used one of them hit the factory the other one went off course if you'll remember and actually landed in Pakistan
 
 [01:15:43] Art Bell:  
-Yes
+Yes.
 
 [01:15:43] Sean David Morton:  
 And the Pakistanis were jumping up and down. I mean, they had this, you know, this cruise missile saying, "This is truly a gift from Allah," because now they had one of our most advanced missiles. To, you know, it's basically like Roswell for them. It's like Roswell in 1947, because UFO falls out of the sky.
@@ -1346,16 +1346,22 @@ Sneezing.
 It's getting.
 
 [01:36:41] Art Bell:  
-Let me tell you something though, on the side of those who might be doing this, assuming that their motives are good motives, with vaccines, Sean, I forget what the county is, but if you vaccinate, you know, a million people for almost anything, two or ten or a hundred are going to have nasty side effects, or some are even going to die. Or die, yeah. But on balance, they consider it to be still a better thing to do than not.
+Let me tell you something though, on the side of those who might be doing this, assuming that their motives are good motives, with vaccines, Sean, I forget what the county is, but if you vaccinate, you know, a million people for almost anything, two or ten or a hundred are going to have nasty side effects, or some are even going to die.
+
+[01:37:04] Sean David Morton:  
+Or die, yeah.
+
+[01:37:04] Art Bell:  
+But on balance, they consider it to be still a better thing to do than not.
 
 [01:37:11] Sean David Morton:  
-An acceptable loss. That
+An acceptable loss.
 
 [01:37:12] Art Bell:  
-Well, it's hard to talk about that, but yes.
+That- well, it's hard to talk about that, but yes.
 
 [01:37:14] Sean David Morton:  
-The only other thing I can think of also is that the HAARP. One of the things the HAARP project is used for is to harden layers in the upper atmosphere. That there's a series of these antenna farms all across the planet, and they know that the sun is going through this bizarre 1,500-year cycle, where
+The only other thing I can think of also is that the HAARP- One of the things the HAARP project is used for is to harden layers in the upper atmosphere. That there's a series of these antenna farms all across the planet, and they know that the sun is going through this bizarre 1,500-year cycle, where-
 
 [01:37:30] Art Bell:  
 Would you like to speak a bit about that? I mean, our sun is going totally crackers right now, and I'm convinced that almost every aspect of our life is affected by it.

@@ -311,25 +311,19 @@ You can see that barrier on my website, which is at http://. There's no www here
 Oh boy
 
 [00:35:31] Scott Portzline:  
-Of the use of the spent fuel pool and if you detonated a truck bomb from that site of sufficient size you would have a terrible catastrophe
+Of the use of the spent fuel pool and if you detonated a truck bomb from that site, of sufficient size, you would have a terrible catastrophe.
 
 [00:35:43] Art Bell:  
-What would you have
+What would you have?
 
 [00:35:45] Scott Portzline:  
-Well you would have tons of spent fuel literally boiling the water dry and then releasing radioactivity into the air that would all take place within a few hours if not immediately depending on what is that fuel?
+Well, you would have tons of spent fuel literally boiling the water dry and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on the-
 
-[00:36:01] Art Bell:  
-Is that plutonium?
+[00:36:00] Art Bell:  
+What is that fuel? Is that plutonium?
 
 [00:36:03] Scott Portzline:  
-Oh, well, there be some plutonium there. At that point, you have more than 240 nuclear elements. So you go right down the list: strontium, plutonium, uranium, krypton, xenon, and
-
-[00:36:17] Art Bell:  
-And
-
-[00:36:17] Scott Portzline:  
-You know 240.
+Oh, well, there'd be some plutonium there. At that point, you have more than 240 nuclear elements. So you go right down the list: strontium, plutonium, uranium, krypton, xenon, and, and, you know, 240.
 
 [00:36:18] Art Bell:  
 So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
@@ -881,21 +875,34 @@ Stainless steel?
 Yeah, that's what I said. Stainless steel, it's carbon steel. All right, and and what about the other very important point, and that is the emergency backup valves were shut, turned off. Well, you don't do, and also there's also,
 
 [01:18:30] Caller 6 (Lenny):  
-No, no, sir. They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared
+No, no, sir. They have four injection tanks full of borated water that gravity feed. Once it reaches a certain point, it would have flooded, which it did. It's the core temperature, and we're talking on the fuel bundles of each individual rod, they're 13 foot long, and they're like 12 foot by 12 foot. I mean, 12 inches squared, each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
 
-[01:18:54] Caller 6 (Lenny):  
-Each bundle. Okay, what happened was the core temperature for the uranium pellets, which is ceramic uranium pellets, inside a little bundle about the size of a pencil, and there's like 130 some of these in each bundle. What happened was the cladding, the outside metal that holds these little pellets together, melted.
+[01:19:15] Art Bell:  
+Right.
 
-Right. That's what I've been talking about. Yeah, and I agree with that. All right, then where is it you disagree? I disagree about the plant being unsafe. They really are. There was
+[01:19:15] Scott Portzline:  
+That's what- that's what I've been talking about.
+
+[01:19:16] Art Bell:  
+That's what he said.
+
+[01:19:17] Caller 6 (Lenny):  
+Yeah, and I agree with that.
+
+[01:19:19] Art Bell:  
+All right, then where is it you disagree?
+
+[01:19:21] Caller 6 (Lenny):  
+I disagree about the plant being unsafe. They really are-
 
 [01:19:27] Scott Portzline:  
-An accident. It was unsafe.
+There was an accident. It was unsafe.
 
 [01:19:30] Caller 6 (Lenny):  
-Here, I mean, I heard about this plot, you know,
+But here, I mean, I heard about this plot, you know, and a cult down the street. That's all bull.
 
-[01:19:33] Scott Portzline:  
-And a cult down the street. That's all bull. You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to Dawson County detectives. They all are incredulous.
+[01:19:36] Scott Portzline:  
+You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to Dawson County detectives. They all are incredulous.
 
 [01:19:47] Caller 6 (Lenny):  
 I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He didn't believe it when he should have.

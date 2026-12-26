@@ -335,31 +335,49 @@ Well, I mean, look, from the mainstream perspective. I mean, forget artifacts, f
 Yes.
 
 [00:17:38] Richard C. Hoagland:  
-And as Carl used to say, if that can be confirmed, when you look at the night sky, it means the galaxy is filled
+And as Carl used to say, if that can be confirmed, when you look at the night sky, it means the galaxy is filled-
 
 [00:17:44] Art Bell:  
-Teeming with life. With life. Yes, no question about it.
+Teeming with life.
+
+[00:17:44] Richard C. Hoagland:  
+With life.
+
+[00:17:45] Art Bell:  
+Yes. Yes, no question about it. So-
 
 [00:17:47] Richard C. Hoagland:  
-So and it has to run the gamut. This could not be the only place where you and I are having this kind of conversation in the universe if that were proven to be correct. So yes, confirming even microbes is a major theological event, as you know. That was our conversation in Wisconsin, but we're thinking right years beyond microbes, and we have data. I mean, one of the ironies is, as I'm sitting watching the coverage, I'm doing some work on some of the face images from Mars Surveyor.
+And it has to run the gamut. This could not be the only place where you and I are having this kind of conversation in the universe if that were proven to be correct. So yes, confirming even microbes is a major theological event, as you know. That was our conversation in Wisconsin, but we're thinking light-years beyond microbes, and we have data. I mean, one of the ironies is, as I'm sitting watching the coverage, I'm doing some work on some of the face images from Mars Surveyor.
 
 [00:18:17] Art Bell:  
-Yes,
+Yes.
 
 [00:18:18] Richard C. Hoagland:  
-And I have got an image art that's going to absolutely knock your socks off. There is an unequivocal ancient eroded
+And I have got an image, Art, that's going to absolutely knock your socks off. There is an unequivocal, ancient, eroded-
 
 [00:18:27] Art Bell:  
-Yes
+Yes?
 
 [00:18:28] Richard C. Hoagland:  
-Building complex, and when I put it up on the web and point you to it, you will absolutely 100% say, Dick, that is a building, a ruined building, and it's right next to the face. It's right on the eastern side at the base of the face platform.
+Building complex. And when I put it up on the web and point you to it, you will absolutely 100% say, "Dick, that is a building, a ruined building." And it's right next to the face. It's right on the eastern side at the base of the face platform.
 
 [00:18:47] Art Bell:  
-Are you happy with where they landed, Richard? Or would you rather have them?
+Are you happy with where they landed, Richard?
+
+[00:18:49] Richard C. Hoagland:  
+No.
+
+[00:18:49] Art Bell:  
+Or would you rather have them-
+
+[00:18:50] Richard C. Hoagland:  
+No.
+
+[00:18:50] Art Bell:  
+No.
 
 [00:18:51] Richard C. Hoagland:  
-No, no. No, because at best we're going to get environmental data. You know, I mean, if we have the serendipity of you know coming across or you know a ruined you know Martian trailer sticking out of the mud, that would be amazing.
+No, because at best we're going to get environmental data. You know, I mean, if we have the serendipity of you know coming across or you know a ruined you know Martian trailer sticking out of the mud, that would be amazing.
 
 [00:19:06] Art Bell:  
 All right, look,
@@ -806,13 +824,13 @@ Yeah. Right. Anyway, yeah, that was that was. I would rather have heard more of 
 Well, let's try you out since you're here.
 
 [00:37:23] Caller 6:  
-Okay. Nothing. Just I think it's pretty neat about what is going on at Mars, and you know I just don't understand why it seems like so many people are afraid if they do find you know that there's life or whatever you know I think you know so many people think that's gonna
+Okay. Nothing. Just I think it's pretty neat about what is going on at Mars, and, you know, I just don't understand why it seems like so many people are afraid if they do find, you know, that there's life or whatever. You know, I think, you know, so many people think that's gonna, you know, cause-
 
 [00:37:38] Art Bell:  
 It won't, it won't bother you a bit, huh?
 
 [00:37:40] Caller 6:  
-Yeah well I mean I think people are so worried about like you know whatever religious rift that's going to cause but I mean you know I mean that just you know for people to limit like whatever is
+Yeah, well, I mean, I think people are so worried about, like, you know, whatever religious rift that's going to cause. But I mean, you know, I mean, that just- you know, for people to limit, like, whatever is, you know-
 
 [00:37:52] Art Bell:  
 Well, are you a religious person?
@@ -821,10 +839,16 @@ Well, are you a religious person?
 No, not really.
 
 [00:37:55] Art Bell:  
-You're not? Well, that's probably why, that's why it won't bother you.
+You're not?
+
+[00:37:55] Caller 6:  
+You know, I have- I have my beliefs.
+
+[00:37:56] Art Bell:  
+Well, that's probably why, that's why it won't bother you.
 
 [00:37:59] Caller 6:  
-Right exactly but I'm just saying I mean you know whatever I mean you know people whatever their God is is supposed to be you know so all powerful well I would think that would encompass, like, you know, infinity and the whole universe instead of, like, you know, just pinpoint it down to here and being so protective of it, you know?
+Right, exactly. But I'm just saying, I mean, you know, whatever- I mean, you know, people, whatever their God is, is supposed to be, you know, so all-powerful. Well, I would think that would encompass, like, you know, infinity and the whole universe instead of, like, you know, just pinpoint it down to here and being so protective of it, you know?
 
 [00:38:18] Art Bell:  
 That would be my point of view. I would not be morally, religiously, faith-challenged if I heard there was life on Mars. But there is a big but here. I'm going to tell you just as I've told many others, I get thousands, probably hundreds of thousands of emails. And there are a lot of people, I can assure you, that would be very disturbed if it turns out there was life on Mars.
@@ -2267,19 +2291,40 @@ They're all available if you don't mind my plug.
 Not at all.
 
 [01:35:01] Leland Gregory:  
-At realwacky dot com, R E A L, realwacky dot com. You can get the audio CDs that you're hearing now, the video "Stupid Crooks Caught on Tape," my new book "Hey Idiot," and lots of other stuff at realwacky dot com or you can call toll free at 1-866-754-8273 that's 1-866-754-TAPE
+At realwacky dot com, R E A L, realwacky dot com. You can get the audio CDs that you're hearing now, the video "Stupid Crooks Caught on Tape," my new book "Hey Idiot," and lots of other stuff at realwacky dot com, or you can call toll free at 1-866-754-8273. That's 1-866-754-TAPE.
 
 [01:35:33] Art Bell:  
-Some some of these some of these are so funny I remember the one that absolutely killed me I guess we'll play it later I think
+Some- some of these, some of these are so funny. I remember the one that absolutely killed me. I guess we'll play it later.
 
 [01:35:44] Leland Gregory:  
-I know which one you're talking about
+Right, I think I know which one you're talking about.
 
 [01:35:45] Art Bell:  
-I know that you do it's the gag one the guy's gagged and he's calling nine one one and that is in my estimation the single funniest nine one one call ever made now it could be that there's better but I haven't heard I mean, that one's pretty darn good.
+I know that you do. It's the-
+
+[01:35:46] Leland Gregory:  
+Yeah.
+
+[01:35:47] Art Bell:  
+It's the gag one. The guy's gagged, and he's calling nine one one.
+
+[01:35:51] Leland Gregory:  
+Right.
+
+[01:35:51] Art Bell:  
+And that is, in my estimation, the single funniest nine one one call ever made. Now, it could be that there's better, but I haven't heard it. I mean, that one's a top-
+
+[01:36:00] Leland Gregory:  
+That one's pretty darn good, yeah.
 
 [01:36:01] Art Bell:  
-We'll get to that, folks. Hang in there. All right, what have we got coming up?
+We'll get to that, folks. Hang in there.
+
+[01:36:02] Leland Gregory:  
+Okay.
+
+[01:36:03] Art Bell:  
+All right, what have we got coming up?
 
 [01:36:04] Leland Gregory:  
 Let's see. Okay, speaking of itching, this is another traffic stop, and the man is arrested for public drunkenness, and is giving a being given a field sobriety test and a questionnaire. But he has a problem with a part of his body that's itching and keeps asking for help.
@@ -3940,25 +3985,25 @@ Right.
 But once you get past wacky 911, what's your next favorite?
 
 [02:32:22] Leland Gregory:  
-Well, my next favorite is the stupid crooks caught on tape video. It's just it's very funny. It's an hour video of actual. I mean, there's no reenactments. It's all actual dashcam and security camera footage of stupid criminals getting caught doing stupid things. It's very funny and
+Well, my next favorite is the stupid crooks caught on tape video. It's just- it's very funny. It's an hour video of actual- I mean, there's no reenactments. It's all actual dashcam and security camera footage of stupid criminals getting caught doing stupid things. It's very funny and very embarrassing.
 
 [02:32:42] Art Bell:  
-Very. Do you have fun putting them together?
+Do you have- do you have fun putting them together?
 
 [02:32:44] Leland Gregory:  
-Oh yeah, it was a blast. I mean, it's so fun because I get to sit in the edit booth and listen to the editor laugh. So it's fun to see the material. New people seeing the material because I like you said I've seen it so much I'm jaded, but then when I get to see it through someone else's eyes it's like, oh, okay, yeah, that is funny
+Oh yeah, it was a blast. I mean, it's so fun because I get to sit in the edit booth and listen to the editor laugh. So it's fun to see the material. New people seeing the material, because I, like you said, I've seen it so much I'm jaded. But then, but then when I get to see it through someone else's eyes, it's like, "Oh, okay, yeah, that is funny."
 
 [02:33:05] Art Bell:  
-Exactly
+Exactly.
 
 [02:33:06] Leland Gregory:  
-So
+You know, so-
 
 [02:33:07] Art Bell:  
-All right name a track here on yeah
+All right, name a track here on-
 
 [02:33:09] Leland Gregory:  
-Growing in my mouth this took place here in Nashville Tennessee and it is track six
+Yeah, "Growing in My Mouth." This took place here in Nashville, Tennessee, and it is track six.
 
 [02:33:15] Art Bell:  
 Six, huh? And this again is a call to nine one one.
@@ -4036,10 +4081,10 @@ Have you looked in the mirror?
 I'm afraid to.
 
 [02:35:11] Leland Gregory:  
-That ending's classic. I'm afraid to.
+That ending is classic. "I'm afraid to."
 
 [02:35:12] Art Bell:  
-Yeah, I like that.
+"I'm afraid to." Yeah, I like that.
 
 [02:35:16] Art Bell:  
 Oh, geez. You know, do you ever get to follow up and find out, for example, what the hell he was talking about?

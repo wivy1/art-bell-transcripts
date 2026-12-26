@@ -519,31 +519,61 @@ No, I have not.
 But there was a disease that began killing horses, and the farmer, as the caller just said, infected the lungs of the horses. It dissolved them, Ken. Dissolved them, and the farmer caught the same disease and was killed by it.
 
 [00:20:53] Ken Goddard:  
-Yeah,
+Yeah.
 
 [00:20:54] Art Bell:  
-And
+And-
 
 [00:20:54] Ken Goddard:  
-There's crossover. That's one of the things that is going to happen every now and then, and it's is it
+There's crossover. That's one of the things that is going to happen every now and then, and it's-
 
 [00:20:59] Art Bell:  
-Going to happen more and more now? Lately, the CDC seems to be saying, time and time again. If you listen to them carefully, look out. We're setting ourselves up. Something's coming. In other words, a new disease, new virus, new something. We're setting ourselves up for it. I think that's just
+Is it going to happen more and more? Now, lately, the CDC seems to be saying, time and time again, if you listen to them carefully, "Look out. We're setting ourselves up. Something's coming." In other words, a new disease, new virus, new something. We're setting ourselves up for it.
 
 [00:21:17] Ken Goddard:  
-Predictable from the standpoint of the way history has worked. These things erupt; they occur, and every now and then, they're going to occur in a fairly devastating manner. You know, we've got a lot of skills, a lot of capabilities to contain these things, and CDC is clearly one of them. How we use it, how thoughtful we are, but you get into things like the HIV or the Ebola, and how you deal with a quarantine This, this, this is population dynamics.
+I think that's just predictable from the standpoint of the way history has worked. These things erupt; they occur, and every now and then, they're going to occur in a fairly devastating manner. You know, we've got a lot of skills, a lot of capabilities to contain these things, and CDC is clearly one of them. How we use it, how thoughtful we are, but you get into things like the HIV or the Ebola, and how you deal with a quarantine situation. This, this, this is population dynamics.
 
 [00:21:49] Art Bell:  
-Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. He talked about it the other day. They knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
+Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz-banger. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up, in other words?
+
+[00:22:21] Ken Goddard:  
+Sure, of course, they're- I mean, they're a biological entity. Of course.
+
+[00:22:25] Art Bell:  
+As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. He talked about it the other day.
+
+[00:22:31] Ken Goddard:  
+Mm-hmm.
+
+[00:22:32] Art Bell:  
+They knew exactly where these biological, chemical facilities were in Iraq.
+
+[00:22:38] Ken Goddard:  
+Mm-hmm.
+
+[00:22:39] Art Bell:  
+And they came to the- they came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
 
 [00:23:13] Ken Goddard:  
 Was. Yes, probably knowing some of the lethal types of disease vectors they had, the anthrax and things like
 
 [00:23:20] Art Bell:  
-That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay? A couple million people in Phoenix. Yeah. Now, now it's a couple of million people. Same same decision. It's
+That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay?
+
+[00:23:30] Ken Goddard:  
+Mm.
+
+[00:23:30] Art Bell:  
+A couple million people in Phoenix.
+
+[00:23:32] Ken Goddard:  
+Yeah.
+
+[00:23:33] Art Bell:  
+Now, now it's a couple of million people. Same, same decision?
 
 [00:23:38] Ken Goddard:  
-It's a decision. Do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
+It's a- it's a decision. Do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
 
 [00:23:59] Art Bell:  
 Well,
@@ -1274,24 +1304,61 @@ Ding dong, Mr. Bell. This is Pete in Portland.
 Hello, Pete.
 
 [00:51:48] Caller 12 (Pete):  
-Yes. Ken.
+Yes. Ken?
 
-Yes. You from physics? You remember conservation laws, like conservation of angular momentum. Oh yes, I remember all that. Things like that. Well, doesn't? Correct me if I'm wrong. Aren't new conservation laws, the virtual ones, being discovered for the soft sciences, such as well in biology, the conservation of genetic information? The thing that causes a DNA molecule to try to get longer, but also shut genes it doesn't any longer need. This is part of the. Trains copies and so forth. Yeah, this is part of the intriguing part. That
+[00:51:50] Ken Goddard:  
+Yes.
 
-[00:52:25] Ken Goddard:  
-My sense is, the more I've learned about DNA, the more in wonder you become. intriguing. I mean, the word "elegant" is the only word that really comes to mind as
+[00:51:51] Caller 12 (Pete):  
+You, from physics, you remember conservation laws, like conservation of angular momentum?
 
-[00:52:39] Caller 12 (Pete):  
-People try to adjust this. Elegant. That's a good word. Now let me put something to you. There are three basic strategies that we see in the gross level for conservation of genetic information. One of them is niche overwhelm that plants do. They spread their genetic material over acres. They try to command the resources, grow as fast as they can, put every other type of genetic information in the shade. We emulate that in agriculture. We slash and burn, and we plant what we want in the new acres and the sterilized acres. All right, listen to both of you. This is a good call.
+[00:51:57] Ken Goddard:  
+Oh yes, I remember all that.
 
-[00:53:12] Art Bell:  
-Hold on, both of you. We're going to take a break and must here at the bottom of the hour, and I'll hold both of you over. If that caller is that agreeable to you, oh
+[00:52:00] Caller 12 (Pete):  
+Things like that.
+
+[00:52:01] Ken Goddard:  
+Uh-huh.
+
+[00:52:01] Caller 12 (Pete):  
+Well, doesn't- correct me if I'm wrong. Aren't new conservation laws, the virtual ones, being discovered for the soft sciences, such as well in biology, the conservation of genetic information? The thing that causes a DNA molecule to try to get longer, but also shut genes it doesn't any longer need, or-
+
+[00:52:21] Ken Goddard:  
+This is part of the-
+
+[00:52:21] Caller 12 (Pete):  
+Extraneous copies and so forth?
+
+[00:52:23] Ken Goddard:  
+Yeah, this is part of the intriguing part, that my sense is, the more I've learned about DNA, the more in wonder you become.
+
+[00:52:30] Caller 12 (Pete):  
+Mm-hmm.
+
+[00:52:32] Ken Goddard:  
+It's such an intriguing- I mean, the word "elegant" is the only word that really comes to mind as people try to adjust this.
+
+[00:52:39] Art Bell:  
+Elegant. That's a good word.
+
+[00:52:40] Caller 12 (Pete):  
+Yeah. Now let me put something to you. There are three basic strategies that we see in the gross level for conservation of genetic information. One of them is niche overwhelm that plants do. They spread their genetic material over acres.
+
+[00:52:56] Ken Goddard:  
+Mm-hmm.
+
+[00:52:57] Caller 12 (Pete):  
+They try to command the resources, grow as fast as they can, put every other type of genetic information in the shade. We emulate that in agriculture. We slash and burn, and we plant what we want in the new acres and the sterilized acres.
+
+[00:53:10] Art Bell:  
+All right, listen, to both of you, this is a good call. Hold on, both of you. We're going to take a break and must here at the bottom of the hour, and I'll hold both of you over. If that- caller, is that agreeable to you?
 
 [00:53:21] Caller 12 (Pete):  
-You betcha.
+Oh, you betcha.
 
 [00:53:21] Art Bell:  
-All right, good. Stay right there, and we'll be right back. We're talking about viruses, nature and man, what we're doing on the planet, and all the rest of that with Ken Goddard, who's the director of the National Fish and Wildlife Forensic Lab up in Oregon. Be right
+All right, good. Stay right there, and we'll be right back. We're talking about viruses, nature and man, what we're doing on the planet, and all the rest of that with Ken Goddard, who's the director of the National Fish and Wildlife Forensic Lab up in Oregon. Be right back.
 
 [01:02:34] Art Bell:  
 Ken Goddard is the director of the Fish and National Fish and Wildlife Forensics Lab up in Ashland, Oregon. He is our guest, and here he is again. And here is Pete. Pete Portland. Thank you for holding on. You're back on the air.
@@ -1462,25 +1529,43 @@ Oh, okay. The we have 220 special agents out there throughout the United States.
 All right, that's a big percentage. East of the Rockies, you're on the air with Ken Goddard. Where are you, please?
 
 [01:11:16] Caller 15:  
-I'm in Minnesota. All right. I was wondering if Mr. Goddard could tell me anything about whirling disease, and also with the fish, with the yeah, with the trout, and also what are the chances of it making it over here to Minnesota? I can't hang out too long. I got to go, so I'll just all right.
+I'm in Minnesota.
 
-[01:11:34] Caller 15:  
-Listen on the radio, thanks.
+[01:11:17] Art Bell:  
+All right.
+
+[01:11:18] Caller 15:  
+I was wondering if Mr. Goddard could tell me anything about whirling disease, and also-
+
+[01:11:25] Ken Goddard:  
+With the fish?
+
+[01:11:26] Caller 15:  
+With the- yeah, with the trout, and also what are the chances of it making it over here to Minnesota? I can't hang out too long. I got to go, so I'll just-
+
+[01:11:34] Art Bell:  
+All right. Listen on the radio, thank you.
 
 [01:11:34] Ken Goddard:  
-Yeah, I'm not a fisheries biologist. I don't know the nature of the vector involved. Whirling? I'm not want to answer that. Madison Health Lab would be one.
+Yeah, I'm not a fisheries biologist. I don't know the nature of the vector involved.
+
+[01:11:42] Art Bell:  
+Whirling? I've never-
+
+[01:11:43] Ken Goddard:  
+I'm not one to answer that. Madison Health Lab would be one.
 
 [01:11:46] Art Bell:  
-Do you know what it is? I've never even heard of whirling disease. It's
+Do you know what it is? I've never even heard of whirling disease.
 
 [01:11:49] Ken Goddard:  
-If my memory serves me, I hate to do this on the air because I'm not sure I'm right. I believe it's with the balance of the fish that it'll maintain itself, so
+It's- if my memory serves me, I hate to do this on the air because I'm not sure I'm right. I believe it's with the balance of the fish, not being able to maintain itself.
 
 [01:12:01] Art Bell:  
-They start whirling around
+So they start whirling around and-
 
 [01:12:02] Ken Goddard:  
-And yeah, spinning. But that's been a long time since I've read about it. There's got to be somebody out there who knows about it.
+Yeah, spinning. But that's been a long time since I've read about it. There's got to be somebody out there who knows about it.
 
 [01:12:08] Art Bell:  
 Another interesting thing that I've heard recently, Ken, for what it's worth, is that fish that are normally in the South Atlantic, you know, the Caribbean and down in the warmer waters, are massively showing up in the colder waters to the north, and nobody can figure out why.

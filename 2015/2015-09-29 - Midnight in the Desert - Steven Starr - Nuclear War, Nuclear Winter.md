@@ -698,22 +698,22 @@ Okay. Well, maybe some people might resent that, but you know, it's always out o
 Well, I understand you're not really commenting on politics, but hasn't Fukushima essentially done the job for you and stopped it?
 
 [01:29:25] Steven Starr:  
-You mean
+You mean-
 
 [01:29:26] Art Bell:  
 New plants?
 
 [01:29:28] Steven Starr:  
-Well, I think what's happened is that you know nuclear power is just it's not economical. It's you know even gas-fired plants that they're building are more efficient and they make more money basically. So they these older plants they're starting to shut them down. I think the industry is dying. They keep trying to come up with new designs to convince everybody that it's
+Well, I think what's happened is that, you know, nuclear power is just- it's not economical. It's, you know, even gas-fired plants that they're building are more efficient, and they make more money, basically. So they- these older plants, they're starting to shut them down. I think the industry is dying. They keep trying to come up with new designs to convince everybody that it's-
 
 [01:29:51] Art Bell:  
-Safe. Safe. Are you there, professor? I think we just lost him. Oh,
+Safe. Safe. Are you there, professor? I think we just lost him.
 
 [01:30:00] Steven Starr:  
-I'm sorry. That was my fault.
+Oh, I'm sorry. That was my fault. Can you hear me now?
 
 [01:30:01] Art Bell:  
-Can you hear me now? You are there. Okay. Let me use the opportunity to throw a question at you that has come in on the computer as well. Charles says, "How many nuclear weapons are there in outer space?"
+Oh, you are there. Okay. Let me use the opportunity to throw a question at you that has come in on the computer as well. Charles says, "How many nuclear weapons are there in outer space?"
 
 [01:30:18] Steven Starr:  
 Well, if there are any, nobody admits to it. Huh. But you know, that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
@@ -938,13 +938,25 @@ Yes. Good evening. Great subject. Long-time listener to you. Very interesting su
 Good question. Good, very good question.
 
 [01:54:17] Steven Starr:  
-Yes, you know it's interesting. I knew one of the guys. His name was Colonel Valery Yarynich. I wrote an article with him and worked together with him. He actually helped design that. It went into operation around 1985, and Valery passed away a couple years ago. But he had told me that as far as he knew, it was still an operation. It's called perimeter, or the dead hand is a nickname. It's called the dead hand, which, as your caller suggests, is designed in the event that there's a decapitating first strike. There's a surprise attack that kills everybody in Moscow and prevents them from issuing a launch order. There's a command module that's about 60 miles away from Moscow. That there's a couple of guys or officers that sit there. And Colonel Uranich wrote about this in his book. He said there's a couple criteria that has to be done. There has to first there has to be an early warning from the National Command Authority that an attack is imminent. Then there has to be a complete loss of communication. And they have a lot of redundant. They have radio. They have satellite. They have fiber optic. All sorts of. They've never ever. He told me in the history of their strategic rocket forces lost communication with the you know this but so they would lose communication and then almost simultaneously they would have they have nuclear detonation detectors that are optic and seismic and radiological and if all these criteria are met in a you know very precise time frame that you know corresponds with the warning of attack then they launch they're called emergency communication rockets these rockets when they after they take off they broadcast a signal that overrides all human interference it just automatically launches any surviving nuclear forces
+Yes.
+
+[01:54:17] Art Bell:  
+Professor?
+
+[01:54:18] Steven Starr:  
+You know, it's interesting. I knew one of the guys. His name was Colonel Valery Yarynich. I wrote an article with him and worked together with him. He actually helped design that. It went into operation around 1985, and Valery passed away a couple years ago. But he had told me that as far as he knew, it was still in operation. It's called Perimeter, or the Dead Hand is a nickname. It's called the Dead Hand, which, as your caller suggests, is designed in the event that there's a decapitating first strike. There's a surprise attack that kills-
+
+[01:54:53] Art Bell:  
+Yes.
+
+[01:54:53] Steven Starr:  
+Everybody in Moscow and prevents them from issuing a launch order. There's a command module that's about 60 miles away from Moscow. That there's a couple of guys or officers that sit there. And Colonel Yarynich wrote about this in his book. He said there's a couple criteria that has to be done. There has to first there has to be an early warning from the National Command Authority that an attack is imminent. Then there has to be a complete loss of communication. And they have a lot of redundant- they have radio. They have satellite. They have fiber optic, all sorts of- they've never, ever, he told me, in the history of their strategic rocket forces, lost communication with the, you know, this. But so they would lose communication, and then almost simultaneously they would have- they have nuclear detonation detectors that are optic and seismic and radiological. And if all these criteria are met in a, you know, very precise time frame that, you know, corresponds with the warning of attack, then they launch- they're called emergency communication rockets. These rockets, when they- after they take off, they broadcast a signal that overrides all human interference. It just automatically launches any surviving nuclear forces.
 
 [01:56:06] Art Bell:  
-Gee good thing nothing can go wrong with that
+Gee, good thing nothing can go wrong with that.
 
 [01:56:09] Steven Starr:  
-Yeah, well I never found it very reassuring you know from a military standpoint, they said, "Well, this is good because it prevents us from launching on warning on just electronic signals if it's a false warning of attack." But you know, I always wondered what would happen if when something went wrong with one of the rods. Just the fact that that means that there has to be radio signals or frequencies that can be broadcast that can launch nuclear weapons. That I don't find that reassuring.
+Yeah, well, I never found it very reassuring. You know, from a military standpoint, they said, "Well, this is good because it prevents us from launching on warning on just electronic signals if it's a false warning of attack." But you know, I always wondered what would happen if when something went wrong with one of the rods. Just the fact that that means that there has to be radio signals or frequencies that can be broadcast that can launch nuclear weapons. That I don't find that reassuring.
 
 [01:56:40] Art Bell:  
 Nor do I. On my first-time caller line, you are on the air.
@@ -962,10 +974,10 @@ KI4LWA, and I've listened to you for over 10 years. And the reason I know is I j
 Well, if ten meters ever comes back, I'll be there. Do you have a question for my guest?
 
 [01:57:18] Caller 3 (Howard):  
-Yes, sir, I do. Good evening, Steven. Love the conversation, Art. It's one of those that's just so deep; it's hard to know where to start swimming. But I guess what came to I've got I got a quick comment, a question, and a comment. My question, Steven, is with all the I just think the Middle East is still the probably the place this stuff might happen. But with the portable suitcase nukes, different things like that. If you think there's ever been a detonation that we haven't heard about, and the tactical nukes, all that stuff is probably over in that theater. And what, how many of those you think are out there rolling around and possibly could go off? And then my hope is art for the world is that maybe if we can last a few more years, that that the particle beam weapons and that's what I think might be in space. Honestly, is like that video the space shuttle when that thing shot up and the
+Yes, sir, I do. Good evening, Steven. Love the conversation, Art. It's one of those that's just so deep; it's hard to know where to start swimming. But I guess what came to I've got I got a quick comment, a question, and a comment. My question, Steven, is with all the I just think the Middle East is still the probably the place this stuff might happen. But with the portable suitcase nukes, different things like that, if you think there's ever been a detonation that we haven't heard about? And the tactical nukes, all that stuff is probably over in that theater. And what, how many of those you think are out there rolling around and possibly could go off? And then my hope is, Art, for the world is that maybe if we can last a few more years, that, that the particle beam weapons, and that's what I think might be in space, honestly, is like that video, the space shuttle, when that thing shot up and the-
 
 [01:58:07] Art Bell:  
-Yes
+Yes.
 
 [01:58:08] Caller 3 (Howard):  
 There was too. So I'm hoping that our technology will make these things obsolete someday. But that's it. Thanks so much. I love your show and I'm glad you're back.
@@ -980,7 +992,19 @@ Well, you know, there was a what came to mind was When it's believed that South 
 Oh yes,
 
 [01:58:34] Steven Starr:  
-And they tested them over, I guess, in the Atlantic with the help of Israel. And you know, the only way to detect something like that was with a satellite, and because people aren't going to see that, I guess your guest may be referring more to a detonation that took place that you know that were there would be visible destruction. You know, I'm getting pretty cynical about almost all the news and things that we hear now because I honestly think we get so much propaganda that's rather than facts. Agree. A lot of the facts are being omitted, but you know, there's a lot of technical capability out there to register radioactivity. There's, and that even goes along with, say, trying to clandestinely manufacture nuclear weapons. They can. It's amazing what they can detect in the atmosphere of radio nuclides if somebody's got sensitive equipment. So I've always thought that you know, there's enough, even though a lot of these scientists are linked to the government. The government might tell them don't release any information. There's still people that have equipment that monitor that. I honestly think if there was a nuclear detonation, you would be able to detect it from atmospheric radiation as well as the site. You know, that enormous explosion they just had in Tianjin, in China.
+And they tested them over, I guess, in the Atlantic with the help of Israel. And you know, the only way to detect something like that was with a satellite, and because people aren't going to see that, I guess your guest may be referring more to a detonation that took place that you know that were there would be visible destruction. You know, I'm getting pretty cynical about almost all the news and things that we hear now because I honestly think we get so much propaganda that's-
+
+[01:59:05] Art Bell:  
+I agree.
+
+[01:59:05] Steven Starr:  
+Rather than facts.
+
+[01:59:06] Art Bell:  
+Agree.
+
+[01:59:06] Steven Starr:  
+A lot of the facts are being, you know, omitted, but you know, there's a lot of technical capability out there to register radioactivity. There's, and that even goes along with, say, trying to clandestinely manufacture nuclear weapons. They can. It's amazing what they can detect in the atmosphere of radio nuclides if somebody's got sensitive equipment. So I've always thought that you know, there's enough, even though a lot of these scientists are linked to the government. The government might tell them don't release any information. There's still people that have equipment that monitor that. I honestly think if there was a nuclear detonation, you would be able to detect it from atmospheric radiation as well as the site. You know, that enormous explosion they just had in Tianjin, in China.
 
 [01:59:52] Art Bell:  
 Right.
@@ -989,28 +1013,40 @@ Right.
 That was literally that was like between 5 and 10 kilotons, from what I can see for this blast calculation.
 
 [01:59:59] Art Bell:  
-Really
+Really?
 
 [02:00:00] Steven Starr:  
-Enormous, but I don't think it was nuclear because I think you would have there would have been enough fallout from that that it just would you can't hide that you know there's always if you produce ionizing radiation nuclear detonation you just you can't hide it
+Enormous, but I don't think it was nuclear because I think you would have- there would have been enough fallout from that that it just would- you can't hide that, you know. There's always- if you produce ionizing radiation-
+
+[02:00:13] Art Bell:  
+Sure.
+
+[02:00:13] Steven Starr:  
+Nuclear detonation, you just- you can't hide it.
 
 [02:00:15] Art Bell:  
-Okay suitcase nukes
+Okay, suitcase nukes.
 
 [02:00:18] Steven Starr:  
-Well, you know the suitcase nukes they're
+Well, you know, the suitcase nukes-
 
 [02:00:21] Art Bell:  
-Real
+They're real?
 
 [02:00:21] Steven Starr:  
-I've studied that you know they did exist they were manufactured but when you miniaturize a nuclear weapon to that extent it's actually a very technical process it's you know it's nothing at all like putting together an atomic bomb the you know the first atomic bomb was just basically a cannon barrel with two highly enriched pieces of uranium that they fired one through the barrel into the other but when you try to miniaturize a nuclear weapon it's very complex, and the experts that I've read about said that over time they degrade. And it would be the when the first reports I read about that were in the late '90s. I think it was Alexander Lebed. It was a Russian guy that announced this. And but if that even if it was true that they weren't able to keep track of them, my opinion is if anybody really got their hands on one of those, they probably would have used it. I don't. I think if a terrorist organization or somebody gets a nuclear weapon, they're not going to just sit around and say, "Well, let's wait till a really good time." They're going to shoot that thing
+I've studied that. You know, they did exist. They were manufactured. But when you miniaturize a nuclear weapon to that extent, it's actually a very technical process. It's, you know, it's nothing at all like putting together an atomic bomb. The, you know, the first atomic bomb was just basically a cannon barrel with two highly enriched pieces of uranium that they fired one through the barrel into the other. But when you try to miniaturize a nuclear weapon, it's very complex, and the experts that I've read about said that over time they degrade. And it would be the when the first reports I read about that were in the late '90s. I think it was Alexander Lebed. It was a Russian guy that announced this. And but if that even if it was true that they weren't able to keep track of them, my opinion is if anybody really got their hands on one of those, they probably would have used it. I don't. I think if a terrorist organization or somebody gets a nuclear weapon, they're not going to just sit around and say, "Well, let's wait till a really good time." They're going to shoot that thing off.
 
 [02:01:18] Art Bell:  
-Off. How many do you think were made?
+How many do you think were made?
 
 [02:01:22] Steven Starr:  
-I think the Russians said that they'd made something like ninety or a hundred. Lebed said that they could only find fifty or sixty of So you know who the hell knows, but you know there's a lot of things that are even to me are scarier. They the Soviets had nuclear material scattered all over the place in Kazakhstan. They were working on nuclear rocket engines, and they had enough you know uranium and plutonium down there to make 60 atomic bombs. And we went in. The United States went in and got a lot of that out with the help. You know that was back when we were actually kind of working with the Russians. You know, but there's it's really I swear to God it's just amazing that we haven't had a bomb go off somewhere. It really is. There's so much highly enriched uranium that's out there that's been manufactured that you know, it's really a miracle that we haven't had it put together and used in a bomb someplace.
+I think the Russians said that they'd made something like ninety or a hundred.
+
+[02:01:26] Art Bell:  
+Ay, yi, yi.
+
+[02:01:26] Steven Starr:  
+Lebed said that they could only find fifty or sixty of them. So, you know, who the hell knows, but you know there's a lot of things that are even to me are scarier. They the Soviets had nuclear material scattered all over the place in Kazakhstan. They were working on nuclear rocket engines, and they had enough you know uranium and plutonium down there to make 60 atomic bombs. And we went in. The United States went in and got a lot of that out with the help. You know that was back when we were actually kind of working with the Russians. You know, but there's it's really I swear to God it's just amazing that we haven't had a bomb go off somewhere. It really is. There's so much highly enriched uranium that's out there that's been manufactured that you know, it's really a miracle that we haven't had it put together and used in a bomb someplace.
 
 [02:02:19] Art Bell:  
 Okay, down to Houston, Texas. First-time caller. Hi.
