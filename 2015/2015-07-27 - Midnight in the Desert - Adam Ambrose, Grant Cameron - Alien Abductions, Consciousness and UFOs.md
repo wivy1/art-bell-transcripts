@@ -1351,7 +1351,7 @@ Essentially, you're talking about The Matrix, right?
 Essentially, but I've got a different take on it. I'm a lifer, and I did actually have one of those information dumps, and this kind of came to me after that. But if even if faster than light travel were possible, it would still take a lot of time to get from you know place to place. What if this were just something to do along the way? Well, you know, if you had to travel for 70 years and you needed something to occupy yourself. This is basically the DVD player in the back of the minivan.
 
 [02:07:34] Art Bell:  
-To some degree, it depends on how much faster than light. I mean, if it's a thousand times, then you're getting somewhere pretty quick.
+To some degree, it depends on how much faster than light. I mean, if it's 1,000 times, then you're getting somewhere pretty quick.
 
 [02:07:44] Caller 8:  
 Sure, but if it's infinitely.

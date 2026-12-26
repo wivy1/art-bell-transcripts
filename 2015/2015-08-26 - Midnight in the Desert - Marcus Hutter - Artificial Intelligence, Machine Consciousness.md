@@ -343,7 +343,7 @@ So I tell you. So what you do is, you write a very small program, which says pri
 Yes.
 
 [00:39:10] Marcus Hutter:  
-And then print this number, and then you repeat it one thousand times. So you print a one, add one, that gives two, print this number, add. So you have a very short program, which prints one, two, three, four, five, six. Every child can sort of write this program and print the first thousand numbers.
+And then print this number, and then you repeat it 1,000 times. So you print a one, add one, that gives two, print this number, add. So you have a very short program, which prints one, two, three, four, five, six. Every child can sort of write this program and print the first thousand numbers.
 
 [00:39:25] Art Bell:  
 Okay.

@@ -1117,7 +1117,7 @@ And I only know the Martin family, and I know the Martins didn't know anybody in
 Right,
 
 [01:56:59] David Paulides:  
-And say, "Hey, I'm a Special Forces person. I'm going to tell you flatly that the Green Berets will go nowhere in the United States to search for anybody. That's not what we do. That's not what we're trained to do. And that that never happened. Now, we may have been there, but we weren't searching for somebody that was missing." I've had these emails like probably ten times in the last five years.
+And say, "Hey, I'm a Special Forces person. I'm going to tell you flatly that the Green Berets will go nowhere in the United States to search for anybody. That's not what we do. That's not what we're trained to do. And that that never happened. Now, we may have been there, but we weren't searching for somebody that was missing." I've had these emails like probably 10 times in the last five years.
 
 [01:57:21] Art Bell:  
 Well, maybe on paper somebody had to put down that they were there for a different reason, if you follow me. In other words, in some higher military hierarchy, another reason was officially put on paper. Because, well, they don't search for people, but in fact, that's what they were doing. David, hold on.

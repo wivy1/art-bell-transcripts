@@ -654,7 +654,7 @@ That now is no longer true. What researchers discovered was that there was as th
 Yes.
 
 [00:58:55] Gregg Braden:  
-Nothing happened. They kept increasing the amount until they were up to three thousand times the amount that we normally take to infect the cells. And at that point, the cells still did not respond. And the researchers said they were hesitant to say immune. They said these people are highly resistant to the AIDS virus. At the same time, there's a study going on at University of Alabama in Birmingham, where they've actually discovered the five, at least five genes that have apparently combined in such a way to afford this a very high level of resistance. And again, they're reluctant to use the word immune in these cases.
+Nothing happened. They kept increasing the amount until they were up to 3,000 times the amount that we normally take to infect the cells. And at that point, the cells still did not respond. And the researchers said they were hesitant to say immune. They said these people are highly resistant to the AIDS virus. At the same time, there's a study going on at University of Alabama in Birmingham, where they've actually discovered the five, at least five genes that have apparently combined in such a way to afford this a very high level of resistance. And again, they're reluctant to use the word immune in these cases.
 
 [00:59:39] Art Bell:  
 Now, is this a natural human adaptation to the presence of the AIDS virus, or is this a change that is coming automatically as a result of our movement toward zero point?

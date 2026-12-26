@@ -124,7 +124,7 @@ Let's say it's four. Let's say it's four hundred turns in your primary, and ther
 Mm-hmm.
 
 [00:07:47] Michael Marcum:  
-Ten times the turns, and then you'll get ten times the voltage.
+10 times the turns, and then you'll get 10 times the voltage.
 
 [00:07:50] Art Bell:  
 Right.

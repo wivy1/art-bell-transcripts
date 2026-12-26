@@ -2095,7 +2095,7 @@ Yeah, and so on the small end of things, if you were out of the plume, so if you
 Well, when we get really get up into the megatonnage, it's a factor of a lot, right?
 
 [02:48:16] Andrew Karam:  
-Yeah, when you get up into say a ten megaton weapon, which is 1,000 times as powerful as the Hiroshima device, or roughly speaking, then the shock wave would be fatal up to about ten times as far away as in Hiroshima, and the thermal effects would be fatal and radiation up to about thirty times as far away.
+Yeah, when you get up into say a ten megaton weapon, which is 1,000 times as powerful as the Hiroshima device, or roughly speaking, then the shock wave would be fatal up to about 10 times as far away as in Hiroshima, and the thermal effects would be fatal and radiation up to about 30 times as far away.
 
 [02:48:35] Art Bell:  
 And then the fallout, of course.

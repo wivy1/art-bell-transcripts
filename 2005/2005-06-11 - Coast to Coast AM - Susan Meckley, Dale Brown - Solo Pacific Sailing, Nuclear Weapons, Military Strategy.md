@@ -1552,7 +1552,7 @@ Oh, you! I have my scrapbook with every rejection letter that I ever received fo
 Flight of the Old Dog was rejected?
 
 [01:52:40] Dale Brown:  
-At least a hundred times.
+At least 100 times.
 
 [01:52:41] Art Bell:  
 Oh my God, that's incredible! All those people to have regrets.
@@ -1855,7 +1855,7 @@ It had a lot of developmental problems, like most weapon systems did. I still be
 One of the controversies about it was that it actually was visible on radar. Was that so?
 
 [02:20:44] Dale Brown:  
-It was. All aircraft are visible on radar, even the B-2 stealth bomber, but it's a matter of exactly when you see it, when you can be able to track it and engage it on radar, and the reality is that compared to a B-52, the B-1 could get a hundred times closer to its target than the B-52 could, and the B-2 could get closer to its target by another factor of a hundred. So all those aircraft are visible on radar, but it all depends on how close you are to the target before you're able to be tracked and engaged is the question.
+It was. All aircraft are visible on radar, even the B-2 stealth bomber, but it's a matter of exactly when you see it, when you can be able to track it and engage it on radar, and the reality is that compared to a B-52, the B-1 could get 100 times closer to its target than the B-52 could, and the B-2 could get closer to its target by another factor of a hundred. So all those aircraft are visible on radar, but it all depends on how close you are to the target before you're able to be tracked and engaged is the question.
 
 [02:21:21] Art Bell:  
 Okay, Will in Tyler, Texas, writes to me on the computer, "Art, with respect to the Air Force Academy controversy, second in command and several other officers, football coach sent several senior candidates accused of active Christian proselytizing while on duty, contrary to law and regulation." Now that's why the caller asked the question about Armageddon. In other words, whether somebody could get through the system, who might feel that it was their hand and their job to initiate the beginning of the end.

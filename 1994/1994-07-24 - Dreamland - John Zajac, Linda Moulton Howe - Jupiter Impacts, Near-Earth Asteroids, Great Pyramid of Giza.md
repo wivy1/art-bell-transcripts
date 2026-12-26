@@ -228,7 +228,7 @@ Certainly.
 [00:18:17] John Zajac:  
 And it turns out to be somewhere in the order of about three-plus miles in diameter, which fits very nicely with lots of things.
 
-They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about a thousand times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
+They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about 1,000 times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
 
 And let me mention what that is. I mean, we know there's nine planets, but the solar system is actually considerably bigger than that. It's as far out as our Earth has influence, and there's a whole lot of space junk left over from the beginning of our solar system. There's something called the Oort Belt, if you will. It's a cloud that's sitting out very much further out than Jupiter. It cannot be seen from Earth directly, and it contains something the order of 100 billion pieces of rock junk left over from the beginning of time, with space junk in the size of 1 to 10 miles in diameter.
 

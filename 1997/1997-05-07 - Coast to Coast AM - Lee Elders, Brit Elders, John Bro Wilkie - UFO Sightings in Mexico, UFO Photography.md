@@ -743,7 +743,7 @@ Now, in this article, Mr. Hamilton reports a witness, a guy named Archie, was se
 Sure.
 
 [01:14:18] John Bro Wilkie:  
-So my brain kept working on this concept. You know, not only is the sun too bright to look at, its blinding corona flares out to about ten times its size.
+So my brain kept working on this concept. You know, not only is the sun too bright to look at, its blinding corona flares out to about 10 times its size.
 
 [01:14:28] Art Bell:  
 Oh yeah, you don't look at the sun.

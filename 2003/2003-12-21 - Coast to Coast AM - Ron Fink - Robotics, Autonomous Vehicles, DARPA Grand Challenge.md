@@ -2463,7 +2463,7 @@ We can do that with 1,000 times the resolution.
 Oh,
 
 [01:53:20] Ron Fink:  
-And not only that, but when that plane lands, it has a bunch of data that it has to convert into XYZ point data, and the post-processing can take weeks or months. We can do it in real time, so that when the plane lands, it has a thousand times the resolution, and it has it right now. So that's a technology that we've developed, and it's we're applying for the patents, and we are in negotiations with an entire country in Africa to actually map that country for them.
+And not only that, but when that plane lands, it has a bunch of data that it has to convert into XYZ point data, and the post-processing can take weeks or months. We can do it in real time, so that when the plane lands, it has 1,000 times the resolution, and it has it right now. So that's a technology that we've developed, and it's we're applying for the patents, and we are in negotiations with an entire country in Africa to actually map that country for them.
 
 [01:54:01] Art Bell:  
 Really?

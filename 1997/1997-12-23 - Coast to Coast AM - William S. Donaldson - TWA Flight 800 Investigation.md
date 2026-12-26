@@ -236,13 +236,13 @@ So I said, all right, I'm going to do the calculations. Except instead of using 
 Ten times more.
 
 [00:31:59] William S. Donaldson:  
-Right. Ten times the pressure, and I'm going to compute what the overpressure would be on that static port, 70 feet up the side of the airplane, near the nose.
+Right. 10 times the pressure, and I'm going to compute what the overpressure would be on that static port, 70 feet up the side of the airplane, near the nose.
 
 [00:32:11] Art Bell:  
 Gotcha.
 
 [00:32:11] William S. Donaldson:  
-The answer is 0.43 psi, pounds per square inch. That's using a figure ten times what you know what their explosive people said was the maximum capability of that.
+The answer is 0.43 psi, pounds per square inch. That's using a figure 10 times what you know what their explosive people said was the maximum capability of that.
 
 [00:32:25] Art Bell:  
 So in other words, there is no way on God's green earth and above it apparently that an explosion from the center fuel tank could have caused this pressure reading on the external pressure sensor.

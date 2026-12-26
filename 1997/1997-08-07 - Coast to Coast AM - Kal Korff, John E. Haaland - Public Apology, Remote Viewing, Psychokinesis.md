@@ -1937,7 +1937,7 @@ Well, remember one of the things you read on my bio is I teach a course on organ
 Yes, sir.
 
 [02:47:32] John E. Haaland:  
-And I look at organizations as a living entity and not human, and the evolution of an organization and the culture that supports it is about a thousand times faster than genetic evolution, and so if you look at you know for us to change genetically individually, maybe fifty to hundred to thousand years.
+And I look at organizations as a living entity and not human, and the evolution of an organization and the culture that supports it is about 1,000 times faster than genetic evolution, and so if you look at you know for us to change genetically individually, maybe fifty to hundred to thousand years.
 
 [02:47:51] Art Bell:  
 Right.

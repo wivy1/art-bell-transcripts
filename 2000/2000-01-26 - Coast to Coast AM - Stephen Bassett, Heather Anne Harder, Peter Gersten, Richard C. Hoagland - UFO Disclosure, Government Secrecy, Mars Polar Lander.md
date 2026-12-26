@@ -1951,7 +1951,7 @@ It's like they they get everyone to go to the mission to Mars to.
 Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the concentration on Mars? Well, the obvious answer is it's closer.
 
 [02:39:21] Richard C. Hoagland:  
-Well, there's also an even more obvious answer. It's livable. Venus is Earth-sized, but its atmosphere is 1,000 degrees Fahrenheit. It's a hundred times the surface pressure of the air that we're breathing tonight, and it's mostly carbon dioxide. Venus is the closest approximation of hell that we're going to find in this dimension.
+Well, there's also an even more obvious answer. It's livable. Venus is Earth-sized, but its atmosphere is 1,000 degrees Fahrenheit. It's 100 times the surface pressure of the air that we're breathing tonight, and it's mostly carbon dioxide. Venus is the closest approximation of hell that we're going to find in this dimension.
 
 Mars, although it is, in the words of Elton John, not the kind of place to try to raise your kids, it's a kind of a poor Earth. It's a glaciated Earth. It's got a thin atmosphere, but it's got definitely handleable temperatures with any kind of technology. And in a spacesuit or even a good face mask, you can survive on Mars without much of a pressure suit. And that's what makes this polar field expedition, this northern Alberta field expedition by shuttle astronauts, who may be this crew's picked to go to Mars in a manned mission on the very, very, very fast track. All the more interesting because Mars is the only place that you can send humans without much technology to actually survive. In
 

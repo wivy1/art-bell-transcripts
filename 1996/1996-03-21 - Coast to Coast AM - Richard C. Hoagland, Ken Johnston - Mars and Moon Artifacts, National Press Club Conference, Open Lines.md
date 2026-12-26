@@ -316,7 +316,7 @@ We now have ten different versions of this one crucial frame, and they're all ma
 Right.
 
 [00:32:04] Richard C. Hoagland:  
-You know, people tend to get a little bit pissed off at that at the federal level. Well, here we have for this one frame ten times the number of images, all masquerading under one frame number, and nobody has to be a rocket scientist to realize there ain't something, you know, right with all that.
+You know, people tend to get a little bit pissed off at that at the federal level. Well, here we have for this one frame 10 times the number of images, all masquerading under one frame number, and nobody has to be a rocket scientist to realize there ain't something, you know, right with all that.
 
 [00:32:21] Art Bell:  
 Well, all right. In your pre-press release or press conference press release, you said you were going to have some photographs taken by Russians. Did you display those?

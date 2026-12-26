@@ -1070,7 +1070,7 @@ But I think it's coming, and it's coming very rapidly. That in about 100 years, 
 That's right.
 
 [01:18:43] Michio Kaku:  
-And now they're banding together. They have to because the economies of the world are gradually being globalized. So we're seeing the birth of Type One, and once we hit Type Two, that could happen within just a few thousand years. By the way, we may have the power to move the Earth. Our energy will be ten billion times the energy of a Type One, and that's sufficient to begin to move the Earth itself.
+And now they're banding together. They have to because the economies of the world are gradually being globalized. So we're seeing the birth of Type One, and once we hit Type Two, that could happen within just a few thousand years. By the way, we may have the power to move the Earth. Our energy will be 10 billion times the energy of a Type One, and that's sufficient to begin to move the Earth itself.
 
 [01:19:06] Art Bell:  
 So clearly, then, the timeline is okay. In other words, they're talking about 1 billion years before we're uninhabitable. If you're talking about the sun's blooming into a red giant, we've got plenty of time to become a Type Two or even better before that happens.

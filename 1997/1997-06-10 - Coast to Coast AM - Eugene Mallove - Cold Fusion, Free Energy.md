@@ -446,7 +446,7 @@ Ongoing hot fusion reaction caused readily by the fact that the sun is enormous.
 Right.
 
 [01:08:01] Eugene Mallove:  
-That's fusion. Now, fusion is also used in hydrogen bombs and thermonuclear bombs, the kind we have in our arsenal, the ones that are a thousand times as powerful as the Hiroshima bomb.
+That's fusion. Now, fusion is also used in hydrogen bombs and thermonuclear bombs, the kind we have in our arsenal, the ones that are 1,000 times as powerful as the Hiroshima bomb.
 
 [01:08:12] Art Bell:  
 The really big bangs.

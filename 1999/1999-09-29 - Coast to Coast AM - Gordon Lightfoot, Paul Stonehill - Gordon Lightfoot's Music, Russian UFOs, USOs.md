@@ -194,7 +194,7 @@ It's a balancing act. I can assure you, as people can well understand, show busi
 How much of the year do you spend away from home?
 
 [00:15:47] Gordon Lightfoot:  
-Well, I mean, I only play say up to fifty times a year, and it's done in sort of in sections. So we're not like constantly on the road or anything like that. And we're really happy to be able to have it organized in such a manner.
+Well, I mean, I only play say up to 50 times a year, and it's done in sort of in sections. So we're not like constantly on the road or anything like that. And we're really happy to be able to have it organized in such a manner.
 
 [00:16:03] Art Bell:  
 You were not that long ago in Las Vegas, weren't you?

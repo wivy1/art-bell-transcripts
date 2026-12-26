@@ -578,7 +578,7 @@ There was a blinding blue flash of light called Cherenkov radiation of neutrons.
 Wow.
 
 [00:55:22] Michio Kaku:  
-That is an enormous amount of radiation. That's ten times what's necessary to kill you. So he got a tremendous dose of radiation, and he died in the Los Alamos Hospital within a matter of days to weeks.
+That is an enormous amount of radiation. That's 10 times what's necessary to kill you. So he got a tremendous dose of radiation, and he died in the Los Alamos Hospital within a matter of days to weeks.
 
 [00:55:35] Art Bell:  
 I assume he knew what had just, you know, I mean, he knew he was a dead man walking.
@@ -1820,7 +1820,7 @@ It was yeah, the Mother of All Bombs is again in the ton range.
 Right.
 
 [02:20:08] Michio Kaku:  
-However, a nuclear weapon would be in the kiloton, thousand ton range. We're talking about a thousand times more than the Mother of All Bombs. So the neutron bomb packs a much bigger wallop than the Mother of All Bombs.
+However, a nuclear weapon would be in the kiloton, thousand ton range. We're talking about 1,000 times more than the Mother of All Bombs. So the neutron bomb packs a much bigger wallop than the Mother of All Bombs.
 
 [02:20:23] Art Bell:  
 Somehow, I always had it in my head that the neutron bomb virtually didn't even go boom. It just did this incredible radiation thing.

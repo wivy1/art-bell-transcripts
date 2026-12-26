@@ -3222,7 +3222,7 @@ Oh yeah, yeah.
 That's about as high as they'll get with current with all of our current insulating materials we've got now.
 
 [01:56:22] Art Bell:  
-You may or may not even determine that that much voltage is needed. I mean, for all you know, you're using ten times what you're going to need.
+You may or may not even determine that that much voltage is needed. I mean, for all you know, you're using 10 times what you're going to need.
 
 [01:56:29] Mike Marcum:  
 Well, it's like a well, one theoretical physicist said I need at least forty million, but like right with basically I'm on a limited budget now, so I'd have to settle for three.

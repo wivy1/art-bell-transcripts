@@ -1673,7 +1673,7 @@ Despair, happiness.
 Yeah, despair. That's I didn't like the despair one. Okay, we've got we can squeeze one more in here for the top of the hour. So let's squeeze. It'd be what number fourteen.
 
 [02:07:52] Barbara McBeath:  
-Yes, really interesting. We've conducted investigations at this location probably over a hundred times, and graveyard over a period of three years.
+Yes, really interesting. We've conducted investigations at this location probably over 100 times, and graveyard over a period of three years.
 
 [02:08:04] Art Bell:  
 Graveyard.

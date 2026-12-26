@@ -1092,7 +1092,7 @@ Know, Karen Carpenter was right. We've only just begun, and you might say, well,
 Yeah.
 
 [01:38:24] Seth Shostak:  
-Right. And indeed, if we could only continue at the speed at which we're going now, that would be the case. But in fact, the SETI Institute, together with the University of California Berkeley, is putting together a new telescope called the Allen Telescope Array that's going to be situated in Northern California, and when it starts up, it'll already be a hundred times faster than what we're doing today.
+Right. And indeed, if we could only continue at the speed at which we're going now, that would be the case. But in fact, the SETI Institute, together with the University of California Berkeley, is putting together a new telescope called the Allen Telescope Array that's going to be situated in Northern California, and when it starts up, it'll already be 100 times faster than what we're doing today.
 
 [01:38:46] Art Bell:  
 Wow.

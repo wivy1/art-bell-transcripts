@@ -788,7 +788,7 @@ Well, I guess what you have to consider is that when you're down on the ground, 
 Right?
 
 [01:24:19] Paul Moller:  
-With a one-dimensional transportation system, right? That is, but that's doomed to failure. And all of a sudden, we give you a three-dimensional system which has multi layers. It can travel on average, quite frankly, close to ten times faster than a car because a car today, average about 30 miles, you know, on average, considering cities and everything else, about 30 miles an hour.
+With a one-dimensional transportation system, right? That is, but that's doomed to failure. And all of a sudden, we give you a three-dimensional system which has multi layers. It can travel on average, quite frankly, close to 10 times faster than a car because a car today, average about 30 miles, you know, on average, considering cities and everything else, about 30 miles an hour.
 
 [01:24:38] Art Bell:  
 That may be optimistic in a lot.

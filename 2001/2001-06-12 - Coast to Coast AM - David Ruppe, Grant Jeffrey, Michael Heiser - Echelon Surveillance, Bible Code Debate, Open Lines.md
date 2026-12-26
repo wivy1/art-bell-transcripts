@@ -1122,7 +1122,7 @@ The blue quarter. Okay. Well, in that example, and this is on my website as well
 The question is, why would it be there?
 
 [02:13:37] Michael Heiser:  
-It matters. I'll tell you why it would be there. Okay, why does the code, quote unquote, work? Generally, I would say the code works because it's not scientific. And here's what I mean. All right, here's an illustration. If you flip a coin a thousand times and record the sequence, you know heads, tails, whatever order they're in.
+It matters. I'll tell you why it would be there. Okay, why does the code, quote unquote, work? Generally, I would say the code works because it's not scientific. And here's what I mean. All right, here's an illustration. If you flip a coin 1,000 times and record the sequence, you know heads, tails, whatever order they're in.
 
 [02:13:57] Art Bell:  
 Right.

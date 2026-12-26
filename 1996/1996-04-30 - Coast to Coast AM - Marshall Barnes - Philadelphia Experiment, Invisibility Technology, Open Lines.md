@@ -2569,7 +2569,7 @@ I see.
 see the same thing.
 
 [02:35:18] Art Bell:  
-All right. Thank you very much for the call. And that is weird. It leads one to speculation about the size of a universe. In other words, you look through a microscope and you're seeing a many times magnified image of something. Well, who's to say there are not universes within universes? Can you imagine looking down and seeing a virtual globe magnified, say, ten thousand times, and then suddenly seeing upon this globe the horrible disfigurement of large thermonuclear explosions? And another one bites the dust. First time caller line, you're on the air. Going once, going. Yes, hello.
+All right. Thank you very much for the call. And that is weird. It leads one to speculation about the size of a universe. In other words, you look through a microscope and you're seeing a many times magnified image of something. Well, who's to say there are not universes within universes? Can you imagine looking down and seeing a virtual globe magnified, say, 10,000 times, and then suddenly seeing upon this globe the horrible disfigurement of large thermonuclear explosions? And another one bites the dust. First time caller line, you're on the air. Going once, going. Yes, hello.
 
 [02:36:12] Caller 37:  
 Yes, I've got a Gabriel's Horn for Art Bell.

@@ -1298,7 +1298,7 @@ Yeah, all right. Yeah, I understand. It's difficult, but let me continue for a m
 Okay.
 
 [01:16:18] William A. Tiller:  
-We take this simple single hydrogen atom. It's almost all empty space. We multiply it by this 10 to the power 94, and we place that on the left side. And now we compare the one with the other, and it turns out the one on the left side is a trillion times the one on the right side. So it says that even that small, it says the amount of energy stored in the vacuum, compared to all the mass in all the planets and all the stars and all the cosmic dust as far as we can see, the vacuum stuff outweighs it by huge amounts. The what is in mass in physical matter is hardly the fragrance of a whisper.
+We take this simple single hydrogen atom. It's almost all empty space. We multiply it by this 10 to the power 94, and we place that on the left side. And now we compare the one with the other, and it turns out the one on the left side is 1 trillion times the one on the right side. So it says that even that small, it says the amount of energy stored in the vacuum, compared to all the mass in all the planets and all the stars and all the cosmic dust as far as we can see, the vacuum stuff outweighs it by huge amounts. The what is in mass in physical matter is hardly the fragrance of a whisper.
 
 [01:17:06] Art Bell:  
 I can't get my head around that. I understand what you've just told me, but I can't imagine that.

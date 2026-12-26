@@ -302,7 +302,7 @@ So the, you know, when if anybody's gone deep sea fishing, you know that you put
 Right.
 
 [00:17:21] Richard C. Hoagland:  
-Well, this tether was more than ten times stronger, terms of tensile strength, before it would break, than the force expected on it. There is no way that thing could have broken because all of the forces are known, modeled. They're even. They're gentle. No sharp jerks. No, you know, nothing hit the shuttle. There was no, nothing should have happened to mechanically break it.
+Well, this tether was more than 10 times stronger, terms of tensile strength, before it would break, than the force expected on it. There is no way that thing could have broken because all of the forces are known, modeled. They're even. They're gentle. No sharp jerks. No, you know, nothing hit the shuttle. There was no, nothing should have happened to mechanically break it.
 
 [00:17:47] Art Bell:  
 No sharks.

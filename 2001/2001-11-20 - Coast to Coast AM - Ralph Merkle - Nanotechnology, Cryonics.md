@@ -775,7 +775,7 @@ It's pretty small at that point. Yeah. If you go down 1,000 times again, you hit
 Okay.
 
 [00:45:54] Ralph Merkle:  
-Go down a thousand times again.
+Go down 1,000 times again.
 
 [00:45:58] Art Bell:  
 Wow.

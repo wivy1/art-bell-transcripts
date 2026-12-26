@@ -295,7 +295,7 @@ There are certain long-distance carriers.
 Yes.
 
 [00:19:46] Caller 4 (Ben):  
-That will ring your number up to sixty times a full five minutes.
+That will ring your number up to 60 times a full five minutes.
 
 [00:19:51] Art Bell:  
 Really?
@@ -319,7 +319,7 @@ Oh yeah. It's the Christian.
 You mean they're getting into phone companies now?
 
 [00:20:07] Caller 4 (Ben):  
-You betcha. And they're advertised on one of your competitors' shows there, and they ring a full sixty times.
+You betcha. And they're advertised on one of your competitors' shows there, and they ring a full 60 times.
 
 [00:20:17] Art Bell:  
 Well, why don't they just let it ring and ring until there is

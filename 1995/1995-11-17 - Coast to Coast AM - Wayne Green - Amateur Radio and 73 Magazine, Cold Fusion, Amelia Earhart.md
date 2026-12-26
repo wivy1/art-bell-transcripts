@@ -742,7 +742,7 @@ Yes.
 [00:48:35] Wayne Green:  
 One of the problems is that there is no accepted reason for this to happen. They don't have a good theory to explain it. Therefore, it's impossible, and everybody's made a mistake. This year so far, there have been cold fusion conferences at MIT in Boston, at Bombay, in Monaco, in Sochi in Russia, in Tokyo, and there was a fusion conference at the University of Illinois last month.
 
-Now, a chap down in Sarasota, Florida. Doctor Patterson, Doctor Jim Patterson, came up with a cold fusion cell, and he got a patent on it, much to the chagrin of the patent office, who had a rule saying we're not going to give any patents on cold fusion because it doesn't exist. But he got one anyway, and he demonstrated his cell at Monaco six months ago. And at that time, he was turning out six times more heat out than the energy required to run the cell. At the University of Illinois last month, he was turning out one hundred times more energy than it took to run the cell.
+Now, a chap down in Sarasota, Florida. Doctor Patterson, Doctor Jim Patterson, came up with a cold fusion cell, and he got a patent on it, much to the chagrin of the patent office, who had a rule saying we're not going to give any patents on cold fusion because it doesn't exist. But he got one anyway, and he demonstrated his cell at Monaco six months ago. And at that time, he was turning out six times more heat out than the energy required to run the cell. At the University of Illinois last month, he was turning out 100 times more energy than it took to run the cell.
 
 [00:49:52] Art Bell:  
 Wow!
