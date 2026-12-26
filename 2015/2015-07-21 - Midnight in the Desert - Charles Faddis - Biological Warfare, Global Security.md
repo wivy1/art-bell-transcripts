@@ -233,7 +233,7 @@ I agree. I think the ironic thing of it is, and hopefully people will, you know,
 I don't think any of this matters. I, you know, he could do flips and flops, and I don't think it matters at all.
 
 [00:23:24] Caller 3:  
-Yeah, that's a good point. Well, I would love to. I would love to listen to you interview him. Maybe you could. Maybe we could arrange a Trump Hillary debate on midnight in the desert.
+Yeah, that's a good point. Well, I would love to. I would love to listen to you interview him. Maybe you could. Maybe we could arrange a Trump Hillary debate on Midnight in the Desert.
 
 [00:23:37] Art Bell:  
 I'll get right on that. Thank you very very much. All the way from Honolulu, and let's try Lakeland, Florida. You're on the air. Lakeland, Florida. Yes, now is your chance.
@@ -716,7 +716,7 @@ Out the truth. Just find me a bone. Just find me something for actual proof.
 He has invested thousands of his own dollars to begin filming. The story is so compelling that experts in search and rescue, investigative reporting, and a multiple Emmy-winning videographer have dedicated months of their time and talent without pay. The Missing 411 Kickstarter campaign has begun and now reaching more than 50% of their $100,000 goal. The theories of the missing vary widely, from Bigfoot, serial killers, cults, alien abductions to government conspiracy. Whatever is happening in the national parks, David Paulides intends to find out and expose it. For Dark Matter News, I'm Leo Ashcraft.
 
 [01:25:56] Ross Mitchell:  
-Walk on the wild side of midnight. From the Kingdom of Nye, this is midnight in the desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:10] Art Bell:  
 We will get to the calls. We'll do that at the top of the hour. I'm going to run through several questions quickly with Charles because we've spent so much time on ISIS, which is fine. So, Charles, if we might move quickly, what do you think is the biggest WMD threat?
