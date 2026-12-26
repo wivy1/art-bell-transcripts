@@ -530,9 +530,6 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at
 [00:28:59] Art Bell:  
 Try and imagine for a moment being struck directly by lightning, knowing and having six or seven minutes to know that you're in incredible pain and dying, and then out you go. And the next thing you know, somebody's pounding on your chest, and you're becoming conscious again. But you know you're still probably a dead person. Somebody's just pounding on your chest. Well, that's where we were with Dan, Dannion Brinkley, and that's where we'll pick up in a moment.
 
-[00:30:37] Unknown Speaker 2:  
-Dannion
-
 [00:31:50] Art Bell:  
 Folks. If you've listened to my show during the last few weeks, chances are you've heard me talk about Grease Lightning, right? The ultimate cleaning product works on everything from red clay stains on your child's ball uniform to the toughest caked on kitchen grime. All right now, with spring cleaning at a virtual fever pitch, it's the perfect time to see for yourself just how good, fast, and versatile Grease Lightning really is. Watch an entire winter's worth of hard water stains just melt away from your bathtub. Bring your patio furniture right back to life in seconds. Around the kitchen, in the bathroom, on the carpet, under the stove, on your no wax floors, one bottle of Grease Lightning replaces that entire clutter of cleaners that you've collected under your sink. So, besides making spring cleaning a breeze, it could save you a few bucks. And we could all use a little more these days, right? So, take it from me, Grease Lightning really is the ultimate cleaning product. Better yet, pick up a bottle today at your favorite store. See for yourself, Grease Lightning, super strength power, everyday clean. Me and my big mouth. I started to say that's an inspirational commercial, commercial, and I had forgotten that there were more to come. It actually is though the way they did that is really cute. All right, now away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes probably to think about. I don't know how conscious you were during that period of pain. That six seven
 
@@ -794,11 +791,8 @@ No, it's not.
 [00:53:32] Art Bell (recording):  
 Oh well. So you think I'm just kidding? Yeah. Darn. I try and tell people I'm Art Bell all the time. You know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
 
-[00:53:59] Unknown Speaker 3:  
-Network News.
-
-[00:54:00] Jason Walker:  
-I'm Jason Walker. The only man indicted as a September 11th conspirator has been to court, and he wasn't quiet. That story from USA's Connie Lawn.
+[00:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. The only man indicted as a September 11th conspirator has been to court, and he wasn't quiet. That story from USA's Connie Lawn.
 
 [00:54:15] Connie Lawn:  
 Zacarias Moussaoui staged a diatribe during a court appearance in Alexandria, Virginia. He asked the judge to fire his three court-appointed lawyers on the grounds they are not Muslims. He wants to represent himself. The judge indicated she might agree, but wants a psychiatrist to examine him first. Moussaoui also described himself as a slave of Allah. He said he prays each day for the destruction of the United States, as well as Israel, Russia, and the Algerian government. Connie Lawn, USA Radio News, Washington.
@@ -839,17 +833,14 @@ No verdict yet on the trial of Michael McDermott, that Massachusetts man accused
 [00:58:59] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now: 1-888-727-5505, and you'll get 14 issues for the price of 12. That's 2 free, free. The number again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free: one eight eight eight seven two seven fifty five zero
 
-[01:00:20] Ross Mitchell:  
-Six one eight eight two five five. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:00:14] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:52] Art Bell:  
 You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody fast blast to me. Hey Art, where can I get what he's smoking? Well, you sir are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented, and so you sir don't know what you're talking about.
 
-[01:01:18] Art Bell:  
-I really think most people are very curious about what happens to them when they
-
-[01:02:32] Unknown Speaker 4:  
-Dannion
+[01:01:25] Art Bell:  
+I really think most people are very curious about what happens to them when they die.
 
 [01:03:32] Art Bell:  
 Dispersed white light, good for work or you know whatever. If power goes off, obviously it's got a it's got solar panel up on top, and it's so sensitive that you can put it under a room powered, no doubt, by some sort of fossil fuel, and there is so much waste involved in that that it will run the radio at full room volume. If you take it outside into the sun, it will store the excess energy in internal rechargeable batteries. This is a real piece of work. It's good on AM, FM, and shortwave. You know, in an emergency, if power is going to go off, or if John has his way and the grid goes down, then you're going to want this radio right away. Plus, it may be a collector's item. This is the final shipment ever from South Africa. They're $129.95, and the C. Crane Company's got them. Call in the morning at 1-800-522-8863. That's 1-800-522-8863. Warning, they're over half gone now. It's all from the C. Crane Company. They're on the web, the wonderful web at `ccradio.com`.
@@ -1191,9 +1182,18 @@ And when it could not enter, the being moved away from my view or feelings or na
 Flames.
 
 [01:23:18] Dannion Brinkley:  
-Well, it was like going through a hoop of flames. Flames. That's great, Art.
+Well, it was like going through a hoop of flames.
 
-[01:23:23] Unknown Speaker 5:  
+[01:23:21] Art Bell:  
+Huh.
+
+[01:23:21] Dannion Brinkley:  
+Flames. That's great, Art.
+
+[01:23:23] Art Bell:  
+Well, I-
+
+[01:23:24] Dannion Brinkley:  
 Great.
 
 [01:23:24] Art Bell:  
@@ -1223,7 +1223,7 @@ On the international line, you're on the air. Where are you, please?
 [01:24:14] Caller 8 (George) (recording):  
 Oslo, Norway.
 
-[01:24:15] Unknown Speaker 6 (recording):  
+[01:24:15] Unknown Speaker 2 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:27] Caller 9 (Kayla) (recording):  
@@ -1298,7 +1298,7 @@ You did order one, anchovies, right?
 [01:26:43] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Unknown Speaker 7 (recording):  
+[01:26:46] Unknown Speaker 3 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
@@ -1685,7 +1685,7 @@ Hold on, hold on, Dan. We're at the top of the hour. Well, there you are. Maybe 
 [01:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[01:52:47] Unknown Speaker 8 (recording):  
+[01:52:47] Unknown Speaker 4 (recording):  
 Coast to coast AM with Art Bell. If it's important to you, it's important to him.
 
 [01:52:51] Art Bell (recording):  
@@ -1742,11 +1742,8 @@ Well, well, you'll find out. I guess it'll
 [01:53:38] Caller 12 (recording):  
 It'll last. You know how they cook you for several hours, and I get used to it and like
 
-[01:54:00] Unknown Speaker 9:  
-News.
-
-[01:54:00] Jason Walker:  
-I'm Jason Walker. Former Israeli Prime Minister Benjamin Netanyahu speaking out, saying democracy must be pushed in the Arab world.
+[01:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. Former Israeli Prime Minister Benjamin Netanyahu speaking out, saying democracy must be pushed in the Arab world.
 
 [01:54:13] Benjamin Netanyahu:  
 We must recognize that as democracy is sweeping the four corners of the world, we must end the exemption given to the Arab and Islamic world and promote actively and demand actively the democratization of those societies.
@@ -1793,11 +1790,8 @@ Linda Boreman has died after suffering major injuries in a car accident earlier 
 [01:59:00] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Gray's at New Mexico military bases. Lizard people under the Denver Airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[02:00:40] Unknown Speaker 10:  
-Starry
-
-[02:01:20] Ross Mitchell:  
-Eight eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[02:01:13] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:49] Art Bell:  
 Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, "Well, I guess you better come see me because I think this is it." And I did. I went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
@@ -2105,14 +2099,11 @@ I can. I take you know 20 to 30 milligrams a day.
 [02:23:13] Art Bell:  
 Hold on, Dannion. I'm Art Bell. We're going to take calls in a minute for Dannion Brinkley. Stay right where you are.
 
-[02:28:58] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at one seven seven seven two seven twelve ninety five, and to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[02:28:54] Ross Mitchell:  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:30] Art Bell:  
 Here's something that a lot of people don't know. When I went to South Carolina, Dannion was dying for the third time. I went to visit him in the hospital, and I took with me, at his request, a camcorder, and I actually recorded. This was the night before Dannion was going into brain surgery, which they didn't think he'd make it out of. In fact, they were going to probably have to crack open his chest thought they were thinking revive his heart. If one of these clots in his brain let go, they had to relieve the pressure, and they drilled holes in his head. It was terrible. But the night before, when nobody thought he'd make it, I recorded what he had to say to the world, and I still have that tape. And you know, I'm going to hold it until the finally is inscribed. That is unless my time comes first. But I do have that for Dannion, and I'm holding that. I want you to understand how true everything you're hearing is. We are about to go to the phone. Stay right where you are. Dannion Brinkley is here.
-
-[02:31:45] Unknown Speaker 11:  
-Dannion Brinkley.
 
 [02:33:00] Art Bell:  
 Here in a second, we're going to go to the phones. We're going to let you ask Dannion Brinkley questions. In the meantime, Dan, this is interesting. I just got an email from Ireland. Oh, by the way, that reminds me. Just before I do read this, we've got an international line. So from Great Britain or Asia or South America or I don't know the North Pole, anywhere in the world, you can call us toll free. We'll pay for the call. All you've got to do is manage to get through. And some of you I know in Great Britain and Asia know how to do it. You call a certain number or you call the AT&T operator. Anyway, give it a try wherever you are in the world. Our international number is eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. But the email is from Ireland of all places, and it's somebody you know apparently named Mike Pettigrew.
@@ -2153,8 +2144,11 @@ You know, there's a greater control to be established if you take away that food
 [02:35:48] Art Bell:  
 On principle. I know you do. I know you do. Mike said, “P.S. Tell Dannion he was right with his prediction. I'm getting married on May 19th.”
 
-[02:35:56] Unknown Speaker 12:  
-That's the east to the Rockies. Calls toll free two five five zero three three.
+[02:35:56] Dannion Brinkley:  
+That's a-
+
+[02:35:57] Unknown Speaker 5:  
+East of the Rockies, call toll free, 1-800-825-5033.
 
 [02:36:02] Dannion Brinkley:  
 He's a really smart guy, and he studies and tries to put together programs. And he asked me about it. He was dating this other person, you know, the same stuff I did.
@@ -2602,11 +2596,8 @@ I mean, thank you. Right, consider it done. Rest, revive, take a good deep breat
 
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[02:54:00] Unknown Speaker 13:  
-News.
-
-[02:54:00] Jason Walker:  
-I'm Jason Walker. White House discouraging attempts by lawmakers to get into the Middle East conflict.
+[02:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. White House discouraging attempts by lawmakers to get into the Middle East conflict.
 
 [02:54:10] Jon Decker:  
 Lawmakers on Capitol Hill have offered a wide range of suggestions to end the Israeli-Palestinian stalemate, including a bill by Senators Mitch McConnell and Dianne Feinstein to impose sanctions on Yasser Arafat. And Congresswoman Lois Capps and Jim Leach have circulated a letter asking the president to consider sending former presidents Bush, Carter, and Clinton to the region to continue peace efforts. But the Bush administration, through a spokesman, said it does not believe legislation targeting the Middle East will help matters at all. Jon Decker, USA Radio News, Washington.
@@ -2657,10 +2648,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:01:37] Art Bell:  
-Now I'm trying to watch that international line as carefully as I can. I can't always concentrate on it, but for heaven's sakes, wherever you are in Europe or Asia, go ahead, take a plunge. If you've got a question for Dannion, the international number is there. All you've got to do is figure out how to get through. We've got codes on our website, which is `www.artbell.com`, that you can try before the eight hundred number, or you can call the AT&T operator wherever you are. The number is eight hundred eight nine three zero nine zero three. And I'm watching that international line like a hawk, sort of half a hawk. Eight hundred eight nine three zero nine zero three. This hour is on the phone with Dannion Brinkley.
-
-[03:03:23] Unknown Speaker 14:  
-Dannion
+Now I'm trying to watch that international line as carefully as I can. I can't always concentrate on it, but for heaven's sakes, wherever you are in Europe or Asia, go ahead, take the plunge. If you've got a question for Dannion, the international number is there. All you've got to do is figure out how to get through. We've got codes on our website, which is `www.artbell.com`, that you can try before the eight hundred number, or you can call the AT&T operator wherever you are. The number is 800-893-0903. And I'm watching that international line like a hawk, sort of half a hawk. 800-893-0903. This hour is on the phone with Dannion Brinkley.
 
 [03:05:14] Art Bell:  
 Once again, Dannion Brinkley, Dan, you're back.
@@ -3213,20 +3201,11 @@ I know. I'm just messing with you, sir. I'm just messing with you.
 [03:27:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:28:29] Unknown Speaker 15:  
-Eight
-
-[03:28:58] Unknown Speaker 16:  
-Two
-
-[03:29:09] Ross Mitchell:  
-Five five zero three three. First time callers may reach Art at area code seven two seven twelve twenty two, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[03:28:59] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:29:35] Art Bell:  
 You know there really is something to music, something more. I don't know. There's something about music. That's why I play it. I love it. It's part of my soul. And I expect part of yours too.
-
-[03:30:06] Unknown Speaker 17:  
-Dannion Brinkley.
 
 [03:32:01] Art Bell:  
 For your subscription to the After Dark newsletter, call now 1-888-727-5505. That's 1-888-727-5505.
@@ -3633,7 +3612,7 @@ There you are. See you later. That's Dannion Brinkley, and there's his story for
 [03:51:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:52:48] Unknown Speaker 18 (recording):  
+[03:52:48] Unknown Speaker 6 (recording):  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
 [03:52:57] Caller 27 (recording):  
@@ -3657,11 +3636,8 @@ Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital 
 [03:53:34] Art Bell (recording):  
 That. That I
 
-[03:54:00] Unknown Speaker 19:  
-News.
-
-[03:54:00] Jason Walker:  
-I'm Jason Walker. Cleanup efforts underway in Illinois following Sunday's devastating tornado. Wayne County Deputy Sheriff J.D. Fletcher.
+[03:54:03] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. Cleanup efforts underway in Illinois following Sunday's devastating tornado. Wayne County Deputy Sheriff J.D. Fletcher.
 
 [03:54:14] J. D. Fletcher:  
 There was also major damage on Illinois Route 15 at the what is known as the Sims Crossroads. It leveled several business places and some houses.
@@ -3705,5 +3681,5 @@ This is Elvis Presley.
 [04:26:41] Caller 28 (Elvis Presley) (recording):  
 That's right. This is Elvis Presley. I don't want you to get the wrong idea because a lot of people say I'm still alive. I'm not alive. I've been just hanging out on the sidelines.
 
-[04:26:48] Unknown Speaker 8 (recording):  
+[04:26:48] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Come and hang out with us.
