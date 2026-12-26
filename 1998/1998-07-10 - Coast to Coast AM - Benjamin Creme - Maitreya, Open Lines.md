@@ -296,13 +296,25 @@ So it is said.
 Now, Mister Fonda's getting involved in this.
 
 [00:30:00] Art Bell:  
-And Ted Turner's offering to commit mass suicide. What? How do you commit mass suicide when you're one guy?
+And Ted Turner's offering to commit mass-
+
+[00:30:04] Caller 2 (Jack):  
+I guess-
+
+[00:30:04] Art Bell:  
+Suicide. What? How do you commit mass suicide when you're one guy?
 
 [00:30:07] Caller 2 (Jack):  
 I guess you guys CNN.
 
+[00:30:09] Art Bell:  
+You-
+
+[00:30:09] Caller 2 (Jack):  
+Yeah, gas CNN.
+
 [00:30:10] Art Bell:  
-You gas CNN.
+You gas CNN?
 
 [00:30:11] Caller 2 (Jack):  
 Yeah. At any rate, at the point, at the time, I was a corporal.

@@ -20,7 +20,13 @@ Great to have you again.
 Well, thank you.
 
 [00:05:12] Art Bell:  
-Wayne, we're going to go all over the place tonight, but here's where I thought I would start. You know, you're a big health nut, and you claim, as I just read, that any disease, virtually any disease, can be cured with the right kind of a treatment. Linda McCartney just died. She died of breast cancer, Wayne. Mm-hmm. She died doing all the right things, living the healthiest life you can imagine. She was on a vegetarian diet. She had the very best treatment available, and yet she died.
+Wayne, we're going to go all over the place tonight, but here's where I thought I would start. You know, you're a big health nut, and you claim, as I just read, that any disease, virtually any disease, can be cured with the right kind of a treatment. Linda McCartney just died. She died of breast cancer, Wayne.
+
+[00:05:35] Wayne Green:  
+Mm-hmm.
+
+[00:05:36] Art Bell:  
+She died doing all the right things, living the healthiest life you can imagine. She was on a vegetarian diet. She had the very best treatment available, and yet she died.
 
 [00:05:50] Wayne Green:  
 Well, of course, we have to define the very best treatment available. If she followed Lorraine Day's recipe, I think she would have recovered just as Lorraine did, and I was very impressed with your interview with her. And I've been talking with her, and she sent me her books, and she is saying the same things that I have discovered after reading hundreds of books about this subject. And that is that you can get over even cancer if you rebuild your immune system, and that means stopping with the poisons. Stop putting poisons in your body.

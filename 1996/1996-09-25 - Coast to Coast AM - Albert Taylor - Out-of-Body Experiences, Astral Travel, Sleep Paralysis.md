@@ -496,16 +496,22 @@ Dannion did exactly the same thing. Before he began to really investigate, he we
 Exactly, and that's what I say. You know, skepticism is very healthy. I don't tell people just I don't tell people that I'm here to convince you because I'm just going to give you some tools that you can go out and find out for yourself. Then you come back and say, Oh my God, this is real.
 
 [00:43:59] Art Bell:  
-How sure are you it's real? In other words, how sure are you that it is not simply a dream state, the moving electrified synapses of your brain clicking away while you sleep? How do you know it's not?
+How sure are you it's real? In other words, how sure are you that it is not simply a dream state, the moving electrified synapses of your brain clicking away while you sleep? How do you know it's not that?
 
 [00:44:13] Albert Taylor:  
 How sure am I?
 
 [00:44:14] Art Bell:  
-Yes,
+Yes.
 
 [00:44:14] Albert Taylor:  
-I would say 110. That's how sure I am. I don't doubt it at all. Not just because of floating out of the body, but I have had so many interesting experiences. See, all of this caught me by surprise, and I and we've only scraped the surface of what really happens while you're OBE.
+I would say 110%. That's how sure I am.
+
+[00:44:20] Art Bell:  
+How long-
+
+[00:44:20] Albert Taylor:  
+I don't doubt it at all. Not just because of floating out of the body, but I have had so many interesting experiences. See, all of this caught me by surprise, and I and we've only scraped the surface of what really happens while you're OBE.
 
 [00:44:33] Art Bell:  
 Right.

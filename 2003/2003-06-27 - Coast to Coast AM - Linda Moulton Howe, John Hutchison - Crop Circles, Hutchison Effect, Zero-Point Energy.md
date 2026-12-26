@@ -1192,10 +1192,10 @@ Anyway, wires hanging in the air generating this enormous amount of voltage, whi
 And
 
 [01:30:52] Art Bell:  
-It's coming. It's you know, we should talk a little about the possible source. Do you have any ideas on actually where? Well,
+It's coming. It's you know, we should talk a little about the possible source. Do you have any ideas on actually where?
 
 [01:31:04] John Hutchison:  
-It could be. I was thinking of maybe it was some type of telluric earth currents from the that run at twenty cycles per second from the geomagnetic field. That's no,
+Well, it could be. I was thinking of maybe it was some type of telluric earth currents from the- that run at twenty cycles per second from the geomagnetic field. That's no,
 
 [01:31:12] Art Bell:  
 No.
