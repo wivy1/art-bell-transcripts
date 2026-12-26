@@ -1205,7 +1205,7 @@ Well, as a matter of fact, sir, you're not quite correct about that. As a matter
 President Clinton officially named Larry Potts yesterday as the FBI's brand new deputy director. The man who is now in charge of the Oklahoma City bombing investigation. Now you listen to me carefully. The president has named Larry Potts as the new deputy director of the FBI, and in fact, he is the man now in charge of the bombing of the Oklahoma Federal Building. Incredibly, he was just censured for his role in the Randy Weaver siege, in which Mr. Weaver's wife was shot holding a baby in her arms by an FBI sharpshooter. He was also involved in the Waco incident. Now that is news just hours old, and I thought everybody ought to hear it. East of the Rockies, you're on the air with Douglas.
 
 [01:11:36] Caller 20:  
-Ah yeah. Ah Douglas. Yes. Well, it seems to me prisoners of war are not routinely let go. You know. So are you saying that he should be let go, or that it should be commuted to life in prison instead of death penalty? Good question.
+Ah yeah. Ah, Douglas. Yes. Well, it seems to me prisoners of war are not routinely let go. You know. So are you saying that he should be let go, or that it should be commuted to life in prison instead of death penalty? Good question.
 
 [01:11:51] Douglas Palaschak:  
 Prisoners of war are routinely let go, as I understand it, when the war ends.

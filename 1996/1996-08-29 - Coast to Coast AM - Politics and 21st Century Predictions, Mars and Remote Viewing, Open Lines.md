@@ -2502,7 +2502,7 @@ Sounds great. Hey, Art, by the way, I did get your book, and it is fantastic. I 
 It is a cool book, and I haven't advertised in a long time. I've got a neat fax here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
 
 [02:39:27] Caller 48:  
-Well, go Art. Just keep keep on doing great work. Okay.
+Well, go, Art. Just keep keep on doing great work. Okay.
 
 [02:39:31] Art Bell:  
 Thank you.

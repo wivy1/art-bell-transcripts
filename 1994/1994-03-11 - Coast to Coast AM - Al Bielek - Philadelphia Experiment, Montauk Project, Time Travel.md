@@ -2489,7 +2489,7 @@ All right, caller, thank you, Al. What do you know about these black helicopters
 Yes, they're all over the nation. They're under army control, but there's also a special group. I've heard the initials of which actually is administrative control of all the black helicopters, and they are a multinational force now.
 
 [02:53:14] Art Bell:  
-Actually, actually, I think Al, it's a multi-jurisdictional force.
+Actually, actually, I think, Al, it's a multi-jurisdictional force.
 
 [02:53:18] Al Bielek:  
 Right, and they can include foreign military personnel. They all wear the same uniform without any ID name badges. There's no identification numbers on the black helicopter, so they can't trace where they came from.

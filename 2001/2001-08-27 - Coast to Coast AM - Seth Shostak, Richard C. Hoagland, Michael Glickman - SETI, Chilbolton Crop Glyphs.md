@@ -445,7 +445,7 @@ You know though this is the exact same reason that Seth says that a similar sign
 That's correct. In fact, we have some proof of that because during a false alarm we had in 1997, we saw exactly what happens when we do get a signal, and the first thing that happens is that the New York Times starts calling you up. So there is no possibility of a cover up from a radio signal as well, and a radio signal has the advantage that you get a lot more information, and anybody anywhere in the world can receive it.
 
 [00:23:34] Art Bell:  
-Well, now I didn't say I believe that Seth. I just said that's what you say.
+Well, now I didn't say I believe that, Seth. I just said that's what you say.
 
 [00:23:38] Seth Shostak:  
 You can check with the New York Times.

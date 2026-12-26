@@ -1250,7 +1250,7 @@ Here comes that noise again. What I do, Debbie, Debbie,
 Everybody,
 
 [01:26:38] Art Bell:  
-Debbie, Debbie, we're getting that Debbie. We're getting that noise again. Can you jiggle your mic cord a little bit?
+Debbie, Debbie, we're getting that, Debbie. We're getting that noise again. Can you jiggle your mic cord a little bit?
 
 [01:26:45] Debbie Anderson:  
 My mic cord, surely.

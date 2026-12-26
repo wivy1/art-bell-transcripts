@@ -1303,7 +1303,7 @@ I thought that's what you were going to say.
 Jim and I are going to talk about a number of things a little later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.
 
 [02:39:49] James Erjavec:  
-Okay, well let me plug the book, The Case for the Face. Probably the easiest way to get it is to go to Amazon.com and my website. You can access through Art Bell's website is probably the simplest way to do that at this point.
+Okay, well let me plug the book, The Case for the Face. Probably the easiest way to get it is to go to amazon.com and my website. You can access through Art Bell's website is probably the simplest way to do that at this point.
 
 And there are a couple papers on my website now. They're geology papers, of course, but they talk about water on Mars and possible ice on Mars. You know, found possibly way before the polar lander that just went off. This is water. A paper by Harry Moore and it's appears to be ice that is found in an impact crater. And go ahead and read Harry's analysis of that and my analysis of the face itself, which shows evidence of water erosion, possible shoreline features. So one of the things about Mars is, and life in general, and what NASA is looking for is they're looking for water.
 

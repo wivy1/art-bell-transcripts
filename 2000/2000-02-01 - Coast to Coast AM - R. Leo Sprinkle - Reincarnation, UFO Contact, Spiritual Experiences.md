@@ -1170,7 +1170,7 @@ Is it is it is it on `Amazon.com`? And
 I believe it's on `Amazon.com` and other other sources.
 
 [01:53:07] Art Bell:  
-If it's on `Amazon.com`, we've got a link to it right now. So that's one way you can get it, folks. And
+If it's on `amazon.com`, we've got a link to it right now. So that's one way you can get it, folks. And
 
 [01:53:12] R. Leo Sprinkle:  
 Soul samples, personal explorations in reincarnation and UFO experiences, and my office address is one zero five South Fourth Street in Laramie, Wyoming eight two zero seven zero.

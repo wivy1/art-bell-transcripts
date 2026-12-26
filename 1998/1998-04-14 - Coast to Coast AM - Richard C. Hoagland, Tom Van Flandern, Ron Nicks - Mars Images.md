@@ -272,7 +272,7 @@ Well, let me add a little bit of contradiction to something that Tom said a coup
 Sure.
 
 [00:51:59] Richard C. Hoagland:  
-And so it was that comparison technique that allowed Mark to go to the Viking imagery, apply these set of algorithms used in Desert Storm, and to come up with some amazing new information that we never had before. That the face on Mars was the most non-fractal, meaning the most non-self-similar, looking like the rest of the mesas down there of anything that he looked at. In how many thousand square miles did he look at Tom?
+And so it was that comparison technique that allowed Mark to go to the Viking imagery, apply these set of algorithms used in Desert Storm, and to come up with some amazing new information that we never had before. That the face on Mars was the most non-fractal, meaning the most non-self-similar, looking like the rest of the mesas down there of anything that he looked at. In how many thousand square miles did he look at, Tom?
 
 [00:52:25] Tom Van Flandern:  
 I don't recall. Several.

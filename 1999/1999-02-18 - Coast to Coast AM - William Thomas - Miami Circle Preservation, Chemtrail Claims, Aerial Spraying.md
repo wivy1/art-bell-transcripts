@@ -11,7 +11,7 @@ From the High Desert and the GREAT American Southwest, I bid you all a good even
 I've got big breaking news on Miami. On the Miami Circle and I think that Richard C. Hoagland is deserving of breaking the news to you. We've got Richard C. Hoagland and Robert Ghost Wolf, the real Robert Ghostwolf, standing by to break the news to you on what has occurred in Miami. And then next hour you're definitely not going to want to miss William Thomas and Contrails. And by the way for those you who are following the Contrail story, I took my own photographs, here over my little Pahrump Valley or not so little valley actually, of the damnedest Contrails you ever saw in your whole life. I've got'em up on the web now. You can go take a look. One more note that I should give you. We are getting slammed right now with a severe, I repeat, a severe electromagnetic storm from the sun. For those of you who follow things like this the "A Index" which is normally at about 10 or lower is right now at 63. This is one of the more severe storms we have experienced to date. And you might kind of let that little fact bounce around in the back of your mind after last night's program with Gordon Michael Scallion. We're getting slammed. And so those of you who are used to listening to me at some long distant station may find tonight that you can't hear it. And that's because the absorption level in the ionosphere is reaching critical levels and so communications are going to be disrupted. This solar cycle is really something. So all of that in a moment.
 
 [00:03:00] Art Bell:  
-Now let us go to the phones and as usual as we've been going through this now for, I don't know, how long Richard?
+Now let us go to the phones and as usual as we've been going through this now for, I don't know, how long, Richard?
 
 [00:03:10] Richard C. Hoagland:  
 Oh, several lifetimes.
@@ -188,7 +188,7 @@ Going to reach the next level and there's some pretty amazing things I have to t
 You promised, yeah, you promised now.
 
 [00:16:52] Richard C. Hoagland:  
-I know, well come on I haven't teased people for a long time Art. I've been very good about that.
+I know, well come on I haven't teased people for a long time, Art. I've been very good about that.
 
 [00:17:00] Art Bell:  
 I want to add one little quick thing here in a sorta of a sense that you probably won't understand Richard. I feel sorry for Michael Baumann. In other words.
@@ -359,7 +359,7 @@ Why do we have courts and judicial systems and why do we pay taxes and why do we
 Richard to me what I means and I think I can speak for a lot of American's is that occasionally, God, occasionally it's too occasional, but at least it happened. We really can do, the spiritually vs. the money thing and politics and power, we can do the right thing. And we did. We have done a good thing, we have done the right thing and I believe in this whole Karma business and I think that for all of us it is a victory and I think it increases the spiritual level of everybody. So it's a victory for everybody!
 
 [00:30:23] Richard C. Hoagland:  
-Now what I want to do is I want to do a show and obviously your schedule being what it is we'll have to decide it in the next couple of days, but the mayor has agreed to be a guest on your show Art.
+Now what I want to do is I want to do a show and obviously your schedule being what it is we'll have to decide it in the next couple of days, but the mayor has agreed to be a guest on your show, Art.
 
 [00:30:41] Art Bell:  
 Wonderful.
@@ -419,7 +419,7 @@ No, it was a bottom-up decision.
 It was a bottom-up, it was people coming together. It really was the closing of a circle.
 
 [00:32:47] Art Bell:  
-Yeah, yeah, absolutely astounding Richard. Ghostwolf?
+Yeah, yeah, absolutely astounding, Richard. Ghostwolf?
 
 [00:32:49] Robert Ghost Wolf:  
 Yes.
@@ -434,7 +434,7 @@ Well I would to like let the people of Miami know and the other people who have 
 Well I'm pretty good friends with a bunch of major country stars so.
 
 [00:33:30] Richard C. Hoagland:  
-Can we have Crystal Gayle Art?
+Can we have Crystal Gayle, Art?
 
 [00:33:32] Robert Ghost Wolf:  
 She want's to come.

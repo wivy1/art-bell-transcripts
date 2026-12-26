@@ -824,7 +824,7 @@ The Icebreaker. Yes, sir.
 And we loaded five. I think it was five crates of rocks and about two or three hundred ice cores at the same time. And we brought them back to the states. Where they were going, I don't know. I didn't see the bill on them, but we definitely loaded rocks from the Antarctic. In fact,
 
 [00:43:08] Art Bell:  
-That's what Wayne said. Five crates, didn't you say that Wayne?
+That's what Wayne said. Five crates, didn't you say that, Wayne?
 
 [00:43:12] Wayne Green:  
 I said about 800 pounds is what my informant told me. Yeah. That they picked up down there, and it was addressed to NASA.

@@ -1715,7 +1715,7 @@ Let me finish, please. Let me finish, please. Let me finish. And why doesn't Jim
 Mr. Korff, did you not contribute to the adjectives that allowed this story to be written? And are you not in collusion with Mr. Kiviat right now? That this radio show that we are doing proves that there is a controversy, so that Mr. Kiviat can sell a television show to Fox based on yours and my's controversy.
 
 [02:09:41] Kal Korff:  
-Jim, you need to talk to Bob Kiviat. I don't know what you're talking about. Okay. It's no secret, no Jim. Seriously, in fact, I will have Bob call you tomorrow, and then I'll have him call Art, okay? Because the truth is,
+Jim, you need to talk to Bob Kiviat. I don't know what you're talking about. Okay. It's no secret, no, Jim. Seriously, in fact, I will have Bob call you tomorrow, and then I'll have him call Art, okay? Because the truth is,
 
 [02:09:53] Jim Dilettoso:  
 Is it not a fact?

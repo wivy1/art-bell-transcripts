@@ -778,7 +778,7 @@ Hard, hardcore.
 Yeah, yeah, very hardcore. I mean, I was one of them. I was one of them.
 
 [01:00:52] Art Bell:  
-I know. All right, look, the book is "The Contact Has Begun: The True Story of a Journalist's Encounter with Alien Beings." I recommend it to you all. We have a link on our website to `Amazon.com` when you can buy it. And Phil, we're going to have you on again.
+I know. All right, look, the book is "The Contact Has Begun: The True Story of a Journalist's Encounter with Alien Beings." I recommend it to you all. We have a link on our website to `amazon.com` when you can buy it. And Phil, we're going to have you on again.
 
 [01:01:05] Phillip H. Krapf:  
 Okay, Art.

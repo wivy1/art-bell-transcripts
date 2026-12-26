@@ -715,7 +715,7 @@ Absolutely
 War. That's what they're singing about, and war is one of the things the Pentagon report suggests we could be in as a result of the climate change, when food gets scarce and materials get scarce and oil gets scarce. Could there be a war over something like that? You better believe it, and that's one of the conclusions in the Pentagon report. One we'll talk about. Once again, Jim Motavalli and his book "Feeling the Heat: Dispatches from the Front Lines of Climate Change." By the way, Jim, where can the book be obtained?
 
 [01:06:46] Jim Motavalli:  
-Well, I think you could buy it anywhere on the, you know, online at `Amazon.com` or in most bookstores. I think it should be available. It's published by Routledge, which is pretty widely available.
+Well, I think you could buy it anywhere on the, you know, online at `amazon.com` or in most bookstores. I think it should be available. It's published by Routledge, which is pretty widely available.
 
 [01:06:58] Art Bell:  
 All right. Do you have a hard time getting it published?

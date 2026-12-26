@@ -2315,7 +2315,7 @@ And I guess the thing with the president.
 Well, the thing is, I think it's kind of sad that they take something like Monica to bring him down when there are so many other issues that you know.
 
 [02:14:55] Art Bell:  
-You know, no Pamela. You know, Monica is not bringing him down.
+You know, no, Pamela. You know, Monica is not bringing him down.
 
 [02:15:00] Pamela Stonebrooke:  
 Well, he's bringing himself down.

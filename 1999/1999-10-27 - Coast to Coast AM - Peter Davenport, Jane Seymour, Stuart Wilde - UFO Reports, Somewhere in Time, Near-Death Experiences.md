@@ -563,7 +563,7 @@ Now listen, hold on, Stuart. We're at the bottom of the hour. This is a shortene
 Stuart Wilde is here. He's written 20 books. One of them called The Quickening. So the world comes full circle, and I get to interview you, Stuart. Running with the night is what we're doing. Good morning, everybody. We'll get right back to.
 
 [01:09:21] Art Bell:  
-That horrid little story about this new flu strain, just breaking in the last few hours, is on my website as well, and you can read all about Stuart Wilde as well. We've got listings for I think the majority of his 20 books up there, so just scroll on down into the guest area, and you'll be able to hop over to `Amazon.com` and buy one or check one out or do whatever you want to do.
+That horrid little story about this new flu strain, just breaking in the last few hours, is on my website as well, and you can read all about Stuart Wilde as well. We've got listings for I think the majority of his 20 books up there, so just scroll on down into the guest area, and you'll be able to hop over to `amazon.com` and buy one or check one out or do whatever you want to do.
 
 [01:09:55] Art Bell:  
 Once again, ladies and gentlemen, Stuart Wilde, Stuart, welcome back. I've got to take it back for a second. I just can't leave alone this gray thing. Not everybody, Stuart, has seen a gray. Now, was the gray that you saw one or several? I don't know. Were they, for example, like the photographs that we've seen from Whitley Strieber, of what or pictures of what a gray looks like? I mean, were they typical? Were they any different? Can you describe what you saw?

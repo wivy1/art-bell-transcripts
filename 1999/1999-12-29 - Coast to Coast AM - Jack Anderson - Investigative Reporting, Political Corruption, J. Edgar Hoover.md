@@ -69,7 +69,7 @@ Let me extinguish my radio.
 Thank you. I like an alert caller.
 
 [00:30:36] Caller 2 (Mike):  
-Yeah, Aloha Art.
+Yeah, Aloha, Art.
 
 [00:30:37] Art Bell:  
 Yes.

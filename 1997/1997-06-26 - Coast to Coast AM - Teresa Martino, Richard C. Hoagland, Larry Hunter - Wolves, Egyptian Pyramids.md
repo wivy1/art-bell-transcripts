@@ -1916,7 +1916,7 @@ Yes, by the tourist police, of which I eventually went to and gave them the phot
 So you gave them the proof that Zahi was digging illegally.
 
 [02:32:37] Larry Hunter:  
-Well, I didn't say. Now you Art, be careful here. This is alleged in the way. All I can say is that Hawass's signature is the only one that will allow that ladder to go up. Your inferences can go anywhere they want.
+Well, I didn't say. Now you, Art, be careful here. This is alleged in the way. All I can say is that Hawass's signature is the only one that will allow that ladder to go up. Your inferences can go anywhere they want.
 
 [02:32:48] Art Bell:  
 All right, but Richard, you said earlier that Zahi is going to be greeted with the plea by the. Well,

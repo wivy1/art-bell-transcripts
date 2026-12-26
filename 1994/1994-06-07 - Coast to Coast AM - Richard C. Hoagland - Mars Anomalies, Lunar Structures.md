@@ -224,7 +224,7 @@ And that I've now dealt with. I've had representatives come and stay with us and
 All right, very short on time.
 
 [00:21:19] Richard C. Hoagland:  
-You got to understand that these were well-meaning men, and they were men. They were not women because we're dealing with the '50s and '60s. And when they got this recommendation, I think Art, that they felt they were doing a valiant public service in deciding that if they ever found the evidence, they would quietly put it in a drawer.
+You got to understand that these were well-meaning men, and they were men. They were not women because we're dealing with the '50s and '60s. And when they got this recommendation, I think, Art, that they felt they were doing a valiant public service in deciding that if they ever found the evidence, they would quietly put it in a drawer.
 
 [00:21:37] Art Bell:  
 Richard C. Hoagland, hold on, we'll come right back to you. This is Coast to Coast AM PM, the first hour. I'm Art Bell on the CBC Radio Network, stay right there.

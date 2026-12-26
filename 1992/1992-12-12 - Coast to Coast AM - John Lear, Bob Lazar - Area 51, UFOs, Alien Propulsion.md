@@ -1737,7 +1737,7 @@ Right.
 Well please don't don't write to me asking that.
 
 [02:31:03] Art Bell:  
-Well there is this though Bob. If you had built a time machine using some of that technology, would you be likely to admit it? That may give you some clues to why people think that you may have it, even though you say you don't.
+Well there is this though, Bob. If you had built a time machine using some of that technology, would you be likely to admit it? That may give you some clues to why people think that you may have it, even though you say you don't.
 
 [02:31:25] Bob Lazar:  
 Yeah. Well.
@@ -2853,7 +2853,7 @@ Well, I think you might. He held the audience in the palm of his hand, and every
 Well, ma'am, what kind of things did he say? I mean, the rest of his.
 
 [03:38:54] Caller 32 (Billy):  
-His knowledge of electronics is absolutely impeccable. I would love to hear Bob Lazar and Al Bielek get together. And if you like Art, I will send you Al Bielek's number, and maybe sometime you could do a show with him.
+His knowledge of electronics is absolutely impeccable. I would love to hear Bob Lazar and Al Bielek get together. And if you like, Art, I will send you Al Bielek's number, and maybe sometime you could do a show with him.
 
 [03:39:11] Art Bell:  
 Why not? Oh, why not? Indeed, call my network and.

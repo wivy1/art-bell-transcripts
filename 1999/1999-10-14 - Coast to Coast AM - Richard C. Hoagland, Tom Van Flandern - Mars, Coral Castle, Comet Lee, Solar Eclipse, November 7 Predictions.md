@@ -149,7 +149,7 @@ All right. But at this point there's no reason for anybody in this audience who'
 Well, lets, let me do a couple of the numbers here. The asteroid searches that are being conducted by people that feed their data into Marsden are limited by the brightness and distance of the objects they can detect. In other words, the farther away and the smaller the object, the less likely it is you're going to find it in these open, above-board searches.
 
 [03:12:12] Art Bell:  
-That, you would agree with that Tom?
+That, you would agree with that, Tom?
 
 [03:12:15] Tom Van Flandern:  
 Yes.

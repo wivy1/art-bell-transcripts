@@ -764,7 +764,7 @@ You would have to. The way to effectively do it would be to aerosolize any numbe
 He's got
 
 [01:12:05] Edward A. Dames:  
-Put him in the truck, aerosolize it, drive around the city a few times at night. Under you got to do it at night because when the sun comes out, the ultraviolet radiation will break the peptide bonds in amino acids and denature your organism. So it's a whole science Art.
+Put him in the truck, aerosolize it, drive around the city a few times at night. Under you got to do it at night because when the sun comes out, the ultraviolet radiation will break the peptide bonds in amino acids and denature your organism. So it's a whole science, Art.
 
 [01:12:19] Art Bell:  
 Oh, that's interesting. He's got 6,000 gallons of anthrax. That's a lot of anthrax.
@@ -1499,7 +1499,7 @@ Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 
 Guess not. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM with Major Ed Dames, PSI TECH's Ed Dames, as a guest, and we are going to bore in on the phones this hour. Stores everywhere, indeed. All right. I have, I've got that photograph on my live studio cam. If you go to my website and click on the studio cam, you'll see the Star Registry frame. It's a great big thing. I mean, it's probably like sixteen by twenty or something. Big. I've also got in front of me somebody just refaxed it again from the Washington Post. I guess you can check this out if you want at `washingtonpost.com`. Associated Press story with regard to Malaysia Kuala Lumpur. Anxious to clear its skies, Malaysia will try Russian technology touted to create cyclones that chase away haze. The state-owned Russian company, state-owned, yeah, right, has promised that the first demonstration will be free. Malaysia says, quote, since it doesn't cost us anything, there is no harm in allowing them to demonstrate it to us. Skies from Thailand to Australia have been clogged with thick haze for four months now, endangering the health of millions. The Russians claim they have a satellite that can do this, and they're about to try it. And no, it does not come under the treaty that bars weather modification because Malaysia is allowing it. With regard to the major's presentation tonight, Darrell in LA says, "Art, quick note for what it's worth. I'm listening like a hawk for speech patterns and other indicators with respect to Ed Dames. This and my gut tells me he is convinced of what he speaks and is demonstrating the intended stress. Major Dames, how much chance is there that you could be wrong?
 
 [02:30:31] Edward A. Dames:  
-As far as I'm concerned, and it zip zero. It's going to happen. Nothing's going to get in the way. No, it will happen as will dissipate and we'll be overcome by diseases because we can't get our act together. It's almost like it's a destiny Art.
+As far as I'm concerned, and it zip zero. It's going to happen. Nothing's going to get in the way. No, it will happen as will dissipate and we'll be overcome by diseases because we can't get our act together. It's almost like it's a destiny, Art.
 
 [02:30:54] Art Bell:  
 Huh. Somebody, my age, fifty two, John is asking, do you think the submarine service might take me back sea level? How about below it? Ask Ed.

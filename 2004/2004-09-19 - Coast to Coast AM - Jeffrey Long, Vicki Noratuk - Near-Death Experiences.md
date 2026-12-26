@@ -197,7 +197,7 @@ Yeah, this is Mark in Dayton, Ohio.
 Hello, Mark.
 
 [00:26:25] Caller 5 (Mark):  
-Yeah, I could Art. I could talk to you probably for an hour or two about climate change and pollution and so on and so forth. I studied oceanography and environmental chemistry at Texas A&M, but we don't need to get into that. I can call you later about that. Anyway, yeah, I'm thinking you might have heard this from George Noory earlier. You probably talk to him from time to time, don't you?
+Yeah, I could, Art. I could talk to you probably for an hour or two about climate change and pollution and so on and so forth. I studied oceanography and environmental chemistry at Texas A&M, but we don't need to get into that. I can call you later about that. Anyway, yeah, I'm thinking you might have heard this from George Noory earlier. You probably talk to him from time to time, don't you?
 
 [00:26:45] Art Bell:  
 From time to time. Yeah,

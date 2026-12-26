@@ -143,7 +143,7 @@ Really?
 Yes. Most definitely.
 
 [00:38:08] Art Bell:  
-I know that Kevin. She was really big on OBEs for a while, really, really big on OBEs, and I've done a lot of research into OBEs, and I did it for a long time, and then suddenly, without warning, I had one myself.
+I know that, Kevin. She was really big on OBEs for a while, really, really big on OBEs, and I've done a lot of research into OBEs, and I did it for a long time, and then suddenly, without warning, I had one myself.
 
 [00:38:25] Kevin Ryerson:  
 Fascinating.

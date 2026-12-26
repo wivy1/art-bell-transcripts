@@ -155,7 +155,7 @@ Oh, John, I would say you are the great granddaddy of researchers in the UFO fie
 There was a lot of people before me, but as far as George Knapp is concerned, it would be nice for once in a while for him to say, you know, John Lear was the.
 
 [00:17:33] Art Bell:  
-Well, he may John. What he may feel is, you know, he was a mainline sort of journalist, and he may feel that he was one of the first mainline journalists to really turn his head to this whole affair, and that may be fair to say.
+Well, he may, John. What he may feel is, you know, he was a mainline sort of journalist, and he may feel that he was one of the first mainline journalists to really turn his head to this whole affair, and that may be fair to say.
 
 [00:17:48] John Lear:  
 Yeah,

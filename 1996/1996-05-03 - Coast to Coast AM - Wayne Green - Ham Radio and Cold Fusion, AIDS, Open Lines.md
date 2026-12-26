@@ -2546,7 +2546,7 @@ For example.
 For example, copper. For example, silver, beryllium, boron, antimony, and so forth.
 
 [02:02:01] Art Bell:  
-All right, good Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBZ Radio Network.
+All right, good, Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBZ Radio Network.
 
 [02:02:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -3514,7 +3514,7 @@ My question for you, Mister Green, is about the moon thing and everything. I mea
 Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. And therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
 
 [02:37:06] Art Bell:  
-All right, good Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
+All right, good, Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
 
 [02:37:13] Caller 24:  
 Hi. Yes. Let me turn off my radio.

@@ -1045,7 +1045,7 @@ There's a service called the UFO News Clipping Service that not only lists a lot
 Where are they located?
 
 [01:30:57] George Knapp:  
-What? I don't have the addresses here. Perhaps Art, you tell me. How do we arrange to get this lady the address?
+What? I don't have the addresses here. Perhaps, Art, you tell me. How do we arrange to get this lady the address?
 
 [01:31:02] Art Bell:  
 Well, we might bring it to the program next week.

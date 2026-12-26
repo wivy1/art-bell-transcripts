@@ -1055,7 +1055,7 @@ Well, NASA's a funded agency, and for the most part, uh, has no comment, and uh,
 Can tell you an interesting story about, uh, NASA, about five or six.
 
 [01:26:59] Art Bell:  
-All right, just, just one second Randolph. Where are you calling from, my friend.
+All right, just, just one second, Randolph. Where are you calling from, my friend.
 
 [01:27:04] Art Bell:  
 All right. Uh. Alright. Well, listen on the air. Uh, Randolph, go ahead.
@@ -1313,7 +1313,7 @@ Thank you.
 All right caller, thank you. Uh, thank you very much.
 
 [01:41:29] Art Bell:  
-All right. What do you know Randolph, about - anybody or anything - inside the Earth? Anything?
+All right. What do you know, Randolph, about - anybody or anything - inside the Earth? Anything?
 
 [01:41:36] Randolph Winters:  
 Uh, Yeah. And there's quite a story to that:

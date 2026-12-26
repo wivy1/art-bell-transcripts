@@ -527,7 +527,7 @@ Who said what?
 And he said that he was looking through one of their closets there for some tape to use, and he found one and put it on, and it was the entire Apollo 11 trip. Only the tape was dated five months before the trip.
 
 [00:24:57] Art Bell:  
-So you would think that would be the most important. You know, it's funny Wayne. So many times I've heard you say it couldn't have happened. The spacesuits could not have fit through the LEM. You know, the measurements and everything. I thought that would have been the most important. That's key. Also,
+So you would think that would be the most important. You know, it's funny, Wayne. So many times I've heard you say it couldn't have happened. The spacesuits could not have fit through the LEM. You know, the measurements and everything. I thought that would have been the most important. That's key. Also,
 
 [00:25:11] Wayne Green:  
 Wait, wait, wait. How can dust in that? One of the things that they did not put on the show that I think would have been very compelling was a demonstration in the laboratory of what happens to dust when you evacuate all of the air, and it turns to like stone, and you can bounce a steel ball off of it, and you cannot make a footprint or a tire print. And tire prints,

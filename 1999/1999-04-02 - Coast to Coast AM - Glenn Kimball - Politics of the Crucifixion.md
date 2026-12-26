@@ -53,7 +53,7 @@ Yeah Art, this film, being an executive producer in this case, meant that I enco
 Oh there's a million ways to look at this. There are people that believe that babies in the womb are receiving communication already, but there's all kinds of research and I want to take you out on a limb here Jon, but there's a lot of research.
 
 [00:03:16] Jon Voight:  
-See how happily I go Art.
+See how happily I go, Art.
 
 [00:03:19] Art Bell:  
 Well I don't know. This does take you out on a limb. There's a lot of research now showing that very small children tend to have spontaneous remembrance of what appears to be a prior life, and they have this very early, one, two and three years of age. They've said the most remarkable things, many of them confirmed and said as an adult almost, so there's a lot of things that I think we don't know about children. Then they tend to get conditioned out of that by society that's stamping us all into a mold.
@@ -83,7 +83,7 @@ Well it was like a game and one thing we did with the children, which was part o
 And the number of hours you have to work to make a movie are unlimited aren't they?
 
 [00:08:23] Jon Voight:  
-Yes. You know too much Art! Remarkably the boy who was the lead has to play twins, and we found triplets.
+Yes. You know too much, Art! Remarkably the boy who was the lead has to play twins, and we found triplets.
 
 [00:08:31] Art Bell:  
 Oh no kidding?!
@@ -311,7 +311,7 @@ Can you imagine? Well I tell you, it's been a pleasure.
 Can I have you back sometime?
 
 [00:28:53] Jon Voight:  
-I'd love to talk to you again Art. I wish you the very best and I know that everybody in my office is talking about you all the time, and you're affecting many people's lives in a positive way, and I'm very grateful for you.
+I'd love to talk to you again, Art. I wish you the very best and I know that everybody in my office is talking about you all the time, and you're affecting many people's lives in a positive way, and I'm very grateful for you.
 
 [00:29:11] Art Bell:  
 Thank you my friend and good night.

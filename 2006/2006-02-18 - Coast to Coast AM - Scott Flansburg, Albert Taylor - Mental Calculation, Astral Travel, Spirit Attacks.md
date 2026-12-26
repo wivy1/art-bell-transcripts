@@ -2356,7 +2356,7 @@ I would think.
 I mean, I would, you know, and it makes sense if it was on solitary confinement, and when they literally say, "I have nothing to do here, I want to learn how to travel out of my body," so I get tons of letters from prisoners.
 
 [02:10:48] Art Bell:  
-We got a big, big audience in the joint Albert.
+We got a big, big audience in the joint, Albert.
 
 [02:10:51] Albert Taylor:  
 Definitely.

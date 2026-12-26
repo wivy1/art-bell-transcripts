@@ -1784,7 +1784,7 @@ In other words, that would be a little safety margin thing you'd build into it.
 Exactly, and I was wondering if see, of course, I haven't worked out the science of how to actually do that since this is all speculative. But that was my theory.
 
 [02:42:21] Douglas Mulhall:  
-Far from speculative, the Foresight Institute, which is founded by Eric Drexler, who is often referred to as the father of nanotechnology, has proposed, and you can see it on their website at `Foresight.org`, a series of safety mechanisms for controlling self-replicating mechanisms, and one of them is to have a built-in fail-safe mechanism, exactly along the lines of what you just discussed,
+Far from speculative, the Foresight Institute, which is founded by Eric Drexler, who is often referred to as the father of nanotechnology, has proposed, and you can see it on their website at `foresight.org`, a series of safety mechanisms for controlling self-replicating mechanisms, and one of them is to have a built-in fail-safe mechanism, exactly along the lines of what you just discussed,
 
 [02:42:46] Caller 17 (Tim):  
 Well, that makes me feel really good.

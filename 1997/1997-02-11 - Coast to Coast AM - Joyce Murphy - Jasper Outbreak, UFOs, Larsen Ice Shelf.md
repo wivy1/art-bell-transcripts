@@ -1391,7 +1391,7 @@ I'm sorry. All of this is new to me, Joyce. Had you heard about any of this?
 No, I don't believe I have. I guess I'm not usually, you know, in on health problems unless they affect around here. I'm always chasing UFOs, and I guess the only reason I got in on this Arkansas thing was because there was possibly a UFO involved. But I don't. That's terrible. I mean, that's. It's like I heard somewhere that right before the Earth changes or something, that there's going to be a lot of new viruses and bacteria that affect us. Did somebody predict that?
 
 [01:18:10] Art Bell:  
-Oh, many people have Joyce. Yeah. There's something going on that I call the quickening. That is sort of a summation of everything that seems to be going on. All these new diseases, mysteries, economic problems accelerating, political problems accelerating, in every aspect of life, a quickening. I've been talking about that now for years. Clearly, there are changes underway, and we are headed toward a large change of some kind, Joyce. Do you get that sense?
+Oh, many people have, Joyce. Yeah. There's something going on that I call the quickening. That is sort of a summation of everything that seems to be going on. All these new diseases, mysteries, economic problems accelerating, political problems accelerating, in every aspect of life, a quickening. I've been talking about that now for years. Clearly, there are changes underway, and we are headed toward a large change of some kind, Joyce. Do you get that sense?
 
 [01:18:49] Joyce Murphy:  
 Yeah, I believe that. I really, I totally believe that. I think we're the human resonance. Are you familiar with that?

@@ -2028,7 +2028,7 @@ I think that's typical of her age person, but you know, the one earring thing ha
 I wouldn't wear one.
 
 [02:19:49] Caller 31:  
-Well, I know Art, but you're about my age, and I wouldn't wear one. Well, I do wear earrings.
+Well, I know, Art, but you're about my age, and I wouldn't wear one. Well, I do wear earrings.
 
 [02:19:55] Art Bell:  
 Well, no, it's all right for you.

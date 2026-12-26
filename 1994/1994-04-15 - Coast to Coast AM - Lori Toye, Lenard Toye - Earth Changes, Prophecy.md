@@ -1406,7 +1406,7 @@ All right, all right, thank you. So in other words, study your Bible, translated
 Right, and you know at this time I'd like to put something in here that is really important. I haven't had a chance to get it.
 
 [01:28:33] Art Bell:  
-All right, well I'll tell you what Lori, I will hold you over for a bit longer. So hold on, we're at the top of the hour. I have to break here. So can you hold on?
+All right, well I'll tell you what, Lori, I will hold you over for a bit longer. So hold on, we're at the top of the hour. I have to break here. So can you hold on?
 
 [01:28:42] Lori Toye:  
 Thanks, Art.

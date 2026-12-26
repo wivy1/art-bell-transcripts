@@ -2180,7 +2180,7 @@ Of course, you could always go with bare feet. Listen, I want to give you a chan
 I guess so. Yeah, it's around and about. Feral House is a pretty good distributor, I think.
 
 [03:50:44] Art Bell:  
-`Amazon.com`. You're going to need a computer for that, folks. And of course, we have a link on my web page. John wouldn't know about that either, though. Bookstores, I can get it.
+`amazon.com`. You're going to need a computer for that, folks. And of course, we have a link on my web page. John wouldn't know about that either, though. Bookstores, I can get it.
 
 [03:50:53] John Zerzan:  
 Yeah, I think so. Thanks for mentioning it.

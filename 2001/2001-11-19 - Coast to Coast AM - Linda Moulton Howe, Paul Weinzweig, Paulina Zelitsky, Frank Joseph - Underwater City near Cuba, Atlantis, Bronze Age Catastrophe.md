@@ -1301,7 +1301,7 @@ Okay, that's interesting. But there's one other question, and I'll go away real 
 I've seen the drawings. Also, in fact, Zecharia was showing that and many other things at this conference, and I guess my only problem is what is the size of this, and if it is on a return from whenever it came through. Assuming I think there's a suggestion for it by Zecharia that he thinks that there is some kind of an imminent return. It would seem to me that we would have more indication of that astronomically, but we're into an area where the orbital mechanics of a solar system and some kind of a planet that had a very odd looping orbit is something that I'm not qualified really to discuss in terms of exactly what that would mean, and very few people are, and all I know is that if there was a perturbation at the outer edges of our solar system, we'd know it now. In November of 2001, so I'll report. I promise you, I'll report the very first I ever learn of anything unusual happening in the orbital mechanics of this solar system.
 
 [02:17:41] Art Bell:  
-All right, good Linda. East of the Rockies, you're on the air with Linda Moulton Howe. Hi.
+All right, good, Linda. East of the Rockies, you're on the air with Linda Moulton Howe. Hi.
 
 [02:17:47] Caller 14:  
 Hello. Hi, Art.

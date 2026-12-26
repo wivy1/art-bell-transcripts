@@ -1200,7 +1200,7 @@ Yes, I've got you now. Go ahead.
 Thank you. Yeah, the question to your panel is: Is the Van Allen radiation belt? I understand, along with Gus Grissom, Van Allen was killed in a car crash with his wife. Can they explain how today we still get through the Van Allen radiation belt?
 
 [01:59:32] Jay Weidner:  
-I don't think Van Allen was killed in a car crash. Was he Stanton? I don't think.
+I don't think Van Allen was killed in a car crash. Was he, Stanton? I don't think.
 
 [01:59:39] Stanton Friedman:  
 I don't think I. I don't know. But again, the radiation levels, as long as you don't stay in the wrong place for too long, unshielded, et cetera, et cetera, are not deadly. In other words, it's something you have to take into account. It's something, but you know, I've worked around radiation for a lot of years, and you can tolerate a good amount of it. You look, you sleep in the same bed with somebody for a year, you get a measurable dose of radiation from them.

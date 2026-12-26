@@ -1002,7 +1002,7 @@ Well, I am aware of the Cash-Landrum incident. There has been quite a few people
 All right, caller? All right.
 
 [01:30:11] Caller 1 (Joe):  
-Do you say on the- yeah. Okay, there's you know there's those large triangles that I think you saw Art.
+Do you say on the- yeah. Okay, there's you know there's those large triangles that I think you saw, Art.
 
 [01:30:20] Art Bell:  
 Oh, I sure did.

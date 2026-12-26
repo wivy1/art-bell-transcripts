@@ -723,10 +723,10 @@ No.
 Okay. So the fun part is we live in the most golden time with the greatest opportunity that anyone could ever ever deal with. Or we live in a time where because of our fears of death and our fears of change and understanding our own spirituality, our spirituality, not our religious factor, we can put ourselves in such a controlled place to give up our freedoms and our rights that if we don't educate ourselves, we're making a really terrible mistake. That's why I think people should listen to Art Bell, buy from his sponsors.
 
 [01:31:38] Art Bell:  
-Thanks. Listen, a lot of people will say though, Dannion Brinkley, all you got to do is read the Bible, and you'll know what the real truth is. And Dannion Brinkley is just spouting a whole bunch of New Age gibberish. There will be those who say that Dannion.
+Thanks. Listen, a lot of people will say though, Dannion Brinkley, all you got to do is read the Bible, and you'll know what the real truth is. And Dannion Brinkley is just spouting a whole bunch of New Age gibberish. There will be those who say that, Dannion.
 
 [01:31:57] Dannion Brinkley:  
-I support their right to do that, though Art. They have that right. I mean, a lot of people are trying to hold on to the old, and there's nothing wrong with that because there's safety and comfort.
+I support their right to do that, though, Art. They have that right. I mean, a lot of people are trying to hold on to the old, and there's nothing wrong with that because there's safety and comfort.
 
 [01:32:11] Dannion Brinkley:  
 But there's so many things that we're holding on to that has passed away already. It's passed away, and I support anyone's way at which they find God within themselves. I mean, I'm not against any religion. I'm against fanaticism. I'm against those kinds of issues. And what a person thinks about what I say, and dealing with what I talk about, that's their right. But if they let those rights that they have flow over into the quality of the lives of their moms and dads and brothers and sisters in their final days, they'll deal with me.

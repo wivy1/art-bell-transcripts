@@ -20,7 +20,7 @@ Yes! They are beginning to suspect, whoever's cooked up this experiment which is
 It relates to this new telephone?
 
 [00:03:32] Richard C. Hoagland:  
-In a very fundamental way. In our physics, in the hyperdimensional model, the motions and rotations of the various bodies in the solar system literally modulate the geometry of space/time, therefore they modulate the speed of light. So somebody at NASA who has cooked this experiment up is beginning to suspect that physics is not as we've always suspected and the reason I say suspected, is because if they knew they wouldn't be doing this experiment Art. They wouldn't need to if they already know.
+In a very fundamental way. In our physics, in the hyperdimensional model, the motions and rotations of the various bodies in the solar system literally modulate the geometry of space/time, therefore they modulate the speed of light. So somebody at NASA who has cooked this experiment up is beginning to suspect that physics is not as we've always suspected and the reason I say suspected, is because if they knew they wouldn't be doing this experiment, Art. They wouldn't need to if they already know.
 
 [00:04:06] Art Bell:  
 I've got you.

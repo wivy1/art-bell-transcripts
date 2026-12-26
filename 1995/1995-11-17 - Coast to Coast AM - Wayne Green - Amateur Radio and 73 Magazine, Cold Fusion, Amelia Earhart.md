@@ -1582,7 +1582,7 @@ Is it possible to convert a CB to a halfway decent ham radio?
 Yeah. Oh sure, I've run hundreds of articles on how to do that, hundreds of them.
 
 [01:34:37] Art Bell:  
-And generally, CB radios are readily convertible to ten meters, right Wayne?
+And generally, CB radios are readily convertible to ten meters, right, Wayne?
 
 [01:34:44] Wayne Green:  
 That's right.

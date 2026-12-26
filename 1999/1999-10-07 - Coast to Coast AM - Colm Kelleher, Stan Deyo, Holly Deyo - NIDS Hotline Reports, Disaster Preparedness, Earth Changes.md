@@ -665,7 +665,7 @@ You know, Holly's put in her book. I think did you put that meteorite strike map
 Right.
 
 [01:07:58] Stan Deyo:  
-And look at where majority of those are: half in the United States and half in Europe. Well, let's count. We count 30% of the meteorite impact craters that have been discovered on land and water are in the southern hemisphere. 70% in the northern hemisphere. How many of those are in America? Do you remember Holly?
+And look at where majority of those are: half in the United States and half in Europe. Well, let's count. We count 30% of the meteorite impact craters that have been discovered on land and water are in the southern hemisphere. 70% in the northern hemisphere. How many of those are in America? Do you remember, Holly?
 
 [01:08:17] Holly Deyo:  
 Yes, actually I do. All right, if you've got that book handy, it's on page 81 there, where it shows all the strikes to date. There's 158 known craters, and out of that 158, North America has sustained 54.

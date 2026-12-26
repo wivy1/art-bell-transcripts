@@ -461,7 +461,7 @@ Again, electrogravitics, and that's where most of the high-powered people that h
 Yeah.
 
 [01:16:33] Art Bell:  
-Well, let them take a good look at this. All right. All right. One more item I want to get out, and then we'll fill up the to the top of the hour here. It is as follows: a question to you, Art. Please ask Stanton. And if you can't answer this, don't Stanton. But if you've heard anything about the United States working on an anti matter bomb,
+Well, let them take a good look at this. All right. All right. One more item I want to get out, and then we'll fill up the to the top of the hour here. It is as follows: a question to you, Art. Please ask Stanton. And if you can't answer this, don't, Stanton. But if you've heard anything about the United States working on an anti matter bomb,
 
 [01:17:00] Stanton Friedman:  
 No. I mean everybody should be aware by now that in the universe there seems to be anti matter. Each of the major particles, neutrons, protons, etc., are charged particles anyway. The proton, antiparticle, roughly the same mass but opposite charge, and it is certainly true that if you combine somehow matter and antimatter, you get a release of a lot of energy. All the mass is converted

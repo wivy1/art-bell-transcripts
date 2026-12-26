@@ -3543,7 +3543,7 @@ I see.
 Hi, this Bob in Pocatello.
 
 [03:04:21] Art Bell:  
-Yo Bob.
+Yo, Bob.
 
 [03:04:22] Caller 54 (Bob):  
 Yes. As you're talking about you know light and the effect of it, you know the photon theory of light is there. You know it's always been a question about that whether or not there's a conflict to the electromagnetic theory and photon theory. But you know, we'll call it Bob's effect. But but if you take a microbalance and out to the electronic microbalance and out to the fifth place on empty pans, light will attract the pan, either pan, either up or down. And

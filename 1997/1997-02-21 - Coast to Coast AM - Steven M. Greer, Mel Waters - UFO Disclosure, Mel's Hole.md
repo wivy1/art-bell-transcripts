@@ -1732,7 +1732,7 @@ What?
 I've got glue all over my nose too.
 
 [02:17:45] Caller 17 (Ed):  
-Oh Art! Art, quick! I was talking to your board op at CBC. Acetone stuff like nail polish remover is really good for debasing that stuff.
+Oh, Art! Art, quick! I was talking to your board op at CBC. Acetone stuff like nail polish remover is really good for debasing that stuff.
 
 [02:17:55] Art Bell:  
 Oh man, it's all over my nose. I didn't even notice that before. I was so worried about my lip. Oh, I really wiped myself out. I'm sorry. Anyway, go ahead.

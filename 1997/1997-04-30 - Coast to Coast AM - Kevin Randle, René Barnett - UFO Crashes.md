@@ -1186,7 +1186,7 @@ And I also think if NASA would confront Richard, he'd be better than upcoming Ty
 It would be, but I had I really found their argument compelling, and I really couldn't say no. And I hope you understand.
 
 [01:45:57] Caller 10:  
-I understand that Art. I'm just so glad you finally got him to respond. Where
+I understand that, Art. I'm just so glad you finally got him to respond. Where
 
 [01:46:01] Art Bell:  
 Where are you, sir? Here in both talk.

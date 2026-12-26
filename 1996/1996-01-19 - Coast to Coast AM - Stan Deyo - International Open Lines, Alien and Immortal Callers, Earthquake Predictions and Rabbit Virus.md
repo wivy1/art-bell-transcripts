@@ -1964,7 +1964,7 @@ Right
 Now, example, you've been looking for something that I found a long time ago, and
 
 [02:01:00] Art Bell:  
-Yes, I know Leonard, and I'm glad that you have it.
+Yes, I know, Leonard, and I'm glad that you have it.
 
 [02:01:03] Caller 14 (Leonard):  
 Well, I'm. I want to know that. I want you to tell you that you can find it too if you want it.

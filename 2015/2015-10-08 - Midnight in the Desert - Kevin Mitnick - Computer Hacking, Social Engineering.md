@@ -2060,7 +2060,7 @@ Is it still raging, caller?
 Yes, it is. It's in Southern California, obviously. You know that, and we always have fun on the air. But Kevin, you should tell people about people used to dare you to shut their home phones off. Oh yeah, Richard Burton would shut off. Yeah.
 
 [02:22:12] Kevin Mitnick:  
-Have you ever heard of Richard Burton Art? I mean, he was a pretty. He was the only one that I think was prosecuted by the FCC.
+Have you ever heard of Richard Burton, Art? I mean, he was a pretty. He was the only one that I think was prosecuted by the FCC.
 
 [02:22:19] Art Bell:  
 Anyway,

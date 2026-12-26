@@ -1029,7 +1029,7 @@ I've read a book or two, but I'm certainly not an expert in that area.
 The only thing which actually is relevant to the work that I've studied is the possibility that there is something peculiar about the galactic center in relationship to psychic ability, and that was actually a major surprise, even to the person who discovered it. And the discovery basically says that when the it has to do with the local sidereal time and psi performance in laboratory tests.
 
 [02:07:03] Art Bell:  
-Okay, well, what about this? The Mayan calendar, of course, ends in 2012. And on this program, and any other program like it, we get endless references to 2012. So there is an expectation out there, Dr. Radin, that something's something's going to happen in 2012. If you look at this whole consciousness thing, that may turn into some intent that'll cause something to happen in 2012. Any worry about that?
+Okay, well, what about this? The Mayan calendar, of course, ends in 2012. And on this program, and any other program like it, we get endless references to 2012. So there is an expectation out there, Dr. Radin, that something's going to happen in 2012. If you look at this whole consciousness thing, that may turn into some intent that'll cause something to happen in 2012. Any worry about that?
 
 [02:07:31] Dean Radin:  
 There's always some worry that there's a self-fulfilling prophecy that goes on. But on the other hand, think about all of the concern about Y2K, and Y2K came and went without a hitch. Now there was a lot of work in the computer business to make sure that it wasn't going to be a problem. But in this particular case, I wouldn't be too surprised if 2012 December 21st is it if it comes and goes without a hitch. Also,

@@ -1634,7 +1634,7 @@ Yeah.
 And hopefully, you know, I get a certain return of people who say, well, maybe this guy's got a point. Maybe we shouldn't leave all our assets in paper.
 
 [01:47:22] Art Bell:  
-All right, good Andrew. Back to the phones west of the Rockies. You're on the air with Andrew Gause. Hi.
+All right, good, Andrew. Back to the phones west of the Rockies. You're on the air with Andrew Gause. Hi.
 
 [01:47:26] Caller 16 (Tim):  
 Hi, this is Tim in San Diego.

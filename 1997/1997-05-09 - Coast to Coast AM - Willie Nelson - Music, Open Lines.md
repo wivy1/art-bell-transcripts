@@ -1197,7 +1197,7 @@ Well, it means, it means like you're a household word. Means like everybody know
 Commode is a household word. Well,
 
 [01:06:48] Art Bell:  
-Yeah, oh Willie.
+Yeah, oh, Willie.
 
 [01:06:49] Willie Nelson:  
 But everything is relative. You know, there's. I used to have this saying: of all the people who don't like me, just think of the millions who've never heard of me.

@@ -14,7 +14,7 @@ I've got the photos to go with a very serious encounter and the people involved 
 I am here, Art.
 
 [00:05:07] Art Bell:  
-Ok, Robert was the original man who called me that last Friday night/Saturday morning. Right Robert?
+Ok, Robert was the original man who called me that last Friday night/Saturday morning. Right, Robert?
 
 [00:05:21] Robert Raith:  
 That's correct!
@@ -1049,7 +1049,7 @@ Well, I think there needs something to be said prior to that.
 All right.
 
 [01:28:04] Robert Raith:  
-Go ahead Jonathan.
+Go ahead, Jonathan.
 
 [01:28:06] Jonathan Reed:  
 We had brought this extraterrestrial home in the event to have something done with this. Something so that somebody could put some sense to all of this. I didn't want to kill it, but I did it out of fear. I did it out of frustration from what I had just witnessed and I felt terrible. I still do. I brought it home, saved it. I put it in the freezer. We went through the processes trying to find out what to do and who to go to, who to talk to, and no one would believe us. No one would believe the seriousness of this.
