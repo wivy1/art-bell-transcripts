@@ -179,9 +179,13 @@ I listened to you on KOMO.
 Yes.
 
 [00:28:22] Caller 2 (Nicole):  
-Okay. Hello, Mr. Hoagland. Good morning.
+Okay. Hello, Mr. Hoagland.
 
-Yes. Good morning. It's the first time I've gotten to speak to you, and I'm really honored. I wanted to ask you three things, and I'll do it real quick because I know there's a lot of people that want to talk to you. But Art, you know last night when you I wanted to let you know that I really admire you because last night you went in defense of Richard C. Hoagland, and I think that's wonderful.
+[00:28:25] Richard C. Hoagland:  
+Good morning.
+
+[00:28:25] Caller 2 (Nicole):  
+Yes. Good morning. It's the first time I've gotten to speak to you, and I'm really honored. Before- I wanted to ask you three things, and I'll do it real quick because I know there's a lot of people that want to talk to you. But Art, you know last night when you- I wanted to let you know that I really admire you because last night you went in defense of Richard Hoagland, and I think that's wonderful.
 
 [00:28:47] Art Bell:  
 Well, look, it's a defense of the truth as much as I like Richard.

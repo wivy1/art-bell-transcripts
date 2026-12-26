@@ -2222,13 +2222,40 @@ Well, first of all, because she has a person there, she's going to have to find 
 Whew! That's a that's I've never heard anything like that. East of the Rockies, you're on the air with Doctor Paglini. Hello.
 
 [02:32:34] Caller 18 (Keith):  
-Yes, hello, sir. Hi. Always great to talk to you. Thank you. Hi, everyone. Hello. My name is Keith. By the way, from Hamilton, Ontario.
+Yes, hello, sir.
+
+[02:32:35] Art Bell:  
+Hi.
+
+[02:32:36] Caller 18 (Keith):  
+Always great to talk to you, Art.
+
+[02:32:37] Art Bell:  
+Thank you.
+
+[02:32:37] Caller 18 (Keith):  
+Hi, Evelyn.
+
+[02:32:39] Evelyn Paglini:  
+Hello.
+
+[02:32:40] Caller 18 (Keith):  
+My name is Keith, by the way, from Hamilton, Ontario.
 
 [02:32:43] Art Bell:  
 Okay.
 
 [02:32:43] Caller 18 (Keith):  
-Before you're saying about people who have terrible lives, or specifically maybe Mikey's bad luck. I think since I was sixteen, I can barely recall what a good day is. I've got perennial all-star, Hall of Fame bad luck, seemingly on a daily basis. And I heard you also say it could be because of lineage of your past or forefathers. And I know my grandfather was a very bad person, but he was of Norwegian descent, and I prejudge myself like a spell against, let's say, maybe the Viking background. What do you do to get rid of it? It's phenomenal.
+Before you're saying about people who have terrible lives, or specifically maybe Mikey's bad luck.
+
+[02:32:51] Evelyn Paglini:  
+Mm-hmm.
+
+[02:32:52] Art Bell:  
+Mm-hmm.
+
+[02:32:52] Caller 18 (Keith):  
+I think since I was sixteen, I can barely recall what a good day is. I've got perennial all-star, Hall of Fame bad luck, seemingly on a daily basis. And then I heard you also say, Art, it could be because of lineage of your past or forefathers. And I know my grandfather was a very bad person, but he was of Norwegian descent, and I prejudge myself like a spell against, let's say, maybe the Viking background. What do you do to get rid of it? It's phenomenal.
 
 [02:33:31] Evelyn Paglini:  
 Well, again, it may not be a karmic debt. It may not be ancestral.

@@ -1696,7 +1696,19 @@ And thanks for completely screwing up the panel. I like the part about the idiot
 Now listen. Remember, if I put you on a jury after a story, as a way of saying thank you for that, when you come online, you're welcome to say your name and where you're calling from, and then render your verdict. Because I realize it's tough if you're calling to tell a story and you're suddenly stuck on a jury. That's tough, but you know that's the way it works in real life. You get a little notice in the mail, and you're stuck on a jury. All right, West of the Rockies, you're on the air, and you are another person who has come to witness, right?
 
 [01:18:51] Caller 33 (Dave):  
-Hello. Hello. Oh yeah. Yes. Yeah. This is a is this a witness or for a story or am I?
+Hello?
+
+[01:18:52] Art Bell:  
+Hello.
+
+[01:18:53] Caller 33 (Dave):  
+Oh yeah.
+
+[01:18:54] Art Bell:  
+Yes.
+
+[01:18:54] Caller 33 (Dave):  
+Yeah. This is a- is this a witness or for a story or am I, uh, tell a story?
 
 [01:19:00] Art Bell:  
 Well, I was using it loosely, sir. What is your first name?

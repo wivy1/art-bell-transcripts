@@ -200,13 +200,31 @@ Oh no, no. But I'm just saying that having spoken with Comshutter and listening 
 It all you bet it fits. Thank you very much. This sealed affidavit, not sealed any longer. To me, is a clincher. Believe me, this man Walter Haut could have taken this public when he was alive. He could have written books. He could have made a ton of money. He could have done a lot of things. Instead, he kept his oath. Only writing this and only releasing this affidavit on his death. No, I believe it, and I think it's the most substantial piece of evidence that we've got that Roswell absolutely occurred. Wildcard line, you're on the air.
 
 [00:32:53] Caller 6:  
-Hello, Art. Yes. Yes. Hi. This, you know, the vitamin thing. Yes. You know, I'm a healthcare professional. I've dealt with people my entire life, and they, when I see people that have gotten better, not gotten better, and I hate to say this, but I've watched people not being healthy by not doing the right thing, and when I hear reports about saying people saying that you cannot get better or you can't cannot flourish and be better by having it not just a healthy lifestyle, but having the vitamins in you, you can do it. You can do it, but
+Hello, Art.
+
+[00:32:54] Art Bell:  
+Yes.
+
+[00:32:54] Caller 6:  
+Yes. Hi. This, you know, the vitamin thing?
+
+[00:32:58] Art Bell:  
+Yes.
+
+[00:32:59] Caller 6:  
+You know, I'm a healthcare professional. I've dealt with people my entire life, and they, when I see people that have gotten better, not gotten better, and I hate to say this, but I've watched people not being healthy by not doing the right thing, and when I hear reports about saying people saying that you cannot get better or you can't cannot flourish and be better by having it not just a healthy lifestyle, but having the vitamins in you, you can do it.
+
+[00:33:35] Art Bell:  
+I-
+
+[00:33:35] Caller 6:  
+You can do it, but a lot of people-
 
 [00:33:37] Art Bell:  
-A lot of you said doing the right thing, and my complaint is, what the hell is the right thing? We don't, you know, one day vitamins are good for you. The next day, they're shortening your life. Come on,
+But you said doing the right thing, and my complaint is, what the hell is the right thing? We don't, you know, one day vitamins are good for you. The next day, they're shortening your life. Come on!
 
 [00:33:48] Caller 6:  
-That's the thing. The thing is that people have a tendency to overdo, and then when it overdoes, then I mean you can get too much vitamin A, too much vitamin D, and then it overshadows how good things are when those things are good for you. So you shouldn't. I think what's happening is that people overdo the vitamins, and then it overshadows the goodness of what regular vitamins and the happy medium can do for you.
+That's the thing, Art. The thing is that people have a tendency to overdo, and then when it overdoes, then I mean you can get too much vitamin A, too much vitamin D, and then it overshadows how good things are when those things are good for you. So you shouldn't. I think what's happening is that people overdo the vitamins, and then it overshadows the goodness of what regular vitamins and the happy medium can do for you.
 
 [00:34:20] Art Bell:  
 Well, maybe then the person who said all things in moderation was right.

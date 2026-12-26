@@ -1234,10 +1234,28 @@ All right, technophobia. What about that, Richard?
 Well, I'm no technophobe. I'm just the opposite. I'm a supporter of technology. And what's going to get us out of our problems with biological weapons is good defenses. And it's going to mean things like biosensor machines, good detection capability, very smart forensics. Forensic science is what The Cobra Event's all about. It's about using forensic science to try to look at this trace evidence to find out who's really doing it and why. These are the you know technology. We can't turn. We can't cut our thumbs off, and we're not going to do that. But we have to move forward with technology and make it work right for us. That's my belief about technology. And the other really good point you made was about what the major killers are. Right. The biggest killer in the world today, in terms of infectious disease, is the old one, malaria. Malaria kills millions of children every year. The death toll from malaria is far higher than from Ebola virus. People don't take malaria seriously in this country because we don't have malaria, but it's a very big problem in other countries. And there is right now a desperate need for a vaccine for malaria.
 
 [02:17:15] Art Bell:  
-Well, I thought his characterization of the far right and the far left was pretty much right on the money. Yeah. All right. West of the Rockies, you're on the air with Richard Preston. Hello. Hi. Hi. Where are you?
+Well, I thought his characterization of the far right and the far left was pretty much right on the money.
+
+[02:17:21] Richard Preston:  
+Yeah.
+
+[02:17:22] Art Bell:  
+All right. West of the Rockies,
+
+[02:17:23] Richard Preston:  
+I love that.
+
+[02:17:24] Art Bell:  
+You're on the air with Richard Preston. Hello.
+
+[02:17:26] Caller 7:  
+Hi.
+
+[02:17:26] Art Bell:  
+Hi. Where are you?
 
 [02:17:27] Caller 7:  
-I'm from. I'm in Tucson right now.
+I'm from- I'm in Tucson right now.
 
 [02:17:29] Art Bell:  
 Tucson. All right.

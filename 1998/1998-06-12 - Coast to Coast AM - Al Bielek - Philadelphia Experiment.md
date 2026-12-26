@@ -1196,10 +1196,22 @@ Oh, in terms of linear time, yeah, approximately 12 hours.
 The time, I might add, the time flow at Montauk was not necessarily linear. They could dilate time and stretch it any way they want. So 12 hours there sounds peculiar because it was only four hours the ship was gone. But if you look at the whole matrix of this business of time, all kinds of distortions are possible.
 
 [01:30:32] Art Bell:  
-All right. Wildcard line, you're on the air with Al Bielek. Hi. Hello. Yes. Yes. You're.
+All right. Wildcard line, you're on the air with Al Bielek. Hi. Hello?
+
+[01:30:38] Caller 7:  
+Yes.
+
+[01:30:39] Art Bell:  
+Yes, you're- oh, you're-
 
 [01:30:39] Caller 7:  
-Oh, you're. I'm sorry. KHVH Honolulu,
+I'm, uh-
+
+[01:30:40] Art Bell:  
+I'm sorry.
+
+[01:30:40] Caller 7:  
+KHVH Honolulu, Hawaii.
 
 [01:30:42] Art Bell:  
 Honolulu. All right.
