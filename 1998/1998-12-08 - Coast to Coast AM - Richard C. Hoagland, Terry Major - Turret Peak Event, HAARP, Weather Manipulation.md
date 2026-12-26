@@ -256,7 +256,7 @@ This ring is half the width of the state of Arizona.
 Yeah,
 
 [00:21:27] Richard C. Hoagland:  
-It's a hundred miles across. Now, have you ever seen the close-ups of the Vietnam carpet bombing?
+It's 100 miles across. Now, have you ever seen the close-ups of the Vietnam carpet bombing?
 
 [00:21:32] Art Bell:  
 Oh, yes. I'm afraid I have.

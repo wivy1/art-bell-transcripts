@@ -362,7 +362,7 @@ Then lots and lots of people should have seen it.
 [00:26:16] Karla Turner:  
 Well, one of the things I know now that I certainly didn't know then, after devoting several years of full-time effort to researching the entire subject, one of the things we know is that there are at least two kinds of sightings of craft, and there is one which seems more or less random and open, where many people in an area will spot the craft from different points of vantage points where they are in the area. People along the freeway pulling over and watching craft. There were flat sightings like that reported intermittently throughout this history.
 
-But there are also targeted sightings that target the perceptive ability of only one person or a small group of people in a large area, and this is very common, that even in some case reports we've looked into, there might be a group of people, say five or six, within a twenty-foot radius of each other, and a craft appears that only three of those people are able to see.
+But there are also targeted sightings that target the perceptive ability of only one person or a small group of people in a large area, and this is very common, that even in some case reports we've looked into, there might be a group of people, say five or six, within a 20-foot radius of each other, and a craft appears that only three of those people are able to see.
 
 [00:27:08] Art Bell:  
 Oh boy! So, so then craft are able to do that? You believe they're able to be seen by those they want to be seen by, and nobody else?

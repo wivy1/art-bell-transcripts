@@ -226,7 +226,7 @@ You know, when I hear you talking about these chemical companies and this whole 
 I do know. Yes, I do know.
 
 [00:34:02] Caller 4 (Marty):  
-And one second point, real quick. I live about a hundred miles south of New York City, Art, and I almost never listen to WABC for two reasons. Number one, their signal is very hard to pull in, and number two, they have entirely too many ads to make it worth my while to listen. But I'm
+And one second point, real quick. I live about 100 miles south of New York City, Art, and I almost never listen to WABC for two reasons. Number one, their signal is very hard to pull in, and number two, they have entirely too many ads to make it worth my while to listen. But I'm
 
 [00:34:18] Art Bell:  
 Well. They don't have any more ads than anybody else,

@@ -223,7 +223,7 @@ And the tools that I use are simply first of all to collect the open information
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only 20 miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -523,7 +523,7 @@ Well, this is yeah. I call it a sacred site, a religious site. There is a mailbo
 When is a good time to go? I'm sure you get that question all the time.
 
 [00:49:40] Glenn Campbell:  
-Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
+Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to gaze at the stars because you have no light pollution up there, and you can see things for 100 miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
 
 [00:50:16] Art Bell:  
 What kind of security people? I mean, if if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?

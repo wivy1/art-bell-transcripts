@@ -46,7 +46,7 @@ Yeah, I know. They never have an answer. Both cows had their rectums and vagina 
 Holy mackerel!
 
 [00:07:10] Linda Moulton Howe:  
-One of the cows was lying in eighteen-inch-high grass on moist soil, but there were no tracks, no signs of struggle, no downed grass anywhere around the body of that cow. The strangely cut cow shocked State Brand Inspector J. D. Temple. The
+One of the cows was lying in 18-inch-high grass on moist soil, but there were no tracks, no signs of struggle, no downed grass anywhere around the body of that cow. The strangely cut cow shocked State Brand Inspector J. D. Temple. The
 
 [00:07:30] J. D. Temple:  
 Thing that really gets at me too is that the predators have didn't disturb these carcasses at all. Totally untouched. And just like I brought the head down to my place here, and I have a ranch, and I took it out in the field there where I know coyotes run, you know.
@@ -844,7 +844,7 @@ Colin Kelly.
 Colin Kelly. My Air Force career is a lot more recent. I've heard the name though.
 
 [01:16:55] Martin Caidin:  
-Well, this was 1942, and the books today will tell you that Colin Kelly, Jr. took his B-17 and made a suicide dive into the 23,000-ton battleship Haruna. The truth is, Colin Kelly never rammed a battleship, never won the Medal of Honor, never attacked any ship, and in terms of a dive into it, but bombed that battleship from twenty-three thousand feet with thirty Japanese fighters attacking him, and the airplane was set on fire. Colin Kelly stayed at the controls of his airplane till all his men bailed out, and then he bailed out, and as just as he did, his airplane exploded. His body fell to the ground about three thousand feet from the tower at Clark Field and Manila in the Philippines.
+Well, this was 1942, and the books today will tell you that Colin Kelly, Jr. took his B-17 and made a suicide dive into the 23,000-ton battleship Haruna. The truth is, Colin Kelly never rammed a battleship, never won the Medal of Honor, never attacked any ship, and in terms of a dive into it, but bombed that battleship from 23,000 feet with thirty Japanese fighters attacking him, and the airplane was set on fire. Colin Kelly stayed at the controls of his airplane till all his men bailed out, and then he bailed out, and as just as he did, his airplane exploded. His body fell to the ground about 3,000 feet from the tower at Clark Field and Manila in the Philippines.
 
 [01:17:44] Art Bell:  
 Yes.
@@ -952,7 +952,7 @@ Because I don't believe for a moment that there is that much activity. I spend a
 All right, let's try this approach then, Martin. This is reasonable. In those cases where pilots have gone out on a limb and reported something, how frequently has there been corroborating evidence from radar?
 
 [01:24:12] Martin Caidin:  
-Many times, but radar is no confirmation by itself. You can get ghost echoes on radar. You can get certain machinery that's near the base of a radar station, which will show an airplane leaping up and down five thousand feet instantly, and it's not happening at all. So the radar is not a confirmation by itself. It's just one more factor which helps to identify with all the other factors that are involved. Heat, and you can't take it by itself. And I don't care who the hell says what. You just can't do it because it's not that accurate.
+Many times, but radar is no confirmation by itself. You can get ghost echoes on radar. You can get certain machinery that's near the base of a radar station, which will show an airplane leaping up and down 5,000 feet instantly, and it's not happening at all. So the radar is not a confirmation by itself. It's just one more factor which helps to identify with all the other factors that are involved. Heat, and you can't take it by itself. And I don't care who the hell says what. You just can't do it because it's not that accurate.
 
 [01:24:46] Art Bell:  
 Well, I think that reflective radar these days for commercial flying is backup anyway to transponder use, is it not?
@@ -1036,13 +1036,13 @@ We were talking about that flight I made up from South Texas, where I was declar
 What did happen?
 
 [01:37:22] Martin Caidin:  
-We were flying my Ju 52, which is a German tri-motor about the size of a B-17. The airplane had corrugated skin, and corrugated skin, and this is important. When it's skin tracked by radar, the radar return is magnified by ten to one, because that's what happens with corrugated skin on these things. Now the airplane was in lousy shape; we hadn't rebuilt it yet. Half my cylinders weren't working, so as we took off, and I had Eastern Airlines number two captain with me in the left seat, Vern Renault, we got in the air. As we took off, the left engine blew up, so we had a nice trail of fire about thirty feet behind the airplane, and we just kept going and got in the air. It was pretty good idea. We had no brakes. As we climbed up, we the right engine, the electrical system let go, and that thing began to detonate. It pre-detonated with a very loud noise, so we were now cruising at about twelve hundred feet with just the nose engine pulling us along. People were reporting along the entire coast: there's something strange in the air. It's on fire. It's exploding, and it's cruising along at about eighty miles an hour. At this point, they called Corpus Christi. Corpus Christi immediately generated got two jet fighters in the air to try and track us down. The radar was now picking us up at larger and larger and larger.
+We were flying my Ju 52, which is a German tri-motor about the size of a B-17. The airplane had corrugated skin, and corrugated skin, and this is important. When it's skin tracked by radar, the radar return is magnified by ten to one, because that's what happens with corrugated skin on these things. Now the airplane was in lousy shape; we hadn't rebuilt it yet. Half my cylinders weren't working, so as we took off, and I had Eastern Airlines number two captain with me in the left seat, Vern Renault, we got in the air. As we took off, the left engine blew up, so we had a nice trail of fire about 30 feet behind the airplane, and we just kept going and got in the air. It was pretty good idea. We had no brakes. As we climbed up, we the right engine, the electrical system let go, and that thing began to detonate. It pre-detonated with a very loud noise, so we were now cruising at about 1,200 feet with just the nose engine pulling us along. People were reporting along the entire coast: there's something strange in the air. It's on fire. It's exploding, and it's cruising along at about eighty miles an hour. At this point, they called Corpus Christi. Corpus Christi immediately generated got two jet fighters in the air to try and track us down. The radar was now picking us up at larger and larger and larger.
 
 [01:38:53] Art Bell:  
 I see.
 
 [01:38:54] Martin Caidin:  
-We were now a thousand feet in diameter on the radar.
+We were now 1,000 feet in diameter on the radar.
 
 [01:38:56] Art Bell:  
 I see.
@@ -1072,13 +1072,13 @@ We did. I knew it.
 Uh huh.
 
 [01:39:44] Martin Caidin:  
-Well, we could stop that airplane at about sixteen hundred feet without brakes.
+Well, we could stop that airplane at about 1,600 feet without brakes.
 
 [01:39:47] Art Bell:  
 Oh, without brakes.
 
 [01:39:48] Martin Caidin:  
-With brakes, it was a twenty-six thousand pound airplane. We could stop in about six hundred, seven hundred feet.
+With brakes, it was a 26,000 pound airplane. We could stop in about six hundred, seven hundred feet.
 
 [01:39:55] Art Bell:  
 Have you not consulted with the FAA in your career?
@@ -1351,7 +1351,7 @@ No, I've seen them too, Art. My point was, if the airliner was hit, there has to
 That's true,
 
 [02:01:16] Martin Caidin:  
-And there should be photographs showing what damage was sustained or not. And look, one of the things that always gets me about these reports, and I want to make it clear, I've chased what what I call UFOs in jet fighters and other planes, and in all the reports on UFOs, and they usually report these things go off the radar screen at forty five hundred miles an hour, or can be seen being tracked. But not once, not one single time, has it ever been mentioned of a sonic boom of something doing forty five hundred miles an hour at low altitude, and that is flat impossible.
+And there should be photographs showing what damage was sustained or not. And look, one of the things that always gets me about these reports, and I want to make it clear, I've chased what what I call UFOs in jet fighters and other planes, and in all the reports on UFOs, and they usually report these things go off the radar screen at 4,500 miles an hour, or can be seen being tracked. But not once, not one single time, has it ever been mentioned of a sonic boom of something doing 4,500 miles an hour at low altitude, and that is flat impossible.
 
 [02:01:54] Art Bell:  
 Ought to be a big boom.

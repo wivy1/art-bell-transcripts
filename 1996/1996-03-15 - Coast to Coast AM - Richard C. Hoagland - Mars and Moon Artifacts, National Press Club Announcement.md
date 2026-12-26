@@ -427,7 +427,7 @@ That is in turn attracting ions from the ionosphere, from the F layer of the ion
 Right.
 
 [00:37:20] Richard C. Hoagland:  
-So there is an atmosphere, a higher density atmosphere, collecting in a cylindrical column around this very thin shoelace-sized wire, covered with plastic, thirteen miles long. All right, that atmosphere, that ion atmosphere, is got a certain electrical charge. In the night sky, in the dark, you can't see it because what's going on is basically invisible. But when it reaches sunlight, either at dawn or at sunset, all right, the interaction with the sun causes it to fluoresce, causes energy transitions to occur in those ions, primarily oxygen. All right, and it gives off light.
+So there is an atmosphere, a higher density atmosphere, collecting in a cylindrical column around this very thin shoelace-sized wire, covered with plastic, 13 miles long. All right, that atmosphere, that ion atmosphere, is got a certain electrical charge. In the night sky, in the dark, you can't see it because what's going on is basically invisible. But when it reaches sunlight, either at dawn or at sunset, all right, the interaction with the sun causes it to fluoresce, causes energy transitions to occur in those ions, primarily oxygen. All right, and it gives off light.
 
 Now, because it's so big, it's probably a mile or so in diameter. Think of a cylinder, a mile across with this little tiny wire going down through the center of it.
 

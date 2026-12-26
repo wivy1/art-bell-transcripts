@@ -69,7 +69,7 @@ Will will he will he talk about it now?
 [00:04:11] Louis Turi:  
 I would think so. Yes, he wouldn't be as scared or as you know. He grew up. I mean, he grew. You know, it's such an incredible experience. Or if this is a private experience, no matter how much you can say, how much you want to express the truth to people, it's still a very personal experience.
 
-And sometimes it drives me mad. I mean, how how this is solid? This is not a light. This is not a walking. This is not a spirit. This is a flying saucer, thirty feet above my head.
+And sometimes it drives me mad. I mean, how how this is solid? This is not a light. This is not a walking. This is not a spirit. This is a flying saucer, 30 feet above my head.
 
 [00:04:40] Art Bell:  
 Doctor, stand by. We'll be right back to you. My guest is Dr. Louis Turi, and I certainly understand what he means about the personalization of the experience.

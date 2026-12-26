@@ -1229,7 +1229,7 @@ Yes,
 But as you pointed out, India, Pakistan, Russia is in terrible turmoil. The Chinese, of course, are ever-present Chinese with their nuclear weapons and so forth and so on. Doctor, if there was, I mean, you said survival of a nuclear war, or the rebuilding after. If there was a full thermonuclear exchange, if we still made that horrible mistake, and there was a full thermonuclear exchange, what would be left?
 
 [02:11:33] Michio Kaku:  
-Well, not much. Carl Sagan did that famous study showing that perhaps only a hundred nuclear bombs, just a hundred megatons, would be enough to set off an atmospheric darkening of the skies, which would plunge the temperature of the earth so that nothing would grow. Humans would gradually freeze to death. Nuclear winter was a possibility with only a hundred hydrogen bombs being detonated, and now we have the former Soviet Union with upwards of ten thousand nuclear bombs, and you know they don't even know where some of these bombs are.
+Well, not much. Carl Sagan did that famous study showing that perhaps only a hundred nuclear bombs, just 100 megatons, would be enough to set off an atmospheric darkening of the skies, which would plunge the temperature of the earth so that nothing would grow. Humans would gradually freeze to death. Nuclear winter was a possibility with only a hundred hydrogen bombs being detonated, and now we have the former Soviet Union with upwards of ten thousand nuclear bombs, and you know they don't even know where some of these bombs are.
 
 [02:12:09] Art Bell:  
 I know.
@@ -1335,7 +1335,7 @@ So the Bible says, "From dust to dust, ashes to ashes." Physicists say, "From st
 Yes.
 
 [02:22:02] Michio Kaku:  
-And we could collide in three billion years. So even before our sun dies, we could collide with our nearest galaxy, which by the way is visible almost with binoculars. Look in the direction of the constellation Andromeda, and you'll see a smudge, which is our nearest galaxy, our nearest neighbor, about two million light years from Earth. Right. We are headed toward that that galaxy, and it's going to be it's not going to be pretty. It's going to be a hostile takeover. The Andromeda galaxy is going to eat up our Milky Way galaxy because it's bigger. The Andromeda galaxy is much bigger than our galaxy,
+And we could collide in three billion years. So even before our sun dies, we could collide with our nearest galaxy, which by the way is visible almost with binoculars. Look in the direction of the constellation Andromeda, and you'll see a smudge, which is our nearest galaxy, our nearest neighbor, about 2 million light years from Earth. Right. We are headed toward that that galaxy, and it's going to be it's not going to be pretty. It's going to be a hostile takeover. The Andromeda galaxy is going to eat up our Milky Way galaxy because it's bigger. The Andromeda galaxy is much bigger than our galaxy,
 
 [02:22:38] Art Bell:  
 But still that's billions of years away.
@@ -1659,7 +1659,7 @@ I'm sorry. I got caught off guard. Anyway, Dr. Kaku, two real quick, one long qu
 You know is that? Do you think that is really a practical idea? You did talk about why the internet was formed in the first place. In a full nuclear exchange, would it really get back up, doctor?
 
 [02:48:30] Michio Kaku:  
-Well, it depends on how much damage had taken place. If the exchange was only on the level of several megatons, in other words, only a few major cities got wiped out, then you would have a nuclear autumn or nuclear fall, and temperatures would drop, but civilization would recover perhaps in a few decades. If you're talking more than a hundred megatons, and of course Russia and America have thousands of megatons worth of nuclear bomb,
+Well, it depends on how much damage had taken place. If the exchange was only on the level of several megatons, in other words, only a few major cities got wiped out, then you would have a nuclear autumn or nuclear fall, and temperatures would drop, but civilization would recover perhaps in a few decades. If you're talking more than 100 megatons, and of course Russia and America have thousands of megatons worth of nuclear bomb,
 
 [02:49:01] Art Bell:  
 I know.

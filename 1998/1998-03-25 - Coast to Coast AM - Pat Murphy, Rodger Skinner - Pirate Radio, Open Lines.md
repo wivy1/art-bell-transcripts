@@ -1279,7 +1279,7 @@ Hell no.
 No. No.
 
 [01:00:39] Art Bell:  
-It's a hundred milliwatts.
+It's 100 milliwatts.
 
 [01:00:41] Caller 11 (Super Dave):  
 I get a lot of those little catalogs out of the back of you know the Popular Communications and Popular Electronics magazines, you know, and you look at a lot of those little clandestine catalogs, and I get a bunch of them in the mail, and they were offering a 25 watt built ready to go
@@ -2130,10 +2130,10 @@ Well, look. Let's say that ten watts is what they decide on.
 Right?
 
 [01:43:08] Art Bell:  
-Even ten watts in your town of Norfolk, you get an antenna at a half-decent height, and ten watts, and you'll cover Norfolk.
+Even 10 watts in your town of Norfolk, you get an antenna at a half-decent height, and ten watts, and you'll cover Norfolk.
 
 [01:43:17] Pat Murphy:  
-No, not no. I would disagree with that. I'd have to have it up at least a hundred feet. And how many people in this kind of a hobby type of situation, which it is at this point are going to be able to get an antenna up 100 feet. I think they could cover probably 10 miles maximum with 50 watts and getting it up 50 feet, 60 feet, something like that.
+No, not no. I would disagree with that. I'd have to have it up at least 100 feet. And how many people in this kind of a hobby type of situation, which it is at this point are going to be able to get an antenna up 100 feet. I think they could cover probably 10 miles maximum with 50 watts and getting it up 50 feet, 60 feet, something like that.
 
 [01:43:42] Art Bell:  
 Okay, I think though that you're being unrealistic when you talk about commercial opportunities for these low power stations. I that's where it's going to get unrealistic, and I guarantee you, when you start talking about that, the commercial broadcasters, the group for example that's going to gather here in Las Vegas shortly, would have a heart attack, absolute heart attack.
@@ -2425,7 +2425,7 @@ Okay,
 [01:58:02] Art Bell:  
 I lived in a residential neighborhood in Las Vegas. I and a friend of mine built the cable system in Las Vegas, which was at that time was Times Mirror, and we built all the cable amps and the microwave shots, carsban microwave shots, and so forth and so on. So anyway, I had access to a lot of equipment.
 
-And I took a single a channel seven modulator. A channel seven modulator, which was really designed for cable use, and took a line amplifier, cable line amplifier, a big one, and opened that sucker all the way up. Put a dipole up about twenty five feet, and went on the air on channel seven, full color and video, and we played movies, and we played movies and played movies, and you could see that sucker two miles away.
+And I took a single a channel seven modulator. A channel seven modulator, which was really designed for cable use, and took a line amplifier, cable line amplifier, a big one, and opened that sucker all the way up. Put a dipole up about 25 feet, and went on the air on channel seven, full color and video, and we played movies, and we played movies and played movies, and you could see that sucker two miles away.
 
 Quite clearly, this was before cable really actively came to Las Vegas, and so a lot of people found us and they watched, and we had my friend did the in front of the camera work. I did the camera work and all the technical stuff, and he sat there with a paper bag over his head. And we had a computer, a little Commodore 64, at the time generating our phone number. Check this out, generating our phone number on the bottom of the screen, and we were taking requests for movies, and then we would play the movies, and we would take calls, and all of this went on for about three or four weeks until one day the phone rang, and it was the Las Vegas Review Journal, and they said we understand you have this wonderful new TV station on. I said, what us?
 
@@ -2737,7 +2737,7 @@ And it's like a three legged stool. If any one of those falls down, you've got a
 It's true. All right, and your third class of license?
 
 [02:15:30] Rodger Skinner:  
-The third class, and the one that's that that the broadcasters are saying, wait a minute, like yourself, is the LPFM-1. This would be a primary service. By that I mean it can't be bumped. It would have to be protected by other full power, you know, broadcasters. This will be 50 watts up to three kilowatts, three thousand watts, and that's the old class A FM power level. The antenna height would be the same as the old class A, three hundred twenty-eight feet, which is a hundred meters. That would give you a maximum range of your one millivolt contour out to fifteen miles.
+The third class, and the one that's that that the broadcasters are saying, wait a minute, like yourself, is the LPFM-1. This would be a primary service. By that I mean it can't be bumped. It would have to be protected by other full power, you know, broadcasters. This will be 50 watts up to three kilowatts, three thousand watts, and that's the old class A FM power level. The antenna height would be the same as the old class A, three hundred twenty-eight feet, which is a hundred meters. That would give you a maximum range of your one millivolt contour out to 15 miles.
 
 Now, I'd like to point out that this power level was the old class A for standard FM broadcast stations. It was the lowest broadcast station there was on FM. It wasn't fifty thousand watts nor hundred thousand, but these folks, a lot of them, found that three kilowatts just wasn't cutting it. So they've gotten it raised to six thousand watts now.
 

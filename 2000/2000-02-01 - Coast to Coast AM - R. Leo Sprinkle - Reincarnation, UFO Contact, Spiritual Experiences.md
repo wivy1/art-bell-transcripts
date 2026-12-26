@@ -68,7 +68,7 @@ Still is. Yep, you're right. And that's really a good question for you. Do you t
 I think it's changing gradually. More and more people are involved. In '49, when my buddy and I saw flying saucer, there was a lot of newspaper hype, but it was more in the sense of sensationalism, according to some people, and wasn't accepted by the general public. Now I think that the general public. partly because of people like you and others who have brought information to the forefront, there's not only a recognition by the public in general, but there are more and more people who are military, professional, governmental, who are accepting the information as an indication of extraterrestrial presence.
 
 [00:09:23] Art Bell:  
-Oh, listen! I had two airline pilots on who were a hundred miles apart down in Texas, you know, driving heavy seven forty sevens and such, and they came on the air and they described what they saw. That was a first. Then I had two police officers here a couple of weeks ago from state of Illinois come on and describe what they saw. That was a first, and there were about I don't know seven or eight different police departments that all saw this thing, large triangular again triangular object. So you know the professions are beginning to come forward now. Air traffic controllers, those kinds of people. I've had them on the show recently. People are starting to talk.
+Oh, listen! I had two airline pilots on who were 100 miles apart down in Texas, you know, driving heavy seven forty sevens and such, and they came on the air and they described what they saw. That was a first. Then I had two police officers here a couple of weeks ago from state of Illinois come on and describe what they saw. That was a first, and there were about I don't know seven or eight different police departments that all saw this thing, large triangular again triangular object. So you know the professions are beginning to come forward now. Air traffic controllers, those kinds of people. I've had them on the show recently. People are starting to talk.
 
 [00:10:06] R. Leo Sprinkle:  
 And the literature has changed from tabloid to more middle class literature, and now the upper class literature. Some of the higher newspapers and writers are focusing on the perspective of ET presence. So, so there is a shift, and in my view, it's likely the next few years there'll be almost a necessity for those in authority to recognize that they're caught between continuing cover-up or releasing information.
@@ -1320,7 +1320,7 @@ You didn't hear what happened.
 What happened?
 
 [02:05:40] Caller 7 (Rob):  
-They came down to visit Washington to speak with our government because they don't like them taking pictures of Cydonia. They lifted up a ten foot cement wall that shoots out the ground from the White House and threw their car twenty feet, nearly killed them. Both of them, both of the military defense from Japan, were in hospital. I don't know if one of them died or not, but they're critically injured.
+They came down to visit Washington to speak with our government because they don't like them taking pictures of Cydonia. They lifted up a 10 foot cement wall that shoots out the ground from the White House and threw their car 20 feet, nearly killed them. Both of them, both of the military defense from Japan, were in hospital. I don't know if one of them died or not, but they're critically injured.
 
 [02:06:00] Art Bell:  
 Are you sure of that?
@@ -1746,7 +1746,7 @@ And that was after the Hurricane Floyd. I filmed some of it as it was crashing o
 Sorry
 
 [02:23:59] Caller 16 (James):  
-At the end of that storm, as it was heading on out about sunrise. I caught on tape this red light that was following it as it was heading out, and that light went off the horizon towards the ocean. We're about seventy miles from the ocean.
+At the end of that storm, as it was heading on out about sunrise. I caught on tape this red light that was following it as it was heading out, and that light went off the horizon towards the ocean. We're about 70 miles from the ocean.
 
 [02:24:18] Art Bell:  
 You got all that on tape, huh?

@@ -2164,7 +2164,7 @@ Hi, Art. Hi. I have a ghost story from the journal of my great grandfather. All 
 Yes.
 
 [03:38:03] Caller 26:  
-And he said that he was riding a horse about a hundred yards in front of a group of other men. They were together, but he had just gotten out in front of them. And he was about 6 feet tall. He figured on his full-size horse, his head was about 9 to 10 feet off the ground.
+And he said that he was riding a horse about 100 yards in front of a group of other men. They were together, but he had just gotten out in front of them. And he was about 6 feet tall. He figured on his full-size horse, his head was about 9 to 10 feet off the ground.
 
 [03:38:21] Art Bell:  
 I would imagine, sure.

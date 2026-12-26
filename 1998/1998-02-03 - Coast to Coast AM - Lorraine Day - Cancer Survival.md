@@ -250,7 +250,7 @@ Well, you may not hit it at 53, but I can tell you if you continue doing that, s
 Sure.
 
 [00:26:34] Lorraine Day:  
-If you take a steak or ground round and put it on your kitchen counter and leave it there for three days, and turn the heat in your house up to a hundred degrees for the three days, do you think you want to eat that meat?
+If you take a steak or ground round and put it on your kitchen counter and leave it there for three days, and turn the heat in your house up to 100 degrees for the three days, do you think you want to eat that meat?
 
 [00:26:49] Art Bell:  
 No.

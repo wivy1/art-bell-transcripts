@@ -335,7 +335,7 @@ Streaming video, folks.
 You'll be able to see streaming video. You'll be able to see snapshots. We're going to put up multiple sites, mirror sites. NASA has sent a team to the northern part of Thailand to their highest mountain. We're going to be linked through one of the major newspapers, which is cooperated.
 
 [00:17:01] Art Bell:  
-They're even sending a balloon up to ten thousand feet, Richard.
+They're even sending a balloon up to 10,000 feet, Richard.
 
 [00:17:04] Richard C. Hoagland:  
 And there are two aircraft: an Electra and a KC-135, very similar to the jet aircraft that I kind of borrowed from the Air Force back when I was Cronkite's science advisor to chase an eclipse up the east coast of the U.S. This aircraft is being outfitted with lidar and radar and special cameras and video, and it will be orbiting over off Japan, I believe, under the kind of zero point where if you were there in that airplane looking up, you might have the most extraordinary sight. And again, there'll be links to all this, and we'll do our best, and the Bell site will do its best to provide through good old Scotty Rowland live links as they occur.

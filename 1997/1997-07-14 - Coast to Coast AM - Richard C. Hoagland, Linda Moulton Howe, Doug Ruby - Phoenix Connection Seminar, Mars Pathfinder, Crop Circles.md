@@ -308,7 +308,7 @@ And that latitude and longitude we are told is Devils Tower, Wyoming, and a land
 You might be interested to know that this evening, this very night, Richard, the President of the United States, has had his attorneys contact the producers or the producer of that film, objecting to the use of his image and his name to be connected with it at all.
 
 [00:46:29] Richard C. Hoagland:  
-Yeah, I know. Mister Zemeckis said something on CNN to the effect that you can't trust any images that you see anymore. Gosh, where have we heard that before? Anyway, that notwithstanding, the interesting trivia that I'm going to reveal right now about Close Encounters is it is a code for Cydonia. If you look at the film, and I would have brought my copy with to play here, but as you know, we have moved, and I could not find my copy, and I couldn't get to Blockbuster. But if you look at the film, and you look at the map, and you look at the latitudes and longitudes of Devil's Tower, you will find they are in error by over three hundred miles.
+Yeah, I know. Mister Zemeckis said something on CNN to the effect that you can't trust any images that you see anymore. Gosh, where have we heard that before? Anyway, that notwithstanding, the interesting trivia that I'm going to reveal right now about Close Encounters is it is a code for Cydonia. If you look at the film, and I would have brought my copy with to play here, but as you know, we have moved, and I could not find my copy, and I couldn't get to Blockbuster. But if you look at the film, and you look at the map, and you look at the latitudes and longitudes of Devil's Tower, you will find they are in error by over 300 miles.
 
 [00:47:16] Art Bell:  
 My, my.

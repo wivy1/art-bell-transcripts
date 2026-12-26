@@ -1115,7 +1115,7 @@ Well, when you say data that goes back quite far, it can't go back that far from
 Well, good monitoring, yes. Of course, the Chinese kept records all the way back to 1600, and basically their records were nothing more than sunspot records. But that's a good indication of activity. Yeah, it was just this century that people really started, you know, having the ability to take a good close look at what the sun was doing. So, certainly, I mean, I can't say for sure what is going to happen, but looking at the data, I'm just suggesting that it doesn't look as though it's going to be as big as you know originally predicted.
 
 [01:24:06] Art Bell:  
-Be interesting. We have a satellite about a million miles out, SOHO, SOHO, that looks at the sun and gives us some pretty impressive, weird photos in every spectrum just about that the sun produces, and they're really eerie to look at. And there's a sort of an ongoing thing with the SOHO satellite. It's on. It's off. It sees things that it shouldn't have seen. Then it suddenly goes off. And I think right now it's off again. SOHO is off again, I believe, isn't it?
+Be interesting. We have a satellite about 1 million miles out, SOHO, SOHO, that looks at the sun and gives us some pretty impressive, weird photos in every spectrum just about that the sun produces, and they're really eerie to look at. And there's a sort of an ongoing thing with the SOHO satellite. It's on. It's off. It sees things that it shouldn't have seen. Then it suddenly goes off. And I think right now it's off again. SOHO is off again, I believe, isn't it?
 
 [01:24:42] Michael Theroux:  
 The last time I saw it, I think it was off.
@@ -1163,7 +1163,7 @@ Right?
 You look at those things, just those two things, and you can see that. And many people now are beginning to be able to predict what's going to happen with the weather based on those just those two items. The data itself, as far as global warming is concerned, there's a lot of controversy there. There's two methods of acquiring the surface temperature data. One is by satellite. The other is the old method, which was by the old Stevenson boxes, where you would have a small weather station located within a city or at an airport or something like that. That would you know, and someone would have to actually take the daily readings of the temperature, and as a matter of fact, as a teenager, I did this myself. I used to go out to the box every day for the University of North Dakota, and take the temperature and give them the data. And you know, the interesting thing about that is that there's this known phenomenon called the urban island heat effect. And in the city, and that's where most of these boxes are located, a good majority of them. And in some cities, there are several of these boxes. That the temperature is a lot higher in the city than it is in rural areas.
 
 [01:29:07] Art Bell:  
-Oh, I'm the best proof of that. I'm 65 miles west of Las Vegas, and just 65 miles, and there is typically a ten degree or more temperature difference between here and Las Vegas. It's cooler here.
+Oh, I'm the best proof of that. I'm 65 miles west of Las Vegas, and just 65 miles, and there is typically a 10 degree or more temperature difference between here and Las Vegas. It's cooler here.
 
 [01:29:23] Michael Theroux:  
 Yeah, well that pretty much that explains it.

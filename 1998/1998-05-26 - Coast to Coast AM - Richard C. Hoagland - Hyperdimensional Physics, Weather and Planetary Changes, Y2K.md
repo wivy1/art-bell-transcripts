@@ -59,7 +59,7 @@ That's right.
 You know, smaller than a quark, and you would need energies bigger than the proverbial Big Bang to get at them.
 
 [00:04:42] Art Bell:  
-Well, one thing though, remember there was this recent gamma ray burst, an explosion twelve billion light years out, equal to or just a little less than. They're not sure. Our own Big Bang. Now, I had Dr. Kaku on, and he said you may have just witnessed the birth of what you could think of as a bubble, another universe, a bud off our planet.
+Well, one thing though, remember there was this recent gamma ray burst, an explosion 12 billion light years out, equal to or just a little less than. They're not sure. Our own Big Bang. Now, I had Dr. Kaku on, and he said you may have just witnessed the birth of what you could think of as a bubble, another universe, a bud off our planet.
 
 [00:05:08] Richard C. Hoagland:  
 Well, that again is part of the mainstream model which everyone is operating on. But the main problem with this enormous event is it's all predicated on one crucial assumption: the distance. And as you know, the gamma ray people have been observing these events, or more than two thousand of them, since the '60s, when we put up this first array of nuclear satellites to try to detect the clandestine Russian or Soviet testing that thought might be going on in space, up to and including behind the moon. That's how paranoid we were. So we put up a system called Vela Hotel, shortened later to Vela, which contained you know rather primitive satellites built by TRW, which had basically gamma ray detectors in them. And the idea was that if you bang off a nuclear weapon in space, you don't get a visible fireball because there was no atmosphere. You don't get shock wave. You don't get heating. You know if you're far enough away, but you will get gamma rays. And because of the nuclear reactions contained in the fundamental, either fission or fusion weapons, and the idea was, okay, we put up a few satellites, and if we find gamma rays coming, we can triangulate between a couple of satellites by time of flight delays in the gamma rays crossing one orbit and then another, and we can zero in on clandestine Soviet tests if there were any. Well, they put up this array of satellites, and lo and behold, they get all kinds of gamma rays.
@@ -809,7 +809,7 @@ Mercury goes around every 88 days around the sun. Pluto takes 248 years.
 Right.
 
 [00:56:23] Richard C. Hoagland:  
-And there's four billion miles between the two. Right. Well, the model of gravity said that if you extrapolate that to galaxies of billions of stars, the inner stars should go around very fast around the nucleus of the galaxy, the center of the galaxy, and the outer stars are very slowly. So then they put spectroscopes on these galaxies. They measure the rotation, and they find that it's like an LP record. The outer parts of the galaxy are rotating and around in the same time frame, like typically a quarter of a billion years, two hundred fifty million years, as the inner part, which is impossible according to the standard idea of gravity. So this is when people like Virginia Trimble and some others came up with the idea that maybe you needed a mass of dark matter, like a sphere, a little thing, something invisible but massive, englobing a galaxy, almost like a plastic ball, which would be massive and would kind of surround the visible galaxy. And they could then model that the gravity interference of that sphere of dark matter, invisible stuff, could have could modify the rotation such that the outer parts of the galaxy rotate around in almost the same time as the inner part.
+And there's 4 billion miles between the two. Right. Well, the model of gravity said that if you extrapolate that to galaxies of billions of stars, the inner stars should go around very fast around the nucleus of the galaxy, the center of the galaxy, and the outer stars are very slowly. So then they put spectroscopes on these galaxies. They measure the rotation, and they find that it's like an LP record. The outer parts of the galaxy are rotating and around in the same time frame, like typically a quarter of a billion years, two hundred fifty million years, as the inner part, which is impossible according to the standard idea of gravity. So this is when people like Virginia Trimble and some others came up with the idea that maybe you needed a mass of dark matter, like a sphere, a little thing, something invisible but massive, englobing a galaxy, almost like a plastic ball, which would be massive and would kind of surround the visible galaxy. And they could then model that the gravity interference of that sphere of dark matter, invisible stuff, could have could modify the rotation such that the outer parts of the galaxy rotate around in almost the same time as the inner part.
 
 [00:57:43] Art Bell:  
 All right, draw it together for us, Richard. I'm not exactly certain.
@@ -923,7 +923,7 @@ then everything that we have assumed is dependent on standard models, standard e
 Right.
 
 [01:06:15] Richard C. Hoagland:  
-That it's shining because deep in the interior, in the core, at about twenty million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about two million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right?
+That it's shining because deep in the interior, in the core, at about 20 million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about two million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right?
 
 [01:06:50] Art Bell:  
 Okay.
@@ -1223,7 +1223,7 @@ And that's astrology. Now, what is the central tenet of astrology, which everyon
 Yes.
 
 [01:27:32] Richard C. Hoagland:  
-Those four points and those four points only appear to remain of a real astrology linked to a hyperdimensional model. And the neat part about the ascendant is it's the tangent. You know, when you look out into space, standing on the Earth, something rising on the horizon is at ninety degrees to the center of the Earth, right, or to the surface of the Earth, to the observer, that is a tangent. Tangents show up all over Cydonia in this geometry that was laid out for us, and they show up over and over again in the hyperdimensional model. The tangent in the physics is when an object is either well, basically when it's approaching another object at the highest rate of speed. Let's say I'm standing on a planet and it's rotating.
+Those four points and those four points only appear to remain of a real astrology linked to a hyperdimensional model. And the neat part about the ascendant is it's the tangent. You know, when you look out into space, standing on the Earth, something rising on the horizon is at 90 degrees to the center of the Earth, right, or to the surface of the Earth, to the observer, that is a tangent. Tangents show up all over Cydonia in this geometry that was laid out for us, and they show up over and over again in the hyperdimensional model. The tangent in the physics is when an object is either well, basically when it's approaching another object at the highest rate of speed. Let's say I'm standing on a planet and it's rotating.
 
 [01:28:22] Art Bell:  
 Yes.
@@ -1631,7 +1631,7 @@ All right, you know because we've discussed this that when I see things shooting
 Yes,
 
 [01:53:20] Richard C. Hoagland:  
-Where the screen goes bright and then you see this particle beam enter one second later, sure, moving at a thousand miles per second, which is consistent with STS-48. The guys being shot at don't shoot back.
+Where the screen goes bright and then you see this particle beam enter one second later, sure, moving at 1,000 miles per second, which is consistent with STS-48. The guys being shot at don't shoot back.
 
 [01:53:35] Art Bell:  
 Well, maybe that's because they don't need to.
@@ -1841,7 +1841,7 @@ And this is where hyperdimensional physics has one hell of an answer, because th
 Correct.
 
 [02:07:44] Richard C. Hoagland:  
-Over that long distance, two hundred thousand miles, the hyperdimensional effect of little spinning gyros, which are spinning at tens and thousands of RPMs, correct, was enough. I believe in this model to change that trajectory and change the force of gravity versus a spacecraft with things in it that spin.
+Over that long distance, 200,000 miles, the hyperdimensional effect of little spinning gyros, which are spinning at tens and thousands of RPMs, correct, was enough. I believe in this model to change that trajectory and change the force of gravity versus a spacecraft with things in it that spin.
 
 [02:08:06] Art Bell:  
 Well, that's a very interesting contention.

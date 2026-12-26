@@ -389,7 +389,7 @@ But there's no guarantee that these opportunities coming up are going to be dire
 Right,
 
 [00:24:50] Richard C. Hoagland:  
-It would be twice as good as we got from Viking, which was over a thousand miles above Cydonia when it took those famous pictures.
+It would be twice as good as we got from Viking, which was over 1,000 miles above Cydonia when it took those famous pictures.
 
 [00:24:58] Art Bell:  
 Yeah, but if we were able to get a 150-mile direct look down at Cydonia, our picture would be fabulous.
@@ -1865,7 +1865,7 @@ You know, this is fascinating. I have moved so many times in my reasonably young
 Sure.
 
 [02:32:06] Richard C. Hoagland:  
-I mean, why would I possibly want to be in the urban mess of New York when I can walk out on my veranda and look a hundred miles away and see mesas and blue sky and watch road runners from my kitchen window and sit typing on the new book, you know, while cats frolic, you know, out in front of the glass. I mean, this is a lifestyle improvement par excellence. And frankly, it's also the enterprise mission headquarters. And somebody's trying to take it away from me, and it ain't gonna work.
+I mean, why would I possibly want to be in the urban mess of New York when I can walk out on my veranda and look 100 miles away and see mesas and blue sky and watch road runners from my kitchen window and sit typing on the new book, you know, while cats frolic, you know, out in front of the glass. I mean, this is a lifestyle improvement par excellence. And frankly, it's also the enterprise mission headquarters. And somebody's trying to take it away from me, and it ain't gonna work.
 
 [02:32:38] Art Bell:  
 Well, I concluded the same thing years ago, and at that time there was just barely enough technology to allow somebody like me to do what I do from where I do it. But it's absolutely true, and now the cycle is absolutely complete with the internet connections fast, satellite technology available. I've got it all here. I've got as much as any major city newsroom has, and maybe more.

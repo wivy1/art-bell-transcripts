@@ -2878,7 +2878,7 @@ I had a question for Joseph, and then a real quick comment for you, Art.
 All right.
 
 [02:47:21] Caller 19:  
-Joseph, how would I don't know if I really have any psychic ability myself, but I have always been able to like send a feeling, like if I was really upset or something. It's usually negative, but if I was really upset, I would be able to like send a feeling to my grandmother, and she's over three hundred fifty miles away, and she's always been like on the receiving end. And I've never gotten anything from her.
+Joseph, how would I don't know if I really have any psychic ability myself, but I have always been able to like send a feeling, like if I was really upset or something. It's usually negative, but if I was really upset, I would be able to like send a feeling to my grandmother, and she's over 350 miles away, and she's always been like on the receiving end. And I've never gotten anything from her.
 
 [02:47:51] Joseph DeLouise:  
 In other words, she can. She can read.

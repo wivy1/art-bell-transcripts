@@ -1213,7 +1213,7 @@ If you raise that atomic clock one meter above the surface of the earth, it spee
 Right.
 
 [01:39:48] Chuck Missler:  
-If you raise it a hundred meters, it speeds up one part in ten to the fourteenth. The point is, time itself varies by changes of mass, acceleration, and gravity.
+If you raise it 100 meters, it speeds up one part in ten to the fourteenth. The point is, time itself varies by changes of mass, acceleration, and gravity.
 
 [01:40:00] Art Bell:  
 But what I guess I'm getting at is at the instant of creation, and we can argue about how that occurred. But at that instant, time began.

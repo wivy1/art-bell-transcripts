@@ -1259,7 +1259,7 @@ And he decided to up the power. The transmitters, which RF transmitters, which h
 Holy mackerel! He quadrupled it.
 
 [01:33:41] Al Bielek:  
-And it could be pulsed theoretically to twenty megawatts each peak pulse power output. They didn't go that high, but had a theoretical capability.
+And it could be pulsed theoretically to 20 megawatts each peak pulse power output. They didn't go that high, but had a theoretical capability.
 
 [01:33:47] Art Bell:  
 Wow.

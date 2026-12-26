@@ -569,7 +569,7 @@ And there were two sarcophagi in the in an intermediate level of the shaft. When
 So they'd been in there since.
 
 [01:05:32] Boris Said:  
-Now, when we got to the bottom, there was quite a lot of ground. There was a lot of water left, but there was an awful lot of space that hadn't been there before, and there were a couple of bones, obviously human bones, a femur. There were some little bits of fans. There were really clearly some ninety-degree angles and so forth and so on. It was obviously had been a chamber of some sort.
+Now, when we got to the bottom, there was quite a lot of ground. There was a lot of water left, but there was an awful lot of space that hadn't been there before, and there were a couple of bones, obviously human bones, a femur. There were some little bits of fans. There were really clearly some 90-degree angles and so forth and so on. It was obviously had been a chamber of some sort.
 
 [01:05:54] Art Bell:  
 Yes.
@@ -713,7 +713,7 @@ I don't know specifically, but there are two or three different stories. One is 
 Yes.
 
 [01:13:34] Boris Said:  
-I know for a fact, because I saw it, that there was a day in which Dr. Schor was engaged in doing a little illicit digging behind the stele in front of the Sphinx, and I believe that one of the inspectors saw it, put a very quick stop to it. Again, I was there and saw it, and you know I don't want to categorize it either way because you can't dig thirty-five feet through solid rock with a chisel. But he certainly was digging, and they certainly saw it. I don't know why they revoked his permit. I don't know why he didn't tell me they revoked his permit, but I can tell you that that Jared Griffin, my director, and I were down there in that well with all our photographic equipment, and we were illegal, and we were flabbergasted.
+I know for a fact, because I saw it, that there was a day in which Dr. Schor was engaged in doing a little illicit digging behind the stele in front of the Sphinx, and I believe that one of the inspectors saw it, put a very quick stop to it. Again, I was there and saw it, and you know I don't want to categorize it either way because you can't dig 35 feet through solid rock with a chisel. But he certainly was digging, and they certainly saw it. I don't know why they revoked his permit. I don't know why he didn't tell me they revoked his permit, but I can tell you that that Jared Griffin, my director, and I were down there in that well with all our photographic equipment, and we were illegal, and we were flabbergasted.
 
 [01:14:18] Art Bell:  
 So at this point, it might be reasonable. Mr. Schor certainly knew his permit had been revoked,

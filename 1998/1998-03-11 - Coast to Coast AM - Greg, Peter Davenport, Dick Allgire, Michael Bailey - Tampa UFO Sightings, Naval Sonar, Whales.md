@@ -812,7 +812,7 @@ Well, the top, the that's the most they've ever put out is 195.
 All right.
 
 [01:13:05] Dick Allgire:  
-Today, when they were testing, they said it was around 155. That it was 155 decibels at eight tenths of a mile. They also claim that if whales are close or if they react, they stop. So they watch. If they see a whale a hundred yards away, they immediately stop the test. Let me tell you an interesting question that was asked by another reporter. As and this was not on camera, but as we were kind of reporter from another TV station said, "Do you think if we were in a war situation and the U.S. were tracking hostile subs, that we would give a damn about some whales?" And the Navy said, "Well, in a war situation, couldn't answer that one."
+Today, when they were testing, they said it was around 155. That it was 155 decibels at eight tenths of a mile. They also claim that if whales are close or if they react, they stop. So they watch. If they see a whale 100 yards away, they immediately stop the test. Let me tell you an interesting question that was asked by another reporter. As and this was not on camera, but as we were kind of reporter from another TV station said, "Do you think if we were in a war situation and the U.S. were tracking hostile subs, that we would give a damn about some whales?" And the Navy said, "Well, in a war situation, couldn't answer that one."
 
 [01:13:50] Art Bell:  
 They didn't answer that one. Well, they can't. The answer is no.

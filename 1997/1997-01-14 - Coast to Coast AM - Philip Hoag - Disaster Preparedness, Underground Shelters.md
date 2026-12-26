@@ -365,7 +365,7 @@ And it's the one we're going to talk about when we get back. Stay right where yo
 Now, here again, Art Bell.
 
 [00:37:43] Art Bell:  
-Well, all right, here I am once again. Good morning, everybody. Philip Hoag is my guest, and he has authored a very comprehensive book called No Such Thing as Doomsday. We'll get back to him. He builds shelters. Big ones, seven thousand square feet. That's a big, big underground shelter.
+Well, all right, here I am once again. Good morning, everybody. Philip Hoag is my guest, and he has authored a very comprehensive book called No Such Thing as Doomsday. We'll get back to him. He builds shelters. Big ones, 7,000 square feet. That's a big, big underground shelter.
 
 I've got an announcement to make. As you know, Prudence Calabrese, Professor Brown from Emory, Whitley Strieber and myself did a show on November 14th, which we talked about Hale-Bopp and the companion. We were given, Whitley, that is, and myself, two photographs. Actually, Whitley was given one. I was given the other, and we were asked to hold these and informed that in about a week there would be a press conference forthcoming from a top ten university professor to explain them and to announce all of this. That was not forthcoming. We then decided that we would give it a reasonable amount of time. Today, the 15th, marks the two month point. In other words, it has now been two months since we received those photographs without a press conference. We are not going to release the name of the professor. I'll leave that up to Professor Brown. We are not going to release the name of the university. However, as announced on last Sunday's Dreamland, now being midnight West Coast time, we have now released the photographs, two of them, one given to Whitley, one given to myself, slightly different, and they are now on my webpage and Whitley's webpage as of midnight. So if you want to see the great mysterious photograph, you will see Hale-Bopp, and directly behind Hale-Bopp is the object in question. We promised to do that, and I think a and so does Whitley that a more than reasonable amount of time has gone by, and since we don't know the university professor's name, we are not going to release that, or at least we're not sure of it. We do know the university. We're not going to release that, but we're not going to sit on this forever. We said that, and now we're following through. That photograph is now on my website, and simultaneously, along with a good story and a couple of other photographs, on Whitley's website. In addition, my guest also has a website, Philip Hoag, and there is a link to that. So, there are now two immediate reasons for you to go to my webpage: one to see the great mysterious photograph, that frankly is not that different than others of the same genre, except this one, of course, was allegedly taken by a top ten university professor. So there it is, folks. As promised, it is now up there. `www.artbell.com`.
 
@@ -440,7 +440,7 @@ Right.
 And I have a very comprehensive chapter in this book on air supply systems, air filtration and whatnot, and how to calculate how many people your air supply system will support because oxygen is not the issue. It's CO2 buildup. And when people breathe, they give off CO2, and if you're not moving enough ventilation through there, CO2 levels quickly rise to a level where it starts killing people long before you've used up the oxygen.
 
 [00:45:52] Art Bell:  
-All right. Well, I've had a lot of people who have said they've seen your shelter or know know about it, and it is very impressive. How many people could a seven thousand square foot shelter hold?
+All right. Well, I've had a lot of people who have said they've seen your shelter or know know about it, and it is very impressive. How many people could a 7,000 square foot shelter hold?
 
 [00:46:04] Philip Hoag:  
 Again, it goes back to the air supply system.
@@ -1007,7 +1007,7 @@ All right, how much?
 Or they can cost as little. I mean-
 
 [01:31:42] Art Bell:  
-All right, your big seven-thousand-square-foot shelter. How much have you sunk into that?
+All right, your big 7,000-square-foot shelter. How much have you sunk into that?
 
 [01:31:46] Philip Hoag:  
 Well, that particular shelter, you know, is pretty luxurious. You know, that costs about $6,000 a head.

@@ -2794,7 +2794,7 @@ Yeah, I just like to make a point, and that's that most of the senators that I'v
 What places are those?
 
 [02:24:48] Caller 36:  
-Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I, I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within a thousand miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
+Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I, I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within 1,000 miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
 
 [02:25:26] Art Bell:  
 Well, we could call it the scene of the crime provision.

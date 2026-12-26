@@ -257,7 +257,7 @@ My understanding too are that these have been interesting, but one shot events. 
 We're actually in the galactic suburbs, aren't we?
 
 [00:29:08] Ray Villard:  
-Yes, we're about twenty five thousand light years from the core of the Milky Way.
+Yes, we're about 25,000 light years from the core of the Milky Way.
 
 [00:29:13] Art Bell:  
 So we're way out there. I once saw a photograph with an arrow pointing to Earth and showing the rest of everything, and we're sort of way out here, not in the populated area at all. The equivalent, probably, of where I live out in the middle of the desert. All right, do you both agree that NASA is a public agency?
@@ -491,7 +491,7 @@ Yeah, that was, I guess, one of the original, I guess, Sea of the Pans estimates
 Sure does. And
 
 [01:07:25] Don Savage:  
-Particularly if if you blow the pictures up to a great deal, the original pictures were forty-seven. The best pictures we have today are about forty-three meters per pixel, which is meaning you know over that that whole thing. You don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
+Particularly if if you blow the pictures up to a great deal, the original pictures were forty-seven. The best pictures we have today are about 43 meters per pixel, which is meaning you know over that that whole thing. You don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:07:55] Art Bell:  
 Well, a lot of people have done a lot. People have done a lot of work with enhancement. Dr. Malin, for example, and they find features that are very striking and even suggest more detail. And at the very least, it's got to arouse an awful lot of scientific curiosity.
@@ -752,7 +752,7 @@ So your answer sounds like a qualified probably not at the moment. Well,
 I don't know. There's been some studies on that. The the Department of Defense and working with other agencies is studying various ways that comets and asteroids could be diverted or or destroyed. And there's a number of ideas that they proposed. You know, it's so we're not short of ideas. I think we we just don't really know what's going to work because first of all, we don't know enough about these bodies to know how densely packed they are. So what what's really going to work? We've never really gotten a good close look at a comet nucleus. We did have one spacecraft, actually, the European Space Agency and other agencies around the world sent spacecraft to study Halley back in 1986. They were not able to really determine the kinds of characteristics that may bear on this, whether or not it's you know densely packed enough, or would fly apart, or could we stop it? Would you know? Would an explosion do it?
 
 [01:49:06] Art Bell:  
-I saw a recent bit of news about a proposed U.S. British joint project to fly some probes toward a couple of asteroids. One, I think, less than a mile, and one in two miles in size, in the next few years, photograph it as we approach it, and then slam into it at forty-two thousand miles an hour and see what happens. Have you heard about that?
+I saw a recent bit of news about a proposed U.S. British joint project to fly some probes toward a couple of asteroids. One, I think, less than a mile, and one in two miles in size, in the next few years, photograph it as we approach it, and then slam into it at 42,000 miles an hour and see what happens. Have you heard about that?
 
 [01:49:30] Don Savage:  
 Yeah, I've heard about that and some other proposals as well to try to by doing that, of course, taking you know measurements, seismic measurements to see if we can determine just how how these things are composed and how well they hang together, so to speak. Are they solid or are they? I think Ray used the term collagulates or you know like rock, just a whole bunch of gravel, you know, clumped together.

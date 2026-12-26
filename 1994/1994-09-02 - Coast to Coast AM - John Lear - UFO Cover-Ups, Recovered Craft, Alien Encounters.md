@@ -76,7 +76,7 @@ Well, at that time, 1985, when I first got into this, I think there was- then th
 What actually supposedly happened was. What is the best guess? Was there a collision? Did it blow up? Does anybody speculate about what happened to this craft?
 
 [00:09:39] John Lear:  
-There's theories, and I don't think it's so much so important as what happened. The fact that it did happen. Now, some people say there was two craft and one landed and one crashed on the Magdalena Flats, about a hundred miles east of Roswell, and then there was a craft or portions of a craft that landed on the Brazel Ranch there near Corona. But whatever did happen, they certainly collected a large amount of debris, and there was a lot of people involved in the effort.
+There's theories, and I don't think it's so much so important as what happened. The fact that it did happen. Now, some people say there was two craft and one landed and one crashed on the Magdalena Flats, about 100 miles east of Roswell, and then there was a craft or portions of a craft that landed on the Brazel Ranch there near Corona. But whatever did happen, they certainly collected a large amount of debris, and there was a lot of people involved in the effort.
 
 But what was so interesting is the preparedness of the military to deal with this. There was no confusion. They knew exactly what to do. They knew exactly what they had, and that it must be kept a secret. And they were very well prepared for this.
 
@@ -313,7 +313,7 @@ All right, by 1956, with more recoveries having having been done, the first huma
 [00:28:47] John Lear:  
 Yeah, well the first one that they knew about, and that was in the Grudge 13 report that Bill English read, and it was Jonathan P. Lovett, who was a tech sergeant out on the Holloman Range, and he and a captain were out there recovering some missile debris about three o'clock in the morning, and as the story goes, Lovett went over this hill to where there was kind of a bright shining light, and the captain called after him and didn't hear any response, and he went up to the hill and saw this disc with a with kind of a snake-like arm coming out of it, and it had grabbed Lovett, who was kicking and screaming, and dragged him in this saucer.
 
-The captain, who was petrified, ran, got back in his jeep and went back to the base, and he was in fact charged with murder because there was no body. But about 10 days later they recovered the body. It was about ten miles downrange, and I won't go into the details, but it was horribly mutilated. Just use your imagination of how bad it could be, and it was worse than that.
+The captain, who was petrified, ran, got back in his jeep and went back to the base, and he was in fact charged with murder because there was no body. But about 10 days later they recovered the body. It was about 10 miles downrange, and I won't go into the details, but it was horribly mutilated. Just use your imagination of how bad it could be, and it was worse than that.
 
 [00:29:59] Art Bell:  
 No. In 1957, John, you say there was the prohibition of the word "space" in the media
@@ -618,7 +618,7 @@ Well, she was the leading authority on mutilations, and she did that documentary
 Right, I believe so.
 
 [00:58:40] John Lear:  
-And then her and I, after the Crestone meeting, drove down to see- drove down to Roswell, and oddly enough, here we are driving out in the middle of the desert, just about fifteen miles north of where the first UFO crashed, and we're on this little teeny road, as a dirt road, about a million miles from nowhere, and we're- I'm driving along in this truck, and we saw a dead cow, and I thought, "Well, here I am with the world's leading authority on cattle mutilations, and we see a dead cow."
+And then her and I, after the Crestone meeting, drove down to see- drove down to Roswell, and oddly enough, here we are driving out in the middle of the desert, just about 15 miles north of where the first UFO crashed, and we're on this little teeny road, as a dirt road, about a million miles from nowhere, and we're- I'm driving along in this truck, and we saw a dead cow, and I thought, "Well, here I am with the world's leading authority on cattle mutilations, and we see a dead cow."
 
 So we get out there, and there was none of the classic cookie, cookie-cutter incisions, but we started looking around and we saw three others, and then we saw two others, and then I stood up on the bed of the truck, and I think we counted 34 cows.
 
@@ -626,7 +626,7 @@ So we get out there, and there was none of the classic cookie, cookie-cutter inc
 Wow.
 
 [00:59:27] John Lear:  
-And so we went to found the nearest ranch, and asked the guy if he knew about the cows, and he said, "Yeah." He said they were- they died of some disease. Well, Linda Moulton Howe checked in with a veterinarian on this whatever the disease was, and I don't remember what it is now, but the veterinarian said no way. He said if that had been that disease, that place would have been cordoned off within a hundred miles.
+And so we went to found the nearest ranch, and asked the guy if he knew about the cows, and he said, "Yeah." He said they were- they died of some disease. Well, Linda Moulton Howe checked in with a veterinarian on this whatever the disease was, and I don't remember what it is now, but the veterinarian said no way. He said if that had been that disease, that place would have been cordoned off within 100 miles.
 
 [00:59:49] Art Bell:  
 Uh huh.
@@ -3022,7 +3022,7 @@ All right, good. On the, uh, toll-free line, you're on the air. Good morning.
 Hi, Vancouver, Canada calling. Art, great show. Hello, John. Um, I don't really know too much about UFOs, so I might... this might be a real basic question, but, um, can you tell me about navigation, uh, of these craft and what, what they'd be built of? What kind of, uh, compounds are...
 
 [03:03:49] John Lear:  
-It's my understanding that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a forty five degree angle impact, but there's little or no damage at all.
+It's my understanding that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a 45 degree angle impact, but there's little or no damage at all.
 
 As far as the navigation, I don't know how that works. I just know how the propulsion works.
 

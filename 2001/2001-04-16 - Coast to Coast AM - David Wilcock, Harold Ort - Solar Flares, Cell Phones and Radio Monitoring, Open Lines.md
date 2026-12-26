@@ -335,7 +335,7 @@ That it conducts electricity.
 Sure.
 
 [00:27:52] David Wilcock:  
-The whole solar system is becoming a better conductor. The energy is charging up all throughout the solar system. For example, there's a tube of ionizing radiation of plasma that has become visibly glowing at the strength of over a million amperes between Io and Jupiter. Enough that you can actually see it that it's glowing. And similarly, this same doctor from Russia, Doctor Alexey Dmitriev, has shown that all the planets are showing signs of, for example, Neptune and Uranus. Both of them have experienced recent magnetic polar shifts because when-
+The whole solar system is becoming a better conductor. The energy is charging up all throughout the solar system. For example, there's a tube of ionizing radiation of plasma that has become visibly glowing at the strength of over 1 million amperes between Io and Jupiter. Enough that you can actually see it that it's glowing. And similarly, this same doctor from Russia, Doctor Alexey Dmitriev, has shown that all the planets are showing signs of, for example, Neptune and Uranus. Both of them have experienced recent magnetic polar shifts because when-
 
 [00:28:33] Art Bell:  
 You appear to be suggesting that the sun is becoming more active, the sun is becoming a bigger influence, and that it will influence planets, and of course that's what we are- we're a planet- and so you're saying that soon it may have a major influence on us.

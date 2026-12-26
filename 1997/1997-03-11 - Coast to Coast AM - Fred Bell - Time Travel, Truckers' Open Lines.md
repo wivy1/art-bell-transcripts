@@ -921,7 +921,7 @@ Right, right, right. I know it does. I do a lot with lasers. A lot with lasers. 
 Well, crystals amplify laser, don't they?
 
 [00:56:13] Fred Bell:  
-No, what what they do, what they do is you know they they open the the laser energy is the photon released from the astral plane and that's the way a laser that's the very nature of what a laser is which also is what we use at the time machine we use the one billion watt laser in the center of it and what happens is when you know
+No, what what they do, what they do is you know they they open the the laser energy is the photon released from the astral plane and that's the way a laser that's the very nature of what a laser is which also is what we use at the time machine we use the 1 billion watt laser in the center of it and what happens is when you know
 
 [00:56:32] Art Bell:  
 You're really quite lucky you didn't fry yourself alive

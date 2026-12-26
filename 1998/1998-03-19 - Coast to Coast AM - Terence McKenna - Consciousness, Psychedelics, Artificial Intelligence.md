@@ -477,7 +477,7 @@ That's right.
 All right. This time we're using a different setup. It's it has a tiny little glitch in it every now and then, and so tell people how it is you're reaching me. I mean that's an interesting story all by itself.
 
 [01:08:38] Terence McKenna:  
-I'm reaching you on a spread spectrum radio circuit that's a one megabyte wireless connection thirty miles to the town of Kailua-Kona, and my telephone circuit is simply piggybacking on this one megabyte internet connection. There's a company out here called Computer Time. This character John Breeden has an amazing technology. I think I talked to you last year about my struggles for connectivity when I was piddling around trying to get 128. Now I have eight times faster than that, and it's he's building a backbone for these islands, and anyone with line of sight to the server can have up to six megabytes if they can afford it.
+I'm reaching you on a spread spectrum radio circuit that's a one megabyte wireless connection 30 miles to the town of Kailua-Kona, and my telephone circuit is simply piggybacking on this one megabyte internet connection. There's a company out here called Computer Time. This character John Breeden has an amazing technology. I think I talked to you last year about my struggles for connectivity when I was piddling around trying to get 128. Now I have eight times faster than that, and it's he's building a backbone for these islands, and anyone with line of sight to the server can have up to six megabytes if they can afford it.
 
 [01:09:31] Art Bell:  
 Holy mackerel! That is absolutely amazing. And so, in other words, not only are you simultaneously through this radio connection connected to the internet, but you're also then able to use a telephone through the internet, which is how you're talking to me right now.
@@ -1736,7 +1736,7 @@ Oh yeah. The problem is, Art, I knew these guys too soon. I knew them so long ag
 All right, one last. I think we're almost out of time. Wildcard line, you're on the air with Terence McKenna. Where are you, please?
 
 [04:49:24] Caller 20:  
-Aloha, Art. I'm in Captain Cook. I'm actually about a thousand feet north of 19.5, and I wanted to ask Terence a couple of questions. One was about cannabis and ibogaine, and the other was I wanted to thank him for at one time he was going to be a witness in my trial for the religious use of cannabis here in Kona. And yeah,
+Aloha, Art. I'm in Captain Cook. I'm actually about 1,000 feet north of 19.5, and I wanted to ask Terence a couple of questions. One was about cannabis and ibogaine, and the other was I wanted to thank him for at one time he was going to be a witness in my trial for the religious use of cannabis here in Kona. And yeah,
 
 [04:49:49] Terence McKenna:  
 What is your question about cannabis and ibogaine?

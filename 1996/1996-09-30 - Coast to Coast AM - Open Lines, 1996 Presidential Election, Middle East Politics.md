@@ -184,7 +184,7 @@ I have a question for you.
 Okay.
 
 [00:30:39] Caller 3:  
-Okay. I was reading in a book that Asher Kaufman, a doctor at Hebrew University in Jerusalem, discovered that the temple site was not on the Dome of the Rock, but actually a hundred yards west.
+Okay. I was reading in a book that Asher Kaufman, a doctor at Hebrew University in Jerusalem, discovered that the temple site was not on the Dome of the Rock, but actually 100 yards west.
 
 [00:30:54] Art Bell:  
 That's right. That's right. It is correct. You're correct. Yes, that is my information as well. But that doesn't mean that may not be the archaeological site where they might find within quote a stone's throw the Ark of the Covenant.

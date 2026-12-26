@@ -2181,7 +2181,7 @@ Talking wormholes, yeah, exactly.
 Yeah,
 
 [02:33:26] William Henry:  
-Mm-hmm. That's why these beings are called L's. That's another of their names. If you think of that matrix as a chessboard laid out upon the earth or even upon a sector of space, then they're called L's because they make knight moves on the universe. And in a knight, if you played chess, a knight moves in an L, and they make ninety-degree turns in hyperspace. Is what these beings essentially do.
+Mm-hmm. That's why these beings are called L's. That's another of their names. If you think of that matrix as a chessboard laid out upon the earth or even upon a sector of space, then they're called L's because they make knight moves on the universe. And in a knight, if you played chess, a knight moves in an L, and they make 90-degree turns in hyperspace. Is what these beings essentially do.
 
 [02:33:49] Art Bell:  
 So you are describing beings that Dr. Michio Kaku has described must be out there.

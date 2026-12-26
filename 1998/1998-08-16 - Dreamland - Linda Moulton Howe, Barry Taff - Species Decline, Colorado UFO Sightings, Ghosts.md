@@ -1094,7 +1094,7 @@ Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation
 Chased out of the house.
 
 [02:06:47] Barry Taff:  
-Chased. In fact, an ice tray flew at them. A napkin flew at them when they ran out of the front of the house. Connie Fox, the newswoman, newscaster, there was a Z-shaped stairwell in front of the house, a big stairway. As she ran out of the house screaming, a book, a huge book, flew over the house, flapping its pages like wings. Followed her down the front of the house, making three distinct angled turns, meaning ninety-degree turns, as it followed down the stairs and dropped to the feet.
+Chased. In fact, an ice tray flew at them. A napkin flew at them when they ran out of the front of the house. Connie Fox, the newswoman, newscaster, there was a Z-shaped stairwell in front of the house, a big stairway. As she ran out of the house screaming, a book, a huge book, flew over the house, flapping its pages like wings. Followed her down the front of the house, making three distinct angled turns, meaning 90-degree turns, as it followed down the stairs and dropped to the feet.
 
 [02:07:16] Art Bell:  
 Holy moly!

@@ -251,7 +251,7 @@ Good Lord.
 Yeah. It's quite a little hike up the hill to get to the hole.
 
 [00:09:22] Art Bell:  
-A hundred feet higher than the lake.
+100 feet higher than the lake.
 
 [00:09:24] Robert McCallum:  
 Yeah.

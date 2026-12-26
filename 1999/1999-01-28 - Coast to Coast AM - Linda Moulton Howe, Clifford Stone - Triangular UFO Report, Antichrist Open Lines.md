@@ -961,7 +961,7 @@ And one. And I'll tell you where the wall will be too.
 Where?
 
 [01:16:56] Caller 4:  
-It will be. Well, the end of the wall will be less than a hundred kilometers from you.
+It will be. Well, the end of the wall will be less than 100 kilometers from you.
 
 [01:17:03] Art Bell:  
 From where I am now.

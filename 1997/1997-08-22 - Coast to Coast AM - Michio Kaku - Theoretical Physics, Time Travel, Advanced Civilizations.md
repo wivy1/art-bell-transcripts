@@ -302,7 +302,7 @@ That's right. The old theory that you see in textbooks written for children
 Yes
 
 [00:41:28] Michio Kaku:  
-That's all wrong. Most of these textbooks for kids are written by science hacks rather than physicists. And physicists know that these black holes rotate very rapidly. The Hubble Space Telescope has now clocked M87 rotating at a million miles per hour. That is the velocity of this rotation. In which case, the matter is not going to collapse to a point. It'll collapse to a ring, a very fast rotating ring of fire, actually made out of neutrons. And any object that falls through the ring may not fall out the other side. There is a theory that says that if you fall through this ring, it's going to fall through hyperspace, and it's going to fall perhaps to the other side of the universe, perhaps in another point in space and time. This is called a wormhole. Now, people have a hard time understanding wormholes, so let me give you a simple example. When you were in elementary school, your teacher told you that the shortest distance between two points is a straight line.
+That's all wrong. Most of these textbooks for kids are written by science hacks rather than physicists. And physicists know that these black holes rotate very rapidly. The Hubble Space Telescope has now clocked M87 rotating at 1 million miles per hour. That is the velocity of this rotation. In which case, the matter is not going to collapse to a point. It'll collapse to a ring, a very fast rotating ring of fire, actually made out of neutrons. And any object that falls through the ring may not fall out the other side. There is a theory that says that if you fall through this ring, it's going to fall through hyperspace, and it's going to fall perhaps to the other side of the universe, perhaps in another point in space and time. This is called a wormhole. Now, people have a hard time understanding wormholes, so let me give you a simple example. When you were in elementary school, your teacher told you that the shortest distance between two points is a straight line.
 
 [00:42:24] Art Bell:  
 Yes.
@@ -398,13 +398,13 @@ Yeah, so the stress on her body would not be that severe. Going through the devi
 May I take you back and ask you how did we affirm and discover black holes? If they are black holes, they are. Discernibly difficult deep in space because they are black, aren't they?
 
 [00:54:50] Michio Kaku:  
-They're actually invisible, right? People often ask the question, " How do you know what the sun is made out of if you've never been to the sun?" And the answer is, we look for echoes from the sun called sunlight. We put it through a prism, and by analyzing the rainbow, believe it or not, the rainbow of the sun, you can actually see the spectral lines of hydrogen. The same thing for black holes. Black holes are invisible, but they emit radiation as they eat up stars. The stars circulate at tremendous velocities, and you can see this. You can see these winds traveling at a million miles per hour, clocked by the Hubble Space Telescope. And these winds emit a characteristic energy, and we can photograph that. It has been photographed. It's on the web. You dial `nasa.gov`, and you can see Hubble Space Telescope pictures of black holes like NGC 4258, and you see that it is a disk. It is a rotating disk, okay, and that can be photographed. The black hole is at the center, and of course, that's invisible, okay. So even invisible objects can be photographed by looking at the echoes of these things.
+They're actually invisible, right? People often ask the question, " How do you know what the sun is made out of if you've never been to the sun?" And the answer is, we look for echoes from the sun called sunlight. We put it through a prism, and by analyzing the rainbow, believe it or not, the rainbow of the sun, you can actually see the spectral lines of hydrogen. The same thing for black holes. Black holes are invisible, but they emit radiation as they eat up stars. The stars circulate at tremendous velocities, and you can see this. You can see these winds traveling at 1 million miles per hour, clocked by the Hubble Space Telescope. And these winds emit a characteristic energy, and we can photograph that. It has been photographed. It's on the web. You dial `nasa.gov`, and you can see Hubble Space Telescope pictures of black holes like NGC 4258, and you see that it is a disk. It is a rotating disk, okay, and that can be photographed. The black hole is at the center, and of course, that's invisible, okay. So even invisible objects can be photographed by looking at the echoes of these things.
 
 [00:55:54] Art Bell:  
 Okay, so that is how we discovered them.
 
 [00:55:57] Michio Kaku:  
-That's right, and twelve of them have now been discovered definitively. By the way, not no ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about thirty thousand light years from us, there probably is a black hole, and also there's fountains of antimatter. By the way, okay.
+That's right, and twelve of them have now been discovered definitively. By the way, not no ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about 30,000 light years from us, there probably is a black hole, and also there's fountains of antimatter. By the way, okay.
 
 [00:56:20] Art Bell:  
 Before we get to what is a black hole? A black hole is, I thought, a collapsed star
@@ -1203,7 +1203,7 @@ Not quite. You're looking actually backwards in time because light is slow on an
 Okay, even through a telescope.
 
 [02:15:00] Michio Kaku:  
-Yeah. So even just with a naked eye, you would see things like the Milky Way galaxy, about fifty thousand light years away. With a telescope simply concentrates old light, so it doesn't make light younger or doesn't make light instantaneous. It simply concentrates old light, fossil light. You realize that light from out of space is older than the dinosaurs, some of them.
+Yeah. So even just with a naked eye, you would see things like the Milky Way galaxy, about 50,000 light years away. With a telescope simply concentrates old light, so it doesn't make light younger or doesn't make light instantaneous. It simply concentrates old light, fossil light. You realize that light from out of space is older than the dinosaurs, some of them.
 
 [02:15:24] Caller 3:  
 Okay. Okay. Then, if you were to fire a laser through a telescope, it can't reach its destination faster than normal light speed.
@@ -1464,7 +1464,7 @@ Well, if you had a lens, a gravitational lens that could bend the light around i
 We've looked what 15 billion light years out, something like that.
 
 [02:42:44] Michio Kaku:  
-Right. Actually, no, because you see, it's the same thing as what Columbus discovered. Columbus realized that in two dimensions, the universe, the Earth, seems infinite. You could sail the ocean blue in 1492 and just keep on going. So, in two dimensions, the Earth is infinite, but in three dimensions, the Earth is obviously a ball, just eight thousand miles across. This is little third rock from the sun, right? So, the universe is infinite in two dimensions, but finite in three dimensions. So, our universe appears to be infinite in three dimensions. You go anywhere, and you just keep on going. There's no brick wall. There's no gate that says the end of the universe. But you see, in four dimensions, in hyperspace, The universe is a ball, just like what Columbus discovered. So, in other words, the farthest object in the universe is the back of your head, just like Columbus realized the farthest object on the Earth is the back of his head, because you just sail the ocean blue and come back to Queen Isabella's Spain, right? And according to Einstein, the farthest object in the universe is probably the back of your head.
+Right. Actually, no, because you see, it's the same thing as what Columbus discovered. Columbus realized that in two dimensions, the universe, the Earth, seems infinite. You could sail the ocean blue in 1492 and just keep on going. So, in two dimensions, the Earth is infinite, but in three dimensions, the Earth is obviously a ball, just 8,000 miles across. This is little third rock from the sun, right? So, the universe is infinite in two dimensions, but finite in three dimensions. So, our universe appears to be infinite in three dimensions. You go anywhere, and you just keep on going. There's no brick wall. There's no gate that says the end of the universe. But you see, in four dimensions, in hyperspace, The universe is a ball, just like what Columbus discovered. So, in other words, the farthest object in the universe is the back of your head, just like Columbus realized the farthest object on the Earth is the back of his head, because you just sail the ocean blue and come back to Queen Isabella's Spain, right? And according to Einstein, the farthest object in the universe is probably the back of your head.
 
 [02:43:52] Art Bell:  
 How's that?
@@ -1791,7 +1791,7 @@ That's right. Our sun is at least a second generation recycled star. Stars also 
 A mother nova.
 
 [03:05:38] Michio Kaku:  
-A mother nova, right? And the atoms of your body that you see right in front of you were forged in the heat of this supernova. It takes about a trillion degrees to forge the atoms of your body. The sun has temperatures only in the millions of degrees, so the sun is off by quite a bit. The sun simply is not hot enough to make the atoms of your body.
+A mother nova, right? And the atoms of your body that you see right in front of you were forged in the heat of this supernova. It takes about 1 trillion degrees to forge the atoms of your body. The sun has temperatures only in the millions of degrees, so the sun is off by quite a bit. The sun simply is not hot enough to make the atoms of your body.
 
 [03:05:58] Art Bell:  
 Let me ask you a hard question. Do you find in Genesis and generally in the Bible more contradictions, or do you find more in common with what you believe as a physicist?

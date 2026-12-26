@@ -2962,7 +2962,7 @@ In 1976, I was on a National Outdoor Leadership Mountaineering School in the Win
 Yes, sir.
 
 [03:17:49] Caller 47 (David):  
-And it's an ancient range, and Indians have lived there for thousands of years. After about 25 days on this trip in these remote areas, me and my camp partner had just finished dinner. We needed some water for our tea. It was really dark, and we set off for the river. And it was only about thirty feet away. We started down the small trail and could hear the babbling sounds coming from the river, just a few feet away.
+And it's an ancient range, and Indians have lived there for thousands of years. After about 25 days on this trip in these remote areas, me and my camp partner had just finished dinner. We needed some water for our tea. It was really dark, and we set off for the river. And it was only about 30 feet away. We started down the small trail and could hear the babbling sounds coming from the river, just a few feet away.
 
 Suddenly, it just grew pitch black, and the forest seemed to close in all around us. We could just make out vague shapes and dark apparitions, and the sounds of the water replaced by like a whooshing sound. Everything seemed to spiral around us, and like water going down a drain. It scares me now just to think about it. All my energy seemed to drain away from my body, and I remember falling over forest branches, and everything seemed to have an oozy, formless, and kind of black quality.
 

@@ -874,7 +874,7 @@ Well, no, that's I'm interested in all kinds of things. Tell me your experience.
 [01:16:10] Caller 4:  
 Okay, out in the desert, 1959, we were on a motorcycle run. We was laying out a run, and there was two of us, and he went out. His chain broke, and I was pulling him, and it got dark, real dark, no moon, and he was lighting bushes afire so we could run from one bush to the next and I was riding him. We left his behind.
 
-And all of a sudden a light came down out of the sky and I saw him running and I looked up and I took off running and this round object lit on- it landed on the ground and we could hear clinking around on the ground. We were hiding in an outcropping of rocks and after this object left we stayed behind the rocks until it grew light and it was one cold night and it was about thirty miles away from Edwards Air Force Base.
+And all of a sudden a light came down out of the sky and I saw him running and I looked up and I took off running and this round object lit on- it landed on the ground and we could hear clinking around on the ground. We were hiding in an outcropping of rocks and after this object left we stayed behind the rocks until it grew light and it was one cold night and it was about 30 miles away from Edwards Air Force Base.
 
 Okay, we went over there to investigate and both our motorcycles were standing side by side with the clutch lever to brake lever, so they had picked his up and put it next to mine.
 
@@ -1091,7 +1091,7 @@ Redding.
 Redding, California. Okay. Go ahead, sir.
 
 [01:28:12] Caller 7:  
-Okay. I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about a hundred yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
+Okay. I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about 100 yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
 
 To this day, my father has been listening to you for a long time, and he told me maybe I should call you and ask what it was that I seen because it's bothered me since.
 

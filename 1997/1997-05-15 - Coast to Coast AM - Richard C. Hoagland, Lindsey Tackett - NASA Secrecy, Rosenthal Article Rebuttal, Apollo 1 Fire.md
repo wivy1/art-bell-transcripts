@@ -1190,7 +1190,7 @@ Yeah, voltage, right.
 Yeah.
 
 [01:54:10] Richard C. Hoagland:  
-And caused sparks in a sixteen-pound-per-square-inch full oxygen pressure vessel.
+And caused sparks in a 16-pound-per-square-inch full oxygen pressure vessel.
 
 [01:54:17] Art Bell:  
 Right.

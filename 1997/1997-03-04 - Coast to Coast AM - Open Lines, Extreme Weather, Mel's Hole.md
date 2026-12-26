@@ -5398,7 +5398,7 @@ Radio kid.
 All right. Well, conditions on twenty have really been lousy lately, but let's do it. Let's wait till we get some good conditions and put a schedule together. How's that?
 
 [03:28:24] Caller 75 (Heavy Barrel):  
-It sounds great. I got a guy in California on seventy-five. Believe it or not, running barefoot, a hundred watts into a dipole last Saturday.
+It sounds great. I got a guy in California on seventy-five. Believe it or not, running barefoot, 100 watts into a dipole last Saturday.
 
 [03:28:30] Art Bell:  
 Oh, come on.

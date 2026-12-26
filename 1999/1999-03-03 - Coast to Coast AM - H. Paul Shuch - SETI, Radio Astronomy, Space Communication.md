@@ -1699,7 +1699,7 @@ It rules out for us satellite interference because two widely separated stations
 That's right.
 
 [02:22:15] H. Paul Shuch:  
-And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, 10 years from now, if present trends continue, our computers will be about a thousand times more powerful than they are today. If range is directly related to computer horsepower, then 10 years from now, instead of seeing a hundred light years, we should be able to see a hundred thousand light years, and Art, that's the diameter of the Milky Way galaxy.
+And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, 10 years from now, if present trends continue, our computers will be about a thousand times more powerful than they are today. If range is directly related to computer horsepower, then 10 years from now, instead of seeing 100 light years, we should be able to see 100,000 light years, and Art, that's the diameter of the Milky Way galaxy.
 
 [02:22:51] Art Bell:  
 Wow! So keeps getting better. So it's a good time to get in on the ground floor.

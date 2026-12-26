@@ -412,7 +412,7 @@ The opposition always tries to go for what's called summary judgment, dismisses 
 Well, in my mind, if they came back with the national security answer, which you know, yeah, maybe they've got secret aircraft, and it's okay that they've got secret aircraft. I understand my government is doing things to protect me and the whole country that it doesn't advertise and are top secret. Fine, but at least tell us that it's a matter of national security.
 
 [00:35:55] Richard C. Hoagland:  
-Yeah, but wait a minute. There's also a kind of a common sense thing here. If you have a secret aircraft, you do not parade it above 10,000 people, a thousand feet up, for several hours over over the seventh largest city of the United States. You do it at Edwards. You do it at Area 51. You do it in the middle of the desert. You do it in in down in Australia.
+Yeah, but wait a minute. There's also a kind of a common sense thing here. If you have a secret aircraft, you do not parade it above 10,000 people, 1,000 feet up, for several hours over over the seventh largest city of the United States. You do it at Edwards. You do it at Area 51. You do it in the middle of the desert. You do it in in down in Australia.
 
 [00:36:14] Art Bell:  
 I'm with you.

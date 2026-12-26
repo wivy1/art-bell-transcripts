@@ -380,7 +380,7 @@ Yeah.
 What these does? What feeling or understanding they imparted? Is there? Are there words?
 
 [00:48:20] Brad Steiger:  
-No. What it imparted was, again, to me, that there was a purpose and meaning to life. There was an author, a supreme being, if you will. There was a purpose and a plan to life, and that I had been a part of it. Perhaps I would again. It was undecided whether I was going to go on at that point or not. I first revived. I was in and out. The only hospital at that time, twenty miles away, and I was literally bleeding to death. And the doctor then decided to make a run for it.
+No. What it imparted was, again, to me, that there was a purpose and meaning to life. There was an author, a supreme being, if you will. There was a purpose and a plan to life, and that I had been a part of it. Perhaps I would again. It was undecided whether I was going to go on at that point or not. I first revived. I was in and out. The only hospital at that time, 20 miles away, and I was literally bleeding to death. And the doctor then decided to make a run for it.
 
 [00:49:08] Art Bell:  
 How long did it take them to find you? By the way, from the time this occurred until someone came upon you, or was there somebody right there?

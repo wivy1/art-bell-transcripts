@@ -413,7 +413,7 @@ Stage is totally set.
 Yeah,
 
 [00:45:24] Ted Flynn:  
-The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as as we do in the United States. Now they're very, very small. Yes, but I guess about 90% of them are within about a hundred miles of the U.S. border.
+The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as as we do in the United States. Now they're very, very small. Yes, but I guess about 90% of them are within about 100 miles of the U.S. border.
 
 Now, if you want to take a look at Mexico, where we just gave through the IMF and government guarantees and loans about $20 billion. If we gave Mexico $20 billion tomorrow morning, they'll need another $50 billion by dinner.
 

@@ -3267,7 +3267,7 @@ Two- two things really quickly on Hale-Bopp.
 Yes.
 
 [02:46:55] Caller 46 (Bill):  
-I don't know if anybody's pointed out to you or if you've thought about it. If it's a thousand miles across, it's not a hundred times bigger than Halley's comet. It's more like a million times bigger because we're talking volume, not diameter.
+I don't know if anybody's pointed out to you or if you've thought about it. If it's 1,000 miles across, it's not a hundred times bigger than Halley's comet. It's more like a million times bigger because we're talking volume, not diameter.
 
 [02:47:08] Art Bell:  
 Well, that would depend on its physical makeup. In other words, is it a big round rock?

@@ -2863,7 +2863,7 @@ I'm sorry.
 That's quite all right. All right. So, in what what form of manifestation do you get?
 
 [02:48:44] Caller 29 (Judy):  
-Well, when we bought it, we-it's actually an antique store, and we live upstairs. And when we bought it, I moved in before my husband did to get things straightened out. And the first day I was there, I went and was cleaning and everything. And it's on the second floor, and I went out the back door onto a porch area and was shaking out some rugs, and all of a sudden the door slammed behind me. And it's a very large store, over about eight thousand square feet. So I'm up there all by myself. It's getting dusk, and I couldn't get back in.
+Well, when we bought it, we-it's actually an antique store, and we live upstairs. And when we bought it, I moved in before my husband did to get things straightened out. And the first day I was there, I went and was cleaning and everything. And it's on the second floor, and I went out the back door onto a porch area and was shaking out some rugs, and all of a sudden the door slammed behind me. And it's a very large store, over about 8,000 square feet. So I'm up there all by myself. It's getting dusk, and I couldn't get back in.
 
 [02:49:26] Art Bell:  
 Oh boy!

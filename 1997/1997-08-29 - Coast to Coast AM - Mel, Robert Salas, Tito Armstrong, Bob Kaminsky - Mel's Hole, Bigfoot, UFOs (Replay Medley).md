@@ -737,7 +737,7 @@ And at any point, did you ever pull up the weight and look at it?
 Yeah, I asked that too.
 
 [00:28:48] Mel Waters:  
-Yeah, the first series of letting down line, I got about forty-five hundred feet down there. I had a roll of lifesavers down on the bottom to determine if there was any water down there. And of course, if there was water, the lifesavers would melt. And I didn't do that. But since that time, I've let the line continuously go down. I've just spliced on to the end of the line and.
+Yeah, the first series of letting down line, I got about 4,500 feet down there. I had a roll of lifesavers down on the bottom to determine if there was any water down there. And of course, if there was water, the lifesavers would melt. And I didn't do that. But since that time, I've let the line continuously go down. I've just spliced on to the end of the line and.
 
 [00:29:14] Art Bell:  
 Yeah, just trying to find out where the bottom is.

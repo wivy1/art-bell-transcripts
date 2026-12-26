@@ -1699,7 +1699,7 @@ That's true.
 I'm very glad and I'm very grateful to KVEG not only for that but for getting our entire program on, you know,
 
 [01:52:59] Caller 18:  
-Me too, and I'll be sure to let them know About Hubble. You know, if they can pick up things from seven thousand light years away, yes, I wonder what they can pick up in our solar system that they're not telling us about.
+Me too, and I'll be sure to let them know About Hubble. You know, if they can pick up things from 7,000 light years away, yes, I wonder what they can pick up in our solar system that they're not telling us about.
 
 [01:53:12] Art Bell:  
 Well, those are the pictures they don't release. I mean, you, you would think you're. I mean, you're really right about that. They might pick up little guys walking around on the surface of Mars. You know, popping out of the red stuff every now and then, crawling around for a while, diving back in. I, I got to run. Thanks for the call. Okay, bye bye. Take care. KVEG. Las Vegas.

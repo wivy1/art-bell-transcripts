@@ -161,7 +161,7 @@ I had a view of his right side.
 I oh my god! So you walked out the front door and down, looking down the side of your house.
 
 [00:10:44] Witness X:  
-I was twenty feet away from where he was.
+I was 20 feet away from where he was.
 
 [00:10:48] Art Bell:  
 All right. How big was this creature?
@@ -2194,7 +2194,7 @@ Yeah, and also it was mentioned that the Neanderthal brain was the same as ours.
 To. Gee, we only, as far as I know, use 10 of our brains. Right.
 
 [02:50:46] Lloyd Pye:  
-He's right in that, and and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average fourteen hundred cubic centimeters today as well. Right. So that's those are the averages, and indeed the Starchild has a sixteen hundred cubic centimeter brain capacity. So it is, as he said, two hundred cubic centimeters larger than average human.
+He's right in that, and and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well. Right. So that's those are the averages, and indeed the Starchild has a 1,600 cubic centimeter brain capacity. So it is, as he said, two hundred cubic centimeters larger than average human.
 
 [02:51:17] Caller 4:  
 Yeah,

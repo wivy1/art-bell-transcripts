@@ -1865,7 +1865,7 @@ Yeah, Art. This is Arnie in Fairbanks, Alaska. KFAR.
 Way, way up north.
 
 [02:31:01] Caller 37 (Arnie):  
-Sure is. The story of the seventeen-pound rats in Montana reminded me of an article I saw in National Geographic some years ago about these huge rat-like rodents called nutria.
+Sure is. The story of the 17-pound rats in Montana reminded me of an article I saw in National Geographic some years ago about these huge rat-like rodents called nutria.
 
 [02:31:13] Art Bell:  
 Really?

@@ -469,7 +469,7 @@ Yes. That's right.
 I've got you.
 
 [00:29:15] Richard C. Hoagland:  
-Okay, go back to my guy standing on the edge of the cliff, hollering hello, waiting for the echo. He knows that the speed of sound is a certain value, a thousand feet per second. He expects that he knows how far away the other side of the Grand Canyon is, that his echo will come back in a known number of seconds. Right.
+Okay, go back to my guy standing on the edge of the cliff, hollering hello, waiting for the echo. He knows that the speed of sound is a certain value, 1,000 feet per second. He expects that he knows how far away the other side of the Grand Canyon is, that his echo will come back in a known number of seconds. Right.
 
 [00:29:33] Art Bell:  
 Right.

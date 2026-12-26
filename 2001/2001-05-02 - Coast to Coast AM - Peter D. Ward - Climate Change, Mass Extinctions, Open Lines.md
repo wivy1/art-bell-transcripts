@@ -800,7 +800,7 @@ Now, what about these newer style weapons that I understand will detonate and ki
 This is hard radiation weapons, and these again are such visions of nightmare. And again, Los Alamos and other places are working on these. Our military never sleeps, for better and for worse. And certainly, there are lots of visions of how to do this. My fear and Teller's comment when we were talking about how big a bomb could go up to deflect a meteor, Teller's point in the address that he made to us was that if one of these bombs went up, but somehow it didn't get out of the atmosphere and exploded on the way out, and we know that NASA isn't perfect, even a hundred megaton bomb exploded in the upper atmosphere could potentially cause 1% of the entire atmosphere to be blown off into space. Now that leaves you another 99%, but the effects of that would be very catastrophic on world climate.
 
 [01:21:12] Art Bell:  
-One hundred megatons could cause 1% of the atmosphere to go?
+100 megatons could cause 1% of the atmosphere to go?
 
 [01:21:17] Peter D. Ward:  
 According to Teller's calculation. That this would be exploded much higher than the Russians were doing in these air tests. These are upper parts of the atmosphere. The effects are far more severe.

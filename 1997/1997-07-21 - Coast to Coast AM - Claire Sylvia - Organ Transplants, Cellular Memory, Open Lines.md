@@ -331,7 +331,7 @@ All right. First off, I'd like to apologize for a caller from La Crosse you had 
 Oh well, that's all right. People can complain about anything they want. I don't care.
 
 [00:33:24] Caller 7:  
-All right. I was wondering if you had any follow-up information as to, I can't remember if it was a caller or a guest who was speaking about the sixty-five thousand feet altitude limit for that was imposed by the government.
+All right. I was wondering if you had any follow-up information as to, I can't remember if it was a caller or a guest who was speaking about the 65,000 feet altitude limit for that was imposed by the government.
 
 [00:33:40] Art Bell:  
 That there was a law that civilians could not launch something beyond that.

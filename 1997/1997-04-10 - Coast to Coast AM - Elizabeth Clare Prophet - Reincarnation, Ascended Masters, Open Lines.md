@@ -2054,7 +2054,7 @@ Right about 1:32 o'clock our time. I mean, Art, it looked like a Hollywood openi
 Well, in today's society, you might suggest it was, and people would believe it. Hollywood did it.
 
 [02:45:51] Caller 26:  
-Well, I can imagine what would happen if some of our ancient ancestors had seen that. That's true. So it was. I mean, I just stood there for a half hour and just watched it. It's about ten degrees out there too.
+Well, I can imagine what would happen if some of our ancient ancestors had seen that. That's true. So it was. I mean, I just stood there for a half hour and just watched it. It's about 10 degrees out there too.
 
 [02:46:03] Art Bell:  
 Do you happen to recall, Father Martin?

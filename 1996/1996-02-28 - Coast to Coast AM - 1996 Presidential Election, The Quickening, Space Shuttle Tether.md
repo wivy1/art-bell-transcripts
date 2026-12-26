@@ -2856,7 +2856,7 @@ Oh yes, indeed, and place of recent voting for Bob Dole. Unfortunately.
 At any rate, did you get a good answer on the boys that flew down in the Cuban got shot down and the legalities of their flight plan?
 
 [02:46:37] Art Bell:  
-Well, I think I know. They filed a flight plan for elsewhere, and then flew down to below the twenty-fourth parallel, but still apparently outside of the twelve-mile claimed limit of Cuba, right?
+Well, I think I know. They filed a flight plan for elsewhere, and then flew down to below the twenty-fourth parallel, but still apparently outside of the 12-mile claimed limit of Cuba, right?
 
 [02:46:52] Caller 42:  
 That's correct. But as I understand, it was a warning area. Now look, that's not really legitimate. Warning area is one thing. Yes, but it's not.

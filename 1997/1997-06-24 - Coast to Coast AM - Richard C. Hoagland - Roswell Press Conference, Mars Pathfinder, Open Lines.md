@@ -2275,7 +2275,7 @@ Yeah. Just turn that off for me, please. Thank you. Well, there's a large rodent
 Yeah.
 
 [02:33:43] Caller 32:  
-It's about 4 foot long, 2 foot high, weighs over a hundred pounds. What's interesting about it is it eats vegetables, but its teeth are really strong, and they say it can chew right through corrugated iron.
+It's about 4 foot long, 2 foot high, weighs over 100 pounds. What's interesting about it is it eats vegetables, but its teeth are really strong, and they say it can chew right through corrugated iron.
 
 [02:33:55] Art Bell:  
 Really.

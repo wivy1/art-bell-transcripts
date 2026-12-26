@@ -212,7 +212,7 @@ Here's where my saga began, Art. The real story about me, and what I believe is 
 Right.
 
 [00:19:15] Dannion Brinkley:  
-And they were over the flooring. There was carpet, and then there was flooring that had that was nailed down. My shoes were sitting over those nails. When that lightning went down my spine and through my body and came out the bottoms of my feet, it welded those nails to that floor, and that's what grounded me out and kept me from exploding. They figure about a hundred eighty thousand volts.
+And they were over the flooring. There was carpet, and then there was flooring that had that was nailed down. My shoes were sitting over those nails. When that lightning went down my spine and through my body and came out the bottoms of my feet, it welded those nails to that floor, and that's what grounded me out and kept me from exploding. They figure about 180,000 volts.
 
 [00:19:37] Art Bell:  
 Oh boy!

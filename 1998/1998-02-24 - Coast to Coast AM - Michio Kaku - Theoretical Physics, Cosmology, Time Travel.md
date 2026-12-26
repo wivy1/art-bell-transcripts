@@ -188,7 +188,7 @@ Almost one and the same thing. It turns out that black holes, twelve of them, ha
 Do we really?
 
 [00:22:53] Michio Kaku:  
-It's about thirty thousand light years away. Very close. The other black holes were about thirty million light years away, and now we know that at the center of our own galaxy, that you can actually see at night, the Milky Way galaxy is this long swath of light that you see cutting across the night sky. That at the center of that Milky Way galaxy, there is in fact a black hole.
+It's about 30,000 light years away. Very close. The other black holes were about 30 million light years away, and now we know that at the center of our own galaxy, that you can actually see at night, the Milky Way galaxy is this long swath of light that you see cutting across the night sky. That at the center of that Milky Way galaxy, there is in fact a black hole.
 
 [00:23:15] Art Bell:  
 Well, wait a minute. You said it wasn't very far away. You said thirty thousand light years.
@@ -230,7 +230,7 @@ That's right, and there is some debate. The main debate among physicists is abou
 Are they like tornadoes in the atmosphere? Are they created as rarely as tornadoes in the atmosphere, with as much instability.
 
 [00:25:31] Michio Kaku:  
-In some sense, it's a good analogy. The Hubble Space Telescope has clocked the black holes, like NGC 4258, swirling at about a million miles an hour.
+In some sense, it's a good analogy. The Hubble Space Telescope has clocked the black holes, like NGC 4258, swirling at about 1 million miles an hour.
 
 [00:25:42] Art Bell:  
 Wow.
@@ -464,7 +464,7 @@ A few billion.
 Well, they're talking about fifteen billion, twenty billion. Something.
 
 [00:36:17] Michio Kaku:  
-The edge of the universe, the edge of the visible universe is about fifteen billion light years away, and at that point, you would see a wall of light. You would see a wall of light beyond which you cannot see. However, microwave radiation.
+The edge of the universe, the edge of the visible universe is about 15 billion light years away, and at that point, you would see a wall of light. You would see a wall of light beyond which you cannot see. However, microwave radiation.
 
 [00:36:30] Art Bell:  
 A wall of light.

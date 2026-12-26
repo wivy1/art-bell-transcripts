@@ -1175,7 +1175,7 @@ They have already begun. India began to do this over the last couple of months, 
 Credit card debt, mortgages, whatever.
 
 [02:20:59] Don McAlvany:  
-You've got it. You need to begin to reduce that. I lived in a home in Denver a few years back, and I had an eight. It was too big, and we had an $1,800 monthly mortgage. I sold it and moved about forty miles outside of Denver and cut my to a much smaller house. It was two bedroom, and I had one of my kids, you know, camped on the floor for the next year. But it was okay. We cut our monthly buster down to $800 a month, and now I'm out of debt completely. If you have to move to a smaller property, do so.
+You've got it. You need to begin to reduce that. I lived in a home in Denver a few years back, and I had an eight. It was too big, and we had an $1,800 monthly mortgage. I sold it and moved about 40 miles outside of Denver and cut my to a much smaller house. It was two bedroom, and I had one of my kids, you know, camped on the floor for the next year. But it was okay. We cut our monthly buster down to $800 a month, and now I'm out of debt completely. If you have to move to a smaller property, do so.
 
 [02:21:27] Don McAlvany:  
 If you have to cut up your credit cards. Do so, or maybe keep one and pay it off every month. Reduction of debt. There's a list of about eight or ten things I think people need to do to kind of batten down the hatches before the storm.

@@ -154,7 +154,7 @@ In 1976, in the bicentennial of this nation, we embarked upon we embarked on a v
 
 It was NASA's first and last official search for life on Mars. It came in the end of a century that began with Percival Lowell, not too far from you out there in the Southwest, up in Arizona, in Flagstaff, with his Lowell Observatory dedicated to looking for possible life on Mars at the turn of the century.
 
-It was a brilliant technological achievement. Four unmanned spacecraft, two landers about the size of VWs, and two orbiters about twice as big with windmill-shaped solar panels orbiting overhead, a thousand miles above the sands of Mars. The missions lasted about four or five years total. The landers landed at two spots on the planet, separated equivalently, Moscow and Mexico City in terms of their latitudes and their respective positions on opposite sides of the planet Mars.
+It was a brilliant technological achievement. Four unmanned spacecraft, two landers about the size of VWs, and two orbiters about twice as big with windmill-shaped solar panels orbiting overhead, 1,000 miles above the sands of Mars. The missions lasted about four or five years total. The landers landed at two spots on the planet, separated equivalently, Moscow and Mexico City in terms of their latitudes and their respective positions on opposite sides of the planet Mars.
 
 [00:13:38] Art Bell:  
 I have a dumb question, and I don't remember. Something the size of a Volkswagen is a pretty good size.
@@ -378,7 +378,7 @@ That's amazing.
 [00:24:14] Richard C. Hoagland:  
 They've done everything they can to hide it, to deny it, to get rid of it, to denigrate it, to ignore it, and to castigate any of those of us who were dumb enough out here to try to explore it.
 
-But the fact is that the face on Mars, which is 1,500 feet high, bilaterally symmetric (that means it has a left and a right half), it looks like a statue. All of our independent analysis now says it probably is a statue, much much bigger than the Sphinx, much bigger than any monument on Earth, looking straight up into space at those orbiters, a thousand miles overhead, in a complex of pyramids and other remarkable geometric structures laid out in a redundant mathematical you know plan or design, all of that came down on the telemetry pipeline that Sunday with this picture of the face on Mars and began what to this day is probably NASA's worst nightmare, because somebody in NASA has not wanted to explore this in public or to admit that in fact Viking succeeded and we found evidence of life on Mars, very ancient, former, now long gone, extinct life, and the agency has done everything in terms of those handful of people who know to try not to tell all the rest of you out there tonight or anybody else.
+But the fact is that the face on Mars, which is 1,500 feet high, bilaterally symmetric (that means it has a left and a right half), it looks like a statue. All of our independent analysis now says it probably is a statue, much much bigger than the Sphinx, much bigger than any monument on Earth, looking straight up into space at those orbiters, 1,000 miles overhead, in a complex of pyramids and other remarkable geometric structures laid out in a redundant mathematical you know plan or design, all of that came down on the telemetry pipeline that Sunday with this picture of the face on Mars and began what to this day is probably NASA's worst nightmare, because somebody in NASA has not wanted to explore this in public or to admit that in fact Viking succeeded and we found evidence of life on Mars, very ancient, former, now long gone, extinct life, and the agency has done everything in terms of those handful of people who know to try not to tell all the rest of you out there tonight or anybody else.
 
 [00:25:31] Art Bell:  
 Well, I know you're not a UFO kind of guy, and you better believe it. And the audience ought to know that too. But you are talking, after all, about an intelligence that at least at one time existed on Mars.
@@ -1514,7 +1514,7 @@ All right. All right. So it's all solid state. Now here's where things get reall
 Okay.
 
 [01:32:03] Richard C. Hoagland:  
-It could detect the flickering of a star a million light years away, flickering at over a hundred thousand times per second. It could also detect a flickering coded laser beam, blinking, at a hundred thousand times per second, which is how many bits per second, Art?
+It could detect the flickering of a star 1 million light years away, flickering at over a hundred thousand times per second. It could also detect a flickering coded laser beam, blinking, at a hundred thousand times per second, which is how many bits per second, Art?
 
 [01:32:22] Art Bell:  
 A hundred thousand.
@@ -2251,7 +2251,7 @@ That halo of light. Anyway, in this press release, there is a remarkable- and I 
 Yes.
 
 [02:02:09] Richard C. Hoagland:  
-Ninety-three million miles away. All spacecraft going to and from various planets that we've sent, including the Voyagers and the Pioneers, all basically are in the plane of the Earth's orbit. So until Ulysses, we never got a chance to look down on the activity of the Sun from very high up, either above the southern pole or the northern pole. Now we can.
+93 million miles away. All spacecraft going to and from various planets that we've sent, including the Voyagers and the Pioneers, all basically are in the plane of the Earth's orbit. So until Ulysses, we never got a chance to look down on the activity of the Sun from very high up, either above the southern pole or the northern pole. Now we can.
 
 The document from NASA continues. The solar wind flow at approximately flows at approximately 2 million miles per hour, 800 kilometers per second at high southern latitudes, while dropping in velocity to about 1 million miles per hour, 400 kilometers per second near the equator.
 
@@ -2458,7 +2458,7 @@ Mars.
 Just thought I'd pass that on. Now, quickly back to the moon. On, you know, there are a number of scientists now that believe the moon crashed into the Earth, actually crashed into it, and like a billiard ball, bounced off it and back into orbit where it presently is.
 
 [02:15:39] Richard C. Hoagland:  
-Well, yes and no. I mean, these are really kind of wild theories because the problem is from Apollo and the bringing home of almost a thousand pounds of moon rocks, it's very difficult to explain the chemistry of the moon in those rocks unless you, you know, inveigle yourself into some exotic scenario, such as that.
+Well, yes and no. I mean, these are really kind of wild theories because the problem is from Apollo and the bringing home of almost 1,000 pounds of moon rocks, it's very difficult to explain the chemistry of the moon in those rocks unless you, you know, inveigle yourself into some exotic scenario, such as that.
 
 [02:16:00] Art Bell:  
 Right.

@@ -5305,7 +5305,7 @@ all computer. That would aggravate me. And about the church, you know, they can 
 Well, that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First time caller line, you're on the air.
 
 [03:22:07] Caller 204:  
-Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was sixty thousand cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.
+Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was 60,000 cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.
 
 [03:22:36] Art Bell:  
 Well, the banks of the river are now nurtured once again. So

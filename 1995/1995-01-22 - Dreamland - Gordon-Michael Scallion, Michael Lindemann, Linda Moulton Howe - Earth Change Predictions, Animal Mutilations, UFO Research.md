@@ -67,7 +67,7 @@ Of course.
 [00:06:18] Gordon-Michael Scallion:  
 I wrote down what she had said, and about 20 minutes later, a nurse came through the calls, and, and I asked her if, if there was any kind of equipment being used in the hallway or was anything going on. I'm really afraid to even tell her what had happened. So I stayed up a good part of that night. I did not sleep.
 
-The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a thirty-foot sailboat. I didn't think I was.
+The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a 30-foot sailboat. I didn't think I was.
 
 So after the tests, I, I left the hospital, went outside, and I remember there was an Irish setter dog sitting, waiting for his master, I assume, and I could see all these rainbow colors on this dog. And then I looked at people, and I can also see these various colors and the trees. And so I just shook my head, and I went back inside and I said, "Look at-my voice is okay now, but there's something wrong with my eyes."
 
@@ -451,7 +451,7 @@ In other words, pay attention.
 Yeah.
 
 [00:44:07] Art Bell:  
-Briefly, for the Portland, Oregon area, we've got a lot of people listening there. Within fifty miles, you have predicted to be hit by a magnitude 7.2 earthquake, plus or minus 0.3, is that correct?
+Briefly, for the Portland, Oregon area, we've got a lot of people listening there. Within 50 miles, you have predicted to be hit by a magnitude 7.2 earthquake, plus or minus 0.3, is that correct?
 
 [00:44:19] Gordon-Michael Scallion:  
 Yeah. The that area, I went up there. Usually, if I get enough visions on an area, then I try to at least one time go to the area. When I'm there in the area, the visions come to me while I'm there, and they're very intense. I assume it's because I'm in that actual energy space.
@@ -882,7 +882,7 @@ Well, there will be several things that have to be taken into account. What we'v
 Yes.
 
 [01:29:35] Michael Lindemann:  
-But the- but I, being 100 miles from the epicenter of the Northridge quake, was thrown out of bed at four in the morning. I was quite stunned. I had no idea. I really thought the thing had happened down, down the street. I did. I was quite shocked to learn it happened a hundred miles away.
+But the- but I, being 100 miles from the epicenter of the Northridge quake, was thrown out of bed at four in the morning. I was quite stunned. I had no idea. I really thought the thing had happened down, down the street. I did. I was quite shocked to learn it happened 100 miles away.
 
 The first thing I learned, however, was that I was flat broke because I hadn't had the good sense to pull any money out of my ATM. You know, the day before.
 

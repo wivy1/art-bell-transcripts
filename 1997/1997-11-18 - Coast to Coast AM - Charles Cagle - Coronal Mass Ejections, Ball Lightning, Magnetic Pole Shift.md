@@ -377,7 +377,7 @@ Well, no, not always, but typically it's always produced by, you know the scenar
 Which occurs most frequently during a thunderstorm or around a thunderstorm.
 
 [00:30:17] Charles Cagle:  
-Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among seventeen, I think it was seventeen or eighteen thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, a hundred yards away from a lightning strike. I mean, it happens certainly.
+Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among seventeen, I think it was seventeen or eighteen thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, 100 yards away from a lightning strike. I mean, it happens certainly.
 
 [00:30:49] Art Bell:  
 Sure.
@@ -449,7 +449,7 @@ Sure. Well, the magnetic north. Not like it's not like the spin axis north of th
 Right.
 
 [00:36:56] Charles Cagle:  
-It actually can wander as much as about a hundred kilometers a day.
+It actually can wander as much as about 100 kilometers a day.
 
 [00:37:00] Art Bell:  
 Really.
@@ -1118,7 +1118,7 @@ Yeah, good morning, Art. This is Dan in Virginia, and good morning, Charles.
 Hi, good morning.
 
 [01:30:07] Caller 1 (Dan):  
-Many, many years ago, I used to be involved in the stereo business and worked with a manufacturer in Germany. And one thing that made his equipment so fantastic was he used toroidal transformers because that would allow the music impulses to go way beyond its RMS rating. You know, like eighty watts, it could handle musical impulses of three to four times the RMS rating. So, if you had a musical impulse, you know, that was demanding forty watts of RMS or root mean square power, you could actually hit musical impulses up around three sixty to four hundred. Yeah, well, you know, four times four would be one one hundred and sixty or so. But it also was extremely efficient, so it enabled to have higher frequencies much easier. And then also the magnetic field wasn't as strong as a normal.
+Many, many years ago, I used to be involved in the stereo business and worked with a manufacturer in Germany. And one thing that made his equipment so fantastic was he used toroidal transformers because that would allow the music impulses to go way beyond its RMS rating. You know, like eighty watts, it could handle musical impulses of three to four times the RMS rating. So, if you had a musical impulse, you know, that was demanding 40 watts of RMS or root mean square power, you could actually hit musical impulses up around three sixty to four hundred. Yeah, well, you know, four times four would be one one hundred and sixty or so. But it also was extremely efficient, so it enabled to have higher frequencies much easier. And then also the magnetic field wasn't as strong as a normal.
 
 [01:31:09] Art Bell:  
 Okay, where are you headed here, sir?

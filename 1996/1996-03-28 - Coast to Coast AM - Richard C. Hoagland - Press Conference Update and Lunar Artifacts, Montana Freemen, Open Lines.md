@@ -341,7 +341,7 @@ Meaning, yes, exactly, that we're looking at a real what we call parallactic dis
 All right. Well, that
 
 [00:28:43] Richard C. Hoagland:  
-By which time the tower had set around the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large twenty-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
+By which time the tower had set around the edge of the moon, and another feature down south over the front side crater called Gassendi, which is on the front side of the moon, on the northern part of a maria called Mare Humorum. You can see it with a decent-sized telescope. That crater Gassendi shows a large 20-mile dome-like structure over it, and that structure knows where down is. It is radially pointed so that the dome and the sides of it are all perpendicular and aimed toward the center of the moon.
 
 Now, what's really important in terms of consistency is these two anomalies are the same height, indicating that's the top altitude. And that altitude, by the way, has now we have checked it and found that it is the height of the glass of the domes that were photographed on the film that I showed to Sarah McClendon's group last night in Washington, shot by Apollo 10 as they made their lunar passes over the front side of the moon. The dome altitudes now are about 20 miles. We have that from American data and from Soviet data.
 

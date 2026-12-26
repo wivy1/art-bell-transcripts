@@ -3186,7 +3186,7 @@ Sixteen hundred, and you got all that, and you got what now? A good thirty. You 
 Sir, I have clocks on everything.
 
 [02:17:08] Caller 45:  
-I know. Sixteen hundred square foot home, and you got a good forty clocks.
+I know. 1,600 square foot home, and you got a good forty clocks.
 
 [02:17:12] Art Bell:  
 Okay.

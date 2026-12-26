@@ -1207,7 +1207,7 @@ The faults that he's talking about are are where the Earth is spreading in relat
 Yes. Oh, yes, I recall that.
 
 [01:33:54] Dorian Weisel:  
-And that fault was essentially ninety degrees to the fault, the fissure that I'm talking about having opened up, or almost, in a sense, creating a triangle between that a north running crack and the San Andreas fault. And essentially, you can imagine how the earth would has it trying to stretch, have to create break up in because it's rigid, having to break up into these sections that are definitely in response to a bigger picture, i.e., these giant plates moving.
+And that fault was essentially 90 degrees to the fault, the fissure that I'm talking about having opened up, or almost, in a sense, creating a triangle between that a north running crack and the San Andreas fault. And essentially, you can imagine how the earth would has it trying to stretch, have to create break up in because it's rigid, having to break up into these sections that are definitely in response to a bigger picture, i.e., these giant plates moving.
 
 [01:34:32] Art Bell:  
 Okay, again, back to the bigger picture. What dropped my jaw so hard was Scallion said, "Watch Etna and Vesuvius." Well, I got a newspaper article from Europe saying there have been many, many quakes suddenly under Etna as well. And on the CBS piece Sunday a week ago, they said they have now called for a voluntary evacuation of the area around Vesuvius, where there, you know, twenty-five- in 79 A.D. I think 25,000 died.

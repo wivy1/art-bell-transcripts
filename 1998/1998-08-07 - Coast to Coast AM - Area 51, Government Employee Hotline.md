@@ -130,7 +130,7 @@ Well, you hear people talking about particle beam and electromagnetic beam. That
 All right. Even though you can't give us precise details, yes, you saw particle beam weapons, that sort of thing.
 
 [00:12:42] Caller 1:  
-At least that's what I thought they was. I mean, you take something a hundred yards down the range, and you point a box at it and hit a button, and it explodes.
+At least that's what I thought they was. I mean, you take something 100 yards down the range, and you point a box at it and hit a button, and it explodes.
 
 [00:12:53] Art Bell:  
 Okay. And just where do you think this technology came from?
@@ -1129,7 +1129,7 @@ Yes. I mean, maybe I don't quite meet the criteria. I'm not a.
 Oh yes, you do. If you slipped into Area 51, you definitely meet the criteria.
 
 [00:50:35] Caller 9:  
-Well, I hiked in there for a hundred miles. I was in there over a week. Was so far into Area 51 I could actually see out the other side. In fact, contemplated doing so south to north. And I will say this: it was the mind-bogglingest thing I ever did in my entire life.
+Well, I hiked in there for 100 miles. I was in there over a week. Was so far into Area 51 I could actually see out the other side. In fact, contemplated doing so south to north. And I will say this: it was the mind-bogglingest thing I ever did in my entire life.
 
 [00:50:53] Art Bell:  
 Why? Look. Why, first of all, did you decide, as an archaeologist, what was of interest at Area 51?

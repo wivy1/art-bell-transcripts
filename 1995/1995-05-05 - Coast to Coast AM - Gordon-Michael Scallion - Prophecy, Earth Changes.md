@@ -619,7 +619,7 @@ The screen shows a series of changes to the United States that begin with the We
 [00:56:00] Gordon-Michael Scallion:  
 And the magnitudes would be six and seven, and and those things did come to pass. And then the the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
 
-Which which the next major quake I see is in California in the Palm Springs area. Originally was about a hundred mile radius, and I now feel it a little tighter. I see it about a fifty mile radius of Palm Springs.
+Which which the next major quake I see is in California in the Palm Springs area. Originally was about a hundred mile radius, and I now feel it a little tighter. I see it about a 50 mile radius of Palm Springs.
 
 [00:56:32] Art Bell:  
 That close.

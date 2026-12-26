@@ -767,7 +767,7 @@ He's got
 Put him in the truck, aerosolize it, drive around the city a few times at night. Under you got to do it at night because when the sun comes out, the ultraviolet radiation will break the peptide bonds in amino acids and denature your organism. So it's a whole science Art.
 
 [01:12:19] Art Bell:  
-Oh, that's interesting. He's got six thousand gallons of anthrax. That's a lot of anthrax.
+Oh, that's interesting. He's got 6,000 gallons of anthrax. That's a lot of anthrax.
 
 [01:12:24] Edward A. Dames:  
 Yeah, but once you expose it to the sun, it's gone. Now, if you if it's underneath ground or underneath paint or anything else like that, it will last for centuries because the spores will last for centuries. And once you kick up the dust, you're and you breathe it, you're dead.

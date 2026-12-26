@@ -1033,7 +1033,7 @@ Well, we'll know because we'll be sweeping up, you know,
 Little scraps of paper.
 
 [01:07:15] Art Bell:  
-That's right. Listen. Thank you very much for the call. That's all I can say. He's bound and determined to go ahead. He's got a new warehouse. He had to move the whole thing to a new warehouse. Then he needed gigantic generators to generate the three million volts he's going to use, and he's got them. That's last word I've got. He's got them, and they're all going in place. So we're getting close to zero hour for Madman Marcum, and when I get the call, you know I'm gone. So if one night I'm not here and they're announcing I'm on my way to Missouri, you'll know. Wildcard line, you're on the air. Hi.
+That's right. Listen. Thank you very much for the call. That's all I can say. He's bound and determined to go ahead. He's got a new warehouse. He had to move the whole thing to a new warehouse. Then he needed gigantic generators to generate the 3 million volts he's going to use, and he's got them. That's last word I've got. He's got them, and they're all going in place. So we're getting close to zero hour for Madman Marcum, and when I get the call, you know I'm gone. So if one night I'm not here and they're announcing I'm on my way to Missouri, you'll know. Wildcard line, you're on the air. Hi.
 
 [01:07:54] Caller 17:  
 Yeah, this must be a real miracle.

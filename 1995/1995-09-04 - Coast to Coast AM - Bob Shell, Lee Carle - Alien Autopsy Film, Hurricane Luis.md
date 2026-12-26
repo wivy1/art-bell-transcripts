@@ -2140,7 +2140,7 @@ The winds here, you know, is quite breezy. We understand the storm is pounding A
 A lot of people don't know about the geography in the Caribbean, you say now it's beginning to hit Antigua. How far is Antigua from you?
 
 [02:10:20] Caller 17 (Roy):  
-Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about seventy miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are forty miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
+Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about 70 miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are 40 miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
 
 [02:11:09] Art Bell:  
 If the hurricane continues on its present track, how far will it pass from Saint Thomas?
@@ -2417,7 +2417,7 @@ Good morning, Art. And to your many listeners across the United States.
 Yes, you would appear to be in the path of this monster. What can you tell us, and what would you like to tell the people on St. Thomas?
 
 [02:23:42] Lee Carle:  
-Well, actually, we have a newscast that comes up at about six thirty. That's when we really do our report. But we have already gone on the air at five o'clock to put the five o'clock coordinates on. And as you know, those coordinates do say that it is heading toward our area. This is the way it shapes up so far. Antigua has been reporting about seventy-five mile an hour winds or more. St. Kitts and the telephone systems and power systems were down. We've been hearing from nationals who live in the Virgin Islands about what's happening to their islands. And of course, we are expecting now- winds just begin to pick up in Saint Croix. Saint Croix is to the south of us, 40 miles, and those same winds will about 140 knots will move this way by 12 noon today, the word is. Preparations are being made.
+Well, actually, we have a newscast that comes up at about six thirty. That's when we really do our report. But we have already gone on the air at five o'clock to put the five o'clock coordinates on. And as you know, those coordinates do say that it is heading toward our area. This is the way it shapes up so far. Antigua has been reporting about 75 mile an hour winds or more. St. Kitts and the telephone systems and power systems were down. We've been hearing from nationals who live in the Virgin Islands about what's happening to their islands. And of course, we are expecting now- winds just begin to pick up in Saint Croix. Saint Croix is to the south of us, 40 miles, and those same winds will about 140 knots will move this way by 12 noon today, the word is. Preparations are being made.
 
 [02:24:32] Lee Carle:  
 In fact, the governor made a decision after receiving the reports and indicating that preparations in the Virgin Islands should be completed before 5 a.m. Tuesday. That's this morning when the 50 mile an hour winds are expected to reach Saint Croix and impact Saint Thomas. According to the Weather Service, the onset of the 50 mile an hour winds for the territory are expected around 12 noon today, and at that time all residents should remain indoors in shelters. 75 mile an hour winds will begin to affect the territory at 4 p.m. today.
@@ -2781,7 +2781,7 @@ Right.
 And that's about all we could get was a little bit of Nome. And he had to turn the volume all the way up and tune, you know, turn the radio just right.
 
 [02:49:09] Art Bell:  
-Well, go up there and put up about sixty feet of wire for her, and
+Well, go up there and put up about 60 feet of wire for her, and
 
 [02:49:13] Caller 22:  
 That's what I was going to do.

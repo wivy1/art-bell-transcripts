@@ -707,7 +707,7 @@ I'll tell you what I do know about it.
 All right. Again, let's go into the basic technology that's allowing all of this and in some detail. In other words, if I wanted to set up something that would bend space and time, or that I could begin to focus waves to affect biological entities, what kind of technology would I use? How would I put it together?
 
 [00:37:17] Preston Nichols:  
-Well, if you did it the way the government did it, their benchmark was let's kill flies with a sledgehammer. Lots and lots of power. They had a final amplifier in their transmitter, which had an input of at least two hundred million watts of power, wasted half of that in heat. Heated the Atlantic Ocean with it, and put out a hundred million watts.
+Well, if you did it the way the government did it, their benchmark was let's kill flies with a sledgehammer. Lots and lots of power. They had a final amplifier in their transmitter, which had an input of at least 200 million watts of power, wasted half of that in heat. Heated the Atlantic Ocean with it, and put out 100 million watts.
 
 That means to do anything, you would have to build maybe one hundredths of that. Means you'd have to build a megawatt transmitter and then pulse the thing, frequency hop it and pulse it. Then you would have to somehow correlate this to represent a fractal-based frequency-time transform.
 

@@ -151,7 +151,7 @@ But you'll see pieces of it on Encounters because we're going to do that and say
 I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with ninety percent reliability there is something going on.
 
 [00:15:48] Sean David Morton:  
-Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated four thousand acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
+Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
 
 [00:16:33] Art Bell:  
 How many times did you meet up with Wackenhut?
@@ -198,7 +198,7 @@ My father was an experimental test pilot, and he tested prototypes for the SR-71
 Right.
 
 [00:18:54] Sean David Morton:  
-About eighty five, eighty six, it was kind of strange because it seems as though the territory actually passed into private hands for a period of time. It was not under the control of the legitimate military. It was not under control of the Department of Energy or the Atomic Energy Commission. About eighty five was when they applied to expand the borders by eighty nine thousand acres.
+About eighty five, eighty six, it was kind of strange because it seems as though the territory actually passed into private hands for a period of time. It was not under the control of the legitimate military. It was not under control of the Department of Energy or the Atomic Energy Commission. About eighty five was when they applied to expand the borders by 89,000 acres.
 
 The federal government and the Bureau of Land Management dragged their feet for a couple of years until the military or whoever was running fifty one at that time just got sick of it and basically just confiscated the land, declaring executive orders telling congressmen that they answered to a higher authority than the United States government, and you know they needed the land, and that was that. Then in and this took about two years. It was eighty five, eighty six, eighty seven. Eighty seven was when it appeared as though the saucer technology began to move in.
 
@@ -2613,7 +2613,7 @@ All right, on the toll free line, with time evaporating, Sean Morton is all your
 Yes, good morning, Sean. I would like to know if you know the Richter number of the Colombian earthquake?
 
 [03:13:34] Sean David Morton:  
-The the Richter scale number was eight point eight point one. Okay. The surface wave sensor, the SWS, was seven four, and it was four hundred miles beneath the earth crust in Bolivia.
+The the Richter scale number was eight point eight point one. Okay. The surface wave sensor, the SWS, was seven four, and it was 400 miles beneath the earth crust in Bolivia.
 
 [03:13:48] Caller 27:  
 Yes.
@@ -2628,7 +2628,7 @@ I'm curious, Sean. How many earthquakes are that deep? How rare was that?
 They're very rare. They're very rare. That's a long way down under under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the platelets of the earth.
 
 [03:14:27] Art Bell:  
-So something four hundred miles deep is truly fundamental.
+So something 400 miles deep is truly fundamental.
 
 [03:14:30] Sean David Morton:  
 Yeah, and something that means something's happening, and because that edge is beginning to go, it's basically probably going to work its way up once again into the Midwest because that that fault line is directly connected to the New Madrid fault.

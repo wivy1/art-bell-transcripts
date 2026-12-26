@@ -1334,7 +1334,7 @@ The Krell had gone millions of years past us in terms of their evolutionary even
 Yep.
 
 [02:16:14] Charles Ostman:  
-Fine. So they built this gigantic machine, twenty cubic miles. It had a fusion reaction system, I guess. Right. Didn't really specify. That did. But the whole point was they had a mind-machine interface system, where the Krell could put on this device, think of a thought, it would materialize almost instantly. The point being that this would free them from want, from material greed, from avarice, all the things that are associated with the coveting of physical things.
+Fine. So they built this gigantic machine, 20 cubic miles. It had a fusion reaction system, I guess. Right. Didn't really specify. That did. But the whole point was they had a mind-machine interface system, where the Krell could put on this device, think of a thought, it would materialize almost instantly. The point being that this would free them from want, from material greed, from avarice, all the things that are associated with the coveting of physical things.
 
 [02:16:38] Art Bell:  
 Yeah, but the Krell killed themselves.

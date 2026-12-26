@@ -71,7 +71,7 @@ Well, you never know. I mean, we now know that about every well, it's not genera
 That is a lot.
 
 [00:24:06] Jerry Pournelle:  
-But most of it burns up in the higher atmosphere, and you don't know about it. Every now and then, you get something like the Tunguska event of 1905 in Siberia, where a stony asteroid went off with about ten megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
+But most of it burns up in the higher atmosphere, and you don't know about it. Every now and then, you get something like the Tunguska event of 1905 in Siberia, where a stony asteroid went off with about 10 megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
 
 [00:24:42] Art Bell:  
 If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this. To stop it, do we have the?
@@ -230,7 +230,7 @@ And again, that-that you know, you got me on the exact numbers, but we orbit the
 The premise of your book that an amateur astronomer discovered Lucifer's Hammer. That is, in fact, it seems like the way comets are discovered.
 
 [00:31:43] Jerry Pournelle:  
-Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that spend a lot of time looking for smaller objects in the solar system and stuff. But most professional astronomers aren't interested in anything that's under a billion light years away nowadays.
+Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that spend a lot of time looking for smaller objects in the solar system and stuff. But most professional astronomers aren't interested in anything that's under 1 billion light years away nowadays.
 
 [00:32:04] Art Bell:  
 Great, great, and how much do you think our military is actually doing in terms of having some sort of radar that could see?
@@ -683,7 +683,7 @@ Understood.
 But a full fledged single stage to orbit ship basically puts up somewhere between nine and twenty thousand pounds in orbit, essentially for the price of the fuel.
 
 [00:56:53] Jerry Pournelle:  
-Which is to say, unlike the shuttle, where the flights are in the order of between $500 million and $1 billion a flight for thirty-five thousand pounds to orbit.
+Which is to say, unlike the shuttle, where the flights are in the order of between $500 million and $1 billion a flight for 35,000 pounds to orbit.
 
 [00:57:04] Art Bell:  
 Yeah,

@@ -476,7 +476,7 @@ Saying, "Oh boy, we got a peeking tom."
 So you believe them, right?
 
 [00:24:17] Caller 1 (Marshall):  
-Oh yeah, my you know I would believe them, you know. But the only problem is the window's about twenty foot off the ground.
+Oh yeah, my you know I would believe them, you know. But the only problem is the window's about 20 foot off the ground.
 
 [00:24:24] Art Bell:  
 That is a problem.
@@ -2126,7 +2126,7 @@ Right. So anyway, we finally got set up. First of all, we're talking brand new e
 Caught on fire.
 
 [02:06:50] Caller 15:  
-Yes. And the third truck. Are you familiar? You know the forty-foot trailers. You know vans.
+Yes. And the third truck. Are you familiar? You know the 40-foot trailers. You know vans.
 
 [02:06:56] Art Bell:  
 Oh, I've seen them.

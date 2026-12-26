@@ -152,7 +152,7 @@ Somewhere in this time period, I expect these events to occur. Now that doesn't 
 What sort of comet do you expect to hit the ocean, which I believe you said would be the first? And what effects generally would you expect that to produce?
 
 [00:17:21] Larry Wilson:  
-When in 1989, the National Geographic presented a series or an article on titled "Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California at Berkeley conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at forty thousand miles an hour.
+When in 1989, the National Geographic presented a series or an article on titled "Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California at Berkeley conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at 40,000 miles an hour.
 
 [00:18:06] Art Bell:  
 Wait a minute, hold that thought, would you?

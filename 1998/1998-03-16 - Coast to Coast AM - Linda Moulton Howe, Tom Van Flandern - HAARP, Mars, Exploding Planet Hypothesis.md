@@ -941,7 +941,7 @@ Yes, that's right.
 Another interesting thing, of course, is that when you look at our placement, when you look at Earth in the larger scheme of things, we are really in the outback, aren't we? We're not very close to the center of real action.
 
 [02:08:43] Tom Van Flandern:  
-We're not close to the center of our own galaxy. Our galaxy is named the Milky Way, and we're sitting out, sort of, not exactly on the edge, but well out of the center about thirty thousand light years away from the center of our galaxy.
+We're not close to the center of our own galaxy. Our galaxy is named the Milky Way, and we're sitting out, sort of, not exactly on the edge, but well out of the center about 30,000 light years away from the center of our galaxy.
 
 [02:09:05] Art Bell:  
 So, if the center were New York, we're somewhere in Connecticut.
@@ -1629,7 +1629,7 @@ If only we knew how to recognize them.
 Yeah, out of the hundred, ten like ninety will be tiny little micrometeorites. Some of them be under the surface, of course. So out of the hundred meteorites, ten should be reasonably able to spot and identify, and for sure one out of the hundred should be quite reasonably possible to find and identify. So it's not a real long shot to go looking for a meteorite to find one.
 
 [02:54:41] Art Bell:  
-All right. Well, do me a favor and send me a good thirty-five millimeter close-up photograph of it,
+All right. Well, do me a favor and send me a good 35 millimeter close-up photograph of it,
 
 [02:54:47] Caller 9:  
 Mm-hmm.

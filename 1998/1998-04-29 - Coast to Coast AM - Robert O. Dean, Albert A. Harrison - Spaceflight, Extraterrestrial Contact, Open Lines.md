@@ -161,7 +161,7 @@ All you know what I thought about at the time? I thought if you were a hot jet j
 Oh man!
 
 [00:15:29] Art Bell:  
-And that thing hit the pedal at twenty-four thousand miles an hour.
+And that thing hit the pedal at 24,000 miles an hour.
 
 [00:15:35] Caller 1 (Ken):  
 They would have thought they were on bicycles.
@@ -446,7 +446,7 @@ All right. Take care. This is one of those songs that I fell in love with again.
 That's right. Never, ever break the chain. Ever, ever, ever. Well, in a moment, we're going to check on the health of Bob Dean, Robert O. Dean, who I managed to confuse with David Adair here a little while ago. But what I didn't confuse is the fact that he has been predicted to be passing on to the other side shortly, and a lot of people read that, of course, as meaning he has already gone, and he has not, or I've got a ghost on the line, one of the two. So we'll say hello to him and maybe surprise him a little bit. There's a whole lot of stuff you've got to get up to the website. MSNBC wrote a big story on the entire Kent affair, and if you'll go to my website, it's I don't know about six pages long, big long story on MSNBC. It's the first item on my website this night, so go check it out at `www.artbell.com`. The entire cast of characters is there: Richard Hoagland, Kent. I'm sure they mentioned Linda Howe, myself. The entire cast of characters. In the spirit of continuing to keep you informed, the survey out in San Diego, California, number one, folks, about double over the next closest competitor. We are so far number one on KOGO, K-O-G-O in San Diego, that the next closest competitor is down by about a hundred percent. It is astounding, and then there's about thirty, forty stations below that. Also in Philadelphia at WPHT, up like 2,400%. It is the most astounding rise in one survey period that I have ever seen. About 2,400%, Philadelphia. Now I told you there's an MSNBC article you've got to read it. It's called A Tale from the Cydonia Sideshow, and it's about the whole thing with Kent. The audio from the satellite outage caller who confessed maybe is up there, and of course the black ops thing is up there again too, much to the distress of the fellow who wrote it. Now coming to us from the other side, here is Robert O. Dean. Robert, how is it over there? Are there are you the clouds and angels and stuff like that, or?
 
 [00:41:45] Robert O. Dean:  
-We've got a great sense of humor, you know. No, it's about seventy degrees here in Scottsdale right at the moment, and I'm staying with some lovely friends, and I'm feeling pretty sassy, Art.
+We've got a great sense of humor, you know. No, it's about 70 degrees here in Scottsdale right at the moment, and I'm staying with some lovely friends, and I'm feeling pretty sassy, Art.
 
 [00:41:56] Art Bell:  
 All right, Robert.

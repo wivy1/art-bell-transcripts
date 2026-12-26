@@ -1047,7 +1047,7 @@ You stated that the people who signed the Constitution and so forth stated that 
 Thomas, pardon? Thomas Jefferson said that.
 
 [01:50:53] Caller 9 (Monty):  
-Right. Well, essentially at that time that was true because hemp was used in the making of ropes and it was needed for the rigging of ships and for carrying cargoes, you know, both on land and sea. As by all they had at that time, except for jute and flax, and the marijuana plant, seeing as at times can be seen growing as high as fifteen feet, would have the longest fiber. Therefore, it was the most efficient. In fact, that's not necessarily true at this time. I mean, it's no longer that big a need for, for a natural...
+Right. Well, essentially at that time that was true because hemp was used in the making of ropes and it was needed for the rigging of ships and for carrying cargoes, you know, both on land and sea. As by all they had at that time, except for jute and flax, and the marijuana plant, seeing as at times can be seen growing as high as 15 feet, would have the longest fiber. Therefore, it was the most efficient. In fact, that's not necessarily true at this time. I mean, it's no longer that big a need for, for a natural...
 
 [01:51:27] Art Bell:  
 Officer and Chris, we're at the top of the hour. Officer, do you want to hang in there?

@@ -794,7 +794,7 @@ Getting ready to watch a Suns game that night. Suns were doing better. 8:30, rig
 Can you estimate altitude and size?
 
 [00:56:11] Caller 3 (Scott):  
-Well, I'm not very good at that, but it was you know a thousand feet or more. The lights weren't that bright, so I had had my binoculars handy. I was watching Hale-Bopp earlier, also, and grabbed the binoculars. And not only my wife, but my 13-year-old son was outside, and we're all watching this. I have the binoculars, and I'm trying to find a craft in between the lights. And I can't see any metal. I can't see anything there. Just the same color as the background. I can't say that I could see stars through it, or we're moving for one thing.
+Well, I'm not very good at that, but it was you know 1,000 feet or more. The lights weren't that bright, so I had had my binoculars handy. I was watching Hale-Bopp earlier, also, and grabbed the binoculars. And not only my wife, but my 13-year-old son was outside, and we're all watching this. I have the binoculars, and I'm trying to find a craft in between the lights. And I can't see any metal. I can't see anything there. Just the same color as the background. I can't say that I could see stars through it, or we're moving for one thing.
 
 [00:56:50] Art Bell:  
 Was the—sir, sir.

@@ -221,7 +221,7 @@ Well, of course, it would not be uniformly distributed. It would be focused, you
 73 pounds of it.
 
 [00:36:01] Richard C. Hoagland:  
-Seventy-three pounds. The fact of the matter is that we have had comparable amounts on the most catastrophic disaster we've experienced in the space age, which is Apollo thirteen, when that plutonium on that lunar module re-entered at twenty-five thousand miles per hour over the Pacific, and nothing was found.
+Seventy-three pounds. The fact of the matter is that we have had comparable amounts on the most catastrophic disaster we've experienced in the space age, which is Apollo thirteen, when that plutonium on that lunar module re-entered at 25,000 miles per hour over the Pacific, and nothing was found.
 
 [00:36:22] Art Bell:  
 All right. No matter what we believe about what's going on with respect to Mir right now, there is one truth, and I'm not suggesting that there was anything intentional about this terrible Mir situation, but certainly the news of it has completely swallowed even the Roswell fiasco of the other day that was front and center in the news, and of course, as you point out, any Pathfinder questions or news at all, it has consumed all of that.

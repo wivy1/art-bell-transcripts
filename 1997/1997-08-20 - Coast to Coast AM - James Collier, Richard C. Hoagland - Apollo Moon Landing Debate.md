@@ -895,7 +895,7 @@ And if you also analyze it closely, you'll see there's two shadows: one coming f
 No, it's the curved faceplate. It introduces severe distortion. It's like photographing flamingos in one of those lawn ornaments, Florida.
 
 [01:13:07] James Collier:  
-Boy, the anomalies are never ending. All right, now one of the things I would have done. We're going to get back to shadows in a minute because that's vital. One of the things I would have done to prove that I went to the moon was I would have taken a handful of dust, thrown it in the air, and watched it go up sixty feet in the air. Why they never did that ever? Ever threw anything in to show anti gravity?
+Boy, the anomalies are never ending. All right, now one of the things I would have done. We're going to get back to shadows in a minute because that's vital. One of the things I would have done to prove that I went to the moon was I would have taken a handful of dust, thrown it in the air, and watched it go up 60 feet in the air. Why they never did that ever? Ever threw anything in to show anti gravity?
 
 [01:13:28] Richard C. Hoagland:  
 Have you seen gravity? Have you seen the film of the rooster tail from the rover on the Apollo 16 mission?
@@ -1845,7 +1845,7 @@ Okay, then we will not. Okay, now, when I started investigating the LEM itself. 
 Here comes a big gun.
 
 [02:02:09] Richard C. Hoagland:  
-Well, I know that they are doughnut-shaped. I know that they're trapped by the Earth's toroidal magnetic field. I know that they're fairly high radiation, but if you transit them at very high velocity, twenty-five thousand miles per hour, you can go through them quickly enough that you get a very small, minimal radiation dose inside the command module.
+Well, I know that they are doughnut-shaped. I know that they're trapped by the Earth's toroidal magnetic field. I know that they're fairly high radiation, but if you transit them at very high velocity, 25,000 miles per hour, you can go through them quickly enough that you get a very small, minimal radiation dose inside the command module.
 
 [02:02:25] James Collier:  
 But how from where? How high above the Earth does it start, and how far out does it go?
@@ -2181,7 +2181,7 @@ I agree.
 Find out the real weirdness going on here.
 
 [02:32:11] James Collier:  
-I agree, Richard. I couldn't agree more. Except, let me give you a few more guns, and then we'll deal with that. Here's some of the things I found on the video I analyzed. You can see that the you can see the LM, that ridiculous thing they call a craft going along the surface of the moon horizontal. First of all, that thing was sitting on a ten thousand pound rocket, holding up thousands of pounds, and it had a little hundred pound thrusters at the top. It never could have moved horizontal to the ground under any circumstances. It would have been like a fat person sitting in a chair, and when you pushed on the shoulders, they would have tipped over. Its only purpose, even in life, was to supposedly keep it from pitching and yawing. It could never have Now, when you see the graphics, I point out quite clearly in some of the shots.
+I agree, Richard. I couldn't agree more. Except, let me give you a few more guns, and then we'll deal with that. Here's some of the things I found on the video I analyzed. You can see that the you can see the LM, that ridiculous thing they call a craft going along the surface of the moon horizontal. First of all, that thing was sitting on a 10,000 pound rocket, holding up thousands of pounds, and it had a little hundred pound thrusters at the top. It never could have moved horizontal to the ground under any circumstances. It would have been like a fat person sitting in a chair, and when you pushed on the shoulders, they would have tipped over. Its only purpose, even in life, was to supposedly keep it from pitching and yawing. It could never have Now, when you see the graphics, I point out quite clearly in some of the shots.
 
 In one shot, it'll really blow you away. Apollo seventeen, they go up to the top of a mountain on one day, and you see the rover up there. And they come down the mountain, and you see the series of rocks, and one I call an alligator rock because the shadow in the rock makes it look like an alligator mouth. The next day, they go to a different mountain that's miles away. There's no rover at the top, and they come down, and it's exactly the same mountain, the same rocks, everything. It's a total embarrassment. Then you see the in the horizon on the bottom of your screen never moves as they take off from the moon. The top comes flowing into you in some ridiculous form of graphics that once pointed out. You see that the bottom never moves. A crater that was a certain size remains that size, never disappears, never goes away.
 
@@ -2373,7 +2373,7 @@ West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-
 Was it Capricorn One? All done in a studio somewhere, or did we really go to the moon? James Collier in New York says we didn't go. Richard C. Hoagland in New Mexico says, "Oh yes, we did." In a moment, I think I've got a pretty good question. Back now to James Collier in New York and Richard C. Hoagland in New Mexico. James, I have one quick question for you, and then I'll let the two of you proceed with more big guns. Right. All those years of space shots, including even the more recent years, but particularly during the moonshots, when those great big giant Saturn fives thundered the Earth for miles and miles around at the Cape and lifted off into the sky and seemed to go into space. If they didn't go where they, you know, you're arguing they didn't go, then where did they go?
 
 [02:49:29] James Collier:  
-In the first four hundred miles up-that's all they're doing now. That's all they can do, and that's all they ever will do.
+In the first 400 miles up-that's all they're doing now. That's all they can do, and that's all they ever will do.
 
 [02:49:35] Art Bell:  
 So, what are you saying? They went up and

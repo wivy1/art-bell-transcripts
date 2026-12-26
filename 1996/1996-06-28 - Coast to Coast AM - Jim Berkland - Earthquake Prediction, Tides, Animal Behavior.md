@@ -209,7 +209,7 @@ Four hours later, we had a a four point four quake, the strongest in about a yea
 What do you? How do you think? This is a silly question, of course, but how do you think these animals are feeling this?
 
 [00:15:10] Jim Berkland:  
-Well, I think they rely upon the Earth magnetic field for navigation, and that's how these dogs and cats will come a thousand miles home. You know, you take them away and they come back. That's not magic, and that's how the whales and dolphins travel and migrate thousands of miles north, south, up along the Pacific coast. You know, in fact, Dr. Kirschvink at UCLA has his hypothesis is that they travel in magnetic troughs, and if you just follow that up, you say, " Aha! If this magnetic trough, which is going mainly north-south, should be diverted, it should get anomalous and lead onto a beach. Then up come the whales and the dolphins and beach themselves. And if you go out and turn them around, they come back up again.
+Well, I think they rely upon the Earth magnetic field for navigation, and that's how these dogs and cats will come 1,000 miles home. You know, you take them away and they come back. That's not magic, and that's how the whales and dolphins travel and migrate thousands of miles north, south, up along the Pacific coast. You know, in fact, Dr. Kirschvink at UCLA has his hypothesis is that they travel in magnetic troughs, and if you just follow that up, you say, " Aha! If this magnetic trough, which is going mainly north-south, should be diverted, it should get anomalous and lead onto a beach. Then up come the whales and the dolphins and beach themselves. And if you go out and turn them around, they come back up again.
 
 [00:15:58] Art Bell:  
 Right, that's true.
@@ -774,7 +774,7 @@ Means nothing. Means nothing. The Jupiter effect is ineffectual, and it was show
 Yes,
 
 [00:51:54] Jim Berkland:  
-On Good Friday of 1964, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied thirty five feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
+On Good Friday of 1964, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied 35 feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
 
 [00:52:36] Art Bell:  
 All right, and before people think you've totally lost your mind, there is there's good science behind this. In other words, animals, as as do people, by the way, have a little area. Identify that for us again, if you would. Different animals and humans, I guess, of magnetic influence in their head.
@@ -1142,7 +1142,7 @@ That's okay. Anyway, I have three questions, but a comment first. Just a little 
 Yes,
 
 [01:18:15] Caller 4:  
-Throughout the world, of course, it's a multi billion year old cycle. Do you have any theories that vary much from the general thinking in the geologic community towards plate tectonics and you know how they affect the movement or how how the mantle movement affects the movement of the plates, and then the second question that I have is, and I'll listen off the air. Are you familiar with Lawrence Livermore's attempt to drill about a fifty thousand foot well in the Carrizo Valley within a half a mile of the San Andreas Fault, stopping every thousand meters or so to drill a horizontal lateral three to four thousand feet through the fault zone, continuously coring?
+Throughout the world, of course, it's a multi billion year old cycle. Do you have any theories that vary much from the general thinking in the geologic community towards plate tectonics and you know how they affect the movement or how how the mantle movement affects the movement of the plates, and then the second question that I have is, and I'll listen off the air. Are you familiar with Lawrence Livermore's attempt to drill about a 50,000 foot well in the Carrizo Valley within a half a mile of the San Andreas Fault, stopping every thousand meters or so to drill a horizontal lateral three to four thousand feet through the fault zone, continuously coring?
 
 [01:19:05] Jim Berkland:  
 No, I just was aware of what they're doing up in the Tehachapi's, and it was interesting that when they drilled down about over five thousand feet, they got water samples, expecting it might be juvenile water coming up from below, and from the isotopic analysis, it turned out to be meteoric water. It was rainwater that had filtered its way down, which helps to explain why landslides will develop often after the heaviest rainfall, maybe a month or so, as the water percolates down to the slide plane. The same thing with earthquakes, and that's why I was telling people up in the northwest. They had their record, their you know, hundred-year floods here this last winter.
@@ -1169,7 +1169,7 @@ Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that 
 Right.
 
 [01:22:01] Jim Berkland:  
-Well, I think it actually began with the heat, the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and and through a few million years, even a thousand feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this if this is the right order,
+Well, I think it actually began with the heat, the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and and through a few million years, even 1,000 feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this if this is the right order,
 
 [01:22:29] Art Bell:  
 Right.
@@ -1600,7 +1600,7 @@ Oh, I would in fact probably want to visit someplace else for a while.
 Little vacation.
 
 [01:50:49] Jim Berkland:  
-If I lived a hundred feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
+If I lived 100 feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
 
 [01:50:55] Unknown Speaker 7:  
 Mmm.
@@ -2123,7 +2123,7 @@ Well, it sets you up for reinfiltration when the rains hit again.
 Yes.
 
 [02:18:39] Jim Berkland:  
-And this extra loading. Remember, every foot of water is nearly a million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
+And this extra loading. Remember, every foot of water is nearly 1 million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
 
 [02:19:18] Art Bell:  
 There was one not long ago in a very weird place like in West Texas or something.
@@ -3385,7 +3385,7 @@ How's the early L.A. quake going to affect us?
 All right. If there were a quake in L.A., how would it affect San Diego, depending on magnitude, of course? But say a seven, seven.
 
 [03:17:27] Jim Berkland:  
-Yeah, you're a hundred miles away from downtown Los Angeles, and so the quake would have to be about a five before you even feel it. And the farther you are away from the epicenter, the more of the energy goes into these long-period waves, a slow roller. You don't get the real sharp jostling and everything that you do when you're up close. So it's more of a entertainment.
+Yeah, you're 100 miles away from downtown Los Angeles, and so the quake would have to be about a five before you even feel it. And the farther you are away from the epicenter, the more of the energy goes into these long-period waves, a slow roller. You don't get the real sharp jostling and everything that you do when you're up close. So it's more of a entertainment.
 
 [03:17:51] Art Bell:  
 You Know, at the expense of the people to the north. All right, Jim. We've done it. I'm afraid we're about out of time, Jim. And I don't know what to say except, wow! What a program! It's been a real pleasure.

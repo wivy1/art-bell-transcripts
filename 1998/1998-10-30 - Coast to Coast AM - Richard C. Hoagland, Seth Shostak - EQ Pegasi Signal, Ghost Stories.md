@@ -327,7 +327,7 @@ That's about 3% the speed of light. Now, at that rate of speed, I can calculate,
 Which would account for the signal strength.
 
 [00:42:28] Richard C. Hoagland:  
-You got it. Which means Pluto is only four billion miles out, so it's only about two and a half times farther away than Pluto. Now, in the next several days, depending upon how many other amateurs jump on this, we should see it begin to decelerate, which means the Doppler signal should be shifted, which would be a dead giveaway that in fact it is a probe, it is in our neighborhood, and someone's coming to dinner.
+You got it. Which means Pluto is only 4 billion miles out, so it's only about two and a half times farther away than Pluto. Now, in the next several days, depending upon how many other amateurs jump on this, we should see it begin to decelerate, which means the Doppler signal should be shifted, which would be a dead giveaway that in fact it is a probe, it is in our neighborhood, and someone's coming to dinner.
 
 [00:42:58] Art Bell:  
 Richard, someone's coming to dinner. Guess who's coming to dinner? Richard. One other thing, we - I have also information that apparently at Harvard they've got their equipment trained on the Pegasus system as well.
@@ -489,7 +489,7 @@ Born on the 30th of September in '61, he went to City University in London. He i
 All right, so that's Paul Dore. He's no longer anonymous. Then we get this message that I've got that seems, you know, as I read it, I'm a ham. I'm slightly familiar. It reads as real, or it reads as somebody, if it's a hoax, who knew damn well what they were talking about. No question about it. This is significant email I've got here now from near Normandy. Now you're telling me, let's - to summarize - that they're also looking at this in Germany.
 
 [00:53:31] Richard C. Hoagland:  
-At the Effelsberg radio telescope, which is the biggest dish in Europe, steerable, three hundred feet.
+At the Effelsberg radio telescope, which is the biggest dish in Europe, steerable, 300 feet.
 
 [00:53:37] Art Bell:  
 Right, confirming what Dore is saying, and they're willing to go to this press conference. What, on Tuesday with Dore?

@@ -494,7 +494,7 @@ The story came out that they had been shot by a hunter, but in fact they tried t
 I remember the story. I remember the story, and at the time, you're exactly right. It was some you know crazy person supposedly just shooting horses.
 
 [00:50:18] John Lear:  
-But what was ridiculous was a reporter with the Reno Gazette wrote a story backing up the government contention that it was rifle shots that killed him. He never visited the site. He was never out there. He never got closer than a hundred miles to the site, and yet he won a Pulitzer Prize for his reporting. If you can imagine that.
+But what was ridiculous was a reporter with the Reno Gazette wrote a story backing up the government contention that it was rifle shots that killed him. He never visited the site. He was never out there. He never got closer than 100 miles to the site, and yet he won a Pulitzer Prize for his reporting. If you can imagine that.
 
 [00:50:43] Art Bell:  
 I think I recall some report of that as well. So, wow, there's there's got to be any any idea what what motivation there would be to be taking parts of animals.
@@ -518,13 +518,13 @@ Kind of an interesting story. When I first met Linda Moulton Howe in 1987 at a c
 
 And we come along, and right next to the road, we see a dead cow. And I'm thinking, well now this is really something. Here I am with the foremost investigator of cow mutilations, and here we see a dead cow. So we got out, we looked at it, and there was no classic mutilation cuts. There was a couple of holes, but nothing classic, like no eyes removed or anything.
 
-And I was kind of looking around, and then about 20 feet away, I saw another one. I and I went over to that one, and then I got over to that one. I and I looked about forty feet away, and there's another one. And I, geez, I wonder what's going on.
+And I was kind of looking around, and then about 20 feet away, I saw another one. I and I went over to that one, and then I got over to that one. I and I looked about 40 feet away, and there's another one. And I, geez, I wonder what's going on.
 
 So I got up into the bed of the truck to look around and to make a long story short, there were 35 dead cows right in the middle of this, you know, this little area in the middle of nowhere.
 
 So we got in the truck and we drove to find the closest rancher, and we went down this road for maybe half an hour, found the closest ranch, and asked the rancher what the deal was. And he said, oh yeah, he said that it's. He gave us some name of a disease, and I forget what it was. He said, yeah, they died of this disease.
 
-So we went on our way, and Linda contacted a veterinary friend of hers and said, no, that's not possible. If that disease, those cows had died from that disease, there would have been a quarantine within a hundred miles of there. He said, and I haven't heard of that, so we never did find out what the story was or whoever removed the cattle.
+So we went on our way, and Linda contacted a veterinary friend of hers and said, no, that's not possible. If that disease, those cows had died from that disease, there would have been a quarantine within 100 miles of there. He said, and I haven't heard of that, so we never did find out what the story was or whoever removed the cattle.
 
 [00:54:11] Art Bell:  
 Wow, that's some story though. I interviewed a couple of weeks ago Budd Hopkins, and Budd, of course, is looks into these abduction cases very closely, and he said for a lot of years he was very fascinated with the UFO phenomenon. But as far as he was concerned, that's old news. In other words, he has simply come to the point where he's absolutely convinced. Yes, we're being visited, and the only remaining area of interest is not whether to try to prove the saucers are out there, but figure out why these aliens are interested in human beings and why they're taking them.

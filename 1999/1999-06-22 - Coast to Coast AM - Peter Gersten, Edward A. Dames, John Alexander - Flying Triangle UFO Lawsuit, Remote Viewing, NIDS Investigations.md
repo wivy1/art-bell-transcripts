@@ -1859,7 +1859,7 @@ Well, anyway, if it's not done at that window of opportunity, it will- There'll 
 Oh, I know.
 
 [02:07:36] Edward A. Dames:  
-That system out there is a loving system, and people know it. And even though it's scary, heck, you know, I've been apprehensive too when, even being a thousand yards away from some of these interesting phenomena. But it is a loving system. It's just very, very different.
+That system out there is a loving system, and people know it. And even though it's scary, heck, you know, I've been apprehensive too when, even being 1,000 yards away from some of these interesting phenomena. But it is a loving system. It's just very, very different.
 
 [02:07:59] Art Bell:  
 Well, understand, because I do. John said it. Bob, in undertaking something like you're talking about right now,

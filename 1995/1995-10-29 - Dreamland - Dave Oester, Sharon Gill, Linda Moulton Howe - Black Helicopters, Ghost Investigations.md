@@ -1060,7 +1060,7 @@ Well, you know there is a different aspect of it over in the Orient. You know wh
 Well, I lived on the island of Okinawa, and there is an interesting custom they have, which I got to participate in once, where at a certain time of the year, you go to a cave or a location, and you reverently clean the bones of your dead ancestors. And that makes me ask again about the link between the place of burial and the entities. In other words, try not to build on top of a graveyard of some sort. Is it generally true that entities stay close to what was their body?
 
 [01:19:59] Dave Oester:  
-Well, you know, that's hard to tell because when you become a spirit, you know, you're outside of the realm of space and time. We have it. You operate in a different environment. And whether they can, they can be next to their bones, and instantly they can be, you know, a thousand miles away.
+Well, you know, that's hard to tell because when you become a spirit, you know, you're outside of the realm of space and time. We have it. You operate in a different environment. And whether they can, they can be next to their bones, and instantly they can be, you know, 1,000 miles away.
 
 [01:20:16] Art Bell:  
 Yes.

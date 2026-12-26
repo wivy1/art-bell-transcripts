@@ -2771,7 +2771,7 @@ Oh, right now it's by for tomorrow. Well, sun rises at three sixteen and will se
 How much of a frontier town is Fairbanks? I saw a movie the other day called Arctic Blue. It was really cool about outside Fairbanks, and during the movie, you know, it was one of these real bush kind of guys way out. It was about a not a native Alaskan actually, but a transplant I guess early on, and he was a real rough sort. It depicted the outside area outside Fairbanks as very very wild westy sort of.
 
 [02:31:54] Caller 39 (Scotty):  
-It is in a way, in some spots because where I used to live was lived out right by the pipeline, which is only about ten miles outside of town.
+It is in a way, in some spots because where I used to live was lived out right by the pipeline, which is only about 10 miles outside of town.
 
 [02:32:04] Art Bell:  
 The other very cool thing about it was during the movie, they had the radio going and it was KFAR there in Fairbanks. I thought that was really

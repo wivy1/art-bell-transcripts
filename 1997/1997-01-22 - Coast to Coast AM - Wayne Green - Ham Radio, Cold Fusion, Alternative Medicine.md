@@ -1037,7 +1037,7 @@ Okay, where we stand, and I was just checking with some of the people in the fie
 Are you convinced it's real, Wayne?
 
 [01:10:17] Wayne Green:  
-Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water. demonstrated that with one watt of power input, he's able to get one thousand watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
+Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water. demonstrated that with one watt of power input, he's able to get 1,000 watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
 
 [01:10:46] Art Bell:  
 Sounds real.
@@ -3746,7 +3746,7 @@ You need to read the book on my list called The Secret Life of Your Cells.
 Well, my idea is that it's not resonating through the personality.
 
 [03:19:30] Wayne Green:  
-Well, what they point out there is they take some scrapings from the person, put it in a petri dish, and put a meter on it, and then put a meter on the person, and even though that person is a thousand miles away, those two meters work in tandem.
+Well, what they point out there is they take some scrapings from the person, put it in a petri dish, and put a meter on it, and then put a meter on the person, and even though that person is 1,000 miles away, those two meters work in tandem.
 
 [03:19:42] Art Bell:  
 Wow!

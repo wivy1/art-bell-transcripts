@@ -3518,7 +3518,7 @@ No, well, I like it here. So, did you want me to finish?
 Well, if you can do it in about 30 seconds.
 
 [03:19:45] Caller 28:  
-So, these four lights, were up in the sky about a hundred feet in the air.
+So, these four lights, were up in the sky about 100 feet in the air.
 
 [03:19:50] Art Bell:  
 Right, got that.

@@ -1628,7 +1628,7 @@ All right. One last question, then we go to the phones. I've interviewed a guy n
 Yeah.
 
 [01:21:55] Art Bell:  
-Okay. Then he's got these rotating magnet, electromagnets, and he's got this giant thing built in a warehouse, and he's developing three million volts, and he's going to walk through this thing, and he's trying to achieve what you say you've already done, time travel.
+Okay. Then he's got these rotating magnet, electromagnets, and he's got this giant thing built in a warehouse, and he's developing 3 million volts, and he's going to walk through this thing, and he's trying to achieve what you say you've already done, time travel.
 
 [01:22:13] Steven Gibbs:  
 Yeah.

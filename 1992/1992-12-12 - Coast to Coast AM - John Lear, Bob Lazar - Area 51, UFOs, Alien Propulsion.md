@@ -2125,7 +2125,7 @@ I want to direct one question to John and Bob. By the way, thanks for staying on
 All right, thank you. It's a good question. If you dig tunnels, you end up with a lot of dirt.
 
 [03:04:16] John Lear:  
-Hey, that's been asked several times, and when they dug the supposed base at Dulce, I heard that they took the dirt and put it eighty miles away so that there wouldn't be any debris that would let you see if there was something built there. Apparently, according to this article that I said on the last program in Omni Magazine, 1983, and I forget what the month was. Apparently, that tunnel digger either compacts it or destroys it or turns it into some other form where they don't have to dump it somewhere else.
+Hey, that's been asked several times, and when they dug the supposed base at Dulce, I heard that they took the dirt and put it 80 miles away so that there wouldn't be any debris that would let you see if there was something built there. Apparently, according to this article that I said on the last program in Omni Magazine, 1983, and I forget what the month was. Apparently, that tunnel digger either compacts it or destroys it or turns it into some other form where they don't have to dump it somewhere else.
 
 [03:04:54] Art Bell:  
 All right. When I was a youngster, man who trained me in amateur radio got me introduced to amateur radio. Was himself a physicist. He was Polish of Polish extraction, and he was working on obtaining a nuclear reaction or a reaction of some sort from materials other than uranium. Would this be possible, Bob?

@@ -511,7 +511,7 @@ Hovering.
 Hovering, no, it's like the hummingbird. We liken it to the hummingbird. The hummingbird is a very high metabolic - metabolism, high-energy creature.
 
 [00:32:11] Art Bell:  
-Yeah, they're going a million miles an hour to stay in place.
+Yeah, they're going 1 million miles an hour to stay in place.
 
 [00:32:14] Paul Moller:  
 That's right, exactly, and we do the same thing. I mean, those fans are moving fast, and the engines are putting out a lot of power during a hover mode. But you only spend a few seconds there. This thing accelerates faster than a Ferrari Testarossa. You're not going to spend a lot of time sitting in a spot.

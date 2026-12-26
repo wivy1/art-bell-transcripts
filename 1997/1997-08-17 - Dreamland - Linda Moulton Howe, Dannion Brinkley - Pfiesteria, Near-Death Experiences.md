@@ -293,7 +293,7 @@ In Washington, the chairman of the NTSB, Jim Hall, says he is disappointed that 
 Analysts say attempts to cool off the economy by raising the cost of money may not only be unwarranted but outright dangerous, since financial markets are already on edge. The Dow Jones Industrial Average lost 247 points on Friday. Analysts almost unilaterally say rates will remain steady until at least later in the year, when growth is expected to pick up steam. The central bank last changed interest rates on March 25th. Jon Decker, USA Radio News, Washington.
 
 [00:58:31] Russ Roth:  
-Agriculture Secretary Dan Glickman says he's sending a special SWAT team of investigators to Hudson Foods Incorporated in Columbus, Nebraska, in an effort to help find the source of E. coli bacteria in the company's frozen ground beef. Over one million pounds of the hamburger had to be recalled just last week. This is Russ Rossman on the USA Radio Network.
+Agriculture Secretary Dan Glickman says he's sending a special SWAT team of investigators to Hudson Foods Incorporated in Columbus, Nebraska, in an effort to help find the source of E. coli bacteria in the company's frozen ground beef. Over 1 million pounds of the hamburger had to be recalled just last week. This is Russ Rossman on the USA Radio Network.
 
 [01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wild Card Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.

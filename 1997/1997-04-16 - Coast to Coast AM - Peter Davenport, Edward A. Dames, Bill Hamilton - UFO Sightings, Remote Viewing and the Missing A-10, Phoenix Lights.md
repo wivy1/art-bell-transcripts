@@ -518,7 +518,7 @@ Yeah, I bet that's a good guess.
 During the tours, though, they do state that when they built the facility, they put it on the equivalent of gigantic shock absorbers that are supposed to withstand up to a five megaton nuclear blast.
 
 [00:52:36] Art Bell:  
-Substantially less than, say, even an A ten crashing into it or dropping five hundred pound bombs, or the best terrorist bomb, short of nuclear, that a terrorist could possibly even cook up.
+Substantially less than, say, even an A ten crashing into it or dropping 500 pound bombs, or the best terrorist bomb, short of nuclear, that a terrorist could possibly even cook up.
 
 [00:52:48] Caller 5:  
 Exactly. Peterson Air Force Base itself is the actual headquarters of U.S. Space Command, and they work hand in hand with NORAD as far as air defense that type of thing. And I find it interesting that nothing's being said whatsoever about Peterson. And if there's the big scare at the federal facilities about a two-year anniversary bombing, why isn't Peterson also being put on alert? Because it seems like it'd be much more accessible.

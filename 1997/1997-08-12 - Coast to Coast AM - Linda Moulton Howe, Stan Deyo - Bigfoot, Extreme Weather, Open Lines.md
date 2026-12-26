@@ -197,7 +197,7 @@ Oh, absolutely. The winters here have been they've been getting milder and milde
 Have they?
 
 [00:35:51] Caller 2:  
-Yes, sir. Considerably, even from four years ago. Four years ago, I remember we had a snowstorm that left thirty six inches of snow on the ground. Last winter, we only got a maximum of two inches at one time.
+Yes, sir. Considerably, even from four years ago. Four years ago, I remember we had a snowstorm that left 36 inches of snow on the ground. Last winter, we only got a maximum of two inches at one time.
 
 [00:36:03] Art Bell:  
 Mm hmm. Well, you know, people would argue that the weather always changes. If anything's for sure, it's the weather will change. And so, what are you talking about? Well, I'm talking about a lot more than that. I'm talking about a real change, a global change. I think it's documented well enough and true. And then, of course, there is the ozone as well. And we've got a German satellite which almost had a collision in space, by the way, yesterday.
@@ -2417,7 +2417,7 @@ Yes.
 How much power are you going to run?
 
 [02:33:35] Caller 23:  
-Well, we were thinking because we heard about Radio Free Berkeley, yeah, and we heard that that guy got released of his fine because he was under a hundred watts.
+Well, we were thinking because we heard about Radio Free Berkeley, yeah, and we heard that that guy got released of his fine because he was under 100 watts.
 
 [02:33:48] Art Bell:  
 Well, actually, what it's kind of a long, strange story, but he was caught, of course, yeah, and the ninth-I think it was the Ninth District Court-upheld his case against the Commission, and nothing happened for a long time. I'm not sure exactly what the resolution finally was, or whether Radio Berkeley is still on the air or not. It may be.

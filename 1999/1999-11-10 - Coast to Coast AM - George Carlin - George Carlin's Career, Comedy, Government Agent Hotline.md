@@ -1459,7 +1459,7 @@ Well, look, there are a lot of environmental things going on right now that have
 Seas could
 
 [01:50:18] Art Bell:  
-Go up twenty feet.
+Go up 20 feet.
 
 [01:50:19] George Carlin:  
 Yeah, I forget if it's the eastern or the western ice shelf or whatever that might break off. If it does,

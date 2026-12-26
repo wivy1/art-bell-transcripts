@@ -470,7 +470,7 @@ Okay, I had a pain in my chest. So when I looked at it in the mirror, to this da
 No, I understand. Okay, it's an implant, obviously.
 
 [00:18:51] Caller 5 (Pete):  
-Right, and when I talked to my brother about this nowadays, he said the night we were running out of the woods that we saw the object coming down. Yep. He said they couldn't find me for two hours. They don't know where I was. They said they found me thirty miles up the road, standing on the side of the road with all this stuff on me.
+Right, and when I talked to my brother about this nowadays, he said the night we were running out of the woods that we saw the object coming down. Yep. He said they couldn't find me for two hours. They don't know where I was. They said they found me 30 miles up the road, standing on the side of the road with all this stuff on me.
 
 [00:19:12] Art Bell:  
 This is a Travis Walton-like story. The alien golden BB. All right, listen, hold. As a matter of fact, I can't hold you. Can you call me back a little later? I'm giving you special dispensation. All right. To Florida, and an incident that occurred in May of 1992. That has never been told, never been told on the radio before, called the Lime Grove Encounter in South Dade, Florida. And here is Katie. I guess we can call her. Is it okay to call you Katie?
@@ -548,7 +548,7 @@ Right, and when they start dying back, they get very brittle, very skeletalty lo
 So kind of an eerie atmosphere, really.
 
 [00:23:59] K. T. Frankovich:  
-Absolutely, and it was very isolated, very secluded. The grass grew to about two or three feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately a hundred pounds. Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
+Absolutely, and it was very isolated, very secluded. The grass grew to about two or three feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately 100 pounds. Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
 
 [00:24:56] Art Bell:  
 Yes, along with two hundred pounds of dog.
@@ -968,7 +968,7 @@ Briefly, if you would.
 [00:58:12] K. T. Frankovich:  
 Okay. You had asked my reaction directly afterward. Very briefly, the next morning I was up at the crack of dawn, and I had all four of my dogs in that grove. Went back to the site, and yes, the branches had been broken off the tree. They were not on the ground. I traced the whole journey, but I could not enter that tunnel. And the smell was gone. Everything was gone.
 
-Shortly afterwards, and I can't tell you exactly how long it was. I would say it was within a period of a couple of weeks. Could have even been closer. I was sitting one night on the couch. It was between eleven o'clock and eleven thirty because I had the news on. I had the television sound turned down. The windows open. The couch was about ten feet away from the front window, the only light on in the apartment was the television, and I was on the phone talking to my friend Linda. Outside of my front window, which as I said was open, there was a lamp on the lawn. It stood up about four feet tall, and it just lit up the front area. While I was talking to Linda on the phone, I looked at and a very strange thing began happening. It appeared to be like a mint green dew or a cloud filling the apartment up towards the ceiling, and was coming down the walls. And as I was talking to Linda, I said to her, " You're not going to believe what's going on here, but I'm going to describe it to you. What I'm seeing. It got fairly thick. I mean, it was definitely mint green, and it was hovering across the entire ceiling of the living room. The four dogs were asleep on the floor, my four wonderful attack dogs. And out of the corner of my eye, I caught movement over at the window. And I looked over, and now I could only see from the chest up because this is not a floor length window. This is a regular window.
+Shortly afterwards, and I can't tell you exactly how long it was. I would say it was within a period of a couple of weeks. Could have even been closer. I was sitting one night on the couch. It was between eleven o'clock and eleven thirty because I had the news on. I had the television sound turned down. The windows open. The couch was about 10 feet away from the front window, the only light on in the apartment was the television, and I was on the phone talking to my friend Linda. Outside of my front window, which as I said was open, there was a lamp on the lawn. It stood up about four feet tall, and it just lit up the front area. While I was talking to Linda on the phone, I looked at and a very strange thing began happening. It appeared to be like a mint green dew or a cloud filling the apartment up towards the ceiling, and was coming down the walls. And as I was talking to Linda, I said to her, " You're not going to believe what's going on here, but I'm going to describe it to you. What I'm seeing. It got fairly thick. I mean, it was definitely mint green, and it was hovering across the entire ceiling of the living room. The four dogs were asleep on the floor, my four wonderful attack dogs. And out of the corner of my eye, I caught movement over at the window. And I looked over, and now I could only see from the chest up because this is not a floor length window. This is a regular window.
 
 [01:00:54] Art Bell:  
 Right.
@@ -2099,7 +2099,7 @@ Identical to the flash on STS-48.
 Correct.
 
 [02:31:51] Richard C. Hoagland:  
-One second, one and a half seconds later. Slow it down. Do it frame by frame. You will see something at very high velocity enter the Earth's atmosphere, tangential, meaning going away from the shuttle, 1,500 miles away, moving at roughly a thousand miles per second, which is same velocity of the weapons we saw being deployed on STS-48.
+One second, one and a half seconds later. Slow it down. Do it frame by frame. You will see something at very high velocity enter the Earth's atmosphere, tangential, meaning going away from the shuttle, 1,500 miles away, moving at roughly 1,000 miles per second, which is same velocity of the weapons we saw being deployed on STS-48.
 
 [02:32:20] Art Bell:  
 That's right.

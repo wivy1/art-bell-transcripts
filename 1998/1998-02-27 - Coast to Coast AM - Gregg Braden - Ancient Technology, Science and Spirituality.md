@@ -557,7 +557,7 @@ Power systems with no moving parts, for example, simply tuned to the pulse of th
 I've heard a lot of talk, and of course they have meetings where they display these things and so forth and so on. But I have yet to see the first practical application. Have you seen it? In other words, can I go out and buy one of these machines today?
 
 [00:42:53] Gregg Braden:  
-I don't know if you can buy them in the states. They're being developed overseas. Where for twelve volt power systems for agricultural pumps, for example, in third world countries, power systems in homes that.
+I don't know if you can buy them in the states. They're being developed overseas. Where for 12 volt power systems for agricultural pumps, for example, in third world countries, power systems in homes that.
 
 [00:43:08] Art Bell:  
 Are you talking about free energy devices or over unity devices?

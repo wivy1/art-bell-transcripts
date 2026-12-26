@@ -752,7 +752,7 @@ Right, that's right, exactly right.
 Wow, that is really impressive. So if if if you were to put a serious transmitter up with oh I don't know about a hundred thousand watts say, you would have a really strong signal, wouldn't you?
 
 [00:55:32] Seth Shostak:  
-Well, that'd be the equivalent of ten billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
+Well, that'd be the equivalent of 10 billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
 
 [00:55:56] Art Bell:  
 You can actually, you can actually, you can actually radar map Venus.
@@ -1136,7 +1136,7 @@ Really?
 Pretty much.
 
 [01:24:29] Art Bell:  
-Well, when you are, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put a billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
+Well, when you are, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put 1 billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
 
 [01:25:00] Seth Shostak:  
 Well, in fact, I guess that the downside was revealed when when the very experiment you're describing was actually tried, and it was tried in 1974. They had just completed one of the many upgrades of this instrument.
@@ -1388,7 +1388,7 @@ Right.
 Maybe millions of years. So, why not let them do the heavy lifting? They've had radio for millions of years. Let them create the signals. We'll listen.
 
 [01:36:08] Art Bell:  
-All right, but there is this: unless there is something in physics we don't know about yet, they are making the same calculations on the other end, a thousand light years away, and if they're intelligent, using the same deductive reasoning that you're using right now, and so they're not transmitting because it's stupid because they'll never live to get an answer.
+All right, but there is this: unless there is something in physics we don't know about yet, they are making the same calculations on the other end, 1,000 light years away, and if they're intelligent, using the same deductive reasoning that you're using right now, and so they're not transmitting because it's stupid because they'll never live to get an answer.
 
 [01:36:35] Seth Shostak:  
 Yeah. So you say so everybody's sitting around waiting for the other guy to call them up.
@@ -1535,7 +1535,7 @@ Just not to see a Lucy, not to hear Lucy, just to pick up the carrier, so you kn
 Gotcha.
 
 [01:46:35] Seth Shostak:  
-And you'd need a couple of thousand acres covered with yagi antennas if you were sixty light years away. So that's a you know that's a pretty that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look for our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
+And you'd need a couple of thousand acres covered with yagi antennas if you were 60 light years away. So that's a you know that's a pretty that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look for our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
 
 [01:47:05] Art Bell:  
 So they'd probably notice those at 60 light years.
@@ -1577,7 +1577,7 @@ It's certainly detectable. It takes a pretty big antenna. Now I can give you a m
 Right.
 
 [01:48:30] Seth Shostak:  
-But suppose they have an antenna just like the one that's right outside the window here, the the Arecibo antenna, and suppose they're a hundred light years away.
+But suppose they have an antenna just like the one that's right outside the window here, the the Arecibo antenna, and suppose they're 100 light years away.
 
 [01:48:38] Art Bell:  
 Okay.
@@ -1694,7 +1694,7 @@ Occam's razor.
 That's right.
 
 [01:56:12] Art Bell:  
-Well, okay, fine, but still a possibility that, in other words, that one day a signal that you would hear, instead of traversing twenty thousand light years, hopped across in some spectacular manner and got here very quickly. You could it it is within the realm of possibility that you could get that kind of surprise.
+Well, okay, fine, but still a possibility that, in other words, that one day a signal that you would hear, instead of traversing 20,000 light years, hopped across in some spectacular manner and got here very quickly. You could it it is within the realm of possibility that you could get that kind of surprise.
 
 [01:56:37] Seth Shostak:  
 It's certainly possible. Yeah.

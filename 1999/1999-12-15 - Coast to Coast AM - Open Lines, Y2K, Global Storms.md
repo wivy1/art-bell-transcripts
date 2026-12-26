@@ -853,7 +853,7 @@ I thought it was just a fusion process.
 No, no, it is now. The word fusion is a correct definition, but as we have been taught it, it's not correct. When atoms in the core of the sun are compressed closer and closer together, they do not fuse as we do when we slam atoms together in a hydrogen.
 
 [01:22:03] Art Bell:  
-Okay, with your understanding of the operation of the sun, then can you explain to me why the corona of the sun is about a million degrees, while the very center of the sun is cooler by-
+Okay, with your understanding of the operation of the sun, then can you explain to me why the corona of the sun is about 1 million degrees, while the very center of the sun is cooler by-
 
 [01:22:16] Caller 12:  
 Okay, here it is. Let me tell you why. Why the core of the sun? What causes the gravitational pull of the sun is the aligning of the neutrons. In the corona, it is an is virtually solid electrons.

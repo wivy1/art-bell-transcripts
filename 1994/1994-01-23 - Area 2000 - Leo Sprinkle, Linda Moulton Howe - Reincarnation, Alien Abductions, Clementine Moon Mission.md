@@ -39,7 +39,7 @@ Well, the development of Clementine began in 1991 when NASA was suddenly reporte
 
 Well, one such asteroid that has been identified as having an Earth-crossing orbit, not meaning that it is absolutely on target with the Earth, but that periodically it comes close to the Earth and is of some concern. This is 1620 Geographos.
 
-In August of 1994, eight months from now, this asteroid will be the closest to Earth that it has been for a long time, about four million miles away. And at that time, the Clementine spacecraft is supposed to rendezvous and study the asteroid, which is especially interesting because it varies in brightness every five hours. It must be some angular piece of something that is tumbling and reflects the sunlight in different ways in a five-hour period.
+In August of 1994, eight months from now, this asteroid will be the closest to Earth that it has been for a long time, about 4 million miles away. And at that time, the Clementine spacecraft is supposed to rendezvous and study the asteroid, which is especially interesting because it varies in brightness every five hours. It must be some angular piece of something that is tumbling and reflects the sunlight in different ways in a five-hour period.
 
 Well, this past week, a source close to the NASA space program and the astronaut training program said, and this is a quote: "I can tell you right now there are structures on the moon and mining on the moon." Unquote.
 

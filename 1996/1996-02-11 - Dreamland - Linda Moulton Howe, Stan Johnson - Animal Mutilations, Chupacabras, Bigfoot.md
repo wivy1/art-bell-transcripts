@@ -703,7 +703,7 @@ Okay, they the Sasquatch is eats nothing but vegetables, vegetarian.
 That's right, and they have an education. Four, four more. There's a 16-year-old girl that I have got her picture sketched, an Indian medicine woman sketched it by looking at me and having me to look at her and say that I think that she was this girl, and she has her education is equal to about five bachelor degrees that we get out of our college.
 
 [00:34:23] Art Bell:  
-Why not just take a good thirty five millimeter camera across with you?
+Why not just take a good 35 millimeter camera across with you?
 
 [00:34:27] Stan Johnson:  
 He won't let me do that. That is one request. That is another reason people don't see them. They take a camera. They don't want their pictures taken till they're ready for it to be took.

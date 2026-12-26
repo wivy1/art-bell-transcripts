@@ -77,7 +77,7 @@ Yeah.
 Through this little machine, you had. How big was the little one that you built?
 
 [00:06:52] Mike Marcum:  
-Well, it was a twenty thousand volt spark at about a hundred milliamps. So. That's the. That's like the transformer itself was stuck in a 5 gallon bucket of oil. So.
+Well, it was a 20,000 volt spark at about 100 milliamps. So. That's the. That's like the transformer itself was stuck in a 5 gallon bucket of oil. So.
 
 [00:07:03] Art Bell:  
 Oh, I see.
@@ -200,7 +200,7 @@ Yeah.
 That might have been slightly gluttonous. Did you need six?
 
 [00:10:04] Mike Marcum:  
-Well, I was planning on doing each one of these. Like I was going to get try to get as much voltage as I possibly could, and each one of these put out about twelve thousand four hundred seventy volts. So I was going like hook them together like batteries and get higher voltage.
+Well, I was planning on doing each one of these. Like I was going to get try to get as much voltage as I possibly could, and each one of these put out about 12,470 volts. So I was going like hook them together like batteries and get higher voltage.
 
 [00:10:17] Art Bell:  
 In other words, you're going to hook the secondary of one to the primary of the next?
@@ -1006,7 +1006,7 @@ Well, the Tesla coils I got are quite large.
 Oh.
 
 [00:33:15] Mike Marcum:  
-They're not just these aren't the little handheld type. These are. Well, they draw about five thousand watts.
+They're not just these aren't the little handheld type. These are. Well, they draw about 5,000 watts.
 
 [00:33:25] Art Bell:  
 So. Well, you don't do anything in a small way, do you?
@@ -1114,7 +1114,7 @@ Any of that's possible. Ultimately, though, if the experiment goes as you hope i
 Yeah.
 
 [00:36:10] Art Bell:  
-So this is where we've always been worried about you, and now with three million volts, this is real serious. Well, I suppose actually dead is dead, and even your earlier Jacob's ladder, if things had gone wrong, would have fried you alive.
+So this is where we've always been worried about you, and now with 3 million volts, this is real serious. Well, I suppose actually dead is dead, and even your earlier Jacob's ladder, if things had gone wrong, would have fried you alive.
 
 [00:36:25] Mike Marcum:  
 Yeah.
@@ -2413,7 +2413,7 @@ Yeah,
 It's fine because it's only three milliamps, so it won't melt down or nothing.
 
 [01:26:42] Art Bell:  
-Three milliamps, but the voltage you are developing is three million volts, right? And you are doing this with transformers that you have now hand wound.
+Three milliamps, but the voltage you are developing is 3 million volts, right? And you are doing this with transformers that you have now hand wound.
 
 [01:26:54] Mike Marcum:  
 Actually, I used a motor.
@@ -3096,7 +3096,7 @@ Oh, I look, I you know that's a defeatist kind of attitude, isn't it, Marvin?
 Yeah.
 
 [01:52:18] Art Bell:  
-I mean, how are we to know until we try? To just, I one thing's for damn sure, and that is, I would say the only thing that won't happen is nothing. Something with three million volts and those rotating magnetic fields, sure as hell, something's going to happen. West of the Rockies, you're on the air with Madman Marcum.
+I mean, how are we to know until we try? To just, I one thing's for damn sure, and that is, I would say the only thing that won't happen is nothing. Something with 3 million volts and those rotating magnetic fields, sure as hell, something's going to happen. West of the Rockies, you're on the air with Madman Marcum.
 
 [01:52:40] Caller 21 (Sharon):  
 Yes, Art. This is Sharon in Sacramento.
@@ -3210,7 +3210,7 @@ Exactly.
 Well, this is big. Now, I think what you're doing now is gigantic.
 
 [01:56:06] Mike Marcum:  
-Well, I'm working with three million volts right now, but hopefully, if everything works out, I'll be playing with 80 million volts eventually.
+Well, I'm working with 3 million volts right now, but hopefully, if everything works out, I'll be playing with 80 million volts eventually.
 
 [01:56:15] Art Bell:  
 Oh yeah, yeah.

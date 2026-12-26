@@ -131,7 +131,7 @@ I know it is. I think it is too. Now let me see.
 It's one of those kinds of things that you know that if you met whatever was making that sound, you're going to die.
 
 [00:12:58] Linda Moulton Howe:  
-Well, and that's the interesting thing is that Guttilla actually encountered, and maybe one of these nights on Dreamland, I'll play that because it's a long story- how he actually came face to face in the dark with what he considered to be about a twelve-foot-long creature, a high creature, and, and there seemed to be some kind of a force field that he could not walk through. It's a whole other story, but there's- but he's never felt harm, and the other people said they've not been harmed, but they've been associated with animal mutilations.
+Well, and that's the interesting thing is that Guttilla actually encountered, and maybe one of these nights on Dreamland, I'll play that because it's a long story- how he actually came face to face in the dark with what he considered to be about a 12-foot-long creature, a high creature, and, and there seemed to be some kind of a force field that he could not walk through. It's a whole other story, but there's- but he's never felt harm, and the other people said they've not been harmed, but they've been associated with animal mutilations.
 
 [00:13:31] Art Bell:  
 It's very strange.
@@ -323,7 +323,7 @@ To see, then I'm faced with the position of having to go out and learn how to do
 Oh, oh, really?
 
 [00:29:53] John Rhodes:  
-And yeah, and when I went in there, a friend of mine told me that this cave had a steel door down down a shaft. It was really an old mine. It had a steel door down a shaft after you went down a vertical pit. So I went in with my friend. In order to get in there, you had to climb- crawl vertically, horizontally on your belly for about twenty feet before you could even stand up because the cave ceiling was right at your back. And then I went in there. I looked for this door. It wasn't there. And then I was feeling kind of odd. I scraped my knuckles into and my fingernails into the wall because it looked kind of wet, and I could feel mud go under my fingernails.
+And yeah, and when I went in there, a friend of mine told me that this cave had a steel door down down a shaft. It was really an old mine. It had a steel door down a shaft after you went down a vertical pit. So I went in with my friend. In order to get in there, you had to climb- crawl vertically, horizontally on your belly for about 20 feet before you could even stand up because the cave ceiling was right at your back. And then I went in there. I looked for this door. It wasn't there. And then I was feeling kind of odd. I scraped my knuckles into and my fingernails into the wall because it looked kind of wet, and I could feel mud go under my fingernails.
 
 And I saw like a scrape of mud. But when I retrieved backwards, I thought, well, I have to take a picture because this door isn't here, and I want to be able to show my friend who told me about this. And when I took the picture, I saw a streak of light come up, and I looked down at my hands after I turned my flashlight back on. I looked down at my hands, and there was no mud underneath my fingernails, nor was there any mud on my hands.
 

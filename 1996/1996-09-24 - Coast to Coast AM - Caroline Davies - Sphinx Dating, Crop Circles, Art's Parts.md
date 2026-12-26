@@ -410,7 +410,7 @@ Right?
 Their answer is to pass laws against machines, guns. You know, they don't know how to deal with crime, so they can. It's easy, you know. A gun can't talk back, so they pass laws against machines. We're talking about a group of people here who don't make any sense.
 
 [00:38:22] Caller 8:  
-Yeah, I know, and they've got us all hornswoggled. Here in Oregon, there's an initiative this year up where they're going to try and stop the livestock ranchers-horses, cows, whatever, emus, ostriches-from grazing within a hundred yards of a stream.
+Yeah, I know, and they've got us all hornswoggled. Here in Oregon, there's an initiative this year up where they're going to try and stop the livestock ranchers-horses, cows, whatever, emus, ostriches-from grazing within 100 yards of a stream.
 
 [00:38:40] Caller 8:  
 You know, to protect the quality of the water and the fish and all that. Well, if the people and these are the environmentalists, and you know, they're what their aim, I think, is a good thing, but they're making laws that are going to create bureaucrats to maintain a certain restriction on a certain group of people, and okay, let's take the ranchers, and they're maybe a little conservative, and they don't like marijuana, so they got laws against marijuana, and we're all passing laws against each other.

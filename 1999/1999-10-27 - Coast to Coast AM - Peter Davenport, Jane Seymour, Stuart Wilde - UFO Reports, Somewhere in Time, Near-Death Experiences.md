@@ -785,7 +785,7 @@ No, no, I because I've done a lot of that work, and I don't mean to sound grandi
 Yeah, I wouldn't like that.
 
 [01:21:43] Stuart Wilde:  
-And I got completely spooked. I grabbed my computer and my writing equipment. I ran out into the road and I was going home. And I looked up and I saw nothing. I thought, Wow! Thank Christ, there's nothing over the house. And then I got around one corner and there was this silver, thirty foot, classic looking disc shape, just right over the house, just hovering like a leaf.
+And I got completely spooked. I grabbed my computer and my writing equipment. I ran out into the road and I was going home. And I looked up and I saw nothing. I thought, Wow! Thank Christ, there's nothing over the house. And then I got around one corner and there was this silver, 30 foot, classic looking disc shape, just right over the house, just hovering like a leaf.
 
 [01:22:06] Art Bell:  
 Oh my!

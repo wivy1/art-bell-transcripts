@@ -136,7 +136,7 @@ And the interesting thing is, it happened, uh, 15 years ago, and NASA has not re
 When?
 
 [00:08:39] Richard C. Hoagland:  
-When? The night Voyager 2, little unmanned Voyager, was flying by the planet Saturn, a billion miles from the sun, and I happened to be at the Jet Propulsion Laboratory with a bunch of other scientists and space groupies and science writers and all that in the von Kármán Auditorium at the wee dawn hours, just after midnight on August 26, 1981, late summer, Voyager was speeding past Saturn through the ring plane, and was scheduled to take a series of stunning close-ups of some of the inner moons around Saturn and beam them back to Earth. At that moment, as it came out from behind Saturn and arrowed down through the ring plane, the same ring plane that Maxwell had measured a century plus before, in an incredibly ironic twist of fate in science and history, something reached out from Saturn, some remarkable force, and created all kinds of havoc on the Voyager 2 spacecraft that night.
+When? The night Voyager 2, little unmanned Voyager, was flying by the planet Saturn, 1 billion miles from the sun, and I happened to be at the Jet Propulsion Laboratory with a bunch of other scientists and space groupies and science writers and all that in the von Kármán Auditorium at the wee dawn hours, just after midnight on August 26, 1981, late summer, Voyager was speeding past Saturn through the ring plane, and was scheduled to take a series of stunning close-ups of some of the inner moons around Saturn and beam them back to Earth. At that moment, as it came out from behind Saturn and arrowed down through the ring plane, the same ring plane that Maxwell had measured a century plus before, in an incredibly ironic twist of fate in science and history, something reached out from Saturn, some remarkable force, and created all kinds of havoc on the Voyager 2 spacecraft that night.
 
 And in the press releases that we have written and published around the world, that we have uploaded to your website through your email on AOL, and which have been posted on many other internet sites around the world and sent out to all the news media over the last several days from the Mars mission, we describe in NASA's own words, in its own history, documentation of the Voyager 2 mission to Saturn, the weirdnesses, the strange computer malfunctions, the unexplained thruster firings, the depleted fuel. All of these events occurred at Saturn that night, 15 years ago, to a little spacecraft called Voyager 2.
 
@@ -379,7 +379,7 @@ The point is that what Faraday found is that if you have a wire and you have a m
 That that that I don't understand.
 
 [00:26:24] Richard C. Hoagland:  
-Oh, it's a stunning puzzle, a major anomaly in physics, both classical and relativistic physics, that no one has adequately explained. And there have been some extremely sophisticated experiments, some of them carried out by the Department of Defense in Rome, New York, and other places, to try to understand why the Faraday rotating disc in a magnetic field generates a current. Because every textbook in the world, every physics text, every high school, every every college course says you have to have relative motion between the wire and the field to get a current. The whole basis of this so-called tethered satellite experiment was that the Earth is basically rotating at a thousand miles an hour, right?
+Oh, it's a stunning puzzle, a major anomaly in physics, both classical and relativistic physics, that no one has adequately explained. And there have been some extremely sophisticated experiments, some of them carried out by the Department of Defense in Rome, New York, and other places, to try to understand why the Faraday rotating disc in a magnetic field generates a current. Because every textbook in the world, every physics text, every high school, every every college course says you have to have relative motion between the wire and the field to get a current. The whole basis of this so-called tethered satellite experiment was that the Earth is basically rotating at 1,000 miles an hour, right?
 
 [00:27:12] Art Bell:  
 Right, right.
@@ -391,7 +391,7 @@ Spinning, yes, every 24 hours. The Earth is like a bar magnet. You can kind of m
 Sure.
 
 [00:27:28] Richard C. Hoagland:  
-If I move a conductor in that magnetic field, says classical physics theory, I should get an electrical current. And so the idea of trailing a 12-mile piece of wire between the shuttle and a satellite above it through the Earth magnetic field at seventeen thousand miles an hour relative speed, all right, was designed to produce a voltage in this wire and generate a current. And there were numbers published by NASA.
+If I move a conductor in that magnetic field, says classical physics theory, I should get an electrical current. And so the idea of trailing a 12-mile piece of wire between the shuttle and a satellite above it through the Earth magnetic field at 17,000 miles an hour relative speed, all right, was designed to produce a voltage in this wire and generate a current. And there were numbers published by NASA.
 
 [00:27:58] Art Bell:  
 What did they expect?

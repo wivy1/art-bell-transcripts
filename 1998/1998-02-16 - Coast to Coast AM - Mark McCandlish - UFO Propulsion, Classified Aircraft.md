@@ -272,7 +272,7 @@ This was during the Iraq conflict.
 That's right.
 
 [00:37:35] Art Bell:  
-I had not heard a word about that. White balls of light that would do five thousand miles an hour, stop on a dime, and do what?
+I had not heard a word about that. White balls of light that would do 5,000 miles an hour, stop on a dime, and do what?
 
 [00:37:43] Mark McCandlish:  
 Well, stop and make a right angle turn, or go off in a completely different direction. These particular vehicles, whatever they were, appeared to be functioning more in a mode of observation than actual weapons deployment. From the people that I've spoken to, principally the people that I spoke to as witnesses were people who were functioning as Marines on board the ships that were actually in the Gulf. Generally, they were people who were on the deck of the ship late at night, watching the surrounding waters for terrorists or, sure, you know something similar to an Iraqi SEAL team trying to sneak on the ship to sabotage.
@@ -647,7 +647,7 @@ Well, according to one scientist who I've spoken with, who seems to know a lot a
 Right.
 
 [01:24:09] Mark McCandlish:  
-It may be possible to lift as much as a thousand pounds and do it very quickly.
+It may be possible to lift as much as 1,000 pounds and do it very quickly.
 
 [01:24:15] Art Bell:  
 Straight up and out.
@@ -1070,7 +1070,7 @@ Right.
 That's not too far from Beale Air Force Base, isn't it?
 
 [02:13:06] Caller 6 (Kurt):  
-I was just going to comment on that. I overlook Beale Air Force Base. I'm approximately ten miles from it. It's probably about five air miles. And noticed all kinds of weird crafts throughout the years. I've lived here for almost 25 years. I've followed the SR-71, the stealth bomber, and so forth. And last night, I happened to see this last night that that shot across the sky stopped somewhat in the vicinity of Beale Air Force Base and then took off like a bat out of hell again.
+I was just going to comment on that. I overlook Beale Air Force Base. I'm approximately 10 miles from it. It's probably about five air miles. And noticed all kinds of weird crafts throughout the years. I've lived here for almost 25 years. I've followed the SR-71, the stealth bomber, and so forth. And last night, I happened to see this last night that that shot across the sky stopped somewhat in the vicinity of Beale Air Force Base and then took off like a bat out of hell again.
 
 [02:13:40] Mark McCandlish:  
 What direction was it traveling in when it came in, and what direction was it traveling in when it left?
@@ -1445,7 +1445,7 @@ Calling from Spokane.
 Yes, sir. KGA.
 
 [02:36:50] Caller 12:  
-In 1908, in Tunguska, there was a explosion that destroyed a thousand square miles. I wanted to know if you thought possibly that could have been Tesla experimenting with his version of this EMP thing.
+In 1908, in Tunguska, there was a explosion that destroyed 1,000 square miles. I wanted to know if you thought possibly that could have been Tesla experimenting with his version of this EMP thing.
 
 [02:37:06] Mark McCandlish:  
 Well, as it turns out, there is actually a there was an episode of the program called Sightings, which dealt with that particular subject, and I think they made a pretty good argument for the idea that Tesla had began to lose funding for this power transmission system that he was building at Wardenclyffe, and although it didn't look as though he was going to be able to build it, he was hoping to find investors by making a demonstration of the system. And it is believed that he was trying to transmit a pulse of energy to, I believe it was Admiral Byrd, who was journeying to the North Pole at the time, hoping that this would somehow be witnessed by the expedition. But that the speculation in the article that I've read concerning this and the program that was aired on television suggests that Tesla had his coordinates off, and that this pulse of energy actually came out of hyperspace over Tunguska and basically unleashed all the electrical energy that he'd pumped into it. Now, I have no idea whether it's true or not. I'm not even sure whether it would have been possible. But if you look at this in the same way as that earthquake machine that I described earlier, where you send out a pulse in this case of electricity, and you find that resonant frequency of the earth itself, and then you pick a nodal point somewhere on it, like plucking a particular part of a guitar string, and you hit a particular frequency, you may in fact be able to get physical results at a distant location, and that may have been what happened. But I honestly couldn't tell you. I don't know.
@@ -1487,7 +1487,7 @@ Well, well, it is true that if a photon strikes certain materials, that it will 
 Well, it's because of the inertial field, you see, that they can interact with each other. It is because of the mass that the brute force mass particles have, that the lighter particles, such as photons, have, that make it possible for them to interact with each other, like two particles having mass and their inertial field forming a gravitational field between them.
 
 [02:40:52] Mark McCandlish:  
-Now, one of the things that I notice that Tom Bearden has said in some of his papers is that a photon is basically just an electron that has, as he calls it, ortho-rotated out of this reference frame or this dimension by ninety degrees. Now, I'm not sure if that helps to answer part of your question, but it may suggest that a photon is actually an electron that's sort of hovering on the fringe of this dimension before passing into hyperspace.
+Now, one of the things that I notice that Tom Bearden has said in some of his papers is that a photon is basically just an electron that has, as he calls it, ortho-rotated out of this reference frame or this dimension by 90 degrees. Now, I'm not sure if that helps to answer part of your question, but it may suggest that a photon is actually an electron that's sort of hovering on the fringe of this dimension before passing into hyperspace.
 
 [02:41:20] Art Bell:  
 All right, West of the Rockies, you're on the air with Mark McCandlish. Good morning.

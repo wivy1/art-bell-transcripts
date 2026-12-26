@@ -488,7 +488,7 @@ Right.
 I'll go take another look tomorrow.
 
 [00:42:54] Art Bell:  
-All right. The reason I say this is because I was sent the original thirty-five millimeter photograph. I scanned that in myself.
+All right. The reason I say this is because I was sent the original 35 millimeter photograph. I scanned that in myself.
 
 [00:43:01] Kevin Randle:  
 Well, but what I'm saying is it's so easy to even create a negative in today's environment. Yes. That that it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.
@@ -1485,7 +1485,7 @@ Well, if you look at what conventional science says about the Big Bang, it it se
 And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
 
 [02:04:40] Art Bell:  
-Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that fifteen billion light year mark.
+Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.
 
 [02:04:54] Kevin Randle:  
 And let's say we could see beyond that to to twenty billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.

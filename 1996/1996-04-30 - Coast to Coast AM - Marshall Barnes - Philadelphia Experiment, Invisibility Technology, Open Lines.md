@@ -1165,7 +1165,7 @@ Totally. While
 He was hang gliding?
 
 [01:32:31] Caller 14:  
-Yeah, he was no more than ten feet away from me, and I couldn't find him. And the these men showed up a few minutes later. Are you still with me?
+Yeah, he was no more than 10 feet away from me, and I couldn't find him. And the these men showed up a few minutes later. Are you still with me?
 
 [01:32:43] Art Bell:  
 Well, more or less.

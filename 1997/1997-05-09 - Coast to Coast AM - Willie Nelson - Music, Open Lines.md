@@ -406,7 +406,7 @@ Yeah,
 And I figure you do did too.
 
 [00:32:34] Willie Nelson:  
-Yeah, I did too. And I didn't start out, you know, trying to kid myself into thinking that I could do this different than anybody else has ever done it. I mean, if when you're trying to balance a job on the road and a home a thousand miles away, you're going to have some problems.
+Yeah, I did too. And I didn't start out, you know, trying to kid myself into thinking that I could do this different than anybody else has ever done it. I mean, if when you're trying to balance a job on the road and a home 1,000 miles away, you're going to have some problems.
 
 [00:32:52] Art Bell:  
 Are you married now?

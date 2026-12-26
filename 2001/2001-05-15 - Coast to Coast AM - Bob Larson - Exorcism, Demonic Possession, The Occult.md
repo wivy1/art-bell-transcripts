@@ -1703,7 +1703,7 @@ Is it all? I've often wondered though, is it all part of a long-term evolutionar
 Look what they're finding half a mile below the ocean near Cuba. All right, it's amazing. Now think about it for a moment. Maybe that means that there was another civilization on this Earth at one time, and we're just now discovering the remnants of it. People have frequently said, "Oh, that couldn't be." If there was another civilization, you know, where are the roads? Where are the buildings? Guess what? Maybe we just found some. Yeah. So it may be that humans, or that excuse me, life comes and goes.
 
 [02:22:30] Caller 9 (Kevin):  
-Yeah, and to be that deep, it must have been there quite a while ago. Because the oceans 12,000 years ago were a hundred feet lower.
+Yeah, and to be that deep, it must have been there quite a while ago. Because the oceans 12,000 years ago were 100 feet lower.
 
 [02:22:41] Art Bell:  
 Hear, hear.

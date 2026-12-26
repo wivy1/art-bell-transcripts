@@ -1947,7 +1947,7 @@ And it's all in a balance, you see, underground.
 Well, listen, I sincerely do appreciate your call. I wish you luck on your fault line. It looks like you're going to get plenty of warning because it's going to happen out here west, out west first.
 
 [01:46:28] Caller 22:  
-Well, I just hope it doesn't. Well, supposed to change the course of the Great Lakes. They're supposed to empty into the Gulf of Mexico. The only way I can figure that would happen would be if the Great Lakes meet the Ohio River, which is possible. There's about a thirty-mile span.
+Well, I just hope it doesn't. Well, supposed to change the course of the Great Lakes. They're supposed to empty into the Gulf of Mexico. The only way I can figure that would happen would be if the Great Lakes meet the Ohio River, which is possible. There's about a 30-mile span.
 
 [01:46:47] Art Bell:  
 That wouldn't be good.

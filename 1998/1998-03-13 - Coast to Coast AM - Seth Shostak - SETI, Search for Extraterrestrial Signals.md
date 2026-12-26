@@ -47,7 +47,7 @@ Well, that's certainly true. Unfortunately, AM radio, for example, it's good for
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
 
 [00:07:16] Seth Shostak:  
-That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's a hundred miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of a thousand nearby stars.
+That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of a thousand nearby stars.
 
 [00:07:42] Art Bell:  
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
@@ -77,13 +77,13 @@ You bet.
 Good, good, good. And so as we pulled away until finally, entire galaxies were just all kinds of things were going by, and then of course there was dead silence. Yeah. Ah, is that realistic?
 
 [00:09:37] Seth Shostak:  
-Well, it is. I mean, there's sort of a an expanding ball of information about us, which that film was, I guess, trying to portray, showing this cacophony of FM music and early TV broadcasts and so forth going out into space. But if you go out beyond, you know, roughly fifty light years, there's nothing more because it's only been in the last 50 years
+Well, it is. I mean, there's sort of a an expanding ball of information about us, which that film was, I guess, trying to portray, showing this cacophony of FM music and early TV broadcasts and so forth going out into space. But if you go out beyond, you know, roughly 50 light years, there's nothing more because it's only been in the last 50 years
 
 [00:09:59] Art Bell:  
 That we've been broadcasting.
 
 [00:10:01] Seth Shostak:  
-That we've been broadcasting with really powerful high frequency transmitters. I mean, there has been radio for a hundred years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than fifty light years away, of course they won't know we're here.
+That we've been broadcasting with really powerful high frequency transmitters. I mean, there has been radio for a hundred years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
 
 [00:10:23] Art Bell:  
 Actually, let's assume they're fifty light years out. That means at 50 light years, the first signals from Earth are just arriving. If I've got this correct,
@@ -95,7 +95,7 @@ That's correct.
 All right. So if they wanted to answer us, their signal back to us, assuming they could generate one, would not yet arrive for another 50 years?
 
 [00:10:43] Seth Shostak:  
-Also correct. Now take the case where they're only twenty five light years away. After all, there are stars that close.
+Also correct. Now take the case where they're only 25 light years away. After all, there are stars that close.
 
 [00:10:50] Art Bell:  
 Sure.
@@ -116,7 +116,7 @@ Was false.
 In fact, if we had a real detection, you and I wouldn't be on the phone now, Art. I'd be on the Côte d'Azur, and you know my picture would be on the cover of the Rolling Stone, or my boss's picture would be on the cover of the Rolling Stone. I mean, everybody would know about it.
 
 [00:11:38] Art Bell:  
-Well, we have yet to discuss that aspect of your work. I have certain questions about that, but let's stick with sort of you know the whole concept before we get down to the specifics. So, fifty light years, we're out about that far right now. It is reasonable that there could be life. Why do we presume? Is it reasonable, Seth, to presume that any intelligent species that would have evolved somewhere else would evolve eventually using the RF spectrum, radio, television, something?
+Well, we have yet to discuss that aspect of your work. I have certain questions about that, but let's stick with sort of you know the whole concept before we get down to the specifics. So, 50 light years, we're out about that far right now. It is reasonable that there could be life. Why do we presume? Is it reasonable, Seth, to presume that any intelligent species that would have evolved somewhere else would evolve eventually using the RF spectrum, radio, television, something?
 
 [00:12:18] Seth Shostak:  
 Well, that's really a good question. I mean, that depends on well, in the end, it depends on physics. We use radio not simply because we have the technology, as they like to say on TV, but because it's a cheap way to send bits to send information from one part of the universe to the other. And in fact, there don't seem to be any other ways of doing it that are more efficient. But of course, we might be missing some physics. I mean, that's always possible. Maybe the aliens have physics that we don't know about, and radio looks kind of archaic to them.
@@ -416,7 +416,7 @@ Well, you can look at it this way. I mean, it depends on you know which of these
 That's right.
 
 [00:29:06] Seth Shostak:  
-Where on the dial you're listening, because it also depends on the frequency and so forth. But typically, the system we're using now, for example, that that antenna is looking at a. It sort of has a target area, if you will, on the sky that's something like a quarter of the full moon, if you will. You can picture that. That's for the listeners. That's like taking a dime, having somebody hold a dime fifteen feet away from you, and see how much of the sky that that covers. Another way to look at it, it's sort of like looking at the sky through a cocktail straw, if you will. Now you can imagine if you're pointing that at a nearby star. Of course, you know you'd be sensitive to any signals coming from the star. But nobody expects ET to be on a star. Of course, it's a little toasty.
+Where on the dial you're listening, because it also depends on the frequency and so forth. But typically, the system we're using now, for example, that that antenna is looking at a. It sort of has a target area, if you will, on the sky that's something like a quarter of the full moon, if you will. You can picture that. That's for the listeners. That's like taking a dime, having somebody hold a dime 15 feet away from you, and see how much of the sky that that covers. Another way to look at it, it's sort of like looking at the sky through a cocktail straw, if you will. Now you can imagine if you're pointing that at a nearby star. Of course, you know you'd be sensitive to any signals coming from the star. But nobody expects ET to be on a star. Of course, it's a little toasty.
 
 [00:29:47] Art Bell:  
 Let me try another approach. Quasars emit very powerful radio signals, right?
@@ -665,7 +665,7 @@ That's correct.
 Now, there are rumors all the time about SETI, and you will occasionally hear, "Oh, SETI's had a big hit," or "SETI's had a hit." And in fact, SETI has had hits, hasn't it?
 
 [00:48:34] Seth Shostak:  
-Well, we've had signals that have looked interesting for a while, that's for sure. And in fact, I think the most dramatic of those was less than a year ago. Now was last June, late in June, and we were observing using the telescope in Green Bank, in West Virginia, and a signal came in that was looking good to the system. In other words, it was passing all these sort of automated tests that are designed to throw out the interference that we get so often. Unfortunately, our second antenna down in Georgia was not working that day. There were some mechanical problems, and that would have saved us a little bit of, well, heightened blood pressure anyhow. But it was interesting to see what happened because it took 24 hours to find out that this was in fact the SOHO satellite. Now, SOHO satellite is a European research satellite designed to study the sun, and it's a million miles from where you're sitting in the direction of the sun.
+Well, we've had signals that have looked interesting for a while, that's for sure. And in fact, I think the most dramatic of those was less than a year ago. Now was last June, late in June, and we were observing using the telescope in Green Bank, in West Virginia, and a signal came in that was looking good to the system. In other words, it was passing all these sort of automated tests that are designed to throw out the interference that we get so often. Unfortunately, our second antenna down in Georgia was not working that day. There were some mechanical problems, and that would have saved us a little bit of, well, heightened blood pressure anyhow. But it was interesting to see what happened because it took 24 hours to find out that this was in fact the SOHO satellite. Now, SOHO satellite is a European research satellite designed to study the sun, and it's 1 million miles from where you're sitting in the direction of the sun.
 
 [00:49:24] Art Bell:  
 So, in other words, you knew that it was not a geosynchronous satellite.
@@ -719,7 +719,7 @@ Okay, because you know that builds up sensitivity, but then you lose all the sho
 Right.
 
 [00:51:26] Seth Shostak:  
-So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is a million miles away, has a ten-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
+So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is a million miles away, has a 10-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
 
 [00:51:42] Art Bell:  
 What were you reading? A data stream coming from it?
@@ -899,7 +899,7 @@ Well, I would. Yeah. Now it's true that you know something like half of the Amer
 That's right.
 
 [01:03:48] Seth Shostak:  
-And in that case, you know, we're kind of barking up the wrong tree, looking for them a hundred light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a 1% chance that they were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on. And by the way, he's not. So
+And in that case, you know, we're kind of barking up the wrong tree, looking for them 100 light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a 1% chance that they were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on. And by the way, he's not. So
 
 [01:04:39] Art Bell:  
 Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. SETI is the topic.
@@ -1478,7 +1478,7 @@ You did. Okay. Did we implant put some kind of data there where to have the ETs 
 Oh, that's an interesting question. In that data, was there any suggested contact frequency? If there wasn't, why not?
 
 [01:43:21] Seth Shostak:  
-Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about six billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about seventy thousand years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at one point four gigahertz, just the frequency that Art named earlier in the program.
+Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about 6 billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about seventy thousand years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at one point four gigahertz, just the frequency that Art named earlier in the program.
 
 [01:44:00] Art Bell:  
 One point four.
@@ -1871,7 +1871,7 @@ There's a lot of noise, and the TV signals, you know, go on and off. The station
 Why M13? They must have had some great, interesting suspicion about M13 as a prime candidate.
 
 [02:14:05] Seth Shostak:  
-Well, I suspect it was more just the fact that M13 has a lot of stars in it, and it was easily the Arecibo telescope could point at it. It has about a third of a million stars in it, but it's darn far away. It's about twenty one thousand light years away, and you know just for comparison, that's what is that? That's
+Well, I suspect it was more just the fact that M13 has a lot of stars in it, and it was easily the Arecibo telescope could point at it. It has about a third of a million stars in it, but it's darn far away. It's about 21,000 light years away, and you know just for comparison, that's what is that? That's
 
 [02:14:26] Art Bell:  
 How long ago did we send it?

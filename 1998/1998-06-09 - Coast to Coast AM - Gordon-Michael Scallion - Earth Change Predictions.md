@@ -20,7 +20,7 @@ Began in '79. At that time, my vocation was a video consultant. Was involved in 
 Very technical. You're a ham as I am, so always been technical, I guess.
 
 [00:00:43] Gordon-Michael Scallion:  
-Yeah, at started the age of you know seven or eight, built my first crystal radio and ham radio license at ten and so forth. So everything was too much of a linear world for me. Then in '79, I was living on a sailboat at that time. Did a couple years and decided to live aboard a thirty-foot boat.
+Yeah, at started the age of you know seven or eight, built my first crystal radio and ham radio license at ten and so forth. So everything was too much of a linear world for me. Then in '79, I was living on a sailboat at that time. Did a couple years and decided to live aboard a 30-foot boat.
 
 [00:01:05] Art Bell:  
 Living aboard a sailboat full time.
@@ -622,7 +622,7 @@ We still have to live it one day at a time, too.
 Absolutely, and the thing that we carry with us each day is our own spiritual essence, and that's the place to put the energy is into how you can work with your family, work with your community, be the best you can, and realize that each every person came in with a gift, and whatever that gift is, you need to use it.
 
 [01:32:42] Art Bell:  
-Ultimately, if all these changes occur, where I am located, I'm about twenty miles from Death Valley. Tell you something interesting, Gordon. We haven't had a summer yet. Death Valley, as you know, during summer, should be rising to. We should be way over a hundred right now. We've been. We've had a lot of days where we don't break seventy, and we're still not. It might be crawling just above that now, but we haven't had summer yet. Something's really strange out here, and I'm wondering about my own little area. Selfishly asking, when all these changes occur, what does my area look like?
+Ultimately, if all these changes occur, where I am located, I'm about 20 miles from Death Valley. Tell you something interesting, Gordon. We haven't had a summer yet. Death Valley, as you know, during summer, should be rising to. We should be way over a hundred right now. We've been. We've had a lot of days where we don't break seventy, and we're still not. It might be crawling just above that now, but we haven't had summer yet. Something's really strange out here, and I'm wondering about my own little area. Selfishly asking, when all these changes occur, what does my area look like?
 
 [01:35:14] Gordon-Michael Scallion:  
 I think I told you during a break in our last time we were on the air that I actually had a vision while we were talking, and I asked to talk to you during the break because I thought it was confidential, and I figured only and you unselfishly shared it with the audience. That was what I saw initially. You and your network, your radio network, giving people a lot of support and hope, and the kind of thing that ham radio operators do during disasters. We both have done. That's how you're doing it on a very large scale. But eventually, I saw you out of there. I saw you were in the middle of the country, but initially you stayed until about the last minute, as long as you could.

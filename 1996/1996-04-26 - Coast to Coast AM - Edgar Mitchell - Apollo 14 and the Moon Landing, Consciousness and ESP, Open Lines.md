@@ -2571,7 +2571,7 @@ I forgot how to convert it, but it's let me just figure for a minute.
 Mach many.
 
 [03:29:59] Edgar Mitchell:  
-Not many. Thirty-six thousand six hundred feet per second.
+Not many. 36,600 feet per second.
 
 [03:30:02] Art Bell:  
 Oh brother. Well, what kind of temperatures during reentry are reached?

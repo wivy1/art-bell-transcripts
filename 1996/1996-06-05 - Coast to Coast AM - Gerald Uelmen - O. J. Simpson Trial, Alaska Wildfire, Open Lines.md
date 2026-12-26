@@ -2547,7 +2547,7 @@ Oh yes, definitely. I heard someone speaking earlier about it jumping across the
 That's horrible. That's really frightening.
 
 [02:53:30] Caller 39 (Carl):  
-We're up to this morning when we left to go on our day trip. It was about 11,000 acres involved. When we got back tonight, it was up to as far as I heard on the radio, thirty-five thousand acres or more.
+We're up to this morning when we left to go on our day trip. It was about 11,000 acres involved. When we got back tonight, it was up to as far as I heard on the radio, 35,000 acres or more.
 
 [02:53:46] Art Bell:  
 All right, it's a break. I've got to go. I thank you, my friend. Okay,
@@ -3243,7 +3243,7 @@ And I haven't heard anybody mention that last Saturday in Dallas.
 Yes.
 
 [03:21:48] Caller 49 (Anne):  
-The winds were a hundred miles an hour. I have a very good friend who lives in Kerrville, and she said the winds had never been bad in Kerrville, Texas, and they have a farm that they farm organic food on, and she said the winds are so bad, and that that is what is drawing the
+The winds were 100 miles an hour. I have a very good friend who lives in Kerrville, and she said the winds had never been bad in Kerrville, Texas, and they have a farm that they farm organic food on, and she said the winds are so bad, and that that is what is drawing the
 
 [03:22:07] Art Bell:  
 I'm going to get Major Dames on the on for a full interview here, probably in the next few days. I don't know. I've got to give them. Maybe I'll give them a call today. But you want to talk wind? You want to hear something scary? You wait till you hear Major Dames.

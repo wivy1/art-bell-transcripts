@@ -745,7 +745,7 @@ Yes.
 All of that is available.
 
 [01:17:07] Art Bell:  
-And you can travel also in this physical world. In other words, you can go to your living room. You can go to your friend's living room a hundred miles away.
+And you can travel also in this physical world. In other words, you can go to your living room. You can go to your friend's living room 100 miles away.
 
 [01:17:17] Albert Taylor:  
 Right.

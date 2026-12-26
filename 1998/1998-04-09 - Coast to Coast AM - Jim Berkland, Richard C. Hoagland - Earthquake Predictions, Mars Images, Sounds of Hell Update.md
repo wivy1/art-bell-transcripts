@@ -1571,13 +1571,13 @@ I know he does. East of the Rockies, you're on the air with a
 Question for Jim in regards to his predictions for an earthquake. My question is, how is that going to affect as far as like tidal surges and tidal waves along coastal areas?
 
 [01:50:58] Jim Berkland:  
-Well, any large earthquake on the floor of the sea that has mainly up and down motion is capable. The Andreas can't produce a tidal wave because it's sideways. It's something like if you play by the edge and just pull it out, no problem. If you pick it up and move it straight up, full face, it's going to flood out and you sink. So that same thing happens on the floor of the ocean. The in eighteen 1964 with the Alaskan quake, forty seven feet of differential motion of the islands were changed. So along California, our main concern about tsunamis are from South America and from Alaska.
+Well, any large earthquake on the floor of the sea that has mainly up and down motion is capable. The Andreas can't produce a tidal wave because it's sideways. It's something like if you play by the edge and just pull it out, no problem. If you pick it up and move it straight up, full face, it's going to flood out and you sink. So that same thing happens on the floor of the ocean. The in eighteen 1964 with the Alaskan quake, 47 feet of differential motion of the islands were changed. So along California, our main concern about tsunamis are from South America and from Alaska.
 
 [01:51:41] Art Bell:  
 I saw a special on tsunamis that scared the hell out of me, and they covered and they had some tsunamis that literally took everything down to the ground.
 
 [01:51:57] Jim Berkland:  
-Some thirty foot waves came into Hilo for people. The thing is, it doesn't isn't just one wave. It's often in a series of waves, one of which may be larger than the others. If you're near the seashore and it suddenly withdraws and you see fish flopping, get the heck out of there. Head for high like high ground.
+Some 30 foot waves came into Hilo for people. The thing is, it doesn't isn't just one wave. It's often in a series of waves, one of which may be larger than the others. If you're near the seashore and it suddenly withdraws and you see fish flopping, get the heck out of there. Head for high like high ground.
 
 [01:52:12] Art Bell:  
 Well, I hear you. Listen, we're coming toward the end of this. I want to do an hour is allow you. I mean, it really is an incredibly generous offer to send people a free copy of your newsletter. Certainly give them the address again. If you send a self addressed stamped envelope, that means put the stamp on it, folks.

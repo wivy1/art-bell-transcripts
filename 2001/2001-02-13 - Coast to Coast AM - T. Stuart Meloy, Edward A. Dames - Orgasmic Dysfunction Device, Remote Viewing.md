@@ -1283,7 +1283,7 @@ That's another story. When I want to intervention.
 Yeah, let's get to the intervention.
 
 [01:40:02] Ed Dames:  
-The Navy was very was flummoxed because a lot some of the missiles, some of their submarine launched missile tests were failing again and again. Missile was coming up out was working fine out of the submarine, but the tests weren't going well. After that, thousand feet out of the tube, the missile punches breaks the surface of the water, and then about a thousand feet later, has some real problems. Every time, well, that's not all that was there in out of the water. This tube, this missile, there was a glowing object. Many, many times for about oh upwards of a half a second, there was a glowing object that sometimes satellites would pick up during these missile tests, U.S. tests.
+The Navy was very was flummoxed because a lot some of the missiles, some of their submarine launched missile tests were failing again and again. Missile was coming up out was working fine out of the submarine, but the tests weren't going well. After that, thousand feet out of the tube, the missile punches breaks the surface of the water, and then about 1,000 feet later, has some real problems. Every time, well, that's not all that was there in out of the water. This tube, this missile, there was a glowing object. Many, many times for about oh upwards of a half a second, there was a glowing object that sometimes satellites would pick up during these missile tests, U.S. tests.
 
 [01:40:50] Art Bell:  
 You're kidding.

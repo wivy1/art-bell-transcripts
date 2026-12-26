@@ -641,7 +641,7 @@ They angled in towards the base again, about 70 miles an hour or so, and he said
 I thought it was a stovepipe too.
 
 [01:05:05] Peter Davenport:  
-And he described to me in great animation the Hobson's choice that he felt he was faced with: does he bail out of his cherished high-speed Russian hydrofoil, seventy miles an hour, with the hydrofoils just inches below him, that looks something like Paul Bunyan's straight razor, or does he take his chances with that stovepipe? And they quickly turned away from the Bangor submarine base. That story, however, came to mind when that young marine was talking. I cannot believe that that facility is not protected against every threat that they can possibly imagine.
+And he described to me in great animation the Hobson's choice that he felt he was faced with: does he bail out of his cherished high-speed Russian hydrofoil, 70 miles an hour, with the hydrofoils just inches below him, that looks something like Paul Bunyan's straight razor, or does he take his chances with that stovepipe? And they quickly turned away from the Bangor submarine base. That story, however, came to mind when that young marine was talking. I cannot believe that that facility is not protected against every threat that they can possibly imagine.
 
 [01:05:43] Art Bell:  
 I'm sure it is, but what he was pointing out was that there is so much commercial air traffic that, in essence, he was- he wasn't really saying there was no defense. He was saying that they just put up with people flying over it, or near it, or within eyesight of it all the time.

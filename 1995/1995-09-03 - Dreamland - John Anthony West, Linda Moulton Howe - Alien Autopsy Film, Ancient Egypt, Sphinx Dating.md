@@ -93,7 +93,7 @@ Yes, I think so, and I think that things are going to continue to unravel and un
 Yes.
 
 [00:11:47] Linda Moulton Howe:  
-And right now, more and more information seems to be supporting that there's something highly unusual about this film, and what none of us know is, what exactly is this humanoid? Which crash did it come from? The cameraman himself, in his own statement sent to Santilli, says that he was taken to a site ten miles southwest of Socorro, between Socorro and Magdalena, not at the Corona Roswell crash site. This is not saying that there's not a Corona-Roswell site. What this is implying is more than one crash, more than one collection of bodies. And my guess is, or - that over the next 12 months, at some point, more footage is going to be released, possibly of a completely different type of alien. We may be in the beginning of the cracking of finally the cracking on this crash and retrieval stuff. But what is so odd to all of us is the first humanoid out in television and everything else has six fingers and six toes, and it doesn't match any of the other descriptions in government documents.
+And right now, more and more information seems to be supporting that there's something highly unusual about this film, and what none of us know is, what exactly is this humanoid? Which crash did it come from? The cameraman himself, in his own statement sent to Santilli, says that he was taken to a site 10 miles southwest of Socorro, between Socorro and Magdalena, not at the Corona Roswell crash site. This is not saying that there's not a Corona-Roswell site. What this is implying is more than one crash, more than one collection of bodies. And my guess is, or - that over the next 12 months, at some point, more footage is going to be released, possibly of a completely different type of alien. We may be in the beginning of the cracking of finally the cracking on this crash and retrieval stuff. But what is so odd to all of us is the first humanoid out in television and everything else has six fingers and six toes, and it doesn't match any of the other descriptions in government documents.
 
 [00:12:54] Art Bell:  
 Indeed, odd. All right, Linda, I've got to go, but I assume next week it will be from Italy. Is that correct?
@@ -200,7 +200,7 @@ Hello.
 Hi, John. Give us a little primer. Those of us who don't know a lot about it, what is the Sphinx?
 
 [00:25:08] John Anthony West:  
-Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, sixty-six feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
+Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, 66 feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
 
 [00:25:48] Art Bell:  
 What do you lean toward?

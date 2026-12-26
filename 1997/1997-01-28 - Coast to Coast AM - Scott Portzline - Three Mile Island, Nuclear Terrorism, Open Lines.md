@@ -608,7 +608,7 @@ Was Governor Thornburgh in Harrisburg on the day that the catastrophe occurred?
 I can't recall if he was here, but he definitely ordered a meeting with the GPU executives and NRC within the first 48 hours. So I'm fairly certain-
 
 [01:04:52] Caller 1:  
-Oh, within the first 48 hours. See, my hometown is a hundred miles due north of Harrisburg.
+Oh, within the first 48 hours. See, my hometown is 100 miles due north of Harrisburg.
 
 [01:04:58] Scott Portzline:  
 Scranton? Wilkes-Barre?
@@ -674,7 +674,7 @@ That's the only thing that you can do to protect yourself besides running away f
 Very strange. All right, first time caller line. You're on the air with Scott Portzline. Hi.
 
 [01:08:10] Caller 3:  
-Hi. I'm calling from North Virginia. Thank you, Art, for having Scott on, I lived in the twenty mile radius of Three Mile Island when it had when its occurrence was our experience, and I wanted to mention that we left the area and got to Springfield, Virginia, in the D.C. area, and felt relieved that we had gotten there, only to learn we would have needed to be beyond Atlanta to have been safe had the worst scenario been the case. So the reports about Maine sound quite believable to my ear, and and I hope that everyone who might be tempted to be critical of this gentleman and his courageous efforts to let the American people know what indeed the realities are. I hope that somehow, perhaps through your wonderful, wonderful office of art, we might know how we can address this nationwide. Something in the future that we might be able to do and have the impetus through your program, even.
+Hi. I'm calling from North Virginia. Thank you, Art, for having Scott on, I lived in the 20 mile radius of Three Mile Island when it had when its occurrence was our experience, and I wanted to mention that we left the area and got to Springfield, Virginia, in the D.C. area, and felt relieved that we had gotten there, only to learn we would have needed to be beyond Atlanta to have been safe had the worst scenario been the case. So the reports about Maine sound quite believable to my ear, and and I hope that everyone who might be tempted to be critical of this gentleman and his courageous efforts to let the American people know what indeed the realities are. I hope that somehow, perhaps through your wonderful, wonderful office of art, we might know how we can address this nationwide. Something in the future that we might be able to do and have the impetus through your program, even.
 
 [01:09:18] Art Bell:  
 Well, I guess that's what we're doing right now, and it's going to frighten a lot of people. I don't want to frighten people unnecessarily, but on the other hand, I'd rather be talking about this now than after something awful happens.

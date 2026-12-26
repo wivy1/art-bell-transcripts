@@ -680,7 +680,7 @@ And that's how the Hubble Space Telescope detected and confirmed the presence of
 That they know. That's not very far, is it?
 
 [00:52:32] Michio Kaku:  
-Yeah, it's not very far. No, the Milky Way galaxy is a hundred thousand light years across. This is just like 1%, 1% the distance across from the Milky Way, right? So if I had a gigantic pizza that's like 3 feet across,
+Yeah, it's not very far. No, the Milky Way galaxy is 100,000 light years across. This is just like 1%, 1% the distance across from the Milky Way, right? So if I had a gigantic pizza that's like 3 feet across,
 
 [00:52:45] Art Bell:  
 Yes,
@@ -730,7 +730,7 @@ And
 That's what. And if I start a computer without the proper processor, they say divide by zero error.
 
 [00:55:03] Michio Kaku:  
-Right. However, we physicists believe that it's not quite division by zero. These black holes spin. They spin quite rapidly. We clocked one of them at a million miles an hour. NGC 4258. And if they spin that rapidly, they don't really collapse to a dot. That's the old picture. They collapse to a ring. And if this ring is rotating rapidly enough, centrifugal force will keep it from collapsing totally.
+Right. However, we physicists believe that it's not quite division by zero. These black holes spin. They spin quite rapidly. We clocked one of them at 1 million miles an hour. NGC 4258. And if they spin that rapidly, they don't really collapse to a dot. That's the old picture. They collapse to a ring. And if this ring is rotating rapidly enough, centrifugal force will keep it from collapsing totally.
 
 [00:55:31] Art Bell:  
 So it's not quite zero,

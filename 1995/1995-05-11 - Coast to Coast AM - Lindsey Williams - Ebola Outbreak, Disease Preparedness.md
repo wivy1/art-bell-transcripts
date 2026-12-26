@@ -699,7 +699,7 @@ Number one, take responsibility for my own health. If I don't, nobody else is go
 
 Number two, eat foods in their most natural state. That is, right as God made them. Go to the health food store and get organic vegetables. There is organic meat now produced by a leading company in Colorado, guaranteed never having any hormones, never given a shot of any kind of antibiotic. You can buy those in good health food stores where you are. Eat them; they're cheaper than the doctor.
 
-Number three, exercise. It has been known for years that disease cannot live in an oxygen environment. So get oxygen into that body. Even if you have to drive ten miles outside of the city's fog in order to breathe in good air while you're jogging, get that exercise.
+Number three, exercise. It has been known for years that disease cannot live in an oxygen environment. So get oxygen into that body. Even if you have to drive 10 miles outside of the city's fog in order to breathe in good air while you're jogging, get that exercise.
 
 Number four, learn the facts. There's no way a person's going to protect themselves unless they listen to a program like yours, Art, where you allow somebody to tell the facts and be honest with people. Ye shall know the truth, and the truth, the Bible says, ye shall know that the truth, and the truth shall keep you awake at night. To the contrary, ye shall know the truth, and the truth will scare you to death. No, that's not right either. Ye shall know the truth, and the truth shall make you free. Someone said to me the other day, "Doesn't it scare you to death to know what you know?"
 

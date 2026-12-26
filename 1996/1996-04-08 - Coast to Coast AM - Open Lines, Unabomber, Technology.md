@@ -2197,7 +2197,7 @@ We don't really know what'll happen.
 They're going to just do this on a small scale. Have they done it in any kind of a simulated situation?
 
 [02:12:36] Art Bell:  
-They've done it on a very small scale. The scale is going to get much larger, and they're going to eventually be running power levels approaching a hundred billion watts, and that's when they think that things like the weather will be affected. Human beings may be affected. That sort of thing.
+They've done it on a very small scale. The scale is going to get much larger, and they're going to eventually be running power levels approaching 100 billion watts, and that's when they think that things like the weather will be affected. Human beings may be affected. That sort of thing.
 
 [02:12:56] Caller 28:  
 That sounds kind of strange, huh?

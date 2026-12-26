@@ -2014,7 +2014,7 @@ No.
 No, and they clearly stated that I think tonight when they were on the air, they have found a comet. We think we know, and they agree with NASA with regard to what we think we know about its direction. Now it would miss Earth by a very great margin, 77 million miles. What they disagree with NASA on is what a comet is, A, and B, what effect it will have when it passes at the closest point to the sun. That's what they're saying.
 
 [02:57:09] Caller 7 (Brad):  
-Oh, well, the reason that I am asking is because I have a ten-inch reflector, Meade optics, and it's fairly good. And on the fourth, and again on the eighth, when it was clear out here, I was seeing something just below the orb of Mars. First on one side and then on the other, because of Mars' motion. However, the question has to do with: Are we talking about in that general direction? This is approximately 11 p.m. my time. It would have been probably about one o'clock your time over there.
+Oh, well, the reason that I am asking is because I have a 10-inch reflector, Meade optics, and it's fairly good. And on the fourth, and again on the eighth, when it was clear out here, I was seeing something just below the orb of Mars. First on one side and then on the other, because of Mars' motion. However, the question has to do with: Are we talking about in that general direction? This is approximately 11 p.m. my time. It would have been probably about one o'clock your time over there.
 
 [02:57:57] Art Bell:  
 Okay, Stewart.

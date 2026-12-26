@@ -1541,7 +1541,7 @@ Oh yes.
 Well, that's implicit in this quote message, and again, it's just a model. So with that in the back of my mind, I'm looking at this prediction for the perihelion passage, the closest approach around the sun by the comet, by Hale and Bopp themselves in their book, which they published about a year ago, right?
 
 [01:59:22] Richard C. Hoagland:  
-And they said at that time, based on the computer models and the observations, which were necessarily tentative, all right, that perihelion, the closest flyby of the sun of the comet at right angles to the Earth's orbit, ninety degrees, would occur at about three thirty Greenwich time on the first of April.
+And they said at that time, based on the computer models and the observations, which were necessarily tentative, all right, that perihelion, the closest flyby of the sun of the comet at right angles to the Earth's orbit, 90 degrees, would occur at about three thirty Greenwich time on the first of April.
 
 [01:59:40] Art Bell:  
 Right. So,

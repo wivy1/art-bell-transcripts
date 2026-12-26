@@ -116,7 +116,7 @@ A very big explosion in space.
 Where?
 
 [00:27:36] Caller 1:  
-More than one billion light years out.
+More than 1 billion light years out.
 
 [00:27:41] Caller 1:  
 And we're experiencing a very high neutrino intensity. yesterday and today.

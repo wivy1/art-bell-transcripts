@@ -1304,7 +1304,7 @@ Now, there's just too much evidence of an unseen world, another realm overlappin
 Okay, you may not have heard this, but he brought somebody, I guess, at the advice of the church or from the church, who exorcised one spirit, and then he got two spirits.
 
 [01:15:09] Katia Romanoff:  
-Right. the The exorcism must must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on twenty acres of timbered land.
+Right. the The exorcism must must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on 20 acres of timbered land.
 
 [01:15:36] Art Bell:  
 Yes.
