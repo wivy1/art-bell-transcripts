@@ -1103,7 +1103,7 @@ Well, yeah, I was also in the Forrestal, and we had like you know there was a bi
 I recall.
 
 [01:01:27] Caller 13:  
-And but the thing was is that we closed the door, and after looking around, and then it was like, oh, I don't know, twenty, thirty minutes later, the you know knocking came back, and you know we started, you know, it's like calling out, knocking off you guys, and it just kept on going.
+And but the thing was is that we closed the door, and after looking around, and then it was like, oh, I don't know, 20, 30 minutes later, the you know knocking came back, and you know we started, you know, it's like calling out, knocking off you guys, and it just kept on going.
 
 [01:01:45] Art Bell:  
 Of course.

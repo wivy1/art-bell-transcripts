@@ -1317,7 +1317,7 @@ But basically, the techniques that you learned there can be applied also if you 
 No, I just attended that one seminar.
 
 [01:53:47] Bruce Goldberg:  
-Okay. Because the progression tape will actually guide you into the future of this life, or, it's your choice, the future life, and you can then actually lay out the future of this life, not just having to be patient and wait for a hundred or two hundred years from now to perceive the future.
+Okay. Because the progression tape will actually guide you into the future of this life, or, it's your choice, the future life, and you can then actually lay out the future of this life, not just having to be patient and wait for 100 or 200 years from now to perceive the future.
 
 [01:54:00] Caller 13 (Joyce):  
 Actually, it was about 1,200 years in the future.

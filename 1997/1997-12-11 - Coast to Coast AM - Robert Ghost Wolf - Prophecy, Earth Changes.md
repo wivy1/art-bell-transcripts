@@ -1397,7 +1397,7 @@ Yeah.
 I mean the Gnostic beliefs. Yes. Yes, I am.
 
 [02:26:26] Caller 8 (Andy):  
-Okay. And what I was commenting upon is there was in more or less recent years, last twenty, thirty years, there was a text found in Egypt, a series of texts rather, called the that are referred to as the Nag Hammadi Library.
+Okay. And what I was commenting upon is there was in more or less recent years, last 20, 30 years, there was a text found in Egypt, a series of texts rather, called the that are referred to as the Nag Hammadi Library.
 
 [02:26:44] Art Bell:  
 Caller, you're going to have to hold tight through the break here. We've got a break, all right? Okay. Robert, stand by. Everybody, stand by. This is Coast to Coast AM.

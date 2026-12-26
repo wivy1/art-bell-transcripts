@@ -481,7 +481,7 @@ Tesla involved. Einstein was involved almost from the beginning when it went to 
 I see.
 
 [00:31:13] Al Bielek:  
-If you got hung up for two weeks, he would usually solve it in five or ten minutes. And theoretically, he was unparalleled in terms of theory and concepts, mathematics. He wasn't necessarily always the best, but that's not to be derogatory of Einstein. There were other people who knew math extremely well, such as John von Neumann and Tesla, who was designated director of the project. Also knew his math very well. He also had a track record of never failing in anything he did up to that point.
+If you got hung up for two weeks, he would usually solve it in 5 or 10 minutes. And theoretically, he was unparalleled in terms of theory and concepts, mathematics. He wasn't necessarily always the best, but that's not to be derogatory of Einstein. There were other people who knew math extremely well, such as John von Neumann and Tesla, who was designated director of the project. Also knew his math very well. He also had a track record of never failing in anything he did up to that point.
 
 [00:31:45] Art Bell:  
 Yeah, well, they were fully involved then. Everybody was still fully involved. I'm curious. After this successful experiment, what did they think they had done?

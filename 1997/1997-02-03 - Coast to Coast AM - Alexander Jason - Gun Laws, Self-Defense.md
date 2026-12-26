@@ -383,7 +383,7 @@ And I even asked. I think I asked all of them that were on tape. I said, "Did yo
 There's some evidence that in states where concealed permits are being issued, crime rates, in fact, have gone down. Do you know much about that?
 
 [00:33:35] Alexander Jason:  
-I know. I know this. That I know when Florida passed this concealed carry permit law, it was about eight, ten years ago now. That if we didn't hear anything about it in the subsequent years, then it was really working. Right. Because the anti gun establishment were rapidly watching that thing. If they could find the slightest variation in anything negative, they would be on the headlines, and the newspapers would be eager to report it. That's what most of the TV news media. So the fact that we haven't heard any doom and gloom reports in there shows that it has been working, and crime has gone down. And I think it's a good reason.
+I know. I know this. That I know when Florida passed this concealed carry permit law, it was about 8, 10 years ago now. That if we didn't hear anything about it in the subsequent years, then it was really working. Right. Because the anti gun establishment were rapidly watching that thing. If they could find the slightest variation in anything negative, they would be on the headlines, and the newspapers would be eager to report it. That's what most of the TV news media. So the fact that we haven't heard any doom and gloom reports in there shows that it has been working, and crime has gone down. And I think it's a good reason.
 
 [00:34:11] Art Bell:  
 Well, I remember when it was being argued, it was suggested it'll be like the Old West: bodies lying in the streets, gunfights in the streets, that sort of thing. Didn't happen.

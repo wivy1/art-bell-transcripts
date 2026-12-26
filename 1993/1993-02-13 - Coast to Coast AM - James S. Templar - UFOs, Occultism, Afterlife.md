@@ -2602,7 +2602,7 @@ Yes, you did.
 [02:23:17] Caller 49:  
 I'm not going to dispute or debate your guest beliefs, but I do have something I would that I would kind of like to share, and that is that on the religious basis, the Church of the Living God is looking forward to the Rapture, or the taking away of the Church out of this world. And over the years, I've known about this since around 1980 or even longer, because I've heard it preached for throughout my life.
 
-But the thing, what I find is interesting that your guest has confirmed what I have heard preached is that not only is he has said that the negative or demonic power has is a is more active than it was probably twenty, thirty, forty years ago.
+But the thing, what I find is interesting that your guest has confirmed what I have heard preached is that not only is he has said that the negative or demonic power has is a is more active than it was probably 20, 30, 40 years ago.
 
 [02:24:15] Art Bell:  
 Yes.

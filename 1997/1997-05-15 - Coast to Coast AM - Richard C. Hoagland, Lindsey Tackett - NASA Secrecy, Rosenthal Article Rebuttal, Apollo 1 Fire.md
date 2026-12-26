@@ -804,7 +804,7 @@ That's right.
 A story written to tell tell it to the American people in a certain way. Frankly, mind control.
 
 [01:16:20] Lindsey Tackett:  
-Well, you know what the really odd and Richard? Do you know what the really depressing thing is? Is that those people, those men, those fair journalists we all trust and believe in, those people were laughing about something that was important. A man whose career was nearly impeccable. And did you know that he would not? And I kept asking him for about ten, fifteen minutes at different points. Tell me one thing that Dr. Mitchell should be called a nutcase for, Mr. Rosenthal, and he refused to do it. That man served our nation aught and Richard, and for him to say, for him to degrade that man who risked his life in us.
+Well, you know what the really odd and Richard? Do you know what the really depressing thing is? Is that those people, those men, those fair journalists we all trust and believe in, those people were laughing about something that was important. A man whose career was nearly impeccable. And did you know that he would not? And I kept asking him for about 10, 15 minutes at different points. Tell me one thing that Dr. Mitchell should be called a nutcase for, Mr. Rosenthal, and he refused to do it. That man served our nation aught and Richard, and for him to say, for him to degrade that man who risked his life in us.
 
 [01:17:04] Richard C. Hoagland:  
 Well, I mean, it sounds like Harry is an equal opportunity destroyer.

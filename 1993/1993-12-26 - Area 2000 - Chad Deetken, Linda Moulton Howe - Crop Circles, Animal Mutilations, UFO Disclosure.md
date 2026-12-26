@@ -533,7 +533,7 @@ Yeah, he has done experiments on the amount of energy that's required to get an 
 Do you know what he's concluded?
 
 [01:06:16] Chad Deetken:  
-He told me about a year ago when he was doing this that something in the nature of a now don't quote me exactly on this, but it's something in the nature of a twenty to thirty second blast of microwave energy from a household microwave oven. Now you have to remember that this is very, very close quarters.
+He told me about a year ago when he was doing this that something in the nature of a now don't quote me exactly on this, but it's something in the nature of a 20 to 30 second blast of microwave energy from a household microwave oven. Now you have to remember that this is very, very close quarters.
 
 [01:06:37] Art Bell:  
 Yeah, I understand.

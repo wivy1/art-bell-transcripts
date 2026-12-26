@@ -654,7 +654,7 @@ And tried to get my friends to cover this and stop it.
 But you see, we- But Howard, we got this gift of free will, so God doesn't micromanage what goes on.
 
 [00:48:59] Howard Bloom:  
-But there isn't perfection in a universe with so much pain, and with our gift of free will, which we do have, whether there's a God or not, then it's our job to get rid of the pain. It's our job to get rid of the death. It's our job to get rid of the sickness. That's our job. We may not be able to do it today. We may not be able to do it tomorrow. We may not be able to do it twenty or two hundred years from now. But first of all, we got to stick around. You know that nuclear weapons are going retail as we speak.
+But there isn't perfection in a universe with so much pain, and with our gift of free will, which we do have, whether there's a God or not, then it's our job to get rid of the pain. It's our job to get rid of the death. It's our job to get rid of the sickness. That's our job. We may not be able to do it today. We may not be able to do it tomorrow. We may not be able to do it 20 or 200 years from now. But first of all, we got to stick around. You know that nuclear weapons are going retail as we speak.
 
 [00:49:26] Art Bell:  
 That's actually my next question, Howard. It involves Iran very much in the news right now, and it sure does look like they're actively building the bomb now.

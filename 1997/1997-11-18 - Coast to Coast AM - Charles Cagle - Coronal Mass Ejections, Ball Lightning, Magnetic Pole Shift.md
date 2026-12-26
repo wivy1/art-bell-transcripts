@@ -38,7 +38,7 @@ Yeah, but I think for a while they thought it was only one way, but they've, you
 All right. Well, then the obvious first question, I guess, is what is the difference between lightning, as we have all seen it, and ball lightning?
 
 [00:06:10] Charles Cagle:  
-Ball lightning, lightning, I guess you could just say, is a discharge between two points. Where ball lightning is a, you know, as people see it, they see it as typically a spherical, glowing ball, can be very bright, also can be dim enough that you can see through it. And it is detached. It is long lived. It can last anywhere from oh, just a few fractions of a second up to there's been cases where people have reported seeing a ball lightning last for as long as 30 minutes. That's naturally the extreme, but typically they last four, five, ten seconds.
+Ball lightning, lightning, I guess you could just say, is a discharge between two points. Where ball lightning is a, you know, as people see it, they see it as typically a spherical, glowing ball, can be very bright, also can be dim enough that you can see through it. And it is detached. It is long lived. It can last anywhere from oh, just a few fractions of a second up to there's been cases where people have reported seeing a ball lightning last for as long as 30 minutes. That's naturally the extreme, but typically they last 4, 5, 10 seconds.
 
 [00:06:50] Art Bell:  
 You hear all kinds of really weird stories. People claiming that ball lightning has gone down chimneys, come out of fireplaces, come through windows, done all kinds of really weird things. Accurate?

@@ -134,7 +134,7 @@ No. In fact, my diagnosis from discharge from the hospital is multifocal central
 Got you.
 
 [00:14:10] Joyce Riley:  
-Now, right now, we are seeing incredible numbers of multiple sclerosis diagnoses among twenty-seven, twenty-nine, thirty-one-year-old young men and women. I just last week I got three letters from Gulf War veterans who have been diagnosed with MS. There are many others that are being diagnosed with Guillain-Barré and ALS, amyotrophic sclerosis, which is Lou Gehrig's disease.
+Now, right now, we are seeing incredible numbers of multiple sclerosis diagnoses among 27, 29, 31-year-old young men and women. I just last week I got three letters from Gulf War veterans who have been diagnosed with MS. There are many others that are being diagnosed with Guillain-Barré and ALS, amyotrophic sclerosis, which is Lou Gehrig's disease.
 
 [00:14:35] Art Bell:  
 This almost sounds opportunistic. I mean, there are so many diseases that it's leading

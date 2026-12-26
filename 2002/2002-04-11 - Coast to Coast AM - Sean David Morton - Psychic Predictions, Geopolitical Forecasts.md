@@ -1652,7 +1652,7 @@ You know, chasing these little bouncy discs up and down that you know you'd see 
 Well, maybe when you're done with my interview, you'll be doing their interview.
 
 [02:26:44] Sean David Morton:  
-Well, yes. The idea being is that you know all this technology is not for the Middle East. It's not for any war we're fighting now. They're holding back all this stuff because every military source that I talk to says that this is all technology that's to be used in maybe ten, fifteen years, but against the Chinese in some sort of, you know, gigantic megillah that's in essence Armageddon, and that their biggest fear is right now that China will take over Siberia, primarily to maybe even buy it from the Russians, but take just walk into Siberia to fuel their country, which then puts them 2 miles away from the United States across the Bering Straits, and that there would be some sort of massive Chinese invasion of the U.S. sometime in 2015.
+Well, yes. The idea being is that you know all this technology is not for the Middle East. It's not for any war we're fighting now. They're holding back all this stuff because every military source that I talk to says that this is all technology that's to be used in maybe 10, 15 years, but against the Chinese in some sort of, you know, gigantic megillah that's in essence Armageddon, and that their biggest fear is right now that China will take over Siberia, primarily to maybe even buy it from the Russians, but take just walk into Siberia to fuel their country, which then puts them 2 miles away from the United States across the Bering Straits, and that there would be some sort of massive Chinese invasion of the U.S. sometime in 2015.
 
 [02:27:29] Art Bell:  
 So let me tonight. I want to let you plug your newsletter.

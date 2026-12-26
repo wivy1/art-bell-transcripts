@@ -889,7 +889,7 @@ That's a fact. That and we've had some really wicked ones.
 Yes, I -
 
 [02:12:05] Art Bell:  
-In fact, the last typhoon that we had over, I think about a six to ten hour period, dropped 75 millibars, which would have been one of the largest drops, the fastest drops in all of history.
+In fact, the last typhoon that we had over, I think about a 6 to 10 hour period, dropped 75 millibars, which would have been one of the largest drops, the fastest drops in all of history.
 
 [02:12:23] Caller 12 (Vance):  
 Well, I went through it in a truck just north of Biloxi, and at 170 miles an hour, and I'm here talking to you.

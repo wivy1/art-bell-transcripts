@@ -452,7 +452,7 @@ Remember when there was no television.
 I remember the first round little TV that came in a giant box. My dad put an antenna out on the fence, and lo and behold, images appeared. So that dates me.
 
 [00:58:44] Jim Marrs:  
-Right, but I'm saying, you know, I still think of myself as a young guy. I'm just a little over fifty, and yet, when I was like you know eight, nine, ten years old, there was no television. We listened to radio.
+Right, but I'm saying, you know, I still think of myself as a young guy. I'm just a little over fifty, and yet, when I was like you know 8, 9, 10 years old, there was no television. We listened to radio.
 
 [00:58:58] Art Bell:  
 Yeah.

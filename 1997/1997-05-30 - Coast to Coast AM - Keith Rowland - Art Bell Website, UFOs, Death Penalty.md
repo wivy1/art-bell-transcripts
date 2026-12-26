@@ -2321,7 +2321,7 @@ Well, good morning to you, Art,
 And good morning to you.
 
 [02:23:34] Caller 47:  
-I'm such a lucky person. It seems I called you a couple weeks ago, and both times it took me about five, ten minutes of just constant redialing.
+I'm such a lucky person. It seems I called you a couple weeks ago, and both times it took me about 5, 10 minutes of just constant redialing.
 
 [02:23:41] Art Bell:  
 Why here you are

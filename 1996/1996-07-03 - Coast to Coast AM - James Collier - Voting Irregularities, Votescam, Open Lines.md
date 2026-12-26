@@ -3057,7 +3057,7 @@ And you know, you know, there's. I don't know whether you've seen it or not. Chr
 Right.
 
 [02:29:38] Caller 30 (Tom):  
-And he kind of goes into that a little bit. It's kind of intriguing what he says about it. You know, of course, the Bible says that one of the fleshly sins is drunkenness, and people are always going to find a way to get intoxicated. And it doesn't matter what we prohibit and what we don't allow, and what we put you in jail for ten, twenty, thirty, forty, fifty years.
+And he kind of goes into that a little bit. It's kind of intriguing what he says about it. You know, of course, the Bible says that one of the fleshly sins is drunkenness, and people are always going to find a way to get intoxicated. And it doesn't matter what we prohibit and what we don't allow, and what we put you in jail for 10, 20, 30, 40, 50 years.
 
 [02:30:03] Art Bell:  
 Yeah, I know. They'll go out and chew on whatever's growing.

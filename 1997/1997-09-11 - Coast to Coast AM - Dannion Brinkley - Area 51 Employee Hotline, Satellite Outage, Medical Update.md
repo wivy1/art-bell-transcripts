@@ -1853,7 +1853,7 @@ In, I'm not sure. Probably-
 A hardened site.
 
 [01:35:27] Caller 9:  
-Yes. In 1960, early '60s, maybe 61, 62. I was a young boy, nine, ten years old, and my dad came home from work with a book on flying saucers.
+Yes. In 1960, early '60s, maybe 61, 62. I was a young boy, 9, 10 years old, and my dad came home from work with a book on flying saucers.
 
 [01:35:46] Art Bell:  
 Yes.

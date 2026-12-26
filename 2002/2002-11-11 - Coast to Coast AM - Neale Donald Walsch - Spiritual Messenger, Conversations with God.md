@@ -804,7 +804,7 @@ Sure.
 [01:41:52] Neale Donald Walsch:  
 For the first three and a half weeks or so, I was receiving these experiences every night, being awakened in the middle of the night automatically. I just opened my eyes. There it was. There it was again. Four twenty-one. Four twenty-three. Four sixteen. And I would, I'd go back to my den and begin writing again. Then it was about every two or three days, and then it was like once a week, and then I ultimately lost contact.
 
-I want to say that I slept through about fifteen, eighteen, twenty nights without being awake, and then I thought, Oh my God, what have I done? Oh no, no, no! Not just after I made this contact. Come on, come back to me. Come on!
+I want to say that I slept through about 15, 18, 20 nights without being awake, and then I thought, Oh my God, what have I done? Oh no, no, no! Not just after I made this contact. Come on, come back to me. Come on!
 
 [01:42:26] George Noory:  
 Yeah, yeah.

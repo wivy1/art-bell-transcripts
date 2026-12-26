@@ -352,7 +352,7 @@ Yep, it was 60 degrees yesterday, and it was about fifty-eight today.
 Well, where John Hogue is in Seattle, it looks like Ohio.
 
 [00:47:25] John Hogue:  
-Yeah, I know what it should be. Yeah, it was twenty-five last night. Now it's forty-five. No, all in Seattle. Yeah, it's just just within twelve, fifteen hours, it did a dramatic change, and again, very greenhouse effect in quality.
+Yeah, I know what it should be. Yeah, it was twenty-five last night. Now it's forty-five. No, all in Seattle. Yeah, it's just just within 12, 15 hours, it did a dramatic change, and again, very greenhouse effect in quality.
 
 [00:47:40] Caller 2 (Steve):  
 Well, that's all I wanted to say.

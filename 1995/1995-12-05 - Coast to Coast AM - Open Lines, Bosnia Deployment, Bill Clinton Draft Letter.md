@@ -933,7 +933,7 @@ Mm-hmm.
 Now. Now, I
 
 [01:09:45] Caller 12 (Leslie):  
-They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at one, five, and ten minutes, and at 20 minutes she started moving, and all the doctors said it was a miracle.
+They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at 1, 5, and 10 minutes, and at 20 minutes she started moving, and all the doctors said it was a miracle.
 
 [01:09:58] Caller 12 (Leslie):  
 They had no explanation for it at all.

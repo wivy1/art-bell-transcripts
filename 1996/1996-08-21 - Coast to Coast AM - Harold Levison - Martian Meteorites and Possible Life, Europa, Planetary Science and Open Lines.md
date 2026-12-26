@@ -2668,7 +2668,7 @@ Yes.
 In what sense?
 
 [03:24:54] Caller 25 (Jason):  
-In the sense that it how it glorifies specific trends, especially trends in the sixteen to twenty-two age category. Well,
+In the sense that it how it glorifies specific trends, especially trends in the 16 to 22 age category. Well,
 
 [03:25:05] Art Bell:  
 what what bit of media? What bit of media? Now, hold on a sec. Hold on. Let me finish. What bit of media, or what part of media, have you seen, or can you give me as an example of? Wait a minute. Sixteen sixteen-year-olds snorting cocaine. Where where did you see that on TV or in the movies?

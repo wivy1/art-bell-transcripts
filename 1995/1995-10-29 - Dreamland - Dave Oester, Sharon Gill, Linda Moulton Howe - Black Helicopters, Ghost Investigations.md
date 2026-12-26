@@ -625,7 +625,7 @@ Definitely.
 Emotions, consciousness.
 
 [00:47:29] Dave Oester:  
-And you know, they - there are times when if you offend them, that the pranks become more severe than if you don't. If you're respectful for them, it seems that they're just the pranks are like what you'd have from a seven or ten year old. Just little mischief things, nothing of damaging of any kind. Just things that are annoying.
+And you know, they - there are times when if you offend them, that the pranks become more severe than if you don't. If you're respectful for them, it seems that they're just the pranks are like what you'd have from a 7 or 10 year old. Just little mischief things, nothing of damaging of any kind. Just things that are annoying.
 
 [00:47:54] Sharon Gill:  
 Liberty Theatre is a real good example of what David was expressing.

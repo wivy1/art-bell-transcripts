@@ -1196,7 +1196,7 @@ All right, listen, I gotta go.
 Art Bell, it's been a pleasure. God bless you. Take care. Bye bye.
 
 [01:27:00] Art Bell:  
-I wonder where I'm going to go. Back twenty or thirty years, or forward. The
+I wonder where I'm going to go. Back 20 or 30 years, or forward. The
 
 [01:28:49] Art Bell:  
 Well, good morning. It's great to be here. We're going to talk about Bigfoot in a moment. Actually, I've got a report for you submitted by Linda Moulton Howe this last Sunday on Dreamland. This is a very serious report about Bigfoot, and there are many witnesses. Now, a lot of people stuff their nose in the air when they hear about Bigfoot, not because of the potential odor, but because they don't believe. Well, what I suggest to you is cuddling up near the radio and listening very closely to the report that's going to be coming up in a few moments. Further, there will be a mention in this piece of a Naples, Florida photograph of what they think is Bigfoot, and while the photograph is very indistinct, not good, and at a distance, I happen to believe this one is genuine, and I'll tell you why. I tend to doubt the ones that show Bigfoot close up, you know where you see the wrinkles and little wrinkled Bigfoot ape-like face. I don't believe those because I wouldn't take a picture like that. I'd be running like hell, and so would you. And this photograph shows a definite furry creature in the forest, moving away. That much you can see, and it doesn't mean much without the story that you're about to hear. But I'm going to reference you to my website here shortly, which is `www.artbell.com`. All right, you want to go up there. If you can't go up there, then you want to get Web TV.
