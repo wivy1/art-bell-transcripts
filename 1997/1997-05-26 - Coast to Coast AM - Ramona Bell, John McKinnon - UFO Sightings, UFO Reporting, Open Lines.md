@@ -1097,7 +1097,7 @@ A lot of federal agents up there that are retired.
 Well, John's retired, just not the way he wanted.
 
 [01:11:59] John McKinnon:  
-No, but Art, I've come to know, I know, and I'm sure that you know that this is a transient business. And if I can take a station that started off with no station and make it into something, then I'm employable elsewhere, and I'm not being litigious over trying to get my job back. I'm just really like those tapes back, and they have no reason to hold on to them, really. They're not-they're not going to show them. And this guy's right. The population booms from a population of something like 15,000 people here in the winter to over well over a quarter of a million to half a million people in the summer.
+No, but, Art, I've come to know, I know, and I'm sure that you know that this is a transient business. And if I can take a station that started off with no station and make it into something, then I'm employable elsewhere, and I'm not being litigious over trying to get my job back. I'm just really like those tapes back, and they have no reason to hold on to them, really. They're not-they're not going to show them. And this guy's right. The population booms from a population of something like 15,000 people here in the winter to over well over a quarter of a million to half a million people in the summer.
 
 [01:12:39] Art Bell:  
 All right. Well, that's a lot of people. All right. East of the Rockies, you're on the air with John McKinnon. Where are you, please?

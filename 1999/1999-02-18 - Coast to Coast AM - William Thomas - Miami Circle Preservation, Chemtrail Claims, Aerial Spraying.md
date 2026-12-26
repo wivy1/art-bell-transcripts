@@ -1256,7 +1256,7 @@ Gore is in Oklahoma.
 Yep.
 
 [01:52:16] Caller 5 (Marcia):  
-Okay, I'm in Fort Smith. We've got Fort Chaffee just barely to the east of us, we have the 188th Tactical Fighter Group stationed at the airport here in Fort Smith, and Art, there are black helicopters at Fort Chaffee, no markings whatsoever.
+Okay, I'm in Fort Smith. We've got Fort Chaffee just barely to the east of us, we have the 188th Tactical Fighter Group stationed at the airport here in Fort Smith, and, Art, there are black helicopters at Fort Chaffee, no markings whatsoever.
 
 [01:52:34] Art Bell:  
 Well, there's black helicopters all over the place. They fly over my house all the time.
@@ -1520,7 +1520,7 @@ This comes from Ash Fork, Arizona. It's from Dave Lawrence, and he wrote me last
 Oh.
 
 [02:16:54] William Thomas:  
-He says numerous local residents have lost livestock, and Art, people have asked me to talk about the dying animals tonight.
+He says numerous local residents have lost livestock, and, Art, people have asked me to talk about the dying animals tonight.
 
 [02:17:01] Art Bell:  
 All right.
@@ -1670,7 +1670,7 @@ Oh, the JP-8. Now you understand the SR-71 has been retired.
 Yes.
 
 [02:27:31] Caller 12 (Tom):  
-And I'm suggesting a logical explanation for this would be the government burning off reserves of this fuel. Now I don't know if that's happening, but that's just a logical explanation for it. And they may be mixing it with the more volatile normal jet fuels to get rid of the reserves. But I have some other information here. About a year and a half ago, I attended a Prophecy Club meeting. It's an outfit from Topeka, Kansas, a Christian organization, and they had a speaker there. His name was Al Cuppett, C-U-P-P-E-T-T, and Art, you've got to get this guy on the air. He was a member of the Joint Chiefs of Staff, and he's known by the Prophecy Club as Mr. C.
+And I'm suggesting a logical explanation for this would be the government burning off reserves of this fuel. Now I don't know if that's happening, but that's just a logical explanation for it. And they may be mixing it with the more volatile normal jet fuels to get rid of the reserves. But I have some other information here. About a year and a half ago, I attended a Prophecy Club meeting. It's an outfit from Topeka, Kansas, a Christian organization, and they had a speaker there. His name was Al Cuppett, C-U-P-P-E-T-T, and, Art, you've got to get this guy on the air. He was a member of the Joint Chiefs of Staff, and he's known by the Prophecy Club as Mr. C.
 
 [02:28:20] Art Bell:  
 Well, look. If you have somebody you would like on the air, sir, simply contact me and provide me, please, with contact information. In other words, a way for me to get hold of this person. I would like to urge everybody who wants me to have somebody on to do that. Provide a phone number is best. Web addresses are second best, but give me something to go on. West of the Rockies, you're on the air with William Thomas.

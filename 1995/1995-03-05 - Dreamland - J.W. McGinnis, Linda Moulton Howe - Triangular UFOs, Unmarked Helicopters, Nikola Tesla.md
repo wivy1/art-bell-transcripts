@@ -276,7 +276,7 @@ Well, here we have all of this earth crust, and we have everything static, and t
 What did?
 
 [00:27:56] J.W. McGinnis:  
-Okay. Well, what Tesla did devise was an apparatus, and Art, this is amongst many other things that I'll be talking about as we go along. But this was an apparatus that Tesla had devised, which had the ability to attract the positive ions out of what used to be referred to as the electrosphere. We call it the ionosphere now. But he took these positive ions, attracts them down in a pencil sequence beam, a very narrow beam, down to a charged ground plane. So once we have these positive ions coming down, then, in combination with the pressurized field-
+Okay. Well, what Tesla did devise was an apparatus, and, Art, this is amongst many other things that I'll be talking about as we go along. But this was an apparatus that Tesla had devised, which had the ability to attract the positive ions out of what used to be referred to as the electrosphere. We call it the ionosphere now. But he took these positive ions, attracts them down in a pencil sequence beam, a very narrow beam, down to a charged ground plane. So once we have these positive ions coming down, then, in combination with the pressurized field-
 
 [00:28:34] Art Bell:  
 Wait a minute, you're going too fast for me. He brought positive, positively charged ions down.

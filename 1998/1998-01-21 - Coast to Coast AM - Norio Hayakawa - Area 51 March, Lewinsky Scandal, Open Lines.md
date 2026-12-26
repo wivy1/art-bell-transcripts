@@ -83,7 +83,7 @@ Yes, June 6th of this year, and we have chosen June 6th of this year for a parti
 What is this rally at Area 51?
 
 [00:08:08] Norio Hayakawa:  
-And this is going to be a peaceful gathering of citizens and take place right at the restricted boundary line on Groom Lake Road, and Art, this is legal public land.
+And this is going to be a peaceful gathering of citizens and take place right at the restricted boundary line on Groom Lake Road, and, Art, this is legal public land.
 
 [00:08:23] Art Bell:  
 What is- I understand. What is the goal of the gathering?
@@ -131,7 +131,7 @@ And-
 Satellite photographs of it. Up the street from me every morning at the VFW, they park buses that have Area 51 written on the side of them. Norio, every morning.
 
 [00:11:48] Norio Hayakawa:  
-Yes, and Art, never before has a group of people assembled peacefully over there at the restricted area. This will be the first time.
+Yes, and, Art, never before has a group of people assembled peacefully over there at the restricted area. This will be the first time.
 
 [00:12:03] Art Bell:  
 So you're not going to rush the gate or-

@@ -35,7 +35,7 @@ So I said, "Well, you know, I've been dealing with that for years, and but I did
 Exactly.
 
 [00:11:58] Jim Marrs:  
-And the thing that prompted me, and that I felt like I was getting some valid insight in, was the government studied and utilized remote viewing. I interviewed about a dozen of the government trained remote viewers, and Art, each and every single one of them had had direct contact, direct knowledge of the UFOs.
+And the thing that prompted me, and that I felt like I was getting some valid insight in, was the government studied and utilized remote viewing. I interviewed about a dozen of the government trained remote viewers, and, Art, each and every single one of them had had direct contact, direct knowledge of the UFOs.
 
 [00:12:24] Art Bell:  
 That's correct.
@@ -404,7 +404,7 @@ I think that this was all part of some sort of a system, some sort of a culture,
 Do you think that it was a previous civilization from Earth? Do you lean in that direction, or do you think it was others?
 
 [00:54:11] Jim Marrs:  
-The second chapter of my book, Alien Agenda, deals with the ancient astronaut thing, and Art, the evidence for a highly technological society predating man's history is overwhelming. Now the question is, is the one that you just asked, could that have been a previous human civilization that somehow just disappeared and we can't seem to find much about it, or did it have something to do with extraterrestrials? And my money is on the extraterrestrials, and the reason for that is, is that in every human culture around the world, Asia, Europe, Africa, you name it, there are legends, stories, myths that have come down by word of mouth over the ages that talk about gods from the skies that fly in some sort of machines and fly around and land and then talk to the humans and have discourse with the humans, live with the humans. And these, if you were just making up something and you wanted to make up a god, you'd have some great amorphous thing that was, you know, that was totally beyond human comprehension. These gods from the skies, they ate, they drank, they changed clothes, they took baths, they slept with women. Okay, they obviously were not that far removed from ourselves.
+The second chapter of my book, Alien Agenda, deals with the ancient astronaut thing, and, Art, the evidence for a highly technological society predating man's history is overwhelming. Now the question is, is the one that you just asked, could that have been a previous human civilization that somehow just disappeared and we can't seem to find much about it, or did it have something to do with extraterrestrials? And my money is on the extraterrestrials, and the reason for that is, is that in every human culture around the world, Asia, Europe, Africa, you name it, there are legends, stories, myths that have come down by word of mouth over the ages that talk about gods from the skies that fly in some sort of machines and fly around and land and then talk to the humans and have discourse with the humans, live with the humans. And these, if you were just making up something and you wanted to make up a god, you'd have some great amorphous thing that was, you know, that was totally beyond human comprehension. These gods from the skies, they ate, they drank, they changed clothes, they took baths, they slept with women. Okay, they obviously were not that far removed from ourselves.
 
 [00:55:39] Art Bell:  
 Now, wait a minute, they were messing with our women.

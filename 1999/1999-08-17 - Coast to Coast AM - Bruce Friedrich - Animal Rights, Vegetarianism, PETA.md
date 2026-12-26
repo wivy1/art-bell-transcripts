@@ -1195,7 +1195,7 @@ Sure.
 Well, I agree with you that raising them in torturous conditions and/or killing them in torturous conditions is horrible, and I want to end that. Well, but I still want my steaks and burgers and chicken, and I'm really a meat eater, a serious meat eater, Bruce.
 
 [01:19:02] Bruce Friedrich:  
-Well, but Art, at least in the short term, I think it would make sense for you to engage in a boycott until you can visit the slaughterhouses and see the animals humanely killed. Until you can visit the farms and find that animals and again cows, they have the horns ripped out of their heads without painkillers. They're castrated without painkillers.
+Well, but, Art, at least in the short term, I think it would make sense for you to engage in a boycott until you can visit the slaughterhouses and see the animals humanely killed. Until you can visit the farms and find that animals and again cows, they have the horns ripped out of their heads without painkillers. They're castrated without painkillers.
 
 [01:19:20] Art Bell:  
 I'm not for any of that.
@@ -1999,7 +1999,7 @@ Sure.
 A human life, not an animal life, but a human life.
 
 [02:03:29] Bruce Friedrich:  
-See, but Art, realistically, animals and humans suffer in the same way. And I, as somebody who is pro-life, there's not a tremendous amount that I can do without a lot of effort.
+See, but, Art, realistically, animals and humans suffer in the same way. And I, as somebody who is pro-life, there's not a tremendous amount that I can do without a lot of effort.
 
 [02:03:39] Art Bell:  
 But Bruce, it is so damn hypocritical to, on the one hand, be touchy-feely with animals, which is fine, and on the other, be pro-abortion. That one just doesn't add up, brother.

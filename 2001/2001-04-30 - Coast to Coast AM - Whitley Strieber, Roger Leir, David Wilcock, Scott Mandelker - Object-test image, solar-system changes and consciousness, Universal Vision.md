@@ -2147,7 +2147,7 @@ The Ra dude. Yes. They hear you talk about consciousness and one- oneness, but t
 Yeah, I mean, you know, in that big metaphysics, my understanding is that the whole creation is the body of the creator, and the laws are basically the patterns of mind of the Creator, so the Creator and the creation are one, and ultimately all is an expression of the one infinite Creator. So, yeah, I mean, I, you know, I definitely have a view that there's a Creator, and I think David would agree. But that Creator is all things, and it's just a matter of consciousness developing to the extent that it's aware more and more of the infinite scope of that Creator or the self. The self and the Creator are ultimately one.
 
 [02:56:46] David Wilcock:  
-I'd like to just tell everybody who's listening that our goal here is to try not to sound evangelical. This has very much been talked about by fundamentalist Christians and by other very sectarian belief structures, and Art, you know, just last week when you had James Van Praagh on, I heard you say you're not so sure about the Christian God, and you were just being frank.
+I'd like to just tell everybody who's listening that our goal here is to try not to sound evangelical. This has very much been talked about by fundamentalist Christians and by other very sectarian belief structures, and, Art, you know, just last week when you had James Van Praagh on, I heard you say you're not so sure about the Christian God, and you were just being frank.
 
 [02:57:13] Art Bell:  
 Yes.

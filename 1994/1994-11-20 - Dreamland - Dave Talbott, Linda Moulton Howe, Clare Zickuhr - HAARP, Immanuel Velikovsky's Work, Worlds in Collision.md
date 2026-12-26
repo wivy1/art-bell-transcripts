@@ -333,7 +333,7 @@ Yes,
 I can understand the mythology you're talking about, but I don't think there would be a lot of pictograph recordings of that.
 
 [00:41:21] Dave Talbott:  
-Well, I think that that was a primary preoccupation, actually, of ancient star worshippers. The pictographs are everywhere, and Art, I can tell you that I do not know of any recurring themes in the total body of pictographic evidence around the world. I do not know of a single theme that can be identified that answers to anything in our sky today. Not one, actually.
+Well, I think that that was a primary preoccupation, actually, of ancient star worshippers. The pictographs are everywhere, and, Art, I can tell you that I do not know of any recurring themes in the total body of pictographic evidence around the world. I do not know of a single theme that can be identified that answers to anything in our sky today. Not one, actually.
 
 [00:41:46] Art Bell:  
 Well, what can you point to that points to Velikovsky's?

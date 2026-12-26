@@ -3408,7 +3408,7 @@ Absolutely. I would be interested in people you know commenting if they have hea
 All right. Well, let's see what we can find out from the audience. All right.
 
 [02:22:46] Caller 46 (Roberta):  
-Okay, and Art, I'm sure glad I finally got to talk to you.
+Okay, and, Art, I'm sure glad I finally got to talk to you.
 
 [02:22:49] Art Bell:  
 I'm glad you made it. Thank you.

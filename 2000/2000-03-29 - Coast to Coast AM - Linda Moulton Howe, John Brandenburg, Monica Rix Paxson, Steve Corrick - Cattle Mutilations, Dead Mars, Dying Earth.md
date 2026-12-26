@@ -2237,7 +2237,7 @@ First off, Art, I'd like to say it's a very big show, man. Great job. Keep rocki
 Thank you.
 
 [02:43:48] Caller 1 (Mars Revealer):  
-And second off, hello Monica and hello other guy. I just basically caught on to you, but I really miss John Brandenburg, dude. I really wanted to talk to him. I gotta ask. I got a few questions in mind. If I can bring them up, I know Art, you promote anything can be said, right?
+And second off, hello Monica and hello other guy. I just basically caught on to you, but I really miss John Brandenburg, dude. I really wanted to talk to him. I gotta ask. I got a few questions in mind. If I can bring them up, I know, Art, you promote anything can be said, right?
 
 [02:44:06] Art Bell:  
 Sure.

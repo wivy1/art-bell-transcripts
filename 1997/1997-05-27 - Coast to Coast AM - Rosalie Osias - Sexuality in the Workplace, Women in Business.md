@@ -757,7 +757,7 @@ She wrote a very interesting book called The Chalice and the Blade, and it talks
 I agree, and I thank you. I thank you for the call. I-
 
 [01:22:16] Caller 6 (Bridget):  
-I just wanted to applaud her, and Art, I applaud you for having such a great show.
+I just wanted to applaud her, and, Art, I applaud you for having such a great show.
 
 [01:22:22] Art Bell:  
 Thank you. And by the way, there is now a second photograph of Rosalie on the website. That's `www.artbell.com`. West of the Rockies. You are on the air with Rosalie Osias. Hi.

@@ -851,7 +851,7 @@ And I understand you, Art, and that's probably a question on a lot of listeners'
 Just give us the research.
 
 [00:56:59] Jeffrey Long:  
-I'm going to give you the research, and I'm going to tell you just absolutely the facts as I know them. I have some ideas on this, but Art, this is such a deep question.
+I'm going to give you the research, and I'm going to tell you just absolutely the facts as I know them. I have some ideas on this, but, Art, this is such a deep question.
 
 [00:57:08] Art Bell:  
 Well, if you really do have some ideas, let's hear them.

@@ -228,7 +228,7 @@ This is Bea in San Joaquin Valley, KNZR.
 Yes, ma'am.
 
 [00:38:38] Caller 4 (Bea):  
-Yes, and Art, this is just too much. Our government-sanctioned lying.
+Yes, and, Art, this is just too much. Our government-sanctioned lying.
 
 [00:38:43] Art Bell:  
 Oh, you mean our new what? What do they call it? Wait a minute. Let me get you the name of this office here. The Pentagon's Office of Strategic Influence.

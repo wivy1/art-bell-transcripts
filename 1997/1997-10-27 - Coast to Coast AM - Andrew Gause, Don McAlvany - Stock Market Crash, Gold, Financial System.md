@@ -782,7 +782,7 @@ And we want to welcome you back. You certainly are the master of talk radio from
 Indeed. Hear, hear.
 
 [01:14:40] Caller 7:  
-Thank you. Right. Okay. In any case, you know, it's outstanding to listen to all the comments on the part of the callers here. I was looking for opportunity, and Art, you're one of the people who got me into the commodities market.
+Thank you. Right. Okay. In any case, you know, it's outstanding to listen to all the comments on the part of the callers here. I was looking for opportunity, and, Art, you're one of the people who got me into the commodities market.
 
 [01:14:52] Art Bell:  
 Ah.

@@ -3473,7 +3473,7 @@ Yep.
 In the brain.
 
 [03:27:51] Dannion Brinkley:  
-Yeah. Yeah. But I- but Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. Oh, you know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
+Yeah. Yeah. But I- but, Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. Oh, you know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
 
 [03:28:23] Art Bell:  
 I do.

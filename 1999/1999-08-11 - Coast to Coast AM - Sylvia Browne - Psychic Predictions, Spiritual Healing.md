@@ -1151,7 +1151,7 @@ Yes. Well, and you said something very valid to me when she said, "I don't know 
 Yeah. So it's not really something you can explain.
 
 [01:36:29] Sylvia Browne:  
-No, and Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, "Oh God, that's crazy."
+No, and, Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, "Oh God, that's crazy."
 
 [01:36:43] Art Bell:  
 That's right. Yes, they do. *The Other Side and Back* again, your book. How long has it been out, Sylvia?

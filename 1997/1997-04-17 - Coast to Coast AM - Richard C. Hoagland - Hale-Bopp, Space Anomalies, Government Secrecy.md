@@ -617,7 +617,7 @@ One of the reasons I suspect it was a setup is because when I first heard about 
 Yes.
 
 [01:12:23] Richard C. Hoagland:  
-I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and Art, that house that they rented, it's precisely at 33 degrees north latitude.
+I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and, Art, that house that they rented, it's precisely at 33 degrees north latitude.
 
 [01:12:55] Art Bell:  
 Which means what?

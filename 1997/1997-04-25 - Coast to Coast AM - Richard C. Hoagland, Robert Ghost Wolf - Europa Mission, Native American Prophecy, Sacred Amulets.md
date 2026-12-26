@@ -2058,7 +2058,7 @@ The Mighty Blowtorch, KEX 1190.
 Mighty indeed.
 
 [04:11:35] Caller 14 (Victor):  
-You're ringing loud and clear, Art. Resonating in my brain and feeding my soul. Robert, you're one of my favorite guests. I listen to guests a lot on your program, and Art, you have a doom and gloom report. I'd like to see if there's any solutions or bring some solutions. Would hemp, for example, be a solution to you know switch over to a commodity-based economy because I think it's going to collapse, or would your program say it's going to collapse as far as the monetary system? And if this time around is sort of civilization included with hemp?
+You're ringing loud and clear, Art. Resonating in my brain and feeding my soul. Robert, you're one of my favorite guests. I listen to guests a lot on your program, and, Art, you have a doom and gloom report. I'd like to see if there's any solutions or bring some solutions. Would hemp, for example, be a solution to you know switch over to a commodity-based economy because I think it's going to collapse, or would your program say it's going to collapse as far as the monetary system? And if this time around is sort of civilization included with hemp?
 
 [04:12:12] Art Bell:  
 All right, your question would seem to be, can hemp save civilization? Robert, you want to tackle that?

@@ -3511,7 +3511,7 @@ And around his waist, he has a six shooter, and then he grabs a hold of the six 
 He shoots at you?
 
 [02:33:55] Caller 37 (Kathy):  
-Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
+Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and, Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
 
 [02:34:32] Art Bell:  
 You know what? This really isn't funny. Unbelievable.

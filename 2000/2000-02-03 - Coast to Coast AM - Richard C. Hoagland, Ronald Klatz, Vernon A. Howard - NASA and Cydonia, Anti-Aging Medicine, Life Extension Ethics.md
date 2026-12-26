@@ -1306,7 +1306,7 @@ Oh, oh, sure. I, I, I certainly agree with that. It's just that I think many oth
 How about just all plain practical grounds? In other words, if the pill was here today, and it were it would be distributed to where there's a large Catholic population, and they frankly don't practice a whole lot of birth control there, along with a lot of other predominantly Catholic countries. I mean, this is what we're talking about.
 
 [01:51:47] Ronald Klatz:  
-Yeah, yeah, but Art, what are we going to do? We're going to say sorry? We don't like your politics. You can't live.
+Yeah, yeah, but, Art, what are we going to do? We're going to say sorry? We don't like your politics. You can't live.
 
 [01:51:53] Art Bell:  
 Isn't that what we've done in most of our history?

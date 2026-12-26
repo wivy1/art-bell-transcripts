@@ -2390,7 +2390,7 @@ Yeah, I think that was a mistake. I would take issue with it being a con or bein
 Well, we're arguing over words that we ought not be arguing over. It's a terrible misrepresentation, Jim.
 
 [02:42:01] Jim Dilettoso:  
-Yes, sir. I will admit to that. But okay, and Art, you know I've got to count probably the sum total of my actions that were apologetic.
+Yes, sir. I will admit to that. But okay, and, Art, you know I've got to count probably the sum total of my actions that were apologetic.
 
 [02:42:20] Kal Korff:  
 Okay, Art. Yes. Yeah, I hate to sound like a broken record, but this is just the tip of the iceberg. There's another one, March 11th, where Jim says he was on Fox TV. They claimed he was a special effects designer who worked on the film Titanic.

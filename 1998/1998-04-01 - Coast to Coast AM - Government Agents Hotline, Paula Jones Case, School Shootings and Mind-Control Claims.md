@@ -727,7 +727,7 @@ Oh yeah, just unbelievable firepower. Right, right. Things that most people aren
 Indeed, Jacor indeed.
 
 [00:42:45] Caller 7:  
-Yes, and I know you hear this all the time, but Art, you have absolutely the best show on the radio.
+Yes, and I know you hear this all the time, but, Art, you have absolutely the best show on the radio.
 
 [00:42:52] Art Bell:  
 Well, it is different, isn't it?

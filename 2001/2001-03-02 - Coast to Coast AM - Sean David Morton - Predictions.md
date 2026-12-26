@@ -1796,7 +1796,7 @@ Okay.
 You want to give your number one more time for the newsletter?
 
 [02:47:57] Sean David Morton:  
-Okay, for the Delphi Associates newsletter, it's $60 for a one-year subscription. We have an honored elder discount of $45. The number is 888. That's triple eight, 452-7999. That's 888-452-7999. You can order it off the website as well at `www.delphiassociates.org`. D-E-L-P-H-I Associates. A-S-S-O-C-I-A-T-E-S. Dot org. Or you can drop us a check at PRI, 2207 Hermosa Avenue, Hermosa Beach, California 90254. It's all tax-deductible, folks, because it's a- we're tax-free religious educational organization. So and Art, thank you so much. You're my hero, and it's just great to hear you back on the-
+Okay, for the Delphi Associates newsletter, it's $60 for a one-year subscription. We have an honored elder discount of $45. The number is 888. That's triple eight, 452-7999. That's 888-452-7999. You can order it off the website as well at `www.delphiassociates.org`. D-E-L-P-H-I Associates. A-S-S-O-C-I-A-T-E-S. Dot org. Or you can drop us a check at PRI, 2207 Hermosa Avenue, Hermosa Beach, California 90254. It's all tax-deductible, folks, because it's a- we're tax-free religious educational organization. So and, Art, thank you so much. You're my hero, and it's just great to hear you back on the-
 
 [02:48:39] Art Bell:  
 Sean, thanks, thanks, buddy. We'll do it again soon.

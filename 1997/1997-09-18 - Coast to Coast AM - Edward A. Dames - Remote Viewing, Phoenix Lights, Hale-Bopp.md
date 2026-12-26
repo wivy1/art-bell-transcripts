@@ -2174,7 +2174,7 @@ Would it be kind of like the idea we had, the proverbial idea of evil? Then, I m
 It is the same scenario each time. It is the same scenario: children being tortured and killed. So that's what we're pulling down from the collective unconscious when we go up against that search term of Satan. That's all I can say.
 
 [02:58:05] Caller 21 (Catherine):  
-Okay, and Art, I wanted to find out. I know you commented a little earlier, and that you've got Module One yourself.
+Okay, and, Art, I wanted to find out. I know you commented a little earlier, and that you've got Module One yourself.
 
 [02:58:11] Art Bell:  
 Oh yes.

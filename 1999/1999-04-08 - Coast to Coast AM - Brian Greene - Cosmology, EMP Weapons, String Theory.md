@@ -2066,7 +2066,7 @@ Juneau, Alaska.
 Juneau, the Alaska capital. Welcome.
 
 [02:48:18] Caller 8 (Mike):  
-Thank you. I've enjoyed the conversation, and Art, I just wanted to thank you for bringing the caliber of guests that you do, and all the fields that you, you know, bring to the air. It's just a great thing.
+Thank you. I've enjoyed the conversation, and, Art, I just wanted to thank you for bringing the caliber of guests that you do, and all the fields that you, you know, bring to the air. It's just a great thing.
 
 [02:48:28] Art Bell:  
 Thank you.

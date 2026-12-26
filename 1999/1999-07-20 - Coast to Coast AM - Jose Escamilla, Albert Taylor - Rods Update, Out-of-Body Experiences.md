@@ -2113,7 +2113,7 @@ Yeah, because I was staring in the mirror for a long time, and I could really pu
 Right.
 
 [02:30:32] Caller 8:  
-Well, listen, thanks a lot, and Art, keep up the good work. Enjoy my radio.
+Well, listen, thanks a lot, and, Art, keep up the good work. Enjoy my radio.
 
 [02:30:36] Art Bell:  
 All right, my friend, thank you very much.

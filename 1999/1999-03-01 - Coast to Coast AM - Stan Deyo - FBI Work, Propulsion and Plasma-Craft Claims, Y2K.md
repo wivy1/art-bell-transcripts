@@ -553,7 +553,7 @@ Responsible government just wouldn't tell you everything.
 There's such a thing as lie by omission.
 
 [01:20:05] Stan Deyo:  
-Yeah, there is. I if you want to couch it that way, but Art, look, you know as well as I do, having been in the military, that there are things you cannot tell everybody. I know about what's going on in a war effort because it would it goes out to the enemy as well, and it would jeopardize the security of the country down the way. It's this kind of a thing. It's a threat so great that it's like a war against a great catastrophe, and it's only one of about six that are facing the country at the moment. So,
+Yeah, there is. I if you want to couch it that way, but, Art, look, you know as well as I do, having been in the military, that there are things you cannot tell everybody. I know about what's going on in a war effort because it would it goes out to the enemy as well, and it would jeopardize the security of the country down the way. It's this kind of a thing. It's a threat so great that it's like a war against a great catastrophe, and it's only one of about six that are facing the country at the moment. So,
 
 [01:20:34] Art Bell:  
 So, Let's put it this way: silence on some of these issues surrounding Y2K is a matter of national security.

@@ -2126,7 +2126,7 @@ Hello, Art. I tell you what, this is fate that I actually got through to you. I'
 Okay, Doug, where are you?
 
 [03:11:08] Caller 10 (Doug):  
-In Clovis, California. I'm the G Man. I'm thinking about changing my moniker because you never remember me. But anyway, I have a question, and I hope you don't think I'm nuts, because Art, we really have to talk, and I'm trying to arrange that. But anyway, that's another story. The question is, have you folks ever heard of the common sense theory of time? Because I think I have it.
+In Clovis, California. I'm the G Man. I'm thinking about changing my moniker because you never remember me. But anyway, I have a question, and I hope you don't think I'm nuts, because, Art, we really have to talk, and I'm trying to arrange that. But anyway, that's another story. The question is, have you folks ever heard of the common sense theory of time? Because I think I have it.
 
 [03:11:33] Stanton Friedman:  
 Tell me more. I'm not sure. I've heard a lot of theories of time.

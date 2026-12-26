@@ -1870,7 +1870,7 @@ So because I was reading that they did not find any kind of, you know, any kind 
 Well, he just answered that if it blew up before it hit the Earth, then it would have about that effect.
 
 [02:31:07] Caller 13 (Carl):  
-Yeah, would be no, no thanks. Well, thank you very much, and Art, it's great to finally get through to you.
+Yeah, would be no, no thanks. Well, thank you very much, and, Art, it's great to finally get through to you.
 
 [02:31:13] Art Bell:  
 I'm glad you made it, sir. Thank you very much for the call. And let's see, one more before the bottom of the hour, maybe. West of the Rockies, you're on the air with Dr. Levison.

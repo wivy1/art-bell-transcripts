@@ -1043,7 +1043,7 @@ And a lot of them, you start to listen to it, and it seems to make sense. But in
 Ah, or what about was in other words that our beginnings are not as described in the Bible, that Genesis is not the way it all began, that evolution is in fact a scientific reality.
 
 [01:00:21] Kathleen A. Keating:  
-Mm-hmm. I you know I think if that happens Art, if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue-
+Mm-hmm. I you know I think if that happens, Art, if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue-
 
 [01:00:32] Art Bell:  
 That holds everything together.

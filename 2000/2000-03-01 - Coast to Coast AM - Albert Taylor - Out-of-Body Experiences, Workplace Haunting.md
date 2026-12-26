@@ -2538,7 +2538,7 @@ That I understand,
 Right?
 
 [02:36:36] Caller 7:  
-And I was so, I mean, you're very much aware of this, and Art, I mean, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
+And I was so, I mean, you're very much aware of this, and, Art, I mean, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
 
 [02:36:47] Art Bell:  
 Right? Yes, yes. So absorbed into it that I really didn't pay attention to what was down below. I knew I was up there, right? Exactly. But it was far from the most important thing. I was just astounded.

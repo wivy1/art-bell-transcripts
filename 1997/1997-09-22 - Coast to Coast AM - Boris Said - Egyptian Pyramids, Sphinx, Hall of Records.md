@@ -1820,7 +1820,7 @@ And if you strike the point of it with your fist, there's an audible hum at the 
 Wow.
 
 [02:32:18] Boris Said:  
-The thing is 10 feet on a side, and Art, if you're in Egypt, you should do this. You pound your fist on one end of the thing and you can hear the hum on the other. And the thought occurred to me that if every one of those obelisks had a different vibration, then you could pop it with a laser or something if you were up at forty or fifty thousand feet, and it might tell you where you were if you knew what resonance to expect as a flashing beacon.
+The thing is 10 feet on a side, and, Art, if you're in Egypt, you should do this. You pound your fist on one end of the thing and you can hear the hum on the other. And the thought occurred to me that if every one of those obelisks had a different vibration, then you could pop it with a laser or something if you were up at forty or fifty thousand feet, and it might tell you where you were if you knew what resonance to expect as a flashing beacon.
 
 [02:32:44] Art Bell:  
 Or if you got several of them going, it might produce an effect that nobody...

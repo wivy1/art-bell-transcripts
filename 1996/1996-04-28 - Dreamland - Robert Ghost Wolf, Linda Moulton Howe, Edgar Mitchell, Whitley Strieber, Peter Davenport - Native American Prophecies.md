@@ -122,7 +122,7 @@ Right.
 All right. Now that's www.artbell.com. Easy to get to, of Linda's stuff will be right there. Okay, Linda.
 
 [00:12:48] Linda Moulton Howe:  
-Yes, and Art, did you feel that Edgar Mitchell is perhaps the first of several people who have had some very serious experiences in the science world? Who maybe, out of their own frustrations, he may be one of one or two or three that are going to begin to talk now about some of this.
+Yes, and, Art, did you feel that Edgar Mitchell is perhaps the first of several people who have had some very serious experiences in the science world? Who maybe, out of their own frustrations, he may be one of one or two or three that are going to begin to talk now about some of this.
 
 [00:13:08] Art Bell:  
 Yes, coming up on the UPN network, Paranormal Borderline is going to be Gordon Cooper.

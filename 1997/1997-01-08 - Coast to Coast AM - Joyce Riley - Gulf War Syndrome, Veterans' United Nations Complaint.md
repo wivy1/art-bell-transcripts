@@ -388,7 +388,7 @@ That's correct.
 So what does that mean? They can put an airplane over San Francisco and spray the city with something?
 
 [00:58:49] Joyce Riley:  
-Well, they've already done it, and I have been told about some experiments that are going on in some other parts of the country. I don't want to talk about it, but that are actually going on now, where the animals are all dead in those particular areas, and they know that there is some type of experiment. You see, but Art, you know, after you aired that on your show, it was the talk of talk shows all over the country.
+Well, they've already done it, and I have been told about some experiments that are going on in some other parts of the country. I don't want to talk about it, but that are actually going on now, where the animals are all dead in those particular areas, and they know that there is some type of experiment. You see, but, Art, you know, after you aired that on your show, it was the talk of talk shows all over the country.
 
 [00:59:10] Art Bell:  
 I know.

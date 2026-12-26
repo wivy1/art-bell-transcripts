@@ -100,7 +100,7 @@ All right, my post office box in Huntingdon Valley is 538. Post office box 538, 
 Oh, that's excellent. That's excellent, and we'll get your little spot on later, and that'll tell them all the rest of it.
 
 [00:16:41] Linda Moulton Howe:  
-All right, and Art, thanks. Have a good time with your next guest. Area 51 is always fascinating, and next Sunday from England, who knows what I will have to report?
+All right, and, Art, thanks. Have a good time with your next guest. Area 51 is always fascinating, and next Sunday from England, who knows what I will have to report?
 
 [00:16:53] Art Bell:  
 No, well, that's going to be looking for. We're going to be looking forward to it. Don't forget to calculate the times now.

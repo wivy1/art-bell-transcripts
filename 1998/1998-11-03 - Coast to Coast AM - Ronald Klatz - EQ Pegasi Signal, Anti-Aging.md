@@ -1186,7 +1186,7 @@ If they become a member of the American Academy of Anti-Aging Medicine, we'll le
 December 11th through the 13th.
 
 [01:17:48] Ronald Klatz:  
-Right, and we're going to- we hope to have a representative from the Vatican. John Glenn, by the way, will be winning the Infinity Award, which is the highest honor of our society for his work that he's doing right now in space on researching human aging, and Art, I really hope you're going to be on this panel with Dr. Seed and with these other people from Harvard and from major universities around the world, discussing these important issues, especially human cloning, issues of immortality, ways of you know what the social implications are of cryogenic freezing, of you know freezing your body for future generations.
+Right, and we're going to- we hope to have a representative from the Vatican. John Glenn, by the way, will be winning the Infinity Award, which is the highest honor of our society for his work that he's doing right now in space on researching human aging, and, Art, I really hope you're going to be on this panel with Dr. Seed and with these other people from Harvard and from major universities around the world, discussing these important issues, especially human cloning, issues of immortality, ways of you know what the social implications are of cryogenic freezing, of you know freezing your body for future generations.
 
 [01:18:22] Art Bell:  
 Oh, I want to ask you about that.
@@ -1701,7 +1701,7 @@ Well, I have, and I've- I haven't come up with any better answers than you. I su
 All right, one last time, the anti-aging conference, 11th, 12th, and 13th, and the telephone number.
 
 [01:50:42] Ronald Klatz:  
-The phone number is 1-800-634-6133. It's the world's largest anti-aging exposition. It's in Las Vegas, and Art, I'm hoping you're going to be there. And it is free to any of Art Bell listeners who want to become members of the American Academy of Anti-Aging Medicine. All they have to do is dial 1-800-634-6133.
+The phone number is 1-800-634-6133. It's the world's largest anti-aging exposition. It's in Las Vegas, and, Art, I'm hoping you're going to be there. And it is free to any of Art Bell listeners who want to become members of the American Academy of Anti-Aging Medicine. All they have to do is dial 1-800-634-6133.
 
 [01:51:04] Art Bell:  
 Generous offer, Doctor. I'll come to you on the line in a moment and get whatever secrets we're going to discuss. That's it for tonight. EQ Pegasi. Go take a look. Good night.

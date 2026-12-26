@@ -1607,7 +1607,7 @@ And you are not old, my dear. I'm going - I'm 52, and I'm trailing right behind 
 It's all a state of mind.
 
 [02:30:31] Caller 2 (Jessica):  
-But anyway, nice to meet you, Miss Eadie. Two questions, and Art, please don't click me off because my BayGen should arrive tomorrow.
+But anyway, nice to meet you, Miss Eadie. Two questions, and, Art, please don't click me off because my BayGen should arrive tomorrow.
 
 [02:30:39] Art Bell:  
 All right, all right.

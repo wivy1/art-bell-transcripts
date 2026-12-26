@@ -910,7 +910,7 @@ Okay. So that is true. You know, they're not hoodwinking their readership, but i
 Mike, I have a question for you. Sure, and that is this. He said, Grant said that the mathematical probabilities of finding, say, 41 names, Isaiah 52 and 53, would be billions to one. How do you refute that?
 
 [01:47:59] Michael Heiser:  
-Well, if you go with if you insert or delete the 150 115 letter differences I'm talking about, the code evaporates. Now up on my website, again, I'm not a statistician, but I have some quotations. You go up to the website, and by the way, I have to mention this since Art, you've been so kind to have me on again. I am practically giving away the book. It's 50% off, but only to your audience and only for two days. And you can't get it through Amazon. You've got to go through my site.
+Well, if you go with if you insert or delete the 150 115 letter differences I'm talking about, the code evaporates. Now up on my website, again, I'm not a statistician, but I have some quotations. You go up to the website, and by the way, I have to mention this since, Art, you've been so kind to have me on again. I am practically giving away the book. It's 50% off, but only to your audience and only for two days. And you can't get it through Amazon. You've got to go through my site.
 
 [01:48:28] Art Bell:  
 Oh.

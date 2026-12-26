@@ -2747,7 +2747,7 @@ Good question.
 No, we actually haven't. There's quite a few groups that do, and you know, obviously a lot of the battlefields are haunted. In fact, I would venture to guess all of them are haunted. But we haven't actually.
 
 [02:36:45] Caller 19 (Derek):  
-All right, and Art, I'm also wondering about you know the sounds from Hell recording.
+All right, and, Art, I'm also wondering about you know the sounds from Hell recording.
 
 [02:36:50] Art Bell:  
 Yes.

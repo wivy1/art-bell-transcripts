@@ -855,7 +855,7 @@ You supplied that to us as corroborating evidence. Stand by, both of you. We'll 
 All right, back now to Courtney Brown and Whitley Strieber. Professor Brown, so the answer is, you will not release the name of this astronomer?
 
 [01:05:21] Courtney Brown:  
-Correct. And I gave my reasons for it. You know, and Art, this is not the first time that a fraudulent picture has come up. And you have to emphasize here that this fraud, this fraudulent picture, is not associated with any targeting that we've done as remote viewing.
+Correct. And I gave my reasons for it. You know, and, Art, this is not the first time that a fraudulent picture has come up. And you have to emphasize here that this fraud, this fraudulent picture, is not associated with any targeting that we've done as remote viewing.
 
 [01:05:42] Art Bell:  
 Who cares? It was given as corroborating evidence for the Shramek photograph, which backed the remote viewing that you were doing. All right, Professor.

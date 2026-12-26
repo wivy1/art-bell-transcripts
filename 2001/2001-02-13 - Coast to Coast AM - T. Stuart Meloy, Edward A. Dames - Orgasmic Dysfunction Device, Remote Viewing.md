@@ -2582,7 +2582,7 @@ Yeah, my question for Ed, hi, Ed, nice to have you back on the air.
 Thank you.
 
 [03:27:29] Caller 8 (Lori):  
-With Art, of course, and Art, welcome back.
+With Art, of course, and, Art, welcome back.
 
 [03:27:32] Art Bell:  
 Thank you.

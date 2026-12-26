@@ -941,7 +941,7 @@ All right, and as far as Cayce himself returning by the end of this century,
 Edgar Cayce, in his classic vision, saw himself as a young man sometime between 1999 and possibly the vision was as late as 2015, as being in some type of craft. It sounded remarkably like some type of technology associated with extraterrestrials, and he had his classic vision of the Earth with the Earth changes that again we discussed in some detail earlier in the program. Now, whether or not that means that he is physically incarnate, or whether that means that as a soul he was viewing the planet's direction or fate based on the predictions he was given, is still open to some interpretation.
 
 [01:52:42] Caller 6 (Karen):  
-All right, and Art, lots of love to Richard.
+All right, and, Art, lots of love to Richard.
 
 [01:52:45] Art Bell:  
 Thank you.

@@ -1413,7 +1413,7 @@ It confounds me how I was so blind until I moved out of Suffolk County until I m
 You're sitting right in the midst of this emanation.
 
 [01:09:27] Caller 8:  
-Exactly. It just sounds so fantastic, and Art, I can tell by your voice, by you know the entire conversation you've been having. It just sounds so fantastic. But it makes sense. I don't know.
+Exactly. It just sounds so fantastic, and, Art, I can tell by your voice, by you know the entire conversation you've been having. It just sounds so fantastic. But it makes sense. I don't know.
 
 [01:09:40] Art Bell:  
 Well, all right. Thank you.

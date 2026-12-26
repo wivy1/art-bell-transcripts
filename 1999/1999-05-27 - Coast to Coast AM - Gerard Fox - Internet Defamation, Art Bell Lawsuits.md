@@ -367,7 +367,7 @@ That's absolutely right. There is a tremendous debate going on both on Capitol H
 Irresponsibility always seems to bring laws or regulation, and nobody- And I'm an advocate of free speech. I couldn't be more so. But like newspapers and television stations, if you, in essence, broadcast something on the internet, then there should be accountability for that. In other words, you ought not be able to run in and shout "fire" and then simply have no accountability for it as people get trampled trying to get out of the theater. If you do that in the internet or on the internet, then you really are not exercising free speech as we have defined it this evening, have you?
 
 [00:56:36] Gerard Fox:  
-Well, not as it was envisioned, and Art, of course, the troubling factor here is for someone such as yourself, who has the loyal support of not just your network but the people who listen. You can come to an attorney like myself, and you can self-police, and we will self-police this. There will be a conclusion, and these people will be held accountable.
+Well, not as it was envisioned, and, Art, of course, the troubling factor here is for someone such as yourself, who has the loyal support of not just your network but the people who listen. You can come to an attorney like myself, and you can self-police, and we will self-police this. There will be a conclusion, and these people will be held accountable.
 
 [00:57:00] Art Bell:  
 For a lot of people who can't do that, there is no solution, is there?

@@ -116,7 +116,7 @@ I know that's true, and yet, and if you'll examine this with me, Art, I think we
 All right. What exactly is the intimate enemy?
 
 [00:14:13] Guy Finley:  
-Well, in this instance, what we're describing, and Art, I beg of you when I go too far afield, you jerk on my collar here. Nothing that we'll talk about or that I'm going to say isn't self-evident.
+Well, in this instance, what we're describing, and, Art, I beg of you when I go too far afield, you jerk on my collar here. Nothing that we'll talk about or that I'm going to say isn't self-evident.
 
 [00:14:30] Art Bell:  
 Okay.

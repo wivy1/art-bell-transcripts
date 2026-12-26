@@ -874,7 +874,7 @@ Oh, excellent. Good morning.
 Good morning.
 
 [01:22:28] Caller 8 (Tulsa):  
-Good morning, Mr. Thomas. I'm really glad to see and hear that you're doing this, and Art, you shouldn't feel bad about presenting this to the public. It needs to be presented. You shouldn't feel very good. I feel, I, you know what? I feel angry at those individuals who are.
+Good morning, Mr. Thomas. I'm really glad to see and hear that you're doing this, and, Art, you shouldn't feel bad about presenting this to the public. It needs to be presented. You shouldn't feel very good. I feel, I, you know what? I feel angry at those individuals who are.
 
 [01:22:43] Art Bell:  
 No, it's worse than anger. It's sad. Insane. On our. To imagine that they would do this makes me unspeakably sad.

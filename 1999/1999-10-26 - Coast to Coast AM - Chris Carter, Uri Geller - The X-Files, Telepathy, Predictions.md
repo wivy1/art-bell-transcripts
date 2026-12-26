@@ -1492,7 +1492,7 @@ And suddenly, out of nowhere, I heard a voice shouting in my head, and I panicke
 By now he's panicked.
 
 [02:00:49] Uri Geller:  
-Yeah, and I started shaking him, and I shouted, "Stop the car! Stop the car!" And luckily he sort of swung the car off the road, and suddenly the door opened, almost like an invisible hand opened it, and out I was thrown out of the car with such force, it almost embedded me into the ground. The whole event lasted for maybe I don't know 20 seconds, and then it suddenly stopped, and I had a strange reaction. I ran into the gas station and I started flicking through magazines and newspapers. I was embarrassed. Then I walked back to the car and I told the driver to continue driving. I lowered the window of the car and Art, I threw out 17,000 pounds out of the window.
+Yeah, and I started shaking him, and I shouted, "Stop the car! Stop the car!" And luckily he sort of swung the car off the road, and suddenly the door opened, almost like an invisible hand opened it, and out I was thrown out of the car with such force, it almost embedded me into the ground. The whole event lasted for maybe I don't know 20 seconds, and then it suddenly stopped, and I had a strange reaction. I ran into the gas station and I started flicking through magazines and newspapers. I was embarrassed. Then I walked back to the car and I told the driver to continue driving. I lowered the window of the car and, Art, I threw out 17,000 pounds out of the window.
 
 [02:01:36] Art Bell:  
 Ooh, ooh!
@@ -1705,7 +1705,7 @@ Meaning that life ceases absolutely.
 Yes, that the energy does not is not destroyed. Of course, it is not, but that it is simply dispersed.
 
 [02:17:11] Uri Geller:  
-Yes, but Art, you just said a few minutes ago, that sometimes these forces or these visitations come from inside us.
+Yes, but, Art, you just said a few minutes ago, that sometimes these forces or these visitations come from inside us.
 
 [02:17:24] Art Bell:  
 Correct. That it may be, yes.
