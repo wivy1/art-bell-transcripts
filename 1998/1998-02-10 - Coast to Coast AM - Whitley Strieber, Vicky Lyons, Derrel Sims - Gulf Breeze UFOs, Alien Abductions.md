@@ -1331,7 +1331,7 @@ Or you're taught very little.
 Mm-hmm.
 
 [01:53:18] Derrel Sims:  
-Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of one of my detractors. Actually, stood up in the middle of the conference and just shouted. She says, "Prove it." And I told her that I said I fit in the last two categories,
+Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of- one of my detractors, actually- stood up in the middle of the conference and just shouted. She says, "Prove it." And I told her that I said I fit in the last two categories,
 
 [01:53:44] Art Bell:  
 Which are

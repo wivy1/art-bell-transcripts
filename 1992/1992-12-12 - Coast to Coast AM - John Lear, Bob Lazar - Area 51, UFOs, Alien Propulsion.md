@@ -228,10 +228,10 @@ I used to think that not true, John, that the American public was prepared to ha
 That's correct.
 
 [00:27:36] Art Bell:  
-Because enough of the percentage of the people, particularly religious folks, are so offended and downright angry that you just have to imagine a total chaos would
+Because enough of the percentage of the people, particularly religious folks, are so offended and downright angry that you just have to imagine a total chaos would be...
 
 [00:27:47] John Lear:  
-be downright angry that you would even suggest something like that, and so it's better just not to open Pandora's box at all, not even to open it a crack, and that's why the government is ridiculous as they sound when you have a saucer three times the size of an aircraft carrier flying alongside a cargo 747 for 45 minutes, you know, telling the public it's the planet Venus because they'd probably rather believe that.
+Downright angry that you would even suggest something like that, and so it's better just not to open Pandora's box at all, not even to open it a crack, and that's why the government is ridiculous as they sound when you have a saucer three times the size of an aircraft carrier flying alongside a cargo 747 for 45 minutes, you know, telling the public it's the planet Venus because they'd probably rather believe that.
 
 [00:28:18] Art Bell:  
 How do they keep getting away with this, John? I sometimes wonder about that. You hear about what sounds like a documented, dead rock, solid sighting, you know, by somebody like yourself with many years flying, and inevitably, the government or some arm of the government issues a perfectly ridiculous explanation that seems to quiet everything down.

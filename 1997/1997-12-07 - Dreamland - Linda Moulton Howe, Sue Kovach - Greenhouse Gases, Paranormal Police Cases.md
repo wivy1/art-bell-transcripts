@@ -1348,11 +1348,11 @@ Have you ever seen night vision, Sue?
 [01:35:44] Sue Kovach:  
 No, I haven't. I mean, not- I haven't personally used it, but I've certainly talked with people who have.
 
-[01:35:53] Art Bell:  
-All right, east of the Rockies. You're on the air with Sue Kovach and Art Bell.
+[01:35:51] Art Bell:  
+Oh, boy. All right, east of the Rockies. You're on the air with Sue Kovach and Art Bell. Hello.
 
 [01:35:58] Caller 7:  
-Hello. Hi.
+Hi.
 
 [01:35:58] Art Bell:  
 Where are you, pray tell?

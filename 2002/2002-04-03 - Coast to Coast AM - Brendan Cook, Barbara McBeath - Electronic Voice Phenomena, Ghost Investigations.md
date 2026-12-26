@@ -932,7 +932,7 @@ Like around
 Oh man! That sounds like am I dead?
 
 [01:18:04] Barbara McBeath:  
-Yes, I love the EVPs. Are very whispery. Some of them are so much of a whisper that we don't, we cannot use them for a radio show.
+Yes, I mean, a lot of the EVPs are very whispery. Some of them are so much of a whisper that we don't, we cannot use them for a radio show.
 
 [01:18:17] Art Bell:  
 Why a whisper? I mean, that clearly is a whisper. It's not a loud voice coming in weakly, as in a whisper. It's a whisper, whisper, as in "Am I dead?"

@@ -1451,10 +1451,16 @@ No, I would disagree with that. Bill Clinton is a...
 Oh.
 
 [01:43:10] Caller 31 (Charlie):  
-Bill Clinton has had one wife. He has kept his family together. Is that true with Bob Dole? No. Has Bob Dole ever ever fooled around on his wife? All I can say is that it's funny how he kicked his wife and kid out of the house. Well, you have absolutely
+Bill Clinton has had one wife. He has kept his family together. Is that true with Bob Dole? No. Has Bob Dole ever ever fooled around on his wife? All I can say is that it's funny how he kicked his wife and kid out of the house.
 
 [01:43:23] Art Bell:  
-No evidence. No evidence that Bob Dole has had a series of.
+Well, you, you have absolutely no evidence.
+
+[01:43:23] Caller 31 (Charlie):  
+And moved in, and moved in with...
+
+[01:43:26] Art Bell:  
+No evidence that Bob Dole has had a series of trysts.
 
 [01:43:28] Caller 31 (Charlie):  
 There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Dole all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Dole is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
@@ -2409,7 +2415,7 @@ Yeah.
 Sounds great. Hey, Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
 
 [02:39:01] Art Bell:  
-It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
+It is a cool book, and I haven't advertised in a long time. I've got a neat fax here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
 
 [02:39:27] Caller 48:  
 Well, go Art. Just keep keep on doing great work. Okay.

@@ -1302,10 +1302,10 @@ Yeah, I mean that's the most terrifying principle that that something could happ
 Let's go to the first-time caller line, Richard, in Las Vegas, my stomping grounds. How are you doing?
 
 [02:35:24] Caller 19 (Richard):  
-I'm very well. Merry Christmas to both of you. I know we're short on time, so a real quick one for David. I was emboldened to go off of the ET subject in that you, David, on the three or four calls ago, were mentioning energy as being the key to shall we say energy is key to everything.
+I'm very well. Merry Christmas to both of you. I know we're short on time, so a real quick one for David. I was emboldened to go off of the ET subject in that you, David, on the three or four calls ago, were mentioning energy as being the key to, shall we say-
 
-[02:35:49] Art Bell:  
-Yeah,
+[02:35:47] Art Bell:  
+Energy is key to everything. Yeah.
 
 [02:35:49] Caller 19 (Richard):  
 Right. Fine. 10 years ago, in round numbers, David, you wrote an article for a now defunct Perceptions magazine. You may recall about Bogan Magzic and cold fusion. I was very fortunate to be able to edit that article for you and was in touch with you at that time.

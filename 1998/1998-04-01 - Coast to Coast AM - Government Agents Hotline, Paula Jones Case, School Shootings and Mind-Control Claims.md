@@ -859,7 +859,13 @@ Oh, okay, thanks. I'd like to say, Mister Bell, like, yeah, your show's pretty g
 It's been a long time. It's been a long time since I did one of those.
 
 [00:59:12] Caller 8:  
-Okay, because I thought you were supposed to maybe do one in March, but that's okay. I'm there listening.
+Okay, because I thought you were supposed to maybe do one in March, but that's okay.
+
+[00:59:17] Art Bell:  
+I know.
+
+[00:59:17] Caller 8:  
+I'm there listening.
 
 [00:59:18] Art Bell:  
 I know I meant to. I now here I am. I've got a time machine. Yeah, in order, I

@@ -740,10 +740,22 @@ Classic descriptions.
 The most disturbing thing about it that I didn't hear you comment that still haunts me to this day when I think about is its head movement. It kind of moved its head almost like a like a pigeon and very very kind of darty, very quick head movements. And
 
 [01:23:14] Linda S. Godfrey:  
-You know, it's funny you should say that because I just recently had somebody write me the same thing. They said it was, as they looked at it, it was moving its head sort of back and forth as if it was kind of trying to measure when was the best time to pounce. Mm-hmm.
+You know, it's funny you should say that because I just recently had somebody write me the same thing. They said it was, as they looked at it, it was moving its head sort of back and forth as if it was kind of trying to measure when was the best time to pounce.
 
 [01:23:32] Caller 3:  
-And when I saw this, it was maybe about two feet away from me. Yeah, yeah. And I don't think it knew I was there because I was sleeping in a Volkswagen van, and it was in a campground called Otter Lake in Pennsylvania. And there was a couple of hunters that were up fairly late by the fire, and it seemed to be very engaged in what they were doing, and it was paying a lot of attention to them, peering its head around at the campers very you know suddenly. And at first, I thought it was another camper, and you know, my eyes adjusted, and I saw it was. You know, I was absolutely terrified. And for the rest of the night, I you know me and my buddy just you know cowered in the van, and we even called the state police, and you know they acted like they didn't know where we were and thought we were drunk.
+Mm-hmm. And when I saw this, it was maybe about two feet away from me.
+
+[01:23:40] Art Bell:  
+Ay yi yi.
+
+[01:23:41] Caller 3:  
+And I don't-
+
+[01:23:41] Linda S. Godfrey:  
+Yikes!
+
+[01:23:42] Caller 3:  
+I don't think it knew I was there because I was sleeping in a Volkswagen van, and it was in a campground called Otter Lake in Pennsylvania. And there was a couple of hunters that were up fairly late by the fire, and it seemed to be very engaged in what they were doing, and it was paying a lot of attention to them, peering its head around at the campers very you know suddenly. And at first, I thought it was another camper, and you know, my eyes adjusted, and I saw it was. You know, I was absolutely terrified. And for the rest of the night, I you know me and my buddy just you know cowered in the van, and we even called the state police, and you know they acted like they didn't know where we were and thought we were drunk.
 
 [01:24:28] Art Bell:  
 How did they treat you?

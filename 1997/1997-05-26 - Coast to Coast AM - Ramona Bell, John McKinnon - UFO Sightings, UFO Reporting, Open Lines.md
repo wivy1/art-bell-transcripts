@@ -1073,7 +1073,13 @@ Well, it's drawing all this publicity to Door County and it's directly tied to D
 Yeah, but why would that stop tourism? I mean,
 
 [01:11:26] Caller 11 (Eric):  
-It's not the image that they want. No, yeah. You also have to remember, Peterson. I believe it's Peterson Builders. It's been a while since it's been up there. I mean, big naval contracts. There's also there's rumored to have a lot of retired FBI and retired CIA agents that live up there. If not full time, then during the summer or the winter months.
+It's not the image that they want.
+
+[01:11:28] John McKinnon:  
+No, they're really image...
+
+[01:11:29] Caller 11 (Eric):  
+Yeah. You also have to remember, Peterson. I believe it's Peterson Builders. It's been a while since it's been up there. I mean, big naval contracts. There's also there's rumored to have a lot of retired FBI and retired CIA agents that live up there. If not full time, then during the summer or the winter months.
 
 [01:11:46] Art Bell:  
 Really?

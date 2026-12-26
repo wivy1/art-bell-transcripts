@@ -1801,19 +1801,25 @@ And that's kind of interesting. And it's not something that I would say. Okay, y
 So it's not like they're wearing a little label.
 
 [03:06:41] Albert Taylor:  
-No, no. But you know, in other words, in
+No, no.
+
+[03:06:43] Art Bell:  
+But you know.
+
+[03:06:43] Albert Taylor:  
+But you do have an understanding.
 
 [03:06:44] Art Bell:  
-Other words, in
+In other words, in other words, in that-
 
 [03:06:45] Albert Taylor:  
-That plane. Okay, in other words,
+I'm not... sure how to explain what that understanding is.
 
-[03:06:47] Art Bell:  
-In
+[03:06:46] Art Bell:  
+Okay, in other words, in that plane.
 
 [03:06:47] Albert Taylor:  
-That plane.
+But you do have one.
 
 [03:06:48] Art Bell:  
 In that plane, you just know.
