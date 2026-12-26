@@ -1143,7 +1143,7 @@ What have you heard about that?
 What do you mean the whales are turning?
 
 [02:18:29] Robert Ghost Wolf:  
-Well, there was just just the last night I heard that it was on the news. I don't watch television, so I have to listen to my friends. But it was on the news that they had actual footage of a whale being attacked by first. They said it was. sharks, but it turned out that was killer whales. Basically, turned around and attacked the whale and killed it. This is unheard of behavior, but it's correlated directly to the Hopi prophecies, where they said that it will reach the time where where the animals because we have lost 50% of the animal species in the last forty years, thirty years that we had thirty forty years ago.
+Well, there was just just the last night I heard that it was on the news. I don't watch television, so I have to listen to my friends. But it was on the news that they had actual footage of a whale being attacked by first. They said it was sharks, but it turned out that was killer whales. Basically, turned around and attacked the whale and killed it. This is unheard of behavior, but it's correlated directly to the Hopi prophecies, where they said that it will reach the time where where the animals because we have lost 50% of the animal species in the last forty years, thirty years that we had thirty forty years ago.
 
 [02:19:08] Art Bell:  
 Few other

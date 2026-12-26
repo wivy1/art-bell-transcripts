@@ -2551,7 +2551,7 @@ Oh, still, yeah, we're still number one, but not for long. We got a new governor
 Well, I wish you all luck.
 
 [02:15:02] Caller 40 (Tim):  
-Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the misuse of the Constitution of the United States and the way all the politicians in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
+Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the misuse of the Constitution of the United States and the way all the politicians in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas and what they think would be the right thing.
 
 [02:15:48] Art Bell:  
 I appreciate your call, sir. Thank you. Anybody else want to nominate the most politically corrupt state? Is it Louisiana? Is it Arkansas? Is it one not yet mentioned? Who knows? On our international line, you're on the air. Top of the morning. Where are you calling from, please?

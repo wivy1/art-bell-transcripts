@@ -1015,7 +1015,7 @@ Yes, to Stan. Back to a little bit earlier, talking about ideas that he got. Do 
 It's possible. As I said, I never like knew that I was in anybody's mind or anything like that. It was like it was a huge database without personality, and it was like three dimensional color movies that you could move in by command. And certainly, this could have been some kind of a post hypnotic or a post indoctrination or training event. I don't know how to separate the two unless we go back in with hypnosis again and dig it out. And I have never been that keen to do it again.
 
 [01:17:04] Caller 13:  
-Yeah, that's what I was curious about that. And then the other question I had for Art was in regards to a gentleman you had on your show several weeks ago. discussing energy sources and cold fusion.
+Yeah, that's what I was curious about that. And then the other question I had for Art was in regards to a gentleman you had on your show several weeks ago discussing energy sources and cold fusion.
 
 [01:17:18] Art Bell:  
 Yes,
@@ -2835,7 +2835,7 @@ You’re Art, right?
 Yes, would seem so. Okay.
 
 [02:37:53] Caller 42:  
-Sorry. After three hours of having a cordless phone up to my ear, I'm a little stir crazy here. last night you said there. I'm not saying you said it. I'm. I believe you said that no war has ever been fought on U.S. soil.
+Sorry. After three hours of having a cordless phone up to my ear, I'm a little stir crazy here. Last night you said there. I'm not saying you said it. I'm. I believe you said that no war has ever been fought on U.S. soil.
 
 [02:38:10] Art Bell:  
 Well, the Civil War.

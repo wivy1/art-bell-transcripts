@@ -691,7 +691,7 @@ All right, let's do it then. West of the Rockies, you're on the air with Doctor 
 Hi, this is John from San Clemente. Yes, I'm looking at a photograph of you holding up a bent fork in your right hand. Whatever happened to the psychokinetic experiments? Are they realistic? Do they work at a great distance?
 
 [01:26:44] John B. Alexander:  
-I don't know what you're looking at. Obviously, a different topic. Basically, well, if you really want a complete record of the program, including maybe where you have that picture, a guy by the name of Jim Schnabel has just written a book called "Remote Viewers." It's in paperback. has just come out within the week, and really tells the entire history of both remote viewing and the psychokinetic work, which pretty much has dissipated.
+I don't know what you're looking at. Obviously, a different topic. Basically, well, if you really want a complete record of the program, including maybe where you have that picture, a guy by the name of Jim Schnabel has just written a book called "Remote Viewers." It's in paperback, has just come out within the week, and really tells the entire history of both remote viewing and the psychokinetic work, which pretty much has dissipated.
 
 [01:27:19] Art Bell:  
 All right, Doctor, you were holding a bent fork in that photograph. I'm not familiar with the photograph. Who bent that fork, and how was it done?

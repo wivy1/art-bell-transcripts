@@ -848,7 +848,7 @@ Okay. The patch depicts on the left in yellow the moon with a face, which we all
 Right.
 
 [01:05:00] Richard C. Hoagland:  
-Except it's not, the A does not stand for Apollo, the A stands in Egyptian for Asar, which is the Egyptian name for Osiris Orion. multi-level symbology of this patch is Egyptian through and through. It is not Greek. It is not Apollo. It is pyramidal. It is ancient Egyptian. It is the Giza plateau. It is a stunning connection between NASA and a place NASA has no business being interested in. And why do we have a shuttle named Atlantis?
+Except it's not, the A does not stand for Apollo, the A stands in Egyptian for Asar, which is the Egyptian name for Osiris Orion. Multi-level symbology of this patch is Egyptian through and through. It is not Greek. It is not Apollo. It is pyramidal. It is ancient Egyptian. It is the Giza plateau. It is a stunning connection between NASA and a place NASA has no business being interested in. And why do we have a shuttle named Atlantis?
 
 [01:05:41] Art Bell:  
 Well, why do we? We don't know, do we?

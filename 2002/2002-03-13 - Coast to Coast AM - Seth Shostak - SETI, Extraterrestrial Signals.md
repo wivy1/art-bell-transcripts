@@ -1763,7 +1763,7 @@ Well, I got to tell you, Mister Shostak.
 Show stack. Show stack.
 
 [02:24:39] Caller 9 (Gordon):  
-Excuse me. Number one, on the moon itself, there's a large contingency. of ET presence that are waiting for this event in two zero zero three, and they have been.
+Excuse me. Number one, on the moon itself, there's a large contingency of ET presence that are waiting for this event in two zero zero three, and they have been.
 
 [02:24:52] Art Bell:  
 What what event?

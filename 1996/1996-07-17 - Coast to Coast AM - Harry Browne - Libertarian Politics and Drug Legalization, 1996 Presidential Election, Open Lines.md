@@ -1764,7 +1764,7 @@ Yes. I had a few things I wanted to talk about. First of all, it was relating to
 No.
 
 [03:22:09] Caller 21:  
-Okay. second of all, I just wanted to say I love that song "Midnight at the Oasis." He always plays.
+Okay. Second of all, I just wanted to say I love that song "Midnight at the Oasis." He always plays.
 
 [03:22:14] Art Bell:  
 Ah, me too. It is yes. Yeah, you have. That's because you live in the desert down there in Tucson, so you identify with it.

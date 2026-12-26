@@ -3879,7 +3879,7 @@ That's what I was about to say. Who knows? It may have already happened, and tha
 Well, it could happen. I think it's the only way that I mean, there's no there is no other way.
 
 [03:09:50] Art Bell:  
-Now here's a here's a more here's a more important question. Let's say you're on that you're the you're the guy who's got to make the decision. scientists are sitting there advising you, and they're saying, "Look, things are spinning out of control. The environment will not longer, very much longer, support a human life. And if we do not do something, all life will be lost. Do you wish to now release the organism?
+Now here's a here's a more here's a more important question. Let's say you're on that you're the you're the guy who's got to make the decision. Scientists are sitting there advising you, and they're saying, "Look, things are spinning out of control. The environment will not longer, very much longer, support a human life. And if we do not do something, all life will be lost. Do you wish to now release the organism?
 
 [03:10:23] Caller 34 (Mike):  
 Well, I would think I would say it's either going to be that, or the Earth is just going to it's going to reach its carrying capacity for mankind.
