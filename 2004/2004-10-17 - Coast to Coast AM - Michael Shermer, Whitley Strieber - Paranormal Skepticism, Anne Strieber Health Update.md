@@ -1948,7 +1948,7 @@ Yeah, real effect. There's definitely something going on with out of body and ne
 Oh,
 
 [02:23:00] Michael Shermer:  
-The question is, what? Do these things represent something out there or inside our heads? And I think it's a inside the head phenomenon. I think it's a kind of experience that has to do oxygen deprivation to the brain, shock and trauma, the kind of thing that happens in surgeries, near drownings, car accidents, heart attacks, that that sort of thing that people experience. Part of the problem is we don't have a full, really satisfactory explanation for it. We have some ideas, the oxygen deprivation as being one, but because we don't really quite understand what consciousness is, we're not going to know what an altered state of it is, whether it's a hypnotic state or near-death experience or out of body experience or whatever.
+The question is, what? Do these things represent something out there or inside our heads? And I think it's a inside the head phenomenon. I think it's a kind of experience that has to do oxygen deprivation to the brain, shock and trauma, the kind of thing that happens in surgeries, near drownings, car accidents, heart attacks, that that sort of thing that people experience. Part of the problem is we don't have a full, really satisfactory explanation for it. We have some ideas, the oxygen deprivation as being one, but because we don't really quite understand what consciousness is, we're not going to know what an altered state of it is, whether it's a hypnotic state or near-death experience or out-of-body experience or whatever.
 
 [02:23:48] Art Bell:  
 Okay, all this.

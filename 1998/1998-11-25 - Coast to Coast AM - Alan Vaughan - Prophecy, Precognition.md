@@ -1753,7 +1753,7 @@ Oh, I heard you tell it. I think the good story.
 Good, good, good. I'm glad I don't have to retell it. But almost inevitably, every guest who comes on the program, I will ask, "Look, isn't it? Isn't there some danger?" And they all inevitably say, "Oh no, no, no danger."
 
 [02:20:43] Alan Vaughan:  
-Well, I recall when I first got interested in that phenomenon, oh many years ago, and I talked with three people who, one after the other, now I didn't know each other, who'd had their out of body experiences during dreams and all three of them said that there were these dark entities that were trying to get into their body.
+Well, I recall when I first got interested in that phenomenon, oh many years ago, and I talked with three people who, one after the other, now I didn't know each other, who'd had their out-of-body experiences during dreams and all three of them said that there were these dark entities that were trying to get into their body.
 
 [02:21:06] Art Bell:  
 Yep.
@@ -1801,7 +1801,7 @@ Well, it was for her an emotional high point. Now that's very different from, sa
 Could be,
 
 [02:23:16] Alan Vaughan:  
-But you know, most when I take people to meditations, I tell them that you know the people often experience this sort of thing on the threshold of death. They'll have these out of body experiences or near-death experiences.
+But you know, most when I take people to meditations, I tell them that you know the people often experience this sort of thing on the threshold of death. They'll have these out-of-body experiences or near-death experiences.
 
 [02:23:35] Art Bell:  
 That's right,

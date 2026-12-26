@@ -291,7 +291,7 @@ Doctor Charlie Tart, Charles Honorton, many others have conducted studies showin
 Well, my limited, my little experience came on me, and I had no control over it, and I couldn't stop it. When it went away, it went away, and I've never been able to get it back. So I have no idea what I did to produce it. I was in no in a perfectly reasonable, awake, conscious, daytime state when it occurred, and afterwards I was kind of shaken, but otherwise normal and so, what kind of state does one get in to encourage such an... such a happening?
 
 [00:30:08] Leo Sprinkle:  
-Now, for most people, it's spontaneous and they're not sure exactly what happened. You know, like a near-death experience, out of body experience, or accident illness.
+Now, for most people, it's spontaneous and they're not sure exactly what happened. You know, like a near-death experience, out-of-body experience, or accident illness.
 
 But for some people, through meditation and self hypnosis, are able to get into what some people, you know, athletes will call it the zone. Other people will call it altered states, where they feel as if time is standing still, that they are very much aware of what is going on inside them. They may or may not be aware of what's going on outside them.
 
@@ -894,7 +894,7 @@ It's a good possibility. This is what some people have claimed regarding the bib
 Doctor, how important is the near-death experience and research in that area? Your view.
 
 [01:24:05] Leo Sprinkle:  
-I think it's very important. I haven't done a great deal myself, but I've talked with the groups of people who've had near-death experiences, and of course Helen Wambach, when she came to our UFO conference one year, she'd had a near death experience after a triple bypass heart operation, and she said, Leo, first thing I thought of when I came out of this tunnel and talking with the father figure, who said, No, your work isn't done. You've been working on past life stuff. Now you've got to work on future life.
+I think it's very important. I haven't done a great deal myself, but I've talked with the groups of people who've had near-death experiences, and of course Helen Wambach, when she came to our UFO conference one year, she'd had a near-death experience after a triple bypass heart operation, and she said, Leo, first thing I thought of when I came out of this tunnel and talking with the father figure, who said, No, your work isn't done. You've been working on past life stuff. Now you've got to work on future life.
 
 She said, The first thing I thought of is I got to talk with Leo and his UFO contactees about future impressions. And her companion said, No, the first thing she asked for was another cigarette.
 

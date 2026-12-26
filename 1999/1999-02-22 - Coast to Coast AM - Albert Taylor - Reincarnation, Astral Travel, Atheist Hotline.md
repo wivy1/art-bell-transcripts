@@ -625,7 +625,7 @@ Right. Right. And that has to do with being available. Like I mentioned before, 
 It's true.
 
 [00:33:58] Albert Taylor:  
-And yesterday is a canceled check. We only have right now, so it's very, very important for us to be alert and aware right now, because things are happening to us to help us to evolve every minute of the day. Sometimes I never thought I'd even get into this. I was talking, you know, I started off having out of body experiences, and now it's opened the door so wide that I'm covering reincarnation and past lives and more evolution.
+And yesterday is a canceled check. We only have right now, so it's very, very important for us to be alert and aware right now, because things are happening to us to help us to evolve every minute of the day. Sometimes I never thought I'd even get into this. I was talking, you know, I started off having out-of-body experiences, and now it's opened the door so wide that I'm covering reincarnation and past lives and more evolution.
 
 [00:34:25] Art Bell:  
 You know why? I'll tell you why. Because it's all tied together.
@@ -634,7 +634,7 @@ You know why? I'll tell you why. Because it's all tied together.
 Exactly.
 
 [00:34:29] Art Bell:  
-That's the book I just wrote with Brad called The Source. I think that out of body experiences, the realm that you travel in, near death experiences, ghosts, goblins, poltergeists, all these different, even Bigfoot and all the rest of these things that seem to be visible and invisible and here and gone and barely at the edge of sight, things we can see, you know, like I say in Dreamland, out of the corner of our eyes.
+That's the book I just wrote with Brad called The Source. I think that out-of-body experiences, the realm that you travel in, near death experiences, ghosts, goblins, poltergeists, all these different, even Bigfoot and all the rest of these things that seem to be visible and invisible and here and gone and barely at the edge of sight, things we can see, you know, like I say in Dreamland, out of the corner of our eyes.
 
 [00:34:57] Albert Taylor:  
 Right.
@@ -649,7 +649,7 @@ Right, right, and even scientists are coming to the point now. NASA scientists a
 I can, however, explain radio waves. I can explain the process and how it occurs, and why you don't see it. But I can't explain reincarnation. I can't explain soul travel. I can't explain coming out of your body with your soul, and I still can't even conceive exactly what my soul is.
 
 [00:36:10] Albert Taylor:  
-Well, seven years ago, I didn't. I wouldn't. I would have never thought I'd be explaining it. But I can tell you this: the only thing that makes sense to me is that you know, and it really goes back to all kinds of religious and spiritual beliefs that people have, where they talk about us having an eternal soul. If we have an eternal soul, and in the Bible it says, "Before I placed thee in the womb, I knew thee." So if we're talking about this soul that existed prior to being human or prior to being born, then that it makes sense to me that that soul is not permanently connected to the physical body. If it's you know, and through the near death experience, people find that soul dislodged. But you don't have to have a near death experience to find out that the soul and the body are two different things. And that's where the out of body or spontaneous out of body kicks in. And that's where you find out that truly, you really are this intelligent life form of some sort that is eternal. So I think that's that explains the out of body experience because the soul is something that definitely exists beyond the physical. It's just right now it's just occupying the physical body.
+Well, seven years ago, I didn't. I wouldn't. I would have never thought I'd be explaining it. But I can tell you this: the only thing that makes sense to me is that you know, and it really goes back to all kinds of religious and spiritual beliefs that people have, where they talk about us having an eternal soul. If we have an eternal soul, and in the Bible it says, "Before I placed thee in the womb, I knew thee." So if we're talking about this soul that existed prior to being human or prior to being born, then that it makes sense to me that that soul is not permanently connected to the physical body. If it's you know, and through the near-death experience, people find that soul dislodged. But you don't have to have a near-death experience to find out that the soul and the body are two different things. And that's where the out of body or spontaneous out of body kicks in. And that's where you find out that truly, you really are this intelligent life form of some sort that is eternal. So I think that's that explains the out-of-body experience because the soul is something that definitely exists beyond the physical. It's just right now it's just occupying the physical body.
 
 [00:37:22] Art Bell:  
 See, I can't say I believe that.
@@ -1498,7 +1498,7 @@ That's a good question. I'm not pretending I would even begin to know.
 Oh.
 
 [01:13:01] Albert Taylor:  
-Not even. You know, because you have out of body experiences doesn't mean you become super knowledgeable about every kind of thing that there is going on. Is non physical. To me, this is just a little window that I'm getting some understanding about. It doesn't mean that now I have all the answers. I wouldn't even pretend to say that. I'm just trying to share some things that have happened to me that I found out that are happening to other people. There's still a lot of things that I don't know about it that I'm definitely willing to explore and find out.
+Not even. You know, because you have out-of-body experiences doesn't mean you become super knowledgeable about every kind of thing that there is going on. Is non physical. To me, this is just a little window that I'm getting some understanding about. It doesn't mean that now I have all the answers. I wouldn't even pretend to say that. I'm just trying to share some things that have happened to me that I found out that are happening to other people. There's still a lot of things that I don't know about it that I'm definitely willing to explore and find out.
 
 [01:13:34] Art Bell:  
 Although you have said, and many people have said, that OBEs can travel through not just space, but time as well. In other words, you can literally travel through time to another era, another complete time, and observe what's going on.
@@ -1786,7 +1786,7 @@ And I guarantee everyone's going to have a great time. But yeah, I think you sho
 Yeah, I understand. If you want, will you come away from that knowing how to do an OBE?
 
 [01:31:10] Albert Taylor:  
-You will have a matter of fact. I think you will have one of the most the best foundations for practicing and possibly achieving out of body experience than you could ever get from any one book because you have three people there giving you all kinds of information. You can ask questions real time and get answers real time because a lot of people are having these experiences or close to having them and can't get quite past the fear or other limitations.
+You will have a matter of fact. I think you will have one of the most the best foundations for practicing and possibly achieving out-of-body experience than you could ever get from any one book because you have three people there giving you all kinds of information. You can ask questions real time and get answers real time because a lot of people are having these experiences or close to having them and can't get quite past the fear or other limitations.
 
 [01:31:37] Art Bell:  
 I hear you.
@@ -1828,7 +1828,7 @@ Yeah, I have some questions for you. You mentioned testing your the out of body 
 Yeah, a scientific piece of evidence of that kind.
 
 [01:32:46] Albert Taylor:  
-Right, right. I tried a lot of things. You know, the I tried oh identifying numbers on the back of doors or moving things physically or those type of things. And generally, when I've tried to do it or planned to do it didn't turn out that way. The things that happened were kind of when I wasn't thinking about it, like the visit to a friend's house when I described to her what the view was out the window. It wasn't like I planned to do that prior to it happening. It's kind of happened and I went with it. One of the things that recently I got approached by NBC. They're doing a new show, and they wanted me to. They put a box here in my house, and they wanted while one of my out of body experiences to reach inside the box astrally and find out what was inside the box. And the thing that with me, and I would hope someone else who maybe who doesn't have this particular problem, is when it comes down to having to prove and test, I get real nervous and one of the things that is helps me to get out of body is relaxation. So it's kind of in a test environment for me. It's been very, very difficult, but I would imagine, and I have heard of a lot of people who haven't had that problem. So I think no matter what, there should be ongoing research for this particular thing over and over again because I am an engineer scientist and I am definitely into repeatability. And I would love to gain as much control over this as we possibly could and understand it.
+Right, right. I tried a lot of things. You know, the I tried oh identifying numbers on the back of doors or moving things physically or those type of things. And generally, when I've tried to do it or planned to do it didn't turn out that way. The things that happened were kind of when I wasn't thinking about it, like the visit to a friend's house when I described to her what the view was out the window. It wasn't like I planned to do that prior to it happening. It's kind of happened and I went with it. One of the things that recently I got approached by NBC. They're doing a new show, and they wanted me to. They put a box here in my house, and they wanted while one of my out-of-body experiences to reach inside the box astrally and find out what was inside the box. And the thing that with me, and I would hope someone else who maybe who doesn't have this particular problem, is when it comes down to having to prove and test, I get real nervous and one of the things that is helps me to get out of body is relaxation. So it's kind of in a test environment for me. It's been very, very difficult, but I would imagine, and I have heard of a lot of people who haven't had that problem. So I think no matter what, there should be ongoing research for this particular thing over and over again because I am an engineer scientist and I am definitely into repeatability. And I would love to gain as much control over this as we possibly could and understand it.
 
 [01:34:18] Caller 6 (Bob):  
 Your experience, though, and I think you'll admit that it feeds skepticism.
@@ -2560,7 +2560,7 @@ A lot of these things are going to be at a lower level because they're not as ev
 Sure. Yes, I believe that we have.
 
 [02:20:20] Albert Taylor:  
-So you may not encounter them when you have an out of body experience.
+So you may not encounter them when you have an out-of-body experience.
 
 [02:20:21] Caller 12 (Dave):  
 Oh, I agree with you so much on that. I believe that there's certain levels that we all attain to try and strive to get, and we're here many times until we succeed on that.
@@ -2836,7 +2836,7 @@ Right,
 Sent me that and said, "Here's somebody who's written a book about it," and that's how it all occurred. And then, of course, I sent you an email and I said, "Help."
 
 [02:31:05] Albert Taylor:  
-Yes, and I thought to myself at first, I thought it was a joke because I thought Art Bell doesn't even know I'm alive. What is he doing emailing me? And I called you, and it was you. And I have, you know, here it is. What two years later, and like I am counting nine shows later, and I have a diary that's a number one L.A. Times bestseller. I have a television series coming out later this year based on my book, and I'm traveling all over the place talking to people about spiritual awareness and out of body experiences, and I am truly grateful because it is truly a miracle. And I want to thank you and her.
+Yes, and I thought to myself at first, I thought it was a joke because I thought Art Bell doesn't even know I'm alive. What is he doing emailing me? And I called you, and it was you. And I have, you know, here it is. What two years later, and like I am counting nine shows later, and I have a diary that's a number one L.A. Times bestseller. I have a television series coming out later this year based on my book, and I'm traveling all over the place talking to people about spiritual awareness and out-of-body experiences, and I am truly grateful because it is truly a miracle. And I want to thank you and her.
 
 [02:31:43] Art Bell:  
 Well, you're welcome. Glad to help. You've been good. That's why you've been back.
@@ -2863,7 +2863,7 @@ Yes. Well, dreams. You're talking about level of consciousness here and level of
 Well, I was talking more like, uh, I mean, pre-cognitive dreams, you know, you dream it.
 
 [02:32:17] Albert Taylor:  
-Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out of body experience. So yes, it's all related. It's just a lower level of awareness.
+Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out-of-body experience. So yes, it's all related. It's just a lower level of awareness.
 
 [02:33:11] Caller 14 (Brian):  
 Okay, thank you.
@@ -2878,7 +2878,7 @@ Hello, it's Scott calling from Auburn, California.
 Hello, Scott.
 
 [02:33:23] Caller 15 (Scott):  
-To KSTE 650 in Sacramento. I've had an out of body experience and a near-death experience. I was just wondering,
+To KSTE 650 in Sacramento. I've had an out-of-body experience and a near-death experience. I was just wondering,
 
 [02:33:35] Art Bell:  
 Were they the same?
@@ -2923,7 +2923,7 @@ Mhm.
 And I've yet to being able to describe it to people, other than you know what I'm telling you.
 
 [02:34:30] Albert Taylor:  
-Right, right. I totally understand. In 1993, July, I'll never ever forget it. I was having an out of body experience, and all of a sudden, I felt while I was floating above the bed, trying to figure out what I was going to do.
+Right, right. I totally understand. In 1993, July, I'll never ever forget it. I was having an out-of-body experience, and all of a sudden, I felt while I was floating above the bed, trying to figure out what I was going to do.
 
 [02:34:43] Caller 15 (Scott):  
 Right. Right.

@@ -1205,7 +1205,7 @@ Oh, you're. I'm sorry. KHVH Honolulu,
 Honolulu. All right.
 
 [01:30:42] Caller 7:  
-Yeah. Let's see. Oh, when you time travel, is it like a near-death experience or an out of body experience? Would you see a white light or anything like that?
+Yeah. Let's see. Oh, when you time travel, is it like a near-death experience or an out-of-body experience? Would you see a white light or anything like that?
 
 [01:30:53] Al Bielek:  
 This was not out of body. This was in body.

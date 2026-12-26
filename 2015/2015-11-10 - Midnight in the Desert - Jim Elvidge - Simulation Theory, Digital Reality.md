@@ -1424,7 +1424,7 @@ Hi, I'm calling from Massachusetts. I have a question. If we live in the Matrix,
 All right. Okay. Escape first, I guess.
 
 [02:22:38] Jim Elvidge:  
-Yeah. So I think we're outside of the time space continuum that we know of because that time space continuum is a an artifact of the reality learning lab, which is part of this system. So we really exist outside of that. Do we want to escape it? I don't know that we do. You know, if we want to, I don't have a theory on how to do it. But again, like I said before, from the people who have done astral traveling or had out of body experiences or near-death experiences or past life regressions or whatever, there isn't a whole lot of desire to escape.
+Yeah. So I think we're outside of the time space continuum that we know of because that time space continuum is a an artifact of the reality learning lab, which is part of this system. So we really exist outside of that. Do we want to escape it? I don't know that we do. You know, if we want to, I don't have a theory on how to do it. But again, like I said before, from the people who have done astral traveling or had out-of-body experiences or near-death experiences or past life regressions or whatever, there isn't a whole lot of desire to escape.
 
 [02:23:15] Art Bell:  
 Very quickly on Skype, Bill, you're on the air with Jim.
