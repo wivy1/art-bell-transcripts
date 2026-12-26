@@ -610,19 +610,16 @@ What is that?
 Sarinet is a highly classified installation in Antarctica. HAARP and Saronet will both link together, and they will create a shield around this entire planet. And it is something good, not bad. HAARP is not a bad thing.
 
 [00:33:18] Art Bell:  
-Well, not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people. Exactly. Things locked around here. Would
+Well, not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people.
 
-[00:33:55] Unknown Speaker 1:  
-Be
+[00:33:54] Lee Shargel:  
+Exactly.
 
-[00:33:56] Caller 4:  
-Like living
+[00:33:55] Art Bell:  
+Things walking around here.
 
 [00:33:56] Lee Shargel:  
-In
-
-[00:33:56] Caller 4:  
-A giant microwave.
+It would be like living in a giant microwave.
 
 [00:33:57] Art Bell:  
 Yeah, it's all very interesting. All right, first time caller, you are on the air with Doctor Shargel. Hi.
@@ -820,25 +817,16 @@ Yes, John.
 Is your guest saying that the dinosaur's extinction is like a result from this radiation wave?
 
 [00:40:14] Art Bell:  
-I
-
-[00:40:14] Caller 10 (John):  
-Think so, Doctor.
+I think so. Doctor?
 
 [00:40:16] Lee Shargel:  
 Yes, that's what we believe that it was the result of a large pulse of radiation passing over and through the Earth, which caused the extinction of the dinosaurs. It was in essence, they all were fried.
 
 [00:40:33] Caller 10 (John):  
-But wouldn't it like affect smaller species,
-
-[00:40:36] Lee Shargel:  
-Like
-
-[00:40:36] Caller 10 (John):  
-Like amphibians?
+But wouldn't it like affect smaller species, like, like amphibians and
 
 [00:40:37] Lee Shargel:  
-And it would only it would affect primarily species on the surface. Most of the smaller species hide underground,
+Well, it would only it would affect primarily species on the surface. Most of the smaller species hide underground,
 
 [00:40:46] Art Bell:  
 Or underwater,

@@ -648,10 +648,10 @@ So for because we've gotten ourselves brainwashed into a using one energy source
 I'm with you there.
 
 [00:57:15] Caller 8 (Kevin):  
-And it's why aren't these oil companies? See, I believe it is a conspiracy, and even if it's not, even if there is a genuine oil crisis, then why aren't the people who are making all this profit using that money to invest in other technologies for their children and their children's children? It's all about greed. It's all about making money. Why are we the people letting all? Why are we just letting our lives be ruined by the few that are
+And it's why aren't these oil companies? See, I believe it is a conspiracy, and even if it's not, even if there is a genuine oil crisis, then why aren't the people who are making all this profit using that money to invest in other technologies for their children and their children's children? It's all about greed. It's all about making money. Why are we the people letting all? Why are we just letting our lives be ruined by the few that are controlling the many?
 
 [00:57:49] Art Bell:  
-Controlling the many? I love you. You answer your own questions. I mean, you did that very well. You're right. It's greed. Why aren't we? Why aren't we having visions of wonderful? Putting money into all these different technologies? 'Cause we're greedy. You answer your own questions.
+You're, you're the kind of guy I like. I love you. You answer your own questions. I mean, you did that very well. You're right. It's greed. Why aren't we? Why aren't we having visions of wonderful? Putting money into all these different technologies? 'Cause we're greedy. You answer your own questions.
 
 [00:58:05] Caller 8 (Kevin):  
 Where's Congress? Where's Congress on these issues?
@@ -1311,8 +1311,11 @@ But am I ringing through here? It's the number one problem, Art. I hope someone 
 [01:36:59] Art Bell:  
 Well, inexplicably, we haven't built new refineries. The ones we have are getting old. In fact, the explosion they had down in Texas the other day-part of it, I guess, was, you know, safety and old stuff. And I don't know. They'll make some determination, but it is old stuff, and
 
+[01:37:14] Caller 17 (Jim):  
+And I
+
 [01:37:14] Art Bell:  
-there's not much of it.
+and there's not much of it.
 
 [01:37:15] Caller 17 (Jim):  
 And I heard just several years ago, just on a sideline story, when I really wasn't even paying attention to the energy crisis, you know, particular, there's some problem somewhere around Illinois and the Mississippi River where there's broken pipes. There's like a flow problem of our oil in this nation.
@@ -2188,10 +2191,7 @@ Yeah, if it wasn't for that, I wouldn't be able to listen at all.
 Right.
 
 [02:19:25] Caller 25 (Sean):  
-But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back 100 years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the way that it eased our lives and everything, and no one ever stopped to consider what
-
-[02:20:05] Caller 25 (Sean):  
-the long-term ramifications of building up a world economy that depends on this fuel source would be. And I mean, it's not just, you know.
+But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back 100 years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the way that it eased our lives and everything, and no one ever stopped to consider what the long-term ramifications of building up a world economy that depends on this fuel source would be. And I mean, it's not just, you know.
 
 [02:20:18] Art Bell:  
 Well, let's take what you've said. We're not long-term thinkers, and I don't know how we change that. Our CEOs can't think past the next quarter. Our politicians, most part, can't think past four years max. So, how do we develop long long-term thinking?

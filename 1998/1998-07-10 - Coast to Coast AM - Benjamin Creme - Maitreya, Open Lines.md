@@ -38,16 +38,16 @@ Yeah. Oh, I'm so glad you brought that up. Unbelievable. Why are people stupid e
 You know, I'm sitting here watching this, Art, and you know, people are getting gored and mauled.
 
 [00:24:45] Art Bell:  
-Of course. I mean, I mean, it's like the euthanasia cruise. I
+Of course. I mean, I mean, it's like the euthanasia cruise. I mean,
 
 [00:24:51] Caller 1:  
-mean, that's another
+That's another one.
 
 [00:24:51] Art Bell:  
-one. Why would anybody intentionally choose to run in full of a in front of a gigantic animal with horns, intent on running you through or trampling you. One. I totally agree. I totally agree.
+Why would anybody intentionally choose to run in full of a in front of a gigantic animal with horns, intent on running you through or trampling you. One.
 
-[00:25:03] Caller 1:  
-Also, I heard that they're supposed somebody's trying to start one in Nevada. There.
+[00:25:01] Caller 1:  
+I totally agree. I totally agree. Also, I heard that they're supposed somebody's trying to start one in Nevada. There.
 
 [00:25:08] Art Bell:  
 Start one what?

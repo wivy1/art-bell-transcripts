@@ -1558,10 +1558,10 @@ Well, I'm not clear on the question.
 Well, you know, in investigating that this is a humanoid type creature,
 
 [01:33:04] Art Bell:  
-You
+You mean?
 
 [01:33:04] Caller 9:  
-Mean? We don't know if it's alien. We don't know a lot of things, but a lot of experiments have been done on humans and diseases and so forth, and radiation or whatever. I just wondered if there's been any thought on could it have been created in some way here on Earth?
+We don't know if it's alien. We don't know a lot of things, but a lot of experiments have been done on humans and diseases and so forth, and radiation or whatever. I just wondered if there's been any thought on could it have been created in some way here on Earth?
 
 [01:33:19] Art Bell:  
 All right. Well, my answer to that would be no, because while you might certainly damage a body with radiation, you're not going to cause it to grow six fingers and six toes. To the best of my knowledge, would you agree with that, Bob?

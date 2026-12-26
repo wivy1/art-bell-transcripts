@@ -3113,16 +3113,28 @@ I mean it might.
 I'm not a.
 
 [02:45:54] Caller 41 (Brian):  
-Well, how would they actually be able to tell? Like it's you. That's what I don't know. Well, he just kind of walked. He didn't flash a card. No, I know. Kind of walked
+Well, how would they actually be able to tell? Like it's you. That's what I don't know.
 
-[02:46:01] Art Bell:  
-Out. I know. I guess I can see where you're coming from, but it sounds awfully convenient.
+[02:45:58] Art Bell:  
+Well,
+
+[02:45:58] Caller 41 (Brian):  
+He just kind of walked. He didn't flash a card or anything.
+
+[02:46:00] Art Bell:  
+No, I know.
+
+[02:46:01] Caller 41 (Brian):  
+He just kind of walked out.
+
+[02:46:02] Art Bell:  
+I know. I guess I can see where you're coming from, but it sounds awfully convenient.
 
 [02:46:10] Caller 41 (Brian):  
-Well, yeah, but the convenience is, you know, where's the balance between convenience and you'll be damned and go to hell if you do this, you
+Well, yeah, but the convenience is, you know, where's the balance between convenience and you'll be damned and go to hell if you do this, you know?
 
 [02:46:20] Art Bell:  
-Know? Well, see why if you go and you shop for a bunch of stuff and you walk out with it and your account is automatically charged, Why is that going to send you to hell?
+Well, see why if you go and you shop for a bunch of stuff and you walk out with it and your account is automatically charged, Why is that going to send you to hell?
 
 [02:46:32] Caller 41 (Brian):  
 Well, I'm just saying in Revelation you're not supposed to get the mark. Supposedly the mark of the beast, and it's the mark of the beast, meaning that you can't buy yourself goods unless you have it. I would assume that that's what they're talking about. Where if you walk out of a store, you don't show them a card or anything.
@@ -3152,10 +3164,10 @@ By the millions, sir. Actually,
 Yeah. Well, the rivers empty out, and the warm currents from the Gulf of Mexico go up the East Coast and carry the river effluence up to Maine, and I made the connection between the chemtrails being sprayed by the White United Nations cargo planes, and I was I'm beginning to think that that mixture of germs and viruses that they're spraying all over the country is beginning to kill off all of the wildlife in the air, on the land, and in the sea.
 
 [02:48:37] Art Bell:  
-Why would you think they would be doing
+Why would you think they would be doing that?
 
 [02:48:39] Caller 42 (Olin):  
-That? Well, they're getting ready to kill us all off in this. that? New Year's Eve. The shut off the electric power plants and declare a crisis, and then declare martial law. And
+Well, they're getting ready to kill us all off in this, what's that, New Year's Eve. The shut off the electric power plants and declare a crisis, and then declare martial law. And
 
 [02:48:58] Art Bell:  
 You think so?

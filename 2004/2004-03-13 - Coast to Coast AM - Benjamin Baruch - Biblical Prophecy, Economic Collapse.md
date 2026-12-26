@@ -2506,22 +2506,22 @@ I don't mean to answer for you, Benjamin.
 That we're the one that the U.S. is being targeted.
 
 [02:30:35] Art Bell:  
-Yeah, I.
-
-[02:30:36] Unknown Speaker 4:  
-I've
+Yeah, I, I've
 
 [02:30:36] Caller 18:  
-Not
+And I, I just, I'm curious as to why.
 
 [02:30:36] Art Bell:  
-Curious as
-
-[02:30:37] Caller 18:  
-To why.
+No, I've got you.
 
 [02:30:38] Art Bell:  
-No, I've got you. That's interesting. Yeah, it certainly is. Both of you hold on through the break, and we'll come right back to it. Yes, as Las Vegas, Nevada, for example, is frequently destroyed in movies about nuclear war and that sort of thing. The United States, in general, I guess, because we're the top dog, right? In more ways than one, economically, and politically, and socially, and standard of living wise, we're number one.
+No, I've got you.
+
+[02:30:39] Benjamin Baruch:  
+You know, that's an interesting
+
+[02:30:40] Art Bell:  
+Yeah, it certainly is. Both of you hold on through the break, and we'll come right back to it. Yes, as Las Vegas, Nevada, for example, is frequently destroyed in movies about nuclear war and that sort of thing. The United States, in general, I guess, because we're the top dog, right? In more ways than one, economically, and politically, and socially, and standard of living wise, we're number one.
 
 [02:32:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

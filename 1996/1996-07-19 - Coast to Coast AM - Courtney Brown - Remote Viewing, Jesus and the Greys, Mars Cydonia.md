@@ -282,10 +282,16 @@ Well, that's an extraordinarily important question. Two parts to the answer, bot
 Well, yeah, that that actually makes sense, and I would expect that's the way the military would approach it. They wouldn't want to get into or even care about, and probably would shy away from any discussion of what might seem to be a religious nature.
 
 [00:49:22] Courtney Brown:  
-But yes, but the result is, you know, we strip away religion from this discussion and just say, you know, if it can happen, it's in the realm of science, and what we have to say is, in my personal view, that some of the military people were, well, were were affected in a in in a way that was not always the best. Which is regard to the perception was that I can do this now. It's an ability. I am different from, better than, capable of doing something other people can't. And then, you know, the normal process of competition within them, egos growing, things like that. This is not a fault of a personality, but the process itself was not well explained to them. And it's partly the result simply of the fact that we were new in learning the procedures and understanding the ability in the beginning, and these things were were normal. But as a consequence of my personal interactions with these people, that I have restructured the training program completely at the Farsight Institute. Not only have we modernized the actual remote viewing procedures, but we also embed the training with lectures, discussions, presentations, for example, with regard to other approaches to consciousness, so that we encourage people not just to learn how to remote view with great accuracy, but to also pursue growth in consciousness that leads them in the direction of healthy self-realization. In that regard, we have a very close and supportive relationship with the Monroe Institute in Faber, Virginia, where they use a different type of technology, but is oriented towards self-realization. And we also support the use of TM transcendental meditation and the TM Cities program, the advanced version of that, which is a mechanical approach. We found it to be very compatible with scientific remote viewing. In
+But yes, but the result is, you know, we strip away religion from this discussion and just say, you know, if it can happen, it's in the realm of science, and what we have to say is, in my personal view, that some of the military people were, well, were were affected in a in in a way that was not always the best. Which is regard to the perception was that I can do this now. It's an ability. I am different from, better than, capable of doing something other people can't. And then, you know, the normal process of competition within them, egos growing, things like that. This is not a fault of a personality, but the process itself was not well explained to them. And it's partly the result simply of the fact that we were new in learning the procedures and understanding the ability in the beginning, and these things were were normal. But as a consequence of my personal interactions with these people, that I have restructured the training program completely at the Farsight Institute. Not only have we modernized the actual remote viewing procedures, but we also embed the training with lectures, discussions, presentations, for example, with regard to other approaches to consciousness, so that we encourage people not just to learn how to remote view with great accuracy, but to also pursue growth in consciousness that leads them in the direction of healthy self-realization. In that regard, we have a very close and supportive relationship with the Monroe Institute in Faber, Virginia, where they use a different type of technology, but is oriented towards self-realization. And we also support the use of TM transcendental meditation and the TM Cities program, the advanced version of that, which is a mechanical approach. We found it to be very compatible with scientific remote viewing. In fact,
 
 [00:51:25] Art Bell:  
-Fact, if I may, let me stop you for a second. Before we get away from the military aspect,
+All right, if I may, let me stop you for a second.
+
+[00:51:27] Courtney Brown:  
+Please.
+
+[00:51:27] Art Bell:  
+You, you, before we get away from the military aspect,
 
 [00:51:30] Courtney Brown:  
 Right?
@@ -606,10 +612,16 @@ I brought up the subject of the ethics of it, and somebody sent me facts here. I
 In fact, getting into some of our targets, ET-related targets, we have to understand that the big difference between us humans and advanced ETs is, as a rule, technologically as well as experientially, they are self-realized. The ETs they have a complete understanding of the composite physical and
 
 [01:32:56] Art Bell:  
-Our
+Are you sure
 
 [01:32:57] Courtney Brown:  
-Physical side of life, and they have no secrets.
+nonphysical side of life,
+
+[01:32:58] Art Bell:  
+Are you
+
+[01:32:58] Courtney Brown:  
+and they have no secrets.
 
 [01:32:59] Art Bell:  
 Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in the very purest form of the meaning? They are living on or have been on other planets in other systems. Good
@@ -1493,13 +1505,13 @@ We're aggressive. We're territorial. We fight. Look at our divorce rate. Look at
 I understand.
 
 [03:10:08] Courtney Brown:  
-And when you go to this planet and look at them, and do a mind probe and perceive them, it can-it's just one of the most beautiful things anyone could ever see. They're like, you know, we've also remote viewed famous personalities like Jesus, Buddha, things like that. Why not? They lived at one time. You can remote-they-they obviously no one dies, so you can remote view them at any time. And the Jesus personality is a very interesting personality. When I remote viewed the Greys, the big difference between the personality of Jesus and the personality of the Grays was that Jesus had more of a command structure, more of a command personality, more of a you know sort of an authority type of very pleasant. But you had to sort of experience it. The words don't do it justice. But Jesus is a very beautiful personality to remote view. We send trainees there from time to time. He's been very cooperative under completely blind situations. But with the Grays, it's like that. You get all the love, all the nurturing, all the caring. None of the hostility. They're like the types of people you want next door. The ones who always have a cup of sugar when you need it. Good
+And when you go to this planet and look at them, and do a mind probe and perceive them, it can-it's just one of the most beautiful things anyone could ever see. They're like, you know, we've also remote viewed famous personalities like Jesus, Buddha, things like that. Why not? They lived at one time. You can remote-they-they obviously no one dies, so you can remote view them at any time. And the Jesus personality is a very interesting personality. When I remote viewed the Greys, the big difference between the personality of Jesus and the personality of the Grays was that Jesus had more of a command structure, more of a command personality, more of a you know sort of an authority type of very pleasant. But you had to sort of experience it. The words don't do it justice. But Jesus is a very beautiful personality to remote view. We send trainees there from time to time. He's been very cooperative under completely blind situations. But with the Grays, it's like that. You get all the love, all the nurturing, all the caring. None of the hostility. They're like the types of people you want next door. The ones who always have a cup of sugar when you need it.
 
 [03:11:16] Art Bell:  
-Neighbors, you
+Good neighbors, you know.
 
 [03:11:17] Courtney Brown:  
-Know. Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable. states of emotional awareness that has ever been experienced by anybody. They
+Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable. states of emotional awareness that has ever been experienced by anybody. They
 
 [03:12:18] Art Bell:  
 Are
@@ -1618,28 +1630,22 @@ Hi, this is Don. I'm calling from Phoenix, Arizona.
 All right.
 
 [03:16:52] Caller 4 (Don):  
-I have a question about as far as the research you've done and your studies at the college there. Have you ever had a situation where any of the controlled subjects have experienced or told you about control stations dealing with influences about remote viewing of a different kind, not so controlled on a deeper level? Trying my best to attempt this. Yeah, explain
+I have a question about as far as the research you've done and your studies at the college there. Have you ever had a situation where any of the controlled subjects have experienced or told you about control stations dealing with influences about remote viewing of a different kind, not so controlled on a deeper level? Trying my best to attempt this.
 
-[03:17:20] Courtney Brown:  
-It
-
-[03:17:20] Caller 4 (Don):  
-A
-
-[03:17:20] Courtney Brown:  
-Little bit more. I don't quite understand.
+[03:17:19] Courtney Brown:  
+Yeah, explain it a little bit more. I don't quite understand the question.
 
 [03:17:22] Caller 4 (Don):  
-I have done remote viewing with control stations throughout the United States. I have worked with the government, the military. I am a subject of a different approach of that one aspect of remote viewing, and I've wondered if they had ever seen anything of the nature of, you know, government computer systems, people literally being tapping into your brain.
+Well, I have done remote viewing with control stations throughout the United States. I have worked with the government, the military. I am a subject of a different approach of that one aspect of remote viewing, and I've wondered if they had ever seen anything of the nature of, you know, government computer systems, people literally beings tapping into your brain.
 
 [03:17:51] Courtney Brown:  
-I
+Controlling people's lives, things like that?
 
 [03:17:51] Caller 4 (Don):  
-Mean, really, touch base intensity
+I mean, really touching base and intensity here.
 
 [03:17:53] Courtney Brown:  
-Here. I have no, you know, one of the good things about being a professor is you have the authority to say you don't know, and to be quite honest, I don't know. We haven't had any experiences of seeing anything like that. That doesn't mean something like that doesn't occur. I know some people in the military, in the official military remote viewing project, have stated to me on occasion that they think such things go on. And some of the, I don't know, but I don't know anything about it.
+I have no, you know, one of the good things about being a professor is you have the authority to say you don't know, and to be quite honest, I don't know. We haven't had any experiences of seeing anything like that. That doesn't mean something like that doesn't occur. I know some people in the military, in the official military remote viewing project, have stated to me on occasion that they think such things go on. And some of the, I don't know, but I don't know anything about it.
 
 [03:18:28] Art Bell:  
 Okay, good enough. Let's let's continue. We only have a very few moments, and I've kind of ignored the phones. First time caller line, you're on the air with Dr. Brown. Hello. Oh, wait a minute. Now let's try it. Hello there.

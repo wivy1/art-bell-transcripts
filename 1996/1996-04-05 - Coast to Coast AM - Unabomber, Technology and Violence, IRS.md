@@ -2175,10 +2175,10 @@ Well, the nudge, but
 It was just a nudge. Well, was it a nudge or a kick? There is a big difference.
 
 [02:15:03] Caller 38:  
-Okay. I
+Okay.
 
 [02:15:04] Art Bell:  
-mean, I nudge cats.
+I mean, I nudge cats.
 
 [02:15:06] Caller 38:  
 All right, five foot would be a kick. He had four and a half foot.

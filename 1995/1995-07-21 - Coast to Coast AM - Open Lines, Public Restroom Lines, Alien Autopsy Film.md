@@ -364,21 +364,27 @@ And this from Kathy, dear Art. Women have long been viewed as objects to be used
 Kathy, of course, has a very, very good point, and we've been talking about the weather, and I've got a good fax on it that argues with what the last caller from Minnesota said. She said, "Ah, the weather's no different." Yes, it is, and I'll read you this fax in a moment. Wildcard line, you're on the air.
 
 [00:50:22] Caller 6:  
-Good morning, Art from KOGO Land. Hello. Hey, I would be well. You know, the stuff about women using men's bathrooms.
+Good morning, Art from KOGO Land.
+
+[00:50:25] Art Bell:  
+Hello.
+
+[00:50:26] Caller 6:  
+Hey, I would be well. You know, the stuff about women using men's bathrooms.
 
 [00:50:30] Art Bell:  
-Yeah,
-
-[00:50:31] Unknown Speaker 1:  
-That
+Yeah.
 
 [00:50:31] Caller 6:  
-Might be a little concerned if somebody like Betty Friedan or Bella Abzug walked in and was standing next to me using the urinal the same way I do.
+I might be a little concerned if somebody like Betty Friedan or Bella Abzug walked in and was standing next to me using the urinal the same way I do.
 
 [00:50:41] Art Bell:  
-Yeah, well, I'm glad you're humored by all of this. I'm not. I think that if a woman came traipsing into the men's room while I was there, I would scream. Yeah.
+Yeah, well, I'm glad you're humored by all of this. I'm not. I think that if a woman came traipsing into the men's room while I was there, I would scream.
 
-[00:50:52] Unknown Speaker 2:  
+[00:50:51] Caller 6:  
+Yeah.
+
+[00:50:52] Art Bell:  
 Huh.
 
 [00:50:52] Caller 6:  
@@ -1289,7 +1295,7 @@ Right.
 [02:02:52] Caller 20:  
 And he's with the n—
 
-[02:02:53] Unknown Speaker 3:  
+[02:02:53] Unknown Speaker 1:  
 First-time callers, area code 702-727-1222.
 
 [02:02:58] Art Bell:  
@@ -1675,10 +1681,13 @@ And those are the well-behaved cats you have ever seen.
 All of them?
 
 [02:17:04] Caller 24 (Jim):  
-Yes, sir. They don't never. I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
+Yes, sir. They don't never. I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear them over there going, "Meow."
 
-[02:17:16] Unknown Speaker 4:  
-Yeah.
+[02:17:17] Art Bell:  
+If I was a
+
+[02:17:17] Caller 24 (Jim):  
+You hear them all the way across the yard.
 
 [02:17:17] Art Bell:  
 If I was a cat, I wouldn't get in a boat either. I mean, the only thing around you then is water. All right. Well, thank you very much for the call. Of course, my- as a matter of fact, I have got some of the best. I'm holding back all the good stuff, you know, from my book. Can you blame me? The really good stuff I'm holding back. I've got a picture of my 17-pounder actually smiling. It is a gosh darnedest cat picture you've ever seen in your. It's a close-up of his face, and he's smiling. There's an actual cat smile on his face.
@@ -2112,13 +2121,10 @@ How you doing, Art? Just kidding, yeah.
 Oh.
 
 [02:33:33] Caller 30:  
-Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet
-
-[02:33:47] Unknown Speaker 5:  
-They
+Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet they all kind of
 
 [02:33:47] Art Bell:  
-All? I would. Yes, I have a very good memory for voices.
+I would. Yes, I have a very good memory for voices.
 
 [02:33:50] Caller 30:  
 Exactly, and it's very obvious. I think myself too, as far as what I hear, people's differences in their voices. A guy called and he asked you, he was confused about a fellow who called the week before, and you threw out the name Charlie, but that wasn't the caller's real name. Who had called? He made a comment that this guy sounded like the cartoonist who wrote you up in that cartoon. He said that
@@ -2343,7 +2349,7 @@ I get one woman who claims to be a rebel from Montana, but all my life, and I ne
 
 Well, I'm going to take the time now to pre-read a couple of these faxes, so that I don't lose my career instantly. My, my, my language, people, language. I know you're you get upset about these issues, but come on now. We'll be right back.
 
-[02:43:41] Unknown Speaker 6:  
+[02:43:41] Unknown Speaker 2:  
 Oh,
 
 [02:44:36] Art Bell:  
@@ -2812,19 +2818,16 @@ That's a good answer, but what I meant is, I mean, well, I guess I have to accep
 Generally the places I've done is like in bars or places where there's only, like, you know, two, one or two, you know, toilets in the place.
 
 [03:09:54] Art Bell:  
-And where you can lock the door when you get inside,
+And where you can lock the door when you get inside?
 
 [03:09:57] Caller 40 (PJ):  
-Right?
-
-[03:09:57] Unknown Speaker 7:  
-Huh.
+Right, uh-huh.
 
 [03:09:58] Art Bell:  
-Okay, but something like that.
+Okay, but see
 
 [03:09:59] Caller 40 (PJ):  
-But now in a public place like at a sports arena or something like that,
+Something like that. But now in a public place like at a sports arena or something like that,
 
 [03:10:02] Art Bell:  
 Yes.

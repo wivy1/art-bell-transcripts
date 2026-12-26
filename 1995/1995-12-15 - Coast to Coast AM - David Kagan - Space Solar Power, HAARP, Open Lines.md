@@ -716,19 +716,19 @@ Yes, it would be the screenplay does touch on that. The movie will touch on it a
 Oh yes,
 
 [00:58:40] David Kagan:  
-Everett Norr. The character in the book was based on Bill Lear. I'm a big fan of Mr. Lear and his accomplishments. I think he's a great character. I had to bring him alive in the book, but in order to protect the innocent, I changed his name to Everett
+Everett Norr. The character in the book was based on Bill Lear. I'm a big fan of Mr. Lear and his accomplishments. I think he's a great character. I had to bring him alive in the book, but in order to protect the innocent, I changed his name to Everett Norr.
 
 [00:58:54] Art Bell:  
-Norr. I see. Here's the facts. In Art asked David, "What a microwave beam like that would do to a nuclear warhead or missile flying through it?"
+I see. Here's a fax in. "Art, ask David what a microwave beam like that would do to a nuclear warhead or missile flying through it."
 
 [00:59:04] David Kagan:  
-I'm glad that person asked that question because this is another important aspect of the solar power satellite as a weapon. The we're talking. Let's talk about the. In
+I'm glad that person asked that question because this is another important aspect of the solar power satellite as a weapon. The we're talking. Let's talk about the missile carrier.
 
 [00:59:15] Art Bell:  
-Other words, it
+In other words. Yeah.
 
 [00:59:16] David Kagan:  
-Would completely neutralize all electrical systems on board the missile, render it useless. It would prevent the uranium sources from coming into contact in the warhead itself.
+It would completely neutralize all electrical systems on board the missile, render it useless. It would prevent the uranium sources from coming into contact in the warhead itself.
 
 [00:59:28] Art Bell:  
 Oh my!
@@ -1265,10 +1265,10 @@ Right.
 There are what's called cosmic ray bursts. Now they vary in intensity, and they have come to the attention of NASA very recently. Because
 
 [01:41:50] Art Bell:  
-What is a cosmic ray
+What is a cosmic ray burst?
 
 [01:41:52] David Kagan:  
-Burst? Cosmic ray burst. The this is a there's a point of contention among NASA physicists, and however, they do agree that these cosmic ray bursts are caused by possibly flare stars, which are outside our solar system, stars that occasionally flare up from time to time and produce a great burst of ionizing radiation. But by the time it reaches our solar system, the Earth, and passes through the atmosphere, all the energy capability it has is ionizing the air molecules in the upper regions of the atmosphere. It causes a sometimes a bright burst of light. I have seen this myself. I have brought it to the attention of Luke Air Force Base specialists. They have confirmed it. That yes, these occur from time to time. They are in usually visible in the on bright starry nights in the southwest. You probably may see them yourself one of these nights.
+Cosmic ray burst. The this is a there's a point of contention among NASA physicists, and however, they do agree that these cosmic ray bursts are caused by possibly flare stars, which are outside our solar system, stars that occasionally flare up from time to time and produce a great burst of ionizing radiation. But by the time it reaches our solar system, the Earth, and passes through the atmosphere, all the energy capability it has is ionizing the air molecules in the upper regions of the atmosphere. It causes a sometimes a bright burst of light. I have seen this myself. I have brought it to the attention of Luke Air Force Base specialists. They have confirmed it. That yes, these occur from time to time. They are in usually visible in the on bright starry nights in the southwest. You probably may see them yourself one of these nights.
 
 [01:42:51] Art Bell:  
 So these could be mistaken for UFOs.
@@ -2573,13 +2573,13 @@ There's more to it than that. I'm sure. I mean, you.
 I'm not referring to the pure physical aspects, though. I must say, Shannen demonstrates them admirably. I'm referring to the whole relationship between men and women. Life really-I mean, now I—I don't know about you, but would life be worth living if all the men in the world just like that disappeared? Answer, answer honestly.
 
 [02:56:39] Caller 19 (Sue):  
-Well, I don't know really, Art. I
+Well, I don't know really, Art. I mean, I can't say.
 
 [02:56:41] Art Bell:  
-mean, you see,
+You see?
 
 [02:56:42] Caller 19 (Sue):  
-and I think that would be a sad thing.
+And I think that would be a sad thing. You know, I mean,
 
 [02:56:44] Art Bell:  
 Yeah, see, and it might not even be worth going on.
@@ -2850,13 +2850,7 @@ No, I'm not singing tonight. I'm doing a lot of listening. But this, I wanted to
 Yes,
 
 [03:06:45] Caller 23:  
-Was very interesting to me because of an incident that happened on November the 12th while I was visiting La Habra, California, and I was watching a movie in the evening, and it was interrupted rather unprofessionally with a unedited news slip. And the news slip had to do with a announcer reporting an orbital laser firing
-
-[03:07:19] Caller 23:  
-Over Santa Barbara, California, setting forest fires. And it had shown it was a high altitude photography, and it was on. It was not still; it was live action, and it was a newscaster. And it set about twelve, or say eight to ten fires around Santa Barbara. And I thought, " Well, this is is slipped out of
-
-[03:07:55] Caller 23:  
-Place, and they would rerun it at least at the proper interval when the commercials came on.
+Was very interesting to me because of an incident that happened on November the 12th while I was visiting La Habra, California, and I was watching a movie in the evening, and it was interrupted rather unprofessionally with a unedited news slip. And the news slip had to do with a announcer reporting an orbital laser firing over Santa Barbara, California, setting forest fires. And it had shown it was a high altitude photography, and it was on. It was not still; it was live action, and it was a newscaster. And it set about twelve, or say eight to ten fires around Santa Barbara. And I thought, "Well, this is is slipped out of place, and they would rerun it at least at the proper interval when the commercials came on."
 
 [03:08:01] Art Bell:  
 And yet, it was another one of those news stories that disappeared. Right?
@@ -2907,10 +2901,10 @@ And this is John. I've called you before, and I get like, oh, probably about at 
 You're kidding.
 
 [03:11:10] Caller 24 (John):  
-No, this been going on for two years. So I sit there and I got a hold of their personnel office, and I told them. I says, "Well, is there anything you can do?" I says, "What it is is the information was given out my number instead of the right number for some
+No, this been going on for two years. So I sit there and I got a hold of their personnel office, and I told them. I says, "Well, is there anything you can do?" I says, "What it is is the information was given out my number instead of the right number for some reason."
 
 [03:11:23] Art Bell:  
-these people? Out of curiosity, what do they say when they call?
+What do these people, out of curiosity, what do they say when they call?
 
 [03:11:28] Caller 24 (John):  
 Oh, they ask for different people around the base. See, it's an information number. What they're wanting.

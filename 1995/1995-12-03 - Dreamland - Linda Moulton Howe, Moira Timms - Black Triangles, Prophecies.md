@@ -452,16 +452,16 @@ Well, let me say this. Let me say this. The force of history will burst it forth
 You're making my point. It's too hard to release. You're making my point.
 
 [00:51:28] Moira Timms:  
-Yes. So it was eventually revealed, and now the Dead Sea Scrolls are in paperback so that you and I can read them. Oh,
+Yes. So it was eventually revealed, and now the Dead Sea Scrolls are in paperback so that you and I can read them.
 
 [00:51:34] Art Bell:  
-That's true.
+Oh, that's true.
 
 [00:51:34] Moira Timms:  
-You
+You know.
 
 [00:51:35] Art Bell:  
-Know. But when I said that, I meant in our lifetimes, in our children's lifetimes. In other words,
+But when I said that, I meant in our lifetimes, in our children's lifetimes. In other words,
 
 [00:51:42] Moira Timms:  
 If you go by the prophecies, Art, Edgar Cayce said they would be discovered. Now, it is a fact that people in the Department of Antiquities have been sympathetic to Gordon Michael Scallion's approach to things, and the man who I have a personal friend who is friends with the director of the Antiquities. And although I know there's a lot of professional jealousy that goes on in high circles where this kind of professionalism is involved, they want themselves to be the ones to release this stuff or to be the discoverers. They don't want lay people with a lot of chutzpah cracking the code for them. They don't want those people to get the credit for what they later do. So I think that there's enough people expecting and feeling deeply that there is something there that it would be very hard at this time, especially given the revelation of these tunnels, to sit on the rest.

@@ -367,13 +367,25 @@ Talking about the remote viewings,
 Absolutely.
 
 [00:39:03] Marshall Barnes:  
-Where they use psychics to do all the, you know, to absolutely psychics, right? So the only difference between that and Montauk is the technology to actually make a physical location,
+Where they use psychics to do all the, you know, to
+
+[00:39:06] Art Bell:  
+Absolutely.
+
+[00:39:07] Marshall Barnes:  
+Psychic astronauts.
+
+[00:39:08] Art Bell:  
+Yes.
+
+[00:39:08] Marshall Barnes:  
+So the only difference between that and Montauk is the technology to actually make a physical location,
 
 [00:39:13] Art Bell:  
-You
+Mm-hmm.
 
 [00:39:13] Marshall Barnes:  
-Know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the case, then traversing space and time, and all of the kind of stuff, would be be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
+You know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the case, then traversing space and time, and all of the kind of stuff, would be be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
 
 [00:40:25] Art Bell:  
 Yes.
@@ -547,10 +559,10 @@ Many witnesses are there, Marshall?
 I mean, you're talking about Carlos Allende, who was the main primary witness, he was only the main one. Unless you want to start include Al Bielek, you know. But Carlos Allende was the main one. But William Moore says that there was another. There's the other individuals, like this guy by name is Silverman, who was actually a sailor on the boat. There's the guy who he gave the pseudonym to of Reinhardt, Dr. Reinhardt, who supposedly actually was one the scientist that worked on part of the experiment. You have all these kind of people, which are impossible to track down, or they're already dead. For example, Carlos Allende, he died a couple years ago. But the thing about it is, Carlos Allende never never changed his story. Carlos Allende never tried to really make any money off his story. He never did a movie the week. He never did a book. He never did lecture tours. He didn't capitalize on any way. He was a recluse most of the time, and a lot of times he talked about he was afraid of what the Navy might do to him. Okay, so you've got a guy who's never seen any of the kind of things that we've seen in terms of optical effects, yet he describes accurately what kind of visual effects would happen if you try to do this experiment. To me, that's incredible. I mean, what are the odds that he's gonna if he was was a hoax that he's gonna make the stuff up and accurately describe exactly what would have happened if it would have worked?
 
 [00:52:14] Art Bell:  
-I
+Mm-hmm.
 
 [00:52:15] Marshall Barnes:  
-Mean, I mean that doesn't make any sense.
+I mean, I mean that doesn't make any sense.
 
 [00:52:16] Art Bell:  
 No, right. West of the Rockies, you're on the air with Marshall Barnes. Hi.
@@ -916,13 +928,19 @@ Yes, Marshall. I have two quick questions for you. A comment. Number one, what m
 Well, okay, now I'm working with that kind of material. I was only testing what what effects refraction would have on light and whether or not the refracted light would cause optical mirages like was described in the experiment. And it does. I have done that, but I didn't do it with electromagnetic field or anything.
 
 [01:16:03] Caller 13:  
-Okay, we found through research that by generating a electromagnetic field strong enough and what we call a hiker wave, hiker,
+Okay, we found through research that by generating a electromagnetic field strong enough and what we call a hiker wave.
 
 [01:16:19] Marshall Barnes:  
-A
+Hiker?
 
 [01:16:20] Caller 13:  
-Hiker wave. Okay, and that's just a little name that some researchers have given it.
+A hiker wave.
+
+[01:16:21] Marshall Barnes:  
+Okay.
+
+[01:16:22] Caller 13:  
+And that's just a little name that some researchers have given it.
 
 [01:16:26] Marshall Barnes:  
 Okay,
@@ -1789,13 +1807,19 @@ All right. Anyway, let me just say that that I. I honestly believe that that thi
 Well, you know, if people were actually forced to buy cigarettes, I would understand that. But I mean, it's an action you have to take. You go buy the cigarettes, you have to take the little wrapping off, and you have to take one out and smoke it.
 
 [02:04:33] Caller 26 (Charlie Liberal):  
-Well, obviously, as a person involved in the media, I can't believe you made that statement. Sure, I did. Sure, you're familiar with advertising and how how absolutely powerful that could be, and why people, why some companies spend millions and millions of dollars a year on that. And I think that's exactly what the cigarette company has done. I think they did manipulate their. You know what I mean? I think they, I think they've manip, I think they've manipulated the American people, and I think the same thing is true of the gas industry.
+Well, obviously, as a person involved in the media, I can't believe you made that statement.
+
+[02:04:39] Art Bell:  
+Sure I did.
+
+[02:04:40] Caller 26 (Charlie Liberal):  
+I'm sure you're familiar with advertising and how how absolutely powerful that could be, and why people, why some companies spend millions and millions of dollars a year on that. And I think that's exactly what the cigarette company has done. I think they did manipulate their. You know what I mean? I think they, I think they've manip, I think they've manipulated the American people, and I think the same thing is true of the gas industry.
 
 [02:05:02] Art Bell:  
-But the American people surely can read. It says right here, I've got one right here. Surgeon General's warning: Quitting smoking now greatly reduces serious risks to your health. I
+But the American people surely can read. It says right here, I've got one right here. Surgeon General's warning: Quitting smoking now greatly reduces serious risks to your health. I mean, it's not like they don't know what's
 
 [02:05:10] Caller 26 (Charlie Liberal):  
-mean, it's not like they don't know what's. You start manipulating nicotine when you start some of the commercials aimed at teenagers. Yeah, I don't think I don't think it's enough just to put something on your package, and I really think the oil companies have gone overboard. Basically, what they want to do is maintain their high profits, and they don't give a damn about because they could eat some of that. They could eat some of that.
+Yeah, but when you start, when you start manipulating nicotine when you start some of the commercials aimed at teenagers. Yeah, I don't think I don't think it's enough just to put something on your package, and I really think the oil companies have gone overboard. Basically, what they want to do is maintain their high profits, and they don't give a damn about because they could eat some of that. They could eat some of that.
 
 [02:05:31] Art Bell:  
 Aren't you? Aren't you jumping the gun a little bit? Why should they have to eat anything? You don't know whether whether these prices are market driven or whether there's.
@@ -2755,13 +2779,25 @@ Two other suggestions. There is a very good, as I recall, horn sound.
 By the way, I've got to tell you, this is not easy. I our network has a sound library, and I stumped them. I called yesterday and said I need Gabriel's horn. They looked all day for it.
 
 [02:45:12] Caller 39 (Paul):  
-I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes. Really, the hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
+I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes.
 
-[02:45:33] Unknown Speaker 14:  
-That's
+[02:45:25] Art Bell:  
+Really?
+
+[02:45:25] Caller 39 (Paul):  
+The hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
+
+[02:45:34] Art Bell:  
+Hmm.
 
 [02:45:35] Caller 39 (Paul):  
-Worth investigating. Either Planet of the Apes or Beneath the Planet of the Apes. The people, they both may have it. Or
+That's worth investigating. Either Planet of the Apes or Beneath the Planet of the Apes, the sequel.
+
+[02:45:38] Art Bell:  
+All right.
+
+[02:45:39] Caller 39 (Paul):  
+They both may have it. Or
 
 [02:45:40] Art Bell:  
 I had to remember that. I remember the hunt, but
@@ -3198,7 +3234,7 @@ Now let yourself feel this.
 [03:02:30] Art Bell:  
 Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
-[03:02:49] Unknown Speaker 15:  
+[03:02:49] Unknown Speaker 14:  
 Oh,
 
 [03:02:52] Art Bell:  
@@ -3400,13 +3436,19 @@ It did happen.
 I know, and then a couple of people have mutilated themselves recently in Phoenix.
 
 [03:09:50] Caller 51 (Tom):  
-Yes, and also a woman. Threw a baby into. Threw a baby and also.
+Yes, and also a woman
+
+[03:09:54] Art Bell:  
+Threw a baby into
+
+[03:09:55] Caller 51 (Tom):  
+Threw a baby and also a woman
 
 [03:09:55] Art Bell:  
-What's going on in Phoenix? I
+What's going on in Phoenix?
 
 [03:09:57] Caller 51 (Tom):  
-Don't know. I don't know.
+I don't know. I don't know.
 
 [03:09:58] Art Bell:  
 Aren't the people in Phoenix asking themselves that?
@@ -3706,10 +3748,10 @@ I think I missed something tonight. Did your guests ever say what year or time f
 Well, there's a lot of documentation about that, sir.
 
 [03:17:19] Caller 55 (Lou):  
-Was this during the war, or do you
+Was this during the war, or do you know?
 
 [03:17:23] Art Bell:  
-Know? let's see. The Philadelphia Experiment, nineteen. I don't want to say it and be wrong. So it was.
+Let's see. The Philadelphia Experiment, nineteen. I don't want to say it and be wrong. So it was.
 
 [03:17:34] Caller 55 (Lou):  
 The reason I ask is that.
