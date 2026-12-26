@@ -1115,10 +1115,12 @@ I never imagined we'd be on. You'd be on Art Bell. But what do you think? Are th
 All right. Religious implications?
 
 [02:06:50] Nicholas J. Begich:  
-Well,
+Well, you know, it- you know, I've read most of the major religions to some degree in terms of study, and a lot of the minor religious philosophies, and kind of where I'm at is, you know, people kind of arrive at the same point from a lot of different directions, and there's a lot, and you know, we're at the end of the millennium. There's a lot of speculation and-
 
-You know, you Know, I've read most of the major religions to some degree in terms of study, and a lot of the minor religious philosophies, and kind of where I'm at is, you know, people kind of arrive at the same point from a lot of different directions, and there's a lot, and you know, we're at the end of the millennium. There's a lot of speculation And
+[02:07:12] Art Bell:  
+Oh, yes.
 
+[02:07:13] Nicholas J. Begich:  
 Religious quarters, and by psychics, by all kinds of people, and then and then here we are on the science side of that equation, and yet we're we're coming, you know, we're sort of converging on the same sort of conclusions.
 
 [02:07:25] Art Bell:  

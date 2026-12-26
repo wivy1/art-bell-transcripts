@@ -934,7 +934,13 @@ The minute that they do date computations, there will be a problem.
 I know.
 
 [01:15:29] Caller 8 (Larry):  
-One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in going back to 72 that has that same day of the week. But beginning but beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
+One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in going back to 72 that has that same day of the week. But beginning-
+
+[01:16:03] Art Bell:  
+Right.
+
+[01:16:03] Caller 8 (Larry):  
+But beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
 
 [01:16:16] Art Bell:  
 Okay, that worries me, and the fact that power companies are waiting to see what is going to happen with regard to the embedded chip problem.

@@ -1402,10 +1402,10 @@ Okay, so my I was approached and asked, Dr. Lewis, what do you think would be th
 Okay, with what motive? Not on Santilli's part. Forget that. The people who wanted, who came to you originally, person said, "What would be the best way to do this? What motive would that person have?"
 
 [02:11:40] Dr. Rod Lewis:  
-Well, again, it goes back to the research that we've done. Is there is a group called the Aviary, and their responsibility is to control information about extraterrestrials and UFOs. You have to remember, Art, that this-if this story ever broke-if if
+Well, again, it goes back to the research that we've done. Is there is a group called the Aviary, and their responsibility is to control information about extraterrestrials and UFOs. You have to remember, Art, that this-if this story ever broke- if, if they came out and said-
 
 [02:11:57] Art Bell:  
-They came out and said, "Okay," but yes, but to inculcate this in in our greater intelligence or subconscious for what reason?
+Okay, but to- yes, but to, to inculcate this in, in our greater intelligence or subconscious, for what reason?
 
 [02:12:08] Dr. Rod Lewis:  
 Well, go back to the Brookings Institute study back in 1959. Basically, they said if you want to manipulate the psyche of any group of people, introduce them to a concept that's totally foreign, such as if let's say

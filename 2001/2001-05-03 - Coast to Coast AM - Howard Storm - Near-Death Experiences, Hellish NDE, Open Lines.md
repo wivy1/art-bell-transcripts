@@ -1499,10 +1499,10 @@ Oh.
 Okay.
 
 [02:22:28] Caller 11:  
-My explanation and is that there could be some methane hydrates, you know, where you have CH four surrounded by six hydrogen atoms that is solid at that pressure, and depending on the currents, if that were to move and because the density is less than than water,
+My explanation and is that there could be some methane hydrates, you know, where you have CH four surrounded by six hydrogen atoms that is solid at that pressure, and depending on the currents, if that were to move and because the density is less than the- than water-
 
 [02:22:49] Art Bell:  
-I'm sorry, I have no idea what you're talking about.
+Sir, I'm sorry, I have no idea what you're talking about.
 
 [02:22:52] Caller 11:  
 What you know that in the Bermuda Triangle, the reason they thought ships sank and you had you actually had a an oil rig that that sank because the density of the methane gas came up to the bottom of the ocean.

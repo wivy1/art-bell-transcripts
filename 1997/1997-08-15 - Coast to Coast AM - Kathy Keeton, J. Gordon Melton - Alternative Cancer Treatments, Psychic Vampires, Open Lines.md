@@ -1606,16 +1606,22 @@ That concert were incredible. He wasn't a songwriter, though. He wasn't, you kno
 No, never heard of it.
 
 [01:17:59] Caller 19:  
-Well, apparently the vehicle, Mr. Herzog from the University of Washington and somebody, Adam Bruckner from University of Washington as well. The vehicle dubbed the Smog Mobile gets its power by turning compressed liquid nitrogen into an expanding gas. The great thing is the pollution that comes out of it is actually there's no pollution. It's nil. It's absolutely zero. So it was just something I thought probably
+Well, apparently the vehicle, Mr. Herzog from the University of Washington and somebody, Adam Bruckner from University of Washington as well. The vehicle dubbed the Smog Mobile gets its power by turning compressed liquid nitrogen into an expanding gas. The great thing is the pollution that comes out of it is actually there's no pollution. It's nil. It's absolutely zero. So it was just something I thought-
 
 [01:18:31] Art Bell:  
-Probably water, isn't it?
+Probably, uh, probably water, isn't it?
 
 [01:18:34] Caller 19:  
-Well, I'm not up on the technical thing. I just thought that would be need to be investigated because it really does open up a whole new bit of options there in terms of reducing
+Well, I'm not up on the technical thing. I just thought that would be need to be investigated because it really does open up a whole new bit of options there in terms of reducing-
 
 [01:18:46] Art Bell:  
-All right. Well, I am I am open to all sorts of things like this. Thank you. The thing to do is to get to these people if you can, or get to me and get me a way to contact them. Otherwise, the pursuit is long and painful. So, if you can find a way to get me in touch with somebody that you want to have on as a guest, try and get me some sort of contact information. At the very least, a publisher if they've got a book, or obviously, best of all, a phone number if you can manage that. West of the Rockies, you're on the air. Hi.
+All right. Well, I am o-
+
+[01:18:47] Caller 19:  
+Emissions.
+
+[01:18:48] Art Bell:  
+I am open to all sorts of things like this. Thank you. The thing to do is to get to these people if you can, or get to me and get me a way to contact them. Otherwise, the pursuit is long and painful. So, if you can find a way to get me in touch with somebody that you want to have on as a guest, try and get me some sort of contact information. At the very least, a publisher if they've got a book, or obviously, best of all, a phone number if you can manage that. West of the Rockies, you're on the air. Hi.
 
 [01:19:22] Caller 20 (Dave):  
 Hey, good morning, Art.

@@ -1603,16 +1603,16 @@ Yeah, I was just wanting to ask you something. I listen to Dreamland every Sunda
 Yes, sir. Where are you?
 
 [02:10:16] Caller 29:  
-Okay, I'm in Memphis, Tennessee. Memphis.
+Okay, I'm in Memphis, Tennessee.
 
 [02:10:19] Art Bell:  
-All right.
+Memphis. All right.
 
 [02:10:20] Caller 29:  
 Okay, I wanted to ask you about the old alien autopsy. I thought there's supposed to be some new 35-millimeter film on that, or some something.
 
 [02:10:32] Art Bell:  
-I had a visit. I haven't told the audience this, sir. If you if you listen on the radio, I'll tell you what I know. Okay.
+I had a visit. I haven't told the audience this, sir. If you- if you'll listen on the radio, I'll tell you what I know. Okay?
 
 [02:10:40] Caller 29:  
 Okay.

@@ -1993,7 +1993,13 @@ Basically, plain language, and you would inseminate the females.
 Sure.
 
 [01:59:09] Art Bell:  
-And that would be that would be your life.
+And that would be your-
+
+[01:59:10] Caller 27 (Keith):  
+Ah-
+
+[01:59:11] Art Bell:  
+That would be your life.
 
 [01:59:12] Caller 27 (Keith):  
 Ah, yeah.

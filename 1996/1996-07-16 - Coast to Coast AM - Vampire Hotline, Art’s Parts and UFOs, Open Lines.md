@@ -1810,10 +1810,22 @@ Go ahead.
 I will tell you one thing. Once you spill the blood, once you've tasted the blood, and I'm calling up blood right now because that is what your folklore and your history has provided. I have the soul. You become that person. You take that soul. Now,
 
 [01:54:07] Art Bell:  
-And that nourishes you, feeds you.
+And that nourishes you, feeds you?
 
 [01:54:09] Caller 21:  
-No, it doesn't. It keeps it keeps me from doing it again within 24 hours or however the time span is. Now, I don't have much time here.
+No, it doesn't. It keeps-
+
+[01:54:10] Art Bell:  
+Sustains you?
+
+[01:54:10] Caller 21:  
+It keeps me from doing it again within 24 hours or however the time span is.
+
+[01:54:16] Art Bell:  
+Mm.
+
+[01:54:16] Caller 21:  
+Now, I don't have much time here.
 
 [01:54:19] Art Bell:  
 All right.

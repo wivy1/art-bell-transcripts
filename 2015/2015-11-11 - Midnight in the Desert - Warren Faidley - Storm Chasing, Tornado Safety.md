@@ -349,7 +349,7 @@ And if not, at least jump into an unapproved ditch.
 Yeah, there are some above ground shelters though that are FEMA approved that can withstand some very violent tornadoes. That's another option you can do. Put one of those in your house, and you know, use it as a safe the rest of the year. But you know, you need to have some kind of shelter if there's a tornado. That's the only real way you're going to survive.
 
 [00:54:09] Art Bell:  
-All right. When you what is the strongest wind that has been recorded in an F5? You know, the biggest tornado. What do we- do we know or are we still imagining?
+All right. When you- what is the strongest wind that has been recorded in an F5? You know, the biggest tornado. What do we- do we know or are we still imagining?
 
 [00:54:19] Warren Faidley:  
 Well, they've exceeded 300 miles an hour in and they've done this using portable Doppler radars, which is great because they're able to go out to take the they take the radar to the storm instead of letting the storm come to the radar. And a lot of the folks at NCAR, which is in Colorado and the University of Oklahoma, and there's probably three or four more research groups that use portable Dopplers go out and they've measured winds well over 300 miles per hour and documented those, which is absolutely incredible. I was on a tornado near Red Rock. I don't recall the exact wind speeds. I know it was over 300 miles an hour, but that's just an incredible amount of destruction. And that's just the winds, you know, that they've measured. I'm sure they can probably top out a little bit higher than that.

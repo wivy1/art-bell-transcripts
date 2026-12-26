@@ -2490,7 +2490,19 @@ Right.
 [02:16:00] Richard C. Hoagland:  
 Because of the high temperatures and all of the associated melting of the surface that those rocks seem to imply. In our theory, what the astronauts actually brought home, either deliberately or inadvertently, and the geologists got a chance to analyze, are basically the high temperature remains and remnants of some of these dome cities. If you take computers and buildings and you know subways and you smash them together and expose them to, know, impacts for 1 billion years, it would look like rocks.
 
-Remember, dust thou art, and unto dust thou shalt return. Yes. All of the things that we make our high tech civilization out of, originally came from the rocks. Rocks are made of high tech stuff. It just doesn't look like high tech stuff. It's ores and mineral compounds and elements and things like that.
+Remember, dust thou art, and unto dust thou shalt return.
+
+[02:16:37] Art Bell:  
+Yes.
+
+[02:16:37] Richard C. Hoagland:  
+All of the things that we make our high tech civilization out of, originally came from the rocks. Rocks are made of high tech stuff. It just doesn't look like high tech stuff. It's ores and mineral compounds-
+
+[02:16:49] Art Bell:  
+Sure.
+
+[02:16:49] Richard C. Hoagland:  
+And elements and things like that.
 
 [02:16:51] Art Bell:  
 Sure.
@@ -2517,19 +2529,22 @@ But it is your position. There's a hell of a lot more there than-
 Oh yeah.
 
 [02:17:29] Art Bell:  
-Yeah. Yeah.
+Yeah. And-
 
-[02:17:29] Unknown Speaker 4:  
-And
+[02:17:29] Richard C. Hoagland:  
+Yeah.
+
+[02:17:30] Art Bell:  
+And when-
 
 [02:17:30] Richard C. Hoagland:  
-But remember, the astronauts deliberately were sent to land in the dull places, where there's nothing much you can see. Now this is very complicated, and again, without the photographs, it's hard to, it's hard to do this for folks who are listening on the radio, which again is why you need to see the videos, you need to see the tapes, you need to see the photographs.
+And- but remember, the astronauts deliberately were sent to land in the dull places, where there's nothing much you can see. Now this is very complicated, and again, without the photographs, it's hard to, it's hard to do this for folks who are listening on the radio, which again is why you need to see the videos, you need to see the tapes, you need to see the photographs.
 
 [02:17:47] Art Bell:  
 Right.
 
 [02:17:47] Richard C. Hoagland:  
-I would like to add a couple of images to your BBS from Mars from the moon, if you would like to do that.
+I would like to add a couple of images to your BBS from Mar- from the moon, if you would like to do that.
 
 [02:17:55] Art Bell:  
 I would love that.
@@ -2538,13 +2553,25 @@ I would love that.
 I'd also like to know who authored your Cydonia report, since we didn't.
 
 [02:17:59] Art Bell:  
-Actually, it's attributed. I didn't upload it. Somebody else did. Okay. It is attributed. So...
+Actually, it's attributed. I didn't upload it. Somebody else did. But-
+
+[02:18:03] Richard C. Hoagland:  
+Oh, okay.
+
+[02:18:04] Art Bell:  
+Um, it is attributed. So take a look.
 
 [02:18:05] Richard C. Hoagland:  
 It would be nice to know who did that.
 
 [02:18:07] Art Bell:  
-Do you have- Do you have the bulletin board number?
+Do you have-
+
+[02:18:07] Richard C. Hoagland:  
+Thank you.
+
+[02:18:08] Art Bell:  
+Do you have the bulletin board number?
 
 [02:18:09] Richard C. Hoagland:  
 Not- Not- Well, I have the number, but I don't have the computer in front of me. So
@@ -2556,10 +2583,10 @@ Okay.
 All right.
 
 [02:18:13] Art Bell:  
-Well, you don't have to get it this second. I'm just saying, as long as you have it, you can. Yeah, I would just like
+Well, you don't have to get it this second. I'm just saying, as long as you have it, you can retrieve it.
 
 [02:18:17] Richard C. Hoagland:  
-To know who who because that should be passed around as to who the author is and whether they have been doing research like us or whether they just have an opinion.
+Yeah, I would just like to know who, who- because that should be passed around as to who the author is and whether they have been doing research like us or whether they just have an opinion.
 
 [02:18:24] Art Bell:  
 Download it.
@@ -2567,19 +2594,23 @@ Download it.
 [02:18:25] Richard C. Hoagland:  
 Okay.
 
+[02:18:26] Art Bell:  
+All right-
+
+[02:18:26] Richard C. Hoagland:  
 Is it a secret, Art? Can't you tell us?
 
 [02:18:29] Art Bell:  
-Well, no, I don't have it in front of-
+Well, no, I don't have it in front of me, so-
 
 [02:18:30] Richard C. Hoagland:  
 Oh, you don't know?
 
 [02:18:31] Art Bell:  
-No,
+No, I forget.
 
 [02:18:32] Richard C. Hoagland:  
-You're putting something on your board, and you don't know who did it.
+You're putting something on your board, and you don't know who did it?
 
 [02:18:34] Art Bell:  
 No, I was trying to tell you I didn't put that up.
