@@ -1398,7 +1398,13 @@ Oh, hi. You've almost scared me to death. Is this Art?
 It is Art. Yes.
 
 [01:39:56] Caller 20:  
-Okay, I'm listening from Dallas, Texas. Listening on Cliff. I love you. I love your show, and I called with a "What if."
+Okay, I'm listening from Dallas, Texas. Listening on KLIF. I love you. I love your show.
+
+[01:40:01] Art Bell:  
+Thank you.
+
+[01:40:01] Caller 20:  
+And I've called with a "What if."
 
 [01:40:03] Art Bell:  
 All right.
@@ -1410,7 +1416,7 @@ What if you taped your little cat Comet meowing, played it backwards, and heard 
 Well, I'd brush him some more.
 
 [01:40:18] Caller 20:  
-I love yard.
+I love you, Art.
 
 [01:40:22] Art Bell:  
 You're down in Dallas, huh?

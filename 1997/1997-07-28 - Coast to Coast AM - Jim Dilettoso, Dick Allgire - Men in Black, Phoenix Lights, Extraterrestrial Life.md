@@ -2559,7 +2559,13 @@ Never.
 Well, there are other guys around the world that that you know.
 
 [02:43:01] Art Bell:  
-I'm sure there are. But in the interest, in the interest of speed and time, here we've got to get to it. Put me. Do your Elvis.
+I'm sure there are. But in the interest, in the interest of speed and time, here we've got to get to it.
+
+[02:43:10] Caller 32 (Elvis Presley):  
+Pardon me?
+
+[02:43:13] Art Bell:  
+Do your Elvis.
 
 [02:43:18] Caller 32 (Elvis Presley):  
 Kind of shy, definitely.

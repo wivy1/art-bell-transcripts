@@ -409,7 +409,7 @@ Well, they say truth is stranger than fiction sometimes, huh?
 Yeah, and then those two poor protesters—
 
 [00:27:21] Caller 5 (Mark):  
-Hey, Art. Art, have you ever heard of the song by Zager and Evans back in the late ’60s? “In the Year 2525”. You said it the other night when we were talking to these wannabe time travelers. It was great. You said it yourself. He was talking 2025, and you said 2525. It says I gotta get a hold of Bill and have him, you know, dish set up for a little bumper music.
+Hey, Art. Art, have you ever heard of the song by Zager and Evans back in the late ’60s? “In the Year 2525”. You said it the other night when we were talking to these wannabe time travelers. It was great. You said it yourself. He was talking 2025, and you said 2525. I says I gotta get a hold of Bell and have him, you know, dish that up for a little bumper music.
 
 [00:27:45] Art Bell:  
 I've got it here somewhere.

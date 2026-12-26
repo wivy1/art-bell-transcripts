@@ -1214,10 +1214,19 @@ Yeah,
 She was molested. Play it again, please, at regular speed.
 
 [01:11:19] David John Oates:  
-Okay, and here it is. How it started all got that way.
+Okay, and here it is.
+
+[01:11:22] Harlot (recording):  
+How it started all got that way.
 
 [01:11:25] Art Bell:  
-Oh, yeah. Oh,
+Oh.
+
+[01:11:25] David John Oates:  
+Yeah.
+
+[01:11:26] Art Bell:  
+Oh.
 
 [01:11:26] David John Oates:  
 And one more time. Gosh, I'm getting chills all down my spine again. Doing this again.
@@ -1225,8 +1234,11 @@ And one more time. Gosh, I'm getting chills all down my spine again. Doing this 
 [01:11:32] Art Bell:  
 Yeah.
 
-[01:11:32] David John Oates:  
-How it started all got that way. That was a very difficult broadcast for me to do. A very difficult reversal for me to find as well. Yes. And I made a strong statement back then. I make a strong statement here now. You know, I don't. I don't pretend to endorse this at all. I was just finding the reversals. Here's one. She had just after a Wiccan called in, I believe, and I can't even remember the clarity on these, so I'm just sort of going down the transcript here, picking out at random.
+[01:11:32] Harlot (recording):  
+How it started all got that way.
+
+[01:11:34] David John Oates:  
+That was a very difficult broadcast for me to do. A very difficult reversal for me to find as well. Yes. And I made a strong statement back then. I make a strong statement here now. You know, I don't. I don't pretend to endorse this at all. I was just finding the reversals. Here's one. She had just after a Wiccan called in, I believe, and I can't even remember the clarity on these, so I'm just sort of going down the transcript here, picking out at random.
 
 [01:12:04] Unknown Speaker 1 (recording):  
 Well, I'm not talking about a church. I'm a practicing Wiccan.

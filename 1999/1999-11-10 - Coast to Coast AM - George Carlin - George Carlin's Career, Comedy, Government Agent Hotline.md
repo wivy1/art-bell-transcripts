@@ -487,16 +487,28 @@ But the point is, the point is, is that even Winston Churchill got in on it. But
 All right, but Stephen, we digress
 
 [00:51:30] Caller 4 (Steve):  
-For a short while now. Charles is the secret—
+For a short while. Now Charles is the secret emperor.
 
 [00:51:32] Art Bell:  
-Yes, I understand. We do. Charles
+Yes, I understand. We do. Charles?
 
 [00:51:34] Caller 4 (Steve):  
 Is the secret emperor since 1994.
 
 [00:51:36] Art Bell:  
-We're digressing a little bit. I know. I wanted some hard information. You gave me one thing. Give me something else that's going to happen.
+All right, we're digressing a little bit.
+
+[00:51:37] Caller 4 (Steve):  
+I know.
+
+[00:51:37] Art Bell:  
+I wanted some hard information.
+
+[00:51:39] Caller 4 (Steve):  
+Yes.
+
+[00:51:39] Art Bell:  
+You gave me one thing. Give me something else that's going to happen.
 
 [00:51:43] Caller 4 (Steve):  
 Okay. This is a sure thing.
@@ -1303,7 +1315,19 @@ Yes.
 What do you think of Las Vegas now?
 
 [01:37:41] George Carlin:  
-Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and that is my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write. Oh, sure. Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I-
+Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and that is my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write.
+
+[01:38:42] Art Bell:  
+Sure.
+
+[01:38:42] George Carlin:  
+I can—
+
+[01:38:42] Art Bell:  
+Oh, sure.
+
+[01:38:43] George Carlin:  
+Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I-
 
 [01:39:12] Art Bell:  
 Do you find you withdraw more and more and more?

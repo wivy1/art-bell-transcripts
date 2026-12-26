@@ -47,85 +47,97 @@ And the space station there, you know, I said to myself when I- when they- when 
 Oh, that'll do. Thank you very much. I could not agree with you more. I mean, it's just- it's really- we're acting like asses. Now maybe we're not properly telling our side of the story. Maybe there's some side of the story that I just haven't heard. I don't know. But the whole attitude about this is all wrong. All wrong. Tito, as I said, you know, he's not exactly just a civilian with money. He had a lot of training with NASA. He goes way back with NASA, and he had to go to our former enemy, and that galls me, to buy his way up to a place where we are. And then once there, NASA can't see its way to let us use a channel of communication to communicate with him. They've got to send us to Russia to do that. I think it's embarrassing for us, really embarrassing. That's what we got told by NASA earlier. They gave us the phone number to the Russians. Doesn't that kind of stink? I mean, well.
 
 [00:29:06] Art Bell:  
-East of the Rockies, you're on the air. Hi.
+Wildcard line, you're on the air. Hi.
 
-[00:29:09] Caller 2 (Boston):  
-Hi! Hi, Art. How are you today?
+[00:29:09] Caller 2:  
+Hi, Art. How are you today?
 
 [00:29:11] Art Bell:  
 Well, you've been listening.
 
-[00:29:12] Caller 2 (Boston):  
-Yeah. Can I say what station I'm calling from?
+[00:29:12] Caller 2:  
+Yeah. Can I say where I'm—station I'm calling from?
 
 [00:29:14] Art Bell:  
 I'd prefer it.
 
-[00:29:16] Caller 2 (Boston):  
+[00:29:16] Caller 2:  
 Okay. WRKO, 680 on the dial.
 
 [00:29:20] Art Bell:  
 In Boston.
 
-[00:29:21] Caller 2 (Boston):  
+[00:29:21] Caller 2:  
 In the warm Boston, and I have a shocker for you, and I'd like to ask—
 
 [00:29:25] Art Bell:  
 Oh, just before we get to that, uh, yes, there's another thing. We've been hitting the nineties in New York and across the Northeast I as you point out probably there in Boston.
 
-[00:29:34] Caller 2 (Boston):  
+[00:29:34] Caller 2:  
 Yes, it was 92 up here. Too hot.
 
 [00:29:36] Art Bell:  
 Holy mackerel!
 
-[00:29:38] Caller 2 (Boston):  
+[00:29:38] Caller 2:  
 Too hot.
 
 [00:29:39] Art Bell:  
 That's all wrong.
 
-[00:29:40] Caller 2 (Boston):  
+[00:29:40] Caller 2:  
 I know. It should be cooler.
 
 [00:29:42] Art Bell:  
-That's all wrong. What is this, May 3rd? Yes, that's way wrong.
+That's all wrong. What is this, May 3rd?
 
-[00:29:47] Caller 2 (Boston):  
-I know.
+[00:29:45] Caller 2:  
+Yes.
+
+[00:29:46] Art Bell:  
+That's way wrong.
+
+[00:29:47] Caller 2:  
+Yeah, I know.
 
 [00:29:48] Art Bell:  
 Anyway, what? You've got a shocker?
 
-[00:29:49] Caller 2 (Boston):  
+[00:29:49] Caller 2:  
 Got a shocker, and I'd like to ask a question after that if I may. Okay, here's the shocker. I use the telephone a great deal as you know I'm some of us are visually impaired and NASA had a direct link to Mission Control by the phone. I had it for years. Someone gave it to me.
 
 [00:30:06] Art Bell:  
 Yes.
 
-[00:30:07] Caller 2 (Boston):  
-After Tito went up into space, I heard grumbling and mumbling. We can't let the public hear this. They cut it off. The number works. It's a public number, but now they have. What would you
+[00:30:07] Caller 2:  
+After Tito went up into space, I heard grumbling and mumbling. We can't let the public hear this. They cut it off. The number works. It's a public number, but now they have—
 
 [00:30:19] Art Bell:  
-What would you normally hear on the number?
+What would you—what would you normally hear on the number?
 
-[00:30:21] Caller 2 (Boston):  
-Well, you used to hear them in. You only hear the CAPCOM now. Used to hear them, and the space shuttle. Because I heard when the astronauts were up there before Tito was up, the girls were. They have a some of them people have sleep disorders. You could hear them coughing and waking up and.
+[00:30:21] Caller 2:  
+Well, you used to hear them in. You only hear the CAPCOM now.
+
+[00:30:24] Art Bell:  
+Oh.
+
+[00:30:24] Caller 2:  
+Used to hear them, and the space shuttle. Because I heard when the astronauts were up there before Tito was up, the girls were. They have a some of them people have sleep disorders. You could hear them coughing and waking up and.
 
 [00:30:36] Art Bell:  
 Oh, okay. So you were hearing a great deal of what was actually going on inside.
 
-[00:30:40] Caller 2 (Boston):  
+[00:30:40] Caller 2:  
 Yeah, and used to hear also the people in the white room, but now—
 
 [00:30:44] Art Bell:  
 That must have been a very special number.
 
-[00:30:45] Caller 2 (Boston):  
+[00:30:45] Caller 2:  
 Well, I have it, man. If you ever want it, I'll give it to you. But now they have terminated it, and they don't. One of the words I heard: we don't want the public to know about this, or something. And they just clicked it right off. And it's only on when the military or the regular astronauts go up, and that's so unfair.
 
 [00:31:02] Art Bell:  
-All right. Well, it's just thank you. It's just an indicator to me of the whole attitude about this, and I don't, I don't get it. And by the way, if somebody at NASA is bristling right now and would love to come on the air and explain it, by all means, my airwaves are open to you. Oh yes, indeed. I would just love to hear why this attitude. So if you're bristling at this and you want to say something, NASA, you get hold of me, my network offices in Oregon at area code 541-664-8829, and you're welcome on the air. But until I hear differently, I'm embarrassed for us. The way we're acting. Embarrassed for us. Why? Well, I’m...
+All right. Well, it's just thank you. It's just an indicator to me of the whole attitude about this, and I don't, I don't get it. And by the way, if somebody at NASA is bristling right now and would love to come on the air and explain it, by all means, my airwaves are open to you. Oh yes, indeed. I would just love to hear why this attitude. So if you're bristling at this and you want to say something, NASA, you get hold of me, my network offices in Oregon at area code 541-664-8829, and you're welcome on the air. But until I hear differently, I'm embarrassed for us. The way we're acting. Embarrassed for us. Why? Well, I’m not going to go over it again. East of the Rockies, you're on the air. Hi.
 
 [00:31:56] Caller 3 (Caleb):  
 Mr. Bell?

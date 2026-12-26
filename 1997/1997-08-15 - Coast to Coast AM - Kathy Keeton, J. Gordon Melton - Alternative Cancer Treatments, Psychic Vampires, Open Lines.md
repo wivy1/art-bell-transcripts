@@ -1073,13 +1073,25 @@ I trade the S&P 500 index, so I'm constantly watching the market. And I think th
 I'm not sure it's a correction yet. You probably heard me on the air. I think that any little negative piece of news, though, will bring it on. This is it was very volatile. If you watched it, you know, over the last week, you know how volatile it was.
 
 [00:52:08] Caller 11 (Mike):  
-Yes, and it is true. As opposed to, let's say, two months ago, where the market basically would blow off any negative news and rally on any positive news. Right. Ever since really the beginning of the UPS strike, I say we kind of gone into a new phase where the market's going to correct on any bad news, and it's basically going to remain flat on any good news until that strike is resolved. And the reason being-
+Yes, and it is true. As opposed to, let's say, two months ago, where the market basically would blow off any negative news and rally on any positive news.
+
+[00:52:19] Art Bell:  
+Right.
+
+[00:52:20] Caller 11 (Mike):  
+Ever since really the beginning of the UPS strike, I say we kind of gone into a new phase where the market's going to correct on any bad news, and it's basically going to remain flat on any good news until that strike is resolved. And the reason being-
 
 [00:52:38] Art Bell:  
 Boy, do I agree. And nobody, none of the commentators, the market commentators, are mentioning the UPS strike in connection with the market volatility at all. Isn't that strange?
 
 [00:52:48] Caller 11 (Mike):  
-It is strange, and you know the effect that it's going to have on the market won't show up for another month or two, you know, it won't show up in the economic reports until maybe November, December, and the market's responding to that. You know, the market stays ahead of events and it precedes what the future economic reports are going to be. And this strike is going to affect economic reports. It's going to affect, you know, the PPI. It's going to affect inflationary reports, a wide variety reports, right down to the unemployment report. Mm-hmm. But again, something else has changed, and that's the fact that over in Europe, in Britain, they raised their rates last week, really the first time in a long time, and the Germans are threatening to raise their rates because inflation is showing up in Europe, and it's very possible that you know when inflation shows up in Europe, which it's been fairly calm for the last few years, it will show up in America, and you know you might be right. This might be the beginning of you know a thousand point correction that you know might stretch out for another five six months.
+It is strange, and you know the effect that it's going to have on the market won't show up for another month or two, you know, it won't show up in the economic reports until maybe November, December, and the market's responding to that. You know, the market stays ahead of events and it precedes what the future economic reports are going to be. And this strike is going to affect economic reports. It's going to affect, you know, the PPI. It's going to affect inflationary reports, a wide variety reports, right down to the unemployment report.
+
+[00:53:25] Art Bell:  
+Mm-hmm.
+
+[00:53:26] Caller 11 (Mike):  
+But again, something else has changed, and that's the fact that over in Europe, in Britain, they raised their rates last week, really the first time in a long time, and the Germans are threatening to raise their rates because inflation is showing up in Europe, and it's very possible that you know when inflation shows up in Europe, which it's been fairly calm for the last few years, it will show up in America, and you know you might be right. This might be the beginning of you know a thousand point correction that you know might stretch out for another five six months.
 
 [00:54:07] Art Bell:  
 Well, all things considered, to me it is better, as I've said, getting out at the top and getting in at the bottom of any correction.
