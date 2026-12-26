@@ -759,7 +759,7 @@ Hello, Art. This is Dave from Cape Coral, Florida. Cape Coral, Florida. All righ
 Right, Whitley. What do you know about the Philadelphia Experiment? What did something back then really happen, or do you think not?
 
 [01:05:42] Whitley Strieber:  
-I don't have an answer to that question as to whether or not something really happened. I do feel that that that experimentation with super high intensity magnetic fields
+I don't have an answer to that question as to whether or not something really happened. I do feel that that experimentation with super high intensity magnetic fields
 
 [01:05:57] Art Bell:  
 Yes

@@ -3385,7 +3385,7 @@ The two women were mashed, and the three guys were dead too. But one one little 
 Oh.
 
 [02:19:46] Caller 91 (Martin):  
-And she was unconscious and but alive. But so it was quite a story that that that they were shocked that this little girl was alive.
+And she was unconscious and but alive. But so it was quite a story that they were shocked that this little girl was alive.
 
 [02:19:52] Art Bell:  
 Right.

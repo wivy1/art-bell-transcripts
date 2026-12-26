@@ -3783,7 +3783,7 @@ Hey, the phrase "rigged in favor of democracy."
 Yeah, that's what I said.
 
 [02:54:52] Caller 40:  
-I heard it, but I just had to tell you that that that is the definition of an oxymoron.
+I heard it, but I just had to tell you that that is the definition of an oxymoron.
 
 [02:54:57] Art Bell:  
 I know mutually. I know, but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.

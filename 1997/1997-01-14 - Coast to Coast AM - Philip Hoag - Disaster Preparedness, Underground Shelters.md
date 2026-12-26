@@ -443,7 +443,7 @@ That's correct, and unfortunately, but true. I think that in a real emergency, l
 Sure.
 
 [00:44:51] Philip Hoag:  
-So basically, what I cover in my security section in the book is I discuss this issue and and and I go into some very practical things that people can do, but the bottom line is I think everybody has a moral responsibility if they own a shelter to fill it to the capacity of the life support systems. And now what I mean by life support systems is you can't just put an infinite amount of people in a confined space underground. It you have to circulate air through it.
+So basically, what I cover in my security section in the book is I discuss this issue and I go into some very practical things that people can do, but the bottom line is I think everybody has a moral responsibility if they own a shelter to fill it to the capacity of the life support systems. And now what I mean by life support systems is you can't just put an infinite amount of people in a confined space underground. It you have to circulate air through it.
 
 [00:45:22] Art Bell:  
 Right.

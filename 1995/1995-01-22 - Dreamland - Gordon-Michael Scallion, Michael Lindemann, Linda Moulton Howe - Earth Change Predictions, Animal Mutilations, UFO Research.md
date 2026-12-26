@@ -864,7 +864,7 @@ On the other hand, the redrawing of the map of the United States has no preceden
 All right. Having said that, Michael, I'm telling you I don't get nervous that easily, particularly about this kind of thing. But with what just occurred in Japan and a long trail of recent earthquakes, something is going on.
 
 [01:28:32] Michael Lindemann:  
-Well, there is a great deal of seismic activity on the planet, and I, you know, I started by saying that that that is true and that is predictable. Therefore, we can say there is likely to be additional seismic activity. I myself am not particularly happy about living in Southern California. I have no plans to be here much longer. That's a fact.
+Well, there is a great deal of seismic activity on the planet, and I, you know, I started by saying that that is true and that is predictable. Therefore, we can say there is likely to be additional seismic activity. I myself am not particularly happy about living in Southern California. I have no plans to be here much longer. That's a fact.
 
 [01:28:53] Art Bell:  
 As one who studies human behavior,

@@ -1186,7 +1186,7 @@ See, that's where I.
 Yes, yes. To answer your question, I believe that.
 
 [01:38:50] Caller 21 (Charlie Liberal):  
-I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other stuff, you know. You look at, there's going to be 3 million people in prison in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think you're a doomsayer.
+I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other stuff, you know. You look at, there's going to be 3 million people in prison in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
 Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes. Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.

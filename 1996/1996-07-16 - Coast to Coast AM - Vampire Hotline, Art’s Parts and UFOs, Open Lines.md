@@ -637,7 +637,7 @@ Well, you're saying a lot of things without saying anything. I want you to tell 
 Rather personal, you know, and and and without getting pornographic, rather personal. It's just a.
 
 [01:03:26] Art Bell:  
-All right. Well, look. From what I read, this letter that I read from the internet, it seemed quite clear that the seduction was occurring to to obtain that person's soul, and that that that that was the trade off.
+All right. Well, look. From what I read, this letter that I read from the internet, it seemed quite clear that the seduction was occurring to to obtain that person's soul, and that that was the trade off.
 
 [01:03:48] Caller 11 (Wade):  
 Ah, I don't have a soul. I had a soul up to March 6th.

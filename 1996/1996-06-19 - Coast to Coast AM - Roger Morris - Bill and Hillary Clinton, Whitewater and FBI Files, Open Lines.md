@@ -46,7 +46,7 @@ Well, I think they're, of course, products of their time and of their place. Bil
 It's beginning to sound like a small version of my Las Vegas.
 
 [00:10:24] Roger Morris:  
-Well, there are certain similarities. At one time in the early 1950s, Hot, Hot Springs, though gambling was illegal there, grossed more more money from gambling than Las Vegas, Nevada, where it was legal. And it was only after a crackdown in the mid 1960s that that that ceased to be the case. And many of the gangsters, many of the elements, criminal elements who had been running Hot Springs moved to your hometown, as you know.
+Well, there are certain similarities. At one time in the early 1950s, Hot, Hot Springs, though gambling was illegal there, grossed more more money from gambling than Las Vegas, Nevada, where it was legal. And it was only after a crackdown in the mid 1960s that that ceased to be the case. And many of the gangsters, many of the elements, criminal elements who had been running Hot Springs moved to your hometown, as you know.
 
 [00:10:54] Art Bell:  
 Yes. Well, look as we look at what's going on with Mr. Clinton right now, and there are very serious problems, as you heard me in the open suggest, cropping up for the Clintons with what we know about Bill Clinton and his past and how he was brought up, and for that matter, Hillary. What does that tell us about how he's going to handle these things?
@@ -209,7 +209,7 @@ I don't think so. I think it's a special interest republic. The 100,000 lobbyist
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.
 
 [00:39:19] Roger Morris:  
-Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and I know Bob Dole's people from whence he comes. I would hope that that that might be possible, but I wouldn't hold my breath.
+Not not much would change. Dole I think is the epitome of the old system. I know there are some people who believe that that Bob Dole in his last hurrah here might have the courage to do something extraordinary. I don't know. I'm I grew up in the Midwest in Kansas City, not far from Russell, Kansas. I know what it looks like and smells like, and I know Bob Dole's people from whence he comes. I would hope that that might be possible, but I wouldn't hold my breath.
 
 [00:39:46] Art Bell:  
 The president, you don't think, at some point, would be tempted to sack the special prosecutor? Do you?
