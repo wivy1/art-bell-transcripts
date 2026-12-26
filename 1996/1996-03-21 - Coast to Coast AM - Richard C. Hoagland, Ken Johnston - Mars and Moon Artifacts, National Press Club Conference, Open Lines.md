@@ -460,7 +460,7 @@ Well, they were fair.
 Oh, they were fair. I'm glad to hear it. Well, maybe this will be enough of a spark to ignite yet more massive coverage. Ken, what's your attitude about that? Do you think NASA will begin looking hard at this now?
 
 [00:41:31] Ken Johnston:  
-I really hope they will. I will say this though: the coverage that Fox gave, the one person that was the rebuttal, a young man wasn't even born when these pictures were taken, and he's telling me that they were all wet. I would hope they take it seriously and come out and do the analysis. We we recorded all the steps that they've done to look at these items and look at these artifacts, and they all they have to do is just repeat the steps and answer the question: Is there something there or not?
+I really hope they will. I will say this though: the coverage that Fox gave, the one person that was the rebuttal, a young man wasn't even born when these pictures were taken, and he's telling me that they were all wet. I would hope they take it seriously and come out and do the analysis. We recorded all the steps that they've done to look at these items and look at these artifacts, and they all they have to do is just repeat the steps and answer the question: Is there something there or not?
 
 [00:41:56] Art Bell:  
 All right, gentlemen. I'll give you an option. I know you're both dog tired, and I'm sure you feel the way I did after my book signing, kind of worn to a frazzle. We could either continue or we can let it go here.

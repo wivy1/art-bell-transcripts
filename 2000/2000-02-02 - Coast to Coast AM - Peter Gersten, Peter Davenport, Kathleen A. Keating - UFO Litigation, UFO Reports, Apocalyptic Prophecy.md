@@ -2676,7 +2676,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and benevolence and so forth. They don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.

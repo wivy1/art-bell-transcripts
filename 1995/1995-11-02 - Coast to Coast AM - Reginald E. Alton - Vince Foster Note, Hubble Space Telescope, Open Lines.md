@@ -2155,7 +2155,7 @@ right?
 And if they can ignore it, then then everything has changed, and it's still a nice place to live. But, baby, she's not America anymore.
 
 [02:24:28] Caller 24:  
-Right, right. But I guess it's puzzling what what would be the motivation to forge a suicide note if it was a suicide. Why? Why? What difference does it make if there was a note or not? The reason you would forge a note would be to cover a murder.
+Right, right. But I guess it's puzzling what would be the motivation to forge a suicide note if it was a suicide. Why? Why? What difference does it make if there was a note or not? The reason you would forge a note would be to cover a murder.
 
 [02:24:45] Art Bell:  
 Well, did you- do you- Well, yeah, but did you read? Have you ever read the actual contents of the note?

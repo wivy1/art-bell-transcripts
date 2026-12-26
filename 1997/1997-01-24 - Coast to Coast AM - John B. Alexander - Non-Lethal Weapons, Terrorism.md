@@ -1186,7 +1186,7 @@ Uh huh.
 And of course, when I said, "Oh, you mean the Amazing," he said, "I would die for Randi."
 
 [02:18:29] Caller 8:  
-Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and I just wanted to find out what what that was about and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
+Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and I just wanted to find out what that was about and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
 
 [02:18:50] John B. Alexander:  
 Well, what I want to talk to them about is the incident that we discussed some time ago, and that would be my challenge Randi, and by the way, his challenge is nonsense. It's absolutely unwinnable. Now, if you ever read the fine print in it, but I want to see them. We're not the magician, but a naive subject, i.e., a person that has no connection to them whatsoever, picks it up and has these spectacular spontaneous events happen again. I want to emphasize that happen sometimes. Does not happen all the time, but I've seen it happen too frequently without magicians around and without people of any motivation to be fraudulent and under close scrutiny.
@@ -2339,7 +2339,7 @@ Yeah, this is Jerry in St. Louis.
 Hi, Jerry.
 
 [03:22:51] Caller 27 (Jerry):  
-Hey, Art. What what music do you play on Dreamland when you first start the show?
+Hey, Art. What music do you play on Dreamland when you first start the show?
 
 [03:22:57] Art Bell:  
 Dreamland. That’s Ray Lynch, and it’s called “The Oh of Pleasure” by Ray Lynch.

@@ -2188,7 +2188,7 @@ And they'll have it all figured. So, see, KRAM is computerized. They said.
 It is.
 
 [03:02:23] Caller 25:  
-And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and they they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
+And they're going to fix it, and we'll be okay. Otherwise, you're not. Right now, you're coming real clear. You know, I called them and they brought an engineer and I think to fix it and I think they're gonna make it you know fix it permanently.
 
 [03:02:36] Art Bell:  
 I'm sure they will.

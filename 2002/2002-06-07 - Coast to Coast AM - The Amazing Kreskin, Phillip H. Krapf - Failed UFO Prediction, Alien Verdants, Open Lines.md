@@ -565,7 +565,7 @@ Not prophecy. They simply said, basically reaffirmed what they were implied befo
 Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from leaving our little contaminated island here.
 
 [00:46:42] Phillip H. Krapf:  
-Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
+Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
 
 [00:47:33] Art Bell:  
 Period. Did they suggest to you at any point how common life is everywhere? In other words, is life all over the place? Is it a fairly rare thing? You know what?
@@ -2462,7 +2462,7 @@ And then it dawned on me because I work at hotel in the Smoky Mountain area. It'
 Oh man, Las Vegas for a long time was really dormant. It was weird.
 
 [02:27:58] Caller 23 (Brandy):  
-And we we didn't have as much an effect because you don't most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.
+And we didn't have as much an effect because you don't most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.
 
 [02:28:21] Art Bell:  
 Well.

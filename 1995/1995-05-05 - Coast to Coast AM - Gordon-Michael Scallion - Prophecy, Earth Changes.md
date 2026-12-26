@@ -412,7 +412,7 @@ It was the same kind of a vision, except this vision was very specific to him. M
 Wow.
 
 [00:35:41] Gordon-Michael Scallion:  
-And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And then I saw him again about two three months later they stop by and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
+And so I don't know how that part of it came out, but he knew. I mean, he knew and he did it. And they left. And then I saw him again about two three months later they stop by and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
 And that started the healing process for me, which which lasted up until 1991, and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 

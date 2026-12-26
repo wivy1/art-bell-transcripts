@@ -533,7 +533,7 @@ Okay, on the toll-free line, you're on the air with Dave Talbott.
 Good evening. This is Fritz from Phoenix. Hello there, Dave. Have you ever given thought how Velikovsky came up with his writing system here with Venus? Perhaps he was focused on by some outside intelligence. What do you think?
 
 [01:03:49] Dave Talbott:  
-Well, he was also a great scholar. We we have to give him credit for that because he moved toward his thesis about the planet Venus through a series of steps. He was pursuing study of the time of Moses and became fascinated by the plagues of Egypt. And he concluded that there was a great natural event that occurred and could explain those plagues. And he began to look deeper, began to notice parallels in other lands, began to realize that there is a body in the sky.
+Well, he was also a great scholar. We have to give him credit for that because he moved toward his thesis about the planet Venus through a series of steps. He was pursuing study of the time of Moses and became fascinated by the plagues of Egypt. And he concluded that there was a great natural event that occurred and could explain those plagues. And he began to look deeper, began to notice parallels in other lands, began to realize that there is a body in the sky.
 
 [01:04:29] Art Bell:  
 Yeah, that's all fine. Well, Dave, what the caller is asking is whether there is some a suggestion or any suggestion in his work that extraterrestrials influenced it. Is that right, Fritz?
@@ -812,7 +812,7 @@ Good evening.
 I had a question concerning Velikovsky's theory of reverse polarity. Was that? Did he allege it was caused by a large body moving close to the Earth?
 
 [01:18:11] Dave Talbott:  
-Yes, he did, as I recall, and I believe that he suggested that an electrical discharge passing between the comet Venus and the planet Earth was involved in a reversal of polarity, and he he suggested also a tilting of the axis of the Earth. In fact, a tipping over of the Earth.
+Yes, he did, as I recall, and I believe that he suggested that an electrical discharge passing between the comet Venus and the planet Earth was involved in a reversal of polarity, and he suggested also a tilting of the axis of the Earth. In fact, a tipping over of the Earth.
 
 [01:18:31] Caller 10 (Eugene):  
 Okay. Was this a phenomena caused by a large comet, or was it a potential scenario that could occur again? Did he predict it?
