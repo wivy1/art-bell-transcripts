@@ -2007,10 +2007,25 @@ All right, hold on. Stay right where you are. We're right in the middle of a two
 USA Radio Network News. I'm Jason Walker. A verdict last night in the murder trial of British nanny Louise Woodward in suburban Boston.
 
 [03:56:01] Unknown Speaker 2 (recording):  
-Is the defendant guilty or not guilty? Guilty. Guilty of what? Guilty of murder in second degree. Members of the jury, hearken to your verdict as recorded by the court. The jurors on their oath do say the defendant is guilty of second degree murder. So, say you
+Is the defendant guilty or not guilty?
 
-[03:56:15] Jason Walker:  
-In the death of a baby. She could get life in prison. A jury has been seated in the Oklahoma City bombing trial of Terry Nichols. Marsha Kight lost a daughter in that bombing.
+[03:56:03] Unknown Speaker 3 (recording):  
+Guilty.
+
+[03:56:04] Unknown Speaker 2 (recording):  
+Guilty of what?
+
+[03:56:06] Unknown Speaker 3 (recording):  
+Guilty of murder in second degree.
+
+[03:56:08] Unknown Speaker 2 (recording):  
+Members of the jury, hearken to your verdict as recorded by the court. The jurors on their oath do say the defendant is guilty of second degree murder. So say you, Madam Foreperson?
+
+[03:56:15] Unknown Speaker 3 (recording):  
+Yes.
+
+[03:56:16] Jason Walker:  
+Woodward was convicted in the death of a baby. She could get life in prison. A jury has been seated in the Oklahoma City bombing trial of Terry Nichols. Marsha Kight lost a daughter in that bombing.
 
 [03:56:27] Marsha Kight (recording):  
 I don't see any problems that I am aware of. I know the defense was really smiling over there at the table. I don't know what that was all about. And I really saw them move around a lot of numbers and confer back and forth. It almost seemed to me like a high-stake chess game.
