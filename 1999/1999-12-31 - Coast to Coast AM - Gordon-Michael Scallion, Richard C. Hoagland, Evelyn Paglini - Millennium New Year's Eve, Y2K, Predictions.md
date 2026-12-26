@@ -2741,7 +2741,13 @@ Yeah, and I think people sort of stopped talking about it while the Y2K was comi
 Well, let's hope let's let's hope that the millennium brings some sort of change to us all that stops some of the madness because it has madness. It's really madness.
 
 [03:52:44] Caller 17 (Robert):  
-Well, have have a happy New Year's, Art. To America too.
+Well, have a- have a happy New Year's, Art.
+
+[03:52:46] Art Bell:  
+You too, sir.
+
+[03:52:47] Caller 17 (Robert):  
+To America too.
 
 [03:52:48] Art Bell:  
 You take care, and everybody out there on our international line, you're on the air. Hello.

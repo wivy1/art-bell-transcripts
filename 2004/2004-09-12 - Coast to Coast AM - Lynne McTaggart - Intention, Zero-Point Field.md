@@ -1624,7 +1624,19 @@ My question is for Lynne: What do you think about the concept that maybe the hig
 Lynne.
 
 [02:48:06] Lynne McTaggart:  
-Okay. Well, I got to tell you that if you got to, this is hard to get your mind around. But if we are all connected through this energy field, we are the field. We're not separate. We're not something else. We're just doing this energy dance with the field. So we are all part of it. I.e., we are all God, and we are all. It's up to us to get rid of our paradigms and our thoughts about being separate. That's the biggest problem of all. And from understanding that we're not separate comes tremendous knowledge about how to use this and how to create to create our world.
+Okay. Well, I got to tell you that if you got to, this is hard to get your mind around. But if we are all connected through this energy field, we are the field. We're not separate. We're not something else. We're just doing this energy dance with the field. So we are all part of it. I.e., we are all God, and we are all. It's up to us to get rid of our paradigms and our thoughts about being separate. That's the biggest problem of all. And from understanding that we're not separate comes tremendous knowledge about how to use this-
+
+[02:48:38] Art Bell:  
+It just-
+
+[02:48:38] Lynne McTaggart:  
+And how to create-
+
+[02:48:39] Art Bell:  
+On a-
+
+[02:48:39] Lynne McTaggart:  
+To create our world.
 
 [02:48:40] Art Bell:  
 Right. But on one level, Lynne, it just doesn't seem like it's happening. I mean, we sit here and talk about it on this program with people who are probably basically in sympathy with it, but all of society is going-or most of it, anyway-the other way. It's a busy world where these sorts of things are not thought about. It's an increasingly complex technical world where we're attached to computers, and so we're just going schoom in the other direction.

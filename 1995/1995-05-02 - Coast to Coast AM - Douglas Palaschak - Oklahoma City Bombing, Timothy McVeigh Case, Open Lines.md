@@ -2104,22 +2104,22 @@ And I'm a first-time caller, but seems to me like if Douglas is going to help th
 Well, we're not here to reargue Waco, sir.
 
 [01:55:23] Caller 35 (A.J.):  
-Yeah, but I certainly appreciate that information, though. But the man the man needs to find out something about a case before he goes-
+Yeah, but I certainly appreciate that information, though. But the man the man needs to find out something about a case before he goes trying to talk about it.
 
 [01:55:30] Douglas Palaschak:  
 I'm not on the Waco case.
 
 [01:55:32] Art Bell:  
-Yeah, we're not trying Waco, sir, except as it may be used in some justification for what was done in Oklahoma City. But-
+Yeah, we're not trying Waco, sir, except as it may be used in some justification for what was done in Oklahoma City.
 
 [01:55:41] Douglas Palaschak:  
-I didn't know that the jury acquitted them and the judge overruled the jury.
+But I didn't know that the jury acquitted them and the judge overruled the jury.
 
 [01:55:45] Art Bell:  
 You didn't know that?
 
 [01:55:46] Douglas Palaschak:  
-Nope, I didn't.
+Nope, I didn't know that.
 
 [01:55:46] Art Bell:  
 Then you could not have been following the Waco case very closely.

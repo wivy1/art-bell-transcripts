@@ -176,28 +176,46 @@ From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-50
 Well, good day to you all. Richard C. Hoagland is here right now, trying to catch us up on what's going on, or maybe not going on, depending on your point of view. I'm led to understand now that I really screwed up. It's Lihua, no Lihue. The new radio station we have, which is KQNG five seventy on the dial, is in Lihue, Hawaii, which is actually not on the Big Island at all, but on the other side of the chain. It's on Kauai. So we missed that by many, many miles. Sending me hard names like that to pronounce. Anyway, good morning to you all there and moment, I do want to ask Richard about the Egyptair flight. I was all set. I really believed it was the thrust reverser. The Chicago Sun-Tribune did a very convincing article with regard to the thrust reverser problem, which I got up early on the fateful day.
 
 [00:20:40] Art Bell:  
-And then later, there was suddenly word that they had written up the thrust reverser and disabled it. But now comes radar data that throws everything up in the air. So I wanted to ask Richard a little bit about that, and we will do that in a moment. of quitting improve with several linebacker types who would keep you tied in a chair for about a week and feed you vegetables only. All right, back to Richard C. Hoagland. Richard, I do want to ask you about the EgyptAir tragedy. You know, I was all set to believe thrust reverser, everything pointed that way. Now a new radar track showing thirty-three thousand feet down to sixteen, then back up to about twenty-three, and then boom down to the sea, all in forward motion, and that doesn't add up to thrust reverser at all. Well, so what add up?
+And then later, there was suddenly word that they had written up the thrust reverser and disabled it. But now comes radar data that throws everything up in the air. So I wanted to ask Richard a little bit about that, and we will do that in a moment. of quitting improve with several linebacker types who would keep you tied in a chair for about a week and feed you vegetables only. All right, back to Richard C. Hoagland. Richard, I do want to ask you about the EgyptAir tragedy. You know, I was all set to believe thrust reverser, everything pointed that way. Now a new radar track showing thirty-three thousand feet down to sixteen, then back up to about twenty-three, and then boom down to the sea, all in forward motion, and that doesn't add up to thrust reverser at all.
+
+[00:21:43] Richard C. Hoagland:  
+Well, it- it just-
+
+[00:21:44] Art Bell:  
+So what does it add up?
 
 [00:21:45] Richard C. Hoagland:  
 Aerodynamically, it doesn't because if you had, remember, on the right side of the aircraft, the thrust reverser we now know was pinned.
 
 [00:21:51] Art Bell:  
-Right?
+Right. Disabled.
 
 [00:21:52] Richard C. Hoagland:  
-Did disable? So it could not have deployed.
+So it could not-
+
+[00:21:52] Art Bell:  
+Could not have deployed.
+
+[00:21:53] Richard C. Hoagland:  
+It was disabled, could not deploy.
 
 [00:21:54] Art Bell:  
 Right, and if one had, it would have gone into a twirl.
 
+[00:21:56] Richard C. Hoagland:  
+It would have gone into a- into a spiral.
+
+[00:21:58] Art Bell:  
+Yep.
+
 [00:21:59] Richard C. Hoagland:  
-It would gone into a into a spiral. Yep. It would have flown over on its back. It would have done a death spiral down to the ocean. They could not have recovered. It looks again from, and I saw there were like six or seven radar stations ranging from Maryland all the way up to Maine. They were part of this radar track analysis that the NTSB released last night.
+It would have flown over on its back. It would have done a death spiral down to the ocean. They could not have recovered. It looks again from, and I saw there were like six or seven radar stations ranging from Maryland all the way up to Maine. They were part of this radar track analysis that the NTSB released last night.
 
 [00:22:19] Art Bell:  
 Right.
 
 [00:22:19] Richard C. Hoagland:  
-That's pretty convergent and overlapping data. Words. You don't have just one radar ground station. You got over half a dozen.
+That's pretty convergent and overlapping data. In other words, you don't have just one radar ground station. You got over half a dozen.
 
 [00:22:26] Art Bell:  
 All right.
@@ -208,10 +226,28 @@ Well, let's for the sake of the discussion assume that's correct. and and it's n
 Okay, but what?
 
 [00:22:32] Richard C. Hoagland:  
-This was of the transponder. I understand.
+This was of the transponders.
+
+[00:22:33] Art Bell:  
+I understand.
+
+[00:22:33] Richard C. Hoagland:  
+This was of the electronic-
+
+[00:22:35] Art Bell:  
+Yep, yep, yep, yep.
+
+[00:22:35] Richard C. Hoagland:  
+Onboard-
 
 [00:22:36] Art Bell:  
-Gotcha. Gotcha. Gotcha. I got you. But what does it mean?
+Gotcha.
+
+[00:22:36] Richard C. Hoagland:  
+Echoing system.
+
+[00:22:37] Art Bell:  
+I got you. But what does it mean?
 
 [00:22:39] Richard C. Hoagland:  
 Well, it means that something attacked that aircraft from. Now, don't take me wrong when I say this, but from inside, this is an airplane that is flown by computers. In the modern era, if you want to sabotage an airplane and make it look like an accident, attack the computers. The thing that I am hoping they're going to do, besides bringing up the black boxes, is get the avionics from this aircraft to see what happened in those computers. Because if it was terrorism, and again I point to bright star going on with no mention at all in the press at all. That would have been a much more elegant way to, quote, "leave no fingerprints," to make it look as if it was just mechanical failure.
@@ -226,13 +262,19 @@ Well, you'd have to have somebody either with a very sophisticated onboard exper
 Yes.
 
 [00:23:34] Richard C. Hoagland:  
-And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator. Yes. For the NTSB, we know that security at many of these airports is not what it's cracked up to be. That a contractor's badge gets you onto an airplane all by yourself. So it wouldn't take much time if you knew what you were doing to reprogram the computers so that the poor guys, at a certain time, at a certain altitude, suddenly find they're not in control of the aircraft. This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
+And this plane sat for four hours at LAX for unexplained reasons. We know from previous FAA simulations when Miss Garvey was running around the country, the investigator-
+
+[00:23:46] Art Bell:  
+Yes.
+
+[00:23:47] Richard C. Hoagland:  
+For the NTSB, we know that security at many of these airports is not what it's cracked up to be. That a contractor's badge gets you onto an airplane all by yourself. So it wouldn't take much time if you knew what you were doing to reprogram the computers so that the poor guys, at a certain time, at a certain altitude, suddenly find they're not in control of the aircraft. This looks to me, and again I'm talking now from conversations with Boeing people who are part of our enterprise family, that something happened to the computers. The aircraft went into a steep dive, almost supersonic.
 
 [00:24:21] Art Bell:  
-So in other words, yeah, they said it almost broke the sound barrier. So there's no way, which means it was a power
+So in other words, yeah, they said it almost broke the sound barrier. So there's no way- which means it was a power dive.
 
 [00:24:26] Richard C. Hoagland:  
-Dive. It was a power dive with the engines full on operating normally.
+It was a power dive with the engines full on operating normally.
 
 [00:24:29] Art Bell:  
 Is there no way for the pilot to take a seven six seven and disable it from the computer and fly it?

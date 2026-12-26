@@ -990,7 +990,13 @@ Well, it would look like wet silicon, I think.
 This is really intriguing. So things would look like other things, but you could make them. There would be lots of functional things, like as we pointed out, or I guess windows, or what other applications do you imagine for this? I mean, in everyday life, Wil, what other applications would become an everyday artificial item?
 
 [01:38:07] Wil McCarthy:  
-Well, staying focused on the home for a few minutes. Sure. Light fixtures that we have in our homes right now are actually quite inconvenient. They're called fixtures because they're fixed. They don't move. They're in a particular location.
+Well, staying focused on the home for a few minutes.
+
+[01:38:09] Art Bell:  
+Sure.
+
+[01:38:11] Wil McCarthy:  
+Light fixtures that we have in our homes right now are actually quite inconvenient. They're called fixtures because they're fixed. They don't move. They're in a particular location.
 
 [01:38:19] Art Bell:  
 That's right.
@@ -999,7 +1005,13 @@ That's right.
 They've got these light bulbs in them which can burn out, and we have to go up there and unscrew things to replace the light bulb. If our ceiling were made out of programmable matter, we could produce light from anywhere on the ceiling. The whole ceiling, if we wanted to, could emit a kind of soft glow, or we could have spot lighting or track lighting or anything like that.
 
 [01:38:38] Art Bell:  
-Ah, so the material, the material itself, would give off the glow. It would produce luminescence.
+Ah, so the material-
+
+[01:38:39] Wil McCarthy:  
+From any location that we want.
+
+[01:38:40] Art Bell:  
+The material itself would give off the glow. It would produce luminescence.
 
 [01:38:43] Wil McCarthy:  
 Exactly, and we can pick any color we want. We can pick any mix of colors that we want, so that for example, we could simulate sunlight from our ceiling.

@@ -1058,16 +1058,22 @@ Right, so it's hard to tell if they ran from where they appeared.
 Yeah.
 
 [00:58:11] Art Bell:  
-Outside and and yeah and
+Outside, and-
+
+[00:58:12] Michael Marcum:  
+Yeah.
+
+[00:58:12] Art Bell:  
+And you- you have to find-
 
 [00:58:13] Michael Marcum:  
-Well I mean with the with the inanimate objects basically basically I mean at first I was trying like basically things like baseballs fruit stuff like that so
+And- well, I mean, with the- with the inanimate objects, basically, basically, I mean, at first I was trying, like, basically things like baseballs, fruit, stuff like that, so-
 
 [00:58:27] Art Bell:  
-And the same thing happened to the inanimate objects They showed up.
+And the same thing happened to the inanimate objects? They showed up-
 
 [00:58:30] Michael Marcum:  
-Obviously, that stuff's not going to run. So
+Yeah, I mean, obviously, that stuff's not going to run, so-
 
 [00:58:32] Art Bell:  
 No, no. But where did it show up?

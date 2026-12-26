@@ -863,7 +863,13 @@ That's one thing we're finding among the females. At least about 50% of them. Bu
 All right, Joyce. I hate to bring this up, but I keep seeing these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.
 
 [01:20:44] Joyce Riley:  
-Well, I think at this point I need to tell you something very important that probably is very difficult early on for anyone to accept, and especially with all that everyone has heard right now. But according to Dr. Nicholson, the reason we are seeing the similarity between the mycoplasma incognitus and the AIDS virus is because, according to him, and he is a Nobel Prize nominee, 40% of the HIV envelope gene was injected deep into the nucleus of the Mycoplasma. So what we are seeing among Gulf War veterans is an AIDS-related AIDS-type illness in which they eventually will have the wasting away, but they do not seroconvert with the ELISA test or the Western blot test to AIDS. They do not turn positive for AIDS. They get all the symptoms of AIDS.
+Well, I think at this point I need to tell you something very important that probably is very difficult early on for anyone to accept, and especially with all that everyone has heard right now. But according to Dr. Nicholson, the reason we are seeing the similarity between the mycoplasma incognitus and the AIDS virus is because, according to him, and he is a Nobel Prize nominee, 40% of the HIV envelope gene was injected deep into the nucleus of the Mycoplasma. So what we are seeing among Gulf War veterans is an AIDS-related AIDS-type illness in which they eventually will have the wasting away, but they do not seroconvert with the ELISA test or the-
+
+[01:21:29] Art Bell:  
+Right.
+
+[01:21:29] Joyce Riley:  
+Western blot test to AIDS. They do not turn positive for AIDS. They get all the symptoms of AIDS.
 
 [01:21:35] Art Bell:  
 So the answer, the answer might be they just don't have the right test.

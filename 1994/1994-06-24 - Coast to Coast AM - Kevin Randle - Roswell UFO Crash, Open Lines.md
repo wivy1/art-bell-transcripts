@@ -3008,13 +3008,19 @@ I think Michael Reagan is much worse than Rush.
 For the decline and death of his health program. And now the crime bill, there is a provision that he's put in the crime bill, Jose, that would allow prisoners to file appeals based on the fact that more of one race than another is executed.
 
 [03:07:42] Caller 41 (Jose):  
-Yeah, I'm aware of that.
+Yeah, I know. I'm aware of that.
 
 [03:07:42] Art Bell:  
-That's right, and if it goes through, then his crime, his crime bill is not going to go through, Jose.
+That's right, and if it goes through, then his crime-
+
+[03:07:46] Caller 41 (Jose):  
+So much for the death penalty.
+
+[03:07:47] Art Bell:  
+His crime bill is not going to go through, Jose.
 
 [03:07:49] Caller 41 (Jose):  
-I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
+I hope not. And can you- I just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
 
 [03:07:59] Art Bell:  
 Yes. Yeah, I imagine he's lashing or even caning Stephanopoulos on a regular basis for all of this.

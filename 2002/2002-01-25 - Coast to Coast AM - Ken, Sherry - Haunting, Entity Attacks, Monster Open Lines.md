@@ -3025,28 +3025,46 @@ Yes, sir.
 I had a few stories. I had an entity attack one evening that left a scar on my arm.
 
 [02:40:57] Art Bell:  
-What kind of attacker?
+What kind of attack, sir?
 
 [02:40:59] Caller 16:  
-It was very strange. It was it was waking up and it was like the twilight time, three in the morning, and it was definitely a human figure. And the only way I could describe it, it was almost like a melee, in a sense. It was was confronted with this entity, and then we were standing and like squared off against each other. And
+It was very strange. It was it was waking up and it was like the twilight time-
+
+[02:41:03] Art Bell:  
+Sure.
+
+[02:41:03] Caller 16:  
+Three in the morning-
+
+[02:41:04] Art Bell:  
+Sure.
+
+[02:41:04] Caller 16:  
+And, um, it was definitely a human figure. And the only way I could describe it, it was almost like a melee, in a sense. It was, um- I was confronted with this entity, and then we were standing and like squared off against each other. And-
 
 [02:41:23] Art Bell:  
 This entity that looked like what?
 
 [02:41:25] Caller 16:  
-It was it was a human. It was a human, some type of. It was a male human. It looked like dressed in armor, and it. At some point, I saw something out of the corner of my eye in the dream state, and something hit my arm. And then the next morning, when I woke up, I thought it was just a strange dream, but I had a scab running right by the crook of my elbow, running up my arm, and it was indirectly where this thing had hit me in the dream state.
+It was it was a human. It was a human, some type of- it was a male human. It looked like dressed in armor, and it- at some point, I saw something out of the corner of my eye in the dream state, and something hit my arm. And then the next morning, when I woke up, I thought it was just a strange dream, but I had a scab running right by the crook of my elbow, running up my arm, and it was indirectly where this thing had hit me in the dream state.
 
 [02:41:58] Art Bell:  
-And it had already scabbed by morning.
+And it had already scabbed by morning?
 
 [02:42:01] Caller 16:  
-Yeah, it was scabbed over in the morning.
+Yeah.
+
+[02:42:01] Art Bell:  
+Wow.
+
+[02:42:01] Caller 16:  
+It was scabbed over in the morning.
 
 [02:42:03] Art Bell:  
-Oh, it
+Oh.
 
 [02:42:04] Caller 16:  
-Was very very strange.
+It was very, very strange.
 
 [02:42:06] Art Bell:  
 So who did you tell?

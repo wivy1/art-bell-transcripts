@@ -1570,7 +1570,13 @@ Me too.
 That's true.
 
 [01:21:15] Jane Bell:  
-My dog, my dog likes it too.
+My dog-
+
+[01:21:15] Caller 21 (Dean):  
+That's what I like.
+
+[01:21:16] Jane Bell:  
+My dog likes it too.
 
 [01:21:18] Caller 21 (Dean):  
 Art, I've been listening to you since you were on KDWN.

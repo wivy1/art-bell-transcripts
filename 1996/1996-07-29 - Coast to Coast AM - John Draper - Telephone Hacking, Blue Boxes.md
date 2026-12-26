@@ -236,10 +236,10 @@ I've got you.
 They use two tones out of six.
 
 [00:28:55] Art Bell:  
-So you began to get very interested, I presume, in, I mean, the word is hacking, in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
+So you began to get very interested, I presume, in, I mean, the word is hacking, in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and-
 
 [00:29:10] John Draper:  
-Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-
+Initially, when I first discovered it, when- when the- when the idea occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-
 
 [00:29:37] Art Bell:  
 In other words-
@@ -248,7 +248,7 @@ In other words-
 ...have that many people that I knew that were long distance.
 
 [00:29:39] Art Bell:  
-Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling them.
+Yeah, the fun- the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling them.
 
 [00:29:47] John Draper:  
 Correct. So after I've talked just about everything I needed to say to all my long distance friends, which really wasn't that much, I focused a lot of my efforts on understanding the internal codes used by the operators.

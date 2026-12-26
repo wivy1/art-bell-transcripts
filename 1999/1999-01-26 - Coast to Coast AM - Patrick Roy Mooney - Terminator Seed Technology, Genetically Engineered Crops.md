@@ -2187,7 +2187,7 @@ How you doing, Art?
 Gee, I thought you were a she. I'm sorry.
 
 [02:43:21] Caller 25:  
-Oh, that's no. I had somebody dial the number for me.
+Oh, that's- no, I had somebody dial the number for me.
 
 [02:43:25] Art Bell:  
 You had a secretary doing it?
@@ -2196,10 +2196,16 @@ You had a secretary doing it?
 No, not exactly. I wish I did, though. No, it's my girlfriend.
 
 [02:43:31] Art Bell:  
-Well, let's let's not go there.
+Well, let's- let's not go there.
 
 [02:43:32] Caller 25:  
-I was using the restroom. She was dialing the phone for me. Yeah, but I have a couple comments for you, and also a question.
+I was- I was- I was using the restroom. She was dialing the phone for me.
+
+[02:43:36] Art Bell:  
+I- I see, I see.
+
+[02:43:36] Caller 25:  
+Yeah, but I have a couple comments for you, and also a question.
 
 [02:43:40] Art Bell:  
 So you're like fresh off the pot?

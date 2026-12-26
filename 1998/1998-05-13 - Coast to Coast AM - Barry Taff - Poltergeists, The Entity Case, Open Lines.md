@@ -2626,8 +2626,8 @@ No, my notebook.
 [03:25:36] Art Bell:  
 You mean like a paper, a paper notebook?
 
-[03:25:38] Caller 28:  
-What I took and put into it.
+[03:25:37] Caller 28:  
+I was taking- writing down what I took and put into it.
 
 [03:25:42] Art Bell:  
 You put your notebook in it.

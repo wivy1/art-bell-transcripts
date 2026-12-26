@@ -356,7 +356,13 @@ I found that to be really puzzling. Yes, good lord is a way to put it. But he wa
 Yeah. Sure.
 
 [00:56:46] Art Bell:  
-So to hear that that Armstrong, yeah, to hear that Armstrong, who was a very quiet guy, I mean, he's had so little in public all these years, actually, said that they were warned off the moon by gigantic craft.
+So to hear that that Armstrong, yeah, to hear that Armstrong, who was a very quiet guy, I mean, he's had so little in public all these years-
+
+[00:56:59] Timothy Good:  
+Yeah.
+
+[00:56:59] Art Bell:  
+Actually said that they were warned off the moon by gigantic craft.
 
 [00:57:05] Timothy Good:  
 Yeah, that's what he told my friend Pamela anyway, and Pamela also told me that the United States was in contact with a certain planet. She didn't give me what planet or anything, but they were having regular communications and meetings and so forth.

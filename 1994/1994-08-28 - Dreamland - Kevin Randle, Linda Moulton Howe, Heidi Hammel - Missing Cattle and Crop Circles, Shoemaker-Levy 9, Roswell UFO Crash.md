@@ -344,12 +344,18 @@ All right. The creatures that they showed in the movie, how did they arrive at h
 [00:27:47] Kevin Randle:  
 I believe what they did in the movie was they took some of the testimony that came about from our first book, some of the things we'd said in the work that we were putting together for the second book, The Truth About the UFO Crash at Roswell, especially based on the eyewitness testimony we'd since uncovered, took some of the- some of their cues from the abduction phenomenon in the current state of UFO literature and created a being that sort of fit all the descriptions.
 
-But the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
+But the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were-
 
-So, so some of the things that we have learned from our investigation were incorporated in it. But they also wanted to make the creatures look alien, more alien than, than it is- than they probably were.
+[00:28:35] Art Bell:  
+Hmm.
+
+[00:28:35] Kevin Randle:  
+Just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
+
+So, so some of the things that we have learned from our investigation were incorporated in it. But they also wanted to make the creatures look alien, more alien than, than it is-
 
 [00:28:54] Art Bell:  
-All right, fine. Well, even, even so, Kevin, assuming that there were beings and they were recovered, we would not do autopsies and then cremate the remains. We would obviously retain for all time through some method or another these bodies. So someplace now today, those bodies must exist. I-
+Than they probably were. All right, fine. Well, even, even so, Kevin, assuming that there were beings and they were recovered, we would not do autopsies and then cremate the remains. We would obviously retain for all time through some method or another these bodies. So someplace now today, those bodies must exist. I-
 
 [00:29:18] Kevin Randle:  
 Would- yes, the best information we have, and again, this is very speculative based on just a couple of people, is that they are in Nevada, not at Greenland, not at Groom Lake or Area 51, but at a special location in the central areas of Nevada in the mountains.
