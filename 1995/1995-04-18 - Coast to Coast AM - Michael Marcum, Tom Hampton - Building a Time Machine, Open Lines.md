@@ -2716,16 +2716,16 @@ I don't know. I'm stuck in my room.
 Are you an agoraphobic?
 
 [01:55:14] Caller 20:  
-No, there's like magnetic something rather all around me, and I can't leave my room.
+No, there's like magnetic something or other all around me, and I can't leave my room.
 
 [01:55:19] Art Bell:  
-Magnetic lines of force.
+Magnetic lines of force?
 
 [01:55:21] Caller 20:  
-Well, I can see some weird stuff, but no, it's like
+Well, I can see some weird stuff, but no, it's like, um-
 
 [01:55:27] Art Bell:  
-And you can't you can't walk through it. It's like a.
+And you can't- you can't walk through it. It's like a-
 
 [01:55:29] Caller 20:  
 Uh huh. I can walk all around it.

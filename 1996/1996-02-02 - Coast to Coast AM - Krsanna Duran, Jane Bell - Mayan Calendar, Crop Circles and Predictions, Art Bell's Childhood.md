@@ -222,9 +222,24 @@ Okay, so I did some numbers, and I noticed that the day that those comets began 
 All of this is numerology, isn't it, really?
 
 [00:25:21] Krsanna Duran:  
-No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
+No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences.
 
-[00:26:09] Krsanna Duran:  
+[00:25:35] Art Bell:  
+Mm-hmm.
+
+[00:25:35] Krsanna Duran:  
+And the law of synergy of whole systems is a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you have- It takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car.
+
+[00:26:08] Art Bell:  
+Correct.
+
+[00:26:08] Krsanna Duran:  
+But when it's running, the whole system-
+
+[00:26:11] Art Bell:  
+Yes.
+
+[00:26:12] Krsanna Duran:  
 Assumes a quality that cannot be predicted by any one of the parts.
 
 [00:26:17] Art Bell:  
@@ -237,10 +252,10 @@ That's the synergy factor.
 Okay.
 
 [00:26:22] Krsanna Duran:  
-And my bottom line theory, which is working and and the evidence that it that it it's a workable theory is that it's actually predicting an incredible events, is that the reason that Thoth, the Lord of Astronomy and Calendrics, who was a planetary scientist, used the number fifty-two is because it's the number of synergy of this solar system, and that there's an underlying cycle of fifty-two in this solar system, and that's the reason you get Shoemaker-Levy colliding with Jupiter. That's 52 days after an eclipse. Is it's not the eclipse didn't cause the comets to collide, but what what but the.
+And my bottom line theory, which is working and the evidence that it's a workable theory is that it's actually predicting an incredible events, is that the reason that Thoth, the Lord of Astronomy and Calendrics, who was a planetary scientist, used the number fifty-two is because it's the number of synergy of this solar system, and that there's an underlying cycle of fifty-two in this solar system, and that's the reason you get Shoemaker-Levy colliding with Jupiter. That's 52 days after an eclipse. It's not- The eclipse didn't cause the comets to collide, but what- what- but the-
 
 [00:27:03] Art Bell:  
-Couldn't I? But couldn't I play these games? In other words, at fifty-two, I could look back for something that occurred and say, well, all right, this occurred 52 days ago, so that means this. In other words, how do you prove-
+Couldn't I- But couldn't I play these games? In other words, at fifty-two, I could look back for something that occurred and say, well, all right, this occurred 52 days ago, so that means this. In other words, how do you prove-
 
 [00:27:20] Krsanna Duran:  
 You predict.
@@ -4297,7 +4312,13 @@ About Art and fireworks. We used to go to Florida once in a while on a visit, an
 It's true. Really is true. And then there were states. I think in the Carolinas, you could buy them there. And you're right; I'd have been out running ahead of the car. Wildcard line, you're on the air with Ma Bell. Hi.
 
 [03:17:09] Caller 58 (Mike):  
-Hi, Art. Hello. This is Mike from KSTE, Sacramento.
+Hi, Art.
+
+[03:17:10] Art Bell:  
+Hello.
+
+[03:17:10] Caller 58 (Mike):  
+This is Mike from KSTE, Sacramento.
 
 [03:17:12] Art Bell:  
 Hi, Mike.
@@ -4306,34 +4327,52 @@ Hi, Mike.
 Hi, Mike.
 
 [03:17:13] Caller 58 (Mike):  
-Hi. It's good to hear your mom's voice. Thank you. Howdy, Mrs. Bell. Howdy. I sent you, yeah. I sent the fax. I hope you got it the other day, and you must got a lot of them. Which one
+Hi. It's good to hear your mom's voice.
+
+[03:17:18] Jane Bell:  
+Thank you.
+
+[03:17:18] Caller 58 (Mike):  
+Howdy, Mrs. Bell.
+
+[03:17:21] Jane Bell:  
+Howdy.
+
+[03:17:22] Caller 58 (Mike):  
+I sent you- Yeah, howdy. I sent the fax. I hope you got it the other day, and you must got a lot of them. But-
 
 [03:17:29] Jane Bell:  
-Was that? Which one?
+Which one was that? Which one?
 
 [03:17:30] Caller 58 (Mike):  
-It had a little smiling face on it, and I talked about how much Art's wife has been such a.
+It had a little smiling face on it, and I talked about how much Art's wife has been such a-
 
 [03:17:40] Jane Bell:  
-I remember. Yeah,
+I remember.
 
 [03:17:41] Caller 58 (Mike):  
-And and that I felt that you were, and I'm really, really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
+Yeah, and that I felt that you were- And I'm really, really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
+
+[03:17:56] Art Bell:  
+Oh, jeez. All right.
 
 [03:17:58] Jane Bell:  
-He has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're. The electronics
+He has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're- Oh, I'm not talking-
 
 [03:18:12] Art Bell:  
-Are everywhere. But he asked about when I was a child or when I was young. Thirteen, twelve, thirteen.
+The electronics are everywhere. But he asked about when I was a child or when I was young. Thirteen, twelve, thirteen.
 
 [03:18:17] Jane Bell:  
-What when you first became interested in?
+What, when you first became interested in elect-
 
 [03:18:20] Art Bell:  
-Yeah, I lock myself away for summers at a time.
+Yeah, I locked myself away for summers at a time.
+
+[03:18:24] Jane Bell:  
+Oh, we-
 
 [03:18:24] Caller 58 (Mike):  
-Oh, we. Because I used to do the same thing. I was wondering if he did. I imagine.
+Because I used to do the same thing. I was wondering if he did. I imagine.
 
 [03:18:28] Jane Bell:  
 We saw very little of him because he was in his ham shack all the time or up on the roof of the house putting up an antenna.
@@ -4345,7 +4384,13 @@ Yeah, I used to scare the hell out of her with that. I'd be way up on the peak o
 Everywhere we lived, if you looked up in the trees, you could see a string with a rock fastened to it, where he had you know.
 
 [03:18:48] Art Bell:  
-Trying to throw in a rock over a tree to get my antenna up. Yeah, that's true.
+Trying to throw in a rock over a tree to get my antenna up. Yeah.
+
+[03:18:51] Jane Bell:  
+Yeah. Yeah.
+
+[03:18:52] Art Bell:  
+That's true.
 
 [03:18:52] Caller 58 (Mike):  
 Oh, Art, I have one more kind of question for Mom.
