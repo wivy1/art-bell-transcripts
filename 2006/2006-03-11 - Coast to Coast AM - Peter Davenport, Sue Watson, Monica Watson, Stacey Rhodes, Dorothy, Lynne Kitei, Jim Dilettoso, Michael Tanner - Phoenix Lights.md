@@ -377,10 +377,16 @@ Well, that's awesome. Yeah. I mean, what's coming out shortly is Sony's Blu-ray,
 Well, it talks about it. A regular DVD does one bit when it's recording. This sucker does one point. Well, let's see. It flash stores one point two million bits of data. That is amazing. This was in the Atlanta Journal-Constitution on December 11th, 2005.
 
 [00:34:00] Art Bell:  
-Yeah, all of these advances are astounding, and what it's going to mean, of course, is eventually holographs and all kinds of things that were, you know, Star Trek-ish, and it's going to be all. It's all going to be real. Perhaps not in our lifetimes, but we are laying the groundwork for it right now. There's simply no question about it. Someday the holodeck is going to be real. West of the Rockies, you're on the air.
+Yeah, all of these advances are astounding, and what it's going to mean, of course, is eventually holographs and all kinds of things that were, you know, Star Trek-ish, and it's going to be all. It's all going to be real. Perhaps not in our lifetimes, but we are laying the groundwork for it right now. There's simply no question about it. Someday the holodeck is going to be real. West of the Rockies, you're on the air. Hi.
 
 [00:34:27] Caller 8 (Steve):  
-Hi. Hi, Art. Hello. Hi. Steve, Northern California.
+Hi, Art.
+
+[00:34:28] Art Bell:  
+Hello.
+
+[00:34:28] Caller 8 (Steve):  
+Hi. Steve, Northern California.
 
 [00:34:30] Art Bell:  
 Hey, Steve,
@@ -392,10 +398,16 @@ KEX out of Oregon.
 Yes, sir.
 
 [00:34:33] Caller 8 (Steve):  
-Fifty thousand large. Yes. I want to tell you that three or four months ago they discovered two juvenile tyrannosaurs fossilized with feathers around their necks.
+Fifty thousand large.
+
+[00:34:34] Art Bell:  
+Yes.
+
+[00:34:35] Caller 8 (Steve):  
+I want to tell you that three or four months ago they discovered two juvenile tyrannosaurs fossilized with feathers around their necks.
 
 [00:34:46] Art Bell:  
-Feathers.
+Feathers?
 
 [00:34:46] Caller 8 (Steve):  
 Feathers.
@@ -410,43 +422,67 @@ They were. One was 6 feet. One was 7 feet. They were juveniles.
 There was a legitimate wire story, sir. Not many years ago.
 
 [00:34:59] Caller 8 (Steve):  
-You don't need to call me sir. Dummy, it'll work.
+You don't need to call me sir. Dummy'll work.
 
 [00:35:02] Art Bell:  
-Well, no, no, you're not a dummy. Honestly, now a legitimate wire story that a guy had found two miniature Tyrannosaurus rexes in Nevada had one of them stored in a metal tool shed, and the damn thing bore a hole right through it and got away. He had the other one, and was going to supply pictures. It was just a whale of a story. Yes,
+Well, no, no, you're not a dummy. Honestly, now a legitimate wire story that a guy had found two miniature Tyrannosaurus rexes in Nevada had one of them stored in a metal tool shed, and the damn thing bore a hole right through it and got away. He had the other one, and was going to supply pictures. It was just a whale of a story.
 
 [00:35:28] Caller 8 (Steve):  
-But, Art, that's nonsense. This is a real thing.
+Yes, but, Art, that's nonsense. This is a real sto-
 
 [00:35:30] Art Bell:  
-No, it wasn't nonsense. It was a legitimate. There was a photograph of the guy with the thing in his hand.
+Well, well, but no, it wasn't nonsense. It was a legitimate- there was a photograph of the guy with the thing in his hand.
 
 [00:35:37] Caller 8 (Steve):  
-But there are no tyrannosaurs alive today, Art.
+But there are no-
+
+[00:35:38] Art Bell:  
+An egg.
+
+[00:35:38] Caller 8 (Steve):  
+Tyrannosaurs alive today, Art.
 
 [00:35:39] Art Bell:  
-Well, okay.
+Well, I'm- okay.
 
 [00:35:40] Caller 8 (Steve):  
-They found the two fossilized ones with feathers around their neck. Two years ago, they discovered unfossilized tyrannosaur tissue.
+But they found the two fossilized ones with feathers around their neck. Two years ago, they discovered unfossilized tyrannosaur tissue.
 
 [00:35:49] Art Bell:  
 That'd be enough to do DNA.
 
 [00:35:51] Caller 8 (Steve):  
-Exactly, and I've talked to George probably three times, and I can't get anything done. The guy has talked to you.
+Exactly, and I've talked to George probably three times, and I can't get anything done. The guy to talk to-
 
 [00:35:57] Art Bell:  
 What is it you want done?
 
 [00:35:58] Caller 8 (Steve):  
-Well, I'd love to have a show about dinosaurs because the today's dinosaurs are not your father's dinosaurs. And the guy to talk to his name is Robert Bakker, B A K K E R.
+Well, I'd love to have a show about dinosaurs because the-
+
+[00:36:01] Art Bell:  
+Oh.
+
+[00:36:01] Caller 8 (Steve):  
+Today's dinosaurs are not your father's dinosaurs. And the guy-
+
+[00:36:05] Art Bell:  
+Well-
+
+[00:36:05] Caller 8 (Steve):  
+To talk to, his name is Robert Bakker, B A K K E R.
 
 [00:36:09] Art Bell:  
-All right. Well, you send me an email and—
+All right. Well, you-
 
 [00:36:10] Caller 8 (Steve):  
-P-H-D. I don't have a computer.
+P-H-D.
+
+[00:36:10] Art Bell:  
+You send me an email and-
+
+[00:36:12] Caller 8 (Steve):  
+I don't have a computer.
 
 [00:36:14] Art Bell:  
 You don't have a computer.
@@ -455,10 +491,22 @@ You don't have a computer.
 This guy is a PhD. He's a creator of-
 
 [00:36:17] Art Bell:  
-You mean you can't go to a library, sir, a library and get to a computer?
+You mean you can't go to a-
+
+[00:36:18] Caller 8 (Steve):  
+In Colorado.
+
+[00:36:18] Art Bell:  
+Library, sir, a library and get to a computer?
 
 [00:36:20] Caller 8 (Steve):  
-Yeah, it's too far away. I hate computers anyway.
+Yeah, it's too far away.
+
+[00:36:22] Art Bell:  
+Oh, well-
+
+[00:36:22] Caller 8 (Steve):  
+I hate computers anyway.
 
 [00:36:23] Art Bell:  
 You hate - why?
@@ -476,16 +524,16 @@ I don't like having my face a foot and a half away from a CRT screen.
 Well, you use an LCD.
 
 [00:36:36] Caller 8 (Steve):  
-Well, well, I'm just one of those guys that just
+Well, I'm just one of those guys that just-
 
 [00:36:39] Art Bell:  
-They're evil computers.
+They're evil. Computers are evil.
 
 [00:36:41] Caller 8 (Steve):  
-No, it's not that they're evil. It's just that I don't need them.
+But I'm- no, it's not that they're evil. It's just that I don't need them.
 
 [00:36:44] Art Bell:  
-Well, actually, I beg to differ with you. But you're going to need a computer if you want to participate in this day and age. You have to be computer literate. So struggle, make an exception. I can't, you know, do it here. It's something I'll have to research. So you're going to have to get to a computer somehow. Send me email, and by the way, to do that, I'm Art Bell at `aol.com`. Or I'm Art Bell at `mindspring.com`. A R T B E L L at Mindspring, m i n d s p r i n g dot com. Love to get your emails. Reading them all these days. First-time caller line. You're on the air. Hello.
+Oh, well, actually, I beg to differ with you. But you're going to need a computer if you want to participate in this day and age. You have to be computer literate. So struggle, make an exception. I can't, you know, do it here. It's something I'll have to research. So you're going to have to get to a computer somehow. Send me email, and by the way, to do that, I'm Art Bell at `aol.com`. Or I'm Art Bell at `mindspring.com`. A R T B E L L at Mindspring, m i n d s p r i n g dot com. Love to get your emails. Reading them all these days. First-time caller line. You're on the air. Hello.
 
 [00:37:24] Caller 9 (Wade):  
 Oh, hello. Are you there?
