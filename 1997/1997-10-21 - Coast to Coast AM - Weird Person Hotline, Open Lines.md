@@ -325,7 +325,7 @@ I know.
 You know what I'm saying?
 
 [00:38:50] Art Bell:  
-Do I know what you're saying? I wrote the book. Yes, I know what you're saying. Of course, it's not fiction. I'm going to be doing my one big book signing for the Quickening. It's going to be this Saturday, ten o'clock, Saturday morning. I hope I will see you there. We'll be right back.
+Do I know what you're saying? I wrote the book. Yes, I know what you're saying. Of course, it's not fiction. I'm going to be doing my one big book signing for The Quickening. It's going to be this Saturday, ten o'clock, Saturday morning. I hope I will see you there. We'll be right back.
 
 [00:40:22] Art Bell:  
 Well, as I said earlier on Strange Universe, I got a call actually from Strange Universe earlier today, and they're going to have a weird person contest. And so I thought I would get the jump on them and see how I could do in that category, knowing that I have lots of you in that category out there, and I have one contestant on the line right now. And I pre-screened his call a little bit, so I can tell you it's pretty weird. At any rate, here he is. Let's see how weird he really is. Hello there.

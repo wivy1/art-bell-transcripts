@@ -293,7 +293,7 @@ Number two, what in your knowledge, what would put out such a brilliant flash of
 Right,
 
 [00:34:45] Caller 4 (Ron):  
-About 11:30, I guess you were talking with the other gentleman that wrote the quickening,
+About 11:30, I guess you were talking with the other gentleman that wrote The Quickening,
 
 [00:34:50] Art Bell:  
 Right, Stuart Wild.
@@ -2720,7 +2720,7 @@ Uh-huh.
 We had only four copies.
 
 [02:25:16] Art Bell:  
-Well, there you are. Thank you very much. Yeah, I. The Quickening really is more of a current affair. Actually, it's rather prophetic, considering when it was written, and considering what we're going through now, and that's all I can say. You know, check it out for yourself. Be my guest. It's a good book. I'm still very, very, very proud of that book. I'll have a new one coming out soon. The coming global superstorm. But I really do still recommend, if you can find it, the quickening. I think you will find it contemporary. I think you will find it eye opening. And somewhat prophetic, though I do not profess to be any kind of prophet. As for the Rockies, you're on the air. Hello.
+Well, there you are. Thank you very much. Yeah, I. The Quickening really is more of a current affair. Actually, it's rather prophetic, considering when it was written, and considering what we're going through now, and that's all I can say. You know, check it out for yourself. Be my guest. It's a good book. I'm still very, very, very proud of that book. I'll have a new one coming out soon. The coming global superstorm. But I really do still recommend, if you can find it, The Quickening. I think you will find it contemporary. I think you will find it eye opening. And somewhat prophetic, though I do not profess to be any kind of prophet. As for the Rockies, you're on the air. Hello.
 
 [02:26:16] Caller 34 (Ben):  
 Hi, Art. My name is Ben. I'm calling from Moses Lake, Washington.

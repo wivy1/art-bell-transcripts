@@ -2470,7 +2470,7 @@ Mm-hmm. Thank you very much. Yes. Sometimes. My analogy, I believe, to be good. 
 Mm-hmm.
 
 [02:34:42] Art Bell:  
-By the way, yes, the quickening is now once again available for a period of time unspecified, or until I get sick of signing books, you can get an autographed copy of the Quickening. It is still a first edition. There will be a second. It is the second printing of the first edition, and you can still get an autographed copy. West of the Rockies, you're on the air. Good morning.
+By the way, yes, The Quickening is now once again available for a period of time unspecified, or until I get sick of signing books, you can get an autographed copy of The Quickening. It is still a first edition. There will be a second. It is the second printing of the first edition, and you can still get an autographed copy. West of the Rockies, you're on the air. Good morning.
 
 [02:35:14] Caller 27:  
 Yeah. Hi, Art.

@@ -414,7 +414,7 @@ Something happened.
 Right. Well, and there's certainly no reason to assume that there couldn't be. We couldn't have been helped along on our development towards intelligent, upright life, and so forth, by aliens from the outside. There's been, of course, infinite amount of speculation about this over the years, but we don't really know for sure.
 
 [00:58:30] Art Bell:  
-Okay, I wrote a book by myself. It's called The Quickening, from a layman's point of view, which looks at nearly every aspect of human endeavor, from politics to social behavior, to the economy, to the environment, and I called it the Quickening because I observed, simply and documented, that in nearly every aspect of human behavior, we're experiencing a quickening. Things are exponentially getting faster and faster.
+Okay, I wrote a book by myself. It's called The Quickening, from a layman's point of view, which looks at nearly every aspect of human endeavor, from politics to social behavior, to the economy, to the environment, and I called it The Quickening because I observed, simply and documented, that in nearly every aspect of human behavior, we're experiencing a quickening. Things are exponentially getting faster and faster.
 
 [00:59:04] Budd Hopkins:  
 Absolutely.

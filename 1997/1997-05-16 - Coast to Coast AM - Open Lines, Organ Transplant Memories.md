@@ -3376,7 +3376,7 @@ Yes, sir. I'm going to have to cut out on you here.
 Okay.
 
 [02:56:20] Art Bell:  
-Bottom of the hour. Thank you. And I will mention this just to the audience quickly. My book is going to be ready to ship out on Tuesday. You can still get a first edition, second printing copy of the Quickening. Still can get a signed copy, autographed copy. You can order right now, and they'll ship on Tuesday.
+Bottom of the hour. Thank you. And I will mention this just to the audience quickly. My book is going to be ready to ship out on Tuesday. You can still get a first edition, second printing copy of The Quickening. Still can get a signed copy, autographed copy. You can order right now, and they'll ship on Tuesday.
 
 [02:58:40] Art Bell:  
 Oh, I love these girls. They put the Spice Girls into the dirt. No question about it.

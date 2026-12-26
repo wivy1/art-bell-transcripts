@@ -437,7 +437,7 @@ Well, you know, one thing I would like to say is that I think that when we start
 I know the phones are ringing off the hook, but I still want to know. Without the resource that I have to just say I want to talk about the Men in Black. Let me hear it. You know, how do you go about collecting stories for a book?
 
 [00:51:06] Jim Keith:  
-Well, it's almost an intuitive thing. I don't really think about how to do it. Primarily, I have fun with it, and I start off by contacting my friends and a network of researchers that I'm associated with. I mean, you know, around the world, I'm on a friendly basis with perhaps at least 50 researchers in this area. Then I read I gather and read everything on the topic, and with the Men in Black, I expect I probably must have read at least 50,000 pages. There is a good deal of material on this, and then as I read this material, I isolate names and addresses and so forth out of the material. I get on the, willing to talk on the subject. With the men in black, there were quite a few people who were reticent about it. But there are other experts on the subject, and I talked to experts and quite a few people who had had encounters. But of course, with any book, and I expect you probably felt this way about the quickening, is as soon as the book is done, then comes the avalanche of great stories.
+Well, it's almost an intuitive thing. I don't really think about how to do it. Primarily, I have fun with it, and I start off by contacting my friends and a network of researchers that I'm associated with. I mean, you know, around the world, I'm on a friendly basis with perhaps at least 50 researchers in this area. Then I read I gather and read everything on the topic, and with the Men in Black, I expect I probably must have read at least 50,000 pages. There is a good deal of material on this, and then as I read this material, I isolate names and addresses and so forth out of the material. I get on the, willing to talk on the subject. With the men in black, there were quite a few people who were reticent about it. But there are other experts on the subject, and I talked to experts and quite a few people who had had encounters. But of course, with any book, and I expect you probably felt this way about The Quickening, is as soon as the book is done, then comes the avalanche of great stories.
 
 [00:52:13] Art Bell:  
 That's of course yes. All right. Any other favorites? You have a chapter here called On a Bender. What is that? What is that all about?
@@ -2126,7 +2126,7 @@ I believe he's telling the truth.
 Yeah, so do I.
 
 [02:42:13] Caller 27:  
-And another thing is this: I already ordered that book, and I can read it in Vancouver from Banning Books. But the quickening I want so much to get, and I tried all big books to write, and no, I never heard of it, and it's not on the list. But that one from the Colonel Philip Corso,
+And another thing is this: I already ordered that book, and I can read it in Vancouver from Banning Books. But The Quickening I want so much to get, and I tried all big books to write, and no, I never heard of it, and it's not on the list. But that one from the Colonel Philip Corso,
 
 [02:42:36] Art Bell:  
 Yes,
