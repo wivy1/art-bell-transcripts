@@ -1655,7 +1655,7 @@ And that starts with Bosnia.
 Yes.
 
 [01:56:59] Caller 28 (Beastly Bob):  
-I think we have a. I have a nice way of sabotaging them over there, and solving a little peace over there.
+I think we have a- I have a nice way of sabotaging them over there, and solving a little peace over there.
 
 [01:57:07] Art Bell:  
 What would you do?

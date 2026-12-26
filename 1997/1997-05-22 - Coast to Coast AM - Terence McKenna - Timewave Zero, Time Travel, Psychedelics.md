@@ -1648,7 +1648,7 @@ I don't know.
 Just.
 
 [02:32:24] Art Bell:  
-I guess it's a. It's like a knee-jerk reaction.
+I guess it's a- it's like a knee-jerk reaction.
 
 [02:32:26] Caller 16 (Ten):  
 Okay. A pagan. Art, didn't you tell me that you were Irish?

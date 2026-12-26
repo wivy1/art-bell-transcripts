@@ -1253,7 +1253,7 @@ Unfortunately, it's like Abbott and Costello.
 But well, there you go. Maybe that's appropriate.
 
 [01:17:21] Caller 17 (Don):  
-Maybe so. I do have a. I am also a ham, and I do have one couple comments about micro broadcasting.
+Maybe so. I do have a- I am also a ham, and I do have one couple comments about micro broadcasting.
 
 [01:17:28] Art Bell:  
 Oh, good. All right.

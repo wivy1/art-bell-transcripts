@@ -2262,7 +2262,7 @@ I don't really. I wouldn't really need. See, you're not supposed to mark up your
 I. I know. I meant if you found this and you had not had a tattoo or anything like that. I mean, it just was there.
 
 [01:51:57] Caller 33 (Bob):  
-Well, the mark basically is more of a. I would say more of a symbolic thing, where it's written in the heart rather than written physically on the forehead, because. Well,
+Well, the mark basically is more of a- I would say more of a symbolic thing, where it's written in the heart rather than written physically on the forehead, because. Well,
 
 [01:52:06] Art Bell:  
 I'll tell you, you are a cool customer.

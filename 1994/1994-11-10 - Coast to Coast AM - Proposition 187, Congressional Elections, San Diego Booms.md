@@ -54,7 +54,7 @@ Ah, volunteer work. Ah, volunteer work. Not a great subject, you'd think, but it
 
 About this is not a trivial issue. About a third of all schools across the country will have mandatory volunteerism, which is a stupid phrase anyway, by next year. And I think it's a good thing that students work in the community. It is a good thing, but I don't think they ought to call it. For one thing, they shouldn't call it mandatory volunteerism. I guess it has to be because it is community service. So, but you cannot have mandatory volunteerism. I don't think so. Do you think that program that students should have to do that as a matter of, and if you don't, you don't graduate. Volunteer or else. Do you endorse that good a program as it is? What do you think about making it mandatory?
 
-And I've got a bunch of different faxes that are about like this. "It happened again tonight. A few times earlier this evening, we had two or three of those silent sonic waves pass through the San Diego area. Windows shaking violently, no accompanying audible booms or earthquakes. What in the world is the military or is it the aliens up to?" Ooh, that's a good question. I've got a number of. Well, here's another one.
+And I've got a bunch of different faxes that are about like this. "It happened again tonight. A few times earlier this evening, we had two or three of those silent sonic waves pass through the San Diego area. Windows shaking violently, no accompanying audible booms or earthquakes. What in the world is the military or is it the aliens up to?" Ooh, that's a good question. I've got a number of- well, here's another one.
 
 Aren't, "There have been numerous reports of windows rattling all over San Diego County twice this evening? I experienced one episode where earthquake-type shaking of my second story went on for nearly 15 seconds. About 15 to a 10 to 20 minutes. I wasn't paying attention before the stronger shaker occurred. I saw what appeared to be two sets of lights laid out in triangles converging. It appeared like two sets of lights on large jets going in opposite directions. Now, I'm questioning if it wasn't one of those triangular airships that are mentioned on your program."
 
@@ -1624,7 +1624,7 @@ Oh yeah.
 Ah. We had one Republican and eight Democrats, and now we've got seven Republicans and two Democrats. The biggest swing of any state in the country.
 
 [01:41:49] Art Bell:  
-I know- Oh, it's a. That's what I've been continually saying. It's a revolution in Washington.
+I know- Oh, it's a- that's what I've been continually saying. It's a revolution in Washington.
 
 [01:41:55] Caller 28 (Mark):  
 It is. You know, years ago, when there were 48 states, they used to call it the 47 states and the Soviet of Washington. You remember that?

@@ -406,7 +406,7 @@ Yeah.
 Is that anything like true grit?
 
 [00:54:28] Caller 7 (Josh):  
-No. No. It's a. It's some sort of state of mind. I work with a guy, and he told me about this today. It was kind of eerie because what it is is I didn't get the whole gist of the whole thing, you know. But it's a state of mind where you control what you do really well, you know, so you do things really well.
+No. No. It's a- it's some sort of state of mind. I work with a guy, and he told me about this today. It was kind of eerie because what it is is I didn't get the whole gist of the whole thing, you know. But it's a state of mind where you control what you do really well, you know, so you do things really well.
 
 [00:54:46] Art Bell:  
 Yeah,

@@ -128,7 +128,7 @@ Look, ma, no moving parts, no vacuum tubes. Right. All done with chips. The chip
 Right.
 
 [00:10:39] Richard C. Hoagland:  
-Is enormous compared to the. I mean, bottom line is the modern technology is a thousand times better than what was sent to Mars.
+Is enormous compared to the- I mean, bottom line is the modern technology is a thousand times better than what was sent to Mars.
 
 [00:10:49] Art Bell:  
 Wow!

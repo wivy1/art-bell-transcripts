@@ -315,7 +315,7 @@ That's good.
 I was trying to call in, and it didn't work. But I was going to ask that guy why tornadoes don't occur in big cities. Why? I mean.
 
 [00:35:08] Art Bell:  
-Well, occasionally they do, but it's a. It's actually you know that's a very good question. You know what? I mean, why don't they? Do they ever hit? Well, they do. The answer is they do occasionally.
+Well, occasionally they do, but it's a- it's actually you know that's a very good question. You know what? I mean, why don't they? Do they ever hit? Well, they do. The answer is they do occasionally.
 
 [00:35:19] Caller 4 (Corey):  
 Well, they do, but why do they hit like more farm towns way out in the middle of nowhere than big cities?

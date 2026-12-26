@@ -2283,7 +2283,7 @@ Somebody who could try to explain quantum physics from the basics. Because
 Well, that sounds like you need a college course, not a guest.
 
 [02:11:39] Caller 23 (Carol):  
-Well, yeah, I've got I have some books, but okay. The other thing is on the. I went through this real weird thing of okay, I got some organophosphate poisoning.
+Well, yeah, I've got I have some books, but okay. The other thing is on the- I went through this real weird thing of okay, I got some organophosphate poisoning.
 
 [02:11:53] Art Bell:  
 You got what?

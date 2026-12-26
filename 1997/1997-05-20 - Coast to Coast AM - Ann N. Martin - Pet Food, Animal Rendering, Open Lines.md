@@ -3166,7 +3166,7 @@ Yes.
 I think we're just we're really opening a Pandora's box.
 
 [03:11:32] Art Bell:  
-Well, I don't necessarily disagree with that. However, I've got to be absolutely honest with all of you. If I was lying on death's bed and there was a transplanted—a transplant organ available, I can't sit here and tell you right now that I wouldn't say, “Let's go to the operating room, folks.” I mean, if the alternative was death, I can't tell you what I would do, and I can't tell you that I'm perfectly comfortable that transplanted organs are not, in some senses, like cannibalism. I'm not sure about that one. I'm really, really not sure. I'm sure it can be done because we do it every day. I'm not sure it's right. And I would not be enough of a. I wouldn't be a hypocrite and sit here and tell you that on my deathbed I wouldn't have it done if that would save my life.
+Well, I don't necessarily disagree with that. However, I've got to be absolutely honest with all of you. If I was lying on death's bed and there was a transplanted—a transplant organ available, I can't sit here and tell you right now that I wouldn't say, “Let's go to the operating room, folks.” I mean, if the alternative was death, I can't tell you what I would do, and I can't tell you that I'm perfectly comfortable that transplanted organs are not, in some senses, like cannibalism. I'm not sure about that one. I'm really, really not sure. I'm sure it can be done because we do it every day. I'm not sure it's right. And I would not be enough of a- I wouldn't be a hypocrite and sit here and tell you that on my deathbed I wouldn't have it done if that would save my life.
 
 [03:12:39] Caller 36 (Phyllis):  
 Huh.

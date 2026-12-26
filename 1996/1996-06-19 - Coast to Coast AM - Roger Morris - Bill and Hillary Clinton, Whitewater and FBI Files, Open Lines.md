@@ -743,7 +743,7 @@ That is funny. You get points for that. That was genuinely funny. Ah, it's a sad
 Nice, nice to hear your show, and we listen to you every night.
 
 [01:33:17] Art Bell:  
-Thank you. Take care. Gee, it really is true, isn't it? We're in a sad state of affairs. Gingrich, all the fire and passion that he had squandered with words that seemed to shoot himself in the foot all the time. Bob Dole, just unable to generate any interest, really. Possibly a winner by default, because we have a president who is in default. West of the Rockies, you're on the. Whoops! Oh, that sucker is just going to have to be. I see we're going to have to perform major surgery on that. Technical difficulties, we will call it. That's all right. I can yank the power cord from its rear and make it reset. In the meantime, wild card line, you're on the air. Hello.
+Thank you. Take care. Gee, it really is true, isn't it? We're in a sad state of affairs. Gingrich, all the fire and passion that he had squandered with words that seemed to shoot himself in the foot all the time. Bob Dole, just unable to generate any interest, really. Possibly a winner by default, because we have a president who is in default. West of the Rockies, you're on the- Whoops! Oh, that sucker is just going to have to be. I see we're going to have to perform major surgery on that. Technical difficulties, we will call it. That's all right. I can yank the power cord from its rear and make it reset. In the meantime, wild card line, you're on the air. Hello.
 
 [01:34:15] Caller 12:  
 Art.

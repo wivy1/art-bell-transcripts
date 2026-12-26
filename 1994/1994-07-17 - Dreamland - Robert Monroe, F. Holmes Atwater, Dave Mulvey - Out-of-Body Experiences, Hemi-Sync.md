@@ -156,7 +156,7 @@ That's right.
 Then what?
 
 [00:14:58] Robert Monroe:  
-Then began a series of experiments and I took this research team that I had and turned them loose in trying to find information about this. And we found that quite quickly that there was what was an underground, as it were, and we're talking back in the '50s, '59, '59, which was the area where all the you'd find the trance people and all types of mystical things and call it Dreamland if you want. Well, anyway, after a long period of time, we found out the usual ones there, and I had meetings with the. I was right at the beginnings of parapsychology, and I went down and met with J. B. Rhine, for example. I don't know if you know the name or not.
+Then began a series of experiments and I took this research team that I had and turned them loose in trying to find information about this. And we found that quite quickly that there was what was an underground, as it were, and we're talking back in the '50s, '59, '59, which was the area where all the you'd find the trance people and all types of mystical things and call it Dreamland if you want. Well, anyway, after a long period of time, we found out the usual ones there, and I had meetings with the- I was right at the beginnings of parapsychology, and I went down and met with J. B. Rhine, for example. I don't know if you know the name or not.
 
 [00:16:00] Art Bell:  
 No, sir.

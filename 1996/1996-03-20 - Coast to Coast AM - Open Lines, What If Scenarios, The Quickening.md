@@ -3258,7 +3258,7 @@ It was wonderful book. Which, by the way, I got your autograph, and I'm sending 
 Oh, bless your heart.
 
 [03:08:46] Caller 45 (Sandman):  
-It's a. I think you'll like it. It's about a plague that breaks out on an airplane.
+It's a- I think you'll like it. It's about a plague that breaks out on an airplane.
 
 [03:08:50] Art Bell:  
 Oh, that's my kind of book.

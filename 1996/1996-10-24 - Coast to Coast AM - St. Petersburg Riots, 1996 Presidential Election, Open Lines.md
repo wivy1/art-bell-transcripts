@@ -433,7 +433,7 @@ Anyway, and there was a skip coming across, and there was this geological expedi
 Right.
 
 [00:34:10] Caller 7:  
-And it was all about five or six people there, I guess, and this little lady was on the. I didn't know she was only running about 100 watts, but anyway, and she was talking to me about well, among me about a half a dozen other hams, and she was discussing the fact they were up there to study the hole in the ozone, and what was missing them was the fact that the hole was closing and it was supposed to open.
+And it was all about five or six people there, I guess, and this little lady was on the- I didn't know she was only running about 100 watts, but anyway, and she was talking to me about well, among me about a half a dozen other hams, and she was discussing the fact they were up there to study the hole in the ozone, and what was missing them was the fact that the hole was closing and it was supposed to open.
 
 [00:34:33] Art Bell:  
 When was this?

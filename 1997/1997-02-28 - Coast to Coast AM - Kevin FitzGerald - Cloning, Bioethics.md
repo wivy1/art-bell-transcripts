@@ -909,7 +909,7 @@ Hello, I'm over here in Idaho.
 Idaho, yes, sir.
 
 [01:48:10] Caller 5:  
-Yes, I have a. I was wondering, do you think that this technology will lead to the development of, like a half human, half animal?
+Yes, I have a- I was wondering, do you think that this technology will lead to the development of, like a half human, half animal?
 
 [01:48:20] Art Bell:  
 Oh, there's an ugly question. Could such a thing, in your wildest imagination, doctor, occur-a half human, a half animal?

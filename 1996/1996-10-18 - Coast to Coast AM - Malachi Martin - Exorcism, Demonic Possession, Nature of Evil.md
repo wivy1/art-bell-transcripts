@@ -895,7 +895,7 @@ What? If you go away and you pray, but you see, for instance, if I go into the g
 Have you ever wondered, doctor, about your own heart, about your own constitution, going into one of these?
 
 [01:50:19] Malachi Martin:  
-Yes, I have. Yes, I have, and my heart specialist has always warned me that that there's a danger there, and I know there is. There is, but you see, there's a. I mean, at the when you're over seventy, you know, the amount of good you can do in this world is limited because you're no longer twenty, twenty-five, thirty, and therefore whatever good you can do, you do if you're wise, because one day soon I'm going to take the high jump.
+Yes, I have. Yes, I have, and my heart specialist has always warned me that that there's a danger there, and I know there is. There is, but you see, there's a- I mean, at the when you're over seventy, you know, the amount of good you can do in this world is limited because you're no longer twenty, twenty-five, thirty, and therefore whatever good you can do, you do if you're wise, because one day soon I'm going to take the high jump.
 
 [01:50:53] Art Bell:  
 As we all shall.

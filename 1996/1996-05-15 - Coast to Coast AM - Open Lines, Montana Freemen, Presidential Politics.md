@@ -463,7 +463,7 @@ It's he didn't call it a chupacabra. He called it. It sounded like he said somet
 No, I didn't.
 
 [00:47:53] Caller 9:  
-Okay, well, it's on the tape that I've got, and I was wondering if you have a. I know you keep copies of your tapes.
+Okay, well, it's on the tape that I've got, and I was wondering if you have a- I know you keep copies of your tapes.
 
 [00:47:59] Art Bell:  
 Well, the network does. I don't. I don't listen to my own programs. I can't handle it.

@@ -2204,7 +2204,7 @@ Mm-hmm. Well, yeah, not that far down.
 Yeah. What about the dropping water table that I've heard about?
 
 [02:16:17] Art Bell:  
-Oh, it's a. They're both really. Let's take them one at a time. Both good questions. I've heard a lot of research going on with people who listen to the RF radiation coming from the Earth, Jim. What do you know about that?
+Oh, it's a- they're both really. Let's take them one at a time. Both good questions. I've heard a lot of research going on with people who listen to the RF radiation coming from the Earth, Jim. What do you know about that?
 
 [02:16:31] Jim Berkland:  
 Yes, well, Doctor Tony Fraser-Smith at Stanford is one. He was working with the Navy, trying to find quiet periods when they could get send signals to the naval nuclear submarine fleet around the Pacific.

@@ -310,7 +310,7 @@ Well, they are definitely communicating with the aliens. How much manipulating i
 Yeah, I was kind of curious about that. Thank you.
 
 [00:20:07] Art Bell:  
-Thank you very much for the. Oh, caller, where are you calling from?
+Thank you very much for the- Oh, caller, where are you calling from?
 
 [00:20:10] Caller 6:  
 Oh, Reno, Nevada.

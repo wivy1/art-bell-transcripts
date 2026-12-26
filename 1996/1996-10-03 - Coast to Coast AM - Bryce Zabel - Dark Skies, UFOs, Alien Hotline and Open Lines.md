@@ -1334,7 +1334,7 @@ We are shooting currently, I believe, our sixth episode.
 Sixth,
 
 [01:29:49] Bryce Zabel:  
-And so we're we're, you know, we have a. It's tough because if you you know we have a lot of post production that we have to do.
+And so we're we're, you know, we have a- it's tough because if you you know we have a lot of post production that we have to do.
 
 [01:29:57] Art Bell:  
 Do you take advantage of, for example, the two weeks' hiatus right now? Are you still working on-

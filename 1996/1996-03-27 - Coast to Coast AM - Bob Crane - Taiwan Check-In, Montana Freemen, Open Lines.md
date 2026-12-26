@@ -729,7 +729,7 @@ I'm in Bozeman, Montana.
 Bozeman, Montana. Right in that very area. Well, what do you think, Barb? Are you? What do you think of the Freemen movement? And I would like to know, most of all, whether you're happy or not that the FBI and authorities have begun to take charge.
 
 [01:00:56] Caller 4 (Barb):  
-I am relieved that they're here, that something is being done, that a couple of guys have already been arrested. I feel like we have a. I'm a native Montanan, and I feel like we have a bunch of small-minded bigots that are lacking knowledge in many areas of life that are just holding up and trying to prove themselves to the world.
+I am relieved that they're here, that something is being done, that a couple of guys have already been arrested. I feel like we have a- I'm a native Montanan, and I feel like we have a bunch of small-minded bigots that are lacking knowledge in many areas of life that are just holding up and trying to prove themselves to the world.
 
 [01:01:28] Art Bell:  
 Well, Barb, this fellow I had on last hour. I'm sorry, but to me, he sounded completely wiped out. Anybody who would cite China as a bastion of freedom as compared to the United States is not well traveled.
