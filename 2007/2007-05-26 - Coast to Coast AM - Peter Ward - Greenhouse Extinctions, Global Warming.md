@@ -632,7 +632,7 @@ Which we're doing,
 Which we're doing very quickly, and interestingly, I have one of the great experts on ice caps down in my guest bedroom, Joe Kirschvink from Caltech, the man who discovered Snowball Earth, is here for four days working with me. And I asked him tonight. I said, "Look, I'm going to be on Art Bell tonight. And how long do you think it would take to melt Greenland?" And he said, "A thousand years at the rate we're going." Well, that sounds like a long time, but geologically, it's an instant. So we could start this gas attack mass extinction process in 1,000 years or somewhat less. Well, we're starting the process now, but we've got 1,000 years to correct it.
 
 [00:50:47] Art Bell:  
-Assuming that the 1,000 year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
+Assuming that the 1,000-year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
 
 [00:51:01] Peter Ward:  
 Well, it's simple fix. Well, I tell my audiences when they ask about this, tongue in cheek, that the simplest way is to tell all the volcanoes on the planet to stop, because you know we've had a lot of greenhouse gas going in forever, really, all through Earth history. Coming in.

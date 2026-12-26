@@ -450,7 +450,7 @@ Well, yeah. As a matter of fact, I did sell sell my vessels, and part of my expe
 No kidding.
 
 [00:50:13] Robert D. Miles:  
-It was a 100 ton displacement, and it had an 80-foot-tall mast and twin Peugeot diesels.
+It was a 100-ton displacement, and it had an 80-foot-tall mast and twin Peugeot diesels.
 
 [00:50:19] Art Bell:  
 Wow!

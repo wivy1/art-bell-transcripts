@@ -848,7 +848,7 @@ Very.
 Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to 100,000 years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
-Alrighty, then let's use the 100,000 year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
+Alrighty, then let's use the 100,000-year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
 
 [01:23:47] Andrew Karam:  
 Yeah.

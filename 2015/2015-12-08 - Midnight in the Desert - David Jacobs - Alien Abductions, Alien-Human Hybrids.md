@@ -55,7 +55,7 @@ People are abducted in groups, oftentimes. Now, lots of these are family groups.
 Do you know? Can you tell me without names where this occurred?
 
 [00:13:05] David Jacobs:  
-Well, I work with people who live within about a 100 mile radius of me, so I can see them often without them having to you know fly here or that that sort of stuff.
+Well, I work with people who live within about a 100-mile radius of me, so I can see them often without them having to you know fly here or that that sort of stuff.
 
 [00:13:13] Art Bell:  
 And your location is?

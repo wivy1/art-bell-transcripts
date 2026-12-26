@@ -280,7 +280,7 @@ Mm-hmm.
 And that's what I see happening. So you know, in the United States, tornadoes, hailstones. I mean, there'll be hailstorms the size of softballs. I mean, massive amounts of damage from hail, and then the winds that will pick up not only tornadoes, but just very strong gusts of winds. We're going to see winds that are going to hit hurricane velocity.
 
 [00:30:53] Art Bell:  
-Gee whiz, you're now talking to the proud new owner of a 100 foot steel tower above his head. Winds, huh?
+Gee whiz, you're now talking to the proud new owner of a 100-foot steel tower above his head. Winds, huh?
 
 [00:31:00] Gordon-Michael Scallion:  
 Yeah, but I'm sure you put it up so it's good for at least 150 miles an hour.

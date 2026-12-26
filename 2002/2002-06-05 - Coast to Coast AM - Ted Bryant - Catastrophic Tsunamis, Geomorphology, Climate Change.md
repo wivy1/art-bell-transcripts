@@ -382,7 +382,7 @@ It's I've traveled on lots of coastline, and this coastline it has a coastal pla
 It sounds beautiful, but you know, then it's possible the last beautiful scene you would see would be a 100 foot wall of water coming right at you, and you'd go, "Oh man, that is beautiful." That would be your last set of words.
 
 [00:44:07] Ted Bryant:  
-Well, it doesn't come in like a 100 foot wall of water. If you're talking about a tsunami, it's not like Deep Impact on the Carolina coast. Comes in often quite differently.
+Well, it doesn't come in like a 100-foot wall of water. If you're talking about a tsunami, it's not like Deep Impact on the Carolina coast. Comes in often quite differently.
 
 [00:44:18] Art Bell:  
 Well, I'm sure we'll get to all that. Anyway, where are you right now? What time is it roughly?

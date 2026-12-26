@@ -467,7 +467,7 @@ But with regard to the colonel's involvement,
 Well, he was in the White House in the '50s when we had lost some of them.
 
 [00:41:04] Philip J. Corso:  
-Also, our we had a 100 inch camera, which was highly classified at the time. From northeast part of Korea, it could photograph Vladivostok.
+Also, our we had a 100-inch camera, which was highly classified at the time. From northeast part of Korea, it could photograph Vladivostok.
 
 [00:41:17] Art Bell:  
 Really,

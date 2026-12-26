@@ -96,7 +96,7 @@ Okay, I've got a number of other things I want to cover with you. The Associated
 
 Can John, can you hold on a sec? We've got to do a break. Stand by. We'll get back to John Lear in just a moment. This is CBC and BRN.
 
-Good morning, everybody. Welcome back to the best talk radio in the night time from the great American Southwest. I'm Art Bell with John Lear, and we're going to be talking UFOs and other strange things this morning. So back to it we go, and John, John, that was a big rock. I mean, a 2 mile wide asteroid that passed right by.
+Good morning, everybody. Welcome back to the best talk radio in the night time from the great American Southwest. I'm Art Bell with John Lear, and we're going to be talking UFOs and other strange things this morning. So back to it we go, and John, John, that was a big rock. I mean, a 2-mile-wide asteroid that passed right by.
 
 [00:16:57] John Lear:  
 Well, they always tell us right after it. I think that happened about six months ago, but

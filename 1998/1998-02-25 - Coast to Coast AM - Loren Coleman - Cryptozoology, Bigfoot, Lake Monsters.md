@@ -1331,7 +1331,7 @@ I'm just wondering, you know, with the Bigfoot and chupacabra, is it some kind o
 Oh, oh, that you know, there is a possibility that I had not covered. Thank you. Well, we are experimenting genetically and doing all kinds of things, not all of which work. I mean, look at Dolly, the cloning of Dolly. They, I forget, they did a hundred or two hundred or three hundred clonings before they finally got it right. They say. So is it not logical to presume that either in government black ops programs or even privately in labs around the country, people are tinkering?
 
 [01:28:08] Loren Coleman:  
-Well, you know, anything's possible. We all know that. But in my universe of looking at things, there's so many unknowns and such a long, long 1,000 year history of hairy hominoid reports that it seems not consistent with the evidence.
+Well, you know, anything's possible. We all know that. But in my universe of looking at things, there's so many unknowns and such a long, long 1,000-year history of hairy hominoid reports that it seems not consistent with the evidence.
 
 [01:28:26] Art Bell:  
 But there could be a mix, right? In other words,
