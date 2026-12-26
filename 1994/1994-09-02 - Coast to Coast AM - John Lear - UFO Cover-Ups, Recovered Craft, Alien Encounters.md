@@ -774,7 +774,7 @@ And the father of the H-bomb. Through Teller, he was given interview at EG&G, an
 
 And then in December of 1988, he came up to my house, and I'm writing out some checks, and he's sitting in front of my desk, and I said, "What's going on, Bob?" And he said- it was like about 7:30 or 8:00 in the evening. He said, "I saw a disc today."
 
-[01:11:08] Unknown Speaker 2:  
+[01:11:08] Art Bell:  
 Yeah.
 
 [01:11:08] John Lear:  
@@ -1140,7 +1140,7 @@ Sure.
 Okay, here's my opinion. This is just my opinion now, so this could not-might not mean anything to you at all. But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
 
 [01:34:52] John Lear:  
-Yes, I've read that before.
+Yes, I've heard that before.
 
 [01:34:53] Caller 3:  
 What do you think about that?
@@ -1148,7 +1148,7 @@ What do you think about that?
 [01:34:59] Art Bell:  
 Choose your words carefully.
 
-[01:35:00] Unknown Speaker 3:  
+[01:35:04] Caller 3:  
 Huh?
 
 [01:35:04] John Lear:  
@@ -1827,16 +1827,10 @@ Go ahead.
 I was listening to your comment about Delta.
 
 [02:10:38] John Lear:  
-Delta forces,
+Delta forces, yes.
 
 [02:10:39] Caller 17:  
-Yes.
-
-[02:10:41] Unknown Speaker 4:  
-Yes.
-
-[02:10:42] Caller 17:  
-I believe some things you said, but I think you might have your units wrong.
+Yes. I believe some things you said, but I think you might have your units wrong.
 
 [02:10:48] John Lear:  
 Okay. What? How did I have wrong?
@@ -2515,13 +2509,37 @@ Hi.
 Yes, sir.
 
 [02:38:23] Caller 31:  
-Hi, John. Yeah. Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s. Yeah, my favorite one, D's. D mile. Okay. They were Pratt Whitney and and we do the Rolls-Royce engine.
+Hi, John.
 
-[02:38:45] Unknown Speaker 5:  
+[02:38:24] John Lear:  
+Yeah.
+
+[02:38:25] Caller 31:  
+Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s.
+
+[02:38:34] John Lear:  
+Yeah, my favorite one. D's? D model?
+
+[02:38:37] Caller 31:  
+Okay. They were Pratt Whitney and and we do the Rolls-Royce engine.
+
+[02:38:45] John Lear:  
 Yeah.
 
 [02:38:45] Caller 31:  
-And the only time I ever got involved with your company was when I bought my own jet, and it was a Learjet. Anyway, we had a flameout at about 35,000 feet one time coming over Kansas City. No, I think it was Cincinnati. And they came. My pilot came back, and we get up there. We said we had to break it down to 25,000 feet, and we kicked her up again, and she flew like a real trooper. Yeah, interesting. Oh, interesting as hell. Yeah. Anyway, the reason I wanted to call and get my I'm calling from San Diego, the home of the Tailhook Maniacs. Right. Yeah, yeah. We're all a bunch of cowboys out here, but some of us are really curious about things.
+And the only time I ever got involved with your company was when I bought my own jet, and it was a Learjet. Anyway, we had a flameout at about 35,000 feet one time coming over Kansas City. No, I think it was Cincinnati. And they came. My pilot came back, and we get up there. We said we had to break it down to 25,000 feet, and we kicked her up again, and she flew like a real trooper.
+
+[02:39:10] John Lear:  
+Yeah, interesting.
+
+[02:39:12] Caller 31:  
+Oh, interesting as hell. Yeah. Anyway, the reason I wanted to call and get my I'm calling from San Diego, the home of the Tailhook Maniacs.
+
+[02:39:22] John Lear:  
+Right.
+
+[02:39:23] Caller 31:  
+Yeah, yeah. We're all a bunch of cowboys out here, but some of us are really curious about things.
 
 And do you know about Thorne? Kip Thorne.
 
@@ -2529,7 +2547,13 @@ And do you know about Thorne? Kip Thorne.
 No, which one's that?
 
 [02:39:39] Caller 31:  
-Well, he's a physicist, a cosmologist out here, and we were wondering about what the heck is going on. We built the, we're involved in the accelerator up there at Stanford. Yeah. Yeah, and we took a whack at things, and oh my God, I got a million things to tell you.
+Well, he's a physicist, a cosmologist out here, and we were wondering about what the heck is going on. We built the, we're involved in the accelerator up there at Stanford.
+
+[02:39:53] John Lear:  
+Yeah.
+
+[02:39:54] Caller 31:  
+Yeah, and we took a whack at things, and oh my God, I got a million things to tell you.
 
 [02:40:04] John Lear:  
 Well, you're right in the middle of the action down there in San Diego because that's where the Navy has a lot of their operations, and I could tell you some real weird stories about stuff that goes on down there. But, but you are right in the center of operations. I doubt if you could ever penetrate it, but if you could, you'd see a lot of real interesting stuff.
@@ -3336,8 +3360,11 @@ It's going okay.
 [03:16:16] Caller 45:  
 Great. I was wondering. I live in Phoenix, Arizona. A few years back, a bunch of my friends and I, we were out in the front yard, and we saw a great green light beam going across the sky, and it was solid. And it had a beginning and it had an end to it, like water coming out of a hose when you first turn it on and shut it off.
 
-[03:16:43] Unknown Speaker 4:  
-Yeah,
+[03:16:43] John Lear:  
+Yeah.
+
+[03:16:43] Art Bell:  
+Yeah.
 
 [03:16:43] Caller 45:  
 Like a big plasma beam going through the sky, and it was a good like 30 to 40 feet in diameter, and all that lasted a good three four miles going through the sky. It was like a big arc, and I was wondering if you had any knowledge of what that might be.

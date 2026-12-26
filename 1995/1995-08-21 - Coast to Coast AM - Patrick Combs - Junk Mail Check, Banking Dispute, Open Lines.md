@@ -1354,7 +1354,7 @@ This is Greg from San Clemente.
 Hello, Greg.
 
 [01:44:11] Caller 12 (Greg):  
-And I agree with the guy that just preceded me that called in. You know, whatever the situation is with the bank, the big guy, whatever the situation is, somebody made a mistake there. And just because it's a mistake, and maybe because the legal grounds are there, that does not mean that that money is that man. It's a wrong situation. It doesn't belong to him. And morally, there's an obligation to give that money back. Even if he winds up in a court situation saying that the money is his, giving it to charity isn't any appeasement. He should just turn around and give it back to the bank if he's got any character at all. All right.
+And I agree with the guy that just preceded me that called in. You know, whatever the situation is with the bank, the big guy, whatever the situation is, somebody made a mistake there. And just because it's a mistake, and maybe because the legal grounds are there, that does not mean that that money is that man. It's a wrong situation. It doesn't belong to him. And morally, there's an obligation to give that money back. Even if he winds up in a court situation saying that the money is his, giving it to charity isn't any appeasement. He should just turn around and give it back to the bank if he's got any character at all, Art.
 
 [01:44:46] Art Bell:  
 All right. Is it reasonable that he would ask of the bank all? You know, all he has asked of the bank?
@@ -1366,10 +1366,10 @@ It doesn't matter what he's asked, Art.
 Well, but wait, he asked for a letter. That seems reasonable. And he asked to get his account restored.
 
 [01:45:00] Caller 12 (Greg):  
-I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally.
+I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally owns that money.
 
-[01:45:08] Art Bell:  
-No, you're confused yourself over whether you're asking yourself a legal question or a moral question.
+[01:45:09] Patrick Combs:  
+Now, you're confused yourself over whether you're asking yourself a legal question or a moral question.
 
 [01:45:13] Caller 12 (Greg):  
 Morally is precedes everything else. Otherwise, you're into situational ethics.
@@ -1380,11 +1380,11 @@ Then, then you get.
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
-[01:45:24] Art Bell:  
-Then, sir, do you get upset about the fact that the law does not conform to your morals? Because I do.
+[01:45:24] Patrick Combs:  
+Then, then, sir, do you get, do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
-I think that each of us have got a moral character.
+I think that each of us have got a moral character that is, that is beyond the law.
 
 [01:45:34] Patrick Combs:  
 Exactly, but don't you want your country to have a moral character?
@@ -1399,7 +1399,19 @@ The first thing I'd like to say is that I agree with this man wholeheartedly, be
 But
 
 [01:46:24] Patrick Combs:  
-I am not trying to keep this money. I'm trying to point out to people though that legally I have a claim and my bank didn't approach me like that, saying, you know, hey, you're honest, and you say that you don't have an ethical claim to it. We're honest, and we say, you know, that we made a lot of mistakes, and we lost the legal right. But instead, they bent me over the hood, you know. I mean, they basically scared me to death, so that in hopes that I wouldn't understand that I had rights in the situation, or that I hadn't done something wrong.
+I am not trying to keep this money. I'm trying to
+
+[01:46:27] Art Bell:  
+Right.
+
+[01:46:27] Patrick Combs:  
+Point out to people though that legally I have a claim and my bank didn't approach me like that, saying, you know, hey, you're honest, and you say that you don't have an ethical claim to it. We're honest, and we say, you know, that we made a lot of mistakes, and we lost the legal right. But instead, they bent me over the
+
+[01:46:43] Art Bell:  
+Yeah.
+
+[01:46:43] Patrick Combs:  
+Hood, you know. I mean, they basically scared me to death, so that in hopes that I wouldn't understand that I had rights in the situation, or that I hadn't done something wrong.
 
 [01:46:53] Art Bell:  
 Patrick, let's say I'm a bank vice president, and I'm going to get in touch with you. What's it going to take, bottom line, for you to give me my money back?
@@ -1709,10 +1721,7 @@ Do you think a teller actually processed this, or do you think it may have been 
 I have no idea.
 
 [02:02:50] Art Bell:  
-That's an interesting question.
-
-[02:02:52] Art Bell:  
-And if it is, I bet they're looking real hard at the software now.
+That's an interesting question. And if it is, I bet they're looking real hard at the software now.
 
 [02:02:52] Unknown Speaker 5:  
 Mm-hmm.

@@ -60,7 +60,7 @@ Yeah.
 [00:23:22] Art Bell:  
 So maybe life is... Maybe we're some sort of intergalactic video game, and we're all just little pieces running around.
 
-[00:23:30] Unknown Speaker 1:  
+[00:23:30] Caller 1 (Amos):  
 No.
 
 [00:23:32] Art Bell:  
@@ -2230,13 +2230,13 @@ No, he was. Yes, just over in Taipei. How's everything in Taipei this morning?
 Well, I'll tell you. We were we got up this morning and had coffee and heard the sirens go off. You know the air raid sirens. So it was a little unnerving there, but it was just a test.
 
 [02:18:56] Art Bell:  
-Just a test. Well, a test.
+Just a test. Well,
 
-[02:18:58] Unknown Speaker 2:  
-Yes.
+[02:18:57] Caller 38:  
+Just a test.
 
-[02:18:59] Art Bell:  
-That would unnerve me too if I were in Taipei.
+[02:18:58] Art Bell:  
+Yeah. That would unnerve me too if I were in Taipei.
 
 [02:19:03] Caller 38:  
 Yeah, but I think everything's pretty settled down, and the financial markets are all settled down, and things look pretty good here, really.

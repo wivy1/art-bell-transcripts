@@ -733,11 +733,29 @@ I mean, all you need is a little transmitter in the right range, and it would be
 [01:06:15] Brendan Cook:  
 Right.
 
+[01:06:15] Art Bell:  
+These-
+
+[01:06:16] Brendan Cook:  
+Exactly.
+
 [01:06:16] Art Bell:  
-Exactly. Yeah, they're hard to get. EVPs are hard to get. You've got to go home. You've got to listen to hours and hours and hours of stuff to get it.
+Yeah, they're hard to get.
+
+[01:06:16] Brendan Cook:  
+And that's why we-
+
+[01:06:17] Art Bell:  
+EVPs are hard to get. You've got to go home. You've got to listen to hours and hours and hours of stuff
+
+[01:06:22] Brendan Cook:  
+Yeah, it's like-
+
+[01:06:22] Art Bell:  
+To get it.
 
 [01:06:23] Brendan Cook:  
-Jimmy said, "I mean, it's tedious. It is so tedious." And that's why
+Jimmy said. I mean, it's, it's tedious. It is so tedious. And that's why
 
 [01:06:28] Art Bell:  
 Yeah, I get it.
@@ -769,31 +787,59 @@ Can you guys tell me what you like to do where you are?
 [01:07:57] Art Bell:  
 Wow.
 
-[01:08:01] Unknown Speaker 4:  
-Okay,
-
 [01:08:08] Art Bell:  
-That's clearly a child. No question about it, a child. And you're saying that he says, "I need you. You need to hide me."
+Okay, that's clearly a child. No question about it, a child. And you're saying that he says, "I need you. You need to hide me."
 
 [01:08:18] Brendan Cook:  
 Well, and we should probably talk about this.
 
 [01:08:22] Art Bell:  
-All right, let's talk in one moment. I want to do it once more. I want people really to hear this. Okay. Yeah. Then we'll talk about it. Here we go.
+All right, let's talk in one moment. I want to do it once more. I want people really to hear this. Okay?
+
+[01:08:28] Brendan Cook:  
+Yeah.
+
+[01:08:29] Art Bell:  
+Then we'll talk about it. Here we go.
 
 [01:08:32] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
-[01:08:45] Unknown Speaker 5 (recording):  
-I need you. I need to hang. I need you.
+[01:08:35] Unknown Speaker 4 (recording):  
+I need you. I need to hang. I need you. I need to hang. I need you. I need to hang.
 
 [01:08:51] Art Bell:  
-I need to hang. I need you. I need to hang.
+You know what I think it says?
 
-You know what I think it says? What's that? I need you. You need to hang me.
+[01:08:53] Brendan Cook:  
+What's that?
 
-[01:08:58] Jimmy Chunga:  
-What? Well, you know, you bring up an interesting point here, Art, because you know every time we do one of these sessions where we're going through hours of tape, it's you know pizzas and you know snacks and people sitting in coffee, people sitting in a room and then arguing and offering up their own interpretations and you know Brendan and Barbara would never agree. Ever, I know Barbara wouldn't. It came down to me, you know. It came down to me splitting them up, you know, several different times.
+[01:08:54] Art Bell:  
+I need you. You need to hang me.
+
+[01:08:58] Brendan Cook:  
+What? Oh, no.
+
+[01:09:00] Jimmy Chunga:  
+Well, you know, you bring, you bring up an interesting point here, Art, because you know every time we do one of these sessions where we're going through hours of tape, it's you know pizzas and you know snacks and people sitting-
+
+[01:09:11] Brendan Cook:  
+Coffee.
+
+[01:09:12] Jimmy Chunga:  
+Coffee.
+
+[01:09:12] Brendan Cook:  
+Yeah.
+
+[01:09:13] Jimmy Chunga:  
+People sitting in a room and then arguing and offering up their own interpretations and you know Brendan and, and Barbara would, would never agree. Ever.
+
+[01:09:24] Art Bell:  
+I, I know Barbara wouldn't.
+
+[01:09:24] Jimmy Chunga:  
+And it usually came to- it came down to me, you know. It came down to me splitting them up, you know, several different times.
 
 [01:09:30] Art Bell:  
 All right, sorry about this, folks, but one more time. This time, see if you hear. You need to hang me. Here we go.
@@ -801,7 +847,7 @@ All right, sorry about this, folks, but one more time. This time, see if you hea
 [01:09:37] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
-[01:09:47] Unknown Speaker 5 (recording):  
+[01:09:47] Unknown Speaker 4 (recording):  
 Hi, hi, hi.
 
 [01:09:57] Art Bell:  
@@ -891,7 +937,7 @@ So, can you describe what it's like where you're at? And then this child says, "
 [01:15:24] Brendan Cook (recording):  
 Can you describe what it's like where you're at?
 
-[01:15:40] Unknown Speaker 5 (recording):  
+[01:15:40] Unknown Speaker 4 (recording):  
 I saw something move. Something move.
 
 [01:16:00] Art Bell:  
@@ -930,7 +976,7 @@ All right, one more time. Here we go.
 [01:17:03] Brendan Cook (recording):  
 Can you describe what it's like where you're at?
 
-[01:17:08] Unknown Speaker 5 (recording):  
+[01:17:08] Unknown Speaker 4 (recording):  
 I feel something. Maybe more.
 
 [01:17:38] Art Bell:  
@@ -1011,14 +1057,8 @@ Very good point. Very good point. All right, number four, please. Where
 [01:23:40] Jimmy Chunga:  
 Number four? We have spent years investigating a location which Brendan and Barbara have mentioned to you before, Art, called the Exchange Building. Now we have the Exchange Building here in town. It's a stock exchange, stock as in animals, cattle, pigs.
 
-[01:24:00] Unknown Speaker 6:  
-Oh,
-
 [01:24:00] Art Bell:  
-Oh,
-
-[01:24:01] Unknown Speaker 7:  
-Oh!
+Oh, oh, oh. Okay.
 
 [01:24:01] Jimmy Chunga:  
 Not stocks, as in bonds and pieces of paper.
@@ -1027,7 +1067,13 @@ Not stocks, as in bonds and pieces of paper.
 Okay.
 
 [01:24:05] Jimmy Chunga:  
-And this was an old building that was built in the 1920s, in which you know ranchers would come into town, and or it was earlier than the 1920s, wasn't it, Brendan? It was the early teens or something.
+And this was an old building that was built in the 1920s, in which you know ranchers would come into town, and or it was earlier than the 1920s, wasn't it, Brendan?
+
+[01:24:14] Brendan Cook:  
+Yeah, yeah.
+
+[01:24:14] Jimmy Chunga:  
+It was the early teens or something.
 
 [01:24:15] Brendan Cook:  
 Yeah, it was.
@@ -1052,11 +1098,14 @@ You don't hear any accent at all?
 [01:25:57] Art Bell:  
 I don't. Maybe somebody else does. We're about to do it again so people can listen. But this one has no context. It just showed up on the recorder and it's awfully clear. Listen again.
 
-[01:26:13] Unknown Speaker 8:  
-Wow.
-
 [01:26:18] Art Bell:  
-You mentioned this was an exchange, right? Not a slaughterhouse.
+Okay, you mentioned this was an exchange, right? Not-
+
+[01:26:21] Jimmy Chunga:  
+Yes.
+
+[01:26:22] Art Bell:  
+Not a slaughterhouse.
 
 [01:26:24] Jimmy Chunga:  
 No, no. But the thing that is weird about that is that it she does have kind of a medicinal, clinical, matter of fact kind of tone in her voice, almost like she's performing a procedure. Or
@@ -1269,33 +1318,33 @@ We are, and this is one of the EVPs that we brought for you tonight. Art that is
 Sure.
 
 [01:42:05] Jimmy Chunga:  
-And you'll hear in this EVP, you'll hear this little boy that's being attacked by this evil entity saying, "You know, this is my baseball glove. This is," you know, he's kind of. You'll hear him directing him around the room, and then you'll see this is the TV. That's where he comes out of. And then he, you'll the little boy sees movement on the TV that's off. He'll, you'll hear him, you know, reference the movement on the TV, and then you'll hear the demon say, "I am your worst enemy. I watch you while you sleep." Oh God.
+And you'll hear in this EVP, you'll hear this little boy that's being attacked by this evil entity saying, "You know, this is my baseball glove. This is," you know, he's kind of. You'll hear him directing him around the room, and then you'll see this is the TV. That's where he comes out of. And then he, you'll the little boy sees movement on the TV that's off. He'll, you'll hear him, you know, reference the movement on the TV, and then you'll hear the demon say, "I am your worst enemy. I watch you while you sleep."
 
-[01:42:44] Art Bell:  
-All right, here we go.
+[01:42:43] Art Bell:  
+Oh God. All right, here we go.
 
 [01:42:45] Jimmy Chunga:  
 Okay.
 
-[01:42:46] Unknown Speaker 9 (recording):  
+[01:42:46] Unknown Speaker 5 (recording):  
 Hey, look, my baseball glove. No, my old one.
 
-[01:42:51] Unknown Speaker 10 (recording):  
+[01:42:51] Unknown Speaker 6 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:00] Unknown Speaker 9 (recording):  
+[01:43:00] Unknown Speaker 5 (recording):  
 I just saw something move on the screen, Sean. But it's not there anymore.
 
-[01:43:06] Unknown Speaker 10 (recording):  
+[01:43:06] Unknown Speaker 6 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:25] Unknown Speaker 9 (recording):  
+[01:43:25] Unknown Speaker 5 (recording):  
 I just saw something move on the screen.
 
-[01:43:28] Unknown Speaker 10 (recording):  
+[01:43:28] Unknown Speaker 6 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:29] Unknown Speaker 9 (recording):  
+[01:43:29] Unknown Speaker 5 (recording):  
 I just saw something move on the screen.
 
 [01:43:29] Art Bell:  
@@ -1325,28 +1374,28 @@ Yeah.
 [01:44:08] Art Bell:  
 EVP. All right, one more time. Listen, everybody, very carefully. I'm your worst enemy. I watch you sleep. See if you can hear it.
 
-[01:44:15] Unknown Speaker 9 (recording):  
+[01:44:15] Unknown Speaker 5 (recording):  
 Hey, look, my baseball glove. No, my old one.
 
-[01:44:28] Unknown Speaker 10 (recording):  
+[01:44:28] Unknown Speaker 6 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:29] Unknown Speaker 9 (recording):  
+[01:44:29] Unknown Speaker 5 (recording):  
 I just saw something move on the screen, Sean. But it's not there anymore.
 
 [01:44:35] Art Bell:  
 Listen to the growl.
 
-[01:44:36] Unknown Speaker 10 (recording):  
+[01:44:36] Unknown Speaker 6 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:44] Unknown Speaker 9 (recording):  
+[01:44:44] Unknown Speaker 5 (recording):  
 I just saw something move on the screen.
 
-[01:44:46] Unknown Speaker 10 (recording):  
+[01:44:46] Unknown Speaker 6 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:55] Unknown Speaker 9 (recording):  
+[01:44:55] Unknown Speaker 5 (recording):  
 I just saw something move on the screen.
 
 [01:44:58] Art Bell:  
@@ -1403,7 +1452,7 @@ Did you just pull down the blanket?
 [01:47:23] Barbara McBeath (recording):  
 No.
 
-[01:47:24] Unknown Speaker 11 (recording):  
+[01:47:24] Unknown Speaker 7 (recording):  
 I did.
 
 [01:47:25] Jenny Nielsen (recording):  
@@ -1412,7 +1461,7 @@ Did you feel like a tug?
 [01:47:30] Barbara McBeath (recording):  
 No.
 
-[01:47:31] Unknown Speaker 11 (recording):  
+[01:47:31] Unknown Speaker 7 (recording):  
 I did. I did.
 
 [01:47:34] Art Bell:  
@@ -1430,7 +1479,7 @@ Did you just pull down the blanket?
 [01:47:44] Barbara McBeath (recording):  
 No.
 
-[01:47:45] Unknown Speaker 11 (recording):  
+[01:47:45] Unknown Speaker 7 (recording):  
 I did.
 
 [01:47:47] Jenny Nielsen (recording):  
@@ -1439,7 +1488,7 @@ Did you feel like a tug?
 [01:47:48] Barbara McBeath (recording):  
 No.
 
-[01:47:52] Unknown Speaker 11 (recording):  
+[01:47:52] Unknown Speaker 7 (recording):  
 I did.
 
 [01:47:57] Art Bell:  
@@ -1565,19 +1614,19 @@ Yeah, the neighbor. They actually recognized that this was their neighbor's voic
 [01:55:03] Art Bell:  
 All right, we're listening for “they’re coming home”. Here it comes.
 
-[01:55:06] Unknown Speaker 12 (recording):  
+[01:55:06] Unknown Speaker 8 (recording):  
 It's four.
 
-[01:55:10] Unknown Speaker 13 (recording):  
+[01:55:10] Unknown Speaker 9 (recording):  
 They're coming home.
 
-[01:55:12] Unknown Speaker 12 (recording):  
+[01:55:12] Unknown Speaker 8 (recording):  
 Wednesday, 8:12 a.m.
 
-[01:55:18] Unknown Speaker 13 (recording):  
+[01:55:18] Unknown Speaker 9 (recording):  
 They're coming home.
 
-[01:55:22] Unknown Speaker 13 (recording):  
+[01:55:22] Unknown Speaker 9 (recording):  
 They're coming home.
 
 [01:55:24] Art Bell:  
@@ -1598,26 +1647,23 @@ Yeah,
 [01:55:43] Art Bell:  
 No way. No how. No, one more time. Here you go.
 
-[01:55:48] Unknown Speaker 12 (recording):  
+[01:55:48] Unknown Speaker 8 (recording):  
 Four.
 
-[01:55:49] Unknown Speaker 13 (recording):  
+[01:55:49] Unknown Speaker 9 (recording):  
 They're coming home.
 
-[01:55:53] Unknown Speaker 12 (recording):  
+[01:55:53] Unknown Speaker 8 (recording):  
 Wednesday, 8:12 a.m.
 
-[01:55:57] Unknown Speaker 13 (recording):  
+[01:55:57] Unknown Speaker 9 (recording):  
 They're coming home.
 
-[01:56:02] Unknown Speaker 13 (recording):  
+[01:56:02] Unknown Speaker 9 (recording):  
 They're coming home.
 
-[01:56:05] Unknown Speaker 14:  
-Hey,
-
-[01:56:07] Art Bell:  
-Not at all comforting. Not at all. All right.
+[01:56:05] Art Bell:  
+Hey. Not at all comforting. Not at all. All right.
 
 [01:56:12] Jimmy Chunga:  
 It's a little bit different than Buzz and Woody jumping back in the toy box, you know.
@@ -1646,8 +1692,8 @@ Here it comes, number ten.
 [01:58:26] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my.
 
-[01:58:39] Unknown Speaker 4:  
-Oh.
+[01:58:39] Art Bell:  
+Uh-oh.
 
 [01:58:47] Art Bell:  
 Oh, very clear. I heard a squelch break. So obviously, yeah, you were messing with the radio or somebody, but that's not where this voice came from. Very clearly, it is not where this voice came from.
@@ -2019,9 +2065,12 @@ Yeah, it sounds like an old man.
 Did you scratch that lady? Why would you do that?
 
 [02:15:04] Art Bell:  
-Well, that's bad intentions all the way. Yeah,
+Well, that's bad intentions all the way.
 
-[02:15:08] Unknown Speaker 15:  
+[02:15:07] Unknown Speaker 10:  
+Yeah.
+
+[02:15:08] Unknown Speaker 11:  
 Yeah.
 
 [02:15:10] Art Bell:  
@@ -2069,7 +2118,7 @@ Yes. All right. Here we go.
 [02:21:31] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
-[02:21:39] Unknown Speaker 16 (recording):  
+[02:21:39] Unknown Speaker 12 (recording):  
 She knows you're alone. She knows you're alone. She knows you're alone.
 
 [02:21:52] Art Bell:  
@@ -2087,7 +2136,7 @@ So yeah, she knows you're alone. Okay, I'm going to do it once more so everybody
 [02:22:49] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
-[02:22:57] Unknown Speaker 16 (recording):  
+[02:22:57] Unknown Speaker 12 (recording):  
 She knows you're alone. She knows you're alone. She knows you're alone.
 
 [02:23:10] Art Bell:  
@@ -2144,7 +2193,7 @@ All right, here it comes.
 [02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:27:05] Unknown Speaker 17 (recording):  
+[02:27:05] Unknown Speaker 13 (recording):  
 Get out! Get out! Get out!
 
 [02:27:27] Art Bell:  
@@ -2174,13 +2223,13 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:28:33] Unknown Speaker 17 (recording):  
+[02:28:33] Unknown Speaker 13 (recording):  
 Get out.
 
-[02:28:51] Unknown Speaker 17 (recording):  
+[02:28:51] Unknown Speaker 13 (recording):  
 Get out.
 
-[02:28:55] Unknown Speaker 17 (recording):  
+[02:28:55] Unknown Speaker 13 (recording):  
 Get out.
 
 [02:28:59] Art Bell:  
@@ -2378,7 +2427,7 @@ All right, number nineteen.
 [02:43:06] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:43:08] Unknown Speaker 18 (recording):  
+[02:43:08] Unknown Speaker 14 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  
@@ -2399,7 +2448,7 @@ Okay, here it is. One more time. Listen.
 [02:44:11] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:44:13] Unknown Speaker 18 (recording):  
+[02:44:13] Unknown Speaker 14 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:44:20] Art Bell:  
@@ -2615,7 +2664,7 @@ Well, yes, yes, and no, because I mean that's a very common belief. However, the
 [02:59:53] Art Bell:  
 I'm no expert on any of this, but you have a disproportionate number of children recorded. No question about it.
 
-[03:00:01] Unknown Speaker 6:  
+[03:00:01] Unknown Speaker 15:  
 Yeah.
 
 [03:00:02] Art Bell:  

@@ -972,7 +972,13 @@ Well, again, I'd be terribly arrogant if I said no one else should approach it t
 Just move carefully, cautiously. Move carefully. Move carefully. West of the Rockies, you're on the air with Brad Steiger. Good evening.
 
 [01:17:55] Caller 1:  
-Hello. Hello. Hitting mute here.
+Hello.
+
+[01:17:56] Art Bell:  
+Hello.
+
+[01:17:57] Caller 1:  
+Hitting mute here.
 
 [01:17:58] Art Bell:  
 All right.
@@ -980,14 +986,20 @@ All right.
 [01:18:00] Caller 1:  
 Yeah, it's about symmetrical objects, and he's seen.
 
-[01:18:04] Unknown Speaker 2:  
+[01:18:04] Brad Steiger:  
 Mm-hmm.
 
-[01:18:05] Unknown Speaker 3:  
+[01:18:05] Unknown Speaker 2:  
 Mm-hmm.
 
 [01:18:05] Caller 1:  
-I believe that's possible. Mm-hmm. I think there might be like mandalas.
+I believe that's possible.
+
+[01:18:08] Brad Steiger:  
+Mm-hmm.
+
+[01:18:09] Caller 1:  
+I think there might be like mandalas.
 
 [01:18:12] Brad Steiger:  
 Very much like. I did not, at the age of 11, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs were designed in an altered state of consciousness. You know?
@@ -1014,7 +1026,19 @@ Where, where are you, Mr. Symmetrical? You could be. Where are you calling from?
 Boise, Idaho.
 
 [01:18:59] Art Bell:  
-Boise, Idaho. All right, Brad. This also occurs to me. Mm-hmm. That's the reason that call resonates with me. Uh-huh. I'll get a little skin mark on one side, then I'll get it in the same place on the other.
+Boise, Idaho. All right, Brad. This also occurs to me.
+
+[01:19:04] Brad Steiger:  
+Mm-hmm.
+
+[01:19:05] Art Bell:  
+That's the reason that call resonates with me.
+
+[01:19:07] Brad Steiger:  
+Uh-huh.
+
+[01:19:08] Art Bell:  
+I'll get a little skin mark on one side, then I'll get it in the same place on the other.
 
 [01:19:12] Brad Steiger:  
 Interesting.
@@ -1349,7 +1373,13 @@ Hello, Art.
 Yes,
 
 [01:42:00] Caller 6:  
-Mr. Steiger. Yes, you mentioned a Mr. Sun Bear.
+Mr. Steiger.
+
+[01:42:01] Brad Steiger:  
+Yes.
+
+[01:42:01] Caller 6:  
+You mentioned a Mr. Sun Bear.
 
 [01:42:04] Brad Steiger:  
 Yes,
@@ -1363,7 +1393,7 @@ That is correct.
 [01:42:08] Caller 6:  
 Who believes that a cycle of civilization is coming to a close.
 
-[01:42:13] Unknown Speaker 4:  
+[01:42:13] Brad Steiger:  
 Mm-hmm.
 
 [01:42:14] Caller 6:  
@@ -1432,8 +1462,11 @@ No problem with the call. My name is Jack. Calling from Philadelphia, Washington
 [01:44:23] Art Bell:  
 Hello, Jack.
 
-[01:44:23] Caller 7 (Jack):  
-Hi, Jack. Mr. Steiger.
+[01:44:23] Brad Steiger:  
+Hi, Jack.
+
+[01:44:24] Caller 7 (Jack):  
+Mr. Steiger.
 
 [01:44:25] Brad Steiger:  
 Yes.
@@ -1441,7 +1474,10 @@ Yes.
 [01:44:25] Caller 7 (Jack):  
 I have. I'm wondering if your familiarity with an author by the name of Brandt, B-R-A-N-D-T, Kyle from Berkeley, California, published The War in Heaven, 1989, his own press called S.R. Press. He, like yourself, has a - an attention toward - addresses the importance of attention in manifestation and how it empowers the manifestation.
 
-[01:44:47] Unknown Speaker 5:  
+[01:44:47] Brad Steiger:  
+Mm-hmm.
+
+[01:44:48] Unknown Speaker 2:  
 Mm-hmm.
 
 [01:44:48] Caller 7 (Jack):  
