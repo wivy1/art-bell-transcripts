@@ -2834,7 +2834,7 @@ How do you want to proceed? Do you want to go back to it, or do you want to make
 Let's briefly comment on what we just heard. I think it's it that the last segment was really compelling.
 
 [02:03:06] Art Bell:  
-Yes,
+Yes.
 
 [02:03:06] Kenny Young:  
 It was the police pursuit, and we do get indications that they have triangulated the object's position as they approach from varying places. That's kind of difficult to do, I guess, if it were a star. You know, there's a saying: it's like if it's too good to be true, it probably is. You know, it's not true.

@@ -1544,7 +1544,7 @@ And you're talking just about an electromagnetic field, right?
 Yes, this is rotation. We're rotating electromagnetic field. We set that environment up. We inject the gas reagent, and then we inject. We have a laser array of twelve high power layers lasers around the core of the field.
 
 [01:13:06] Art Bell:  
-Yes,
+Yes.
 
 [01:13:06] David Anderson:  
 And we use those lasers to excite the reagent to create the amount of energy to open up the field. Once the field is opened up, the power on the lasers is pulled back a little bit. The rotational electromagnetic field becomes a less important component initially. Though the electromagnetic field is important to make sure we have a stable field.

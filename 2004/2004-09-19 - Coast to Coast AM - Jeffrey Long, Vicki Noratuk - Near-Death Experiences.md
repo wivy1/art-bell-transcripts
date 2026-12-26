@@ -1946,7 +1946,7 @@ Highlights would be good.
 Yeah, highlights are good. And understand, Art, this is an incredible thing. Vicki assimilated or understood her entire life during a time when she was in cardiac arrest for exactly 4 minutes.
 
 [02:24:24] Art Bell:  
-Yes,
+Yes.
 
 [02:24:25] Jeffrey Long:  
 That the speed with which people think during these near-death experiences is absolutely astounding. Their ability to process information relative to earthly time is just mind-boggling. And again, that's one of the other components of the evidentiality of near-death experiences. I mean, you just can't do that on Earth.

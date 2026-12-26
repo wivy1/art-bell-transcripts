@@ -1002,7 +1002,7 @@ You can't stop it because it's not human.
 Right, we can't even see it to defend yourself. What do you do?
 
 [01:00:52] Art Bell:  
-Yeah,
+Yeah.
 
 [01:00:52] Deborah Moffitt:  
 And it progressively got worse. I mean, she'd go to bed at night and it would put knives in the pillow. So it got to the point where I'd have to be with her, and we'd go wherever she was going to sit down. We used to have to look before she'd sit so she could sit down safely. The next thing that happened to me was the most amazing thing. All these other things were just torment, but the next thing to me was amazing. It started to write on the mirror with soap.

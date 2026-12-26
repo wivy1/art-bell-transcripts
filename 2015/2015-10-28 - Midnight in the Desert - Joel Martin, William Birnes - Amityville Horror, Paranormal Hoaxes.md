@@ -797,7 +797,7 @@ I do.
 That roll back and forth. He was on one of those because he had an extensive library. I mean, a really extensive library. He was looking for something, and he either fell down or was pushed. That's exactly right. Now there's a version that says he fell down a flight of stairs. Frankly, I don't know that that makes sense given where he lived, but it is more than likely he was pushed rather than he fell. Because Malachi, for all of his brilliance, and he really was, was still a man of the cloth in the sense that he was a deeply religious man.
 
 [01:05:42] Art Bell:  
-Yes,
+Yes.
 
 [01:05:42] Joel Martin:  
 And don't you think?

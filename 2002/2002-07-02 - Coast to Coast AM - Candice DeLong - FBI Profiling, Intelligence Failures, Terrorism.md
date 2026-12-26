@@ -442,7 +442,7 @@ Gotcha.
 Trying to find out if he had checked out any of these four books. We were trying to build the affidavit for the search warrant, getting enough probable cause to go in and search his cabin or arrest him.
 
 [00:55:17] Art Bell:  
-Right,
+Right.
 
 [00:55:17] Candice DeLong:  
 And it would have been very helpful had I been able to find out that yes, Theodore Kaczynski checked out this book, this book, The True Believer, a couple other things from the library in would have been a nice little building block.

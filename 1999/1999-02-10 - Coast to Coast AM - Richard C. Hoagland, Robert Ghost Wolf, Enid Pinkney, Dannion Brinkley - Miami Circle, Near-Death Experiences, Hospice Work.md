@@ -31,7 +31,7 @@ Yeah, I hear you.
 And one of the most tragic and poignant moments of this afternoon was an Indian woman, a Native American woman, who came very great distance and attempted to go to the fence and inveigle the guards to let her in to pray on this site. And she stood in front of about 300 people in the auditorium over at the university when Dr. Carr - Mr. Carr was giving his presentation.
 
 [00:06:04] Art Bell:  
-Yes,
+Yes.
 
 [00:06:05] Richard C. Hoagland:  
 And she cried. She wept in front of all these people because Baumann has put up a double fence. He absolutely will not even let Native Americans or Indigenous peoples from anywhere in the world come and venerate what is a very obviously now sacred site. Why not?

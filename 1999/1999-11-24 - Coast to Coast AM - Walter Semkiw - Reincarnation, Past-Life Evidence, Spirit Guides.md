@@ -1496,7 +1496,7 @@ Oh yes, and they move on.
 Right, and so they make angles, and in the same way that I sort of got into this reincarnation stuff by accident, I got into the astrology stuff by accident. And over the last 20 years or so, I've watched the transits, and they seem to work well. I went and saw James Van Praagh last weekend here in San Francisco, and he was communicating a message from a boy or young man who committed suicide.
 
 [02:09:15] Art Bell:  
-Yes,
+Yes.
 
 [02:09:16] Walter Semkiw:  
 And he was talking to the mother who was still, you know, living. And the deceased son was apologizing that for what he did, and he said that he was with her when she took his ashes out on the water and spread them on the water, and that he saw her reading the note, and that her hands were shaking.
@@ -2285,7 +2285,7 @@ Exactly, that should be a cakewalk with Brett healthy. They are going to go roll
 Oh yeah, I think it's gonna be an ugly game. I think it's gonna be a blowout.
 
 [02:50:35] Art Bell:  
-Yeah,
+Yeah.
 
 [02:50:35] Caller 19 (Dave):  
 But I have a question for you.

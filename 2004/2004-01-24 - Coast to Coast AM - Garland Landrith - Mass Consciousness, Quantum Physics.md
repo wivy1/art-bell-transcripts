@@ -97,7 +97,7 @@ Oh well, I don't know. There's this free will thing, and maybe part of it includ
 Well, the other thing I wanted to get a hold of too was people out there seem to have these weird coincidences that go on in their lives.
 
 [00:13:32] Art Bell:  
-Yeah,
+Yeah.
 
 [00:13:33] Caller 2 (Chris):  
 This one guy this week was talking about how he's planning to go to Gettysburg, and he was sorting mail from New York City, and all of a sudden, his postcard slipped out with the Gettysburg picture on it.

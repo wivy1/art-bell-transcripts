@@ -830,7 +830,7 @@ That's right. Yep. And if you keep doing it, they'll come in and take your equip
 Well, it's about damn time.
 
 [01:15:33] Wayne Green:  
-Yep,
+Yep.
 
 [01:15:33] Art Bell:  
 That's what I have to say about that.
@@ -887,7 +887,7 @@ And to all the old timers who are saying, "It's the end of ham radio. It's the e
 I say that they've been crying that ever since the novice license was introduced, and then when the technician license was introduced, they cried the same thing.
 
 [01:17:56] Art Bell:  
-Yes,
+Yes.
 
 [01:17:56] Wayne Green:  
 And it has never turned out to be that way.
@@ -3563,7 +3563,7 @@ That better?
 Yeah, that's better. So anyway, he was saying it's cooling down.
 
 [03:17:56] Caller 30:  
-Yeah,
+Yeah.
 
 [03:17:57] Art Bell:  
 I know. Rush takes the position that global warming is bunk, but it's not, and he's in a dispute with the top U.S. meteorological person in America and Britain, which just issued a joint statement to the contrary, Rush is taking a political position on a scientific reality.

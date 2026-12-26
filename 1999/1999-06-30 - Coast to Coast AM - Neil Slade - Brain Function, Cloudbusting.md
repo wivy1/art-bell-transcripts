@@ -2203,7 +2203,7 @@ Ah, you may indeed yes.
 For those people.
 
 [02:00:09] Art Bell:  
-Sure,
+Sure.
 
 [02:00:10] Neil Slade:  
 People can order Brain Magic or The Frontal Lobes Supercharge. Canada costs me $2 extra to ship it to them. So if you do order from Canada, it's $14.95 for either of those books. And my address is Neil Slade, P.O. Box 6799, Denver, Colorado 80206. And of course, if you're ordering from the USA, it's $12.95 for either of those books.

@@ -454,7 +454,7 @@ In April '44, he didn't even nobody told him he was the vice president with a ve
 Well, you remember the movie Independence Day, right?
 
 [00:50:45] Budd Hopkins:  
-Yeah,
+Yeah.
 
 [00:50:45] Art Bell:  
 The second half of it I thought was pretty fanciful, but the first half of it I thought was very provocative because the aliens that came down didn't want to make a deal. They didn't want our resources. They didn't want our women. They didn't want anything except for us to be dead, and that that struck me. Now, if that should happen to be the case, and information is being withheld, I don't know how warm and fuzzy I feel about that.
@@ -505,7 +505,7 @@ All right. Well, it sounds like a good group. I'm familiar with everybody. One o
 Well, I also, you know, I think we have to thank the internet for making all of this possible. Because you know, 5 years ago, before people were easily logging on, if you were angry at somebody, you more or less sat home and stewed in your own juice or wrote a letter or something.
 
 [01:00:36] Art Bell:  
-Sure,
+Sure.
 
 [01:00:37] Budd Hopkins:  
 You couldn't make it public to the entire world in you know two seconds. And I think that that has elevated- Well, I've often felt of the internet now as being like a giant newspaper that has 230 million columnists and four reporters, meaning that opinion is central and actual information is a little bit slower to follow behind, especially with a subject like this.

@@ -1304,7 +1304,7 @@ And if you think there's a debate with the right-to-life people right now, you a
 Well, that is quite true.
 
 [01:39:57] Art Bell:  
-Yeah,
+Yeah.
 
 [01:39:57] Ronald Munson:  
 But notice that you have many more people than just right to life people who are against that. You have, I think, very anyone who is reasonable is not going to favor that. But on the genetic front, we do at least have the advantage of learning from animals. And then after that, if we think we've got it right, we can certainly try to cure diseases. We can even try to enhance people. And if we get it wrong, if it doesn't work. Yes, it is a disaster, but it's not a disaster on a regional, worldwide scale.

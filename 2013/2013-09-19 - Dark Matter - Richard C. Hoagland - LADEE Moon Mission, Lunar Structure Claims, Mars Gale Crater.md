@@ -669,7 +669,7 @@ Yeah, this is number two, and it's a dome. It's a dome on the moon.
 Okay, it's a part of a dome. All right, you see how there's kind of like a geometry? It comes up from the horizon and goes down like a cone.
 
 [00:40:14] Art Bell:  
-Yes,
+Yes.
 
 [00:40:15] Richard C. Hoagland:  
 That's because of the light scattering characteristics of glass and sunlight when the sun is below the horizon.

@@ -1440,7 +1440,7 @@ All right. Well, this year it's number eighty-seven.
 Number eighty-seven. And could I say something else? I was listening to one of your callers while I was hanging on the phone here, and he's talking about your smoking.
 
 [01:40:37] Art Bell:  
-Yes,
+Yes.
 
 [01:40:38] Caller 35 (Bud):  
 You're down to four cigarettes a day.

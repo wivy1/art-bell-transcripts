@@ -2004,7 +2004,7 @@ That sounds like an awful lot of fun.
 We have a subsystem that is an obstacle computer system, and it looks at all the data and decides what obstacles are there, whether or not they're part of the landscape, or whether or not they're capable of movement, whether or not they're animal or human, and you know just what kind of obstacle they are, and therefore what behaviors that kind of obstacle has.
 
 [01:30:14] Art Bell:  
-Right,
+Right.
 
 [01:30:15] Ron Fink:  
 And the obstacle computer has a very advanced learning algorithm built into it. So when it gains experience with a certain kind of obstacle, it now recognizes that obstacle better, and it recognizes how it will behave better, and so it can actually anticipate the behavior of other objects so that it can make plans ahead of time about how to avoid the obstacle.

@@ -1334,7 +1334,7 @@ You bet.
 And they did that. They probably got about 30 or 40 of those. They used in the evidence, and that's I believe still under litigation in the northeast, as a trade secrets violation, and that's not an uncommon practice. It's an illegal practice, and of course, that's what we're trying to avoid. Is encourage people to use the legal and the ethical ways of getting the information, which is already there. I mean, we're such a porous society. We talked about our porous borders earlier.
 
 [01:47:35] Art Bell:  
-Yes,
+Yes.
 
 [01:47:36] John A. Nolan:  
 People talk far too much, far more than what they need to talk about.
@@ -1838,7 +1838,7 @@ Right.
 And it had about 1,200 people working at this facility before the wall came down, and the former Soviet Union became less and less economically viable. Since time, you would expect that one of those outlying waystations would have fallen into disrepute and disrepair.
 
 [02:33:10] Art Bell:  
-Certainly,
+Certainly.
 
 [02:33:10] John A. Nolan:  
 And disuse. My understanding is that now they've got almost 2,000 people working there. That the equipment that they're using is designed to intercept business and technological traffic as opposed to governmental traffic, and that it's possible to now buy the results of those intercepts internationally.

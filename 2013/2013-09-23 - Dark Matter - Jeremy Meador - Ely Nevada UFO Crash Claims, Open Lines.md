@@ -587,7 +587,7 @@ Oh, oh, do you now?
 And I have pictures of magnets, the magnets sticking to it, and I'd like to tell you I brought these strange samples to several between five and seven geologists.
 
 [01:02:23] Art Bell:  
-Yes,
+Yes.
 
 [01:02:23] Jeremy Meador:  
 And a lot of them worked at the mines in the area, and none of them could tell me what these are.

@@ -1730,7 +1730,7 @@ Well, it's one of the ones that keeps going a little further each time. It's lik
 Okay, so go back a hundred years to when I was doing this Treasure Hunt show, and the lady fainted, and I didn't know whether she died or not. And I was wondering in my mind at about 20,000 miles a second whether it was good that she did or bad that she did. I mean, do we show it or do we cut away from it or whatever, and then move forward to where they're actually, you know, is the mode of a show that's pushing its contestants to the point where their life is at risk?
 
 [01:48:52] Art Bell:  
-Yeah,
+Yeah.
 
 [01:48:52] Chuck Barris:  
 Is that on purpose? Is that something that the networks are sophisticatedly trying to do? I don't know, but in my little opinion, it is.

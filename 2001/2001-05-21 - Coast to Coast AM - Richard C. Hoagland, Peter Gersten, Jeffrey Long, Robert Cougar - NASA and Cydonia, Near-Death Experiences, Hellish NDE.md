@@ -647,7 +647,7 @@ All right. Let's see. There's oh, Richard. You have not yet commented on this in
 Incredible story. As you know, we've all been looking at this and with holding our breath, and I've got to take my hat off to Linda. Linda has done an extraordinary, investigative reporter's job of nailing down the National Geographic and confirming that the oceanographer Paulina Zelitsky is real.
 
 [00:38:28] Art Bell:  
-Yes,
+Yes.
 
 [00:38:28] Richard C. Hoagland:  
 That there is that she's well known to the Geographic. There is a pending deal between the Cuban government and this oceanographic firm, ADC, and the Geographic to go and look at this stuff this summer. That's real, and then things get really bizarre because I've been talking to one of our geologists, Ron Nicks, about the geology of a city sitting on a plateau in the midst of white sands, half a mile down, and he tells me this is impossible by any conventional geology.

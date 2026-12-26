@@ -2475,7 +2475,7 @@ Awesome.
 Okay. Thanks, Scott. I'm that way, Tish. I if something is you know I live a I'm a real A type personality, and if I get stressed, I cannot sleep, and I can take strong sleeping pills.
 
 [02:14:19] Tish Owen:  
-Right,
+Right.
 
 [02:14:19] Art Bell:  
 I can take some combination of stuff, everything to put you to sleep. And trust me, my mind will not let me sleep. It absolutely, it just the medications don't make a damn bit of difference.

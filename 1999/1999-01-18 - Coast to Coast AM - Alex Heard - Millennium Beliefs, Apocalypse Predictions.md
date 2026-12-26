@@ -1400,7 +1400,7 @@ Yeah, that's right.
 Yeah, I mean, you know, that assignment was made. He was he'd been writing for the magazine a long time. He's one of the best writers there, and he was really going to go over there, obviously with nothing in mind like that. He was just going to try to write about the fact that Everest these days is overcrowded and overworked, and there are just too many people up there.
 
 [01:06:15] Art Bell:  
-Right,
+Right.
 
 [01:06:16] Alex Heard:  
 And that was the year where you know it really came home to roost for people, and you know of course there are other years where equally bad things happen. That just happened to be the year where everybody really paid attention to it, and a lot of that is because of you know the coincidence that a great writer was up there when it happened. There aren't many people who can write and report like he can, and also have the physical ability and skill to just be there-it's incredibly difficult. So it was something, and it just like he indicated to you, it had a serious effect on him. And there, I think you know there have been controversies about it. There are people who think Krakauer should have been criticized more for his conduct up there. I tend not to really feel that way, but I guess I'm biased.
@@ -1661,7 +1661,7 @@ You know, now it seems to me we got into this at the Times. There, there's a lot
 They claim ginkgo biloba, isn't it?
 
 [01:26:00] Alex Heard:  
-Right,
+Right.
 
 [01:26:00] Art Bell:  
 Makes you brighter. They claim that. What's the new sex drug? Viagra.
@@ -2009,7 +2009,7 @@ Let's say that you were an inventor, and you did invent something that would all
 I can imagine that, but let me suggest one other thing based on something I reported on one time. There was an inventor from Japan named Nakamats, right about the time of the end of the Gulf War. He came to Maryland, and he claimed that he had invented a motor that ran on water called the Enerex.
 
 [01:39:41] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [01:39:43] Alex Heard:  
 And he was hosted by Bob and Zoh Hieronimus, who you may have heard of, they are they do a radio show. They're based near Baltimore.
@@ -2210,7 +2210,7 @@ Oh, what a shame! What a shame! What a shame! Halfway through the show, he sudde
 Well, I just think they're a little too grumpy, and they obviously now those guys. Those guys also produce a lot of decent work because sometimes there are hoaxes and there are things that people are doing to try to defraud people.
 
 [01:52:19] Art Bell:  
-Sure,
+Sure.
 
 [01:52:19] Alex Heard:  
 And those need to be pointed out. And you know, on your end of things, I think it's important to try to sift through some of these claims and be aware when that's going on, if at all possible, because you know, in a free market of ideas, if where anything goes, that's fine. But there is room for ripoffs, and I found that I felt that when I was looking into free energy, that Stanley Meyer person I mentioned earlier.

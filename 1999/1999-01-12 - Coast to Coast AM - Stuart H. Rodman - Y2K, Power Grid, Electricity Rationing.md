@@ -1043,7 +1043,7 @@ Correct.
 Now, maybe here's where we had to stop for a second, Stuart. And I should ask you what you know about the grid itself. It's actually the power grid is a really, really mysterious thing. I would assume the mission of the grid would be to sort of be a widely interconnected net in which, if one little segment fails, other areas can rush in and fill the gap temporarily until whatever it is comes back up.
 
 [00:57:57] Stuart H. Rodman:  
-Yes,
+Yes.
 
 [00:57:57] Art Bell:  
 That would seem to me to be the intent.
@@ -2468,7 +2468,7 @@ Oh, no?
 Yeah, and she shops at the Oriental markets, the food stores.
 
 [02:20:21] Art Bell:  
-Yep,
+Yep.
 
 [02:20:21] Caller 15 (Dave):  
 And you can buy food in bulk there.

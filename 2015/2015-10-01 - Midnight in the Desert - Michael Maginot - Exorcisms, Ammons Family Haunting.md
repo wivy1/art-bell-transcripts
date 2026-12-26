@@ -403,7 +403,7 @@ Well, sure, yeah. I can imagine, only imagine, a family doctor in his office see
 Yeah. I think the girl went with the mother and grandmother. You know, and they followed the ambulance. The child protective servant agent also went over there. Now, when they got to the emergency room, it's the youngest boy. It was going berserk, and so it took like five guys to hold him down. They try to restrain him and all that, and I think they ended up finally sedating him. You know, and they kept him overnight for observation.
 
 [00:54:56] Art Bell:  
-Sure,
+Sure.
 
 [00:54:56] Michael Maginot:  
 And so it would be the next morning. The family would come back-the grandmother, mother, and also the girl would also come back. And in the morning, again, he the one boy was kind of always talking about this boy, his friend. Now he would see this boy in the closet at their home that would talk to him about what it's like to die, what it's like to be killed, and so, and then all of a sudden he'll start growling, and then again you know you go uncontrollable, and then it take again like five guys to try to hold them down, and then they'll try to strap them into the bed, and you know into the gurney and all that, and you know and sedate them. Then it jumped. Then why? Then it kind of jumped to the other boy in the other observation room.

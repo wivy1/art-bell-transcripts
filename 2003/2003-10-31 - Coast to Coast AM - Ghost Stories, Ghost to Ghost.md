@@ -1990,7 +1990,7 @@ I was and omitted you. I'm sorry. And you had a sort of a. We hadn't finished. Y
 Well, she had appeared to me, and then I had approached her, taking a step or two forward, and then she poofed, vanished, and then I had a very sharp pain in my left eye. I went back to bed. Subsequent to that, years had gone by, and the early '60s, I had developed an eye problem. I had to get glasses, so I went to the ophthalmologist, and he was examining my eyes, and he noticed that I had a strange geometric mark in my left pupil. He had never seen anything quite like that in a child before, so he had asked me, you know, how I got that, and of course, I was somewhat hesitant to relate anything as to the details of that whole, you know, incident. But it turns out that 50 years later, I still have the mark of this particular ghost as evidenced in my pupil in the form of a triangle. I had LASIK surgery about four years ago, and once again I was examined by an ophthalmologist, and they were scrutinizing the triangle on my left pupil, wanting to know what it was.
 
 [02:00:56] Art Bell:  
-Sure,
+Sure.
 
 [02:00:57] Caller 17 (Rob):  
 But that's it. You know, basically, I don't dwell on the thing. But for some reason, when she exited her dimension, she apparently went through my eye and left a mark.

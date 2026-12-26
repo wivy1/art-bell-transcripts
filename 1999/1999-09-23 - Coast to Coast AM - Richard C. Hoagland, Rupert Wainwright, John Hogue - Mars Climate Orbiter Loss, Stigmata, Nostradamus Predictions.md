@@ -138,7 +138,7 @@ Right, so I've got that here.
 And they had predicted, which I find absolutely impossible. It's like something commanded that spacecraft to make a sharp turn, so that the thrust, instead of being straight back, was at an angle, driving them deeper into the atmosphere.
 
 [00:15:25] Art Bell:  
-Yeah,
+Yeah.
 
 [00:15:25] Richard C. Hoagland:  
 That looks like a deliberate sabotage or a deliberate program, but not an error. The reason is that these computer programs are checked multiple times against the ground computer.

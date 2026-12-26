@@ -1858,7 +1858,7 @@ You did. Oh, all right. Anyway, go ahead.
 Sure. There was the main question that you have about you know your guests and about the divine inspiration. Yes. For the Bible, I think it's it really is the basic question about any of the sacred texts that we find, and to answer the question, from my opinion, I think it's fair to take a sort of pragmatic view of it and simply state the truth as we can and at least evidently prove, which is that that men wrote the Bible. That. Can't prove that it came from anywhere but man's mind.
 
 [03:37:33] Art Bell:  
-Right,
+Right.
 
 [03:37:33] Caller 5 (Robert):  
 And given that, it kind of can allow another view of the text of the Bible, because it can be seen as an expression of the mind, in an attempt to explain itself. To look for another explanation besides that is is really to move into imagination, in one way or another. You know, that's not to say that there may not be other forms of existence. You know, on like a spiritual plane, but I know that that when I write something down, it's really no no different than when whoever was James was.

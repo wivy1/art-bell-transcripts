@@ -230,7 +230,7 @@ Mm-hmm.
 So by the time you get down to you know a mile or so for the deepest you know gold or diamond mines, the temperature is in the like 110, 120 degrees. So they're assuming that if you have geothermal, which would be areothermal, using the right Mars nomenclature, energy sources under the Mars underground.
 
 [00:07:35] Art Bell:  
-Yes,
+Yes.
 
 [00:07:35] Richard C. Hoagland:  
 You would obviously get warmer and warmer soil as you go closer and closer to the core, and at some modest depth, you know, a mile or two, you may have enough temperature geothermal heat coming up to melt the ice, so it would be liquid water, and they're basically speculating that there would be there they might be microbes in those underground pools, but that's again arm waving, because you've got to explain the distribution of water under the current conditions.

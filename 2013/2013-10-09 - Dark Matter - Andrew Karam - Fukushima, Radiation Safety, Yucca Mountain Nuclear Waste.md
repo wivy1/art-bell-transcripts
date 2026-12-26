@@ -664,7 +664,7 @@ I know they never tested it with a woman kicking it with the high heels.
 Oh yeah, I've fallen afoul with that a couple times and the pointed toes too.
 
 [01:10:47] Art Bell:  
-Yeah,
+Yeah.
 
 [01:10:48] Andrew Karam:  
 But they did test them with shaped charges. So hopefully that would be a little bit worse.

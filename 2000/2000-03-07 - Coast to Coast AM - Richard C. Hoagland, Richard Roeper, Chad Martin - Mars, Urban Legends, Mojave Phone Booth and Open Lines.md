@@ -2959,7 +2959,7 @@ That is totally weird.
 Yeah, but it's kind of in a weird kind of way. Interesting. I mean.
 
 [02:50:14] Caller 13 (Will):  
-Oh yeah,
+Oh yeah.
 
 [02:50:15] Art Bell:  
 The psychology of both sides. You know, the guy would certainly sit out there in the middle of the desert. You got to really wonder about him.

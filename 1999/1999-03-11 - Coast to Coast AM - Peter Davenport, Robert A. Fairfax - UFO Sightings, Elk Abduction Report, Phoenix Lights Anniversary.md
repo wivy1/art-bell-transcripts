@@ -1156,7 +1156,7 @@ Sure. These young gals were still up, even though they have school or work tomor
 Oh yes, it does that to you.
 
 [01:17:59] Peter Davenport:  
-Yep,
+Yep.
 
 [01:17:59] Art Bell:  
 It does that to you, and you know, a strange. When you have a sighting like that, Peter, actually, when it's occurring, you're kind of in what I would describe as a state of shock, and then you slowly come out of it, and then you start talking about it, sort of reassuring each other about what you just saw.

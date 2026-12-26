@@ -1166,7 +1166,7 @@ I wonder if they might be talking to us, in effect, messaging us about this beca
 Well, I wouldn't be surprised if that that has something to do with the timing, because what we found there's a there is a history of crop circles or crop glyphs appearing in response to human consciousness. For example, in 1991, just outside of the university in Cambridge, England, where Benoit Mandelbrot developed the equations for what we call the Mandelbrot set and the fractal graphics, and the wheat field just outside of his window, was the one time that a glyph occurred, and it was undoubtedly the Mandelbrot set glyph. And researchers had been in the office the night before, saying, you know, this crop circle phenomenon is interesting, but we can't get our hands around it. If just once we could get a glyph that we could validate mathematically, then we'd have something to talk about. The next morning, the Mandelbrot set is outside the window. I was with Colin Andrews in 1994 in Salisbury at the crop circle conference. We were looking at glyphs from a very ancient Egyptian temple in the Abydos Seti complex. I know you've been there before.
 
 [01:12:49] Art Bell:  
-Yes,
+Yes.
 
 [01:12:49] Gregg Braden:  
 It's called the Flower of Life.
@@ -1250,7 +1250,7 @@ Well, I guess if it were universally realized, we could begin making some, you k
 Well, I don't. I certainly don't suggest we're doing it consciously. What I believe is because we have lost our the memory of the capabilities that live within each of us, within every man, woman, and child that's ever walked this earth, there is an internal technology. Religions were built around it, although it's not a religious process. Because we've lost that awareness, that the technologies are running rampant, or the chaos is the result of those unrealized potentials. Well, before the evening's over, I'll share with you case histories and global studies that have been done when many people amass in communities and on the global level, coordinated through the worldwide web.
 
 [01:23:02] Art Bell:  
-Yes,
+Yes.
 
 [01:23:02] Gregg Braden:  
 And the effects that we're seeing. I know you've done some of this work on your program as well.

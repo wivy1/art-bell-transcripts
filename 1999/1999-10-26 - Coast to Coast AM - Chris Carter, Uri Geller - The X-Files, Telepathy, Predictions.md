@@ -613,7 +613,7 @@ You stopped an escalator. If you can do those kinds of things to those kinds of 
 Okay, I believe that you definitely can influence another mind. I would like to influence another mind positively, but when I was younger, and very naive and gullible, I went along with what I was asked to do. I can tell you to all our listeners. I mean, next time you're in a supermarket, standing in a line, or you're flying in an aeroplane, or you're in a bus, focus your eyes on the back of someone's head.
 
 [01:00:45] Art Bell:  
-Yes,
+Yes.
 
 [01:00:45] Uri Geller:  
 And say to them in your heart, in your mind, say to them, turn around, turn around, turn around. I can almost guarantee to you that eight out of ten times that person will turn around and look at you. Now, we-this is my theory. I have absolutely no scientific explanation to it, but I know that we emit some kind of a frequency or a wave or a vibration from our brain.
@@ -1219,7 +1219,7 @@ Actually, just a few days ago, and I'm sorry that the Mets didn't ask me to help
 I've got a story here from the BBC News, April 29, and it says Glenn Hoddle is to sue Uri Geller over his claims in a Sunday newspaper that the England coach visited him at his home to seek his help. Uri Geller's article claimed the meeting took place at his Berkshire mansion a couple of years ago.
 
 [01:40:03] Uri Geller:  
-Yes,
+Yes.
 
 [01:40:03] Art Bell:  
 And so he was going to sue you. He was at that point seeking legal advice. Did he sue you?
@@ -2044,7 +2044,7 @@ It is a staggering conclusion.
 That's really nice to have happen. I've had some people write newspaper articles about me, and when I expected to be slaughtered, instead it went the other way.
 
 [02:31:29] Uri Geller:  
-Yeah,
+Yeah.
 
 [02:31:30] Art Bell:  
 There's a new one up there on my website tonight. As a matter of fact, or last night, I think. Really, a nice guy who I don't even know who wrote a wonderful article about me. Well, look your book. What does this book tell you? You said it will help keep you healthy. Is it like a kind of a one on one of how your mind can affect your body?

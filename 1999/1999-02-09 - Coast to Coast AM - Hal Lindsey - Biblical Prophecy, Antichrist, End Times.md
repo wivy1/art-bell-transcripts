@@ -689,7 +689,7 @@ It's the quickening.
 You- Exactly. You get the birth pangs in the abdomen that increase in frequency and intensity. And the things he said that would all come together in concert with each other. In other words, if they were not all coming up in the same time frame, it wouldn't be significant. But he said that there would be religious deception. There would be wars and rumors of wars. That's his way of saying hot wars and cold wars. He said there would be ethnic group rising against ethnic group, nation against nation, and then he said there will be great earthquakes in various places. He said there will be famine, there will be plagues, there will be global weather pattern changes with superstorms. Now, if you look at what's happening right now, even Hollywood is cashing in on this because some of the most successful box office attractions are the disaster movies.
 
 [00:52:55] Art Bell:  
-I know,
+I know.
 
 [00:52:55] Hal Lindsey:  
 And they're keying in on this. But you know, I've got statistics in my latest book, Planet Earth: The Final Chapter. I've got statistics which absolutely show and prove that each one of these things he predicted is increasing in frequency and intensity, in a level unparalleled.

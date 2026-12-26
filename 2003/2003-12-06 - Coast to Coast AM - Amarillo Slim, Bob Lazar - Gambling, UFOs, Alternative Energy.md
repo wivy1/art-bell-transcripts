@@ -365,7 +365,7 @@ Listen, I've been watching these poker tournaments, and, yeah, man, Amarillo, to
 Well, let me tell you, years ago, I was a guinea pig for a thing that they wanted to do, and originally I turned it down. Then a friend of mine got me to go ahead and do it. They put some monitors on me, like they strapped on those astronauts.
 
 [00:26:53] Art Bell:  
-Yeah,
+Yeah.
 
 [00:26:54] Amarillo Slim:  
 And they wanted to show why under duress I didn't show any emotion.

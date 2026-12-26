@@ -903,7 +903,7 @@ I think that it's because it makes a greater impression on us. I think that's th
 That's true.
 
 [00:44:36] Caller 18 (Catherine):  
-Yeah,
+Yeah.
 
 [00:44:36] Art Bell:  
 That's true. I've been doing a lot of dreaming lately.
@@ -1044,7 +1044,7 @@ Well. Yeah, I've got my baby up there. I don't know. We'll see.
 Okay. I just have a quick one. I just want to say I predict that the Reverend Billy Graham will die of probably of natural causes.
 
 [00:53:22] Art Bell:  
-Right,
+Right.
 
 [00:53:24] Caller 21 (Albert):  
 And that's it.

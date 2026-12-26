@@ -786,7 +786,7 @@ I don't know. Maybe we ought to have people call in from West Virginia and find 
 Well, that's pretty scary if it's true.
 
 [00:53:24] Caller 5 (Eric):  
-Yeah,
+Yeah.
 
 [00:53:24] Art Bell:  
 But it sounds like it's a rumor.

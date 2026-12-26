@@ -935,7 +935,7 @@ And will get greater as technology. So then, what chance? Being brutally honest,
 Well, the other thing that humans have besides all this negative, destructive stuff is we have the desire to survive.
 
 [02:08:55] Art Bell:  
-Yes,
+Yes.
 
 [02:08:56] Jeanne Cavelos:  
 And that has helped us beat out all the other animals on this planet, and to take it over and dominate it the way we have, and so I kind of have some faith in our desire to survive, to keep us from doing this stuff, to keep us from doing anything that would destroy everyone. Of course, at this point it only takes a couple of people.

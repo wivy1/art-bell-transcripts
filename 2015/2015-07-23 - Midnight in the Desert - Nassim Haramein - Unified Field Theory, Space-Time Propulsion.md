@@ -180,7 +180,7 @@ God, I absolutely love that song. I just love it so. You heard more of it than u
 Yeah, I've published multiple papers in physics. Some of them are very controversial, describing the nucleus of an atom as a mini black hole. But the latest one making a prediction of actually exactly the radius and the mass of that mini black hole. We call the nucleus of an atom or the proton.
 
 [00:34:45] Art Bell:  
-Yes,
+Yes.
 
 [00:34:45] Nassim Haramein:  
 And as well predicting how that black hole would behave in terms of its strength in gravity, attracting other little protons and proving that that force is exactly what's holding the nucleus together, not the typical strong force described in quantum mechanics.

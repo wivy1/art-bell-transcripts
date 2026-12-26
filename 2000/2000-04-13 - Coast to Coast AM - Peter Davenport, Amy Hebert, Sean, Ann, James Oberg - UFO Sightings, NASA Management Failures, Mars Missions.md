@@ -1349,7 +1349,7 @@ Good.
 As you do every night, they as you're looking back down behind you, the shuttle is orbiting and it's pointing its belly forward or its tail forward and it's in a completely random orientation in orbit. And the you look backward because that's where the lightning is. Some as you go around the Earth, you come up into sunlight and the sun is now all around the shuttle.
 
 [01:47:32] Art Bell:  
-Right,
+Right.
 
 [01:47:33] James Oberg:  
 But you don't see it because there's no air and occasionally you might see a slight glow in the corner of the camera because a piece of the shuttle is reflecting bright sunlight.

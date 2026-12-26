@@ -1559,7 +1559,7 @@ All right, you're kind of losing me. In other words, we walk around on Earth. We
 What is holding our feet to the Earth, and why you're sitting in your chair right now rather than being flung into outer space?
 
 [02:01:23] Art Bell:  
-Yes,
+Yes.
 
 [02:01:23] Michio Kaku:  
 Is because the Earth warps the space around you, and as a consequence, just like a marble going toward a rock that depresses a bedsheet, you are going toward the Earth. So it's an illusion. It's an optical illusion that there is a force called gravity that is pulling you. It's really space that's pushing you. There's really no pull of gravity. There's the push of space. Space itself is pushing you down on your chair.

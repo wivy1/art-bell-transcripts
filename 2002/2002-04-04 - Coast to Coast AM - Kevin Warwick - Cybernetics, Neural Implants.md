@@ -1235,7 +1235,7 @@ Now, do we know for a fact? We know so little about nerves. Do we know for a fac
 Ah, well, that's the thing, because as well as the movement, which is down from the brain to the fingers, you've got the route back as well. The touch and pain, all of those sensations, they're being delivered back up to the brain.
 
 [01:29:09] Art Bell:  
-Yes,
+Yes.
 
 [01:29:09] Kevin Warwick:  
 And then there are some other nerves knocking around that nobody really knows what they're doing, whether it's sort of evolution and they were there for some other purpose or something, but yeah, I mean what we want to do is tap into some of the sensory nerves, which are normally which we hope we've got, we hope we've got some. We're finding that out at the moment, but instead of use them for touch for feel, is to feed down ultrasonic signals. We have a bunch of robots that use ultrasonics, which is a bit like a bat senses the world, high frequency sound. Humans don't have that sense, but we want to feed down onto the nerves the output from those sensors, so to try to give me an alternative sense directly to my brain, and that's where we'll really be looking at the point you're making there. You know, can we feed in different information directly to the brain and get the brain to hopefully make sense of it, make use of it?

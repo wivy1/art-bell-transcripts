@@ -1985,7 +1985,7 @@ But unfortunately, we don't get your last hour.
 Well, they do a morning show there.
 
 [02:17:35] Caller 20 (Keith):  
-Yeah,
+Yeah.
 
 [02:17:35] Art Bell:  
 And it's morning.

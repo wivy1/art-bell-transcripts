@@ -1669,7 +1669,7 @@ This is perhaps totally irrelevant, or maybe it's not irrelevant. But you know, 
 Well, the TV it could have been a beat frequency, a reflection of something else in the room that allowed you to do that. I'm not sure. But the rods, birds can see rods. Sometimes you'll take a picture of a bird. I'm an avid bird watcher, and sometimes a bird will just look at something in the sky.
 
 [01:39:49] Art Bell:  
-Yeah,
+Yeah.
 
 [01:39:49] Edward A. Dames:  
 You swing your binoculars, and there's nothing there, and it will track it, and then go back to doing whatever it's doing.

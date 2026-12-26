@@ -1523,7 +1523,7 @@ Right.
 And does an excellent job of taking a real human face. In one case, she used her own. In another case, she used a face that was based on the face on Mars. But in each case, when viewed from, say, the MGS perspective with that kind of lighting, you can't recognize it anymore as a face. It's when you're looking at a face at too oblique an angle with very bad lighting and all shadows on the side that's visible to you. It's a bit like looking at a human face illuminated by a flashlight under the chin.
 
 [02:06:32] Art Bell:  
-Yeah,
+Yeah.
 
 [02:06:32] Tom Van Flandern:  
 Distorted and weird.

@@ -667,7 +667,7 @@ But the amateurs, people like Alan Hale, who although he is a trained astronomer
 And yet, in the world of astronomy, after Alan Hale, I interviewed Alan. He's a great guy.
 
 [01:11:51] H. Paul Shuch:  
-Yes,
+Yes.
 
 [01:11:51] Art Bell:  
 Discovered this comet. It was the biggest astronomical news, you know, for quite a period of time.
@@ -784,7 +784,7 @@ That's right.
 So I really don't think we're going to be seeing any official transmission. On the other hand, the technology is already out of the bag. Anybody who seriously wants to transmit to the stars can do so.
 
 [01:20:15] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:20:16] H. Paul Shuch:  
 It's really hard to stop them. It's impossible even to detect it. If I beam energy straight up, if I'm doing amateur moonbounces, if I'm bouncing my microwave signals off the moon at 1296 megahertz, my energy is going up and it's carefully focused to hit the moon. Unless the FCC happens to have a monitoring station on the moon, how can they know?

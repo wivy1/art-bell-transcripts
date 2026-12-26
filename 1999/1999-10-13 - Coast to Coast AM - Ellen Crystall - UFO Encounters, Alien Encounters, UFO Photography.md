@@ -2868,7 +2868,7 @@ Yes.
 I had sat there on my front porch in Virginia City.
 
 [03:31:30] Art Bell:  
-Right,
+Right.
 
 [03:31:30] Caller 12:  
 And saw things from the Naval Air Base in Fallon, and I saw them go from Fallon to Lake Tahoe and down.

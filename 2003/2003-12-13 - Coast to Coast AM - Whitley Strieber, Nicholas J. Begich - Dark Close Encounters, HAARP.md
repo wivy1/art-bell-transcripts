@@ -743,7 +743,7 @@ That's an awful lot of detail, Doctor.
 Oh yeah, but they've been saying that you can't do this. Well, in fact, you can, and the next thing you can do is you can increase the power, and this is what we can look forward to in the next phase of HAARP, is to be able to increase the power sufficiently to disrupt the controls of those objects coming in. In other words, to disrupt their computer by what's called an EMP or an electromagnetic pulse, a surge of energy that overrides those circuits. The thing about it is, HAARP isn't a precision kind of weapon where you can target like one object. You're going to hit the whole mass of everything within that area, including civilian planes and so on. Which you know, in a nuclear attack, I mean, the military has to make tough decisions.
 
 [01:19:17] Art Bell:  
-Yeah,
+Yeah.
 
 [01:19:18] Nick Begich:  
 Those are some of the tough decisions that someone one day may have to make.

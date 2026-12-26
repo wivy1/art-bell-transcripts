@@ -624,7 +624,7 @@ I understand, and I can see how the control could easily be done on that. Wow! A
 Yeah, we often get into trouble when we try and improve nature. Wilhelm Reich was very interested in cloud busting and affecting storms.
 
 [01:27:48] Art Bell:  
-Yes,
+Yes.
 
 [01:27:49] Russell Targ:  
 I don't have personal experience with that. A lot of 19th-century levitation that was going on, and that has not been very forthcoming in the laboratory. In my experience, our perceptual capabilities are almost limitless. It would be hard. There are a lot of ways to screw up an experiment so it doesn't work by doing it improperly.
@@ -1019,7 +1019,7 @@ A creative force.
 And that yes, the creative force, and that's the experience. Now, the belief would be the belief in Judaism or Christianity or Kabbalah or some other, or Buddhism, or some other path, and that that belief is a kind of sacramental software. It's a software package that allows us to connect to something beyond ourselves, but we really have that capability within ourselves. And all the holy wars are fought between religious groups over software.
 
 [02:07:59] Art Bell:  
-Of course,
+Of course.
 
 [02:08:00] Russell Targ:  
 It's over what path shall I follow, and it's a path to achieve that experience, that connection to God, that connection to something beyond yourself.

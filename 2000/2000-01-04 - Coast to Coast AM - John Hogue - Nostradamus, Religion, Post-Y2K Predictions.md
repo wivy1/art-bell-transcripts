@@ -952,7 +952,7 @@ And what is still yet to come, which is with the weather and all of that. The th
 It really is.
 
 [01:33:14] John Hogue:  
-Yeah,
+Yeah.
 
 [01:33:14] Art Bell:  
 It really is.

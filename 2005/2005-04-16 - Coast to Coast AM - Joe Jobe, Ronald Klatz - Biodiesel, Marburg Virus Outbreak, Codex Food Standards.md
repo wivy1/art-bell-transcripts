@@ -1167,7 +1167,7 @@ Well, you can get it from placenta. You can differentiate the cells in the labor
 Okay, that's what I was after.
 
 [01:46:58] Ronald Klatz:  
-Yeah,
+Yeah.
 
 [01:46:59] Art Bell:  
 Differentiating. In other words, you actually can pull out, and I can only wonder how that's done. How do you differentiate these cells?

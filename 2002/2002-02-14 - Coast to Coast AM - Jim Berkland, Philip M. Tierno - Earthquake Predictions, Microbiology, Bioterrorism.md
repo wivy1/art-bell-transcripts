@@ -493,7 +493,7 @@ That doesn't sound real good at all.
 No. And I do want to make sure that people know just exactly where I stand on this. I don't. I'm not nearly as concerned about a big one here in the next month as I was prior to the Loma Prieta quake. Before Loma Prieta, we had instead of 20 missing dogs, we had 58, which was one of the all-time highs, and the end the all-time high of missing cats. Also, we had unusual, rare whales beaching themselves at Santa Cruz and Ocean Beach.
 
 [00:35:28] Art Bell:  
-Yes,
+Yes.
 
 [00:35:29] Jim Berkland:  
 And we had a waterfall that had been just trickling begin to flow in high volume. We had banana slugs and newts crawling through the woods. They said they could hardly avoid them. We had homing pigeons that couldn't find their way home. We had seagulls flying miles inland, and this one here. There were a number. One doctor said all ten of his multiple sclerosis patients deteriorated rapidly just before Loma Prieta, and right after Loma Prieta, they got back to where they were before. And I have a very good friend. The same thing happened to her, and we didn't put it together until this doctor called me. And that made eleven out of eleven. And when you have MS, your nervous system, your body attacks the insulation, and so you are very susceptible to stray electronic radiation.

@@ -238,7 +238,7 @@ Ah.
 SOHO, the satellite they've got monitoring our sun right now.
 
 [00:27:03] Caller 3 (Greg):  
-Yeah,
+Yeah.
 
 [00:27:03] Art Bell:  
 Has been on and off and on and off, fixed and broken, fixed and broken, fixed and broken, and if we had something out there, I see exactly what you're saying. That would, if you put it out at the right distance, it would literally shade the entire Earth or filter out whatever you want to filter out.

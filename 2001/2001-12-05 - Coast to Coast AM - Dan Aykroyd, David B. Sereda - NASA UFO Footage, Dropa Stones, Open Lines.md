@@ -700,7 +700,7 @@ Why not? Give it a try. Listen, I did a program. It was very arduous. I had a nu
 Well, working with Miss Shawn Mussel on the Native Elder Video Library Archives, which is how Dan and I met. Basically, the idea of the project is that Native Elders transmitted most of their spiritual knowledge in oral teachings. They didn't really write things down, and today there are very few elders alive who really have kept an accurate record of ancient teachings. Right, and a lot of the very sacred elders are passing away, and a lot of the younger generations are getting so distracted by the modern world and a lot of the difficulties of modern life. They're not spending the quality time they used to spend with their elders.
 
 [00:58:24] Art Bell:  
-Yes,
+Yes.
 
 [00:58:24] David B. Sereda:  
 And the idea of her project is to video archive the elders' words and oral teachings at great length, not like a normal documentary film, but at great length, and preserve them in a video library so that future generations can learn from them of all nationalities.

@@ -2201,7 +2201,7 @@ It sure is. We're talking with Mark McLaughlin about energy. Very, very interest
 The big picture is nuclear power is uneconomical, which should make you feel good because we're talking about money. If you take into consideration the construction of the plant, right, the operation of the plant, no, not that big of a deal. But then you get into the decommissioning of the plant and the long-term storage of high radioactive waste.
 
 [02:16:36] Art Bell:  
-Right,
+Right.
 
 [02:16:36] Mark McLaughlin:  
 And it's a dead end. Fact is, the best part about it is it doesn't emit greenhouse gases, but it emits a lot of other things. You know, there's another little side to that. Though, first of all, you were talking about the rods. They're working on these pebble beds now, which is a little bit better and gas as opposed to water. They've got a thing they're building in South Africa, but the main crux of it will come out to if they can do that transmutation of nuclear waste, like they think they might be able to, they can stabilize it and possibly generate power again from it.

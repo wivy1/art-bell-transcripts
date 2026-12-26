@@ -1897,7 +1897,7 @@ Yeah.
 Well, there's actually two different embodiments. One is electronic, where you're receiving photons, you're converting them to electrons. There's an amplifier that will take that signal and amplify it, and then you put that out to an emitter. There's no fiber optic there, and you have parallel processing. You don't need to process any information. There's, it's just a dumb system that receives and amplifies and then emits.
 
 [02:21:21] Art Bell:  
-Right,
+Right.
 
 [02:21:22] Ray Alden:  
 And with the fiber optic embodiment, you have a lens with a whole array of fiber optics behind it, each of them receiving and transmitting light at a different trajectory from the same pixel, and then each one of those fiber optics that's behind one pixel on one side is each behind a different pixel on the other side.

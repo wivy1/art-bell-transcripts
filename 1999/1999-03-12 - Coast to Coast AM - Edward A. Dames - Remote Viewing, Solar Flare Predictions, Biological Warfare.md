@@ -299,7 +299,7 @@ Here's a headline. I can hold it up, and I will for my cameras from `ABCNews.com
 Well, they will be blown out toward us, and that's what I've been. That's what I started to. That's what Chicken Little said a couple myself a couple of years ago, and that's a very difficult thing as a businessman who is trying to sell this very wonderful tool. You know, do I or do I not tell the public what we are perceiving?
 
 [00:29:37] Art Bell:  
-Yeah,
+Yeah.
 
 [00:29:38] Edward A. Dames:  
 And that those are hard decisions. I have some more to make too, but I'm going to get out of that business really quickly because this is 1999. Three years ago, I said on your program and have been saying all bets are off in '99 because we're going to be hit so fast and so furious by so many things, particularly disease and particularly the solar effects. That it's really senseless for PSI TECH to continue to predict things. With one exception, and that is, we're going to look at these series of solar shots, the series of coronal mass ejections that we know are coming. We're going to look at the burn zones, where what and who they are impacting.

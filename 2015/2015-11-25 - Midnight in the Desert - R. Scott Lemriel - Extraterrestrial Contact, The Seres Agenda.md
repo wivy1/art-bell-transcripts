@@ -68,7 +68,7 @@ Okay. Can you go back right now? Can you go back right now and remember that and
 Yes, they had to do with star patterns, positions, travel between parallel dimensions, star charts across the Milky Way galaxy, the Andromeda galaxy. They were very complicated. Today, I can't pull them in and actually work with them.
 
 [00:21:23] Art Bell:  
-Right,
+Right.
 
 [00:21:24] R. Scott Lemriel:  
 I'm kind of on a different mission than that right now. But this was to kind of wake me up and get me started in a certain direction, which says that something was done to me to put me on this planet, unconscious, unaware of everything I'd ever done before, and that's been done to everybody on this planet. We'll get into that. Here, I was looking at this, and my parents started having an argument. This is for just a normal light argument, no heavy thing at all. And I could see their electromagnetic fields around their body, or what people call their auras. And there was a red energy barrier between them, and sparks flying up, which were very painful to me.

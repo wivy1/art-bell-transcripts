@@ -612,7 +612,7 @@ Disinformation, trying to catch you, right?
 Yeah, they did. I got my kids. I have nine children. We've had children by every form of birth control. We got kids. These kids, I told them, go on out and look for two men in the cars. Two men with walkie talkies.
 
 [01:10:22] Art Bell:  
-Yes,
+Yes.
 
 [01:10:22] Jack Anderson:  
 They spotted them.
@@ -1851,7 +1851,7 @@ Do you think, Jack, that we are moving toward a more spiritual understanding and
 I think that we have gone about as far as we're probably going to go because I have a sense that we're swinging back. But we have been going the other way, but I have a sense that we are swinging back. That moral pollution on Earth. The ancients believed that moral pollution could generate earthquakes, tidal waves.
 
 [02:32:31] Art Bell:  
-That's right,
+That's right.
 
 [02:32:32] Jack Anderson:  
 And other disasters. That this spiritual contamination could cause, when the spiritual controls go berserk, that you're going to have catastrophes. There have been more earthquakes. Maybe it's just that we're measuring them better.

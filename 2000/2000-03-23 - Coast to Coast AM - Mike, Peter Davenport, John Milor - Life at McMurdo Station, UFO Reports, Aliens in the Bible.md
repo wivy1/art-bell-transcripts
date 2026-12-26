@@ -2939,7 +2939,7 @@ Well, I'm too used to it to think of it as a miracle. Now, if my hand had been u
 See, that's the thing. God has put signs all around you. There's signs everywhere. So this sign is. Look, take a look around. And the thing is, I got to throw in one more thing here.
 
 [03:13:31] Art Bell:  
-Sure,
+Sure.
 
 [03:13:31] Caller 16:  
 He was talking about. I came in the middle, so sorry if I'm misinterpreting. But they were talking about the Pope as being an intermediary.

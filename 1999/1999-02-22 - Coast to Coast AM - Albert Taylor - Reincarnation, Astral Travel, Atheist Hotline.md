@@ -400,7 +400,7 @@ I saw that in the early days of MTV, there was actually a video, and I went abso
 Oh, I would love to see that.
 
 [00:23:22] Art Bell:  
-Yeah,
+Yeah.
 
 [00:23:22] Albert Taylor:  
 I would love to see that.
@@ -1537,7 +1537,7 @@ And I can totally relate to what he's saying because when I was when I had I've 
 That's how it began on this program. In fact, people started calling me up long before I met you, Al, and said, I'm having this paralysis at night, and one person said it. Then gazillions of people. I couldn't stop the calls, and that's when I began to get interested. That then, of course, I met you. We got connected, and away we went.
 
 [01:16:20] Albert Taylor:  
-Right,
+Right.
 
 [01:16:20] Art Bell:  
 And it seems like everybody has this. It's very common.

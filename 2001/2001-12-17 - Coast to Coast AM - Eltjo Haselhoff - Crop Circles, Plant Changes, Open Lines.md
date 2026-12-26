@@ -662,7 +662,7 @@ All right. Well, then let me jump to this. I'm not sure if you are aware. I woul
 Well, I'm aware of the work, and actually, it's some of the things that I was going to pick up because the first presentations I heard about it was somewhere in a conference about a year ago, I think somewhere in Italy, but I'm not even sure. The first presentations I heard about these plasma, these self-sustaining plasma balls puzzled me very much.
 
 [00:57:23] Art Bell:  
-Yes,
+Yes.
 
 [00:57:23] Eltjo Haselhoff:  
 But I really couldn't imagine what the mechanism would be. But then I must say that it's been a long time since I really was working with that sort of stuff.

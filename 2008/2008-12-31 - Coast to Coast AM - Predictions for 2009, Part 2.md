@@ -1888,7 +1888,7 @@ It's simulated, and so maybe it's a prediction. Maybe it's wishful thinking. I k
 Yeah, good old Erector sets.
 
 [01:26:41] Caller 31:  
-Yeah,
+Yeah.
 
 [01:26:42] Art Bell:  
 Do they even have them anymore?
@@ -1930,7 +1930,7 @@ My prediction for 2009 is I didn't vote for the man, Barack Obama. They're going
 Well, I'll tell you what. Something better put a stop to it.
 
 [01:28:23] Caller 32 (Alan):  
-Yeah,
+Yeah.
 
 [01:28:24] Art Bell:  
 It's going to be a big test for a new president, and I hope he does well. There seem to be, you know, I watch these people who have an opportunity to send me messages on the computer as I do the program, and there really are a lot of people who this is a strong word to use, but they really hate Obama, and I'm kind of sorry to see that. I mean, they it's not just dislike; it's hate. They're not wishing him well at all, and you know, with the situation we're in, I would think people would at least for a while sort of rally around the man, and you know, hope that we do well for everybody's sake.

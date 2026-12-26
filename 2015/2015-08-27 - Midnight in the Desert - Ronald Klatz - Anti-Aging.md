@@ -944,7 +944,7 @@ Yes.
 Okay, and depending on the cell, if it's your skin, you know it happens very quickly. If it's your blood vessel, if it's a red blood cell, it's I think it's like 90 days or 120 days. If it's you know, if it's a brain tissue or something else or bone tissue, it may be a couple of years before it reproduces. But all the cells in our body are reproducing themselves, and so what happens is as these cells turn over, the telomeres you know get shorter and shorter and shorter. They're like a little you know little clicker switch, if you will, on your copy machine that tells you how many copies you made.
 
 [00:59:11] Art Bell:  
-Right,
+Right.
 
 [00:59:12] Ronald Klatz:  
 And when it gets to a certain shorter length, it starts to. I can't say. The end of the chromosome that is covered by the telomere starts to become exposed, and when that area of the chromosome becomes more exposed, things happen that are associated with aging, and the body changes in its production of proteins, in its ability to repair DNA, in its ability to be more youthful. And so, you don't want really short chromosomes, or really short telomeres, rather, because as the telomeres become shorter, they become more aged in their manifestation.

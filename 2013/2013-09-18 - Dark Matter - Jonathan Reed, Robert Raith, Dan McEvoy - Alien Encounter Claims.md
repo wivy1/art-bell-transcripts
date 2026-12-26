@@ -1768,7 +1768,7 @@ Absolutely.
 Okay. Before we go to the phones, is there anything else really important? I know the story goes on and on. At one point, you were shot.
 
 [02:22:18] Jonathan Reed:  
-Yes,
+Yes.
 
 [02:22:20] Art Bell:  
 I remember that. But you know, even with long form talk radio and the luxury of all the time we have, we've already chewed up a lot of it, so I want to be able to open the lines. Anything else you really, really want to get out before we do that?

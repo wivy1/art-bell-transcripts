@@ -376,7 +376,7 @@ I was not aware of the rationing until you told me.
 Yeah, it's rationing. It we are in the bank run now with respect to the gold coins, silver coins. Forget it, they've been rationing for about eight weeks. You can't get the silver, the U.S. coins, or the bags of coins that you want to get the old silver dimes of pre-1965.
 
 [00:37:46] Art Bell:  
-Sure,
+Sure.
 
 [00:37:47] Gary North:  
 They aren't there. The people who bought them are not selling them, and the people who want them can't buy them. They've been in rationing mode for weeks. They did the supplies have run out. Now this, people listen, and they listen to this and they say, Scarlett O'Hara-like, I'm going to think about this tomorrow, and they procrastinate beyond the point where they could have taken action. Then when they can't do it, then they get frantic and they demand to do it, and that's human nature. There's not a thing we can do about it.

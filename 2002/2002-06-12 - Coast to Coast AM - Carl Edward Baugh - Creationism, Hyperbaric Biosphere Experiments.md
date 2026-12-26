@@ -1161,7 +1161,7 @@ Now, back to the Earth's magnetic field in the age of all this. Dr. Thomas Barne
 All right, all right, all right. Try and explain this for me. Our early space probes, which are now leaving our area, you know they're just way out there now.
 
 [01:42:07] Carl Edward Baugh:  
-Sure,
+Sure.
 
 [01:42:07] Art Bell:  
 Are all of a sudden experiencing a slowing. Something that the scientists cannot explain appears to be actually slowing them down. Now, how would that fit into your picture?

@@ -564,7 +564,7 @@ He was the first human who, in principle, could even calculate the number of wha
 But he must have dreamed of the time when these horses and buggies could evolve into devices like rockets, which would take us to the moon. And today we have hydrogen bombs, which are the horses and buggies of today. And we can dream about the Planck energy, the energy of creation, the energy of black holes.
 
 [01:10:55] Art Bell:  
-Yes,
+Yes.
 
 [01:10:56] Michio Kaku:  
 We can dream about this energy, but all we have today are hydrogen bombs, which are nothing but horses and buggies compared to the energy necessary to rip open a hole in the fabric of space and time.
@@ -978,7 +978,7 @@ Very depressing.
 Yeah, we physicists and astronomers have now located 32 extrasolar planets in outer space, orbiting other star systems.
 
 [01:45:07] Art Bell:  
-Yes,
+Yes.
 
 [01:45:07] Michio Kaku:  
 And we discover them at the rate of one a month now. That's how quickly we discover these planets.
@@ -1116,7 +1116,7 @@ Did you know, Professor, they're evacuating some Pacific Islands now because the
 Yes, and you may be- you may have second thoughts before you buy beachfront property because you know by the time you retire and give them to your kids, the beachfront property may be worthless if monster hurricanes develop. Hurricanes get their energy from warm water. That's where hurricanes get their ferocious power.
 
 [01:56:49] Art Bell:  
-Yes,
+Yes.
 
 [01:56:49] Michio Kaku:  
 And as the ocean water is warm, it gives hurricanes more energy.

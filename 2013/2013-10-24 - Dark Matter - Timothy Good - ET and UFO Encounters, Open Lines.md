@@ -103,7 +103,7 @@ Well, I wouldn't. I wouldn't know. I don't have the technical expertise to answe
 Oh, I can only imagine what the top level, you know, military stuff is able to do. They're always way, way ahead of the rest of us. That's amazing. That's really amazing. You can tell the type of an engine on radar, direct, reflect radar. Incredible. Okay, so I can see how your interest was sparked. Now, for me, it didn't take a sighting, and it was really funny, Timothy. After I got interested in ufology, really fascinated by it, I had you know my own little sighting or big sighting, and at that point, life changes, and you know what you saw.
 
 [00:22:29] Timothy Good:  
-Yeah,
+Yeah.
 
 [00:22:30] Art Bell:  
 And after that, how about you? Have you ever had that moment where you saw something that was not in dispute because it was not from here?

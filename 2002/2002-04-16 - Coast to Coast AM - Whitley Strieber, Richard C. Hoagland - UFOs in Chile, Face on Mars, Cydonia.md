@@ -599,7 +599,7 @@ No, we haven't talked about it.
 You know, we have a structure just that's similar to what happened. Prepare to before a superstorm scenario in the Midwest and East Coast right now, I know because you're going to see a massive drop in temperatures in the Midwest in just the next couple of days.
 
 [00:42:57] Art Bell:  
-Right,
+Right.
 
 [00:42:57] Whitley Strieber:  
 Possibly accompanied by extraordinary storms. We'll have to see if there's enough moisture in the air. I don't know. I hope not.

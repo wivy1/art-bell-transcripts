@@ -1145,7 +1145,7 @@ How how how did this happen? I mean, is it that you know, rice Christians came i
 No, they actually did a great job, and everyone in my town, the town that I lived in for the most of the time I was there, was about 80,000 people.
 
 [01:11:13] Art Bell:  
-Right,
+Right.
 
 [01:11:14] Hank Wesselman:  
 Virtually everybody was either Christian or Muslim in that town, but when it came time for the planting or the harvest, everybody, Christians and Muslims alike, would go down to the sacred grove, and that's when they'd get out the sacred wood carvings and the masks, and they would invite the ancient spirits of the land to come and reside in those images, so they could dance them, so they could sacrifice to them, because everybody knew what would happen if you insulted the ancient spirits of the land. You know, your harvest would be nothing, your children would die of starvation, and so everybody, Christian and Muslim alike, were you know animists underneath that that Christian or Muslim veneer.
@@ -2014,7 +2014,7 @@ When you are at that level, are you able to look back at this level and subjecti
 You sure can. I mean, if you're thinking, you're in that level right now. But this is the level in which the first assumption is that everything is connected to everything else. On the physical plane, everything's separate from everything else. On the second level, everything's connected to everything else, and it's connected to everything else through the grid, through the matrix. The matrix is essentially it functions as the carrier of the energy. It's not energetic itself, but it carries the energy, and that's why people who are doing energy work or Reiki work perceive the grid. It's also the level of non-locality, because time is all at once. You're outside of the time-space continuum.
 
 [02:08:58] Art Bell:  
-Yes,
+Yes.
 
 [02:08:59] Hank Wesselman:  
 And there are no beginnings and endings at the second level. There are only cycles and transitions. Cycles and transitions. The energy cannot be created or destroyed. That's a law of thermodynamics. But it can shift to a new state.

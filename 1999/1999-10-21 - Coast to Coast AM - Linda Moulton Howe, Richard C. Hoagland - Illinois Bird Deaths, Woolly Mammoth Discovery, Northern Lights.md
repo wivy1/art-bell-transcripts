@@ -401,7 +401,7 @@ Probably with little earphones.
 It was bizarre because it was so symbolic of some of the other abnormalities and oddities that have been going on around this president. For instance, this president over the last several months has been ostensibly priming the pump for Al Gore, his you know to be successor.
 
 [00:24:26] Art Bell:  
-Yes,
+Yes.
 
 [00:24:27] Richard C. Hoagland:  
 There was, however, a beginning of a bizarre twist to this story in Chicago a few months ago, and it continued tonight in Washington at a fundraising dinner.

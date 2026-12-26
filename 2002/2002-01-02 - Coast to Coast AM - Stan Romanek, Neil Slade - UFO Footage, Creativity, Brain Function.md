@@ -2183,7 +2183,7 @@ Where releases or makes connections with the brain that actually create this fee
 Now getting over on the other side of the argument I made a little while ago, which is a place I don't really want to be, but nevertheless, I've got to consider it. As you point out, scientists have been able to actually, they claim, simulate the near-death experience or the epiphany or the, I don't know what you want to call it, but they can stimulate the brain in such a way that people have this joyful, life-changing experience that many who have had near-death experiences come and talk about on this program.
 
 [02:29:04] Neil Slade:  
-Yeah,
+Yeah.
 
 [02:29:05] Art Bell:  
 Scientists have been able to duplicate that. Now, that might suggest that it's all in our brains; that there is nothing external. Trouble is, there's a lot of evidence to indicate there is. I'm just sort of making this argument that if scientists can duplicate this, then what's so special?

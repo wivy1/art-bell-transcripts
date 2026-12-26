@@ -1445,7 +1445,7 @@ Bingo, bingo. So that all supports the fact of Tholen's claim and Hainaut's clai
 The other part of it was that it was a 35-millimeter camera that took it.
 
 [01:05:51] Art Bell:  
-Yes,
+Yes.
 
 [01:05:51] James McCanney:  
 Could only have taken it through a particular number of scopes, and there was one scope that had 35-millimeter capability that was photographing Hale-Bopp that night at the University of Hawaii.
