@@ -867,7 +867,7 @@ And no one is, you know, bringing this to light in the national media. It's like
 Yeah, I know.
 
 [01:04:37] Caller 11:  
-And you know something like that can explode and we're on you know eggshells so to speak right now and I God I hope to God that this doesn't happen but it's definitely possibility and also I wanted to ask you about Richard Beeman or Beeharts lawsuit or the Terry Reid's lawsuit against Beeharts do you know anything about that
+And, you know, something like that can explode. And we're on, you know, eggshells, so to speak, right now. And I- God, I hope to God that this doesn't happen, but it's definitely possibility. And also, I wanted to ask you about Richard Beeman or Behar's lawsuit, or the- Terry Reed's lawsuit against Behar. Do you know anything about that?
 
 [01:04:59] David Aikman:  
 Right. Well, in the case of the correction of the statement, I believe you were saying that he had been incorrectly reported as saying he was God. Is that correct?
@@ -3027,10 +3027,16 @@ Well, I'm sure it's a conspiracy.
 Yeah. All right. Well, let me look for Doc if I can. All right. Thank you, Doc. Quick call in, will you? See if you can get through. Try one of the wild card lines. I'm going to only give it a minute more here. Is this Doc?
 
 [03:02:52] Caller 47 (Nick the Radical):  
-No, but I'm on the side of Doc, and I'll be happy to debate the issue. I've only called you once in two years.
+No, but I'm on the side of Doc, and I'll be happy to debate the issue.
+
+[03:02:56] Art Bell:  
+Oh, you-
+
+[03:02:56] Caller 47 (Nick the Radical):  
+I've only called you once in two years.
 
 [03:02:58] Art Bell:  
-All right. Well, by golly, you're on. So you're sort of a doc replacement.
+All right. Well, by golly, you're on. So you're sort of a Doc replacement.
 
 [03:03:03] Caller 47 (Nick the Radical):  
 Okay.
@@ -3048,7 +3054,7 @@ Bothell, Washington. And my other caller, where are you? Where are you? Oh no! N
 Yeah.
 
 [03:03:27] Art Bell:  
-All right. Do you want?
+All right. Do you want-
 
 [03:03:28] Caller 48:  
 I got disconnected, but I'm here now.
@@ -3060,13 +3066,16 @@ You're here. And which side of this do you want to argue?
 Oh, I'm against Doc.
 
 [03:03:35] Art Bell:  
-You're against Doc. Well, it's not. It's okay. It's not Doc we've got, but we've got a fellow here in Bothell, Washington, who agrees with Doc. So both of you are on the air. Go ahead.
+You're against Doc. Oh, well, it's not- It's okay. It's not Doc we've got, but we've got a fellow here in Bothell, Washington, who agrees with Doc. So both of you are on the air. Go ahead.
 
 [03:03:44] Caller 48:  
-Oh, okay. He's in for Doc.
+Oh, okay. He's sitting in for Doc.
+
+[03:03:45] Caller 47 (Nick the Radical):  
+Hi.
 
 [03:03:46] Art Bell:  
-Yeah,
+Yeah.
 
 [03:03:46] Caller 47 (Nick the Radical):  
 I'm Nick the Radical.
@@ -3075,7 +3084,7 @@ I'm Nick the Radical.
 You're crazy. I'm so tired of you people.
 
 [03:03:55] Art Bell:  
-Turn your, ma'am. Turn your whoever's got the radio on. Turn it off.
+Turn your- Ma'am, turn your ra- Whoever's got the radio on, turn it off.
 
 [03:04:01] Caller 48:  
 It's off. The radio's off. Go ahead. I want to hear you. Go ahead.
@@ -3093,7 +3102,7 @@ I would like to give you a reasoned argument if you'll just stop and think about
 I'm willing to hear you. Go ahead.
 
 [03:04:17] Caller 47 (Nick the Radical):  
-What is your most precious right as an American citizen? If you'll answer that, I can go on.
+Well, what is your most precious right as an American citizen? If you'll answer that, I can go on.
 
 [03:04:23] Caller 48:  
 What is yours?
@@ -3107,22 +3116,28 @@ Telling me what my rights are?
 [03:04:27] Caller 47 (Nick the Radical):  
 No, I asked you, and I believe that my most precious right, if you don't agree that it's yours, is the right to a secret ballot, just like you have when you go to the voting booth or when you're in a jury or whatever, or in a labor union. Okay. Now, if you agree that that is a very precious right, and then if you agree that the boss, the true boss of elected officials, is the voters, nobody else, just the voters, then the only reason that we should ever permit an elected person, whether they're a mayor, a congressman, a president of the United States, the only reason that we should ever permit anyone to push them out of office. Only the voters should have that.
 
-The only reason is for a high crime or treason. That's my argument. Because if you
+The only reason is for a high crime or treason. That's my argument. Because if you say-
 
 [03:05:25] Caller 48:  
-Say, why was it wrong for Nixon to be pardoned, but okay for Rostenkowski? Why then, if that's what you're saying, you mean Ford? Why, why is it okay for him? This is what I'm saying. I'm tired of the contradictions. I'm tired of the people on your side telling us what we do. Everything we do is wrong, but then you turn around, you do it, and it's right.
+Why was it wrong for Nixon to be pardoned, but okay for Rostenkowski? Why, then, if that's what you're saying-
+
+[03:05:34] Caller 47 (Nick the Radical):  
+You mean Ford?
+
+[03:05:34] Caller 48:  
+Then why? Why is it okay for him? This is what I'm saying. I'm tired of the contradictions. I'm tired of the people on your side telling us what we do- everything we do is wrong, but then you turn around, you do it, and it's right.
 
 [03:05:47] Caller 47 (Nick the Radical):  
 No, I'm on the same side you are. If you'll stop and think about it,
 
 [03:05:51] Caller 48:  
-How can that be? I thought you were. I thought I was debating someone who was not on my side.
+How can that be? I thought you were- I thought I was debating someone who was not on my side.
 
 [03:05:56] Caller 47 (Nick the Radical):  
-Well, I was. If I had been president, I would not have pardoned
+Well, I was- If I had been president, I would not have pardoned Nixon.
 
 [03:06:02] Caller 48:  
-Richard Nixon was a president,
+Richard Nixon was a president. Rostenkowski is not.
 
 [03:06:04] Caller 47 (Nick the Radical):  
 But he had that power to continue the government of the United States as a democracy. You've got to have the power.
@@ -3137,28 +3152,40 @@ Well, forget me. Just go ahead and give your position.
 Well, I already gave it to you.
 
 [03:06:27] Caller 47 (Nick the Radical):  
-What? Why is it that you want an elected official to be pushed out of office by anybody but the people that voted that person in? If you believe that a legislator or an elected official should be pushed out of office because he drops his pants or because he steals a little bit of money, then the whole government is going to collapse because the people who are for term limits and the reactionary right wingers will push out everybody. Everybody's got their sins, huh?
+What? Why is it that you want an elected official to be pushed out of office by anybody but the people that voted that person in? If you believe that a legislator or an elected official should be pushed out of office because he drops his pants or because he steals a little bit of money, then the whole government is going to collapse because the people who are for term limits and the reactionary right wingers
+
+[03:06:55] Caller 48:  
+Oh, oh, right wingers?
+
+[03:06:55] Caller 47 (Nick the Radical):  
+will push out everybody.
+
+[03:06:56] Caller 48:  
+Oh, it's the right wingers?
+
+[03:06:56] Caller 47 (Nick the Radical):  
+Everybody's got their sins. Huh?
 
 [03:06:59] Caller 48:  
-The right wingers.
+The right wingers?
 
 [03:07:01] Caller 47 (Nick the Radical):  
-The power to pardon goes back.
+The power to pardon goes back-
 
 [03:07:03] Caller 48:  
-That's what I thought. You'd go ahead.
+Uh-huh. Yeah, that's what I thought. You'd go ahead and-
 
 [03:07:04] Caller 47 (Nick the Radical):  
 You've got to understand history.
 
 [03:07:06] Caller 48:  
-Pop out and go with the right wingers, like your party does.
+Cop out and go with the right wingers, like your party does, on every single issue.
 
 [03:07:09] Caller 47 (Nick the Radical):  
 But that was a power that we learned from England when the king could have a legislator arrested in Parliament and be a dictator.
 
 [03:07:17] Caller 48:  
-What if Parliament has to do with the United States of America?
+What does Parliament have to do with the United States of America?
 
 [03:07:20] Caller 47 (Nick the Radical):  
 We've got to know our history to understand what's going on now.
@@ -3188,25 +3215,37 @@ Good morning, welcome back, everybody. I'm Art Bell, and we've got a couple of d
 Hello.
 
 [03:08:43] Caller 47 (Nick the Radical):  
-Hi. Well, his last day in office, Bush pardon the Contra conspirators. I want our other caller to know that I am not speaking for Rostenkowski or any of them. I think a lot of them are crooks. But if you think, if you just think a little further, do you really want to have a prosecutor or somebody drum out of office, somebody that you elected, unless they committed a high crime like Nixon did? Nixon would have been impeached. That's why he got out because he did commit a high crime. He tried to overturn the Constitution,
+Hi. Well, his last day in office, Bush pardoned the Contra conspirators. I want our other caller to know that I am not speaking for Rostenkowski or any of them. I think a lot of them are crooks. But if you think, if you just think a little further, do you really want to have a prosecutor or somebody drum out of office, somebody that you elected, unless they committed a high crime like Nixon did? Nixon would have been impeached. That's why he got out because he did commit a high crime. He tried to overturn the Constitution.
+
+[03:09:17] Caller 48:  
+How do you know that?
+
+[03:09:19] Caller 47 (Nick the Radical):  
+But that's a different case.
 
 [03:09:19] Caller 48:  
-But that's a different case. You know what? That's that's what. That's another thing that I'm so tired of. Of your side saying all these if if if if if. You know, it's like you people can read the future. If if if, well, this is going to happen. That's going to happen. If if if.
+You know what? That's what- That's another thing that I'm so tired of, of your side saying all these if, if, if, if, if. You know, it's like you people can read the future. If, if, if, well, this is going to happen. That's going to happen. If, if, if.
 
 [03:09:34] Caller 47 (Nick the Radical):  
 Well, don't you see that the frustration that you and a lot of Americans have right now?
 
 [03:09:39] Caller 48:  
-The frustration I have is your contradiction. Okay, what about Oliver North? What him? He he. Whatever he did, whatever was found out to be that he didn't do anything wrong.
+The frustration I have is your contradiction, okay? What about Oliver North? What about him? He-
+
+[03:09:47] Caller 47 (Nick the Radical):  
+What about him?
+
+[03:09:47] Caller 48:  
+Whatever he did, whatever was found out to be that he didn't do anything wrong.
 
 [03:09:51] Caller 47 (Nick the Radical):  
 No, that's not true at all.
 
 [03:09:52] Caller 48:  
-As Oliver North said, he was going to run for office.
+But you know what? As soon as Oliver North said he was going to run for office, oh! Oh, my Lord!
 
 [03:09:55] Caller 47 (Nick the Radical):  
-Oh, he tried to overthrow the U.S. Constitution.
+He tried to overthrow the U.S. Constitution.
 
 [03:09:58] Caller 48:  
 It was ran across the news that this man did every single thing wrong that was allowed. I mean, you people convicted him.
@@ -3230,22 +3269,34 @@ That doesn't mean he should be taken out of office. the people don't you believe
 You know he did something wrong. He should stay.
 
 [03:10:37] Caller 47 (Nick the Radical):  
-But the voters are the boss. Nobody else.
+But the voters are the boss.
+
+[03:10:38] Caller 48:  
+He should stay in.
+
+[03:10:38] Caller 47 (Nick the Radical):  
+Nobody else.
 
 [03:10:40] Caller 48:  
 That's right. The voters should leave him in. He did something wrong. You know that's what's America. Yeah, that's what the problem with America is. He did something wrong. Leave him in.
 
 [03:10:47] Caller 47 (Nick the Radical):  
-Was it a high crime or treason that he?
+Was it a high crime or treason that he did?
 
 [03:10:49] Caller 48:  
 Oh, oh! Now you're going to justify whether it was a bad crime or if it was a good crime.
 
 [03:10:54] Caller 47 (Nick the Radical):  
-If you elect the mayor, where are you from? Where are you? What town are you in?
+If you elect the mayor-
+
+[03:10:54] Caller 48:  
+How can you do that? How can you justify that?
+
+[03:10:55] Caller 47 (Nick the Radical):  
+Where are you from? Where are you? What town are you in?
 
 [03:10:58] Caller 48:  
-How?
+How- Excuse me?
 
 [03:10:58] Caller 47 (Nick the Radical):  
 What city are you in?
@@ -3254,28 +3305,40 @@ What city are you in?
 What city?
 
 [03:11:01] Caller 47 (Nick the Radical):  
-Yes,
+Yes.
 
 [03:11:01] Caller 48:  
 I'm in Chandler, Arizona.
 
 [03:11:02] Caller 47 (Nick the Radical):  
-Okay, if you elected the mayor of your city and he did something wrong, like he went and parked illegally and got a traffic ticket,
+Okay, if you elected the mayor of your city and he did something wrong, like he went and parked illegally and got a traffic ticket-
 
-[03:11:10] Caller 48:  
-Because I won't vote for him again.
+[03:11:08] Caller 48:  
+Well, then he better- He better move on, because I won't vote for him again.
 
 [03:11:13] Caller 47 (Nick the Radical):  
 Well, let's say that it's somebody you did vote for, and he had an illegal parking ticket. He knew it was wrong, and he went and did it. Would you kick him out of office for that?
 
 [03:11:23] Caller 48:  
-That's right. That man has taken on public office. He knows darn well that he had better have a clean slate. And if you don't have one, don't run for office.
+That's right.
+
+[03:11:24] Caller 47 (Nick the Radical):  
+You would?
+
+[03:11:24] Caller 48:  
+That man has taken on public office. He knows darn well that he had better have a clean slate. And if you don't have one, don't run for office.
 
 [03:11:33] Caller 47 (Nick the Radical):  
 So you would kick out an elected official because he gets a parking ticket?
 
 [03:11:38] Caller 48:  
-That's right. I sure would. I don't want nobody in there who's got any bad record, any skeletons. If you can't go into public office without having skeletons, well then you should not be there. You should not go in there.
+That's right. I sure would. I don't want nobody in there who's got any bad record, any skeletons.
+
+[03:11:42] Caller 47 (Nick the Radical):  
+Well-
+
+[03:11:42] Caller 48:  
+If you can't go into public office without having skeletons, well then you should not be there. You should not go in there.
 
 [03:11:49] Caller 47 (Nick the Radical):  
 Does anybody lack a skeleton?
@@ -3287,7 +3350,7 @@ Because you know, before you even run, you know they're going to take a scan of 
 But that's exactly what democracy is.
 
 [03:11:56] Caller 48:  
-They just think that because he's Clinton's buddy, he's going to get off just like Clinton and Hillary and everybody else.
+No, they just think that because he's Clinton's buddy, he's going to get off just like Clinton and Hillary and everybody else.
 
 [03:12:02] Caller 47 (Nick the Radical):  
 Well, then you couldn't serve.
@@ -3299,22 +3362,40 @@ But Oliver North and Nixon and every other Republican. You tell me what you? Oh,
 I thought you said anything wrong, they should be kicked out.
 
 [03:12:27] Caller 48:  
-You
+You said-
 
 [03:12:27] Caller 47 (Nick the Radical):  
 Even a parking ticket.
 
 [03:12:27] Caller 48:  
-You said any. You said well, was it a bad crime?
+You said any- You said, "Well, was it a bad crime?"
 
 [03:12:31] Art Bell:  
-All right, for the sake of the argument, draw the line. Look, for the sake of the argument, you two, let's look at what the allegations are. There are allegations of shadow employees involving just short of $500,000. I mean, if these are proven, these are not exactly, sir, misdemeanors, and yet you're still in favor of a pardon.
+All right, for the sake of the argument-
+
+[03:12:32] Caller 47 (Nick the Radical):  
+You gotta draw the line.
+
+[03:12:33] Art Bell:  
+Look, for the sake of the argument, you two, let's look at what the allegations are. There are allegations of shadow employees involving just short of $500,000.
+
+[03:12:42] Caller 47 (Nick the Radical):  
+Right.
+
+[03:12:42] Art Bell:  
+I mean, if these are proven, these are not exactly, sir, misdemeanors, and yet you're still in favor of a pardon.
 
 [03:12:49] Caller 48:  
 Right.
 
 [03:12:49] Caller 47 (Nick the Radical):  
-I'm no. I'm saying this. Right. I'm saying that unless an elected official commits a high crime or treason, he should be only judged by the voters, nobody else. Because if you do anything less, why you're destroying the very Constitution of the United States.
+I'm- No, I'm saying this.
+
+[03:12:51] Caller 48:  
+Right, exactly. Thank you, Art.
+
+[03:12:51] Caller 47 (Nick the Radical):  
+I'm saying that unless an elected official commits a high crime or treason, he should be only judged by the voters, nobody else. Because if you do anything less, why you're destroying the very Constitution of the United States.
 
 [03:13:05] Caller 48:  
 You're right to try to enforce on me someone that I don't want in there.
@@ -3329,7 +3410,7 @@ Well, thank God I didn't have to vote for him.
 Contribute money to defeat him in the next election. See, if you compromise this one issue, that the people, the voters, are not the boss.
 
 [03:13:24] Caller 48:  
-Wait, wait a minute.
+Wait, wait a minute. He hasn't been convicted of nothing, right?
 
 [03:13:24] Caller 47 (Nick the Radical):  
 You're taking us down the road to a dictatorship.
@@ -3341,7 +3422,7 @@ But neither was Oliver North, and you just said that he tried to overthrow the C
 Oliver North has the right to run for senator in that state, Virginia, wherever.
 
 [03:13:44] Caller 48:  
-Okay, yeah,
+He- Oh, okay. Yeah.
 
 [03:13:45] Caller 47 (Nick the Radical):  
 He has that right.
@@ -3353,7 +3434,13 @@ People who have done things wrong, they should run for senator.
 He's putting himself up to the judgment of the voters, and he's got a lot of courage to do that.
 
 [03:13:53] Art Bell:  
-All right, you two, I've got to hold it there. We're out of time. Thank you both very much, and have a good morning. Well, that was a good one. We didn't get Doc back, but that was nevertheless a very, very good debate on the toll-free line. You're on the air. Good morning.
+All right, you two, I've got to hold it there.
+
+[03:13:55] Caller 47 (Nick the Radical):  
+Okay, thank you.
+
+[03:13:55] Art Bell:  
+We're out of time. Thank you both very much, and have a good morning. Well, that was a good one. We didn't get Doc back, but that was nevertheless a very, very good debate. On the toll-free line, you're on the air. Good morning.
 
 [03:14:07] Caller 49:  
 Yes, Art.
