@@ -63,10 +63,10 @@ How about "Them"?
 You could call them "Them". Maybe call them Rodney. I don't care what you call it, Bob. It's all okay. But indeed, anything you see going on there is something that happened 1,500 years ago, and you know maybe things are different there now. But that's always the case with astronomy. You're always looking in the past.
 
 [00:10:08] Art Bell:  
-All right. Well, if the Dyson sphere thing is right, and of course it's just you know theoretical. I understand that, but should that actually be the case, then they were manipulating the power of the star 1500 years ago, and when you look at our rate of increase technologically, and in the last 50 years, say, and project 1500 years out, gee, they must be wizards by now.
+All right. Well, if the Dyson sphere thing is right, and of course it's just you know theoretical. I understand that, but should that actually be the case, then they were manipulating the power of the star 1,500 years ago, and when you look at our rate of increase technologically, and in the last 50 years, say, and project 1,500 years out, gee, they must be wizards by now.
 
 [00:10:37] Seth Shostak:  
-Well, you know, indeed, in 1500 years, we've gone from I don't know bows and arrows to something a little more powerful. I'm sure that if they're still around, if to begin with, if there's anybody there, if this is really the indications of a society, a civilization there, then yeah, unless they've somehow wiped themselves out or they were wiped out before we even made these observations, before that light even left there, yeah, I mean you're looking at their history. You're not looking at their present.
+Well, you know, indeed, in 1,500 years, we've gone from I don't know bows and arrows to something a little more powerful. I'm sure that if they're still around, if to begin with, if there's anybody there, if this is really the indications of a society, a civilization there, then yeah, unless they've somehow wiped themselves out or they were wiped out before we even made these observations, before that light even left there, yeah, I mean you're looking at their history. You're not looking at their present.
 
 [00:11:09] Art Bell:  
 Right. So we would imagine them to be 1,500 years advanced from that theoretical place they were in when they started harnessing a star.

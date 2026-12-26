@@ -1184,7 +1184,7 @@ What? No, no, wait a minute.
 Okay.
 
 [01:10:28] Art Bell:  
-Let's begin at the beginning. You're talking about San Diego and New York, and you're also talking about the speed of light, because that's essentially pretty close to how fast you're going. Now, to go to somebody 1500 light years away, at the speed of light, about the same speed you're talking now, would take 1500 years. Yes.
+Let's begin at the beginning. You're talking about San Diego and New York, and you're also talking about the speed of light, because that's essentially pretty close to how fast you're going. Now, to go to somebody 1,500 light years away, at the speed of light, about the same speed you're talking now, would take 1,500 years. Yes.
 
 [01:10:55] Caller 14 (Kurt):  
 Well, but
@@ -1196,7 +1196,7 @@ Yes,
 Why can I speak with somebody in New York instant, and it be
 
 [01:11:01] Art Bell:  
-Well because of this guy named Einstein who thought about this speed of light thing, and so at the speed of light, same speed you're talking now, it would take 1500 years for your voice to get to the megastructures.
+Well because of this guy named Einstein who thought about this speed of light thing, and so at the speed of light, same speed you're talking now, it would take 1,500 years for your voice to get to the megastructures.
 
 [01:11:18] Caller 14 (Kurt):  
 I don't believe that. I think that we're all in the same thought process. New York people, right now from Arizona, were in the same thought process. Why can't?

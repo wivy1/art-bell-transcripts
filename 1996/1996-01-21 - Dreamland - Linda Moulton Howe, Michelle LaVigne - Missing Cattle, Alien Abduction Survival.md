@@ -1432,7 +1432,7 @@ Go for it. What the heck?
 Really, go for it. What the hell? Is sex with an alien good?
 
 [01:28:22] Michelle LaVigne:  
-Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
+Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body, stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
 
 [01:29:11] Art Bell:  
 Like sex between two humans.

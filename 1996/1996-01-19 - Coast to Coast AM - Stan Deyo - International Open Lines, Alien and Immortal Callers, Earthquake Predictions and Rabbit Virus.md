@@ -824,7 +824,7 @@ Boy,
 Guatemala's got one brewing between it and Mexico border.
 
 [01:08:51] Art Bell:  
-All right. Well, look. The moment it becomes clear to you, and you you feel like making a definitive. guess.
+All right. Well, look. The moment it becomes clear to you, and you you feel like making a definitive guess.
 
 [01:08:59] Stan Deyo:  
 Yep.

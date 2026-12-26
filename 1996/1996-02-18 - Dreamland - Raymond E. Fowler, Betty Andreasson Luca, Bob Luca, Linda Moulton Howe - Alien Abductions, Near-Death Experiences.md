@@ -286,7 +286,7 @@ I am now a Christian. Yes, however, at the time I met Betty, I had no particular
 Well, you know, it's funny. This is for either one or both of you, but Christians who listen to the kind of show that I'm doing right now and the kind of thing that you're saying right now become greatly offended. Generally, become greatly offended, and they say these people are being fooled. These beings, or whatever it is they call them, are certainly not from God. They are, if anything, from the devil. You're tampering with forces and things that you know not. How do you two react to that?
 
 [00:43:49] Betty Andreasson Luca:  
-Well, I mean, you know, each person can make up their own mind, and I realize that the Christian, many of the Christian people, have a view that they are demonic. However, if they really studied the Word of God, they would see that also the good is visiting us. I mean, the angelic beings are still. speaking to mankind. It did not end at the New Testament.
+Well, I mean, you know, each person can make up their own mind, and I realize that the Christian, many of the Christian people, have a view that they are demonic. However, if they really studied the Word of God, they would see that also the good is visiting us. I mean, the angelic beings are still speaking to mankind. It did not end at the New Testament.
 
 [00:44:24] Art Bell:  
 So, what we're getting now then is a continuation of instruction from the New Testament.

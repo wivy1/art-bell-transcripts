@@ -47,7 +47,7 @@ Well said.
 So, for example, one of the questions that comes up is what Stephen Hawking has been talking about for some time, and that is, should we tell them we're here?
 
 [00:13:39] Art Bell:  
-Oh no, I think no. I vote no. You know, it would take us, presumably, 1,500 light years, under short of that, really, to send them that message, and it would be very ill-advised. To be sure, I mean, even at this moment, if they're actually harnessing, you know, the energy of a star, then that means they are what you know people are calling a Type II civilization, almost as gods to us, not quite, but almost, and that was 1500 years ago, right? Because that's how long it took the light to get here. So yeah, so now they're 1500 years ahead of that at the moment.
+Oh no, I think no. I vote no. You know, it would take us, presumably, 1,500 light years, under short of that, really, to send them that message, and it would be very ill-advised. To be sure, I mean, even at this moment, if they're actually harnessing, you know, the energy of a star, then that means they are what you know people are calling a Type II civilization, almost as gods to us, not quite, but almost, and that was 1,500 years ago, right? Because that's how long it took the light to get here. So yeah, so now they're 1,500 years ahead of that at the moment.
 
 [00:14:29] Douglas Mulhall:  
 It also means that they probably have pretty good radio telescopes.
@@ -569,7 +569,7 @@ Yes, I would say so. Although I think that the one valid thing that it described
 Yes, yes,
 
 [01:05:53] Douglas Mulhall:  
-And I think that was the most significant thing. It just shows that time is a dimension like everything else can be bent, and that's really the exciting stuff. And you've come back to the top of the show, talking about 1500 light years away. Let's hope they haven't found a way to bend it so far that they show up on our doorstep.
+And I think that was the most significant thing. It just shows that time is a dimension like everything else can be bent, and that's really the exciting stuff. And you've come back to the top of the show, talking about 1,500 light years away. Let's hope they haven't found a way to bend it so far that they show up on our doorstep.
 
 [01:06:14] Art Bell:  
 Actually, I think that that is exactly what could be true. And if they were to suddenly realize that we realize they are there, they might decide to come calling. And I'll leave it at that. Again, though, I don't quite still understand what you mean when you say technological singularity.
