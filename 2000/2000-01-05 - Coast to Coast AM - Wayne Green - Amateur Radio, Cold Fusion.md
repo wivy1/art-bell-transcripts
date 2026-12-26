@@ -143,13 +143,25 @@ I'm going to have to get that on tape. Now I wanted to just throw two unofficial
 Well, you're right; they're unofficial. I can't.
 
 [00:27:34] Caller 2:  
-They are unofficial, and I can probably even I can already designate them as a bong and a ding. Number one.
+They are unofficial.
+
+[00:27:35] Art Bell:  
+All right, that's fine.
+
+[00:27:36] Caller 2:  
+And I can probably even I can already designate them as a bong and a ding. Number one.
 
 [00:27:40] Art Bell:  
 Really?
 
 [00:27:40] Caller 2:  
-I think so. I think I can pretty much I can score them myself. Wow! Number one, Gary North will now have to get a real job, possibly something in the service or hospitality industries. Let him work for a living like the rest of us.
+I think so. I think I can pretty much I can score them myself.
+
+[00:27:45] Art Bell:  
+Wow!
+
+[00:27:45] Caller 2:  
+Number one, Gary North will now have to get a real job, possibly something in the service or hospitality industries. Let him work for a living like the rest of us.
 
 [00:27:55] Art Bell:  
 Okay.
@@ -803,10 +815,10 @@ Yeah. Like a certain Los Angeles town, and anyway, it doesn't matter. Certain fr
 Well, I think that's great. We've been wanting that for a long time, and the FCC has kind of left us alone, and it has not helped things. Unfortunately, the FCC does not give a sanity test.
 
 [01:14:59] Art Bell:  
-That's obvious. That's obvious, and so
+Yeah, that's obvious. That's obvious, and so then-
 
 [01:15:03] Wayne Green:  
-Yeah, we have some crumbs.
+So yeah, we have some crumbs.
 
 [01:15:06] Art Bell:  
 Yeah, and so that is it. Really, is getting stricter, and that doesn't mean that you cannot have any kind of conversation you want. It means that people who go on there and use horrendous language and interfere intentionally with other people and so forth are getting caught, fined, and worse. Right?

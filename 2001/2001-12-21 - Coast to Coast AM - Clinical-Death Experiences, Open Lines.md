@@ -2037,10 +2037,16 @@ Wow.
 So it was quite an experience for me. I haven't forgotten it yet, and I'm 56 years old, and I don't think I ever will to the day I really die.
 
 [03:11:50] Art Bell:  
-And you're telling me that while you were there, there were Vegas-like games all around you,
+And you're telling me that while you were there, there were Vegas-like games all-
+
+[03:11:58] Caller 21 (Caroline):  
+Yeah.
+
+[03:11:58] Art Bell:  
+Around you?
 
 [03:12:00] Caller 21 (Caroline):  
-Around me, and I could see it on this black velvet cloth with the light from above, and all these games were being played. In the poker hands, I did see aces and eights, and I saw a royal flush in hearts. I remember it in detail because I it was something that I never had before, and I never ever repeated it again.
+All around me, and I could see it on this black velvet cloth with the light from above, and all these games were being played. In the poker hands, I did see aces and eights, and I saw a royal flush in hearts. I remember it in detail because I it was something that I never had before, and I never ever repeated it again.
 
 [03:12:24] Art Bell:  
 Well, that's great. I really appreciate your story. Thank you. I don't know what to say about that. That is a first. A Vegas-like scene on the other side. Might be all right after all, huh? That's really a first. Wildcard line, you're on the air. Hello.
@@ -2163,7 +2169,7 @@ And you could see it in a detached way. I mean, you-you were.
 I was. I was. It was as if I was standing next to you, watching you do something. I was standing next to myself.
 
 [03:17:41] Art Bell:  
-Totally detached.
+Totally detached, yeah.
 
 [03:17:42] Caller 23 (Dale):  
 Totally detached. Totally.

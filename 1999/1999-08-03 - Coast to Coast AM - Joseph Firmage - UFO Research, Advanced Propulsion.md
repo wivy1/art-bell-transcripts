@@ -217,7 +217,7 @@ Okay.
 In other words, understandings of how to engineer new types of devices which accelerate as if they were falling in directions other than down. So, having a spacecraft fall in a new direction like up.
 
 [00:38:56] Art Bell:  
-I've got you. Okay, new physics.
+Yeah, I've got you. Okay, new physics.
 
 [00:38:59] Joseph Firmage:  
 That's what. That's the kind of propulsion system that we're trying to understand. Ultimately, the second thing we study are a related group of ideas on how we can create new forms of energy, which would relieve humanity's dependence upon fossil fuel technologies. We all understand those of us who study the trajectories of ecology, the depressing statistics.
@@ -833,7 +833,7 @@ Well, I don't have Art Bell money, eh?
 No, no, you don't need Art Bell money. Look, computers are getting really-
 
 [01:47:08] Caller 2 (Mark):  
-That's right.
+That's right, yeah.
 
 [01:47:08] Art Bell:  
 I mean, you can go out and buy a 400 or 500 megahertz machine now for- actually, it's disgusting what you can buy it for now.

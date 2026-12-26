@@ -308,7 +308,7 @@ And whoa, I just heard something. Okay, and you're talking about SETI.
 Oh, SETI, yes.
 
 [00:30:48] Caller 5:  
-Yes, and how they would.
+Yes, and how they would react.
 
 [00:30:51] Art Bell:  
 Wasn't that interesting? I mean, whenever you interview anybody from SETI, they say, "Boy, the information would be out just like that, right?"
@@ -1309,7 +1309,7 @@ Democracy daughters, it's failing.
 You see more well, I mean the communists certainly had favors for the party elite, and that's what you're saying will always be.
 
 [01:55:33] Aaron C. Donahue:  
-Well, yes, only this is going to be different because it'll be in the open, and it will be an integration of the West and Eastern ideas of what a government should be. But again, you have to put it in the context of a dying Earth. We're doing this, and this system is created out of necessity. And I'm saying right now, we can avoid World War III if we go to a one-world government. If the United States government, I'm sorry to cut you off.
+Well, yes, only this is going to be different because it'll be in the open, and it will be an integration of the West and Eastern ideas of what a government should be. But again, you have to put it in the context of a dying Earth. We're doing this, and this system is created out of necessity. And I'm saying right now, we can avoid World War III if we go to a one-world government. If the United States government-I'm sorry to cut you off, Art.
 
 [01:55:58] Art Bell:  
 No, no, that's all right. I mean, do you see this as a benign dictatorship, or would you not venture that word, benign?
@@ -1963,7 +1963,7 @@ So it is rumored, yes.
 And that they're building building railroad railings, or you know, the to transport people to these camps.
 
 [02:33:44] Art Bell:  
-Let's take that one and run with it, Aaron. There are there rumors all over the place have been for years that there are these barbed wire encampments that pilots have reported they've seen from the air, and you know it's pretty deep conspiracy stuff. Is there anything to it?
+Okay, let's take that one and run with it, Aaron. There are there rumors all over the place have been for years that there are these barbed wire encampments that pilots have reported they've seen from the air, and you know it's pretty deep conspiracy stuff. Is there anything to it?
 
 [02:34:03] Aaron C. Donahue:  
 Well, first of all, I'm not a conspiracy person, but conspiracy can be fun, but in sometimes scary. In this case, there's no conspiracy. Like with NASA, there's no conspiracy to cover anything up on Mars. In this case, there's no conspiracy to throw people away in camps. First of all, there will be camps, and they'll be highly visible, and we want to make them visible to people so they know they don't want to go there. And camps are never something that's hidden or precluding something else. It's something that's upfront with everyone, and it has to be for psychological reasons and for reasons that involve crowd control. The psychological fact they're there alone will really keep people in order. Now, here's the thing: we will have camps in the future, and many of them, and more than we need. And but the camps will not be in countries like the United States, not right away. There will be a centralized government, and the United States does have plans that involve crowd control for other reasons, but not reasons that concern a singular world government or United World European Council-it's not going to be like that. So that camp that you're seeing, if it is a camp, has nothing whatsoever to do with United World Council.

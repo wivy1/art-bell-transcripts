@@ -509,7 +509,7 @@ So one way or the other, they can get it.
 Sure, and then my new one out that has one great story in it-the anthology that we wrote called "Chopped Liver."
 
 [00:41:33] Art Bell:  
-Chopped Liver? There's a title for a book, "Chopped Liver," huh?
+Chopped Liver? Now, there's a title for a book, "Chopped Liver," huh?
 
 [00:41:37] Roger Leir:  
 Chopped Liver.
@@ -518,7 +518,7 @@ Chopped Liver.
 All right. Well, as always, Doctor Leir, it's a pleasure having you here, and I want to thank you for all the work you do on behalf of those who want to know what the hell's going on out there. Thank you.
 
 [00:41:49] Roger Leir:  
-You're welcome, Mark.
+You're welcome, Art.
 
 [00:41:50] Art Bell:  
 Good night, Doctor Leir. It is a very odd world we live in, isn't it? All right. Coming up, this is going to be really fun, I think. Richard C. Hoagland is coming on next. He's got some kind of breaking news for you on the face on Mars, and then we're going to move into another area, which will be the subject of one of Richard's conferences coming up shortly. And I think it's been needed for a very, very long time. And that is what the world is going to do from the point of view of religion and all of that. If they become obvious, how will we all handle it? That's what we're going to be talking about. I'm Art Bell, and this is Coast to Coast AM.

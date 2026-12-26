@@ -431,7 +431,7 @@ Well, there's another thing I'd like you to comment on, David. Our word as a nat
 Well, I agree, and I think it's a tragedy that that kind of respect that the United States-not always, but a lot of the time-has had is being kind of trivialized away with just more and more words that change one day and don't mean anything the next.
 
 [00:36:45] Art Bell:  
-Said all this, David, what are his prospects if he faced them today of re-election?
+Having said all this, David, what are his prospects if he faced them today of re-election?
 
 [00:36:52] David Aikman:  
 I don't think Bill Clinton, under the present circumstances, could be re-elected. I say could because remember he only got 43% in the general election in 1992, and unless you had a wild-card third candidate, I think he'd be fairly resoundingly defeated.

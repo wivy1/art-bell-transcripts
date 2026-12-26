@@ -1225,7 +1225,13 @@ Or a shockwave from the bursting weapon. When a high explosive goes off close to
 So, again, so we're clear, with all of your expertise and all of your knowledge and all the work you've done on this thus far, you flat out declare the CIA depiction of what occurred and the conclusions that they have given to the American people to be flat-out lies.
 
 [02:24:18] William S. Donaldson:  
-Right, and there's a reason for that. The reason they did this, they have a tremendous problem with all these eyewitnesses, number one, what they saw. And they found a way to, if you pay close attention to that tape, they tried to use the fact that people heard sounds before they looked and saw something. And when you do speed of sound analysis from the actual crash point, the closest point of land would be like 42 to 44 seconds of sound travel time from the airplane explosion point. Now, they jumped on that. They said, okay, these people couldn't have possibly seen anything except after the fact because of this distance there. The fatal flaw is that the people I've talked to didn't hear the explosion out at sea. They heard missile launch noises, which are, you get a bang, thundering noise, and then a crackling sound as the missile goes supersonic and goes outbound. And one eyewitness we didn't get in here would tell you that he heard a boom, crackle, and then about five seconds later, a boom, crackle. And then he sees one missile going outbound at a 45-degree angle, disappearing, exploding. Then he sees the parts falling on fire, coming through a thin undercast. And then he hears two more explosions. And that's the problem. The CIA tape, they didn't talk to those people that were very explicit about this and really do a good sound analysis.
+Right, and there's a reason for that. The reason they did this, they have a tremendous problem with all these eyewitnesses, number one, what they saw. And they found a way to, if you pay close attention to that tape, they tried to use the fact that people heard sounds before they looked and saw something. And when you do speed of sound analysis from the actual crash point, the closest point of land would be like 42 to 44 seconds of sound travel time from the airplane explosion point. Now, they jumped on that. They said, okay, these people couldn't have possibly seen anything except after the fact because of this distance there. The fatal flaw is that the people I've talked to didn't hear the explosion out at sea. They heard missile launch noises, which are, you get a bang, thundering noise.
+
+[02:25:19] Art Bell:  
+Sure.
+
+[02:25:19] William S. Donaldson:  
+And then a crackling sound as the missile goes supersonic and goes outbound. And one eyewitness we didn't get in here would tell you that he heard a boom, crackle, and then about five seconds later, a boom, crackle. And then he sees one missile going outbound at a 45-degree angle, disappearing, exploding. Then he sees the parts falling on fire, coming through a thin undercast. And then he hears two more explosions. And that's the problem. The CIA tape, they didn't talk to those people that were very explicit about this and really do a good sound analysis.
 
 [02:26:02] Art Bell:  
 I'm curious, Mr. Donaldson, why would the CIA, just out of curiosity, be the one charged with coming up with an animation for an investigation that was conducted by the FBI?
@@ -1528,7 +1534,7 @@ Yeah, I'm facing west, but, yeah, I think you're right. It's going to be fun.
 All right. We don't have long to go. First-time caller line, you're on the air with Bill Donaldson. Hello. Hello there? No, I guess not. Oh, I didn't push the right button. Wildcard line, you're on the air with Bill Donaldson. Hello. He says hello there? No. East of the Rockies, let's try that. You're on the air. Okay, for some reason, we're not getting audio from these folks, and I don't have any idea what that reason could be. Very strange. I'm not used to this happening. Let me try one more time. Wildcard line, you're on the air. Hello. I can barely hear the person in the background, Bill. Very unusual. I wonder what possibly could be causing this.
 
 [02:55:58] William S. Donaldson:  
-I can't hear him either. While you're working on that, I could finish that comment about Pierre Salinger.
+Yeah, I can't hear him either. While you're working on that, I could finish that comment about Pierre Salinger.
 
 [02:56:04] Art Bell:  
 Oh, absolutely. You met with him, you said.

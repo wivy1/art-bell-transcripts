@@ -1315,19 +1315,19 @@ I don't. I think that's a minimum. I think that's what you sort of should have e
 And if you have all of those things, doctor, you also probably should have a gun.
 
 [01:42:33] Tess Gerritsen:  
-Well, okay, that's a personal choice. That's a personal -
+Well, okay, that's a personal choice. That's a personal choice.
 
 [01:42:35] Art Bell:  
 It's a personal choice, but for the kind of woman who writes the kind of books you do, if that didn't occur to you, I would be very shocked indeed.
 
 [01:42:45] Tess Gerritsen:  
-Well, I'm not going to talk about guns.
+Yeah, well, I'm not going to talk about guns.
 
 [01:42:48] Art Bell:  
 All right, that's fine.
 
 [01:42:49] Tess Gerritsen:  
-I'm not going to even -
+I'm not going to even say whether I have one.
 
 [01:42:50] Art Bell:  
 That also answers it just fine. Thank you.
@@ -1336,7 +1336,19 @@ That also answers it just fine. Thank you.
 Yeah.
 
 [01:42:54] Art Bell:  
-But getting back to evil for a moment, Doc. Yes. I interviewed a great man named Father Malachi Martin. He was very, very close to two popes. He was a very fascinating, very deep, very believable man.
+But getting back to evil for a moment, Doc.
+
+[01:42:56] Tess Gerritsen:  
+Yes.
+
+[01:42:57] Art Bell:  
+I interviewed a great man named Father Malachi Martin. He was very-
+
+[01:43:03] Tess Gerritsen:  
+Oh yes.
+
+[01:43:03] Art Bell:  
+Very close to two popes. He was a very fascinating, very deep, very believable man.
 
 [01:43:12] Tess Gerritsen:  
 He has done exorcisms, hasn't he?

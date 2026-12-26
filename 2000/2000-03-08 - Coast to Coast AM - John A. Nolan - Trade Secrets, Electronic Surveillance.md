@@ -1086,7 +1086,13 @@ I know that a bunch of the high-profile drug dealers in South America that were 
 Yep, you're right.
 
 [01:09:41] Art Bell:  
-And now they've had some pretty big busts here in this country too. Is it not reasonable to conclude that a lot of those have been with the help of the British version of Echelon?
+And now they've had some pretty big busts here in this country too.
+
+[01:09:44] John A. Nolan:  
+Yes.
+
+[01:09:45] Art Bell:  
+Is it not reasonable to conclude that a lot of those have been with the help of the British version of Echelon?
 
 [01:09:54] John A. Nolan:  
 That would be a reasonable conclusion,
@@ -2064,7 +2070,7 @@ Yeah, we've done some stuff like that ourselves.
 Yeah, we have.
 
 [01:56:34] Art Bell:  
-I do believe there was an action or two at Osama bin Laden, whether it was proper and or just a baby milk factory. I don't know, but we.
+I do believe there was an action or two at Osama bin Laden, whether it was proper and or just a baby milk factory. I don't know, but we did.
 
 [01:56:45] John A. Nolan:  
 Yeah, as a matter of fact, I joke with some people every once in a while that it must have been really a tough job to get those 47 tons of chemically treated sand in there before the inspectors came in, around the baby factory. The baby food factory.

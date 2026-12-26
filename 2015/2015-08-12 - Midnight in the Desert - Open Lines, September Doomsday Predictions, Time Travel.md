@@ -898,7 +898,13 @@ So I wouldn't say smoothly, but it flows differently.
 Differently. That's the way to put it, I guess. Yes. Do you like your work?
 
 [00:49:10] Caller 7 (Jay):  
-I love my work. Yes, it's been a lifelong thing. I didn't get employed, or I won't get fired. It's just a yeah. I was born into it, literally born into it.
+I love my work. Yes, it's been a lifelong thing. I didn't get employed, or I won't get fired. It's just a yeah. I was born into it.
+
+[00:49:20] Art Bell:  
+Right.
+
+[00:49:20] Caller 7 (Jay):  
+Literally born into it.
 
 [00:49:22] Art Bell:  
 I get it. I get it.

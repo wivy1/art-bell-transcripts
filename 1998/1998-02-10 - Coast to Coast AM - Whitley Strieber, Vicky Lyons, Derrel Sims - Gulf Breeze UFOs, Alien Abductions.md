@@ -815,7 +815,7 @@ I've got you. That's a very very good start.
 So I don't have the problem.
 
 [01:14:15] Art Bell:  
-Me try this question out on you. What percentage of the cases that you take on, after the physical evidence, would you say offer unambiguous proof?
+Let me try this question out on you. What percentage of the cases that you take on, after the physical evidence, would you say offer unambiguous proof?
 
 [01:14:33] Derrel Sims:  
 Let me see if I can. Would you phrase that once again for me?
@@ -839,16 +839,16 @@ Now, what happens if I deduct the 10 to 15% that you suggested might be subject 
 Well, the most important thing there is the skill of the person. This is you have to know how to weed that out. You have to be able to spot it. Let me give if I may a very quick example. My senior investigator Dale Musser, a very fine investigator, had a lady come in, and this lady is beyond question an abductee. She has been seen by eight other people on board craft at the same time in a mass abduction of eight people.
 
 [01:15:27] Art Bell:  
-Eight separate.
+Eight separate people?
 
 [01:15:28] Derrel Sims:  
 There's no question this lady is an abductee.
 
 [01:15:30] Art Bell:  
-Eight separate people on the same craft, same time,
+Eight separate people-
 
-[01:15:33] Derrel Sims:  
-Same. It was. It's called the mass abduction event of 1992. It's one of my. It's a. It's a case that I'll mention a little later on in this that you'll just absolutely find astounding, but the point is that the lady is no question an abductee, but she also hallucinates, and we know that. She comes in, sits down, says, "Derrel, I'd like for you to work with me, because I've been abducted." He says, "Okay, have a seat." And she, he questions her a bit, and everything's a little dubious.
+[01:15:31] Derrel Sims:  
+On the same craft, same time, same- It was. It's called the mass abduction event of 1992. It's one of my. It's a. It's a case that I'll mention a little later on in this that you'll just absolutely find astounding, but the point is that the lady is no question an abductee, but she also hallucinates, and we know that. She comes in, sits down, says, "Derrel, I'd like for you to work with me, because I've been abducted." He says, "Okay, have a seat." And she, he questions her a bit, and everything's a little dubious.
 
 [01:16:08] Art Bell:  
 Oh, that, folks, is the sound of a broken telephone line. These things occasionally occur. Interestingly, these things more frequently occur when we have a guest talking of the kinds of things you're hearing right now. Quite remarkable, I would say. So we'll pick up Derrel on the other side of the news at the top of the hour. Very suspicious.       Now, updating you on a story with regard to the Canadian who has won a gold medal and has been disqualified for the use, or let me rephrase that, disqualified for testing positive for the use of marijuana, or marijuana present in his system. We're finding now that the claim is that it was secondhand smoke, that he was in the presence of some people that were smoking marijuana. But you know, again, I want to say, why would marijuana, just as a matter of interest, pharmaceutically, why would marijuana be considered a disqualifier for a gold medal? Most people, I think, in medicine regard marijuana as kind of a lazy drug that people kind of get laid back. Certainly, it's not regarded as an athletic stimulant or a stimulant for the body. So it seems to me that Canada is really getting screwed here. I was not aware that the that a positive test for marijuana would disqualify one for a gold medal, but apparently that has occurred. One more item I would like to urge everybody, everybody, to get to my website asap. See the photograph we put up there last hour. It is a photograph of an object, an unambiguously clear object, in Pensacola, Florida. In addition, we've got the Mexican photographs up there, showing a craft passing behind a high-rise building in Mexico City. Now we are discussing, when we get him back here in a moment, if we get him back with Derrel Sims, the reality of what's going on, what these creatures are, who they are, who they aren't, what they're doing to people, and what we can expect. That's all coming up as we continue with Coast to Coast AM from the High Desert. That's exactly what this is. I'm Art Bell. Don't touch that dial.
@@ -2381,7 +2381,7 @@ I've got a question. I had this is kind of amazing. I was eight, seven or eight,
 Well, again, you know, you should be going through some sort of a regression to find out what really happened to you. The stories, Derrel, are endless and seem very similar, don't they?
 
 [03:15:36] Derrel Sims:  
-Yes, they do. I've seen a gentleman in Brazil. He showed me is a book he had of 179 different kinds of aliens. He had studied for over years in Brazil, he said. What do you think of my work? And I said, Well, can I be blunt? And he said, Yes. And I said, Most of them are all the same guy. He said, What are you saying? I said, Look at the beings. I said, Every one of them have got one thing in common. He said, What's that? And I said, Look at them. He said, Oh God, they all got black eyes.
+Yes, they do. I've seen a gentleman in Brazil. He showed me is a book he had of 179 different kinds of aliens. He had studied for over 30 years in Brazil. He said, "What do you think of my work?" And I said, Well, can I be blunt? And he said, Yes. And I said, Most of them are all the same guy. He said, What are you saying? I said, Look at the beings. I said, Every one of them have got one thing in common. He said, What's that? And I said, Look at them. He said, Oh God, they all got black eyes.
 
 [03:16:03] Art Bell:  
 Yep.

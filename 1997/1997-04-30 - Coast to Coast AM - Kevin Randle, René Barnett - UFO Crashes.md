@@ -359,7 +359,7 @@ All right, all right, both of you. The anniversary of Roswell is coming up. What
 Gee, it would be hard for me to say if anyone's holding back information that they're going to reveal on the anniversary. But that would certainly be an exciting premise to go on. I would think that that would be a great time to reveal it.
 
 [00:29:10] Art Bell:  
-It would be.
+It would be, yes.
 
 [00:29:10] René Barnett:  
 Kevin, do you have any inside info?
@@ -829,13 +829,13 @@ But again, it is speculation, completely and totally speculative. My favorite th
 All right, try this one out for size, Art. This suggestion may have already been tried, but I haven't heard of it. Why not have the top ufologists file a suit against the government in order to call witnesses to present the evidence? Short of that, why not get with some production company, broadcast a live trial with real attorneys and a real jury, and present the evidence live, not rehearsed. Get a real judge, present the evidence in a court setting. If the evidence is there, present it in a forum that will affect the most people. Broadcast the trial during the day, and I'll bet the press would love it. If you do that, you in effect take it away from the tabloids. Have it live, not scripted. Have it take time, like the OJ trial, so it can sink in. Kind of a good idea. I wonder if anybody's thought of it, and if they haven't, there is the idea. Would that be one approach?
 
 [01:20:49] Kevin Randle:  
-It certainly would be one approach, but we have to remember that we're dealing with a scientific question as opposed to a legal question, and the other thing that we always have to look at is what I find particularly persuasive in the way of evidence may not be sufficient to persuade you, or what you find to be persuasive may not be sufficient to persuade
+It certainly would be one approach, but we have to remember that we're dealing with a scientific question as opposed to a legal question, and the other thing that we always have to look at is what I find particularly persuasive in the way of evidence may not be sufficient to persuade you, or what you find to be persuasive may not be sufficient to persuade me.
 
 [01:21:11] Art Bell:  
-Me. Witness the outcome of the OJ trial.
+Witness the outcome of the OJ trial.
 
 [01:21:13] Kevin Randle:  
-Yeah, absolutely. We've got a real problem with trying to present the evidence for the UFOs, and I think our mistake as ufologists has been not presenting it in a proper scientific setting, not following the proper scientific protocols. And if we elevate our standards to the scientific standards, then we may make some progress. But that is something that we have not been able to do to this
+Yeah, absolutely. We've got a real problem with trying to present the evidence for the UFOs, and I think our mistake as ufologists has been not presenting it in a proper scientific setting, not following the proper scientific protocols. And if we elevate our standards to the scientific standards, then we may make some progress. But that is something that we have not been able to do to this point.
 
 [01:21:45] Art Bell:  
 Okay, let's go back to the phones. West of the Rockies, you're on the air with Kevin Randle. Hi. Hello there.

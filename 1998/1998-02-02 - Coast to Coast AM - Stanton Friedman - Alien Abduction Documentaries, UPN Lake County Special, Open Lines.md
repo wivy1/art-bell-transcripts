@@ -1433,7 +1433,7 @@ Well, that's what Doctor Greer is doing.
 Well, yes and no. I worry. I wrote a long, a full page of criticism to Steve Bassett of that proposal or whatever it was,
 
 [02:14:11] Art Bell:  
-Which is on hold right now because of all the other Washington
+Which is on hold right now because of all the other Washington news.
 
 [02:14:15] Stanton Friedman:  
 Yeah, I would hope so. Thousands of pictures of extraterrestrial stuff. Well, certainly there are thousands of pictures around, but how much of it has been vouched for, certified, evaluated? How many of the witnesses that they're talking about have been vetted, or are we dealing with wannabes, people with their 15 minutes of joy? And how much of what they say can be verified, validated? The debunkers will just eat up. You made claims that are not substantiable. What does it mean? Who does the vetting? You know, and what powers do you have? And that's where you know we need a 10 star technology. But certainly, when we look at what has he spent forty million? I've heard different numbers this week.
@@ -1988,13 +1988,19 @@ Who would you?
 Well, depending on where they are, I'd have them contact John Carpenter, the MUFON abductions coordinator, most of the people around the country who are involved in good abduction research. And get out of the way. I put the party that contacts me in touch with somebody who knows where to find the right people, and let them go at it. And that works. I talked to somebody in New Mexico. She had called me. She obviously upset and distressed. And I talked to her for quite some time, and then we're pleased with what happened. So I'm not going to stand up and say, "Hey, I do hypnotherapy or anything like that." I don't. But I do keep my hand on the pulse, and as I say, I've met with, I've been in Betty Hill's house, I've been in Travis's house, I've talked to other abductees.
 
 [03:02:57] Art Bell:  
-How do you feel about the Travis Walton abduction? I interviewed Travis and his boss Mike.
+How do you feel about the Travis Walton abduction case? I interviewed Travis and his boss-
+
+[03:03:02] Stanton Friedman:  
+Mike.
+
+[03:03:02] Art Bell:  
+Mike.
 
 [03:03:03] Stanton Friedman:  
-Mike Rogers,
+Mike Rogers, yep.
 
 [03:03:04] Art Bell:  
-Yeah. Yep.
+Yep.
 
 [03:03:05] Stanton Friedman:  
 Well, I was in there when we did. Those are real. I was very favorably impressed. I've seen them several times since. As a matter of fact, the two of them came up here to Fredericton, New Brunswick, to speak at the University of New Brunswick last year. After a conference, we were both at in New Hampshire.
