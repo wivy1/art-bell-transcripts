@@ -2018,10 +2018,13 @@ When you say raw data, the super resolution frame eight one.
 He's not talking about that.
 
 [02:41:02] Richard C. Hoagland:  
-But that is a raw data.
+But that is a raw data frame.
 
 [02:41:04] Ron Nicks:  
-Yeah, yeah. Richard's correct in that. That is raw data.
+Yeah, yeah. Richard's correct in that, Art. That is raw data.
+
+[02:41:06] Richard C. Hoagland:  
+That is NASA data.
 
 [02:41:08] Richard C. Hoagland:  
 What we've done is present that untouched.
@@ -2030,16 +2033,52 @@ What we've done is present that untouched.
 Right.
 
 [02:41:10] Richard C. Hoagland:  
-And then what we simply did was apply what's called a high pass filter, right, which sharpens edges, and we presented them side by side so you can compare. We clearly label them.
+And then what we simply did was apply what's called a high pass filter,
+
+[02:41:15] Ron Nicks:  
+Right.
+
+[02:41:15] Art Bell:  
+Right.
+
+[02:41:16] Richard C. Hoagland:  
+Which sharpens edges,
+
+[02:41:17] Art Bell:  
+Right.
+
+[02:41:17] Richard C. Hoagland:  
+And we presented them side by side so you can compare. We've clearly labeled them.
 
 [02:41:21] Ron Nicks:  
-Yeah,
+Yep.
 
 [02:41:22] Richard C. Hoagland:  
-Eight one nine seven seven is a raw NASA frame from their computers. Okay, and the stunning geometry in that frame correlates with the broader color view that Ron has been discussing.
+Eight one nine seven seven is a raw NASA frame
+
+[02:41:26] Ron Nicks:  
+Right.
+
+[02:41:26] Richard C. Hoagland:  
+From their computers.
+
+[02:41:27] Art Bell:  
+Okay.
+
+[02:41:28] Ron Nicks:  
+Richard's right about that.
+
+[02:41:28] Richard C. Hoagland:  
+And the stunning geometry in that frame correlates with the broader color view that Ron has been discussing.
 
 [02:41:36] Ron Nicks:  
-And all I'm saying is, I find it easier to discuss with folks what they might see in the broader color view than they would in the raw data as demonstrated in the high res photo. All right, that's all I'm saying.
+And all I'm saying is, I find it easier to discuss with folks what they might see in the broader color view than they would in the raw data as demonstrated in the high res photo.
+
+[02:41:46] Art Bell:  
+All right.
+
+[02:41:46] Ron Nicks:  
+That's all I'm saying.
 
 [02:41:47] Art Bell:  
 All right, so the high res photo then is not an enhanced photo. It is as it is.

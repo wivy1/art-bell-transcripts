@@ -1039,13 +1039,13 @@ Yeah, pretty much. Right now, I mean-
 Going to be on your back porch?
 
 [00:38:26] Michael Marcum:  
-Well, I'm living in an apartment right now, and yeah, I'm on the third floor too. So I'll probably move before I do that.
+Well, I'm living in an apartment right now, and yeah, I'm on the third floor too. So I'll probably move before I do that. Like...
 
 [00:38:37] Art Bell:  
-Like, that- that might be good.
+That- that might be good.
 
 [00:38:38] Michael Marcum:  
-Yeah,
+Yeah.
 
 [00:38:39] Art Bell:  
 That might be good. That might not go well in an apartment.

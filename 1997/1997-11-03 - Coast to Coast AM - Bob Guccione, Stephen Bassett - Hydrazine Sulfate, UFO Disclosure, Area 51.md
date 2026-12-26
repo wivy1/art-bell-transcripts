@@ -561,10 +561,16 @@ No, paradigmrg. R-G. Yeah. Paradigm letter R letter G at aol dot com.
 At aol dot com. Okay.
 
 [01:08:53] Stephen Bassett:  
-Now, having said that, let's talk about what's happened since we were I was on the show last. There are a number of things going on. The way you need to think about this is think about the government's posture, right? Which is kind of a, I guess that's really a an ephemeral thing. It doesn't have any substance. It's just a posture. Think of it as sitting in the middle of a circle, being encroached on from all sides. One of these sides, on one side, encroaching on this, are the activities of several groups involved primarily in getting meetings with any entities within the government which can be constructive. Now, probably the foremost group along these lines is CSETI, and I'd like to comment on it a little bit.
+Now, having said that, let's talk about what's happened since we were I was on the show last. There are a number of things going on. The way you need to think about this is think about the government's posture, right? Which is kind of a, I guess that's really a an ephemeral thing. It doesn't have any substance. It's just a posture. Think of it as sitting in the middle of a circle, being encroached on from all sides. One of these sides, on one side, encroaching on this, are the activities of several groups involved primarily in getting meetings with any entities within the government which can be constructive. Now, probably the foremost group along these lines is CSETI,
+
+[01:09:42] Art Bell:  
+Mm-hmm.
+
+[01:09:42] Stephen Bassett:  
+And I'd like to comment on it a little bit.
 
 [01:09:44] Art Bell:  
-Right,
+All right.
 
 [01:09:45] Stephen Bassett:  
 UFO movement has always had some political activity going on since the very beginning, which we sort of pegged down in the very late '40s. So the politics of UFOs is not new; it has been going on. But for a host of reasons, which by and large were not the fault of the people pursuing the political issues, there wasn't enough oomph to get all the way home. You had people who made it first base, and some made it to second, but there was nobody around in third. In the early '90s, I think a very significant dynamic changed, and obviously there's a lot going on, and one could debate this. But from my point of view, that this significant change in dynamic was the entrance into this political arena of CSETI and Steven Greer. And the reason it was significant was this: Steven Greer is a very charismatic, a very thoughtful, very focused, and very intense person. These are qualities often associated with strong leaders.

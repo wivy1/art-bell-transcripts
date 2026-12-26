@@ -585,13 +585,13 @@ Well, I think there'd be a lot of business opportunities going on. So there woul
 All right. Well, I've watched the Orient. We went through a whole giant spate of quakes there, Japan, north of Japan, then down near the Indian Ocean, and even in South America. Now in Alaska, it so all these areas have been so active at various times, and yet the West Coast, even though it's had a couple minor or mid level occurrences, is really more minor. Has not let loose. Are we due?
 
 [00:36:13] Charles Watson:  
-Oh yeah, it's a good time to be into earthquake reporting, Art. I mean, from a geologist point of view, this is really exciting.
+Oh yeah, it's a good time to be into earthquake reporting, Art. I mean, from a geologist's point of view, this is really exciting.
 
 [00:36:24] Art Bell:  
-Yeah,
+Yeah, I guess it is.
 
 [00:36:25] Charles Watson:  
-I guess is because it's really it's happening now. This is what's going on, and it's when you when I look at North America, when I look at the western coast of North America, even inland, the Rocky Mountains region, all the way to the east coast, it's and I look at past seismicity patterns. It doesn't seem like they match. Something's gone really quiet. We it looks like we should be having a few more of these sixes and sevens happening, but they're just they're not accompanying, and so you tap your finger and go, when are they going to occur?
+Because it's really it's happening now. This is what's going on, and it's when you when I look at North America, when I look at the western coast of North America, even inland, the Rocky Mountains region, all the way to the east coast, it's and I look at past seismicity patterns. It doesn't seem like they match. Something's gone really quiet. We it looks like we should be having a few more of these sixes and sevens happening, but they're just they're not accompanying, and so you tap your finger and go, when are they going to occur?
 
 [00:37:00] Art Bell:  
 Yeah, when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?

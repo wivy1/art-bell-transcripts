@@ -572,10 +572,16 @@ Absolutely should have died, and it was a miracle, Mark. I watched it happen. No
 Exactly. You know, you say the word prayer, and it scares some people.
 
 [00:52:15] Art Bell:  
-I know,
+I know, I know.
 
 [00:52:16] Mark Smith:  
-I know, but not me. But no, me neither. I can tell you, you know, I have lived through it myself, just the same way you're describing it with Dannion. There is no question that something is definitely going on out there, and it literally doesn't matter whether you're in the next room or you're all the way around the globe. That energy gets there to the person, just like a letter sent from a lover. It's just the most amazing thing. And physicists hate this. It's what they call a non-local event.
+But...
+
+[00:52:16] Art Bell:  
+Not me.
+
+[00:52:17] Mark Smith:  
+But no, me neither. I can tell you, you know, I have lived through it myself, just the same way you're describing it with Dannion. There is no question that something is definitely going on out there, and it literally doesn't matter whether you're in the next room or you're all the way around the globe. That energy gets there to the person, just like a letter sent from a lover. It's just the most amazing thing. And physicists hate this. It's what they call a non-local event.
 
 [00:52:51] Art Bell:  
 I know, I know.

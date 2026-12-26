@@ -1180,11 +1180,14 @@ I'm sorry to disappoint you.
 [01:16:17] Caller 3:  
 You're not disappointing me. I listen to you every night of my life. Okay, Art. What I want to know is, I want to take your trip, but I want to fly to Moscow with you.
 
-[01:16:26] Art Bell:  
-Yeah,
-
 [01:16:28] Caller 3:  
-That's the way I'll do it. I'm widowed. I travel the world, and I I want to go to St. Petersburg. It's a part of the world I have not been. Huh. But if you fly to Moscow, I'll take your trip and I'll fly to Moscow with you. I'm not a threat. I'm 68 years old.
+Yeah, that's the way I'll do it. I'm widowed. I've traveled the world, and I I want to go to St. Petersburg. It's a part of the world I have not been.
+
+[01:16:37] Art Bell:  
+Uh-huh.
+
+[01:16:38] Caller 3:  
+But if you fly to Moscow, I'll take your trip and I'll fly to Moscow with you. I'm not a threat. I'm 68 years old.
 
 [01:16:45] Art Bell:  
 Are you?

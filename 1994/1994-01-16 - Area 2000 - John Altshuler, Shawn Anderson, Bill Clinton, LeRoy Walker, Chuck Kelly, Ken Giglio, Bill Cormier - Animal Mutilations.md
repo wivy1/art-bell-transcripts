@@ -166,10 +166,16 @@ Using them for nutrition.
 If that were the intent, Doctor, would those samples be typical of what you would want for that sort of research?
 
 [00:19:00] John Altshuler:  
-That also is a very difficult question to answer, and the only reason I say that, not that I'm trying to be evasive, is that the genetic code, which has been described for many years, you know, 30 years anyway. Watson and Crick did that eloquently a long time ago, and there's been a great deal of additional information in the last number of years, especially the last few, regarding changes in the code. But nonetheless, the genetic code is uniform for tissue, be it from the eye, the rectum, anogenital area, chest, doesn't really matter.
+That also is a very difficult question to answer, and the only reason I say that, not that I'm trying to be evasive, is that the genetic code, which has been described for many years, you know, 30 years anyway. Watson and Crick did that eloquently a long time ago, and there's been a great deal of additional information in the last number of years, especially the last few, regarding changes in the code. But nonetheless, the genetic code is uniform for tissue, be it from the eye, the rectum, anogenital area,
+
+[00:19:37] Art Bell:  
+Mm-hmm.
+
+[00:19:38] John Altshuler:  
+Chest, doesn't really matter.
 
 [00:19:41] Art Bell:  
-All right,
+All right, but...
 
 [00:19:41] John Altshuler:  
 These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.

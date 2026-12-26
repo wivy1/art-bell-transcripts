@@ -1978,28 +1978,67 @@ And there I am.
 When you feel excited, your heart starts speeding up.
 
 [03:10:55] Caller 8:  
-Oh yeah,
+Oh yeah. And it just...
 
 [03:10:56] Albert Taylor:  
-Your heartbeat, and yeah, that usually keeps you grounded.
+Your heartbeat, and yeah, that
+
+[03:10:57] Caller 8:  
+Exactly.
+
+[03:10:57] Albert Taylor:  
+Usually keeps you grounded.
 
 [03:10:59] Caller 8:  
-Yeah,
+Yeah, yeah.
 
 [03:10:59] Albert Taylor:  
 And then when you calm down, then you release.
 
 [03:11:01] Art Bell:  
-No, no offense, Al, but if enthusiasm keeps you from getting airborne, how do you ever travel?
+No, no offense, Al, but...
+
+[03:11:02] Caller 8:  
+Exactly.
+
+[03:11:03] Art Bell:  
+No offense, Al, but if enthusiasm keeps you from getting airborne, how do you ever travel?
 
 [03:11:07] Albert Taylor:  
 Well, you have to find the balance from fear to excitement.
 
 [03:11:12] Art Bell:  
-You're a very yeah, but you're a very enthusiastic person about all of this.
+You're a very...
+
+[03:11:12] Albert Taylor:  
+Find that balance.
+
+[03:11:13] Art Bell:  
+Yeah, but you're a very enthusiastic person about all of this. And...
+
+[03:11:17] Caller 8:  
+I...
 
 [03:11:17] Albert Taylor:  
-I it just took a lot of practice, Art. Just coming to that door like that kitten coming to the door. You know, being frightened, getting enthusiastic, being excited. Yeah, I'm a cat person. That works for you.
+It just took a lot of practice, Art. Just coming to that door like that kitten
+
+[03:11:22] Art Bell:  
+Uh-huh.
+
+[03:11:22] Albert Taylor:  
+Coming to the door. You know, being frightened, getting enthusiastic, being excited.
+
+[03:11:26] Art Bell:  
+Yeah, I'm a cat person.
+
+[03:11:26] Albert Taylor:  
+Eventually you find a balance
+
+[03:11:28] Art Bell:  
+I'm a...
+
+[03:11:28] Albert Taylor:  
+Where that works for you.
 
 [03:11:29] Art Bell:  
 I'm a cat person. I can relate. Do you have a question, ma'am?

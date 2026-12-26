@@ -238,13 +238,19 @@ All right, now let us go. I think to Florida. Had that been an airplane we were 
 I am here.
 
 [00:24:51] Art Bell:  
-All good. Where are you in Florida?
+Oh, good. Where are you in Florida?
 
 [00:24:54] Martin Caidin:  
-We are at the southern tip of Cape Canaveral, which is the Air Force station for missile launches, and just above that is the Kennedy Space Center, where we send up the shuttles.
+We are at the southern tip of Cape Canaveral, which is the Air Force station for missile launches, and just above that is the Kennedy Space Center,
+
+[00:25:04] Art Bell:  
+Right.
+
+[00:25:04] Martin Caidin:  
+Where we send up the shuttles.
 
 [00:25:06] Art Bell:  
-Certainly,
+You certainly do.
 
 [00:25:07] Martin Caidin:  
 And south of us is the giant installation known as Patrick Air Force Base, and in between we've got a huge submarine fleet and a main research center. So we've got an awful lot of these things around here. This is active day and night.

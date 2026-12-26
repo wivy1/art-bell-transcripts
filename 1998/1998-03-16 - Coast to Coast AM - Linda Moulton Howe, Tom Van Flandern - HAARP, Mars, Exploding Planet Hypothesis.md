@@ -344,13 +344,13 @@ Yes, that is correct. Reconstructing the history of the solar system as best we 
 Yeah. Other words, you're suggesting that this large planet, of which Mars was a moon, blew up, created comets, created asteroids, and threw off a whole bunch of stuff all at once, and that occurred at the same time that our friends, the dinosaurs, died during that Tunguska, was it?
 
 [00:57:40] Tom Van Flandern:  
-No,
+No, Tunguska was...
 
 [00:57:40] Art Bell:  
-Tunguska. No, I'm the KT event. KT. KT.
+No, I'm... the KT event. KT event.
 
 [00:57:43] Tom Van Flandern:  
-That's right.
+KT, that's right.
 
 [00:57:44] Art Bell:  
 Thank you. The KT.

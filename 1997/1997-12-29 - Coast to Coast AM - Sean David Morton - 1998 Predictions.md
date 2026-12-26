@@ -2405,13 +2405,16 @@ I'm doing good. Thanks. It's nice and sunny in California.
 Happy New Year to you, though. How does this frequency change as it's happening, and the electronic failures that you see? How is this going to affect our nuclear facilities, such as our energy plants that are nuclear, nuclear weapons, nuclear subs, nuclear ships, airplanes,
 
 [03:10:18] Sean David Morton:  
-Gosh, an awfully good question, actually. The only thing that I can think that it affects is, jeez, you know, tell you the truth, not being a technical expert really in those fields, I couldn't tell you, other than the fact that they would affect the they would infect the computer systems that that directly control the flows. That's about all I can think of. Other than that, because it's a self-contained power system, any of these power systems that are generating a like a 60-cycle frequency have to be somehow grounded. That's a great question. I should. It is. I really don't have an answer.
+Gosh, an awfully good question, actually. The only thing that I can think that it affects is, jeez, you know, tell you the truth, not being a technical expert really in those fields, I couldn't tell you, other than the fact that they would affect the they would infect the computer systems that that directly control the flows. That's about all I can think of. Other than that, because it's a self-contained power system, any of these power systems that are generating a like a 60-cycle frequency have to be somehow grounded. That's a great question. I should...
+
+[03:10:54] Art Bell:  
+It is, and...
+
+[03:10:55] Sean David Morton:  
+I really don't have an answer for that. I don't know.
 
 [03:10:55] Art Bell:  
-Have to ponder around that one a little bit. All right, east of the Rockies, you're on the air with Sean David Morton.
-
-[03:10:59] Caller 24 (Fagina):  
-Hello?
+Gonna have to ponder around that one a little bit. All right, east of the Rockies, you're on the air with Sean David Morton. Hello.
 
 [03:11:00] Caller 24 (Fagina):  
 Hi, Art. This is Fagina in Milwaukee.
@@ -2422,8 +2425,11 @@ Hi there.
 [03:11:04] Caller 24 (Fagina):  
 I've talked to you before. I want to say I think it's great you're a Packers fan. I am too, and I think that the Packers are going to make it to the Super Bowl and beat the Forty Niners by more than ten points.
 
+[03:11:15] Sean David Morton:  
+There you go.
+
 [03:11:15] Art Bell:  
-You know this has look. This has not as much to do with being a Packer fan as it does with objectively looking at irresistible force.
+You know, this has... Look. This has not as much to do with being a Packer fan as it does with objectively looking at irresistible force.
 
 [03:11:25] Caller 24 (Fagina):  
 True. True.
@@ -2447,16 +2453,31 @@ I, to tell you the truth, I didn't get that far. I tell you what, all these peop
 Yes,
 
 [03:12:11] Sean David Morton:  
-And you know continues to be a lot of UFO activity out there. The only long range thing that I've got to say about Wisconsin is that the you've got an area of the Great Lakes that not so much this year, but I think next year it's getting considerably colder in that entire area, and at some point in the very near future, within the next couple of years, the Great Lakes become one large inland sea and they begin to freeze over. I mean, it's about two years ago it rained so much that the Great Lakes became this inland sea and then froze, but you'll literally have a period of time where we'll be able to take like ice catamarans all the way across the Great Lakes and
+And you know continues to be a lot of UFO activity out there. The only long range thing that I've got to say about Wisconsin is that the you've got an area of the Great Lakes that not so much this year, but I think next year it's getting considerably colder in that entire area, and at some point in the very near future, within the next couple of years, the Great Lakes become one large inland sea and they begin to freeze over. I mean, it's about two years ago it rained so much that the Great Lakes became this inland sea and then froze, but you'll literally have a period of time where we'll be able to take like ice catamarans all the way across the Great Lakes and...
+
+[03:12:53] Art Bell:  
+Hmm.
 
 [03:12:54] Caller 24 (Fagina):  
-Wow. You know, and the Milwaukee's right on Lake Michigan.
+Wow.
+
+[03:12:55] Sean David Morton:  
+You know, and the...
+
+[03:12:55] Caller 24 (Fagina):  
+Yeah. Milwaukee's right on the...
+
+[03:12:56] Sean David Morton:  
+Even...
+
+[03:12:56] Caller 24 (Fagina):  
+On Lake Michigan, so that...
 
 [03:12:57] Sean David Morton:  
-So the even stranger thing is, is that these cold fronts that used to be up in Alaska and Canada are now sort of moving down into the central part of the United States, which is not a good thing because you're you know you're looking at Alaskan and Canadian winters now moving into the breadbasket of the United States, affecting the food supply.
+The even stranger thing is, is that these cold fronts that used to be up in Alaska and Canada are now sort of moving down into the central part of the United States, which is not a good thing because you're you know you're looking at Alaskan and Canadian winters now moving into the breadbasket of the United States, affecting the food supply.
 
 [03:13:14] Caller 24 (Fagina):  
-Right,
+Right. Right.
 
 [03:13:15] Sean David Morton:  
 That's the biggest problem that I see, and of course because the winters have been so cold, they've destroyed the bee production, and so you don't have a lot of bees, you don't have the pollen, and I do think that we're entering like a second ice age. It's a it's the end. It's the beginning of another 500-year cycle where we're entering sort of a miniature glacial age that is descending upon the central part of the United States. That within the next, you know, very shortly, next two to three to four years, combined with some blights on the wheat crops, is going to create some very severe food shortages in the United States. And of course, Wisconsin makes a lot of that food.
@@ -2465,4 +2486,19 @@ That's the biggest problem that I see, and of course because the winters have be
 Yes, they do.
 
 [03:13:55] Art Bell:  
-All right. All right. What do you think?
+All right.
+
+[03:13:55] Caller 24 (Fagina):  
+Okay.
+
+[03:13:56] Art Bell:  
+All right.
+
+[03:13:56] Caller 24 (Fagina):  
+What do you think...
+
+[03:13:57] Sean David Morton:  
+Let me just...
+
+[03:13:57] Caller 24 (Fagina):  
+What?

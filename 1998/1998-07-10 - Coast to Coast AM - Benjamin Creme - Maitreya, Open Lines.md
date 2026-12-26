@@ -1001,10 +1001,10 @@ Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it b
 But I get what you're saying. Yeah. Okay. There you are. I told you there'd be a lot of that.
 
 [01:27:40] Benjamin Creme:  
-You believe in that interpretation of your scriptures? I don't. I believe that the scriptures are real. They are prophetic and truth. But it is a question of how you interpret them. They are not meant to be taken literally. They are symbolic, and symbolically and esoterically interpreted, they show a very different picture to what your expectations, no doubt, are. But let's not try to be clever about this. The tree is known by its fruit. When you see Maitreya, when you experience his love, his wisdom, the insight, the mind which is crystal clear and can cut through to the heart of every problem and illuminate the problems for us, when you see his total, absolute compassion, I believe that you will have no difficulty in seeing him as he is, the Lord of Love. Return this time himself with Jesus and a whole group of other masters, some of whom were the disciples around Jesus in Palestine, who are now masters in their own right, and this will change your view not only of Maitreya but of the Bible interpretation which you take literally and accept as the profound truth.
+You believe in that interpretation of your scriptures? I don't. I believe that the scriptures are real. They are prophetic and truth. But it is a question of how you interpret them. They are not meant to be taken literally. They are symbolic, and symbolically and esoterically interpreted, they show a very different picture to what your expectations, no doubt, are. But let's not try to be clever about this. The tree is known by its fruit. When you see Maitreya, when you experience his love, his wisdom, the insight, the mind which is crystal clear and can cut through to the heart of every problem and illuminate the problems for us, when you see his total, absolute compassion, I believe that you will have no difficulty in seeing him as he is, the Lord of Love. Return this time himself with Jesus and a whole group of other masters, some of whom were the disciples around Jesus in Palestine, who are now masters in their own right, and this will change your view not only of Maitreya but of the Bible interpretation which you take literally and accept as the pronounced truth.
 
 [01:29:01] Art Bell:  
-All right,
+All right. Oh...
 
 [01:29:02] Benjamin Creme:  
 I leave it to your own intuition and experience when you actually see Maitreya.
@@ -2474,22 +2474,28 @@ Well, why?
 Because it seems like you're making a lot of money and stuff, going on all these cruises and trips, you know, to France and Egypt and all that stuff.
 
 [02:45:39] Art Bell:  
-So that's why you would want to do it.
+So that's why you would want to do it?
 
 [02:45:41] Caller 26 (Joseph):  
-Yeah,
+Yeah, and...
 
 [02:45:42] Art Bell:  
 But see, you've got your priorities mixed up. You're seeking the rewards before you dive into the meat of the job. I mean, it's like you've got to want to be a talk show host to be a talk show host, and then if the rest of it comes, it comes. You see what I mean?
 
 [02:45:59] Caller 26 (Joseph):  
-Yeah,
+Yeah, yeah.
 
 [02:45:59] Art Bell:  
-Yeah. See, you're part of the American instant gratification generation.
+See, you're part of the American instant gratification generation.
 
 [02:46:05] Caller 26 (Joseph):  
-Huh? Huh? Well, what does that mean?
+Huh?
+
+[02:46:06] Art Bell:  
+Huh?
+
+[02:46:07] Caller 26 (Joseph):  
+Well, what does that mean?
 
 [02:46:07] Art Bell:  
 Well, all right, I'll try and explain. And there's another reason why you're not eligible yet to be a talk show host. What it means is, I ask you, why do you want to be a talk host? And you tell me, well, because I want to go on cruises and go to Paris and stuff like that. And what I'm trying to explain is that that is not exactly the way it works. First, you should want to be a talk show host, so that because for the pure joy of the job, of doing, of entering that career, of doing that work, and then, if you are successful, things like cruises and trips to Paris can be yours. But in the meantime, you're part of the instant gratification generation in the sense that you want to go to Paris, but, and that's your primary goal. That's sort of a benefit, a side benefit of it. It's not anyway. Wildcard line, you're on the air. Hello.

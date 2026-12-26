@@ -1948,10 +1948,16 @@ That's where the lunar material is crucially important because the scale of what
 So you're saying you think something could be done, even if some sort of catastrophe was on the way.
 
 [01:43:05] Richard C. Hoagland:  
-Well, we have some models, and they're just the beginnings of models, and they're not rigorous mathematical models yet. They're basically qualitative. I'm we're in the process of trying to figure out why there should have been these Earth changes in the past, as part of our geophysics, part of the hyperdimensional physics that we've been working on to go there for the monuments of Mars.
+Well, we have some models, and they're just the beginnings of models, and they're not rigorous mathematical models yet. They're basically qualitative. I'm we're in the process of trying to figure out why there should have been these Earth changes in the past, as part of our geophysics, part of the hyperdimensional physics that we've been working on
+
+[01:43:23] Art Bell:  
+Right.
+
+[01:43:23] Richard C. Hoagland:  
+To go there for the monuments of Mars.
 
 [01:43:25] Art Bell:  
-Yes,
+Yes. Mm-hmm.
 
 [01:43:25] Richard C. Hoagland:  
 And that's what I'm going to sit down with the Hopi and talk about, and in the sense that the essence of good science is prediction. What I'm hoping will happen is I will lay out our model for what I think happened.
@@ -3657,16 +3663,22 @@ The best shot would be to, on the internet, find the government internet address
 
 The other possibility is the Manned Spacecraft Center in Houston, Texas, which is another NASA center, and then there are other archives scattered around. There's one in Hawaii, the Planetary Data Science Center in Hawaii.
 
-There's one at the University of Brown University in Providence, Rhode Island, but I would start with the NSSDC because I know they're on the internet, and the librarians there are very friendly and very helpful. And you just ask for the frame numbers and you order them, and they'll be a few dollars per frame. Do you want eight by ten negs?
+There's one at the University of Brown University in Providence, Rhode Island, but I would start with the NSSDC because I know they're on the internet, and the librarians there are very friendly and very helpful. And you just ask for the frame numbers and you order them, and they'll be a few dollars per frame.
+
+[02:59:30] Art Bell:  
+Do you...
+
+[02:59:30] Richard C. Hoagland:  
+And you want eight by ten negs.
 
 [02:59:31] Art Bell:  
 Yeah. Do you actually have an internet address for them?
 
 [02:59:34] Richard C. Hoagland:  
-I don't have it in front of me.
+I don't have it in front of me, all right?
 
 [02:59:35] Art Bell:  
-All right,
+All right.
 
 [02:59:35] Richard C. Hoagland:  
 But it's so easy to find.

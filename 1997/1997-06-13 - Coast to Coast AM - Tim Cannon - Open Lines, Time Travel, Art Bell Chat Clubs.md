@@ -33,7 +33,7 @@ Yes.
 And you brought up the fact of Levitron.
 
 [00:17:21] Art Bell:  
-Oh yes,
+Oh yes. Mm-hmm.
 
 [00:17:22] Caller 1 (Scott):  
 And he was talking about these clouds of energy or whatever floating around.

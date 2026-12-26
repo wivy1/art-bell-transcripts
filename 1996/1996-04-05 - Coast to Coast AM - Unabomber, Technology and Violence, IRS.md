@@ -2730,10 +2730,10 @@ Yes, they did.
 And you know, along with that, it's pretty much a personal decision or a personal feeling when you decide that it's time to revolt.
 
 [02:45:24] Art Bell:  
-Yes,
+Yes, but...
 
 [02:45:25] Caller 46 (Tim):  
-But something that we can vote on.
+It's not something that we can vote on.
 
 [02:45:26] Art Bell:  
 Yes, Tim. But there is one thing: when it's only one individual or a small group of individuals, then there is going to be no revolt. And those Freemen who thought they would have so much support from all over this country called a big rally, and eight people showed up. Now that is not the thing of which revolutions are made.

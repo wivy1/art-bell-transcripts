@@ -305,10 +305,10 @@ Yeah, I was wondering why would they need body bags for dummies?
 Well, what he said was so that they would remain in their original dilapidated condition.
 
 [00:39:29] Caller 6:  
-Yeah,
+Yeah, I remember that.
 
 [00:39:30] Art Bell:  
-I remember that. Nothing would affect them. Wouldn't want to throw them back of a truck or something. And he said, yeah, you know, I can understand how people would believe ambulances all over the place, guys in helmets, people crawling and looking for parts of kites and all the rest of it. But the big problem was that that was in 1953, beginning in 53 through 59. I mean, now that's nowhere near 1947, nowhere near it.
+Then nothing would affect them. Wouldn't want to throw them back of a truck or something. And he said, yeah, you know, I can understand how people would believe ambulances all over the place, guys in helmets, people crawling and looking for parts of kites and all the rest of it. But the big problem was that that was in 1953, beginning in 53 through 59. I mean, now that's nowhere near 1947, nowhere near it.
 
 [00:39:59] Caller 6:  
 Yeah, for sure.

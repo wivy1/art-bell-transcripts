@@ -1625,19 +1625,31 @@ But there is one there's one thing you're missing. There's one thing you're miss
 Yes.
 
 [02:40:20] Art Bell:  
-Ah, you are certainly correct. I believe with regard to the majority. But you, Richard C. Hoagland, just finished telling me how 2% or 200 people in New Mexico can do this grand jury thing. A distinct minority, with reference to the entire country, right? Well, am I right?
+Ah, you are certainly correct. I believe with regard to the majority. But you, Richard C. Hoagland, just finished telling me how 2% or 200 people in New Mexico can do this grand jury thing. A distinct minority, with reference to the entire country, right?
+
+[02:40:38] Richard C. Hoagland:  
+Well...
+
+[02:40:38] Art Bell:  
+Yeah, am I right?
 
 [02:40:39] Richard C. Hoagland:  
 They can initiate a process because that's coded in the statutes of New Mexico.
 
 [02:40:44] Art Bell:  
-Yes,
+Yes. Um, the...
 
 [02:40:45] Richard C. Hoagland:  
 You're talking about a sociological process.
 
 [02:40:47] Art Bell:  
-Yes, I am, and revolutions, Richard, are begun by distinct minorities. That's true. So, I am. I take the position because I get mail. Look, I got you know, I got five bins of mail sitting in the other room right now, Richard. Thousands of letters, and I can promise you that 20% of them think that I'm the Devil's Toe Jam. They think that flying saucers are evil. They are from the devil. Yes, they're real. People will say, "But you are being fooled," and they will then quote scripture to me. And these are the people, Richard, who would put enough lead in a little green guy walking down off a ramp so that he couldn't ever make it to the bottom.
+Yes, I am, and revolutions, Richard, are begun by distinct minorities.
+
+[02:40:51] Richard C. Hoagland:  
+That's true.
+
+[02:40:53] Art Bell:  
+So, I am... I take the position because I get mail. Look, I got you know, I got five bins of mail sitting in the other room right now, Richard. Thousands of letters, and I can promise you that 20% of them think that I'm the Devil's Toe Jam. They think that flying saucers are evil. They are from the devil. Yes, they're real. People will say, "But you are being fooled," and they will then quote scripture to me. And these are the people, Richard, who would put enough lead in a little green guy walking down off a ramp so that he couldn't ever make it to the bottom.
 
 [02:41:28] Richard C. Hoagland:  
 Well, the difference between UFOs landing on the White House lawn and people having to confront, you know, The Day the Earth Stood Still is a scenario.

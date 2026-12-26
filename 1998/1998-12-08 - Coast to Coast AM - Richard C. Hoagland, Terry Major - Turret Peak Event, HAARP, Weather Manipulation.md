@@ -601,13 +601,13 @@ Sure, if you have it, Terry, when would it be posted?
 I should have all of the photos done within the next two days.
 
 [00:36:46] Art Bell:  
-All right,
+All right. Well, listen...
 
 [00:36:47] Terry Major:  
 We'll do it in the evening after work, so it'll take a little time. And the other, Mike Chappet's camera, he-I've got to ask him tomorrow how soon he'll have his film for me, so I can get his scanned.
 
 [00:36:58] Art Bell:  
-All right, I certainly appreciate it. It'll be up on the Enterprise site, I presume.
+All right, I certainly appreciate it. It'll be up on the Enterprise site, I presume, the moment you...
 
 [00:37:03] Richard C. Hoagland:  
 Oh yes, we will link to it.
