@@ -958,10 +958,7 @@ All right. That's good. That's good.
 Thank you very much, Art. Well, thanks, everybody, for listening. Thanks for going and buying my book.
 
 [01:39:57] Art Bell:  
-All right, west of the Rockies, you're on the air with Dannion Brinkley.
-
-[01:40:00] Dannion Brinkley:  
-Hello.
+All right, west of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [01:40:01] Caller 3 (Barbara):  
 Hi, Art. This is Barbara in Oregon.
@@ -969,14 +966,29 @@ Hi, Art. This is Barbara in Oregon.
 [01:40:02] Art Bell:  
 Barbara in Oregon.
 
+[01:40:03] Dannion Brinkley:  
+Hi, Barbara.
+
 [01:40:05] Caller 3 (Barbara):  
-Hi, Dannion. Art, I want to thank you for being so open-minded and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they've seen you on TV, and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, "What's the big deal with this book?"
+Hi, Dannion. Art, first of all, I want to thank you for being so open-minded and having people like Dannion on the on the on your show.
+
+[01:40:13] Art Bell:  
+Sure.
+
+[01:40:14] Caller 3 (Barbara):  
+Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they've seen you on TV, and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, "What's the big deal with this book?"
 
 [01:40:34] Dannion Brinkley:  
 And it sold a lot of copies. It sold a couple million copies.
 
 [01:40:38] Caller 3 (Barbara):  
-Yeah, I, I just, I wanted to thank you. There's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the '60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
+Yeah, I, I just, I wanted to thank you. There's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the '60s and the 70s, the whole thing, the rules changed, and they're about to change again.
+
+[01:41:03] Dannion Brinkley:  
+Drastically.
+
+[01:41:04] Caller 3 (Barbara):  
+Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
 
 [01:41:21] Dannion Brinkley:  
 Happens to a lot of us, honey. It took
@@ -1233,11 +1245,8 @@ Well, I'll give you the best version. The best version is get involved in hospic
 [02:05:01] Art Bell:  
 That was excellent. East of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
-[02:05:04] Dannion Brinkley:  
-Hello.
-
 [02:05:04] Caller 7 (Manny):  
-This is Manny from Houston, Texas.
+Hello. This is Manny from Houston, Texas. Hi, Art.
 
 [02:05:06] Dannion Brinkley:  
 Hi, Daddy.
@@ -1249,19 +1258,43 @@ Hi, Dannion. Listen, Dannion, I read your book two and a half times, and I think
 Thank you very much.
 
 [02:05:14] Caller 7 (Manny):  
-I just want to point out word. I'm sorry. I just wanted like to point out that Dr. Moody might have had it slightly wrong. He's called them NEDs. Perhaps y'all should label them E N D N. Experience near death. N. Get it?
+I just want to point out-
+
+[02:05:14] Dannion Brinkley:  
+No pun on words.
+
+[02:05:16] Caller 7 (Manny):  
+I'm sorry. I just wanted like to point out that Dr. Moody might have had it slightly wrong. He's called them NEDs. Perhaps y'all should label them E N D N. Experience near death. N. Get it?
 
 [02:05:29] Dannion Brinkley:  
-Well, I call them near life experiences because I was more alive when I was on the other side than I ever was here. And when I'm doing my lectures, matters I listen. I tell people I said, look, this is dead. I say, listen. I don't want to get anybody really depressed or anything. But let me tell you something. This is as dead as you're ever going to get. We are the dead. You're right now as dead as you're ever going to get. You'll never get any more dead than this. And once you realize that, I like that. What is the truth? Well, I like it. And once you realize that, you got to realize that forever is not near as long as you think it is. It's a whole lot longer, and you're gonna find out. You're gonna find a lot of stuff to do to keep yourself busy if you're going to be around forever. So we're actually we're actually room temperature right
+Well, I call them near life experiences because I was more alive when I was on the other side than I ever was here. And when I'm doing my lectures, matters I listen. I tell people I said, look, this is dead. I say, listen. I don't want to get anybody really depressed or anything. But let me tell you something. This is as dead as you're ever going to get. We are the dead. You're right now as dead as you're ever going to get. You'll never get any more dead than this. And once you realize that-
 
-[02:06:16] Art Bell:  
-Now.
+[02:05:58] Art Bell:  
+I like that.
 
-[02:06:19] Dannion Brinkley:  
-Ninety eight points. No, metaphorically
+[02:05:59] Dannion Brinkley:  
+Well, it's the truth!
 
-[02:06:20] Art Bell:  
-Room temperature. Oh, east of the Rockies. You're on the air with Dannion Brinkley. Hello.
+[02:06:00] Art Bell:  
+Well, I like it.
+
+[02:06:01] Dannion Brinkley:  
+And once you realize that, you got to realize that forever is not near as long as you think it is. It's a whole lot longer, and you're gonna find out. You're gonna find a lot of stuff to do to keep yourself busy if you're going to be around forever.
+
+[02:06:14] Art Bell:  
+So we're actually we're actually room temperature right now.
+
+[02:06:18] Dannion Brinkley:  
+Ninety-eight point s-
+
+[02:06:19] Art Bell:  
+No, metaphorically, room temperature.
+
+[02:06:21] Dannion Brinkley:  
+Oh, yeah.
+
+[02:06:21] Art Bell:  
+East of the Rockies. You're on the air with Dannion Brinkley. Hello.
 
 [02:06:24] Caller 8 (Pete):  
 Hey, how you doing? This is Pete from Hudot.

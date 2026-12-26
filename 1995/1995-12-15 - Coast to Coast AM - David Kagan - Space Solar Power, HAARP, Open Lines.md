@@ -50,16 +50,34 @@ Okay. So what this project is calling for is an enormous structure. This is the 
 Oh,
 
 [00:06:46] David Kagan:  
-It's going to be 3 miles wide, 6 miles long. Wow!
+It's going to be 3 miles wide, 6 miles long.
 
 [00:06:53] Art Bell:  
 Wow!
 
 [00:06:53] David Kagan:  
-With a satellite having a solar cell array of that size, we're talking about 5,000 megawatts, five gigawatts, which is the equivalent to the output of five nuclear power plants. Wow! So this is the the electrical. Wow! That's
+Now,
+
+[00:06:53] Art Bell:  
+Wow!
+
+[00:06:54] David Kagan:  
+With a satellite having a solar cell array of that size, we're talking about 5,000 megawatts, five gigawatts, which is the equivalent to the output of five nuclear power plants.
+
+[00:07:08] Art Bell:  
+Wow!
+
+[00:07:09] David Kagan:  
+So this is the the electrical-
 
 [00:07:11] Art Bell:  
-A lot more than I thought they could.
+Wow!
+
+[00:07:12] David Kagan:  
+Output.
+
+[00:07:12] Art Bell:  
+That's a lot more than I thought they could get.
 
 [00:07:13] David Kagan:  
 Boy, I'll say it is. I'll say it is. But the this is what we're talking about now is the electrical output is directly proportional to the size of the solar cell array. So we'll have something like 5,000 megawatts. That's going to be the output For this satellite that is under development now,
@@ -1511,13 +1529,13 @@ That's right. That's the problem that we're talking about.
 Exactly. All right. Let's go back to the phones. West of the Rockies. You're on the air with David Kagan.
 
 [01:56:44] Caller 6:  
-Let me grab my radio here.
+Let me grab my radio here, Art.
 
 [01:56:45] Art Bell:  
-Oh, grab that radio, yes, sir. Oh,
+Oh, grab that radio, yes, sir.
 
 [01:56:48] Caller 6:  
-I just I just have a short comment here. Yes.
+Oh, I just I just have a short comment for you. Yes.
 
 [01:56:50] Art Bell:  
 Sure. Where are you?

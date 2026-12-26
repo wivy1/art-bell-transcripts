@@ -1222,10 +1222,10 @@ Flares that were seen by all those witnesses, as well as perhaps one of those mi
 It's possible. It's possible, and if it is that, will we ever know? You remember those black boxes that were pinging? That that are not pinging now.
 
 [01:15:26] Caller 16:  
-Well, that's right. That's I kind of think that that may be one of the reasons that they're so slow in going
+Well, that's right. That's I kind of think that that may be one of the reasons that they're so slow in going about getting to the bottom of it.
 
 [01:15:32] Art Bell:  
-About. I just you know if you if you want to think conspiracy, think the reason they're not pinging anymore is because they're not down there anymore.
+I just you know if you if you want to think conspiracy, think the reason they're not pinging anymore is because they're not down there anymore.
 
 [01:15:41] Caller 16:  
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.
@@ -2796,10 +2796,28 @@ Hello. Hey, do you think when you're on vacation you can post your what programs
 Do I think I can what?
 
 [02:17:55] Caller 38:  
-Post the listing when you're on vacation. Oh,
+Post the listing when you're on vacation. Oh...
 
 [02:17:59] Art Bell:  
-You mean a listing of what what there's going to be? Yep. No, you know I thought about that and I could do it, but I'm not gonna. No. Because I want you guys to be surprised.
+Oh, you mean a listing of what what there's going to be?
+
+[02:18:01] Caller 38:  
+Yep.
+
+[02:18:02] Art Bell:  
+No, you know I thought about that and I could do it, but I'm not gonna.
+
+[02:18:07] Caller 38:  
+No.
+
+[02:18:07] Art Bell:  
+'Cause I want-
+
+[02:18:08] Caller 38:  
+That's too bad.
+
+[02:18:08] Art Bell:  
+'Cause I want you guys to be surprised.
 
 [02:18:10] Caller 38:  
 Oh, okay.

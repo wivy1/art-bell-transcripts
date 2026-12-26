@@ -92,10 +92,22 @@ Right.
 So we know that the things fall on the moon at one sixth the rate they do on the Earth. They accelerate. There are some wonderful live TV sequences where the collection bags. I'm thinking on one sequence during Apollo 17, where the collection bags of the rocks is swinging like a pendulum from the ladder of the LM. And there are other ways of measuring lunar gravity. So we know the physics. We know the physics of the moon. We know that it's 1/6 g. Therefore, any atmosphere that it ever had, according to the Jeans theory, left billions of years ago. So it should be absolutely airless. So if we're seeing scattering above the horizon and geometric scattering, we're forced to the conclusion that it's one of two things. It's either an artifact in the camera, in terms of sun reflections within the lens itself, or it was introduced in the laboratory in Dick Underwood's laboratory on Earth when the photos were made, or its real structure above the Moon, photographed by you and Shepard, and the art form. The science here is to discern which of those three alternatives is the correct alternative.
 
 [00:12:21] Edgar Mitchell:  
-Okay, where if it is above the surface, as your proposal,
+Okay, where if it is above the surface, as you're proposing,
 
-[00:12:29] Richard C. Hoagland:  
-How? Let me let me add one more thing. It also, in this model, has to be a long distance away from the camera. When you're looking parallel to the horizon, you're basically looking tangent to the moon, straight out. On Earth, we notice from our experience, and most of us, Ed, were not where you were, so we have to look at terrestrial experience. We know that at sunset and sunrise, the sun looks distorted and the moon looks distorted when it rises, because you're looking through a long air path, a lot of air. Roughly, I think about 600 miles is the tangent path before you get out into space where there is no air. That's why moon rises and sunrises are distorted. That's why you have interesting effects at sunrise and sunset that you don't have at high noon. You're looking through a lot of air. Totally agree. On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many, many, many miles before the ray gets out into space where there is no stuff.
+[00:12:28] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:12:30] Edgar Mitchell:  
+How far-
+
+[00:12:31] Richard C. Hoagland:  
+Let me let me add one more thing. It also, in this model, has to be a long distance away from the camera. When you're looking parallel to the horizon, you're basically looking tangent to the moon, straight out. On Earth, we notice from our experience, and most of us, Ed, were not where you were, so we have to look at terrestrial experience. We know that at sunset and sunrise, the sun looks distorted and the moon looks distorted when it rises, because you're looking through a long air path, a lot of air. Roughly, I think about 600 miles is the tangent path before you get out into space where there is no air. That's why moon rises and sunrises are distorted. That's why you have interesting effects at sunrise and sunset that you don't have at high noon. You're looking through a lot of air.
+
+[00:13:21] Edgar Mitchell:  
+Totally agree.
+
+[00:13:22] Richard C. Hoagland:  
+On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many, many, many miles before the ray gets out into space where there is no stuff.
 
 [00:13:58] Edgar Mitchell:  
 Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, of meters are what dimension?
@@ -233,22 +245,34 @@ Yeah, and it's even more profound than you're suggesting here. That part's true,
 Well, in terms of what we're seeing in the pictures and our database, you know, since we've not really had a chance to talk about this, this gives me an opportunity to at least tell you where we're coming from. We've now looked at unmanned data from Lunar Orbiter, unmanned data from Surveyor, particularly Surveyor Six, the after sunset photographs taken from the surface of Sinus Medii, looking west from Surveyor 6 were really striking, and we have six sets of images taken up to an hour hour and a half after sunset, looking west with the sun well below the horizon, where this stuff can be seen on the Surveyor 6 data in forward scattering from the coronal light. You can see the scattering and geometry of this stuff extending up, and I will send you those if you're interested. We then go through the Lunar Orbiter material. We see evidence of this on Lunar Orbiter pictures, and the most complete and high res data, of course, is the Apollo data because the black and white stuff was shot on aerial reconnaissance film, very high resolution film, and physically returned to Earth. The surface stuff was shot on black and white and color and physically returned, so we have a really broad cross section of data to integrate and to try to converge a model for this stuff and how dense it is and how it interacts with the surface in selected regions. And that's how I tell you that it's got to be low density, very ancient, very ratty, very degraded. And the best chance of seeing it is through the long path length horizontally as the ray goes from the surface out into space. Well, I do not have a number yet on exactly physically how close the closest section of this stuff could have been to Antares or to some of the other missions, but it's miles away. It's not feet or hundreds of feet. It's miles away, which is why there's this window. Given that you guys were wearing these gold helmets, which filter out ultraviolet light, this really important window that you might have, we might have sent. The stunning thing to me is that we might have sent six sets of men there, and they didn't even notice what was there.
 
 [00:28:05] Edgar Mitchell:  
-And you're starting to really press the credibility issue now, Richard. Well, the alternative, and you're making you're making drawing conclusions that are not necessarily warranted.
+And you're starting to really press the credibility issue now, Richard.
+
+[00:28:09] Richard C. Hoagland:  
+Well, the alternative is-
+
+[00:28:09] Edgar Mitchell:  
+And you're making, you're making, drawing-
+
+[00:28:11] Richard C. Hoagland:  
+The alternative is-
+
+[00:28:11] Edgar Mitchell:  
+Conclusions that are not necessarily warranted.
 
 [00:28:15] Richard C. Hoagland:  
-Well, you know, let's
+Well, you know what the alternative is.
 
 [00:28:16] Edgar Mitchell:  
-Just let's just stick with data. Let's just stick with what we have without drawing conclusions. And at the moment, what you're suggesting is physical structure of some sort that looks very transparent and even old and ratty. That's kind of an assumption. How do we know it's old and ratty? That didn't quite fit here. At least it's dense or not too dense. It transmits light. Apparently, you're trying to say that if we run into it with a spacecraft or with our bodies, we don't notice it, but light comes through it. No, I
+Well, let's just, let's just stick with data. Let's just stick with what we have without drawing conclusions. And at the moment, what you're suggesting is physical structure of some sort that looks very transparent and even old and ratty. That's kind of an assumption. How do we know it's old and ratty? That didn't quite fit here. At least it's dense or not too dense. It transmits light. Apparently, you're trying to say that if we run into it with a spacecraft or with our bodies, we don't notice it, but light comes through it.
 
 [00:28:58] Richard C. Hoagland:  
-Didn't say that. No, what I said was that it has to be of very low density so that the odds against running into it were very low. Otherwise, you guys wouldn't have survived.
+No, I didn't say that. No, what I said was that it has to be of very low density so that the odds against running into it were very low. Otherwise, you guys wouldn't have survived.
 
 [00:29:09] Edgar Mitchell:  
-That was you started to sound like molecular about molecular density of very low molecular density, which means that it's more gas-like gaseous than it is filled. No,
+That was you started to sound like molecular about molecular density of very low molecular density, which means that it's more gas-like gaseous than it is filled, firm structure.
 
 [00:29:23] Richard C. Hoagland:  
-No, no! You're not listening what I'm saying. I'm saying that it's physical hard glass.
+No, no, no! You're not listening what I'm saying. I'm saying that it's physical hard glass.
 
 [00:29:28] Edgar Mitchell:  
 Okay.

@@ -623,7 +623,19 @@ Right here.
 Frankly, frankly, I don't. You know, I think the answer is a kind of a depressing. I'm sorry, without bucks, you're dead duck.
 
 [00:51:39] Caller 9:  
-Well, I believe that, but I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly, and who they don't. Yep. And and I think we've got to we've got to stop.
+Well, I believe that, but I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly,
+
+[00:52:38] Art Bell:  
+Yep.
+
+[00:52:38] Caller 9:  
+And who they don't.
+
+[00:52:39] Art Bell:  
+Yep.
+
+[00:52:40] Caller 9:  
+And and I think we've got to we've got to stop it.
 
 [00:52:41] Art Bell:  
 All right. Thank you very much for the call. But that's like calling for motherhood and apple pie, and I see no realistic way to do it. I don't disagree. I'm fully aware of the entrenched bureaucrats that really run things, staffs that really run things. But that's going to be about as easy to change as the money, the mother's milk. You know, it is. It is the mother's milk of politics, and always will be, unless we want to change America into the kind of country that none of us really want. Think about it. East of the Rockies, you're on the air.
@@ -2441,7 +2453,19 @@ I practice traditional Oriental medicine in Eugene, and your comments of the ano
 No, now that's unfair. Well, I said the the nature of alternative medicine, unregulated basically as it is, invites fraud within it, and it does.
 
 [02:38:59] Caller 38 (Terrence):  
-It's my experience that it produces some improvement for some conditions for some finite period of time, but rarely actually really cures the condition. What we're trying to do in Eugene is establish a research project to compare naturopathy, homeopathic, Ayurvedic, allopathic, regular, straight, mainstream medicine compared to a few things that actually work each time, compared with diseases like Alzheimer's and autism, asthma, et cetera. Yes, to see what really works. Right. I think it's important if the if the nature of our
+It's my experience that it produces some improvement for some conditions for some finite period of time, but rarely actually really cures the condition. What we're trying to do in Eugene is establish a research project to compare naturopathy, homeopathic, Ayurvedic, allopathic, regular, straight, mainstream medicine compared to a few things that actually work each time, compared with diseases like Alzheimer's and autism, asthma, et cetera.
+
+[02:39:32] Art Bell:  
+Yes.
+
+[02:39:33] Caller 38 (Terrence):  
+To see what really works.
+
+[02:39:34] Art Bell:  
+Right.
+
+[02:39:35] Caller 38 (Terrence):  
+I think it's important if the if the nature of our
 
 [02:39:38] Art Bell:  
 Oh, everybody wants to know what really works, of course. However, it's difficult information to come by and sort through because of the volume of stuff that is out there. So, it's quite a would be quite a job sifting through it.
