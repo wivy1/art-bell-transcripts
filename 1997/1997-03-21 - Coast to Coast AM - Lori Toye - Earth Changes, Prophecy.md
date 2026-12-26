@@ -317,12 +317,21 @@ Purification. Your words seem to echo so closely Hopi prophecy.
 Well, I feel close Hopi prophecy just because of my experience with the master teachers, and then of course I've read Frank Waters' work and also Thomas Mails' work, and the work of Dan and Vema. Of course, their whole prophecy centers around the idea of spiritual migration and emergence, and their whole culture, in essence, is built around the idea of prophecy.
 
 [00:32:03] Art Bell:  
-All right, I had let me tell you, I had Alan Hale on about a week ago, I think, co-discoverer of the comet, and he is a scientist, hard-bitten scientist, and he, you know, if you were to tell him what you think about this comet in our sky, his comment would be balderdash. We're talking about just simple science here. It's a big old dirty snowball. We know how it was formed. We know we we think we know when it's got a forty-two year, forty-two hundred year return rate, and it's just a comet. The world's not going to end. It doesn't mean anything other than the fact that its orbit is bringing it by Earth now. But of course, comets have a great history of important, a portending of change, don't they? Mm-hmm.
+All right, I had let me tell you, I had Alan Hale on about a week ago, I think, co-discoverer of the comet, and he is a scientist, hard-bitten scientist, and he, you know, if you were to tell him what you think about this comet in our sky, his comment would be balderdash. We're talking about just simple science here. It's a big old dirty snowball. We know how it was formed. We know we we think we know when it's got a forty-two year, forty-two hundred year return rate, and it's just a comet. The world's not going to end. It doesn't mean anything other than the fact that its orbit is bringing it by Earth now. But of course, comets have a great history of important, a portending of change, don't they?
 
-[00:32:57] Lori Toye:  
-Oh yes, and but I mean, get it all in perspective. I mean, our great great grandparents didn't ever understand, you know, expect anything like microwaves or televisions or the internet either, you know. So that's true. So it's all about perspective, really. But I mean, you look at this time that we're living in right now, and it is clear, you know, things have got to change, change, you know, in a constructive way. And if we have to go through a purification or a destructive part of this in order for us to be better, I mean, I'm willing to do that. I think most people are.
+[00:32:56] Lori Toye:  
+Mm-hmm. Oh yes, and but I mean, get it all in perspective. I mean, our great great grandparents didn't ever understand, you know, expect anything like microwaves or televisions or the internet either, you know. So-
 
-[00:33:35] Lori Toye:  
+[00:33:10] Art Bell:  
+That's true.
+
+[00:33:11] Lori Toye:  
+So it's all about perspective, really. But I mean, you look at this time that we're living in right now, and it is clear, you know, things have got to change, change, you know, in a constructive way. And if we have to go through a purification or a destructive part of this in order for us to be better, I mean, I'm willing to do that. I think most people are.
+
+[00:33:36] Art Bell:  
+Mm-hmm.
+
+[00:33:36] Lori Toye:  
 But the prophecies, they are they are frightening. There's there's no two ways about it. And yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
 
 [00:33:52] Art Bell:  

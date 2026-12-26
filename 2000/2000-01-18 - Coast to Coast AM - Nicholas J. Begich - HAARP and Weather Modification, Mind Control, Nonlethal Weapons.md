@@ -986,9 +986,19 @@ Thanks.
 Your book, Earth Rising: The Revolution Toward a Thousand Years of Peace, is available. I take it `Amazon.com` and the normal.
 
 [02:00:12] Nicholas J. Begich:  
-Actually, Amazon doesn't have it up yet. We don't have.
+Actually, Amazon doesn't have it up yet. We-
 
-Literally, have just got it out. You've got one of the very first copies released. So.
+[02:00:15] Art Bell:  
+They don't have it.
+
+[02:00:16] Nicholas J. Begich:  
+Literally, have just got it out. You've got one of the very first copies
+
+[02:00:19] Art Bell:  
+Ooh.
+
+[02:00:19] Nicholas J. Begich:  
+Released. So-
 
 [02:00:20] Art Bell:  
 Do I really? All right.

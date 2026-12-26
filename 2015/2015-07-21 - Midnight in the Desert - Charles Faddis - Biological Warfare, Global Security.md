@@ -950,10 +950,10 @@ Oh.
 You know.
 
 [01:53:28] Art Bell:  
-Who has nukes? Yeah.
+Who has nukes?
 
 [01:53:30] Caller 7 (Lisa):  
-I mean, what? How many nukes does the United States have?
+Yeah. I mean, what? How many nukes does the United States have?
 
 [01:53:36] Art Bell:  
 You know what? I think if he knew, he couldn't tell us.

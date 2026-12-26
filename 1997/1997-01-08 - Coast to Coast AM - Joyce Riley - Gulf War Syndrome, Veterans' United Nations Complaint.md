@@ -690,25 +690,43 @@ They start eating each other, and man is the only animal that voluntarily does t
 Well, that would be all right too, in view of some of the promises. And by the way, while we're on that subject, somebody called and said, "Well, where is Ed Dames? We haven't heard from Ed Dames." Let me tell you and catch you up on what's going on there. I got a telephone answering machine message from Ed Dames yesterday. He was calling from some point undisclosed outside the U.S. Working on some, he said, big project. He gave some warnings about dams breaking, rather non-specific. He said he would be back in about two weeks, so my guess is, about a week and a half or two weeks from now, we will hear from Ed Dames. Or, if from wherever Ed Dames is now, he would like to contact us, we would put him on the air. But he indicated about two weeks, and that he was not in the country. So there you go. Wildcard line, you're on the air.
 
 [01:30:52] Caller 6 (Dave):  
-Yeah, hi, Art. Hello. This is Dave from St. Louis, Missouri here.
+Yeah, hi, Art.
+
+[01:30:53] Art Bell:  
+Hello.
+
+[01:30:54] Caller 6 (Dave):  
+This is Dave from St. Louis, Missouri here.
 
 [01:30:57] Art Bell:  
 Yes, sir.
 
 [01:30:58] Caller 6 (Dave):  
-And I was listening to the nurse before last hour.
+And I was listening to the nurse before-
 
 [01:31:02] Art Bell:  
+Yes.
+
+[01:31:02] Caller 6 (Dave):  
+Last hour.
+
+[01:31:03] Art Bell:  
 Yes.
 
 [01:31:03] Caller 6 (Dave):  
 And I was sitting here thinking, you know, when the U.S. Army blew up those big warehouses full of chemicals.
 
 [01:31:13] Art Bell:  
-Can I see it? Yes.
+Khamisiyah, yes.
 
 [01:31:15] Caller 6 (Dave):  
-Well, instead of blowing those things up and you know spreading that stuff out like the biggest biological weapon in history, shouldn't they have just disassembled the buildings and
+Well, instead of blowing those things up and you know spreading that stuff out like the biggest biological weapon in history-
+
+[01:31:26] Art Bell:  
+Yep.
+
+[01:31:27] Caller 6 (Dave):  
+Shouldn't they have just disassembled the buildings and
 
 [01:31:31] Art Bell:  
 Yes,

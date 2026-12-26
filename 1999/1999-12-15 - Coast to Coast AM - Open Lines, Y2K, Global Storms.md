@@ -3060,7 +3060,13 @@ Well, the well you're talking about, geophysical things. You're talking about pu
 Yeah, taking a look.
 
 [03:04:31] Art Bell:  
-That's a different story than my book. It is, ain't it? Yes.
+That's a different story than my book.
+
+[03:04:34] Caller 41:  
+It is, eh?
+
+[03:04:35] Art Bell:  
+Yes.
 
 [03:04:35] Caller 41:  
 I don't know if it has any merit or not, but I think that they're taking out all this oil, and it has to have a purpose under that surface, either to keep the earth cool, or to keep it from vibrating, or something. I think it has some sort of a function besides just being

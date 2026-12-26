@@ -440,7 +440,7 @@ I mean, as if you know, there's a lot of pain in trying to hide something. I'm n
 Absolutely, absolutely, and I think that here's the key phrase that perhaps we should take a look at. I don't believe that it is either realistic or something to expect that somebody is going to, or a number of individuals are going to stand up and conclusively satisfy our curiosity. I mean, enough people have. We look at Major Keyhoe. We look at Frank Edwards. We look at Waveney Girvan. I mean, there is really such an immense list of people. Professor McDonald, who went before the Subspace Committee in '68, if people really would have an idea at the plethora of information and the immense amount of so-called names that have come out in support of the release of this information, they would be truly astounded. And I believe that it's very important to remind people of the rich and very real history that is associated to this subject. And we have gone off in some very convoluted tangents.
 
 [00:49:52] Art Bell:  
-How about a straight-on question, Glenn? Why do you believe, and obviously you believe that our government has absolute knowledge of what's on the moon? Yes.
+How about a straight-on question, Glenn? Why do you believe, and obviously you believe that our government has absolute knowledge of what's on the moon, yes?
 
 [00:50:03] Glenn Steckling:  
 Yes.

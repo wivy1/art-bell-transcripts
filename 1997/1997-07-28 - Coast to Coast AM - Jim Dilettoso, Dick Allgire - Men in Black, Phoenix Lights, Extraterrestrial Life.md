@@ -1529,13 +1529,25 @@ His name is Bart. He belongs to a friend of mine named Clancy. Here he is. Might
 All right.
 
 [01:24:55] Caller 28:  
-It takes him a little while to get warm up. Can you hear that? Okay.
+It takes him a little while to get warm up. Can you hear that okay?
 
 [01:24:59] Art Bell:  
-Well, yeah, I hear it sort of. I don't hear any dog. You're listening to the Bozo Truckers Network. But I hear not a dog. Oh, hell is that? I didn't hear any dog.
+Well, yeah, I hear it sort of. I don't hear any dog. You're listening to the Bozo Truckers Network. But I hear not a dog. Oh.
+
+[01:25:54] Caller 28:  
+How was that?
+
+[01:25:55] Art Bell:  
+I didn't hear any dog.
 
 [01:25:56] Caller 28:  
-Oh, you didn't? No. Well, he's on there
+Oh, you didn't?
+
+[01:25:57] Art Bell:  
+No.
+
+[01:25:57] Caller 28:  
+Well, he's on there
 
 [01:25:58] Art Bell:  
 Doing what?

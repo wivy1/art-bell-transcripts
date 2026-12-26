@@ -1046,16 +1046,40 @@ A priest would tell you that the power he has, the prayer that succeeds of the p
 Yes.
 
 [01:12:21] Art Bell:  
-Now, I heard you just say a little while ago the power of the earth. Mm-hmm. How do you delineate between the power of Earth and the power of God, or is there any difference?
+Now, I heard you just say a little while ago the power of the earth.
+
+[01:12:28] Evelyn Paglini:  
+Mm-hmm.
+
+[01:12:28] Art Bell:  
+How do you delineate between the power of Earth and the power of God, or is there any difference?
 
 [01:12:33] Evelyn Paglini:  
-If you take the ultimate aspect; it is all an expression of the God's force because He created everything. But there are natural forces that you tap into, like the elements of earth, air, fire, and water. Right. And you can use those elements, those forces, and energies, and direct them, just like you can use the moon, the waxing or the waning moon, in order for you to affect a change. That's what magic is. Magic is the fact that you are manipulating energies and vibrations and forces.
+If you take the ultimate aspect; it is all an expression of the God's force because He created everything. But there are natural forces that you tap into, like the elements of earth, air, fire, and water.
+
+[01:12:51] Art Bell:  
+Right.
+
+[01:12:51] Evelyn Paglini:  
+And you can use those elements, those forces, and energies, and direct them, just like you can use the moon, the waxing or the waning moon, in order for you to affect a change. That's what magic is. Magic is the fact that you are manipulating energies and vibrations and forces.
 
 [01:13:13] Art Bell:  
-These are natural. Of course, the wind is a natural force. Yes. The rain is a natural force. Tornadoes, I guess they're all natural forces, right? Correct.
+These are natural. Of course, the wind is a natural
 
-[01:13:23] Evelyn Paglini:  
-So if you're directing them and manipulating them, then you are causing them to affect something, to influence something, to make a change.
+[01:13:17] Evelyn Paglini:  
+Yes.
+
+[01:13:17] Art Bell:  
+Force.
+
+[01:13:18] Evelyn Paglini:  
+Yes.
+
+[01:13:18] Art Bell:  
+The rain is a natural force. Tornadoes, I guess they're all natural forces, right?
+
+[01:13:22] Evelyn Paglini:  
+Correct. So if you're directing them and manipulating them, then you are causing them to affect something, to influence something, to make a change.
 
 [01:13:35] Art Bell:  
 The sun. It's a force.
@@ -1064,7 +1088,13 @@ The sun. It's a force.
 Yes. And there's many cults out there that are solar cults as well as lunar cults, because what they do is they rely on or tap into that force and energy and use it.
 
 [01:13:54] Art Bell:  
-So this is as literally as ancient as these bodies: the Earth, the sun, the moon, the other bodies that are there, the other planets. Yes, it's as ancient as those planets, and probably not quite that ancient because, of course, we haven't been around that long. I guess we came after planets came. So, as soon as we were able to begin to see these things, we began to work them and use them, and realized they were a force.
+So this is as literally as ancient as these bodies: the Earth, the sun, the moon, the other
+
+[01:14:03] Evelyn Paglini:  
+Yes.
+
+[01:14:03] Art Bell:  
+Bodies that are there, the other planets. Yes, it's as ancient as those planets, and probably not quite that ancient because, of course, we haven't been around that long. I guess we came after planets came. So, as soon as we were able to begin to see these things, we began to work them and use them, and realized they were a force.
 
 [01:14:22] Evelyn Paglini:  
 That is correct.

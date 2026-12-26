@@ -741,7 +741,13 @@ Did you hear the survey I read in the first hour? It it said it asked the Americ
 Yeah, well that's good news.
 
 [00:58:32] Art Bell:  
-So, who - you know, if the president begins to veto these measures, who's going to be accused of gridlock? Yeah.
+So, who - you know, if the president begins to veto these measures, who's going to be accused of gridlock?
+
+[00:58:40] Caller 12 (Dale):  
+Yeah.
+
+[00:58:40] Art Bell:  
+Yeah.
 
 [00:58:41] Caller 12 (Dale):  
 So, do you think there's a chance that they can override these vetoes?

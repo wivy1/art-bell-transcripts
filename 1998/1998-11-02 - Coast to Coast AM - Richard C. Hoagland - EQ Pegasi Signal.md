@@ -362,10 +362,10 @@ Decelerating! That's true, isn't it? Yeah.
 Yes. In other words, asteroids don't normally put on the brakes.
 
 [00:26:05] Art Bell:  
-No, no, no.
+No, no, they don't.
 
 [00:26:06] Richard C. Hoagland:  
-Artificial spacecraft do. There isn't a natural explanation. Let me read you a quote from my friend Jim Warwick. Let me give a little setup here.
+No. Artificial spacecraft do. There isn't a natural explanation. Let me read you a quote from my friend Jim Warwick. Let me give a little setup here.
 
 [00:26:15] Art Bell:  
 Who is Jim Warwick?

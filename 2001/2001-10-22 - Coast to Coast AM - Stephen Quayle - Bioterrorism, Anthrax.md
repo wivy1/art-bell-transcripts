@@ -26,16 +26,22 @@ Yes, it is.
 Anyway, I'm with the Art Bell Chat Club down here, and I just want to say I'm listening to the show, and I've always had a strong belief in this mass mind control. And I remember.
 
 [00:16:24] Art Bell:  
-No, it's not mass mind control, sir. Oh, mass mind control would mean that we are trying to control the minds of masses. We're not doing that.
+No, it's not mass mind control, sir.
+
+[00:16:28] Caller 1 (Kenny):  
+Oh.
+
+[00:16:28] Art Bell:  
+Mass mind control would mean that we are trying to control the minds of masses. We're not doing that.
 
 [00:16:36] Caller 1 (Kenny):  
 Well, I meant it. I meant it in a different way.
 
 [00:16:39] Art Bell:  
-You mean mass consciousness? Okay.
+You mean mass consciousness?
 
 [00:16:41] Caller 1 (Kenny):  
-Well, my terminology might have been a little off, but I meant the same thing.
+Okay, well, my terminology might have been a little off, but I meant the same thing.
 
 [00:16:45] Art Bell:  
 Yeah, mass mind control is something the U.S. government would like to do.

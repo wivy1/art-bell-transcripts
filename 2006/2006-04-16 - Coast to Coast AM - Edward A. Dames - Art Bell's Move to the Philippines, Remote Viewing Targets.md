@@ -644,7 +644,25 @@ Yeah, and I'm a risk taker too, as you know.
 Okay, so extend.
 
 [00:54:52] Edward A. Dames:  
-Okay, so we develop a typical project like that. I divide my team up into two tasks. So three or four of the team members, we go to work remote viewing the target's location and disposition. In this case, we're looking at Natalee Holloway. Is she dead or alive, and and where is she? Those kinds of things. The other half of my team goes to work with this new geofix technique to pinpoint her location.
+Okay, so we develop a typical project like that. I divide my team up into two tasks. So three or four of the team members, we go to work remote viewing the target's location and
+
+[00:55:05] Art Bell:  
+Right.
+
+[00:55:05] Edward A. Dames:  
+Disposition.
+
+[00:55:06] Art Bell:  
+Right.
+
+[00:55:06] Edward A. Dames:  
+In this case, we're looking at Natalee Holloway. Is she dead or alive, and and where is she?
+
+[00:55:11] Art Bell:  
+Okay.
+
+[00:55:11] Edward A. Dames:  
+Those kinds of things. The other half of my team goes to work with this new geofix technique to pinpoint her location.
 
 [00:55:18] Art Bell:  
 Exactly where? Yes.

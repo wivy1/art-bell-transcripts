@@ -334,7 +334,13 @@ And some of us would burrow in under the covers, and others might just take off 
 White noise, really.
 
 [00:26:03] Jim Berkland:  
-White noise, exactly. And so the only time there'd be a disturbance in that white noise, you'd hear some static, and then somebody will have picked up a microphone upstairs, said, "Folks, there's been a bomb scare. We have to walk down the stairs," or it's going to be a fire drill. They would never say, "You're all doing a great job. Keep it up." It was always something bad. Huh? So when you heard a break in the white noise, you perked up your ears and said, "Oh boy, what's this?"
+White noise, exactly. And so the only time there'd be a disturbance in that white noise, you'd hear some static, and then somebody will have picked up a microphone upstairs, said, "Folks, there's been a bomb scare. We have to walk down the stairs," or it's going to be a fire drill. They would never say, "You're all doing a great job. Keep it up." It was always something bad.
+
+[00:26:22] Art Bell:  
+Huh.
+
+[00:26:23] Jim Berkland:  
+So when you heard a break in the white noise, you perked up your ears and said, "Oh boy, what's this?"
 
 [00:26:26] Art Bell:  
 What's coming? Yeah.

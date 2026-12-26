@@ -1727,10 +1727,22 @@ Yeah, when you know when the Twin Towers came down, that was a detectable, very 
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:49] Art Bell:  
-It certainly is. Well, Sean's got his neck out pretty far as usual, but that's good. I like that in a remote viewer or a psychic giving us some of the nitty gritty detail that can be checked out on the short term for the most part too. We'll get back to the phones with Sean, you and John in a moment. Now to Sean David Morton. Sean has a newsletter. Sean, you want to tell them how to get it before we plunge back in here? Go ahead.
+It certainly is. Well, Sean's got his neck out pretty far as usual, but that's good. I like that in a remote viewer or a psychic giving us some of the nitty gritty detail that can be checked out on the short term for the most part too. We'll get back to the phones with Sean, you and John in a moment. Back now to Sean David Morton. Sean has a newsletter. Sean, you want to tell them how to get it-
+
+[02:20:20] Sean David Morton:  
+Yes, please.
+
+[02:20:20] Art Bell:  
+Before we plunge back in here? Go ahead.
 
 [02:20:22] Sean David Morton:  
-All right, the Delphi Associates newsletter, the newsletter you have to have today because it tells you all about tomorrow. We've boiled it down very simply to one number. It's 888-452-7999. That's 888-452-7999. You can also sign up for the spiritual remote viewing classes too. We've got a class coming up January 19th in Pasadena, February 23rd in San Diego, March 16th in Las Vegas, April 27th in Phoenix, May 18th in San Francisco, and June 22nd in Seattle, Washington. Like I said, I just won 11,000 bucks at the casino using stuff that I can teach you how to do in basically an afternoon.
+All right, the Delphi Associates newsletter, the newsletter you have to have today because it tells you all about tomorrow.
+
+[02:20:27] Art Bell:  
+Mm-hmm.
+
+[02:20:27] Sean David Morton:  
+We've boiled it down very simply to one number. It's 888-452-7999. That's 888-452-7999. You can also sign up for the spiritual remote viewing classes too. We've got a class coming up January 19th in Pasadena, February 23rd in San Diego, March 16th in Las Vegas, April 27th in Phoenix, May 18th in San Francisco, and June 22nd in Seattle, Washington. Like I said, I just won 11,000 bucks at the casino using stuff that I can teach you how to do in basically an afternoon.
 
 [02:20:57] Art Bell:  
 I'm impressed.

@@ -1092,10 +1092,16 @@ Well, to further enlighten you on HAARP a little bit, William, Doctor Begich wou
 Whoa!
 
 [02:07:03] Art Bell:  
-It may be an actual application of HAARP. Yes. West of the Rockies, you're on the air with William Thomas. Hello.
+It may be an actual application of HAARP.
+
+[02:07:07] William Thomas:  
+Yes.
+
+[02:07:07] Art Bell:  
+West of the Rockies, you're on the air with William Thomas. Hello.
 
 [02:07:09] Caller 5 (Brad):  
-Yes. Good morning, Art. Mr. Thomas, can you hear me? Okay.
+Yes. Good morning, Art. Mr. Thomas, can you hear me okay?
 
 [02:07:14] William Thomas:  
 I can.

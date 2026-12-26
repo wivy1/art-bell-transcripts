@@ -2148,13 +2148,31 @@ This is TJ from Minneapolis.
 Yes, sir.
 
 [01:58:05] Caller 33 (TJ):  
-Time I tried, and I've always wondered. I was always going to call and ask if you've tried it yourself. I'm not talking at your house and talking in a restaurant. Have you ever had cat? No.
+Time I tried, and I've always wondered. I was always going to call and ask if you've tried it yourself. I'm not talking at your house. I'm talking in a restaurant. Have you ever had cat?
 
-[01:58:16] Art Bell:  
-I would never have cat.
+[01:58:15] Art Bell:  
+No. I would never have cat.
 
 [01:58:19] Caller 33 (TJ):  
-Not even to try it. No. I'm not talking. That's disgusting. You mean? No, it's not disgusting. Yes, it is too. No, it's they serve it in restaurants.
+Not even to try it?
+
+[01:58:21] Art Bell:  
+No.
+
+[01:58:22] Caller 33 (TJ):  
+I'm not talk- I'm talking-
+
+[01:58:22] Art Bell:  
+That's disgusting. You mean-
+
+[01:58:24] Caller 33 (TJ):  
+No, it's not disgusting.
+
+[01:58:25] Art Bell:  
+Yes, it is too.
+
+[01:58:26] Caller 33 (TJ):  
+No, it's- they serve it in restaurants.
 
 [01:58:28] Art Bell:  
 They do not.
@@ -2172,7 +2190,13 @@ It's sauteed in a cream sauce. It's very good.
 No, they don't.
 
 [01:58:35] Caller 33 (TJ):  
-Yes, it comes to Minneapolis.
+Yes, it-
+
+[01:58:35] Art Bell:  
+Not, not-
+
+[01:58:35] Caller 33 (TJ):  
+Come to Minneapolis.
 
 [01:58:36] Art Bell:  
 No, oh, come on.
@@ -2181,16 +2205,28 @@ No, oh, come on.
 Come to Minneapolis. You can get it in restaurants.
 
 [01:58:39] Art Bell:  
-Minneapolis cat. What? What do you have? A little menu choice? Tabby or no Persian? No.
+Minneapolis cat. What? What do you have? A little menu choice? Tabby or-
+
+[01:58:45] Caller 33 (TJ):  
+No!
+
+[01:58:46] Art Bell:  
+Persian or-
 
 [01:58:47] Caller 33 (TJ):  
-No. No. No. It's under a French name. I don't speak French, but
+No. No. No. No. It's under a French name. I don't speak French, but
 
 [01:58:51] Art Bell:  
 Le Cat.
 
 [01:58:53] Caller 33 (TJ):  
-I don't know. Don't speak French.
+I don't know.
+
+[01:58:54] Art Bell:  
+Le Cat.
+
+[01:58:54] Caller 33 (TJ):  
+Don't speak French.
 
 [01:58:55] Art Bell:  
 I think that's disgusting.

@@ -2073,11 +2073,26 @@ You're doing fine.
 [01:53:59] Caller 7:  
 Okay. Well, when he made that pact with God, and God said, "I will give Satan a hundred years to destroy the church." Now, when that happened in 1887, and the prayer to Saint Michael was composed to fight the devil, the first thing they did at Vatican II is take away at the foot of the altar the mass of Saint. Not the mass. I'm sorry. The prayer of Saint Michael.
 
-[01:54:26] Art Bell:  
-That's right. All right. All right. You already covered that, ma'am. Ma'am. Okay. Your bottom line question is: is all hell about to break loose? Right.
+[01:54:26] Malachi Martin:  
+That's right.
+
+[01:54:27] Art Bell:  
+All right. All right. You already covered that, ma'am. Ma'am.
+
+[01:54:29] Caller 7:  
+I know. Okay.
+
+[01:54:30] Art Bell:  
+Your bottom line question is:
+
+[01:54:31] Caller 7:  
+Sorry. Okay.
+
+[01:54:32] Art Bell:  
+Is all hell about to break loose, right?
 
 [01:54:33] Caller 7:  
-Right. The thing I'm asking is that in 1987, through the grace of God, the Holy Father, almost to the day, the month of October, on the feast of Saint Therese, the Mass indult was given. Now that is like the weapon. The center of our faith is the Latin traditional mass. Right now, could this be all part of it? The tampering of the sacred. That's what I want to know.
+All right. The thing I'm asking is that in 1987, through the grace of God, the Holy Father, almost to the day, the month of October, on the feast of Saint Therese, the Mass indult was given. Now that is like the weapon. The center of our faith is the Latin traditional mass. Right now, could this be all part of it? The tampering of the sacred. That's what I want to know.
 
 [01:55:03] Malachi Martin:  
 Yes, it was. It was. And between you and me and the Holy Spirit, ma'am, what I've always believed is this: that the only punishment that was merited by those who drew up the main documents in the Vatican Council, the only punishment that they deserved was the withdrawal of grace. They tampered with the truth, and God simply withdrew grace, and hence we had the horrible 30 years. Do you understand what I'm saying?

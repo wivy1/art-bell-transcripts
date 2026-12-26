@@ -611,10 +611,16 @@ Jesus of Nazareth, as described in popular literature, yes, yes, yes, was a real
 All right. Here's the request, and this I would think would really stand out. There are a lot of people who have had NDEs, you know, their pulse and their brain waves and all that. Everything stops, and they yet somehow come back to life, but usually after a matter of minutes. Nobody that I know of has come back from the dead after three days, in the way you have described remote viewing to me, and the events standing out kind of above the noise level, the bigger events standing out more in time, I would think that the resurrection of Jesus, the reanimation of Christ, a Christ coming back to life, that should be a standout item in the timeline.
 
 [00:47:42] Edward A. Dames:  
-If it was not, if the event itself was not apocryphal, if it was real, yes, it would be. But as a remote viewer, there might be very little that I could report as an observer about the event because it might be the elements that that initiated it might be beyond our ken. We might not be able to deal with it intellectually, if you know what I mean. Except in very general metaphysical terms. Would would you physical descriptions? Yes.
+If it was not, if the event itself was not apocryphal, if it was real, yes, it would be. But as a remote viewer, there might be very little that I could report as an observer about the event because it might be the elements that that initiated it might be beyond our ken. We might not be able to deal with it intellectually, if you know what I mean. Except in very general metaphysical terms.
 
-[00:48:18] Art Bell:  
-Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
+[00:48:14] Art Bell:  
+Would- would you- would you-
+
+[00:48:14] Edward A. Dames:  
+There might not be any physical descriptions that we would be able to-
+
+[00:48:17] Art Bell:  
+Yes. Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
 
 [00:48:40] Edward A. Dames:  
 It would be art, but we have not succeeded in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
@@ -1976,7 +1982,7 @@ Forty-five hundred?
 Yes.
 
 [02:36:04] Art Bell:  
-Typically, I've heard even higher prices.
+Typically, yeah, I've heard even higher prices.
 
 [02:36:07] Edward A. Dames:  
 Forty-five hundred was it was it was the top of the line course, and we compacted that into this these tapes.

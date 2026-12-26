@@ -917,7 +917,7 @@ But you would be able to, for example, project the point where life would be as 
 Yes, you'd be able to. You'd be able to compute the rate at which you're approaching this new cycle. Yes.
 
 [01:16:49] Art Bell:  
-So you believe that this has always been going on? That this urban renewal of everything, we'll call it, has been going on forever? Yes.
+So you believe that this has always been going on? That this urban renewal of everything, we'll call it, has been going on forever, yes?
 
 [01:17:02] Paul J. Steinhardt:  
 Well, there's two possibilities. It could be forever, and that is something we didn't think was possible in cosmology. That there could be a forever in the past. We thought we had eliminated all ways that might happen. One of the things this theory does is it brings back that possibility. But it also is possible that there was a beginning, and we kind of settled into this cycling behavior. One another thing about this cycling behavior is that even if you start off a little bit away from it, you imagine kicking the universe out of its cycle, you know, changing its expansion rate. Imagine you could magically do that; it would actually settle back into it at a fairly rapid succession. So it could also be the universe began in some random state, then settled into the cycling, but then we've kind of lost the memory of it. The universe has gone undergone so much expansion and so many cycles since then. We just can't we can't detect the difference between forever or a beginning a long time ago. The theory is, you know, ambivalent on that point.

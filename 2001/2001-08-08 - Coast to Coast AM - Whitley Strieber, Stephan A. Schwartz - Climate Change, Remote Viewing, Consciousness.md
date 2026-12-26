@@ -415,10 +415,10 @@ It's awful.
 Maybe it's awful unless they have concluded, in one way or another, that to make it public would be virtually to kill it. And I'm not sure, but that we don't live in times when there would be big efforts to kill it.
 
 [00:38:50] Whitley Strieber:  
-You mean to let nature take its course
+You mean to let nature take its course, or-
 
 [00:38:54] Art Bell:  
-Or something like that? Yeah.
+Something like that, yes.
 
 [00:38:55] Whitley Strieber:  
 Well, maybe the program, for example. I mean, if the program is operating. It's not working, clearly.

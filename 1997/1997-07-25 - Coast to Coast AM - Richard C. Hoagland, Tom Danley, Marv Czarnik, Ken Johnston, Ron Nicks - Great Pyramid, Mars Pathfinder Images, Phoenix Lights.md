@@ -722,19 +722,31 @@ Could it be that they were all over tired, and they just-I mean, there are so ma
 There isn't just one person involved. There's several, and each one is monitoring the other, and they're looking at data on screens, and everybody knows what the next action is, and who's got it, and when he's got to have it ready.
 
 [01:11:49] Richard C. Hoagland:  
-Well, it's even more interesting because we've had now seven months of cruise, when basically the lander teams, the lander engineers, the scientists, the operations people had nothing to do but wait and to practice and to simulate. Sure. And the programs that are running this are computer programs which are running on clock time. They're running on very accurate, you know, millisecond or better clock time.
+Well, it's even more interesting because we've had now seven months of cruise, when basically the lander teams, the lander engineers, the scientists, the operations people had nothing to do but wait and to practice and to simulate.
+
+[01:12:05] Art Bell:  
+Sure.
+
+[01:12:06] Richard C. Hoagland:  
+And the programs that are running this are computer programs which are running on clock time. They're running on very accurate, you know, millisecond or better clock time.
 
 [01:12:16] Art Bell:  
 You bet. And you would assume there would be alarms built in for events as they occur.
 
 [01:12:20] Richard C. Hoagland:  
-Well, yeah, because the most important thing you can do with a spacecraft is either communicate or not communicate with it at the right time. That's the mission rule. If you can't hear it, you can't fix it. So that's the most important thing you protect. It's like you know the sanctuary in a church. And the idea that you miss it by 10 minutes, you know, these people must think we're all out to lunch. So that raises specter of a hidden agenda.
+Well, yeah, because the most important thing you can do with a spacecraft is either communicate or not communicate with it at the right time. That's
+
+[01:12:27] Art Bell:  
+Sure.
+
+[01:12:27] Richard C. Hoagland:  
+The mission rule. If you can't hear it, you can't fix it. So that's the most important thing you protect. It's like you know the sanctuary in a church. And the idea that you miss it by 10 minutes, you know, these people must think we're all out to lunch. So that raises specter of a hidden agenda.
 
 [01:12:48] Art Bell:  
 All right, that's what where I wanted to go. What would you suspect the motivation would be for missing the communication time publicly, anyway?
 
 [01:12:58] Richard C. Hoagland:  
-Because then you don't have to report to the press what you found out when you didn't miscommunication and you got the data you really want.
+Because then you don't have to report to the press what you found out when you didn't miss communication and you got the data you really want.
 
 [01:13:05] Art Bell:  
 And this occurred on the twentieth.
@@ -746,13 +758,16 @@ On the twentieth.
 And what data do any of you or all of you suspect they might have been looking for on the twentieth?
 
 [01:13:17] Richard C. Hoagland:  
-Guys, you want to jump in, or you want me to? Go ahead.
+Guys, you want to jump in, or you want me to?
+
+[01:13:20] Marv Czarnik:  
+Go ahead.
 
 [01:13:21] Ken Johnston:  
-You've got it up on the website. We need to talk about that pretty soon. Yep.
+You've got it up on the website. We need to talk about that pretty soon.
 
-[01:13:24] Richard C. Hoagland:  
-Well, we've got on the website this amazing breakthrough, and tonight's program, Art, is going to go down in the record books because not only is it the beginning of the next Phoenix cycle, but we think we have been given leaked from inside a window on the real Pathfinder mission. Now let's back up a minute. Remember, we did not land at a random place on Mars.
+[01:13:23] Richard C. Hoagland:  
+Yep. Well, we've got on the website this amazing breakthrough, and tonight's program, Art, is going to go down in the record books because not only is it the beginning of the next Phoenix cycle, but we think we have been given leaked from inside a window on the real Pathfinder mission. Now let's back up a minute. Remember, we did not land at a random place on Mars.
 
 [01:13:45] Art Bell:  
 19.5.

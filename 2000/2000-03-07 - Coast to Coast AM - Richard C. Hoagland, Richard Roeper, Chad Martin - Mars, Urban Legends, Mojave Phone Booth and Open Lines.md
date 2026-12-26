@@ -713,19 +713,43 @@ Sure,
 Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this gal or gals who are out there doing this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
 
 [00:44:08] Art Bell:  
-Oh well, now wait a minute. You got to imagine there's a skilled team of you know very dark surgeons waiting that will rush in once the Mickey takes its effect and do their job and take the kidney away in one of those little things with ice in it. In
+Oh well, now wait a minute. You got to imagine there's a skilled team of you know very dark surgeons waiting that will rush in once the Mickey takes its effect and do their job and take the kidney away in one of those little things with ice in it.
 
 [00:44:21] Richard Roeper:  
-The adjacent room,
+In the adjacent room.
 
 [00:44:22] Art Bell:  
-In the adjacent room, that's right. She calls them once she's
+In the adjacent room, that's right. She calls them once she's out.
 
 [00:44:25] Richard Roeper:  
-Out. And then in the next room, there's the potential recipient of the organ who just happens to be a match, whose kidney who's ready for the surgery. So as is the case in a lot of these urban legends, are when you really start dissecting them, if you will, you'll see that they really don't pan out. But again, yeah, I mean, is it true that men have been slipped Mickeys and have been knocked out by gals? Absolutely.
+And then in the next room, there's the potential recipient of the organ who just happens to be a match, whose kidney who's ready for the surgery. So as is the case in a lot of these urban legends, are when you really start dissecting them, if you will, you'll see that they really don't pan out. But again, yeah, I mean, is it true that men have been slipped Mickeys and have been knocked out by gals? Absolutely.
 
 [00:44:48] Art Bell:  
-Yeah, but Richard, I almost read this one on the air. I went. Oh my god! I mean, there are so many horror stories in real life. That's why these things work because I think the American people are numb to what can go on, you know, kids killing kids, six year old, jail on all that kind of stuff. So, it's one of those things where you go, oh, geez, you know, right over the hill from me. Usually it's Vegas, and so I came that close to reading that on the air.
+Yeah, but Richard, I almost read this one on the air. I went-
+
+[00:44:52] Richard Roeper:  
+Did you really?
+
+[00:44:52] Art Bell:  
+Oh my god!
+
+[00:44:53] Richard Roeper:  
+Yeah.
+
+[00:44:53] Art Bell:  
+I mean, there are so many horror stories in real life. That's why these things work because I think the American people are numb
+
+[00:44:59] Richard Roeper:  
+Right.
+
+[00:45:00] Art Bell:  
+To what can go on, you know, kids killing kids, six year old,
+
+[00:45:02] Richard Roeper:  
+Yeah.
+
+[00:45:03] Art Bell:  
+Jail on all that kind of stuff. So, it's one of those things where you go, oh, geez, you know, right over the hill from me. Usually it's Vegas, and so I came that close to reading that on the air.
 
 [00:45:15] Richard Roeper:  
 And you know what? Had you read that on the air, you would not have been the first broadcaster to fall for something. I mean, a lot of these stories have been reported as truth either by you know radio hosts or newspaper columnists or TV anchors, whatever the case may be. And part of the reason is because they really do have that element of credibility, and it's also just much more fun to believe these things are really happening. You make a really good point. There's so much stuff that goes on every day in the real world that is beyond anything you or I could ever create. That when we hear these unbelievable tales, you think, well, why not?
