@@ -206,7 +206,7 @@ All right, that's www dot well w e l l dot com forward slash user forward slash 
 Correct. I've got my whole story up there.
 
 [00:27:44] Art Bell:  
-All right. Are there any photographs up there?
+All right. Are there any photographs up there for people?
 
 [00:27:48] John Draper:  
 Plenty of them.
@@ -1031,13 +1031,19 @@ Well, in my particular case, I didn't jump on somebody's line without his permis
 Well said, Captain.
 
 [00:55:24] John Draper:  
-I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off. Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my particular incoming line to the two and one one conference had already been knocked down.
+I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off.
+
+[00:55:32] Art Bell:  
+Oh.
+
+[00:55:32] John Draper:  
+Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my particular incoming line to the two and one one conference had already been knocked down.
 
 [00:56:05] Art Bell:  
-So I guess the phone company read the Esquire article. They probably went crackers and said, in a very
+So I guess the phone company read the Esquire article. They probably went crackers and said-
 
 [00:56:14] John Draper:  
-Big way.
+In a very big way.
 
 [00:56:14] Art Bell:  
 Yeah, oh, I can imagine. In other words, you were a bunch of
@@ -2905,13 +2911,19 @@ But a really good tap.
 A really good tap that was that that was placed on the phone line at the central office would be almost undetectable. Would be virtually undetectable.
 
 [01:57:02] Art Bell:  
-Yeah, and it's funny, you know. As much as we sit here and talk about a click on the phone or whatever, you'd never-
+Yeah, and it's funny, you know.
+
+[01:57:03] John Draper:  
+No way.
+
+[01:57:03] Art Bell:  
+As much as we sit here and talk about a click on the phone or whatever, you'd never-
 
 [01:57:07] John Draper:  
-No...
+No doubt.
 
 [01:57:07] Art Bell:  
-You'd never hear a click.
+You'd never hear a click, would-
 
 [01:57:09] John Draper:  
 No, that's true.
@@ -4750,10 +4762,10 @@ Ah, yeah, calling from Alaska, Kenai Country.
 Way up in Alaska, yes, sir.
 
 [02:50:53] Caller 33:  
-Ah, well, you know, I think we're getting a little bit too carried away with this technology stuff. You know, I think we're getting a little too Actually,
+Ah, well, you know, I think we're getting a little bit too carried away with this technology stuff. You know, I think we're getting a little too techno-dependent.
 
 [02:51:01] Art Bell:  
-That's a really good question.
+Actually, that's a really good question.
 
 [02:51:03] Caller 33:  
 You know, I went to the gas station the other day, and from the time it took me to pay for my gas to get to the register, the register went down. Well, actually, it's not a register; it's a computer screen. And the lady said she couldn't take my money because she couldn't punch the your finger on the computer screen there to-

@@ -923,6 +923,12 @@ Good Lord!
 He was there a whole week, intensive care, and they gave him three pints of blood or whatever because he lost so much blood. He's home now, and he's dying. And I know this triggered this. I think this is really hard on the elderly.
 
 [01:30:49] Art Bell:  
+Mr.-
+
+[01:30:49] William Wallace:  
+A lot of people.
+
+[01:30:50] Art Bell:  
 Mr. Wallace, you heard the Boeing engineer, senior flight test engineer, say, "Look, these are just contrails."
 
 [01:30:58] William Wallace:  

@@ -1414,13 +1414,13 @@ Well, not very many, actually, because what was interesting was that when I've a
 Oh, maybe so. But that I'll tell you, that lady could have been their leader.
 
 [02:26:52] Bryan Sykes:  
-Yeah, she could. I mean, yeah, I hope she enjoys reading Adam's Curse, and she because she'll find a lot of things, even more ammunition for her true and prose.
+Yeah, she could. I mean, yeah, I hope she enjoys reading Adam's Curse, and she- because she'll find a lot of things, even more ammunition for her poetry and prose.
 
 [02:27:02] Art Bell:  
 Well, all right. If she wants Adam's Curse, where would she go? I mean, would it probably be `amazon.com`?
 
 [02:27:07] Bryan Sykes:  
-Get it from Amazon. But I say, it was published last Monday, so in the United States, so it's in Barnes and Noble and all the all good bookshops, as they say.
+You can get it from Amazon. It's- but as I say, it was published, published last Monday, so, in the United States, so it's in Barnes and Noble and all the all good bookshops, as they say.
 
 [02:27:21] Art Bell:  
 Excellent. I'm sure many will be on their way. East of the Rockies, you're on the air with Professor Sykes. Hello.

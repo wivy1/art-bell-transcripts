@@ -554,16 +554,22 @@ All right. Where are you? You're leaving there because of what?
 Well, I have maintained silence for 30 years. Oh. Under the agreements that I made with the United States government, I think now is the time to tell all. Speak if one has information.
 
 [00:40:05] Art Bell:  
-All right. What does this? What is this in reference to? Go ahead. Spill your guts.
+All right. What does this- what is this in reference to? Go ahead. Spill your guts.
 
 [00:40:09] Caller 7 (Diogenes):  
-Well, I want you to think back to the mid-'60s when there was a plethora of sheep which were killed called Dugway, Utah.
+Well, I want you to think back to the mid-'60s when there was a plethora of sheep which were killed near a place called Dugway, Utah.
 
 [00:40:22] Art Bell:  
 I recall.
 
 [00:40:23] Caller 7 (Diogenes):  
-If one saw The Andromeda Strain, one has some idea of the testing facility that was maintained at Dugway. Ah. What you were not told with regard to the death of those sheep was is that they died of a strain of botulism, which had become capable of being spread by an aerosol. Since that time, we have had the introduction of perhaps five or six what were common bacterium now become a fatal bacterium,
+If one saw The Andromeda Strain, one has some idea of the testing facility that was maintained at Dugway.
+
+[00:40:33] Art Bell:  
+Ah.
+
+[00:40:35] Caller 7 (Diogenes):  
+What you were not told with regard to the death of those sheep was is that they died of a strain of botulism, which had become capable of being spread by an aerosol. Since that time, we have had the introduction of perhaps five or six what were common bacterium now become a fatal bacterium,
 
 [00:41:10] Art Bell:  
 Including this new flesh-eating,
@@ -599,7 +605,7 @@ Very well.
 All right. Thank you very much. We're faced with the top of the hour coming up very quickly from the High Desert. This is Coast to Coast AM.
 
 [00:44:27] Art Bell:  
-I have, for two days now, been laboring over my webcam situation, and man, are they working! Boy, are they working! So, if you want to check out my studio cam and see the fruit of my labor, go right ahead. You know, I just got a call from my boss who said that the last three of his social security number are six six six. Now I told him, well, that means probably going to make a lot of money and go to hell. We're talking about frustrating electronic projects, and Alan Corbeth, that is my boss and myself. I have very similar electronic backgrounds, and he reminded me of old agony. Those of you in electronics know, in years past, not you know, not modern televisions, you know, on top of the line Protons or Sony's or whatever, but the older TVs. When I was young, I fancied myself as you know I could repair anything or break it. Then my average was about 60-40, 40% of time I'd fix it. Reminded me that of converging TVs. Any of you in electronics will recall the old days. It was project impossible. Televisions in that day really never did converge. For those of you who know what that is, that means that everything hitting the front of the tube is hitting it as it should, and the colors look just right. Well, they never converged, and you used to have sort of green around either the left or right hand side, or above or below objects, and it was an eternal challenge. It's like Rubik's Cube in a way, trying to get a TV to converge in the old days. It couldn't be done, but I would spend hours and hours and hours trying, and I received several incredibly, and that may account for my present behavior, incredibly large shocks from televisions. Really don't know why I'm still alive. Forecasters failed to predict one element of the weather yesterday in Croydon, wherever that is. It rained frogs. True story, folks. The strange event was included during a report by Suzanne Charlton at the BBC Weather Centre, that's C E N T R E, after a distraught woman rang the meteorological the weather office at Bracknell at breakfast time that dead frogs were falling from the sky and covering her garden, and the entire immediate neighborhood. Staff at the inquiry desk had thought the call was a hoax until the woman's attitude made them take her seriously. The national forecaster there said, "You do get reports of things getting sucked up by waterspouts, which are rotating columns of water or tornadoes. It'd have to go over a lake or something with a lot of frogs on it." Well, I don't know if I believe that or not, and I certainly don't believe the current reports or lack of reports. I guess I ought to say with regard to the flesh-eating bacteria.
+I have, for two days now, been laboring over my webcam situation, and man, are they working! Boy, are they working! So, if you want to check out my studio cam and see the fruit of my labor, go right ahead. You know, I just got a call from my boss who said that the last three of his social security number are six six six. Now I told him, well, that means probably going to make a lot of money and go to hell. We're talking about frustrating electronic projects, and Alan Corbeth, that is my boss and myself. I have very similar electronic backgrounds, and he reminded me of old agony. Those of you in electronics know, in years past, not you know, not modern televisions, you know, on top of the line Protons or Sony's or whatever, but the older TVs. When I was young, I fancied myself as you know I could repair anything or break it. Then my average was about 60-40, 40% of time I'd fix it. Reminded me that of converging TVs. Any of you in electronics will recall the old days. It was project impossible. Televisions in that day really never did converge. For those of you who know what that is, that means that everything hitting the front of the tube is hitting it as it should, and the colors look just right. Well, they never converged, and you used to have sort of green around either the left or right hand side, or above or below objects, and it was an eternal challenge. It's like Rubik's Cube in a way, trying to get a TV to converge in the old days. It couldn't be done, but I would spend hours and hours and hours trying, and I received several incredibly, and that may account for my present behavior, incredibly large shocks from televisions. Really don't know why I'm still alive. Forecasters failed to predict one element of the weather yesterday in Croydon, wherever that is. It rained frogs. True story, folks. The strange event was included during a report by Suzanne Charlton at the BBC Weather Centre, that's C E N T R E, after a distraught woman rang the meteorological- the weather office at Bracknell at breakfast time to say that dead frogs were falling from the sky and covering her garden, and the entire immediate neighborhood. Staff at the inquiry desk had thought the call was a hoax until the woman's attitude made them take her seriously. The national forecaster there said, "You do get reports of things getting sucked up by waterspouts, which are rotating columns of water or tornadoes. It'd have to go over a lake or something with a lot of frogs on it." Well, I don't know if I believe that or not, and I certainly don't believe the current reports or lack of reports. I guess I ought to say with regard to the flesh-eating bacteria.
 
 [00:50:12] Art Bell:  
 Well, let me tell you now a little bit about Dale Graff. We're about to talk about remote viewing. It is a fascinating topic. And when they sent the literature on Dale Graff, it read about like this: Former director of government's Stargate program speaks out. For 17 years, Dale Graff was the leading researcher and expert in the Defense Department in the area of parapsychological phenomenon, ESP, remote viewing. He founded and served as the director of the controversial and secret Stargate program, which received federal funding to investigate and use remote viewing to gather intelligence information, you tonight, how his expertise in parapsychological phenomena led to a formation of what we now know to be Stargate. How the U.S. used psychics to gather information and intel. He's been in all kinds of alphabet agencies. We'll roll through that in a minute. He, Dale Graff, was interviewed on the Nightline program in 1995 when all of this was broken publicly. As a matter of fact, they did a full program on Stargate, and Dale was one of those on Nightline. I talked to Dale. I think about a year ago, and he was not ready to come forward at that time. Here from, if I recall correctly, the state of Maryland is Dale Graff. Dale, welcome.
@@ -908,22 +914,34 @@ All right. So it's a totally unconnected random series of numbers.
 That's one procedure. Yes.
 
 [01:16:34] Art Bell:  
-Do you know what those numbers are, my control?
+Do you know what those numbers are, as a control, as my control?
 
 [01:16:37] Dale Graff:  
 Now, if you say control, if you're referring to somebody who's doing the interviewing, is that what you mean by control?
 
 [01:16:44] Art Bell:  
-I think so.
+I think so, yes.
 
 [01:16:45] Dale Graff:  
-Yes.
+Okay.
 
 [01:16:45] Art Bell:  
-Okay. Yes.
+Mm-hmm. Yes.
 
 [01:16:46] Dale Graff:  
-In that case, then I would read the numbers to you. You would. Or it could be some other thing. It could be target X Y Z.
+In that case, then I would read the numbers to you.
+
+[01:16:49] Art Bell:  
+You would-
+
+[01:16:49] Dale Graff:  
+Or it could be-
+
+[01:16:50] Art Bell:  
+Okay.
+
+[01:16:50] Dale Graff:  
+It could be some other thing. It could be target X Y Z.
 
 [01:16:53] Art Bell:  
 All right. Would you know what the numbers represent?
@@ -1226,7 +1244,7 @@ No, it's a perfectly proper slip.
 Yeah, I know. That's what happens when you've been in the Cold War mentality too long.
 
 [01:46:04] Art Bell:  
-Well, look, I'm sure, really, in my own mind that I think today we live in a lot of ways in a far more dangerous world than we did then. I mean, now we have to worry about suitcase nukes, about a hundred of them or whatever it is, and biological warfare and all kinds of horrid little things that we didn't worry about. I mean, back in my high school days, it was simply duck and cover under the desk. Today, it's a pretty dangerous world out there, and so my question is: If they're doing it in Beijing, if they're doing it in Moscow, or Leningrad, or wherever, then still be doing it here? In view of the way you feel about the effectiveness of this, shouldn't we be doing it?
+Well, look, I'm sure, really, in my own mind that I think today we live in a lot of ways in a far more dangerous world than we did then. I mean, now we have to worry about suitcase nukes, about a hundred of them or whatever it is, and biological warfare and all kinds of horrid little things that we didn't worry about. I mean, back in my high school days, it was simply duck and cover under the desk. Today, it's a pretty dangerous world out there, and so my question is: If they're doing it in Beijing, if they're doing it in Moscow, or Leningrad, or wherever, then shouldn't we still be doing it here? In view of the way you feel about the effectiveness of this, shouldn't we be doing it?
 
 [01:46:49] Dale Graff:  
 I think we should be, but I may want to question what the application is. I would be more inclined toward applying this type of talent to things like predicting terror strikes or locating where, say, nuclear weapons might be clandestinely stored, that kind of thing.

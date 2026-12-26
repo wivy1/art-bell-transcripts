@@ -640,7 +640,7 @@ Well, the simple answer is yes, but I'm by nature an observer. I have not person
 You are convinced they do not.
 
 [01:10:38] Victor:  
-I have seen in the experiences of others, both individuals who are known to the public because they made it into the media and other individuals that there are great dangers involved in bringing this kind of information out. Not because the government is all powerful, but because the government is and knows itself to be out of control in relation to this phenomenon. They crave control and they have no control, and as
+I have seen in the experiences of others, both individuals who are known to the public because they made it into the media and other individuals that there are great dangers involved in bringing this kind of information out. Not because the government is all powerful, but because the government is and knows itself to be out of control in relation to this phenomenon. They crave control and they have no control, and as it leaks away from them, they can become vicious.
 
 [01:11:20] Art Bell:  
 Sean, do you have any questions?
@@ -745,7 +745,19 @@ Well, the Groom Dry Lake facility has been broadcast several times now on variou
 Well, we have seen satellite photographs of Area 51.
 
 [01:19:55] Victor:  
-Yes, this is the demised Area 51 you're seeing the Open Skies 3D the UFO tourism which Mr. Morton is a big contributor to and the also a certain psychological effect at least. It- of the Gulf War, when the soldiers came back from the Gulf War, complaining of Gulf War syndrome, and this saturated the media. I believe this was a direct cause of the lawsuit of the various Area 51 employees who claimed that they had been harmed by the years of fallout from that's right nuclear testing. At any rate, all of these causes contributed to what is now the case at Area 51, which is that the saucer program and the attempts at communication with the beings and the facilities for the beings are now abandoned.
+Yes, this is the demise of Area 51 you're seeing. The Open Skies Treaty, the UFO tourism, which Mr. Morton is a big contributor to, and the- also a certain psychological effect, at least that's how I see it, of the Gulf War, when the soldiers came back from the Gulf War, complaining of Gulf War syndrome, and this saturated the media. I believe this was a direct cause of the lawsuit of the various Area 51 employees who claimed that they had been harmed by the years of
+
+[01:20:45] Art Bell:  
+Yes.
+
+[01:20:45] Victor:  
+Fallout from
+
+[01:20:46] Art Bell:  
+That's right.
+
+[01:20:46] Victor:  
+The nuclear testing. At any rate, all of these- all of these causes contributed to what is now the case at Area 51, which is that the saucer program and the attempts at communication with the beings and the facilities for the beings are now abandoned.
 
 [01:21:12] Art Bell:  
 All right, we've seen the photographs of what is above ground at Area 51. I would be interested in any description of S-4 or to know how much of Area 51 and or S-4 is underground.
@@ -856,13 +868,13 @@ I will not confirm that Robert Lazar worked on these craft, but I believe that h
 All right. Can you confirm that those craft were at one time there?
 
 [01:30:46] Victor:  
-Oh, absolutely. There is no. Yes, I can. I can confirm that.
+Yes. Oh, absolutely. There is no- yes, I can. I can confirm that.
 
 [01:30:50] Sean David Morton:  
-Could you tell us where they might have moved those craft? I mean, not the other stuff like the X-33 and all the stuff they're moving to Utah, but the actual flying saucers themselves.
+Could you tell us where they might have moved those craft? I mean, not the other stuff like the X-33 and all the stuff they're moving to Utah, but the actual flying saucers?
 
-[01:31:00] Victor:  
-I don't believe have been moved at this time.
+[01:30:58] Victor:  
+The saucers themselves, I don't believe, have been moved at this time.
 
 [01:31:04] Art Bell:  
 Uh-huh.
@@ -1033,7 +1045,7 @@ No, I will not specify, and I will not specify whether or not I intend to be goi
 I think we were just curious as to whether or not you might be able to get into the base again and maybe bring more video out or more information at any point in the future.
 
 [01:44:05] Victor:  
-The moment when video could be brought out, I believe, has passed. That's not to say that another similar moment of confusion and indecision on the part of the authorities won't arise again, but this particular two-minute, 55-second clip was strictly a case of an opportunity presenting itself at a particular moment when the facility was in turmoil, when a number of forces came together. Number one, number of a number of forces came together. Number one, they've eliminated all of their video. Someone came up with the bright idea that all of this secret documentation would be more secret in a digital format. And of course, anybody involved in the internet knows this is not the case. And a good chunk of their budget that they didn't expect to be spending is now spent trying to second guess the ways in which this information can be spread. But at the moment that this clip presented itself to be smuggled out, as we are confusion and the actual physical confusion at S-4 made it possible, and that's no longer the case.
+The moment when video could be brought out, I believe, has passed. That's not to say that another similar moment of confusion and indecision on the part of the authorities won't arise again, but this particular two-minute, 55-second clip was strictly a case of an opportunity presenting itself at a particular moment when the facility was in turmoil, when a number of- a number of forces came together. Number one, they've eliminated all of their video. Someone came up with the bright idea that all of this secret documentation would be more secret in a digital format. And of course, anybody involved in the internet knows this is not the case. And a good chunk of their budget that they didn't expect to be spending is now spent trying to second guess the ways in which this information can be spread. But at the moment that this clip presented itself to be smuggled out, as we are saying, the confusion, the bureaucratic confusion and the actual physical confusion at S-4 made it possible, and that's no longer the case.
 
 [01:45:51] Art Bell:  
 An opportunity. All right, Victor, is there any more video that you have other than that?
@@ -1051,7 +1063,7 @@ I've seen other video, but this was the piece that I could take it in a metaphor
 Victor, then clearly the style does not resemble any of the material from the '40s. All right, Victor. Then what do you say to the people who say this is a hoax?
 
 [01:47:26] Victor:  
-I say that's your right to believe that, and I only hope that you study the video before you jump to that conclusion. Also, I hope that this is the beginning of a trend. I believe that I don't believe that the government can stand down at Area 51 and not have the kind of leak that it cannot spin so many previous leaks have been spun.
+I say that's your right to believe that, and I only hope that you study the video before you jump to that conclusion. Also, I hope that this is the beginning of a trend. I believe that- I don't believe that the government can stand down at Area 51 and not have the kind of leak that it cannot spin to its advantage in the way that so many previous leaks have been spun.
 
 [01:48:07] Art Bell:  
 Victor, if they were to identify you now, knowing that you have smuggled this video out,
