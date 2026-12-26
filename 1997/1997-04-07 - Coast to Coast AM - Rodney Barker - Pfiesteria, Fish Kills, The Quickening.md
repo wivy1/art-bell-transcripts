@@ -19,17 +19,14 @@ Well, I'm pleased to be here, and let me say congratulations. I think we both kn
 [00:07:51] Art Bell:  
 I equate it to giving birth.
 
-[00:07:54] Rodney Barker:  
-It's called as
-
 [00:07:54] Art Bell:  
-Close as we can
+It's kind of like giving birth.
 
-[00:07:56] Rodney Barker:  
-Come to knowing that.
+[00:07:55] Rodney Barker:  
+As close as we can come to knowing that.
 
 [00:07:57] Art Bell:  
-Yes, we'll ever know. That's right. So thank you. Yeah, I'm very excited about it all, and I'm very excited about your book as well. It's called "And the Waters Turn to Blood," and we're going to get to why that title in a moment. But first, tell me something about yourself. Who is Rodney Barker?
+Yeah, as we'll ever know. That's right. So thank you. Yeah, I'm very excited about it all, and I'm very excited about your book as well. It's called "And the Waters Turn to Blood," and we're going to get to why that title in a moment. But first, tell me something about yourself. Who is Rodney Barker?
 
 [00:08:17] Rodney Barker:  
 Well, thanks for asking. I my home is Santa Fe, New Mexico, but I am a former newspaper editor, magazine writer, and nonfiction author of four books, who really goes where my stories take me. And the first book took me to Japan. Second book was set me in the Southwest. The third book took me to Moscow. And if you're interested, I can tell you how it led to my fourth book, which is "And the Waters Turn to Blood."
@@ -250,8 +247,8 @@ All right, and again, I want to-I would like to make it clear you're talking abo
 [00:24:23] Rodney Barker:  
 I'm talking about open sores that don't heal. I'm talking about cognitive impairment. I'll move into more of it. We're talking about immune system suppression.
 
-[00:24:31] Unknown Speaker 1:  
-Really,
+[00:24:31] Art Bell:  
+Really?
 
 [00:24:31] Rodney Barker:  
 We're talking into a whole-the very insidious thing about this organism is we don't fully understand all the health effects, and that is a-that is really disgraceful because health officials were informed a number of years ago about the potential, and they have delayed investigating them. But I would say the fourth area, possible a possible infection for people. Infection is probably the poor word, but puffer contamination has to do with seafood. This thing, this toxin, can not only kill fish by boring holes in them and by paralyzing it, but it can contaminate seafood. And they haven't even done studies to be absolutely sure that a lot of the seafood coming out of North Carolina is not infected with this. So
@@ -346,32 +343,38 @@ Well, or how it might spread, if it will spread, if it is spreading?
 [00:32:44] Rodney Barker:  
 Well, let me say that we scientists have told us for quite some time that we can expect our coastal waters to be the breeding zones for these new and emerging harmful organisms if we continue to put population and pollution pressures on them, and if you look at our population migrations, are used to be from rural to urban. Now it's our coastal states that are increasing in population the most.
 
-[00:33:09] Unknown Speaker 2:  
+[00:33:09] Art Bell:  
 Yes.
 
 [00:33:10] Rodney Barker:  
-So I mean, it doesn't bode well for the future. Now it may be this organism, and its scientific name, by the way, is Fistaria piscicida. Wait a
+So I mean, it doesn't bode well for the future. Now it may be this organism, and its scientific name, by the way, is Pfiesteria piscicida.
 
 [00:33:21] Art Bell:  
-Minute. Are you there?
+Wait a minute. Are, are you there?
 
 [00:33:23] Rodney Barker:  
 I am.
 
 [00:33:23] Art Bell:  
-Fistaria.
+Pfiesteria?
 
 [00:33:25] Rodney Barker:  
-Fistaria piscicida is its scientific name. I mean, again, the scientist has found this wherever she's looked. It may be other organisms that are very similar to it, and that's why I'm in California, going to San Francisco and then Seattle, talking to other coastal areas here where they too are having what is called the fertilization of waters, changing the ecology, and having new kinds of organisms emerging.
+Pfiesteria piscicida is its scientific name. I mean, again, the scientist has found this wherever she's looked. It may be other organisms that are very similar to it, and that's why I'm in California, going to San Francisco and then Seattle, talking to other coastal areas here where they too are having what is called the fertilization of waters, changing the ecology, and having new kinds of organisms emerging. So-
 
 [00:33:49] Art Bell:  
-All right, I want to get this down. Fusteria, I've got. Give me the last one.
+All right, I want to get this down. Pfiesteria, I've got.
+
+[00:33:52] Rodney Barker:  
+Yeah.
+
+[00:33:52] Art Bell:  
+And give me the last one.
 
 [00:33:53] Rodney Barker:  
-Piscisida. That it's Latin for fish killer.
+Piscicida. That- it's Latin for fish killer.
 
 [00:33:58] Art Bell:  
-Cida. Okay, piscisida.
+Cida. Okay, piscicida.
 
 [00:34:01] Rodney Barker:  
 Yeah, but there it's clear that there are probably similar species lurking in the sediment all around the world, just awaiting the right environmental conditions to shift in their favor.
@@ -425,7 +428,7 @@ And now we do know what it is.
 And that sounds uncannily similar.
 
 [00:42:45] Art Bell:  
-All right, this again-it's called Fausteria piscicida.
+All right, this again-it's called Pfiesteria piscicida.
 
 [00:42:49] Rodney Barker:  
 Piscicida, yeah. It's a microorganism that it that has lived in the sediment of the coastal waters of North Carolina, but it's been found all up and down the eastern seaboard and around over into the Gulf of Mexico. It attacks fish with a powerful toxin that bores holes in them. It paralyzes them. It feeds on them, and it also is releasing toxins that appear to be having profound human health effects.
@@ -437,16 +440,28 @@ Human health effects, like get this, folks. It feeds on human blood. Am I correc
 Yeah.
 
 [00:43:25] Art Bell:  
-It produces open sores. We're talking about conditions in human beings now, not just fish. It is airborne. Is that correct? Yes.
+It produces open sores. We're talking about conditions in human beings now, not just fish.
+
+[00:43:30] Rodney Barker:  
+Mm-hmm.
+
+[00:43:31] Art Bell:  
+It is airborne. Is that correct?
 
 [00:43:34] Rodney Barker:  
-It
+Yes.
 
 [00:43:35] Art Bell:  
-Affects cognitive brain ability, apparently, much as Alzheimer's does. It affects the immune system, suppresses the immune system in human beings. Is is that an exaggeration? No,
+It affects cognitive brain ability, apparently,
+
+[00:43:43] Rodney Barker:  
+Mm-hmm.
+
+[00:43:43] Art Bell:  
+Much as Alzheimer's does. It affects the immune system, suppresses the immune system in human beings. Is is that an exaggeration?
 
 [00:43:53] Rodney Barker:  
-It's not. In fact, when what they call it is when they see what does to fish is fish AIDS because it so suppresses their immune system and makes them vulnerable to a whole range of opportunistic diseases. And there are those who even wondered if people chronically exposed to it in the waters themselves are not suffering with a suppression of the immune system that makes them not dissimilar from HIV patients.
+No, it's not. In fact, when what they call it is when they see what does to fish is fish AIDS because it so suppresses their immune system and makes them vulnerable to a whole range of opportunistic diseases. And there are those who even wondered if people chronically exposed to it in the waters themselves are not suffering with a suppression of the immune system that makes them not dissimilar from HIV patients.
 
 [00:44:17] Art Bell:  
 So, in other words, you're saying that even swimming in those waters that are infested, as you talk about in North Carolina and maybe elsewhere, if you had an open sore, it could get into your bloodstream and produce all of those symptoms. Yep. The botanist who did the work on this herself got sick, and somebody else you said got sick?
@@ -607,8 +622,8 @@ Well, what, what happened was, and yeah, the news gets worse in terms of they st
 [00:58:31] Art Bell:  
 Until all were consumed. Oh my God! You know, again, this is so alarming to people that I want to be very sure that everybody understands that we're not just feeding them some sort of science fiction.
 
-[00:58:46] Unknown Speaker 3:  
-No,
+[00:58:46] Rodney Barker:  
+No.
 
 [00:58:47] Art Bell:  
 What we're telling them about what's going on in North Carolina and apparently elsewhere,
@@ -626,10 +641,22 @@ Well, the book is available around the country. There was a big ad in the New Yo
 Well, I'm sitting here feeling sorry for the people of North Carolina because I realize the impact it's going to have.
 
 [00:59:48] Rodney Barker:  
-They deserve better, and that's what I said there, and that's why I went there expecting a lot of hostility and antagonism, and I was continually wherever I went, I was thanked by people that made me feel like I was speaking for a lot of the citizens in that state who are being unnecessarily victimized. I tell
+They deserve better, and that's what I said there, and that's why I went there expecting a lot of hostility and antagonism, and I was continually wherever I went, I was thanked by people that made me feel like I was speaking for a lot of the citizens in that state who are being unnecessarily victimized.
 
 [01:00:05] Art Bell:  
-You why that is, Rodney. It's because everybody knows it's true. Everybody knows this is going on. They damn well know about it. First-time caller line, you're on the air with Rodney Barker. Hi. Oh, wait a minute. I didn't push the button. There we go. First-time caller line. Now you're on the air with Rodney Barker. Where are you calling from, please?
+Let me tell you why that is, Rodney. It's because everybody knows it's true.
+
+[01:00:09] Rodney Barker:  
+Yeah.
+
+[01:00:09] Art Bell:  
+Everybody knows this is going on.
+
+[01:00:11] Rodney Barker:  
+I know.
+
+[01:00:11] Art Bell:  
+They damn well know about it. First-time caller line, you're on the air with Rodney Barker. Hi. Oh, wait a minute. I didn't push the button. There we go. First-time caller line. Now you're on the air with Rodney Barker. Where are you calling from, please?
 
 [01:00:23] Caller 2:  
 I'm calling from the Midwest.
@@ -875,19 +902,25 @@ All right. Now, suppose I lived in the state of Maine on the coast, and I'm goin
 Well, I would say to them that this organism has been found up and down the eastern seaboard. I would say to them that they should not be complacent just because they have not been impacted by this particular organism because I think what this organism indicates is that our coastal waters are being changed by environmental and pollution pressures. And if it's not this organism, it very well easily could be another organism. And all the scientists are predicting that this is the direction we're moving in. There's a global increase in these kind of pathogens, and they're going to be happening in Maine's waters sooner or later. And they've even had there was a big incident up in Canada dealing with toxicity.
 
 [01:22:15] Art Bell:  
-I just picked on Maine as a yeah, I know, but I
+I just picked on Maine as a, you know-
 
-[01:22:18] Rodney Barker:  
-Mean, so you are not immune simply because you live in those northern waters.
+[01:22:17] Rodney Barker:  
+Yeah, I know, but I mean, so you are not immune simply because you live in those northern waters.
 
 [01:22:22] Art Bell:  
-In other words, if we don't do something, the ocean is literally going to be poisoned. Is " poisoned a wrong word?
+In other words, if we don't do something,
+
+[01:22:25] Rodney Barker:  
+Mm-hmm.
+
+[01:22:25] Art Bell:  
+The ocean is literally going to be poisoned. Is " poisoned a wrong word?
 
 [01:22:31] Rodney Barker:  
-Well, no, it's not. No, it's not. I mean, there is a strong possibility that this kind of thing is going on elsewhere, and the organism just has not yet been identified. All right,
+Well, no, it's not. No, it's not. I mean, there is a strong possibility that this kind of thing is going on elsewhere, and the organism just has not yet been identified.
 
 [01:22:40] Art Bell:  
-You heard the story. Maybe some of the audience did not that I just read, which just broke out of South Africa. There are some photographs on CNN or some video of it. An estimated one thousand tons of crayfish have literally walked out of the ocean, worrying marine experts. I'm quoting from CNN due to a red tide, trying to escape a red tide. And what you're talking about is a red tide, isn't it?
+All right, you heard the story. Maybe some of the audience did not that I just read, which just broke out of South Africa. There are some photographs on CNN or some video of it. An estimated one thousand tons of crayfish have literally walked out of the ocean, worrying marine experts. I'm quoting from CNN due to a red tide, trying to escape a red tide. And what you're talking about is a red tide, isn't it?
 
 [01:23:12] Rodney Barker:  
 Well, it's the organism that I'm talking about. North Carolina, is really a cousin to the organism that causes the red tide. A
@@ -1154,10 +1187,10 @@ Yes.
 A while back, you had this. This is a quick comment. You had this game you play called "If I Were a Dictator." Well, if I were a dictator, whenever someone, a certain conservative radio talk show host, used the term "environmental wacko,"
 
 [01:37:03] Art Bell:  
-I
+Yeah.
 
 [01:37:03] Caller 9 (Francis):  
-Would have them castrated.
+I would have them castrated.
 
 [01:37:05] Art Bell:  
 All right. Well, yeah. I'm sorry. My views have have what would be the right word? They've gone past any political concerns or beliefs that I had, and I have embraced because of scientific fact that a lot of people are just ignoring right now about what's going on with our environment. I have begun to realize, as many, many, many others have, that we are really screwing up the place we live in.
@@ -1364,10 +1397,10 @@ Yeah,
 Yeah. I mean, the humans exposed to the toxin. See, I mean, what makes this so difficult is is that I can't. I mean, we can't say to you like in the auto industry, if you're exposed to benzene, you get a specific kind of cancer. The range of toxins have not been clearly identified. The range of human health effects haven't been clearly identified. So there's all kinds of possible symptoms. The symptoms we're describing today are the ones that are known. But until that toxin is studied, until we come up with a set of clinical symptoms associated with it, you know, we really just don't know. The sores on the hands are one indication, and they do not respond to antibiotics. They are slow to heal, and they would be a symptom. But up in Maine, there could be a lot of other things that are causing it too.
 
 [01:47:46] Art Bell:  
-All right, Rodney, we're going to have to stop it here. But your book and the waters churned blood is generally available, right? Generally available across
+All right, Rodney, we're going to have to stop it here. But your book and the waters churned blood is generally available, right? In any bookstore?
 
-[01:47:55] Rodney Barker:  
-The country, Art. And let me say this has been a public service, and I can't thank you enough for allowing me to bring it to your audience.
+[01:47:54] Rodney Barker:  
+Generally available across the country, Art. And let me say this has been a public service, and I can't thank you enough for allowing me to bring it to your audience.
 
 [01:48:02] Art Bell:  
 Well, I can't thank you enough for taking the time after a busy book signing to be here, Rodney.

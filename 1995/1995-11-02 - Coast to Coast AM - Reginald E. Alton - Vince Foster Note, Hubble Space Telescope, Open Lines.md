@@ -2921,16 +2921,22 @@ That was a computerized digital enhancement. The actual video that she had was a
 Well, the reason you can't get anybody interested is because Linda Thompson hurt herself.
 
 [03:05:50] Caller 32:  
-Well, I agree with that, but I'm saying, as an individual, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that at all. I
+Well, I agree with that, but I'm saying, as an individual, let's set her aside and say,
+
+[03:05:57] Art Bell:  
+Okay.
+
+[03:05:57] Caller 32:  
+Yes, she's, she's a nutcase. I don't disagree with that at all.
 
 [03:06:00] Art Bell:  
-Didn't say that.
+I didn't say that.
 
 [03:06:01] Caller 32:  
-Okay, well I, I will say that if she's calling for the overthrow of the government with violent means, of course that's ridiculous. But
+Okay, well I, I will say that. If she's calling for the overthrow of the government with violent means, of course that's ridiculous. But we have to look at the evid-
 
 [03:06:10] Art Bell:  
-She did that. You know, you know that she did that on this program, and I actually went live for an extra hour. I couldn't believe she was saying it. I wanted to give her a chance to take it back, or squirm out of it, or whatever. And she just dug a deeper hole. And that show ended, and I never had her back, and I never will.
+She did that. You know, do you know that she did that on this program, and I actually went live for an extra hour. I couldn't believe she was saying it. I wanted to give her a chance to take it back, or squirm out of it, or whatever. And she just dug a deeper hole. And that show ended, and I never had her back, and I never will.
 
 [03:06:29] Caller 32:  
 Right. Well, I don't. I don't disagree with you there. My point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.

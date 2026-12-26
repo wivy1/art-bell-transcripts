@@ -62,10 +62,10 @@ They have done an infrared analysis of the object, and it is warmer than the sur
 Would have been about 8:30, I think, in the morning.
 
 [00:11:56] Peter Davenport:  
-Yes, that's
+Yes. That's our read on it, too.
 
 [00:11:56] Art Bell:  
-Already done when it was taken. Okay, and this indeed was taken by a GOES satellite, both optically and IR infrared.
+About that, when it was taken. Okay, and this indeed was taken by a GOES satellite, both optically and IR infrared.
 
 [00:12:05] Peter Davenport:  
 Yes,
@@ -305,10 +305,16 @@ Yes.
 Would that be a good guess?
 
 [00:36:14] Peter Davenport:  
-That's my assessment too, Art. huh. Again, he was. I won't. I won't emphasize this, but this gentleman sounded flummoxed by this object. He said that the people in their facility had no explanation for it that he was aware of, and they apparently, when he and I talked, had devoted some time and perhaps some hardware to trying to figure out what this thing could be, what kind of anomaly it might be, and they could come up with nothing. He, I believe, he said it was the most unusual thing he's ever seen in his career that he's
+That's my assessment too, Art. huh. Again, he was. I won't. I won't emphasize this, but this gentleman sounded flummoxed by this object. He said that the people in their facility had no explanation for it that he was aware of, and they apparently, when he and I talked, had devoted some time and perhaps some hardware to trying to figure out what this thing could be, what kind of anomaly it might be, and they could come up with nothing. He, I believe, he said it was the most unusual thing he's ever seen in his career.
 
 [00:36:49] Art Bell:  
-Ever seen. Now, this is something that I would think NORAD would be concerned with, rather than somebody with a truck bomb, or even an A ten or something like that, but something of this magnitude. occupying that kind of airspace. Now that would get NORAD's, or should get NORAD's attention, shouldn't it?
+That he's ever seen.
+
+[00:36:50] Peter Davenport:  
+Yeah.
+
+[00:36:50] Art Bell:  
+Now, this is something that I would think NORAD would be concerned with, rather than somebody with a truck bomb, or even an A ten or something like that, but something of this magnitude. occupying that kind of airspace. Now that would get NORAD's, or should get NORAD's attention, shouldn't it?
 
 [00:37:12] Peter Davenport:  
 I would hope so. If we have an object that is roughly 20 miles on the side, on the each side, 50 or so miles off the coast of San Francisco, I would hope that our military would get excited and agitated over that.
@@ -602,16 +608,22 @@ Right.
 They didn't. This comes from Luke Air Force Base, I presume. They didn't explain how these flares can travel at supersonic velocities without generating shock waves. They can cover the entire state in an hour and a half. They didn't explain that. They just fed rubbish to the American people, and to the credit of some of the press down in Arizona, they got to the bottom of the story. And finally, certain individuals on the base admitted that they had not been flares and that they had taken calls.
 
 [00:59:39] Art Bell:  
-So then, I take it your answer then is no, we would not be told the straight stuff.
+So then, I take it your answer then is no, we would not be told-
+
+[00:59:45] Peter Davenport:  
+We would not be told.
+
+[00:59:45] Art Bell:  
+The straight stuff.
 
 [00:59:46] Peter Davenport:  
 That is correct.
 
 [00:59:47] Art Bell:  
-And we've
+Uh-huh.
 
 [00:59:48] Peter Davenport:  
-Tried to get information out of Peterson Air Force Base, both the Space Command and NORAD. And I have to say, I was roundly disappointed by not only what we didn't get, but how we were treated. It could have been done vastly differently, and we were being handled by the public relations office there. And I don't want to criticize these people too badly, but they really couldn't help us with three. All we wanted to know is what the three satellites were that were flying in formation over the United States. The Canadians discovered it. There was a very skilled astronomer up in Canada who answered this question for the Canadians, but the U.S. military would not answer our question on that point.
+And we've tried to get information out of Peterson Air Force Base, both the Space Command and NORAD. And I have to say, I was roundly disappointed by not only what we didn't get, but how we were treated. It could have been done vastly differently, and we were being handled by the public relations office there. And I don't want to criticize these people too badly, but they really couldn't help us with three. All we wanted to know is what the three satellites were that were flying in formation over the United States. The Canadians discovered it. There was a very skilled astronomer up in Canada who answered this question for the Canadians, but the U.S. military would not answer our question on that point.
 
 [01:00:33] Art Bell:  
 That's very disappointing. And yet, I guess I understand that if something big was going on, they wouldn't want to panic anybody, whether it was strategic or something apparently from space. They wouldn't want to panic anybody, so they would tell us some sort of little cover story, much like the one we're hearing right now about domestic terrorism. Is just very hard to buy, where in Cheyenne Mountain and NORAD are concerned. All right, Peter, hold on, and we'll be right back to you. So a lot of high strangeness tonight that may turn out to be explained very easily, but at this moment the answer is not. I'm Art Bell.
@@ -1060,11 +1072,14 @@ Oh, really?
 [01:20:23] Caller 16 (William):  
 Yes.
 
-[01:20:24] Art Bell:  
-That's quite a number of
+[01:20:24] Peter Davenport:  
+That's quite a number of aircraft.
 
-[01:20:25] Peter Davenport:  
-Aircraft.
+[01:20:24] Caller 16 (William):  
+And then-
+
+[01:20:26] Peter Davenport:  
+That's for sure.
 
 [01:20:26] Art Bell:  
 How How different is that from any other day?
@@ -1277,13 +1292,7 @@ Nor with our nor with how we are responding to a threat like that, because the t
 It's now been many hours that this alert has been in progress. I began hearing about it early afternoon. I don't know when it actually began, but I have received no information that it has been cancelled. So this has been going on for conservatively for 12 hours now. Isn't that quite a while? In other words, if they had evaluated something as a hoax or you know a misstep that caused an alert, shouldn't they have evaluated that by now and be out of alert status?
 
 [01:37:28] Edward A. Dames:  
-Yes. So I think we may be dealing with a serious situation. And that, by the way, that that so-called F-14 pilot was not an F-14 pilot. You probably
-
-[01:37:39] Art Bell:  
-Already
-
-[01:37:39] Edward A. Dames:  
-Knew that.
+Yes. So I think we may be dealing with a serious situation. And that, by the way, that that so-called F-14 pilot was not an F-14 pilot. You probably already knew that.
 
 [01:37:40] Art Bell:  
 Yeah, we both had our doubt about that. But I think that the reports of increased, greatly increased military activity, are generally accurate.
@@ -1385,22 +1394,28 @@ And various people. I think one of my witnesses, which is living in the Glendale
 Would he have known a flare?
 
 [01:46:00] Bill Hamilton:  
-Yes. In fact, we had experts in demolitions and flares who had seen this object, and they said, "No way were these flares.
+Yes. In fact, we had experts in demolitions and flares who had seen this object, and they said, "No way were these flares."
 
 [01:46:14] Art Bell:  
-This
+Okay.
 
 [01:46:14] Bill Hamilton:  
-Was an extremely large." Well, some people were confused as to whether it was one object or a formation of objects because one of the lights seemed to move back and forth. But here's the interesting thing: by the time this formation got down to a location in Chandler, and it was moving at very low altitude there, one of the interesting descriptions was it passed between the observer and the moon, and he could see the moon turning yellow as if there was something kind of translucent there. Now there was a second event that happened maybe 15 minutes later, which is your big dark triangle.
+This was an extremely large- well, some people were confused as to whether it was one object or a formation of objects because one of the lights seemed to move back and forth. But here's the interesting thing: by the time this formation got down to a location in Chandler, and it was moving at very low altitude there, one of the interesting descriptions was it passed between the observer and the moon, and he could see the moon turning yellow as if there was something kind of translucent there. Now there was a second event that happened maybe 15 minutes later, which is your big dark triangle.
 
 [01:47:03] Art Bell:  
-That
+Tri-
 
 [01:47:03] Bill Hamilton:  
-Came down.
+That came down from the north.
 
 [01:47:04] Art Bell:  
-Triangle. Yes. Now that's what I've seen, Bill.
+Triangle?
+
+[01:47:05] Bill Hamilton:  
+Yes.
+
+[01:47:05] Art Bell:  
+Now that's what I've seen, Bill.
 
 [01:47:07] Bill Hamilton:  
 Uh huh. One of these big black triangles, and one woman was so amazed and so excited by this. She lives in Mesa that she just couldn't stop talking to me over the phone about it, about how huge it was, how fast it was, and how silent it was. But it wasn't. She saw it traveling dark without lights. But a little bit later on, a witness in Chandler saw a number of lights on this triangle, and one of the lights detached and deployed into the environment, and came back and re-docked with this object. And these objects were described to me as much much larger than jumbo jets if they were seen on an approach, let's say into our Sky Harbor Airport. Now, event number three were these what we took to be these globes or orbs of light over the Estrella Mountains, and event number four didn't come out till later. And we have this truck driver who said he followed these lights for two hours coming down Interstate 17, and he saw them on the west side of the valley. And he was delivering a load to one of his plants, which was near Luke Air Force Base. And he arrived there around 10 o'clock, and he saw these objects, which he described to look like these huge hot air balloons without the gondolas below them. And they were illuminated, and they had these pulsing red rings of light on them. And at that moment, he said he heard the roar of jet aircraft, and he turned to look, and he watched two F-16s with afterburners on taking off the north, followed by a third one. And they banked and turned, and they vectored in on the closest object. And as they did so, that object shot straight up and out of sight. That was a remarkable testimony.
@@ -1573,13 +1588,25 @@ We'll be right back with open lines.
 And who is it who said news doesn't break in the middle of the night? And so it's cool if we want run you know repeats of daytime shows. Who who said that? Man, oh man! Sometimes I can't even keep up with it all. Welcome to live overnight talk radio, and I guess I would join with Tim in Denver yesterday, who suggested that you take a moment out of your day, perhaps later today, to call whatever affiliate you're listening to, whatever station, and thank them for carrying the show. It really it really does wonders, as a matter of fact, when you do that, and you should be polite and just say thank you very much. It's one we enjoy, or we hate his guts, you know, whatever you want to say. Call your local affiliate and make a comment. Whoever your local affiliate is. This will appear in today's New York Times in hours, or probably is on the street already. Cheyenne Mountain Air Station, Colorado. Commanders at the North American Aerospace Defense Command maintained tighter security today, but said they may have now listen overestimated a threat of attack against the missile tracking center. Public tours of the man-made cavern deep inside Cheyenne Mountain, nerve center of the U.S. and Canadian air defense and space surveillance, were suspended Wednesday. Additional security barriers installed outside. The Cheyenne Mountain commander, U.S. Air Force Major General Jeff Grime, said in an interview inside the complex that an intelligence warning had prompted him to tighten security, even though the threat was not immediate nor clear-cut. He said, "Quote, you've got to take prudent actions. End quote, even if you err on the side of caution." Said this after ordering the heightened security, which included starting a 24-hour security watch at a secondary entrance to the mountain complex that normally is monitored only by video cameras and other electronic sensors. We had specific information that we are still watching, Grimes said. He would not describe the information any more precisely than that, but said it did not indicate that any of the several other major military sites in the area were threatened. It was totally focused at us here, he said. Now I'm telling you this is weird stuff, folks. Weird. I'm trying to digest what it could possibly have been that would cause this domestic terrorist threat. Boy, what are we doing? Just warming up for the 19th or what? West of the Rockies, you're on the air. Good morning.
 
 [02:05:14] Caller 17 (Mary):  
-Hi, Art. Hello. This is Mary calling you from Seattle. I just had a couple of things. First, you remember about half an hour ago a gentleman called from the same area, and his newscast about the KOMO story was correct. The one he said.
+Hi, Art.
+
+[02:05:15] Art Bell:  
+Hello.
+
+[02:05:16] Caller 17 (Mary):  
+This is Mary calling you from Seattle. I just had a couple of things. First, you remember about half an hour ago a gentleman called from the same area, and his newscast about the KOMO story was correct. The one he said.
 
 [02:05:30] Art Bell:  
-Yeah, I thought that lady had it wrong. I. Yeah. I
+Yeah, I thought that lady had it wrong. I- you know, I-
+
+[02:05:32] Caller 17 (Mary):  
+Yeah.
+
+[02:05:33] Art Bell:  
+I thought so.
 
 [02:05:33] Caller 17 (Mary):  
-Thought so. What they said was that they thought they knew where the plane went down, someplace in Colorado, but they weren't sure. And that next tomorrow, the next day, they were going to go look for it. But they didn't say they'd found it, you know. But they have a pretty good idea; it's someplace in Colorado.
+What they said was that they thought they knew where the plane went down, someplace in Colorado, but they weren't sure. And that next tomorrow, the next day, they were going to go look for it. But they didn't say they'd found it, you know. But they have a pretty good idea; it's someplace in Colorado.
 
 [02:05:51] Art Bell:  
 Yeah. Well, I'll be a lot happier when they find it.
@@ -1591,25 +1618,22 @@ Me too. And the other thing I want to ask you about: if you know that this objec
 Yes,
 
 [02:06:03] Caller 17 (Mary):  
-If it should turn out to actually be
+If it should turn out to actually be-
 
 [02:06:06] Art Bell:  
-Something, hail
+Something?
 
 [02:06:06] Caller 17 (Mary):  
-Mary.
+Hail Mary.
 
 [02:06:07] Art Bell:  
 Oh, it's not. It's not.
 
-[02:06:10] Unknown Speaker 9:  
-Oh,
-
 [02:06:10] Caller 17 (Mary):  
-In Redding, really?
+Oh, it might be.
 
 [02:06:10] Art Bell:  
-No, it's well. You're right about that, really.
+No, it's- well, you're right about that, really.
 
 [02:06:14] Caller 17 (Mary):  
 Are you willing to admit if it does turn out to be a spaceship that Courtney Brown’s right? And are you? Do you have enough heart to apologize for saying that his claim was ludicrous?
@@ -1624,19 +1648,19 @@ Well, what do you think it is? If it's not the spaceship, what could it be?
 I, ma'am, I don't make those judgments.
 
 [02:06:47] Caller 17 (Mary):  
-I mean, we certainly not something we have or the Russians have.
+I mean, we- certainly it's not something we have or the Russians have.
 
 [02:06:50] Art Bell:  
 Well, how do you know?
 
 [02:06:52] Caller 17 (Mary):  
-What? It's 25 miles.
+What, it's 25 miles?
 
 [02:06:54] Art Bell:  
-Yeah, I know. I know. It gotta
+Yeah, I know. I know. I know.
 
 [02:06:56] Caller 17 (Mary):  
-Be from another planet.
+Gotta be from another planet.
 
 [02:06:58] Art Bell:  
 Look, we don't know that this is not some strange atmospheric artifact or something. I don't know what those photographs show. They show something. That's all I know.
@@ -1681,22 +1705,19 @@ Should this come under the category of be careful what you wish for?
 Well, I guess you're right there. Now this could be, or it could not be, or it might have been something coming anyway. But
 
 [02:08:31] Art Bell:  
-Yeah, it might have been. It
+Yeah, it might have been.
 
 [02:08:32] Caller 18:  
-Seems to me that, and I'm a fond believer in a power together will bring results. Well, maybe
+It seems to me that, and I'm a fond believer in a joined power together will bring results.
 
 [02:08:41] Art Bell:  
-We're getting those results right now.
+Well, maybe we're getting those results right now.
 
 [02:08:43] Caller 18:  
-That's a good possibility.
-
-[02:08:44] Unknown Speaker 10:  
-Well,
+That's a good possibility, but-
 
 [02:08:45] Art Bell:  
-I'm not sorry I tried it. So anybody who's writing me a nasty note now, you might as well quit. I reject it. I'm glad I did it. If that's what this is, then so be it.
+Well, I'm not sorry I tried it. So anybody who's writing me a nasty note now, you might as well quit. I reject it. I'm glad I did it. If that's what this is, then so be it.
 
 [02:08:54] Caller 18:  
 Well, I'm glad you did it too. And there's one other thing that nobody really realizes. Of course, there's a lot of sightings, but nothing bad has happened. Ah,
@@ -1821,14 +1842,11 @@ Yes, I am.
 [02:18:54] Caller 22 (Susan):  
 Hi, this is Susan calling from KGMI's 790, Bellingham, Washington.
 
-[02:18:58] Unknown Speaker 11:  
-Now
-
 [02:18:58] Art Bell:  
-That's the way to do a promo. Well,
+Now that's the way to do a promo.
 
-[02:18:59] Caller 22 (Susan):  
-You bet. I'd like to also corroborate the woman's call from the Seattle area that I heard on the news too, that the military was fairly certain that they've located the wreckage. Then the last break, the ABC News said that the Air Force was virtually certain that the A10 crashed into the Colorado Mountains, and they also detected seismic activity in that region that would help pinpoint the exact time of the wreck. But
+[02:19:00] Caller 22 (Susan):  
+Well, you bet! I'd like to also corroborate the woman's call from the Seattle area that I heard on the news too, that the military was fairly certain that they've located the wreckage. Then the last break, the ABC News said that the Air Force was virtually certain that the A10 crashed into the Colorado Mountains, and they also detected seismic activity in that region that would help pinpoint the exact time of the wreck. But
 
 [02:19:32] Art Bell:  
 Well, let me drop an idea on you. All right, let us, for the sake of pure conversation, say that you wanted to steal an A10, actually steal it.
@@ -2059,15 +2077,42 @@ I.
 Hope it's true.
 
 [02:29:52] Caller 25 (Skip):  
-Number two, on the opposite side, I think we need our horn, Art. After tonight, I think we do.
+Number two, on the opposite side, I think we need our horn, Art. After tonight,
+
+[02:29:59] Art Bell:  
+Yeah.
+
+[02:29:59] Caller 25 (Skip):  
+I think we do.
 
 [02:30:00] Art Bell:  
-Well, something is totally wrong with everything we heard tonight. Oh, it's askew. Yeah. That's the only thing I can think of to describe it. Is it, you know, askew? Well, that's another cute way of saying the quickening. Yeah, I think it works. I don't see how anybody could listen to this program, or for that matter, any other that gets into this kind of material without realizing, or even the mainstream news, without realizing that things are, as you put it, askew. And you know the most interesting thing is it's not one guest, it's everybody across the nation tonight.
+Well, something is totally wrong with everything we heard tonight.
 
-[02:30:42] Unknown Speaker 12:  
-I know.
+[02:30:07] Caller 25 (Skip):  
+Oh, it's askew.
 
-[02:30:43] Unknown Speaker 13:  
+[02:30:09] Art Bell:  
+Yeah.
+
+[02:30:10] Caller 25 (Skip):  
+That's the only thing I can think of to describe it, is it's, you know, askew.
+
+[02:30:16] Art Bell:  
+Well, that's another cute way of saying the quickening.
+
+[02:30:20] Caller 25 (Skip):  
+Yeah, I think it works.
+
+[02:30:22] Art Bell:  
+I don't see how anybody could listen to this program, or for that matter, any other that gets into this kind of material without realizing, or even the mainstream news, without realizing that things are, as you put it, askew.
+
+[02:30:36] Caller 25 (Skip):  
+And you know the most interesting thing is it's not one guest, it's everybody across the nation tonight.
+
+[02:30:42] Art Bell:  
+I know. I know.
+
+[02:30:43] Caller 25 (Skip):  
 That's what's really scary.
 
 [02:30:45] Art Bell:  
@@ -2254,19 +2299,16 @@ Oh, no. Those are over San Francisco, right?
 They're what?
 
 [02:39:03] Caller 29 (Bill):  
-Was that the ones over San Francisco? The
+Was that the ones over San Francisco? The west co-
 
 [02:39:06] Art Bell:  
-West. west of San Francisco, yes.
+West of San Francisco, yes.
 
 [02:39:08] Caller 29 (Bill):  
-San Francisco. Okay. Do you think that could have been the detonated ICBM?
+West San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
-[02:39:15] Unknown Speaker 14:  
-I, sir.
-
-[02:39:16] Art Bell:  
-Thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And and that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air.
+[02:39:15] Art Bell:  
+I- sir, you're- thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And and that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air.
 
 [02:39:53] Caller 30 (Les):  
 Hi. Hi, Art Bell. How you doing?
