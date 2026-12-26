@@ -1361,7 +1361,7 @@ You know, when the British began working on the mouth of the Thames to protect L
 Yeah.
 
 [02:07:11] Whitley Strieber:  
-And incidentally, a city through which one third of the energy fuel products that we consume in this country passes.
+And incidentally, a city through which one-third of the energy fuel products that we consume in this country passes.
 
 [02:07:22] Art Bell:  
 That's going to be a gigantic issue. Any

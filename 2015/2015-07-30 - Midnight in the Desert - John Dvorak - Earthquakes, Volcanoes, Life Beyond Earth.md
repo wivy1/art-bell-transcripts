@@ -151,7 +151,7 @@ Wow.
 That's 60 years. There were 13 major earthquakes, 13, and people have often seen an analogy between that and the San Andreas, and that does get- that is a very big big concern.
 
 [00:15:45] Art Bell:  
-A gigantic concern, considering that's like one sixth of our economy in California.
+A gigantic concern, considering that's like one-sixth of our economy in California.
 
 [00:15:51] John Dvorak:  
 Well, that's right, and so that's 13 major earthquakes in 60 years, or roughly about one every four or five years. It's like having, if you recall, well, like the earthquake that you had in '99, the Hector Mine earthquake.

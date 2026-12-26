@@ -883,7 +883,7 @@ But the people in the country were extremely friendly, extremely warm, extremely
 I bet. Yes, I bet. I well, I made a visit in many years earlier, Ed, to Russia. In fact, I had lunch in the Kremlin, and at that time, Russia was just in terrible condition. And I'm not sure that it's much better off now. You should have some word on that. But when I was there, it was pathetic.
 
 [00:54:26] Edward A. Dames:  
-It's pretty pathetic now, actually. Even though the people are very warm and friendly, the infrastructures are from like 1920s. They should the water only is turned on for two thirds of the day.
+It's pretty pathetic now, actually. Even though the people are very warm and friendly, the infrastructures are from like 1920s. They should the water only is turned on for two-thirds of the day.
 
 [00:54:38] Art Bell:  
 Wow!

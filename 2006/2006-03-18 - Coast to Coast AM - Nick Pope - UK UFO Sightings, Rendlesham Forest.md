@@ -1242,7 +1242,7 @@ The reason they were asking, of course, is because in places like Hudson Valley,
 Is that exchange public anywhere?
 
 [01:12:18] Nick Pope:  
-I think I have one half of it. I'll try and post it on my website.
+I think I have one-half of it. I'll try and post it on my website.
 
 [01:12:23] Art Bell:  
 Really?

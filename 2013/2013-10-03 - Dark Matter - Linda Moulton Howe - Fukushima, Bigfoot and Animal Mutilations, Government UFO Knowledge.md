@@ -437,7 +437,7 @@ And probably some of the listeners have heard about the other nightmare that as 
 If we lose, if we lose all the bees, where are we?
 
 [02:41:25] Linda Moulton Howe:  
-We will lose truly one third of our food supply as it is grown in the United States today. Will other parts of the world that have banned some of these poisons be able to pick up some slack? I think it's unknown. But the bigger thing is: do we want a nation in which money that comes from poisons that kill pollinators and amphibians and other life forms that the priority is given to the money instead of to the life forms which help feed us, that makes no sense to me.
+We will lose truly one-third of our food supply as it is grown in the United States today. Will other parts of the world that have banned some of these poisons be able to pick up some slack? I think it's unknown. But the bigger thing is: do we want a nation in which money that comes from poisons that kill pollinators and amphibians and other life forms that the priority is given to the money instead of to the life forms which help feed us, that makes no sense to me.
 
 [02:42:06] Art Bell:  
 Of course not. All right, here come calls. Don't know what's ahead, Linda. Here we go. You're on the air with Linda Moulton Howe on Dark Matter. Hello.

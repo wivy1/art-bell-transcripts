@@ -368,7 +368,7 @@ So, just about 28 degrees Fahrenheit or -1.8 Celsius.
 Good lord!
 
 [00:34:18] Jill Heinerth:  
-So, yeah, one tenth of a degree colder, and it would be frozen solid. So it's as cold as it gets.
+So, yeah, one-tenth of a degree colder, and it would be frozen solid. So it's as cold as it gets.
 
 [00:34:26] Art Bell:  
 How does a diver, no matter what- how they're layered, survive that?

@@ -1388,7 +1388,7 @@ And that's the problem the algae has a lot of troubles. It makes hydrogen, but i
 Fuel.
 
 [01:53:15] Mark Eberhart:  
-Stuff we're going to burn, which puts us right back to where we were in the 1920s when we had to feed the 25 million horses that pulled the plows on all of the fields in the United States. And what was happening at that point is one third of our arable land was going to feed the horses. Same thing here. If we grow biomass to make energy, we have to turn over a huge part of our arable land to make that. That'll force the costs of grain and food and that kind of thing up. So it's a it's an enigma as to what we should do about biomass.
+Stuff we're going to burn, which puts us right back to where we were in the 1920s when we had to feed the 25 million horses that pulled the plows on all of the fields in the United States. And what was happening at that point is one-third of our arable land was going to feed the horses. Same thing here. If we grow biomass to make energy, we have to turn over a huge part of our arable land to make that. That'll force the costs of grain and food and that kind of thing up. So it's a it's an enigma as to what we should do about biomass.
 
 [01:53:53] Art Bell:  
 All right, Steve in Houston, Texas, you're on with Dr. Eberhart.

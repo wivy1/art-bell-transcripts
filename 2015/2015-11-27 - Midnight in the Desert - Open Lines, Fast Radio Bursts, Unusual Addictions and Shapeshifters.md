@@ -136,7 +136,7 @@ Yes. You just picture yourself, sir. Where are you calling from?
 Daytona Beach, Florida.
 
 [00:16:49] Art Bell:  
-Daytona Beach. Okay, so picture yourself somehow making it to a Miami that is now nothing but a nub of its former self. All the buildings trashed to about one quarter of their size. Nothing but tangled wreckage in the streets. Few people running around on motorcycles like Mad Max, like that, huh?
+Daytona Beach. Okay, so picture yourself somehow making it to a Miami that is now nothing but a nub of its former self. All the buildings trashed to about one-quarter of their size. Nothing but tangled wreckage in the streets. Few people running around on motorcycles like Mad Max, like that, huh?
 
 [00:17:13] Caller 2 (Joey):  
 Uh-huh.
@@ -1303,7 +1303,7 @@ I haven't looked at that, but I shall now that you've mentioned it.
 Please, by all means. I mean, this thing has got to be artificial. It's got to be.
 
 [01:07:44] Caller 13 (Plasmon Polariton):  
-I'm seeing so much, so many car parts and assembled objects that you know you just got to wonder: was there a civilization there before it was impacted, whatever you know, tore up one half of Mars? Was there a whole civilization there?
+I'm seeing so much, so many car parts and assembled objects that you know you just got to wonder: was there a civilization there before it was impacted, whatever you know, tore up one-half of Mars? Was there a whole civilization there?
 
 [01:07:58] Art Bell:  
 Certainly possible.

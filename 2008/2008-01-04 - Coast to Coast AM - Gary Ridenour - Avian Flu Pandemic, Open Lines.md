@@ -824,7 +824,7 @@ Right,
 Might work against it. Does it?
 
 [01:08:19] Gary C. Ridenour:  
-We just had some problems with Tamiflu. First off, resistance is almost one third of the patients. Just normally with the flu in China, Tamiflu did not work at all. Just recently in Japan, they've been using a lot of Tamiflu, and they had four teenagers commit suicide from one dose of Tamiflu because of unbelievable hallucinations when they took the Tamiflu. And so they've taken a big step back on Tamiflu now and said, you know, this is probably not going to work.
+We just had some problems with Tamiflu. First off, resistance is almost one-third of the patients. Just normally with the flu in China, Tamiflu did not work at all. Just recently in Japan, they've been using a lot of Tamiflu, and they had four teenagers commit suicide from one dose of Tamiflu because of unbelievable hallucinations when they took the Tamiflu. And so they've taken a big step back on Tamiflu now and said, you know, this is probably not going to work.
 
 [01:08:53] Art Bell:  
 But that that said, again, is it effective against? Is it possibly effective against bird flu or not?
@@ -1445,7 +1445,7 @@ Yeah, basically, the vax, our vaccines just prevent the virus from infecting us.
 So it reduces the viral load?
 
 [02:01:35] Gary C. Ridenour:  
-Yeah, it reduces your viral load, so that you get better. You know, and that's it. But even our viral, antiviral medication we got today, one third of the patients it has no effect on. Okay, the virus just ignores it.
+Yeah, it reduces your viral load, so that you get better. You know, and that's it. But even our viral, antiviral medication we got today, one-third of the patients it has no effect on. Okay, the virus just ignores it.
 
 [02:01:50] Art Bell:  
 Right. Let's go west of the Rockies. You're on the air with Doctor Ridenour. Hi. West of the Rockies.

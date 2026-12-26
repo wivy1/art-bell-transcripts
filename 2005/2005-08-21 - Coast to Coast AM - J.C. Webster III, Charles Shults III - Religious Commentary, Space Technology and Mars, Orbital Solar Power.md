@@ -1343,7 +1343,7 @@ Takes very little to block that signal. Of course, you always see the signs that
 I stand in front of it all the time, waiting for my coffee. So -
 
 [00:47:46] Charles Shults III:  
-Well, there you go. And so that bit of metal is enough to shield you from any effects, and that's a very energetic beam. By comparison, sunlight would be about 96 milliwatts or thousandths of a watt per square centimeter, far less dense, about 50 times less dense than what you're getting from microwaving a piece of meat in the microwave oven, and the microwave power beam from the power satellite would be about 23 milliwatts, one fourth of that level.
+Well, there you go. And so that bit of metal is enough to shield you from any effects, and that's a very energetic beam. By comparison, sunlight would be about 96 milliwatts or thousandths of a watt per square centimeter, far less dense, about 50 times less dense than what you're getting from microwaving a piece of meat in the microwave oven, and the microwave power beam from the power satellite would be about 23 milliwatts, one-fourth of that level.
 
 [00:48:14] Art Bell:  
 So they're seriously considering launching such a satellite. That would mean, folks, that your cell phones, your PDAs, and other small devices would be powered from space. In other words, no more batteries, no more batteries going dead on you in the middle of a phone call, that kind of thing, because you have no battery.
@@ -1763,7 +1763,7 @@ But because its atmosphere was held by its gravity much less strongly, it was lo
 So it slowly leaked out.
 
 [01:08:58] Charles Shults III:  
-That's right. It all leaked away because Mars only has about one third of the gravity, 38% of the gravity the Earth has.
+That's right. It all leaked away because Mars only has about one-third of the gravity, 38% of the gravity the Earth has.
 
 [01:09:04] Art Bell:  
 By the way, skipping backward for one second, I've received-I don't know-a lot of emails from people. And first, they've seemed laughable, Sir Charles. But they said, you know, every time we launch a spacecraft, we lose something. I mean, it's like you know, bursting through a balloon or something temporarily, and we lose a little of our own atmosphere or lose something or another. I get these emails. There is some truth to that, isn't there?
@@ -2087,7 +2087,7 @@ Well, you know, that's another interesting point too. Notice that as we have mov
 That's right. Yes.
 
 [01:26:49] Charles Shults III:  
-Now, it has been suggested that up to one quarter of the radio noise we receive from the sky could, in fact, be mixed digital signals from all over, and we, without the key, would be unable to decode it.
+Now, it has been suggested that up to one-quarter of the radio noise we receive from the sky could, in fact, be mixed digital signals from all over, and we, without the key, would be unable to decode it.
 
 [01:27:04] Art Bell:  
 And we just don't have the key yet.

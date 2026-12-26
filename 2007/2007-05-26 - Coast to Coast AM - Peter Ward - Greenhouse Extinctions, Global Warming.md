@@ -1268,7 +1268,7 @@ May I make one more point?
 Yeah, sure.
 
 [01:49:41] Caller 19 (Jim):  
-You've got warmer temperatures in the atmosphere. Warmer air holds more moisture. Therefore, all that feet and feet and feet of sea rise, some of that's going to be taken up by simply more humidity in the air worldwide. So I don't see the great rise in the oceans. Also, when you take into account that if all the icebergs melted today, you wouldn't raise the ocean an inch because nine tenths of them are in the water and when they melt,
+You've got warmer temperatures in the atmosphere. Warmer air holds more moisture. Therefore, all that feet and feet and feet of sea rise, some of that's going to be taken up by simply more humidity in the air worldwide. So I don't see the great rise in the oceans. Also, when you take into account that if all the icebergs melted today, you wouldn't raise the ocean an inch because nine-tenths of them are in the water and when they melt,
 
 [01:50:17] Art Bell:  
 Wait a minute, wait a minute, caller. The ice in Greenland's not in the water. The ice at the Antarctic is not in the water.

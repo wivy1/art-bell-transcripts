@@ -560,7 +560,7 @@ Okay, one of the hypotheses that has been put forward about what may be happenin
 Sure.
 
 [00:52:44] Edward A. Dames:  
-All right. The bee, about one third of the bee's vision is in the ultraviolet. The other, the color part of the vision and the rest of the vision, discerns form and motion. They can see other bees and it can determine whether something is a tree or an animal or whatever. But one third of the cells in the bees' complex eyes are dedicated to the ultraviolet spectrum. Two thirds of those cells are devoted to finding flowers and to getting to the center of the flower where the nectar is. The other one third of the UV receptors are for navigation when the sun is not in the is not visible in the sky. So that they use the polarized ultraviolet light that comes through the clouds to navigate.
+All right. The bee, about one third of the bee's vision is in the ultraviolet. The other, the color part of the vision and the rest of the vision, discerns form and motion. They can see other bees and it can determine whether something is a tree or an animal or whatever. But one third of the cells in the bees' complex eyes are dedicated to the ultraviolet spectrum. Two-thirds of those cells are devoted to finding flowers and to getting to the center of the flower where the nectar is. The other one-third of the UV receptors are for navigation when the sun is not in the is not visible in the sky. So that they use the polarized ultraviolet light that comes through the clouds to navigate.
 
 [00:53:43] Art Bell:  
 Right.
@@ -1273,7 +1273,7 @@ Thank you, both you gentlemen, for your life's work. You guys are wonders.
 Thank you.
 
 [02:12:31] Caller 18 (Jim):  
-And I have a question about your course. I bought your course and Paul Smith's course. On your course, I got about three quarters of the way through it, and I got sick, and I came off the course for about two months, and I need to get back in. How do I get back in without goofing up everything?
+And I have a question about your course. I bought your course and Paul Smith's course. On your course, I got about three-quarters of the way through it, and I got sick, and I came off the course for about two months, and I need to get back in. How do I get back in without goofing up everything?
 
 [02:12:52] Edward A. Dames:  
 Go back in where you started. I mean, I'm sorry, where you finished? Go right back there.

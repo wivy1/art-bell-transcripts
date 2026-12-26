@@ -225,7 +225,7 @@ Yeah, I had a couple different instruments with me. One identified the radioacti
 How long will cesium-137 last?
 
 [00:28:41] Andrew Karam:  
-That's around for a while. It's got a half life of 30 years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one tenth of 1% of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
+That's around for a while. It's got a half life of 30 years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one-tenth of 1% of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
 
 [00:29:01] Art Bell:  
 Couple of centuries.

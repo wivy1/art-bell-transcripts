@@ -927,7 +927,7 @@ Well, the one that did the dinos in was roughly 5 miles in diameter.
 That's a big rock.
 
 [01:52:40] Seth Shostak:  
-It is a big rock, and it had you know it got rid of two thirds of all the land dwelling species too, but it didn't you know it didn't get rid of everything, and we're here, and it didn't get rid of much of what was in the oceans either. Some, but not all of it.
+It is a big rock, and it had you know it got rid of two-thirds of all the land dwelling species too, but it didn't you know it didn't get rid of everything, and we're here, and it didn't get rid of much of what was in the oceans either. Some, but not all of it.
 
 [01:52:52] Art Bell:  
 Yeah, but you see, I think of dinosaurs, and they're really big and robust, and we're you know pretty tiny compared to most of the dinosaurs, and they're completely gone.

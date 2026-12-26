@@ -956,7 +956,7 @@ Good to be back.
 Is that a possibility? I mean, if you embrace the concept of reincarnation, perhaps reincarnation to another dimension is as likely as anything.
 
 [01:47:07] David Darling:  
-Well, yes. I suppose it depends how things are arranged when we fully understand the universe. Anything is possible at the moment. You know, science is a very, very curious place. When we can talk about multiple dimensions and multiple universes and quantum events, it really is a it's a wonderland of a place. And so, there's so much that we don't know. Dark energy, dark matter, we don't know what they are. We don't know what more than three quarters of the universe is. There's a lot of unknown stuff out there.
+Well, yes. I suppose it depends how things are arranged when we fully understand the universe. Anything is possible at the moment. You know, science is a very, very curious place. When we can talk about multiple dimensions and multiple universes and quantum events, it really is a it's a wonderland of a place. And so, there's so much that we don't know. Dark energy, dark matter, we don't know what they are. We don't know what more than three-quarters of the universe is. There's a lot of unknown stuff out there.
 
 [01:47:38] Art Bell:  
 Boy, there sure is. All right. Any further comment on? You were in the middle of talking about dimensions beyond our three.
