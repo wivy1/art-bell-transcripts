@@ -671,9 +671,7 @@ I really haven't personally heard, though I know that you know folks are sending
 What about Dianetic principles? Would they affect something like this?
 
 [01:09:54] Heber Jentzsch:  
-Well, you know, the point is, Dianetics works on the mind and the issue of the mind.
-
-But if a person is ill and he has a physical illness, he goes to a doctor to deal with that. We deal with Dianetics deals with psychosomatic illnesses, and a person who is physically ill would have to see a doctor and be well.
+Well, you know, the point is, Dianetics works on the mind and the issue of the mind. But if a person is ill and he has a physical illness, he goes to a doctor to deal with that. We deal with Dianetics deals with psychosomatic illnesses, and a person who is physically ill would have to see a doctor and be well.
 
 [01:10:12] Art Bell:  
 What percentages, Reverend, of the illnesses that are out there? Do you would you guess are psychosomatic?

@@ -262,9 +262,7 @@ Yeah, the city's pretty. We're buzzing big time down here, and as a northeastern
 Well, I'm football crazy too, but for me, it's the sacred NFL.
 
 [00:28:56] Caller 3 (Tom):  
-I don't know. College football does it for me.
-
-It's the smell in the air. You know, it's coming when you smell hot dogs and that festival atmosphere of the tailgate party.
+I don't know. College football does it for me. It's the smell in the air. You know, it's coming when you smell hot dogs and that festival atmosphere of the tailgate party.
 
 [00:29:05] Art Bell:  
 There you are. All right, my friend. Thank you.

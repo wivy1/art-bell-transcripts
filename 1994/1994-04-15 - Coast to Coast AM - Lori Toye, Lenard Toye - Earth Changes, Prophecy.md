@@ -307,9 +307,7 @@ Hi.
 Hi. All right. So a meteor, a meteor is going to hit Nevada.
 
 [00:24:18] Lori Toye:  
-Yeah, you know, I was going through some notes here, Art. I didn't want you to feel too left out, but you know, in 1947, in China, over 10,000 meteorites bombarded the Sikhote-Alin Range there.
-
-So it has happened before.
+Yeah, you know, I was going through some notes here, Art. I didn't want you to feel too left out, but you know, in 1947, in China, over 10,000 meteorites bombarded the Sikhote-Alin Range there. So it has happened before.
 
 [00:24:32] Art Bell:  
 Well, yes, but China is more or less still, still there. Still there. Nevada will not be.

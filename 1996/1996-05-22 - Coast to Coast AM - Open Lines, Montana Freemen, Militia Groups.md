@@ -1326,9 +1326,7 @@ It really upsets me when some nights I lay here and I listen to you, but actuall
 Yeah.
 
 [01:35:09] Caller 16:  
-And these people, they just decide that they don't want to pay bills anymore.
-
-And I think every person in this country, there are a lot of Americans that do so, that struggle day to day to make ends meet, should be outraged.
+And these people, they just decide that they don't want to pay bills anymore. And I think every person in this country, there are a lot of Americans that do so, that struggle day to day to make ends meet, should be outraged.
 
 [01:35:28] Art Bell:  
 I am. I am. I have been. It's like you know. You heard the guy in the debate arguing about. He went from mortgages to the Federal Reserve determining the interest rate and telling the bank, which is a slave in the middle, collecting and usury and your money and all the rest. What a bunch of total, undiluted crap. The fact of the matter is, nobody's arm is twisted to go sign a mortgage agreement.

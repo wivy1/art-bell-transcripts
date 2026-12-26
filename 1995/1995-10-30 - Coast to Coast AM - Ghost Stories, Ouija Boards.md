@@ -786,9 +786,7 @@ Yeah. Well, we found that out the hard way. We continued, you know, speaking wit
 It.
 
 [01:02:37] Caller 7 (Dennis):  
-Yeah, it. Unbeknownst to us, back behind the group, towards the corner of a room, a light started to form.
-
-Just in the middle of the air, it started off real small, but it was real bright. It was actually lighting up the room.
+Yeah, it. Unbeknownst to us, back behind the group, towards the corner of a room, a light started to form. Just in the middle of the air, it started off real small, but it was real bright. It was actually lighting up the room.
 
 [01:02:58] Art Bell:  
 Right.

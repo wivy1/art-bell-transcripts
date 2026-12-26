@@ -1128,9 +1128,7 @@ Right.
 And I was wondering, like, if it would be possible to pick up your show in a place like Syria because I plan on going with her on future trips.
 
 [01:14:54] Art Bell:  
-The only way you could do it right now is the internet. We are approaching the use of short wave, that would work for you, but that is not up yet, so I can't tell you about it.
-
-In the meantime, if you get internet access with a computer, sure.
+The only way you could do it right now is the internet. We are approaching the use of short wave, that would work for you, but that is not up yet, so I can't tell you about it. In the meantime, if you get internet access with a computer, sure.
 
 [01:15:12] Caller 19:  
 Internet, internet access with the computer.

@@ -2840,9 +2840,7 @@ But two of them, yeah.
 We're going to have. They must have parked that one behind the country club.
 
 [02:23:13] Art Bell:  
-Well, I'll tell you right now, that picture with the Marine saluting and the guys with their golf carts, the White House aides,
-
-that is going to go down as one of the visuals from this administration and one of the great visuals of all time, to perhaps even rival the kiss in Paris.
+Well, I'll tell you right now, that picture with the Marine saluting and the guys with their golf carts, the White House aides, that is going to go down as one of the visuals from this administration and one of the great visuals of all time, to perhaps even rival the kiss in Paris.
 
 [02:23:34] Caller 32 (Rob):  
 That's classic. I mean, that poor Marine is the epitome of grace under pressure.

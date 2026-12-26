@@ -402,9 +402,7 @@ I am not an advocate of euthanasia. I mean, I will not. Excuse me. I believe tha
 Now, who's responsible for that? What what I believe, without any questioning, like I keep repeating, but I don't, I'm not really trying to say buy Dannion Brinkley books, but I am. What I keep repeating in my in that piece in the light is how and how you should look at the body, how you should look at your perspective on it, and then to make the decision. If when you realize it, how powerful a spiritual being you are, what a hero it was that you even chose to come here, and only the champions come. Every one of us is a hero. When you come, then that decision truly belongs to you. Because I'm not going to tell anybody what to do, because I'm just not. But I will stay as long as I'm supposed to. I don't believe in artificial ways of keeping people alive. I believe the natural process will take its course, and that that's what we should do. But I'm not going to say you can't.
 
 [00:44:40] Art Bell:  
-And yet, and yet, though your own experience, artificially in effect, kept alive or brought back anyway, brought back.
-
-Surely, without that intervention, you would not have come back, right?
+And yet, and yet, though your own experience, artificially in effect, kept alive or brought back anyway, brought back. Surely, without that intervention, you would not have come back, right?
 
 [00:44:50] Dannion Brinkley:  
 Yeah, don't you hate it?

@@ -903,9 +903,7 @@ True, and it's not necessarily as I just stated. It's not necessarily that the U
 If you had to assign probabilities, do you think we're being visited? Is it more likely we're being visited, George, or just observing our own nation's best efforts?
 
 [01:12:18] George Knapp:  
-I think a large number of UFO reports are advanced weapon systems.
-
-However, there is nothing officially on the books about any gigantic flying triangle, and I've asked congressional people about that directly. If there is, they don't know about it.
+I think a large number of UFO reports are advanced weapon systems. However, there is nothing officially on the books about any gigantic flying triangle, and I've asked congressional people about that directly. If there is, they don't know about it.
 
 [01:12:34] Art Bell:  
 All right, good. We'll hold it right there, and we'll be right back.

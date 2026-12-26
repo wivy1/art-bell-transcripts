@@ -1132,9 +1132,7 @@ In '77.
 I've been to Stonehenge several times, and all around Stonehenge are very low mounds. They're only about 4 to 10 feet high, and they keep them. They keep. They cover them in grass. They're not crops. In fact, they're grass, and they keep them closely cropped. But I don't really know what you were looking at. But I doubt if it was crop circle.
 
 [01:43:22] Caller 8:  
-Well, the other they're not really crop circles, but the other things they were like just right on the ground and indentions in the ground, maybe eight inches deep and perfect circles, and just everything seemed very symmetrical.
-
-And they were just all over the countryside.
+Well, the other they're not really crop circles, but the other things they were like just right on the ground and indentions in the ground, maybe eight inches deep and perfect circles, and just everything seemed very symmetrical. And they were just all over the countryside.
 
 [01:43:38] Chad Deetken:  
 That they have been ancient excavations or excavations for the stones, the large stones that they built Stonehenge with. In a crop circle, you don't get an indentation in the ground. There's no physical imprint whatsoever. It's only the crop that is bent, flattened to the ground, but the ground itself is physically untouched.

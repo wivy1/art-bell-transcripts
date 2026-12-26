@@ -3482,9 +3482,7 @@ This is Shane from West Texas.
 Yes, sir.
 
 [03:16:28] Caller 24 (Shane):  
-Yes, I have a thought-provoking question that's been bothering me for quite some time.
-
-With the tectonic plate shifting with the continental drift. I've wondered how is it the pyramids are still perfectly in line?
+Yes, I have a thought-provoking question that's been bothering me for quite some time. With the tectonic plate shifting with the continental drift. I've wondered how is it the pyramids are still perfectly in line?
 
 [03:16:41] Jim Berkland:  
 Because Africa has been the most stable landmass. It's sort of the central area that everything else is relative to.

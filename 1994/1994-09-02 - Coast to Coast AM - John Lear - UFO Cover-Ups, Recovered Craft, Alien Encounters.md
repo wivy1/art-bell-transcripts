@@ -3520,9 +3520,7 @@ Oh, I wish I knew the guy. I mean, was the only time I ever talked to a guy. I m
 All right, thank you, John. A brain on the left and a brain on the right?
 
 [03:21:53] John Lear:  
-Yeah, it was called bifurcated brain system. They were completely independent and separated by a ridge bone.
-
-Now, why that was, I don't know, but I remember reading the autopsy report on it.
+Yeah, it was called bifurcated brain system. They were completely independent and separated by a ridge bone. Now, why that was, I don't know, but I remember reading the autopsy report on it.
 
 [03:22:03] Art Bell:  
 Wow, you have an autopsy?
@@ -3560,9 +3558,7 @@ He said they had special editions of films that were very subliminal, and they w
 All right, kind of a Mission: Impossible sort of setup.
 
 [03:24:31] John Lear:  
-Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens.
-
-I don't think it's the predominant form of production of abductions, but yes, the government is certainly doing that.
+Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens. I don't think it's the predominant form of production of abductions, but yes, the government is certainly doing that.
 
 [03:24:44] Art Bell:  
 There's lot of research now, John, into the abduction phenomenon. A lot of the researchers have sort of left the sighting mode, and they think the way to pursue this now is through the abduction phenomenon. Do you agree with that, John?

@@ -176,9 +176,7 @@ Yeah. Yeah. I guess it was me. As soon as we got around this group of trees, thi
 And, I mean, it was unmistakable. It was so close that, you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
 
 [00:06:57] Art Bell:  
-Okay, in the movie, and again, it's, you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost.
-
-Did they get that right, or how would you describe what you saw?
+Okay, in the movie, and again, it's, you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:14] Travis Walton:  
 What we saw was very distinct, as a mechanical object with, you know, hard, angular edges. It didn't have the shape that they gave it in the movie.

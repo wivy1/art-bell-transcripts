@@ -56,9 +56,7 @@ Well, see, my perception of what has been going on with my body is that they are
 All right. Well, when my dentist tells me she's going to perform a physical adjustment to my to my my form, huh, or my body, I know what's coming. Now, now somehow your perception of whatever it was they have done is very different than that.
 
 [00:03:40] Joy Gilbert:  
-No, it's not actually.
-
-In the beginning, it was at first when I first realized that this had been happening to me my whole life, and I started remembering these incidents about having a needle put into my eye, implants put into my body.
+No, it's not actually. In the beginning, it was at first when I first realized that this had been happening to me my whole life, and I started remembering these incidents about having a needle put into my eye, implants put into my body.
 
 [00:03:55] Art Bell:  
 No, wait a minute, Joy. A needle in your eye?

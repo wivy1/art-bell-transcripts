@@ -1201,9 +1201,7 @@ Let's assume that what you're saying is correct.
 No, all I'm giving you is the time.
 
 [01:26:05] Art Bell:  
-No, no, for the sake of what I'm about to say, assume that all the structures are there as you suggest.
-
-Surely the government cannot allow a private mission to go back to the moon and find all of this.
+No, no, for the sake of what I'm about to say, assume that all the structures are there as you suggest. Surely the government cannot allow a private mission to go back to the moon and find all of this.
 
 [01:26:16] Richard C. Hoagland:  
 We live in a police state.

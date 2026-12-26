@@ -958,9 +958,7 @@ Okay. What I'm going to say here has to do with the religion aspect. If that's o
 Sure.
 
 [01:22:40] Caller 7:  
-Okay. Now here's my opinion. This is just my opinion now, so this might not mean anything to you at all.
-
-But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
+Okay. Now here's my opinion. This is just my opinion now, so this might not mean anything to you at all. But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
 
 [01:23:00] John Lear:  
 Yes, I've read that before.
@@ -2095,9 +2093,7 @@ Yeah,
 And it didn't look all that realistic. But you know, it was better than this stuff before.
 
 [02:07:52] Art Bell:  
-Well, in that movie and in descriptions of Roswell, there is a number of witnesses, John, who say that a piece of material from one of those craft was held and they showed it in Roswell,
-
-and you could crumple it up and it would spring right back out again.
+Well, in that movie and in descriptions of Roswell, there is a number of witnesses, John, who say that a piece of material from one of those craft was held and they showed it in Roswell, and you could crumple it up and it would spring right back out again.
 
 [02:08:09] John Lear:  
 Right.
@@ -2284,9 +2280,7 @@ Huh?
 All right, thank you, John. A brain on the left and a brain on the right?
 
 [02:13:58] John Lear:  
-Yeah, it was called bifurcated brain system. They were completely independent and separated by a ridge bone.
-
-Now, why that was, I don't know, but I remember reading the autopsy report.
+Yeah, it was called bifurcated brain system. They were completely independent and separated by a ridge bone. Now, why that was, I don't know, but I remember reading the autopsy report.
 
 [02:14:10] Art Bell:  
 Wow, you have an autopsy?
@@ -2328,9 +2322,7 @@ and they would program these people up to a point where they would either give t
 What all right, kind of a Mission: Impossible sort of setup.
 
 [02:16:34] John Lear:  
-Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens.
-
-I don't think it's the predominant form of production of abductions, but yes, the government is certainly doing that.
+Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens. I don't think it's the predominant form of production of abductions, but yes, the government is certainly doing that.
 
 [02:16:48] Art Bell:  
 There's a lot of research now, John, into the abduction phenomenon. A lot of the researchers have sort of left the sighting mode, and they think the way to pursue this now is through the abduction phenomenon. Do you agree with that, John?
