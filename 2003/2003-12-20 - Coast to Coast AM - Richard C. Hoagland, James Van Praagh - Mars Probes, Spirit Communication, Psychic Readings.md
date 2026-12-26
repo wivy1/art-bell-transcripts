@@ -2168,13 +2168,19 @@ You know, the best thing for you to do is to go on my website, `vanpraagh.com`.
 So you're violating my first rule, ma'am. No.
 
 [02:15:16] Caller 2 (Bridget):  
-Okay, I'm sorry.
+Okay, I'm sorry. I-
 
 [02:15:17] James Van Praagh:  
-I. The best way to do it is go to my community, my chat room, and I go on there all the time and give messages. I'm doing it this week, so go on there and check it out, and I'll give you a message when you come on.
+The best way to do it is go to my community, my chat room, and I go on there all the time and give messages. I'm doing it this week, so go on there and check it out, and I'll give you a message when you come on.
 
 [02:15:25] Caller 2 (Bridget):  
-As far as an orb, can I ask you a question? Yeah, orbs, yes. Okay, I we took a picture and I saw an orb in both pictures. Can dogs actually come through as an orb?
+As far as an orb, can I ask you a question?
+
+[02:15:27] James Van Praagh:  
+Yeah, orbs, yes.
+
+[02:15:28] Caller 2 (Bridget):  
+Okay, I- we took a picture and I saw an orb in both pictures. Can dogs actually come through as an orb?
 
 [02:15:36] James Van Praagh:  
 You bet. A spirit photo.
@@ -2258,13 +2264,25 @@ Well, if they believe they let go of that belief system, but they have another b
 Yes, but I'm saying in their current state, if all they lost was the belief in a fiery hell, when they died, do you think they would suddenly become reckless with regard to their behavior and rape, pillage, and plunder?
 
 [02:18:59] James Van Praagh:  
-They just might if they realize there was nothing else yet that they're going to lose. They just might do that.
+They just might if they realize there was nothing else, yet that they had nothing to lose. They just might do that.
 
 [02:19:03] Art Bell:  
-They just might, huh? Sure. Well, that says something for religion, then, doesn't it?
+They just might, huh?
+
+[02:19:04] James Van Praagh:  
+Mm-hmm. Mm-hmm. Sure.
+
+[02:19:05] Art Bell:  
+Well, that says something for religion, then, doesn't it?
 
 [02:19:08] James Van Praagh:  
-It does. It certainly does.
+It does.
+
+[02:19:08] Art Bell:  
+Uh-huh.
+
+[02:19:08] James Van Praagh:  
+It certainly does.
 
 [02:19:09] Art Bell:  
 West of the Rockies, you're on the air with James Van Praagh. Hello.
@@ -2678,7 +2696,13 @@ Can you, as a psychic, tell how old a soul you're dealing with?
 I can tell not in years per se, but experience.
 
 [02:41:31] Art Bell:  
-I mean, can you look at somebody and say you're an old soul? Yeah,
+I mean, can you look at somebody and say-
+
+[02:41:33] James Van Praagh:  
+You're an old soul?
+
+[02:41:34] Art Bell:  
+Yeah.
 
 [02:41:34] James Van Praagh:  
 Yeah, I can tell they've been around. I can tell when they haven't been around. I can tell they've had many many experiences. They're much more aware, and it seems those people, those souls who are more aware, are the ones who are know about love, consciousness, how they treat people with respect, and the ones who are very young souls are the ones who kill people, fight people, those sorts of things.

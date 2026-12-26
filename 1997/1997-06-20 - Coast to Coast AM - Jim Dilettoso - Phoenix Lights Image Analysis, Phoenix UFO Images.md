@@ -434,7 +434,19 @@ Let me ask you something, Jim. Did you violate federal law that night?
 What does that mean?
 
 [00:47:53] Caller 1 (Richard Motzer):  
-The at Rainbow Valley, which is B L M, what he's speaking of, that has been cordoned off. That's B L M, right? Yeah, Bureau of Land Management. Right, and that's been cordon off. And also, I was out in that area where these people also photographed these lights, and they said they always appear exactly at the same place. And the reason for that is that their shot that they see their viewpoint is straight through where all these are going, so they have an end look at what's happening. Now, their future son-in-law who is in Buckeye says every time this happens, you can see the floor of the desert light up, and he says usually there is helicopter traffic around.
+The at Rainbow Valley, which is B N L land, what he's speaking of, that has been cordoned off.
+
+[00:47:59] Art Bell:  
+That's B L M, right?
+
+[00:48:00] Caller 1 (Richard Motzer):  
+Yep. Yes, Bureau of Land Management.
+
+[00:48:01] Art Bell:  
+Right.
+
+[00:48:02] Caller 1 (Richard Motzer):  
+And that's been cordoned off. And also, I was out in that area where these people also photographed these lights, and they said they always appear exactly at the same place. And the reason for that is that their shot that they see their viewpoint is straight through where all these are going, so they have an end look at what's happening. Now, their future son-in-law who is in Buckeye says every time this happens, you can see the floor of the desert light up, and he says usually there is helicopter traffic around.
 
 [00:48:37] Jim Dilettoso:  
 I don't agree. I don't agree with that. Well, I think that's a person talking because I've gone to.

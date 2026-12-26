@@ -163,7 +163,7 @@ Within two weeks.
 Within within one week.
 
 [00:30:12] Art Bell:  
-One week. One week. All right, sir. Now there is a promise you can vote for. Thank you. There is a man who promises to end all drugs and drug use in this country in one week following his election. By God, there is something you could vote for, huh? Yes, sir, sir. First time caller line. You're on the air. Hello.
+One week. One week. All right, sir. Now there is a promise you can vote for. Thank you. There is a man who promises to end all drugs and drug use in this country in one week following his election. Now, by God, there is something you could vote for, huh? Yes, siree, sir. First time caller line. You're on the air. Hello.
 
 [00:30:33] Caller 3:  
 Hello.
@@ -808,7 +808,7 @@ Take care.
 Take care. Yes, back in New Orleans. New Orleans is a place, and I used to say it. I'm saying it again now. We are going to visit New Orleans. I've been wanting to do that all my life. You know, one of the fellows who was on the last cruise with us was the crawdad eating champion of the world from New Orleans. He ate. I can. I'm guessing. I may be a little wrong, but I think to attain that championship, he downed 55 pounds of crawdads. This was a big guy. This was a really big guy. Well, to eat 55 pounds of crawdads, you'd have to be. Can you imagine that? 55 pounds crawdads. The crawdad eating champion of the world. And he was very imposing, very very nice guy as well. And I've got, as a matter of fact, he gave me a T-shirt, some other stuff. The crawdad eating championship T-shirt. I've got that. East of the Rockies, you're on the air. Good morning.
 
 [01:02:45] Caller 13:  
-Hey, all back from New Orleans.
+Hey, Art, back from New Orleans.
 
 [01:02:47] Art Bell:  
 Ah, New Orleans again? Yes, sir. Glad to hear from you.
@@ -816,8 +816,11 @@ Ah, New Orleans again? Yes, sir. Glad to hear from you.
 [01:02:50] Caller 13:  
 Hey, glad to have you back. It's nice not to have to hunt at eleven hundred and twelve hundred to hear you at night.
 
+[01:02:55] Art Bell:  
+Yeah.
+
 [01:02:55] Caller 13:  
-Of course, now you know won't be getting my sleep again since you're back in so clear, but I mean, what the heck?
+Of course, now, well, you know, won't be getting my sleep again since you're back in so clear, but I mean, what the heck?
 
 [01:03:01] Art Bell:  
 Well, we're obviously very glad to be on.
@@ -1174,19 +1177,34 @@ Yeah, yeah, with the group. Let's see, they had a special on Discovery Channel a
 Yes.
 
 [01:22:50] Caller 19:  
-And what boggled my mind was they did about 20 minutes of the scientific rocket itself. They went sidetracked on all these clips from all these amusing movies in the past about Mars invasions. Yeah. They even went as far as to show the office in London that has take bets on intelligent life.
+And what boggled my mind was they did about 20 minutes of the scientific rock itself. They went sidetracked on all these clips from all these amusing movies in the past about Mars invasions.
+
+[01:23:03] Art Bell:  
+Yeah.
+
+[01:23:04] Caller 19:  
+They even went as far as to show the office in London that has take bets on intelligent life.
 
 [01:23:10] Art Bell:  
-Takes bets.
+Takes bets?
 
 [01:23:11] Caller 19:  
-Yeah, and what what in intelligent life? yeah. Takes bets on intelligent life.
+Yeah, and what, what in intelligent life... Yeah, takes bets on the odds on intelligent life.
+
+[01:23:17] Art Bell:  
+Ah, no kidding.
 
 [01:23:18] Art Bell:  
 Well, how much would you put money on that?
 
 [01:23:21] Caller 19:  
-All I know is it went way closer to what they would say the odds are more in favor when the rock was publicized. But further, what was really obvious is they aren't touching anything in that hole, or anything to come near Cydonia, Hoagland, or any of that stuff. It's almost like they're saying they're not making fun of it. No, they're not showing it. It's just nothing.
+All I know is it went way closer to what they would say the odds are more in favor when the rock was publicized. But further, what was really obvious is they aren't touching anything in that whole hour, anything to come near Cydonia, Hoagland, or any of that stuff. It's almost like they're saying they're not making fun of it.
+
+[01:23:46] Art Bell:  
+No.
+
+[01:23:46] Caller 19:  
+They're not showing it. It's just nothing.
 
 [01:24:08] Art Bell:  
 Of course, we are talking about what's going on in the Middle East to some degree. The same thing that's always gone on in the Middle East to some degree, and I wonder just how you would feel if you were an Israeli. I mean, think about that. If you were an Israeli right now, how would you feel about what's going on? Would you want the peace process to continue, or would you be satisfied with it falling apart and an uneasy truce continuing? No more land for peace makes the whole Golan Heights look a little closer than usual. Than it usually does, doesn't it? I mean, you look up there and it just overlooks Israel, and you might not feel like giving it back tonight. Anyway, that is up for discussion. ValuJet is going back into the air, and I have said said in the first couple hours of the program. Say again now. They had to change their name. You know, I'm sure that they have been gone over by a fine-tooth comb, an FAA fine-tooth comb. So I would imagine they're as safe as any airline. But the name is wrong. The name is wrong now. ValuJet as a wrong name. As I said earlier, people psychologically associate. They certainly want good deals, and ValuJet was a good name for an aircraft company that hadn't had a problem. When after a problem. then ValuJet doesn't work so well as a name, my opinion, because you don't want a little bit better buy on something that might not make it to the other end, and even if that's not the real truth, that is the impression, and so it makes the name, I think, a detriment, and I think they had to change their name, and so we've been examining new names for ValuJet, and here is one submission. Art, long time no fax. This is Ray in San T, and he thinks it should be called ValiumJet. ValiumJet. It really wouldn't work either, but it is enticing. Will this be a five or ten milligram flight? I guess that would depend on where you're going. And then we have a very, very, very interesting story from this morning from a Reuters news, and I'll read it to you in its entirety, and you can make of it what you want. But it's surprising. Scientists believe they have sniffed out little joke from Reuters an answer to a long-standing question in anthropology: whether Neanderthals were an ancestor of modern humans. The answer is no. Thanks to a detailed study of the nose, anthropologists at the American Museum of Natural History in New York and the University of Pittsburgh have analyzed the noses, sinuses, and nasal cavities of five Neanderthal fossils. The conclusion: the differences from today's humans strongly support the notion that Neanderthals are not part of modern man's evolutionary past. Anthropologists have long been divided into two camps: one believing Neanderthals were the ancestors of Homo sapiens, and the other believing they represent a distinct evolutionary branch. Neanderthals disappeared 30,000 years ago, so we are not related to Neanderthal man. Somebody else sent me a fax suggesting that perhaps Neanderthal man is still around, and that is what we now refer to as Bigfoot. Now, there is an intriguing idea, huh? Now, here's a cruel one from Andy in L.A. Art, is it possible that Neanderthal man became what we now know as Bob Dole? That really, really is cruel, Andy. Cruel. Bob Dole has enough problems right now without this sort of thing. Neanderthal man, Bob Dole. Bob Dole is a good man, not a good campaigner, maybe not a good debater. We'll find out. Oh, the debate's coming up next Sunday. And as I said earlier, I've got major third-party candidates scheduled following each one of the debates. But you know, something I found out, and that and I and this is at the expense of probably some of these guys getting mad at me and not becoming angry with me. I guess I ought to say and not coming and making their appearance. But I don't care. They don't want to debate each other. You know they're all bitching that they want to be included in the debates with Bob Dole and President Clinton. But I tried to arrange. Believe me, I tried to arrange. I heard from every single one of the third party candidates. Every one of them. And so I tried to arrange alternative debates. And let me tell you something: nobody wants to debate down. If they figure that they're in a better position than the guy who wants to debate them, they're not going to do a debate. So the truth of the matter is, bitch as they may about not being in the big ball park debates, they don't want to debate each other. So this whole debate thing is problematic, I guess is the word I'm looking for. It really is not a good debate. That really isn't the word I'm looking for. I don't know. In other words, for all they're complaining, they are no different than the other candidates. And of course, we have presidential debates. But I think that if President Clinton didn't have to debate Bob Dole, he would pass From his point of view, he doesn't need it. So we'll get back to open lines. I've got an incredible story here from the Daily Telegraph in London, entitled "Soul Catcher Implants." Man, you are not going to believe this. Okay, here we go. Digest the following, if you will. British scientists Are developing a concept for a computer chip, which, when implanted into the skull behind the eye, will be able to record a person's every lifetime thought and sensation. According to Dr. Chris Winter of British Telecom's Artificial Life team, and I quote here: "This is the end of death." He predicts that within 30 years, it's going to be possible to relive, relive other people's lives by playing back their experiences on a computer. "By combining this information with a record of a person's genes, we could recreate a person physically, emotionally, and spiritually." Dr. Winter and his team of scientists at BT's Martlesham Heath Laboratories near Ipswich call the chip the Soul Catcher. British Telecom would not divulge how much money it is investing in the project. However, Dr. Winter said it was taking Soul Catcher 2025 very seriously. He confessed there were profound ethical considerations, but emphasized that BT was embarking on this line of research so it could keep at the forefront of communications technology. Dr. Winter said, "An implanted chip would be like an aircraft's black box, and would enhance communications beyond current concepts." For example, police would be able to use it to relive an attack, rape, or murder from the victim's viewpoint to help catch the criminal. I could even play back the smells, sounds, and sights of my holidays to friends. Other more frightening applications include Downloading an older person's experiences into a newborn baby by transplanting the chip. My source on this: The Daily Telegraph, The Daily Mail, July 18, 1996.
@@ -2775,22 +2793,34 @@ Thing that you got from Major Ed Dames,
 Yes.
 
 [02:37:12] Caller 38 (Rusty):  
-Didn't that court? I may be mistaken here, but didn't that Courtney Brown say that it was a terrorist? Yes, he did. He may have been watching. He was probably watching from somewhere.
+Did not Court- I may be mistaken here, but did not Courtney Brown say that it was a terrorist?
+
+[02:37:19] Art Bell:  
+Yes, he did.
+
+[02:37:19] Caller 38 (Rusty):  
+And that he may have been watching, he was probably watching from somewhere?
 
 [02:37:23] Art Bell:  
 Yes, and to some degree, he described that person. Yes.
 
 [02:37:26] Caller 38 (Rusty):  
-Yeah.
+Yeah. So
 
 [02:37:27] Art Bell:  
-So now we
+So-
 
 [02:37:28] Caller 38 (Rusty):  
-Get to find out who's the more accurate?
+Now we get to find out who's the more accurate?
 
 [02:37:30] Art Bell:  
-Well, hopefully, hopefully we get find out now. Major Dames's description was very specific. Yes, it was. So we'll see. Thank you very much for the call. We'll see. We'll see. We'll see. West of the Rockies, you're on the air. Hi.
+Well, hopefully, hopefully we get to find out. Now, Major Dames's description was very specific.
+
+[02:37:36] Caller 38 (Rusty):  
+Yes, it was.
+
+[02:37:36] Art Bell:  
+And so we'll see. Thank you very much for the call. We'll see. We'll see. We'll see. West of the Rockies, you're on the air. Hi.
 
 [02:37:43] Caller 39:  
 Hello. You opened up the line now, right?

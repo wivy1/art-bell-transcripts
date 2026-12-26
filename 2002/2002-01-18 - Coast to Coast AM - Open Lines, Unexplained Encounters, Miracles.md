@@ -1276,10 +1276,10 @@ Well, if you've seen it with your own eyes, son, that's all you have to know. An
 You're welcome.
 
 [01:35:45] Art Bell:  
-Thank you. That's weird. Well, if vanishings are real, in other words, if people and animals, for sure. I mean, how many animals are thought to have just run away, right? Well, how many of those might be vanishings? When you vanish, where do you go? It does occur to people, and they are simply never found nor heard from again. Some you could imagine are resting easily with zillions of dollars down in South America, with the native girls fanning them and bringing them little drinks with umbrellas or whatever. But I think a lot of them are just plain gone, and maybe in the fashion that lady just said, the cat went just gone. Wildcard line, you're on the air, huh? Yeah.
+Thank you. That's weird. Well, if vanishings are real, in other words, if people and animals, for sure. I mean, how many animals are thought to have just run away, right? Well, how many of those might be vanishings? When you vanish, where do you go? It does occur to people, and they are simply never found nor heard from again. Some you could imagine are resting easily with zillions of dollars down in South America, with the native girls fanning them and bringing them little drinks with umbrellas or whatever. But I think a lot of them are just plain gone, and maybe in the fashion that lady just said, the cat went just gone. Wildcard line, you're on the air. Hi.
 
 [01:36:36] Caller 24:  
-All right. If I had a miracle.
+Yeah. Art, if I had a miracle-
 
 [01:36:39] Art Bell:  
 If you could perform one miracle.

@@ -3755,10 +3755,22 @@ Right.
 But
 
 [03:12:51] Caller 64 (Tony):  
-When people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear dial this eight hundred number, this suicide line, and you call them up. Well, are you ready to kill yourself tonight, sir? No, I'm not. Okay, well then goodbye. Yeah, fine. Call us back when you're ready to kill yourself. Call
+When people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear dial this eight hundred number, this suicide line,
+
+[03:13:15] Art Bell:  
+Yeah.
+
+[03:13:15] Caller 64 (Tony):  
+And you call them up. Well, are you ready to kill yourself tonight, sir? No, I'm not. Okay, well-
+
+[03:13:19] Art Bell:  
+Then goodbye.
+
+[03:13:20] Caller 64 (Tony):  
+Yeah, fine. Call us back when you're ready to kill yourself.
 
 [03:13:22] Art Bell:  
-Us back when you're. All right, sir. Thank you. I don't think there's any. I you know probably what they sensed about you is what I sensed about you, and that is that you're not suicidal. You're just thinking about it, and that makes you no different than anybody else. If you think most people, maybe everybody, hasn't at least considered it, thought about it, had the thought cross their mind, not necessarily dwelling on it, but thought about it. I think everybody has, and they probably put you in that category, and they sense about you what I just did, and that is that you're not really suicidal. So maybe that is the solution to your problem, that you yourself conclude what is obvious to me and to apparently the people you've talked to, and that is that you are not suicidal. Having thoughts of it does not make it so. East of the Rockies, you're on the air. Hi.
+Call us back when you're serious. All right, sir. Thank you. I don't think there's any. I you know probably what they sensed about you is what I sensed about you, and that is that you're not suicidal. You're just thinking about it, and that makes you no different than anybody else. If you think most people, maybe everybody, hasn't at least considered it, thought about it, had the thought cross their mind, not necessarily dwelling on it, but thought about it. I think everybody has, and they probably put you in that category, and they sense about you what I just did, and that is that you're not really suicidal. So maybe that is the solution to your problem, that you yourself conclude what is obvious to me and to apparently the people you've talked to, and that is that you are not suicidal. Having thoughts of it does not make it so. East of the Rockies, you're on the air. Hi.
 
 [03:14:19] Caller 65 (Tony):  
 Morning, Art. Tony in Derby, New York.
@@ -4181,16 +4193,22 @@ Be from one point to another.
 Uh huh. All right. Well, right. It's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, "What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.
 
 [03:26:43] Caller 72:  
-Hi. Just want to tell you how much I enjoy your show. Thank you. But I don't get to watch this often as I'd like, or listen to it as often as I'd like to.
+Hi. Just want to tell you how much I enjoy your show.
+
+[03:26:46] Art Bell:  
+Thank you.
+
+[03:26:47] Caller 72:  
+But I don't get to watch it as often as I'd like, or listen to it as often as I'd like to.
 
 [03:26:50] Art Bell:  
-There you go. It is radio. Where are you? Yes,
+There you go. It is radio. Where are you?
 
 [03:26:53] Caller 72:  
-I'm in Spokane, Washington.
+Yes, I'm in Spokane, Washington.
 
 [03:26:55] Art Bell:  
-KGA.
+Spokane, KGA.
 
 [03:26:56] Caller 72:  
 Yes, and I do have one question. What ever happened to Michael, Gordon Michael Scallion?
@@ -4247,16 +4265,40 @@ Yo, Art baby.
 Yes.
 
 [03:27:51] Caller 73 (Carl):  
-Cool, Carl, Minneapolis. Cool, Carl. Yeah. Hey, I gave you that pick for Silver Charm. Good night. God,
+Cool Carl, Minneapolis.
+
+[03:27:53] Art Bell:  
+Cool Carl?
+
+[03:27:54] Caller 73 (Carl):  
+Yeah. Hey, I gave you that pick for Silver Charm, didn't I?
 
 [03:27:59] Art Bell:  
-You did. Did you did you win some money on it? No, I didn't bet.
+God, you did.
+
+[03:28:00] Caller 73 (Carl):  
+Did you-
+
+[03:28:00] Art Bell:  
+You did.
+
+[03:28:00] Caller 73 (Carl):  
+Did you win some money on it?
+
+[03:28:01] Art Bell:  
+No, I didn't bet.
 
 [03:28:02] Caller 73 (Carl):  
 Oh, you turkey.
 
 [03:28:04] Art Bell:  
-Ah, I knew you would. You know what? A lot of people did, and I got a lot of faxes and email, and I think I I recall asking you, what method, and you said inside information.
+Ah, but-
+
+[03:28:04] Caller 73 (Carl):  
+I knew you wouldn't.
+
+[03:28:05] Art Bell:  
+You know what? A lot of people did, and I got a lot of faxes and email, and I think I I recall asking you, what method, and you said inside information.
 
 [03:28:16] Caller 73 (Carl):  
 Yes, I know the jockey, Gary Stevens.

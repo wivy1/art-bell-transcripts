@@ -548,7 +548,13 @@ I'm sure. Okay. Well, where should we go? Move on to NASA. We ready to do that?
 No. Okay. No, after the bottom of the hour.
 
 [00:57:39] David John Oates:  
-All right. Well, let me do the new one on kids. Oh, good. Yeah. Yeah.
+All right. Well, let me do the new one on kids.
+
+[00:57:42] Art Bell:  
+Oh, good.
+
+[00:57:43] David John Oates:  
+Yeah. Yeah.
 
 [00:57:43] Art Bell:  
 Oh, yeah. That's right. We've got some new ones people have never heard on children.
@@ -563,7 +569,13 @@ You've seen them, baby? No, we are going to see them.
 And backwards says our mommy's sweet. Our mommy's sweet. Aww. Our mommy's sweet. Isn't that cute?
 
 [00:58:18] Art Bell:  
-Oh, that's cute and very clear. Yeah, very very very clear.
+Oh, that's cute and very clear.
+
+[00:58:20] David John Oates:  
+Yeah.
+
+[00:58:20] Art Bell:  
+Very very very clear.
 
 [00:58:22] David John Oates:  
 Yeah, just a wonderful reversal. And here's another one coming up. This is on the this is on the this is on the same kid, and this one he's talking about his dad, but not what you would expect. And we're going to run that forward now. We love daddy. We love daddy. And backwards he says we need dad home. We love daddy. We love daddy. We's very quick. We love daddy.
@@ -806,7 +818,13 @@ Now this one just simply says they need to deal with it. They need to deal with 
 Oh my gosh.
 
 [01:12:35] David John Oates:  
-I told you, Art. These are some of the clearest reversals I have found. You wait till we get to Victor. He's amazing. You asked lots of questions about life. Is there life out there? That's right. Yes, they were sort of edging around it a little bit.
+I told you, Art. These are some of the clearest reversals I have found. You wait till we get to Victor. He's amazing. You asked lots of questions about life. Is there life out there?
+
+[01:12:48] Art Bell:  
+That's right.
+
+[01:12:48] David John Oates:  
+And, yeah, they were sort of edging around it a little bit.
 
 [01:12:54] Don Savage (recording):  
 Certainly, if you do the math, the probability is very high, almost 100% that there is life out there, and a very good chance that there's intelligent life somewhere else.
@@ -1040,19 +1058,19 @@ Heard they had this warning. And actually, the heard is not as clear as I though
 What I've heard was they did have a couple of situations of, I think a leak in a, coolant system.
 
 [01:28:54] David John Oates:  
-Yeah. And in reverse, he says, yeah, he talked about forwards about a leak in the coolant system, and backwards he says shows this old bucket, Michelle Worcestersfield. Michelle Worcestersfield. I know. Isn't that hilarious? Yes.
+Yeah. And in reverse, he says, yeah, he talked about forwards about a leak in the coolant system, and backwards he says shows this old bucket, Michelle Worcestersfield. Michelle Worcestersfield. I know. Isn't that hilarious?
 
 [01:29:11] Art Bell:  
-Yes. Yes.
+Yes. Yes. Yes.
 
 [01:29:12] David John Oates:  
-Here it is, forwards and backwards. Coolant system. Michelle she always dissolve? I know.
+Here it is, forwards and backwards. Coolant system. Michelle she always dissolve? I know. Reverse speech is amazing sometimes.
 
-[01:29:17] Art Bell:  
-Reverse speech is amazing sometimes. Are you guys listening down in Houston? I'm sure they are. I'm sure they are.
+[01:29:22] Art Bell:  
+Are you guys listening down in Houston? I'm sure they are.
 
 [01:29:26] David John Oates:  
-I would love to see the expression on their faces right now. Okay, let's move on to the face on Mars. And just before I do, I've just gotten three emails. People wanting my phone number again. So let me get that out. It's 1-800-669-5789. Eight hundred. Sorry, yeah, 800-669-5789. So there we go.
+I'm sure they are. I would love to see the expression on their faces right now. Okay, let's move on to the face on Mars. And just before I do, I've just gotten three emails. People wanting my phone number again. So let me get that out. It's 1-800-669-5789. Eight hundred. Sorry, yeah, 800-669-5789. So there we go.
 
 [01:29:50] Art Bell:  
 Okay, now wait a minute. You can't just give out a phone number without telling them what they get at that number.
@@ -1532,16 +1550,37 @@ Oh God!
 And we'll do it again. Nuke it! They're all saying it's out there. What's out there? Nuke it! They're all saying it's out there. And there we go.
 
 [02:00:14] Art Bell:  
-Oh, David! Oh, David! That's NASA reversals. Nuke it! They're all saying it's out there. Are you still with us?
+Oh, David! Oh, David!
 
-[02:00:24] David John Oates:  
-Huh? Yeah, I am barely.
+[02:00:16] David John Oates:  
+And that's NASA reversals.
+
+[02:00:18] Art Bell:  
+Nuke it! They're all saying it's out there.
+
+[02:00:23] David John Oates:  
+Are you still with us, huh?
+
+[02:00:24] Art Bell:  
+Yeah, I am barely.
 
 [02:00:26] Art Bell:  
-David. Coming up, we've got Victor is a man who used a voice changer. Yes. And came on my program and talked about a tape that he allegedly smuggled out of Area 51. Yes. How interesting are the reversals from Victor?
+David. Coming up, we've got Victor is a man who used a voice changer.
+
+[02:00:32] David John Oates:  
+Yes.
+
+[02:00:32] Art Bell:  
+And came on my program and talked about a tape that he allegedly smuggled out of Area 51.
+
+[02:00:40] David John Oates:  
+Yes.
+
+[02:00:43] Art Bell:  
+How interesting are the reversals from Victor?
 
 [02:00:46] David John Oates:  
-All fascinating. They give extra information about the ET that he claimed. I have no doubt that he has had contact with ETs and knows a lot about them. I have a little bit of doubt about the video, at least where he got it from.
+Oh, fascinating. They give extra information about the ET that he claimed. I have no doubt that he has had contact with ETs and knows a lot about them. I have a little bit of doubt about the video, at least where he got it from.
 
 [02:01:03] Art Bell:  
 In other words, the voice changer did not stop you.
@@ -2066,10 +2105,31 @@ What did he say? Says just because your reverse speech can tell people what's in
 Yeah, that that sounds like I. I bet that is Victor.
 
 [02:42:14] David John Oates:  
-Yeah, it seems genuine to me. So anyway, that post just is on my site, so you can go and listen to that if anyone wants to. Okay. We're just going to play a couple more, a couple of what I think are significant ones, and all the rest of them are up on my site. Oh, sorry. Oh, sorry. I'm sorry. Did I interrupt you? No, no. Ah, okay.
+Yeah, it seems genuine to me. So anyway, that post just is on my site, so you can go and listen to that if anyone wants to. Okay. We're just going to play a couple more, a couple of what I think are significant ones, and all the rest of them are up on my site.
+
+[02:42:30] Art Bell:  
+All right.
+
+[02:42:30] Art Bell (recording):  
+That is the total-
+
+[02:42:31] Victor (recording):  
+I've seen other video.
+
+[02:42:31] David John Oates:  
+Oh, sorry. I'm sorry. Did I interrupt you?
+
+[02:42:34] Art Bell:  
+No, no.
+
+[02:42:35] David John Oates:  
+Ah, okay.
+
+[02:42:36] Art Bell (recording):  
+That is the total-
 
 [02:42:36] Victor (recording):  
-That is what I've seen. Other video. Ah, this was the piece that I could take.
+I've seen other video, but this was the piece that I could take.
 
 [02:42:42] David John Oates:  
 Yeah, the piece. Okay, that is a very significant Gotta seek the soul's sin. Gotta seek the soul's sin. Birdie. Gotta seek the soul's sin. Yeah, it gets down to some of the deeper reasons why, according to my research, the aliens are here. And their mission is spiritual in nature. That at least that's what I appear to be finding in some my own private studies. And we'll do one other here. This one actually brought tears to a couple people's eyes who listened to this reversal.
@@ -2102,7 +2162,25 @@ Yeah. Well, you know, these beings have come from heaven knows where to deliver 
 I mentioned earlier the constant contact the aliens make with the private individuals.
 
 [02:44:42] David John Oates:  
-Okay, it's a metaphoric reversal, but it says Earth feel a dance. The Lady Earth has not. The work, yeah, the Lady Earth has not. Do you hear that one, okay? Yes, I did. Do it one more time. The work, yeah, the Lady Earth has not. That is, feel the dance of the E.T.s, you know, become happy, become alive, become connected. If you haven't done that.
+Okay, it's a metaphoric reversal, but it says Earth feel a dance. The Lady Earth has not.
+
+[02:44:50] Victor (recording):  
+The work, yeah, the Lady Earth has not.
+
+[02:44:55] David John Oates:  
+Do you hear that one okay?
+
+[02:44:56] Art Bell:  
+Yes, I did.
+
+[02:44:57] David John Oates:  
+And do it one more time.
+
+[02:44:58] Victor (recording):  
+The work, yeah, the Lady Earth has not.
+
+[02:45:01] David John Oates:  
+And the metaphoric significance of that is, feel the dance of the E.T.s, you know, become happy, become alive, become connected. If you haven't done that.
 
 [02:45:11] Art Bell:  
 All right, let's take a couple of calls. Then I know that you've got one of you've done a couple of John Wayne or something.
