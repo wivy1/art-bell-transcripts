@@ -752,7 +752,7 @@ Well, we have cause to feel that way, and and I'm really happy that it's helping
 [01:12:04] Caller 7:  
 A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
 
-[01:12:34] Unknown Speaker 1:  
+[01:12:34] Charles Duke:  
 Right.
 
 [01:12:35] Caller 7:  
@@ -1296,8 +1296,8 @@ And they clearly said that the states are sovereign, and they supported the Tent
 [01:45:42] Charles Duke:  
 Yeah, that was really one of the. impetus for this resolution is the fact that the court was willing to reaffirm, in the case of New York, the state sovereignty or essentially state exemption from a federal mandate. The court ruled that the state, the federal government, may not commandeer the resources of the state.
 
-[01:46:08] Unknown Speaker 2:  
-Yes,
+[01:46:08] Caller 16:  
+Yes.
 
 [01:46:09] Charles Duke:  
 They may only urge the state to comply. Was a very significant ruling, and it's what gives me reason to believe that if push came to shove and we got a real honest-to-God, Tenth Amendment challenge before the court, I believe they would reaffirm the Tenth Amendment again.
@@ -1744,7 +1744,13 @@ I'm in Campbell, California.
 [02:13:55] Art Bell:  
 Okay. Listen on the air. Then I'll give it one more time. It is the Tenth Amendment Committee of Colorado, Post Office Box One, Zero Zero One, Wheat Ridge. That's W H E A T R I D G E, Wheat Ridge, Colorado, zip code eight zero zero three three, and the telephone number is area code 303-620-7100. So that's it. I hope you got it.
 
-On the toll free line, you're on the air. Good morning. Call us toll free at 1-800-618-8255. Okay, I'm glad to have you with us, sir. But we don't use last names on the air, so just give us your first name if you wouldn't tell us again where you're calling from.
+On the toll free line, you're on the air. Good morning.
+
+[02:14:36] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:14:42] Art Bell:  
+Okay, I'm glad to have you with us, sir. But we don't use last names on the air, so just give us your first name if you would and tell us again where you're calling from.
 
 [02:14:50] Caller 25 (Dean):  
 Okay, my first name is Dean. I'm calling from Saline, Utah.
@@ -1874,13 +1880,19 @@ K, what is it?
 P A Y ten sixty KPAY.
 
 [02:21:59] Art Bell:  
-KPAY is what it is. That's in Chico.
+KPAY
+
+[02:22:00] Caller 27:  
+Yeah.
+
+[02:22:00] Art Bell:  
+Is what it is. That's in Chico.
 
 [02:22:02] Caller 27:  
 Yeah, yeah, that's it.
 
-[02:22:04] Unknown Speaker 3:  
-Huh.
+[02:22:04] Art Bell:  
+Uh-huh.
 
 [02:22:05] Caller 27:  
 Does it get Dreamland?
@@ -2499,8 +2511,8 @@ What is basically the contention of it? Quickly, because that
 [02:44:52] Caller 34:  
 The greenhouse effect was known some many years ago, and and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
 
-[02:45:09] Unknown Speaker 4:  
-Huh?
+[02:45:09] Art Bell:  
+Huh.
 
 [02:45:09] Caller 34:  
 It goes on and on to tell what the alternates were. Different alternate one was one way to cure the problem. Alternate two was second, and the third one was for an elitist group to leave. It's quite intriguing if you get into it. But I just thought perhaps you had some familiarity with it.
@@ -2518,11 +2530,11 @@ At one time, I considered, and I even actually began to write a science fiction 
 
 All right, everybody, you are listening to All Night Talk Radio live as it happens on the CBC Radio Network. If you'd like to join us, we're as close as your telephone. We'll be back.
 
-[02:46:30] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network, and
+[02:46:30] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:46:58] Art Bell:  
-We own the night. And this is the fifth of five hours this morning. It is also the hour that we are joined, believe it or not, by WBLY-AM, a brand new affiliate in Springfield, Ohio. Good morning in Ohio. It's actually, I guess, the sun's coming up now in Ohio, isn't it, or is it? I don't, I don't know. It's two hours, two hours difference to Ohio. I think that's right. Maybe it. Okay, it isn't coming up yet.
+And we own the night. And this is the fifth of five hours this morning. It is also the hour that we are joined, believe it or not, by WBLY-AM, a brand new affiliate in Springfield, Ohio. Good morning in Ohio. It's actually, I guess, the sun's coming up now in Ohio, isn't it, or is it? I don't, I don't know. It's two hours, two hours difference to Ohio. I think that's right. Maybe it. Okay, it isn't coming up yet.
 
 At any rate, it is Mr. Mike Manley, the program director of WBLY-AM in Springfield, that facilitated our being here.
 

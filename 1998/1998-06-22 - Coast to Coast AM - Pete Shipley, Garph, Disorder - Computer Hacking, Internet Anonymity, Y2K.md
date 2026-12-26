@@ -676,7 +676,7 @@ It's so dry that state officials are recommending cancellation of Fourth of July
 [00:55:59] Claudia Marshall:  
 In New York, fans screamed, cameras flashed, and Paul McCartney waved to the crowd as he left another memorial service for his late wife, Linda. A few hundred fans had gathered outside.
 
-[00:56:17] Unknown Speaker 2:  
+[00:56:17] Unknown Speaker 2 (recording):  
 Linda was a great influence. Her love of animals, her great compassion for all beings, her vegetarianism, her the ecological issues. It just the meaning of her life.
 
 [00:56:30] Claudia Marshall:  
@@ -685,8 +685,8 @@ In addition to family members, the service included stars, including Paul Simon,
 [00:57:58] Claudia Marshall:  
 The Supreme Court has just made it a lot tougher for students who have been sexually harassed to hold school districts financially responsible. The high court ruled that a key anti-bias law applies only if administrators know about the harassment. It looks like Kenneth Starr will get to find out what books Monica Lewinsky has been reading. The bookstore that sold them to her has been battling the Whitewater prosecutor, saying it's a First Amendment issue. Starr doesn't think so, and apparently neither do Lewinsky's lawyers. They have agreed to hand over records of her book purchases. Critics say the FDA may be approving new drugs too fast. This after the makers of the painkiller Duract pulled it off the market. It's been linked with reports of rare and severe liver failure. It's the second drug to be yanked from pharmacy shelves in two weeks. I'm Claudia Marshall, CBS News.
 
-[01:00:25] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code seven zero two seven twelve ninety five. This is Coast to Coast AM with Art Bell.
+[01:00:25] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:00:42] Art Bell:  
 It certainly is, and Art Bell is about to bring three hackers on the air: Disorder, Shipley, and Garph. These are computer hackers. These are people to fear, maybe. We've done not all that many shows on hackers. We had one from a generation ago, not too long ago. Actually, somebody that I knew from years back who learned how to get into the telephone system, and I don't think that's technically the kind of hacking we're about to talk about. In fact, we'll define hacking here in a minute. Real talk will stop you from missing shows like this one, which could potentially be very interesting, provocative, even dangerous. Real Talk is an AM/FM radio, and a very, very, very good one at that. They have improved the sensitivity and selectivity of this radio tremendously. It has a built-in quarter-speed tape deck, which they've also done new engineering work on, and this is a marvelous piece of equipment. What it does is it records. It's got a timer, operates on AC or batteries, so you can plug it into the wall and tape your favorite talk show. And when I talk about a quarter-speed tape recorder, I mean that with a 55-minute tape, That's per side. You now get almost four hours of record time per side of tape. So imagine. Well, it's a dream. If you like talk radio, in the middle of the night, inevitably the eyelids begin to droop. You reach over, you hit record, and boom, you get the rest of the show. Otherwise, you wake up with you know regrets the next morning. Now, it's a wonderful instrument. Most people sell it for $149.95, and so do we. But we'll include shipping and handling free, and we'll include a free high-quality 110-minute tape. So if you want to buy it somewhere else, go right ahead. But I can't imagine why you would do that. It's the number to call in the morning at 7:30 a.m. is 1-800-522-8863. 1-800-522-8863. It is quality, of course, the C. Crane Company. If I guaranteed you a handful of dollar bills every time you filled up your gas tank, would I get your attention? Well, that's essentially what happens when you install the Jacobs Ultra Team Ignition System on your car. Your mileage will substantially increase, thus saving you dollars every time you fill up. I know it works because I tried it on the little Geo Metro I had, increasing its mileage by eight miles per gallon. Your exact increase will vary depending on the car you drive and how you drive. Here's just one example. On a '93 Honda Civic, you'll get a guaranteed seven horsepower increase and at least four additional miles per gallon. All Jacobs ignition systems come with a 30-day money-back unlimited guarantee, less a small 10% restock fee. Now, what I'd like you to do first thing in the morning is call Jacobs Electronics and ask for the exact guaranteed mileage and performance increase for your specific vehicle. Call toll-free 1-800-627-8800. That's 1-800-627-8800. It's on the web at `www.jacobselectronics.com`. Just call 1-800-627-8800 and ask for zero, and ask for your free mileage and performance quotes. All right, here's somebody who sent me a definition of hackers. Let me read this to you first. Art hacking is basically finding ways to make something work when the proper ways to do the task are not working or unavailable to you. The only time this becomes criminal is when the hacker uses these skills for personal gain at the expense of others, and that's when they should be punished. The flip side of this is, instead of letting them rot in prison, we should put them to work solving our computer problems, like Y2K. This article from the UK News on May 12, 1994. Detectives from Scotland Yard's computer crime unit raided a semi-detached house in a North London suburb. Inside, they arrested a boy of 16 who used the logon name of Datastream Cowboy, and they seized a 750-pound, that's money, personal computer from his bedroom. On the computer's hard disk, police found the evidence they were looking for. To the great relief of our CIA here in America, it proved that repeated hacking into top secret U.S. military computer systems had been the work of a bored schoolboy and not an East European spy ring. Thank God, because there were a lot of secrets on his hard drive. Or this: an international police operation has netted five suspected hackers in Israel and California, charged them with infiltrating military and university systems. For the first time, some of the hackers' targets are reportedly considering suing one of the alleged hackers, an 18-year-old Israeli, along with an American hacker. He is accused of showing other hackers several routes into Pentagon and university systems in February, using a weakness that had already been identified by computer security teams. Or this: hundreds of military secrets, including troop movements and missile capacity, were stolen from American government computers and offered to Saddam Hussein during the Gulf War. Computer hackers in the Netherlands used the internet to steal enough top-secret information to potentially change the outcome of the war. Luckily for the allies, the Iraqis ignored the data, probably fearing a hoax, according to intelligence experts. So hackers are what? Wonderful people who learn how to do things that other people don't know how to do, or people who get into computer systems and eat us all alive. Here are Disorder, Shipley, and Garph, gentlemen. Hello, hello there. Hello, yes. Okay.
@@ -1054,8 +1054,14 @@ I wanted to clarify a little bit of what, why I think a lot of this fear of hack
 [01:21:58] Art Bell:  
 All right, look, we were at the bottom of the hour, so I'm going to break it here, and when we come back, we'll pick up on exactly that point, the fear of hackers, and there is a fear of hackers. Anybody out there who has a website, and that's almost anybody who's anybody these days, has a fear of hackers because websites can be brought down. That's something we'll bring up along with the fear of hackers. I'm Art Bell from the High Desert, where finally, I say again, finally, summertime has arrived. This is Coast to Coast AM. This morning, we're into hacking.
 
-[01:28:28] Ross Mitchell:  
-From the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:28:28] Ross Mitchell (recording):  
+From the Kingdom of Nye. This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+
+[01:29:05] Art Bell:  
+It is.
+
+[01:29:05] Ross Mitchell (recording):  
+Now again, here's Art.
 
 [01:29:06] Art Bell:  
 Thank you. I'm always interrupting my own announcer. Great, huh? We've got hackers on the air this morning. Real thing. Disorder Shipley and Garph. They know the people who testified in front of the Senate not long ago that the entire internet could be brought down in about 20 minutes. We'll talk about fear of hackers here in a moment, and why there's fear of hackers. I know why there is. As mentioned on numerous occasions, I use Snappy from Play Incorporated, a computer peripheral to put pictures on my website. Snappy really is an amazing piece of equipment. For a mere 99 bucks, it's a must-have for anybody who owns a PC. It allows you to obtain spectacular high-res pictures from any camcorder, VCR, or TV. But this company never quits. Now comes Snappy Deluxe 3.0, like the original, but it also captures moving video clips and gives you a virtual graphics studio full of professional software programs. Because of the high-res capabilities, Snappy spans the bridge between your PC and all those other electronic gadgets you've got at home. Using a live camcorder, listen now, Snappy is able to capture images with resolutions as high as 1500 by 1125. The only other way to do that is with a digital camera costing more than $1,000. See the Snappy at your local computer store. Get all the details on it and other great Play products, and they do have other great products on their website at `www.play.com`, P-L-A-Y dot com. Then, drop into your local computer store and see a Snappy. Bring your checkbook. There's no way you'll leave without one.
@@ -1735,7 +1741,7 @@ One sparkler thrown in the air that comes down in the field next door can set of
 [01:54:33] Claudia Marshall:  
 State Agriculture Commissioner Bob Crawford says the fires are a calamity already for many farmers whose fields have been laid to waste. Paper and timber companies are losing big bucks too. Mother Nature isn't helping out much in New Mexico either, where a blaze is threatening the town of Angel Fire near Taos.
 
-[01:54:51] Unknown Speaker 3:  
+[01:54:51] Unknown Speaker 3 (recording):  
 The winds are very definitely against us at this time. We're having a lot of spot fires, and they're just doing the best they can under the windy conditions.
 
 [01:54:57] Claudia Marshall:  
@@ -1747,13 +1753,13 @@ Prosecutors launched their case against Michael Markhasev with the testimony of 
 [01:56:13] Claudia Marshall:  
 Paul McCartney has orchestrated another memorial service for his late wife Linda. This one in New York. Hundreds of fans stood outside in the street for hours.
 
-[01:56:22] Unknown Speaker 4:  
+[01:56:22] Unknown Speaker 4 (recording):  
 Because his music helped me so much and has meant so much over the years. Because I liked Linda a lot and I thought the world of her, and I feel really bad.
 
 [01:56:29] Claudia Marshall:  
 Inside the church was packed with friends and family, and celebrities for a service which featured several of Paul's songs written for Linda. And a single white horse was led down the aisle.
 
-[01:56:40] Unknown Speaker 5:  
+[01:56:40] Unknown Speaker 5 (recording):  
 I was crying before, but I really cried when that horse came in.
 
 [01:56:44] Claudia Marshall:  
@@ -2248,7 +2254,7 @@ Anonymity is very important. I got a perfect example of why anonymity should be 
 [02:22:35] Art Bell:  
 All right, hold on right there, and we'll get to it right after the break, which is right now. This is Coast to Coast AM. The good people have asked me to describe my program. I'm Art Bell, the program is Coast to Coast AM, and I don't have the slightest idea how to do that. It's different every night. It's as the mood strikes, and it's in the night. That's all I can say. Come visit.
 
-[02:28:31] Ross Mitchell:  
+[02:28:31] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages.
 
 [02:29:02] Art Bell:  
@@ -2854,7 +2860,7 @@ This fire has been burning since Friday. With the weather remaining hot and dry,
 [02:55:01] Claudia Marshall:  
 There are fresh concerns about Iraq's ability to launch weapons of mass destruction. The Washington Post says the U.S. Army lab has detected a deadly nerve gas on fragments of Iraqi warheads recovered by U.N. weapons inspectors. This type of chemical is so potent, a few drops can kill a man within minutes. Six children in the Atlanta area are in the hospital suffering from E. coli infections. Four are suffering from life-threatening conditions that affect the kidneys. Two in critical condition. No word yet on how they got sick. The BBC interview with former au pair Louise Woodward is drawing fire from the family of the infant she was convicted of killing. Woodward said the child was always toppling over. The prosecutor who won Woodward's conviction finds that fishy.
 
-[02:55:49] Unknown Speaker 6:  
+[02:55:49] Unknown Speaker 6 (recording):  
 It's a little different, isn't it, from what the defense was at trial? That somehow the baby had an accident, and this just came out of nowhere.
 
 [02:55:56] Claudia Marshall:  
@@ -2866,7 +2872,7 @@ Woodward maintains her innocence and says her shortened sentence was still too m
 [02:56:07] Claudia Marshall:  
 The infant's uncle says Woodward is a liar. The lawyer who is handling the infant civil suit against Ms. Woodward says she's already told her story and was found guilty beyond a reasonable doubt. He is a superstar, but it was a tribute to Paul McCartney's late wife Linda that the big crowds came for another memorial gathering. This one, in a New York City church.
 
-[02:56:27] Unknown Speaker 7:  
+[02:56:27] Unknown Speaker 7 (recording):  
 Many friends and family sit up and, you know, told some stories about Linda, and it was great music and it was very touching and a moving experience.
 
 [02:56:39] Claudia Marshall:  
@@ -3499,8 +3505,8 @@ If you cut your G3 in half, you have two plant holders.
 [03:22:01] Art Bell:  
 All right, God. All right, God. I'm going to be getting email for a hundred years. Hey, by the way, do any of you guys want to give out your email addresses? No. No. sure. Yeah. Really? Okay. We'll do that when we come back. Then we're headed toward the bottom of the hour. Hello. Well, you're being exposed to the real thing anyway. Good morning, everybody. We're talking to some hackers, specifically Disorder, Shipley and Garph. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[03:28:26] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code seven zero two seven twelve twenty two, and you may fax Art at area code seven zero two seven eight four nine nine. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[03:28:26] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:29:04] Art Bell:  
 Once again, here I am. Disorder, Shipley and Garph are my guests. They're hackers, and obviously, that's what we're talking about. We'll get back to it in just a moment, we'll do another 30 minutes. If anybody has questions, and obviously you do because the lines are all lit up, we'll get to you shortly. Are you making too many trips to the bathroom? If so, you're not alone. Millions of men are suffering from enlarged prostate symptoms such as frequent trips to the bathroom and diminished libido. I'd like to tell you about Dr. Michael Teplisky's Super Prostate Formula for an enlarged prostate. Dr. Teplisky is a medical doctor who developed the formula for his own patients. He's used it in his own practice for years, and the results have been astounding. It contains just about every known natural ingredient that's been clinically proven to reduce the size of the prostate, thus relieve symptoms. The Super Prostate Formula, made by Physicians Choice, can definitely help those men suffering from an enlarged prostate. Therefore, I want you to take advantage of the doctor's special offer. Buy two bottles, get a third free. A three-month supply for the price of two. Call toll free 1-800-472-5151. You can't get it in stores. It's guaranteed to work. You get your money back. You've got nothing to lose but those uncomfortable symptoms you're experiencing from your prostate. So, call 1-800-472-5151. That's 1-800-472-5151. Buy two, get one free when you call now. Tell them Art Bell sent you. Well, all right. We're going to just have to hold up on this other thing we were going to do. No, I know. I see what I'll do. I'll just do this instead, and then we'll be square. So everybody, hold tight. We'll get right back to our group. Well, now I've seen it all. You all know I've been raving about the amazing Snappy Video Snapshot from Play Incorporated, and many of you are already using Snappy to get incredible pictures into your PC. Well, look. I've got some great news. The scientists at Play have invented a new version of Snappy. It's called 3.0 Deluxe. It's got some breakthrough new features as well as a graphic studio full of professional software programs for painting, retouching, adding amazing special effects to your video pictures. As a matter of fact, this new Snappy gives you the same stunning still pictures from any camcorder, VCR, or TV. Plus, now the ability to capture moving video clips. It even lets you add audio greetings and narration to your video pictures. And now you get all the software you need to make greeting cards, business presentations, calendars, school reports, even sending your pictures over the internet with a click of a single button. It is incredible. If you own a PC, you simply must have a Snappy. You can get your Snappy Deluxe today at any computer store for just $139.95. And if you already own a Snappy, call Play for upgrade details at 1-888-888-PLAY, P-L-A-Y. See Snappy for yourself and discover the company behind this amazing technology. They're on the web now at `www.play.com`. That's P-L-A-Y dot com. All right, back now to my guest, gentlemen. Welcome back. You're back on the air. And I was asking if anybody wanted to give out their email address. I got one quick no, and then another offer. We're back on the air here, guys. Come back. Come back to the phone. Hello there. Come on. Air time.
@@ -4138,8 +4144,8 @@ A Spanish airliner has been hijacked on a flight from Seville to Barcelona, and 
 [03:58:04] Frank Settipani:  
 Deputy White House Chief of Staff John Podesta is expected to make an appearance today before the Monica Lewinsky grand jury. Podesta played a role in helping Lewinsky land a job. The grand jury wants to know if efforts to find a job for Lewinsky were intended to buy her silence about a sexual relationship with the president. State health officials say half a dozen Georgia children have come down with E. coli bacteria infections in the past week. Four were diagnosed with a life-threatening kidney condition. As a result, E. coli cases are common at this time of the year, but experts say six at once are unusual. A watchdog group says networks aren't doing enough to help parents screen out programs that may be too violent for children to see. A study by the University of Pennsylvania's Annenberg Public Policy Center finds that Spider-Man, Ren and Stimpy, and some other shows aren't getting the new FV rating for shows that feature fantasy violence. Frank Settipani, CBS News.
 
-[04:00:30] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code seven zero two seven twelve twenty two, and you may call Art on the Wildcard Line at area code seven zero two seven twelve ninety five. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[04:00:52] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [04:01:36] Art Bell:  
 It is. Good morning. I get more questions about this song. You know, I'm in love with it. It's Crystal Gayle, and it's called Waiting for the Times to Get Better. Well, I've told you the story of my little Geo Metro, its fate. But I also told you that before it met that fate, I got a huge mileage increase with the Jacobs Ultra Team Ignition System. But I have this feeling that a lot of you out there are thinking, right? Art got that with his Metro, but what that's got, what has that got to do with me? Well, so I'm going to give you some examples. Say you drive a '91 Toyota 4Runner, okay, with the Ultra Team installed, Jacobs guarantees three additional miles per gallon, a significant savings every single time you fill up. Moreover, that same '91 4Runner will gain at least nine horsepower. Now, it's not magic, it's not tricks, it's not smoke and mirrors. It is a patented system that simply ensures you get a clean burn in every single cylinder every time. That's what it does. You can call them up, pick up the phone, tell them what kind of car you've got, what kind of vehicle. It doesn't really matter, make, model, and year, and they will tell you actually guarantee you exactly what their system can do for you. All right. All systems come with a 30-day money-back, unlimited mileage guarantee, less a small 10% restock fee. So call the number. It's 1-800-627-8800. That's 1-800-627-8800. Even if they do vote to abolish the tax code, you think you're out of the woods? Get real. Things could get worse, not better. To keep the devil you know at bay, or even worse, to keep the devil you don't know at bay, you need to do two things. First, put a shield between you and the government in case you get singled out for an audit by the IRS or whatever collection agency the IRS morphs into. And second, take advantage of every possibility throughout the year to reduce your tax burden, with your membership in Tax Resources Incorporated, you get both. But remember, you must sign up now before that dreaded audit notice. Your membership, including year-round tax counseling service, is inexpensive and guaranteed. Just $295 per year with your Art Bell discount. So, call toll-free right now for details at 1-877-STOP-IRS. That's 1-877-STOP-IRS. The office is on duty right now. The call is free. So call tonight. 1-877-S-T-O-P-I-R-S. So you think you've heard it all about UFOs? Well, unless you're a regular reader of UFO magazine, you haven't. For 12 years, UFO magazine has been the absolute definitive, up-to-date leader on UFOs and related topics. They even have a brand new feature concerning Hollywood's treatment of the UFO phenomenon. Readers get facts, analysis, and discussion. This is a great publication with 64 exciting color pages every month. You're going to love it, but you don't have to take my word for it, because right now you can get two risk-free issues just to try it out. Here's how it works: call right now and mention my name, Art Bell, and they'll send you 14 issues for the regular price of 12, just $24.95. So, examine the first two issues very carefully. If you don't agree with me that UFO magazine is an absolute necessity for anyone interested in the field. Simply cancel your subscription anytime during the first two months and get all your money back. We bet you won't though. How can you pass it up? Two free issues, two months to decide, and no risk. Just call 1-888-UFO magazine. That's 1-888-836-6242. Operators are on duty right now. Call for this special offer. Here's that number again. Have your credit card ready and call 1-888-UFO magazine. All right, now to a final hour of open lines. Anything you want to talk about is fair game. Now we were talking earlier. I just want to make one comment here about why people fear hackers. The last three hours is a pretty good example of why. If you were listening carefully, and you were listening when I asked them what they could do and what could be done, if you're a computer user, and that doesn't make you fearful, then you just weren't listening. That's all I've got to say. West of the Rockies, you're on the air. Hello, Mr. Caller.
@@ -4616,12 +4622,24 @@ Yeah.
 And I wanted to know like if you had contact information.
 
 [04:35:34] Art Bell:  
-Well, I'm getting it. If you listen to the program, they said there are there is a specific group doing exactly that. And I don't want to. Obviously, I don't want to reveal any more on the air. I'm not going to. And they weren't about to tell me either. But I will be in contact. I'm sure with this group. And we'll go from there. First time caller line. You're on the air. Hi. Hello. Yes. Yeah.
+Well, I'm getting it. If you listen to the program, they said there are there is a specific group doing exactly that. And I don't want to. Obviously, I don't want to reveal any more on the air. I'm not going to. And they weren't about to tell me either. But I will be in contact. I'm sure with this group. And we'll go from there. First time caller line. You're on the air. Hi.
+
+[04:36:00] Caller 45:  
+Hello?
+
+[04:36:01] Art Bell:  
+Hello?
+
+[04:36:02] Caller 45:  
+Art Bell?
+
+[04:36:02] Art Bell:  
+Yes.
 
 [04:36:03] Caller 45:  
-I wanted to expose the problem that we're having here in Reno, Nevada, at the district attorney's office.
+Yeah. I wanted to expose the problem that we're having here in Reno, Nevada, at the district attorney's office.
 
-[04:36:10] Art Bell:  
+[04:36:10] Unknown Speaker 8 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [04:36:16] Caller 45:  
@@ -4631,13 +4649,25 @@ Get the money.
 No. Listen. You're making an allegation that. No. No. Well, you may know it to be a fact, but I don't know it to be a fact.
 
 [04:36:25] Caller 45:  
-Well,
+Well, I know, I think...
 
 [04:36:25] Art Bell:  
-And if you, before, hold it. Before I'm going to let you say anything, you might as well know right now on the air and make that kind of allegation. I'm going to require that you support it by sending me some proof.
+And if you, if you, before... Hold it, hold it.
+
+[04:36:27] Caller 45:  
+Yeah.
+
+[04:36:28] Art Bell:  
+Before I'm going to let you say anything, you might as well know right now on the air and make that kind of allegation. I'm going to require that you support it by sending me some proof.
 
 [04:36:36] Caller 45:  
-Proof. Yep. Okay. I'll try to do that. Sure.
+Proof?
+
+[04:36:36] Art Bell:  
+Yep.
+
+[04:36:37] Caller 45:  
+Okay. I'll try to do that. Sure.
 
 [04:36:38] Art Bell:  
 All right. I'll look for it in the mail or email or however you want to send it. And then I'd be more than willing to look into that sort of thing, but to make an unsubstantiated charge of that sort is not responsible to do on the public airwaves. Wildcard line, you're on the air. Hi.

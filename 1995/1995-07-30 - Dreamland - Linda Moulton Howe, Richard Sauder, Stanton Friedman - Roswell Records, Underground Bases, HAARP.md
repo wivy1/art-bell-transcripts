@@ -339,16 +339,19 @@ I took a research methods seminar at the University of Florida when I was doing 
 I mean, there simply is no question about it. Going back, it seems as far as 1947. I don't for one second buy this whole Roswell business. I mean, I think it is an insult for them to come out and say, "Well, no, the story essentially sticks- the balloon story- well, because these permanent, not to be destroyed records covering two full-"
 
 [00:44:13] Richard Sauder:  
-Benjamin Franklin, after the after the convention that wrote the United States Constitution adjourned, he came out and there was a woman, if I remember the story correctly, who asked him and some of the other delegates how it went, and he said something to the effect of, "Well, madam, we've just given you a republic, if you can keep it." Well,
+Benjamin Franklin, after the after the convention that wrote the United States Constitution adjourned, he came out and there was a woman, if I remember the story correctly, who asked him and some of the other delegates how it went, and he said something to the effect of, "Well, madam, we've just given you a republic, if you can keep it."
 
-[00:44:38] Art Bell:  
-That's right, and, and so that is correct.
-
-[00:44:40] Unknown Speaker 2:  
-Government.
+[00:44:36] Art Bell:  
+Mm. Well, that's right, and, and so that is correct. Governments...
 
 [00:44:41] Richard Sauder:  
-So one of the things I address in my book in the first few pages, by the way, is from the standpoint of the extreme secrecy. And I might remind the audience that researching this book was not easy. I hope it's easy to read. That was my intent. The work behind it was by no means always so easy.
+So one of the things I address in my book
+
+[00:44:42] Art Bell:  
+Governments lie.
+
+[00:44:43] Richard Sauder:  
+In the first few pages, by the way, is from the standpoint of the extreme secrecy. And I might remind the audience that researching this book was not easy. I hope it's easy to read. That was my intent. The work behind it was by no means always so easy.
 
 But one of the things I say is this type of secrecy, especially coming from the military, in the case of Roswell, in the case of the underground installations, which are very real, by the way, which are all over the country, does not inspire confidence. And in fact, I know from my studies in Latin American politics that it is just this climate of secrecy and official arrogance which is often associated with a trend towards military rule.
 
@@ -438,10 +441,19 @@ Oh, I can now divulge the absolute truth of this. In my previous previous lifeti
 I see.
 
 [00:53:23] Richard Sauder:  
-I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a small child at the time, also, or not born. Yes, yes, yes. I think she's about my age. I'm 40 years old.
+I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a small child at the time, also, or not born.
 
-[00:53:34] Unknown Speaker 3:  
-Huh.
+[00:53:30] Art Bell:  
+Yes, yes, yes.
+
+[00:53:31] Richard Sauder:  
+I think she's about my age. I'm 40 years old.
+
+[00:53:34] Art Bell:  
+Uh-huh.
+
+[00:53:35] Richard Sauder:  
+You know...
 
 [00:53:35] Art Bell:  
 And to even propose that records in 1947 were destroyed by somebody for future profit of something that had not yet even begun to germinate an interest in UFOs is also preposterous.
@@ -896,13 +908,34 @@ Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one
 [01:24:02] Art Bell:  
 All right, that will bring us to another subject. But again, I want to lay on the phones heavily.
 
-East of the Rockies, you're on the air with Dr. Sauder. Hi, call us toll-free at 1-800-618-8255. Hold it, hold it. We're going to have to start all over again. We have one fixed, fast rule, Owen, and it is that we don't allow you to give your last name on the air. So let's begin again, and just say this is Owen from Warren, Minnesota.
+East of the Rockies, you're on the air with Dr. Sauder. Hi.
+
+[01:24:10] Unknown Speaker 2 (recording):  
+Call us toll-free at 1-800-618-8255.
+
+[01:24:16] Art Bell:  
+Hold it, hold it. We're going to have to start all over again. We have one fixed, fast rule, Owen, and it is that we don't allow you to give your last name on the air. So let's begin again, and just say this is Owen from where in Minnesota?
 
 [01:24:29] Caller 5 (Owen):  
-Oh, my, it's my middle name, so don't worry about it. All right, from Princeton, Minnesota. I'm a county miscue, the best darn radio talk show host in the Twin Cities. Yeah. Okay. I want to know about if the Navy's involved in this. There must be a series of underwater lakes and streams. Is that true?
+Oh, Marshall's my middle name, so don't worry about it.
+
+[01:24:32] Art Bell:  
+All right.
+
+[01:24:33] Caller 5 (Owen):  
+From Princeton, Minnesota, home of Tommy Mischke, the best darn radio talk show host in the Twin Cities.
+
+[01:24:38] Art Bell:  
+There you are.
+
+[01:24:39] Caller 5 (Owen):  
+Okay. I want to know about if the Navy's involved in this. There must be a series of underwater lakes and streams. Is that true?
+
+[01:24:50] Richard Sauder:  
+A series of underwater lakes and streams?
 
 [01:24:52] Art Bell:  
-A series of underwater lakes and streams. Of course there is. I- I live in the desert. If it wasn't for underground water, sir, I- I couldn't live here.
+Of course there is. I- I live in the desert. If it wasn't for underground water, sir, I- I couldn't live here.
 
 [01:24:57] Caller 5 (Owen):  
 Well, I mean, I'm serious. Is it as diverse as it sounds? I mean, is it?
@@ -998,13 +1031,13 @@ Oh, I'm not going to. I'm not going to use that cop out. I. All right, stay righ
 
 Okay, break here at the bottom of the hour. This is Dreamland, a program-
 
-[01:36:03] Unknown Speaker 4:  
+[01:36:03] Unknown Speaker 3:  
 Is
 
-[01:36:10] Unknown Speaker 5:  
+[01:36:10] Unknown Speaker 4:  
 George Gordon,
 
-[01:36:26] Unknown Speaker 6:  
+[01:36:26] Unknown Speaker 5:  
 George Whiting,
 
 [01:38:47] Unknown Speaker 1 (recording):  
@@ -1013,7 +1046,7 @@ This is Talk 102.
 [01:40:21] Art Bell (recording):  
 Talk radio with all the rough edges gone is kind of like eating all your food without spice. It is filling, but it's awfully bland. This is Art Bell, host of Coast to Coast AM, where we don't screen calls, so it gets pretty spicy. It's live talk in the early morning hours. Actually, the middle of the night, right here on Talk 102, Central Illinois Talk Radio, every Tuesday through Saturday morning, beginning at 3 a.m.
 
-[01:40:48] Unknown Speaker 5 (recording):  
+[01:40:48] Unknown Speaker 4 (recording):  
 Coast to Coast AM, here on Talk One Hundred Two.
 
 [01:42:03] Art Bell:  

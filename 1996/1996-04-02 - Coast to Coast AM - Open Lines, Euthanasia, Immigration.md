@@ -246,7 +246,13 @@ I? Kumi. Anything else?
 Ah. Yeah, Jerry. Could you call me later?
 
 [00:32:43] Art Bell:  
-Yes. Yes. There you are. That's the message. Could you call me later? All the way from a prefecture whose name I did not quite get. Kumi. Ha ha ha ha ha ha. Oh, I can see this is going to be fun. This is going to be fun. West of the Rockies, you're on the air. Hello.
+Yes.
+
+[00:32:44] Caller 2 (Kumi):  
+Okay.
+
+[00:32:44] Art Bell:  
+Yes. There you are. That's the message. Could you call me later? All the way from a prefecture whose name I did not quite get. Kumi. Ha ha ha ha ha ha. Oh, I can see this is going to be fun. This is going to be fun. West of the Rockies, you're on the air. Hello.
 
 [00:33:05] Caller 3:  
 Yeah, I have a question on the man from NASA's Richard.
