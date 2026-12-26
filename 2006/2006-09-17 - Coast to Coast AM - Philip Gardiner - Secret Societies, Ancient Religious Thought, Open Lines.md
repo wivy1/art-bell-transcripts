@@ -1303,7 +1303,7 @@ Hey, Art. How's it going?
 Very well, sir. Welcome.
 
 [02:12:00] Caller 15:  
-Very, very good. Now, my experience - I had an experience a couple weeks ago. It wasn't out of body experience, but I don't know how to exactly explain it. Maybe it was a devil or an evil spirit that I saw. But I was sleeping in bed with my girlfriend, and all of a sudden, I had this feeling where I couldn't breathe. And I opened my eyes, and I was being choked. But I felt like I was being choked, and there was a woman in my room, like physically choking me, sitting on my chest, and I couldn't breathe. And I didn't know what to do. And I and this experience, Art, seriously, it's been about a week and a half, almost two weeks now, since the experience, and I can't sleep at night. I don't know what to do.
+Very, very good. Now, my experience - I had an experience a couple weeks ago. It wasn't an out of body experience, but I don't know how to exactly explain it. Maybe it was a devil or an evil spirit that I saw. But I was sleeping in bed with my girlfriend, and all of a sudden, I had this feeling where I couldn't breathe. And I opened my eyes, and I was being choked. But I felt like I was being choked, and there was a woman in my room, like physically choking me, sitting on my chest, and I couldn't breathe. And I didn't know what to do. And I and this experience, Art, seriously, it's been about a week and a half, almost two weeks now, since the experience, and I can't sleep at night. I don't know what to do.
 
 [02:12:50] Art Bell:  
 Well, what happened? I mean, obviously, your girlfriend was there while this choking thing was going on. Did she wake up and notice?

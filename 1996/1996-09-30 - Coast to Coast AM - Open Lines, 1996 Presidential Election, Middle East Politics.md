@@ -343,22 +343,34 @@ Yeah, and ain't working on anything too good at work, you know. Anyway, a couple
 Remember that?
 
 [00:36:46] Art Bell:  
-Yeah, I do vaguely. Yes, sir. I
+Yeah, I do vaguely. Yes, uh-huh.
 
 [00:36:47] Caller 6 (Nick):  
-Just wondered if you ever got any follow-up on that.
+I just wondered if you ever got any follow-up on that.
 
 [00:36:50] Art Bell:  
 None, as far as I know, he's still rotting in jail.
 
 [00:36:52] Caller 6 (Nick):  
-Still rotting in jail. Okay. And what's the latest on Mad Man Marcum? You heard any more? I should be getting around with time.
+Still rotting in jail.
+
+[00:36:53] Art Bell:  
+Yeah.
+
+[00:36:54] Caller 6 (Nick):  
+Okay. And what's the latest on Mad Man Marcum? You heard any more? I should be getting around with time.
 
 [00:36:58] Art Bell:  
-Oh yes, I no. I talked to him about four or five days ago. Oh, okay. I missed
+Oh yes, I no. I talked to him about four or five days ago.
+
+[00:37:04] Caller 6 (Nick):  
+Oh, okay.
+
+[00:37:04] Art Bell:  
+And-
 
 [00:37:05] Caller 6 (Nick):  
-That one.
+I might have missed that one.
 
 [00:37:05] Art Bell:  
 Yes, uh huh. And the deal is, he's still about a month away, but he's got the assistance of a large automobile company. That's all he would tell me. A big concern that is doing some manufacturing for him, and he's got the whole thing in a warehouse, and it's going to be built to spec by people who know what they're doing. So he's got some big money help, right? And that's where that's where it's at. About a month away.

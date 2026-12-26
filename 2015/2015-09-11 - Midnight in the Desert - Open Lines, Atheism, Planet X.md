@@ -1866,40 +1866,49 @@ You remember, but you know,
 [01:27:58] Art Bell:  
 I remember, but it's not as you remember. Not about things coming into our solar system, although we did speak of that many times. No, Father Martin confided in me about things involving the third secret, and I don't discuss those because they were given to me in confidence, and what he said to the public, I think, was sufficient, and that was whatever you think it is going to be. It is going to be much worse than that. The worst thing you can imagine that could happen to the planet, it's going to be worse than that. And he gave me some knowledge that goes beyond that, which I'm not going to discuss because it was given to me in confidence. So there you have it, Manila Thrilla. Hi.
 
-[01:28:58] Caller 23 (His Holiness Junior):  
-Let's call me His Holiness Junior tonight.
+[01:28:58] Caller 23 (His Holy Eminence Junior):  
+Let's call me His Holy Eminence Junior tonight.
 
 [01:29:02] Art Bell:  
-Oh, His Holiness Junior, really?
+Oh, His Holy Eminence Junior, really?
 
-[01:29:04] Caller 23 (His Holiness Junior):  
+[01:29:04] Caller 23 (His Holy Eminence Junior):  
 Yes, because I am just dying to debate this so-called atheist.
 
 [01:29:08] Art Bell:  
 So called. All right, boy, you're going to get your wish. All right, here comes.
 
-[01:29:13] Caller 23 (His Holiness Junior):  
-Thank you.
+[01:29:13] Caller 23 (His Holy Eminence Junior):  
+Thank you, Art. Thank you.
 
 [01:29:14] Art Bell:  
-You're very welcome, Nathan. I believe it is my. No, Matt. Matt. I'm sorry.
+You're very welcome. Nathan, I believe it is my- Oh, no, Matt.
 
-[01:29:20] Caller 23 (His Holiness Junior):  
+[01:29:18] Caller 15 (Matt):  
+No, I'm Matt.
+
+[01:29:18] Art Bell:  
+Matt. I'm sorry.
+
+[01:29:19] Caller 15 (Matt):  
+I'm Matt.
+
+[01:29:19] Art Bell:  
+Matt.
+
+[01:29:20] Caller 23 (His Holy Eminence Junior):  
 Hi, Nathan. How you doing tonight?
 
 [01:29:21] Art Bell:  
 No, Matt. Matt. Matt.
 
-[01:29:23] Caller 23 (His Holiness Junior):  
+[01:29:23] Caller 23 (His Holy Eminence Junior):  
 Matt. Nathan. It doesn't really matter.
 
-[01:29:27] Art Bell:  
-Go on. Who do you want to start first?
+[01:29:27] Caller 15 (Matt):  
+Go on. Who do you want to start first? I think, as an atheist, I should be on like the defense side first, right? You should take the offensive kind of argument.
 
-[01:29:30] Caller 15 (Matt):  
-I think, as an atheist, I should be on like the defense side first, right? You should take the offensive.
-
-[01:29:36] Caller 23 (His Holiness Junior):  
+[01:29:36] Caller 23 (His Holy Eminence Junior):  
 No, sir. I feel on the defense.
 
 [01:29:37] Art Bell:  
@@ -1908,7 +1917,7 @@ I don't care. You guys go at it the way you want to go.
 [01:29:40] Caller 15 (Matt):  
 Well, where do you want to? Where do you want to take this? Do you want to take it from an intellectual level, or
 
-[01:29:44] Caller 23 (His Holiness Junior):  
+[01:29:44] Caller 23 (His Holy Eminence Junior):  
 Go for it, Nathan?
 
 [01:29:46] Art Bell:  
@@ -1917,13 +1926,13 @@ Nathan, stop it.
 [01:29:47] Art Bell:  
 Matt. Matt. His name is Matt.
 
-[01:29:49] Caller 23 (His Holiness Junior):  
+[01:29:49] Caller 23 (His Holy Eminence Junior):  
 Oh, exactly. Matt.
 
 [01:29:52] Caller 15 (Matt):  
 Where do you want to take this? Do you want to take it to a level that we can say that the same story of Jesus Christ was told by Horus, Mithra, Krishna, and a lot of other pagan gods, and maybe that's all based on Egyptian, ancient Egyptian allegory, where you can actually talk about constellations in the sky, or what else you want to talk about? What part of actually, what foolish religion are you a part of, Mike?
 
-[01:30:20] Caller 23 (His Holiness Junior):  
+[01:30:20] Caller 23 (His Holy Eminence Junior):  
 What did you call me,
 
 [01:30:21] Art Bell:  
@@ -1944,40 +1953,40 @@ Vanilla?
 [01:30:29] Art Bell:  
 Come on now, there is no need for personal stuff here. You know his name is Matt.
 
-[01:30:32] Caller 23 (His Holiness Junior):  
+[01:30:32] Caller 23 (His Holy Eminence Junior):  
 There is, Art. There is. This is serious. This is serious. This man is taking the concept of our great Lord frivolously, and he's going to pay for it dearly.
 
 [01:30:42] Caller 15 (Matt):  
 But go on. I want to know what what what religion are you a part of? Are you one of these wave kind of people?
 
-[01:30:47] Caller 23 (His Holiness Junior):  
+[01:30:47] Caller 23 (His Holy Eminence Junior):  
 What religion are you not a part of, Matt?
 
-[01:30:50] Caller 23 (His Holiness Junior):  
+[01:30:50] Caller 23 (His Holy Eminence Junior):  
 What religion are you not a part of?
 
 [01:30:53] Caller 15 (Matt):  
 All of them. I'm an atheist. I'm a part of society that actually has a collective brain in this whole ordeal.
 
-[01:31:01] Caller 23 (His Holiness Junior):  
+[01:31:01] Caller 23 (His Holy Eminence Junior):  
 Okay, I have a question for you.
 
 [01:31:01] Caller 15 (Matt):  
 I'm a rational person.
 
-[01:31:02] Caller 23 (His Holiness Junior):  
+[01:31:02] Caller 23 (His Holy Eminence Junior):  
 Okay, so you don't believe in the devil or God?
 
 [01:31:06] Caller 15 (Matt):  
 No, that's ridiculous.
 
-[01:31:07] Caller 23 (His Holiness Junior):  
+[01:31:07] Caller 23 (His Holy Eminence Junior):  
 What is your Twitter name, Matt?
 
 [01:31:10] Caller 15 (Matt):  
 Well, I mean,
 
-[01:31:11] Caller 23 (His Holiness Junior):  
+[01:31:11] Caller 23 (His Holy Eminence Junior):  
 What is your Twitter name, sir?
 
 [01:31:13] Art Bell:  
@@ -1986,7 +1995,7 @@ What difference does it make?
 [01:31:14] Caller 15 (Matt):  
 Hold on, Art. Hold on.
 
-[01:31:15] Caller 23 (His Holiness Junior):  
+[01:31:15] Caller 23 (His Holy Eminence Junior):  
 I believe this man is an agent of the dark side.
 
 [01:31:18] Art Bell:  
@@ -1995,25 +2004,25 @@ Well, he may be.
 [01:31:19] Caller 15 (Matt):  
 I even said that my name on Twitter was Devil Britson because I grew up in Iowa and-
 
-[01:31:24] Caller 23 (His Holiness Junior):  
+[01:31:24] Caller 23 (His Holy Eminence Junior):  
 So if you don't believe in it, why don't you just call yourself Jesus?
 
 [01:31:27] Caller 15 (Matt):  
 They don't have a lot of atheists there.
 
-[01:31:28] Caller 23 (His Holiness Junior):  
+[01:31:28] Caller 23 (His Holy Eminence Junior):  
 Call yourself Jesus.
 
 [01:31:30] Caller 15 (Matt):  
 Well, what's the point?
 
-[01:31:31] Caller 23 (His Holiness Junior):  
+[01:31:31] Caller 23 (His Holy Eminence Junior):  
 If it doesn't matter, call yourself Jesus.
 
 [01:31:33] Caller 15 (Matt):  
 Why do I want to be Jesus?
 
-[01:31:35] Caller 23 (His Holiness Junior):  
+[01:31:35] Caller 23 (His Holy Eminence Junior):  
 Why do you want to be the devil?
 
 [01:31:36] Caller 15 (Matt):  
@@ -2022,13 +2031,13 @@ The devil has a way better story and way better soundtrack.
 [01:31:39] Art Bell:  
 Come on, he can be anybody he wants to be,
 
-[01:31:41] Caller 23 (His Holiness Junior):  
+[01:31:41] Caller 23 (His Holy Eminence Junior):  
 And that's what I'm saying.
 
 [01:31:41] Caller 15 (Matt):  
 Yeah, come on. Let's have an actual debate.
 
-[01:31:42] Caller 23 (His Holiness Junior):  
+[01:31:42] Caller 23 (His Holy Eminence Junior):  
 So why the devil?
 
 [01:31:43] Caller 15 (Matt):  
@@ -2040,25 +2049,25 @@ Yeah, exactly.
 [01:31:45] Caller 15 (Matt):  
 What religion are you a part of?
 
-[01:31:46] Caller 23 (His Holiness Junior):  
+[01:31:46] Caller 23 (His Holy Eminence Junior):  
 You are asking me to name my God, but you will not take a stance on your God or lack of God.
 
 [01:31:53] Caller 15 (Matt):  
 I don't have a God.
 
-[01:31:53] Caller 23 (His Holiness Junior):  
+[01:31:53] Caller 23 (His Holy Eminence Junior):  
 I would say, sir, that you have a God in the midst of the devil.
 
 [01:31:56] Art Bell:  
 Yeah, I mean, come on, he doesn't have a God. He's an atheist.
 
-[01:32:00] Caller 23 (His Holiness Junior):  
+[01:32:00] Caller 23 (His Holy Eminence Junior):  
 By the name devil, please.
 
 [01:32:03] Caller 15 (Matt):  
 Yeah, it's a it's a nickname.
 
-[01:32:05] Caller 23 (His Holiness Junior):  
+[01:32:05] Caller 23 (His Holy Eminence Junior):  
 You're a believer, please, Art. Do not get on this man's side.
 
 [01:32:09] Art Bell:  
@@ -2067,67 +2076,67 @@ I'm not on anybody's side. I'm waiting for you to take up your side.
 [01:32:12] Caller 15 (Matt):  
 I'm waiting to hear what what is your religion? What is your belief? Let's have a discussion about that.
 
-[01:32:16] Caller 23 (His Holiness Junior):  
+[01:32:16] Caller 23 (His Holy Eminence Junior):  
 We do not put a name on our Creator. It is the God of love, the God of light. It is not the God of darkness. It is not Satan. It is not the devil.
 
 [01:32:27] Caller 15 (Matt):  
 Hey, where was your love that we really needed when John F. Kennedy was assassinated? Where was that? If that can go ahead and move mountains and whatnot,
 
-[01:32:35] Caller 23 (His Holiness Junior):  
+[01:32:35] Caller 23 (His Holy Eminence Junior):  
 Sir. Being an atheist, you believe in materialism. What
 
 [01:32:39] Caller 15 (Matt):  
 If really any of that?
 
-[01:32:41] Caller 23 (His Holiness Junior):  
+[01:32:41] Caller 23 (His Holy Eminence Junior):  
 It's natural as life.
 
 [01:32:42] Caller 15 (Matt):  
 I never said I was a materialistic person. I'm actually a very giving person. Think you can be a nice person and do good things, and you don't have to go ahead and tout because Jesus told me so. I think that just
 
-[01:32:55] Caller 23 (His Holiness Junior):  
+[01:32:55] Caller 23 (His Holy Eminence Junior):  
 You're the person using names and labels, sir.
 
 [01:32:58] Caller 15 (Matt):  
 Well, I just want to know what is your label? What is your religion you follow? Because this
 
-[01:33:02] Caller 23 (His Holiness Junior):  
+[01:33:02] Caller 23 (His Holy Eminence Junior):  
 Church united universal.
 
 [01:33:04] Caller 15 (Matt):  
 Oh, okay. Well, what do you essentially believe in then?
 
-[01:33:06] Caller 23 (His Holiness Junior):  
+[01:33:06] Caller 23 (His Holy Eminence Junior):  
 None of the darkness, sir.
 
 [01:33:09] Caller 15 (Matt):  
 None of the darkness. Are you a firm believer in Jesus Christ, sir?
 
-[01:33:13] Caller 23 (His Holiness Junior):  
+[01:33:13] Caller 23 (His Holy Eminence Junior):  
 I do not put labels on my higher power.
 
 [01:33:17] Caller 15 (Matt):  
 So, what are you one of those new wave kooks?
 
-[01:33:20] Caller 23 (His Holiness Junior):  
+[01:33:20] Caller 23 (His Holy Eminence Junior):  
 Yes, I'm a new wave kook. Yes.
 
 [01:33:22] Caller 15 (Matt):  
 Okay.
 
-[01:33:22] Caller 23 (His Holiness Junior):  
+[01:33:22] Caller 23 (His Holy Eminence Junior):  
 Yes, and what are you, sir?
 
 [01:33:24] Caller 15 (Matt):  
 I'm a rationalist, and I don't have to believe that.
 
-[01:33:26] Caller 23 (His Holiness Junior):  
+[01:33:26] Caller 23 (His Holy Eminence Junior):  
 You're a rationalist, which is a materialist, sir. Do you believe that there's a spiritual side to life? Do you believe in ESP? Do you believe in in dreams?
 
 [01:33:35] Caller 15 (Matt):  
 No, I believe in ESPN. Yeah, I think it's 24 hours a day, more reliable.
 
-[01:33:40] Caller 23 (His Holiness Junior):  
+[01:33:40] Caller 23 (His Holy Eminence Junior):  
 Did you say just darkness, sir?
 
 [01:33:41] Art Bell:  
@@ -2136,19 +2145,19 @@ I think he just said he believes. I think he just said he believes in ESPN.
 [01:33:47] Caller 15 (Matt):  
 I do. It's 24 hours, and it's great. It gives you all kinds of information more than what any kind of book would give you.
 
-[01:33:52] Caller 23 (His Holiness Junior):  
+[01:33:52] Caller 23 (His Holy Eminence Junior):  
 This man is a materialist.
 
 [01:33:55] Caller 15 (Matt):  
 Nah, no, not really. I mean, I can go with or without it. I mean,
 
-[01:33:59] Caller 23 (His Holiness Junior):  
+[01:33:59] Caller 23 (His Holy Eminence Junior):  
 Sir, you're acting as if you're God. Everything I say, you poo-poo.
 
 [01:34:04] Caller 15 (Matt):  
 So I,
 
-[01:34:04] Caller 23 (His Holiness Junior):  
+[01:34:04] Caller 23 (His Holy Eminence Junior):  
 If you do not believe in God, please do not act like God.
 
 [01:34:07] Art Bell:  
@@ -2157,7 +2166,7 @@ All right.
 [01:34:08] Caller 15 (Matt):  
 I think Thrilla, we're not really getting anywhere because you're not really giving me anything to debate. You're just.
 
-[01:34:15] Caller 23 (His Holiness Junior):  
+[01:34:15] Caller 23 (His Holy Eminence Junior):  
 What would you like?
 
 [01:34:16] Art Bell:  

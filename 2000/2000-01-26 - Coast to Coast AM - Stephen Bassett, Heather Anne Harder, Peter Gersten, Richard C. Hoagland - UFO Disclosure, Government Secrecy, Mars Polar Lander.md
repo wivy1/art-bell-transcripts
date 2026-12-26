@@ -1651,7 +1651,13 @@ Another weak signal of the same type?
 Yep. And that it appeared to be muffled like it was from underground. Now this guy is not a technical guy.
 
 [02:23:06] Art Bell:  
-Well, RF, now, see I've got a problem that RF signals you would not be able to if that thing was in the ground a little bit. yep. And there was some RF getting out enough so they could hear it here on Earth. You would not hear Richard a muffled sound. In other words, you would hear a weak sound. There would be nothing about that sound that would tell you, yeah, I've got 2 inches of dirt above.
+Well, RF, now, see I've got a problem that RF signals you would not be able to if that thing was in the ground a little bit,
+
+[02:23:15] Richard C. Hoagland:  
+Yep.
+
+[02:23:15] Art Bell:  
+And there was some RF getting out enough so they could hear it here on Earth. You would not hear Richard a muffled sound. In other words, you would hear a weak sound. There would be nothing about that sound that would tell you, yeah, I've got 2 inches of dirt above.
 
 [02:23:29] Richard C. Hoagland:  
 No, no, no, no, no, no. You're taking me too literally. The guy I'm talking to is relaying information from the technical people. He is not a technical person.

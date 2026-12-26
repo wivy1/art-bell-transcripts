@@ -1901,7 +1901,19 @@ Well, she was telling me what the story was.
 Gotcha. All right.
 
 [01:41:07] Caller 6 (Cat):  
-She apparently was attempting to deal with it, and apparently, well, hey, the other one was messing with my particular flock, and they were doing good work up until she showed up. So I got angry.
+She apparently was attempting to deal with it, and apparently, well, hey.
+
+[01:41:14] Art Bell:  
+She was-
+
+[01:41:14] Caller 6 (Cat):  
+The other one was messing with my particular flock, and they were doing good work up until she showed up.
+
+[01:41:19] Art Bell:  
+Your flock.
+
+[01:41:19] Caller 6 (Cat):  
+So I got angry.
 
 [01:41:20] Art Bell:  
 You keep calling them your flock. Well, so she was virtually feeding on your flock.

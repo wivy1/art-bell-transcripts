@@ -601,13 +601,13 @@ Not. Hopefully not. No. the first time you ever try something like that, it can 
 Right.
 
 [00:30:14] Beverly Jaegers:  
-And if you've ever been around a deadly accident like that, then you might have some idea. The media shields us from that. Yes,
+And if you've ever been around a deadly accident like that, then you might have some idea. The media shields us from that. But-
 
 [00:30:25] Art Bell:  
-I know.
+Yes, I know.
 
 [00:30:26] Beverly Jaegers:  
-When you can see something like that, you don't want yourself to be a part of it. It isn't important to feel the pain. And the kind of thing that we're usually called in on is homicides. So almost all of our work in that area is a traumatic in the extreme.
+When you can see something like that, you don't want yourself to be a part of it. It isn't important to feel the pain. And the kind of thing that we're usually called in on is unsolved homicides. So almost all of our work in that area is a traumatic in the extreme.
 
 [00:30:47] Art Bell:  
 Yeah, I mean, you said, did did you say you were a cop once?

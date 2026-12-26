@@ -1666,7 +1666,55 @@ Hello, gentlemen. How are you tonight?
 Fine.
 
 [02:25:59] Caller 16 (Roy):  
-My name is Roy. I'm from Orange County, California. Yes, sir. And when I first heard you, Art, describe what you had seen in your area, it just floored me because I mean, my heart started pounding because it's been four years I've been living with this, and I've seen this object that you're talking about. The triangle. Exactly. Yes. And I was leaving my facility. I'm a systems engineer, and I was leaving. It was around 11 o'clock at night. As I was walking out to my vehicle, I had turned. I was putting the key in there, and I looked over the top of the facility itself, and I saw the object moving slowly over the top of the facility. Triangular shaped, very large, quiet, did not make any sound. Right. And it was moving slowly over the top. I was stunned. I didn't know what to think at the time, and I could just sit there in disbelief. And I'm looking, and I blink my eyes, and I just knew it was there. I got into my vehicle as it was moving over the back of the facility. I opened up my sunroof on my Jeep so I could look out through the top of it as I was moving behind the building. I was watching my direction in my on my computer over the top of the just on the ceiling, and it was viewing northeast. I was watching it through the sunroof as it was moving over the back, and then this thing disappeared like a snap of the fingers, fast. And we have surveillance cameras at the facility, and I'm thinking, wow, you know, maybe something got caught. We've nailed it on tape. Yes. Yes. So I didn't say anything that evening, but the next day I went in and I talked to our security team because I work at a high tech facility. Right. And we have lots of surveillance equipment. They told me that the surveillance equipment was not working that night. Okay. That and that's the only answer I got. I didn't tell them I saw anything, and I stayed quiet about the whole thing. A matter of fact, until just now.
+My name is Roy. I'm from Orange County, California.
+
+[02:26:02] Art Bell:  
+Yes, sir.
+
+[02:26:03] Caller 16 (Roy):  
+And when I first heard you, Art, describe what you had seen in your area, it just floored me because I mean, my heart started pounding because it's been four years I've been living with this, and I've seen this object that you're talking about.
+
+[02:26:19] Art Bell:  
+The triangle.
+
+[02:26:20] Caller 16 (Roy):  
+Exactly.
+
+[02:26:21] Art Bell:  
+Yes.
+
+[02:26:22] Caller 16 (Roy):  
+And I was leaving my facility. I'm a systems engineer, and I was leaving. It was around 11 o'clock at night. As I was walking out to my vehicle, I had turned. I was putting the key in there, and I looked over the top of the facility itself, and I saw the object moving slowly over the top of the facility. Triangular shaped, very large,
+
+[02:26:45] Art Bell:  
+Mm-hmm.
+
+[02:26:45] Caller 16 (Roy):  
+Quiet,
+
+[02:26:46] Art Bell:  
+Mm-hmm.
+
+[02:26:46] Caller 16 (Roy):  
+Did not make any sound.
+
+[02:26:48] Art Bell:  
+That's right.
+
+[02:26:49] Caller 16 (Roy):  
+And it was moving slowly over the top. I was stunned. I didn't know what to think at the time, and I could just sit there in disbelief. And I'm looking, and I blink my eyes, and I just knew it was there. I got into my vehicle as it was moving over the back of the facility. I opened up my sunroof on my Jeep so I could look out through the top of it as I was moving behind the building. I was watching my direction in my on my computer over the top of the just on the ceiling, and it was viewing northeast. I was watching it through the sunroof as it was moving over the back, and then this thing disappeared like a snap of the fingers, fast. And we have surveillance cameras at the facility, and I'm thinking, wow, you know, maybe something got caught.
+
+[02:27:45] Art Bell:  
+We've nailed it on tape. Yes.
+
+[02:27:47] Caller 16 (Roy):  
+Yes. So I didn't say anything that evening, but the next day I went in and I talked to our security team because I work at a high tech facility.
+
+[02:27:57] Art Bell:  
+Right.
+
+[02:27:57] Caller 16 (Roy):  
+And we have lots of surveillance equipment. They told me that the surveillance equipment was not working that night. Okay. That and that's the only answer I got. I didn't tell them I saw anything, and I stayed quiet about the whole thing. A matter of fact, until just now.
 
 [02:28:15] Art Bell:  
 Probably a wise decision.

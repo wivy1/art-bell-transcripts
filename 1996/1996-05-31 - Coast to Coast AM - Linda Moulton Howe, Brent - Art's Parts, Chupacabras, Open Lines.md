@@ -1035,13 +1035,25 @@ All right. Well, we appreciate it. Thank you. On the first-time caller line, you
 [01:38:41] Caller 9:  
 Yes. My question is for Linda. Linda, have you dealt with Stanton Friedman at all?
 
-[01:38:56] Linda Moulton Howe:  
-Yeah, Stanton and I called tonight because he was so curious about what he'd heard about the preliminary findings. That he called me, and we had a long conversation. And after talking tonight, he is now even further intrigued. He said that if this density is in fact 1.6 times what above 99% aluminum should be, that that is, for his point of view, that is one of the most impressive findings that he's heard of in a follow up.
+[01:38:49] Linda Moulton Howe:  
+Yeah, Stanton and I called tonight because he was so curious about what he'd heard about the preliminary findings. That he called me, and we had a long conversation. And after talking tonight, he is now even further intrigued. He said that if this density is in fact 1.6 times what above 99% aluminum should be, that that is, for his point of view, that is one of the most impressive findings that he's heard of in the-
 
 [01:39:23] Caller 9:  
-No kidding. He is the renowned for the Roswell investigations. He's talked to everybody there, and I'm having him up here in Great Falls for a lecture. And I've talked to the man extensively. It just seems like he'd be your best bet to try and coalesce who this mystery man might be. If we
+And to follow up,
+
+[01:39:23] Art Bell:  
+No kidding.
+
+[01:39:24] Caller 9:  
+He is the renowned for the Roswell investigations. He's talked to everybody there, and I'm having him up here in Great Falls for a lecture. And I've talked to the man extensively. It just seems like he'd be your best bet to try and coalesce who this mystery man might be.
 
 [01:39:46] Linda Moulton Howe:  
+If we-
+
+[01:39:46] Art Bell:  
+Well-
+
+[01:39:47] Linda Moulton Howe:  
 If we had more data points, yes, Stanton and I would be talking about that very issue. But we need the data points of what specific date, what specific location, what connection this person had with which particular military or intelligence group. Right now, we don't know anything beyond a grandfather and a Roswell crash. And even Stanton, in his own files, has hard data on many more than one Roswell crash.
 
 [01:40:19] Art Bell:  

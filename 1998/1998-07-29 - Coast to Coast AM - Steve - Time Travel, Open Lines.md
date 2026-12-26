@@ -2624,13 +2624,13 @@ What are you talking about?
 And this MTBE they put in the gas, it's poisoned over 1,800.
 
 [02:38:41] Art Bell:  
-Yes, I've heard a great deal about it. And you're saying now there are going to be protests there in Sacramento.
+Yes, I've heard a great deal about it. And you're saying now there are going to be protests there in Sacramento?
 
 [02:38:47] Caller 25:  
-Yes,
+Yes, the third.
 
 [02:38:47] Art Bell:  
-Women who have holes in their bones
+Women who have holes in their bones?
 
 [02:38:49] Caller 25:  
 From MTBE.
