@@ -92,10 +92,7 @@ I remember.
 But it had been flying for a decade. You know, it's we only get the information after the technology is pretty much gone by.
 
 [00:19:21] Art Bell:  
-Much later,
-
-[00:19:21] Unknown Speaker 3:  
-Yeah.
+Much later, yeah.
 
 [00:19:22] Gordon-Michael Scallion:  
 Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. And so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's two major factors in releasing information. One is does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
@@ -184,7 +181,7 @@ I don't know. There were lines when I came back down the descending passageway. 
 [00:26:31] Art Bell:  
 Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guests past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast.
 
-[00:27:34] Unknown Speaker 4 (recording):  
+[00:27:34] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
 [00:28:30] Ross Mitchell (recording):  
@@ -352,10 +349,10 @@ And so, imagine a civilization that is advanced knows that there's great changes
 [00:49:05] Art Bell:  
 They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
 
-[00:49:59] Unknown Speaker 4 (recording):  
+[00:49:59] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[00:50:01] Unknown Speaker 5:  
+[00:50:01] Unknown Speaker 4:  
 Please listen to this important message.
 
 [00:50:02] Unknown Speaker 1 (recording):  
@@ -382,13 +379,13 @@ On the Thames was spectacular. The sky lit up with colors, starbursts, spirals, 
 [00:51:48] Dan Raviv:  
 That's Tom Rivers in London. Times Square, it felt like part of the world all day. Right now, the 18th of 24 time zone celebrations. Every hour, performers on stage. Now marking the start of 2000 in Puerto Rico, Bermuda, and other places just east of Eastern Time. At the Vatican, Pope John Paul prayed with 130,000 young people in St. Peter's Square, asking God for a millennium filled with joy and peace. In Bethlehem, birthplace of Jesus, 2,000 doves of peace took wing as fireworks lit the sky over the Church of the Nativity. In Russia, acting President Vladimir Putin took the reins of power from Boris Yeltsin after his surprise resignation. And good news, no computer glitch caused anything weird to happen to Russia's nuclear reactors and intercontinental missiles. Here in Times Square, New York, I asked one woman from Columbus, Ohio, why everyone in the big crowd seems so friendly.
 
-[00:52:42] Unknown Speaker 6 (recording):  
+[00:52:42] Unknown Speaker 5 (recording):  
 Because no one's from New York today around here. That's what the cop told us.
 
 [00:52:47] Dan Raviv (recording):  
 The cop?
 
-[00:52:47] Unknown Speaker 6 (recording):  
+[00:52:47] Unknown Speaker 5 (recording):  
 I said I said it was a good natured crowd. He said it's because there are no New Yorkers here to ruin it.
 
 [00:52:52] Dan Raviv:  
@@ -780,7 +777,7 @@ That does not mean that is the end of civilization. I just, it just means that w
 [01:39:46] Art Bell:  
 Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about two minutes and fifty seconds.
 
-[01:41:02] Unknown Speaker 7:  
+[01:41:02] Unknown Speaker 6:  
 Right now you're listening to 840 KXNT. The best in talk radio. But when you're in the mood for some music...
 
 [01:41:08] Unknown Speaker 1 (recording):  
@@ -993,7 +990,7 @@ Well, although any time there's a hurricane, a flood, a cyclone, a natural disas
 [02:04:05] Art Bell:  
 Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon Michael Scallion here tonight.
 
-[02:04:56] Unknown Speaker 4 (recording):  
+[02:04:56] Unknown Speaker 3 (recording):  
 AM 840 KXNT
 
 [02:05:22] Art Bell:  
@@ -1095,7 +1092,13 @@ Hi, Karen.
 I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit. How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
 
 [02:16:42] Gordon-Michael Scallion:  
-I don't think we will go backwards. I think it's a natural process. One of the things that I hear parents telling me is that that their children, ages you know three years old, four years old, are really becoming the parents. Yeah. I hear this over and over again of how parents are learning from their children.
+I don't think we will go backwards. I think it's a natural process. One of the things that I hear parents telling me is that that their children, ages you know three years old, four years old, are really becoming the parents.
+
+[02:16:57] Caller 2 (Karen):  
+Yeah.
+
+[02:16:57] Gordon-Michael Scallion:  
+I hear this over and over again of how parents are learning from their children.
 
 [02:17:01] Caller 2 (Karen):  
 Yes.
@@ -1199,13 +1202,13 @@ Bye bye. Bye bye. That's Gordon Michael Scallion, folks. Ramona Bell's right her
 [02:26:24] Art Bell:  
 Central time. Central time, that's right. All right, folks. Get ready to celebrate in the middle part of the country because the millennium's about to cross over your head, and it is more than just a date. You can feel it. You can really feel it when you're watching the coverage. I'm Art Bell, and this is Coast to Coast AM Extended Version.
 
-[02:26:54] Unknown Speaker 4 (recording):  
+[02:26:54] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[02:26:56] Unknown Speaker 8:  
+[02:26:56] Unknown Speaker 7:  
 Las Vegas, are you ready?
 
-[02:26:58] Unknown Speaker 9:  
+[02:26:58] Unknown Speaker 8:  
 Three, two, one...
 
 [02:27:04] Steve Miller:  
@@ -1583,13 +1586,13 @@ Those longtime listeners know your stance on that. Know you had nothing to do wi
 [02:51:57] Art Bell:  
 All right, sir. I appreciate the call. Thank you. We've got to go. We'll be right back.
 
-[02:52:11] Unknown Speaker 4 (recording):  
+[02:52:11] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[02:52:14] Unknown Speaker 10:  
+[02:52:14] Unknown Speaker 9:  
 Okay, ladies and gentlemen, here we are in Times Square, and the ball is dropping as we speak, and we await for the new millennium with no worries about the Y two K up here. And here it comes.
 
-[02:53:15] Unknown Speaker 11 (recording):  
+[02:53:15] Unknown Speaker 10 (recording):  
 Attention in...
 
 [02:53:49] Art Bell:  
@@ -1939,10 +1942,10 @@ There's a storm on it though.
 [03:15:05] Art Bell:  
 All right, folks. We'll be right back. From the high desert to the world, this is Coast to Coast AM, and you know it don't come easy.
 
-[03:15:25] Unknown Speaker 4 (recording):  
+[03:15:25] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[03:15:28] Unknown Speaker 12 (recording):  
+[03:15:28] Unknown Speaker 11 (recording):  
 Your local Goodwill needs-
 
 [03:15:29] Unknown Speaker 1 (recording):  
@@ -2473,7 +2476,7 @@ Possibly fifteen thousand is what it'll go up to.
 [03:35:37] Art Bell:  
 Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and we'll be right back.
 
-[03:35:50] Unknown Speaker 13:  
+[03:35:50] Unknown Speaker 12:  
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.
 
 [03:35:59] Art Bell:  
@@ -2541,10 +2544,10 @@ Personally, appreciate the call, sir.
 [03:39:57] Art Bell:  
 From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minutes. It's gonna be our turn out here on the West Coast.
 
-[03:40:17] Unknown Speaker 4 (recording):  
+[03:40:17] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[03:40:19] Unknown Speaker 14:  
+[03:40:19] Unknown Speaker 13:  
 Look back on your childhood.
 
 [03:40:44] Art Bell:  
@@ -3084,7 +3087,7 @@ And Ramona Bell.
 [04:02:10] George Harrison (recording):  
 My love, my love, my love.
 
-[04:02:36] Unknown Speaker 4 (recording):  
+[04:02:36] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
 [04:02:41] Unknown Speaker 1 (recording):  
@@ -3114,25 +3117,25 @@ Live now from New York's New Year's hotspot, Times Square. Here's CBS News corre
 [04:04:46] Dan Raviv:  
 All went well three hours ago when the multicolored ball made of almost 700 halogen lights plus mirrors came down the pole high above Times Square. New Yorkers and out of towners, totaling around one and a half million people, filled the square.
 
-[04:05:00] Unknown Speaker 15 (recording):  
+[04:05:00] Unknown Speaker 14 (recording):  
 We drove down from Canada, 10-hour drive to get here, so we're, we're in here for long haul.
 
-[04:05:05] Unknown Speaker 16 (recording):  
+[04:05:05] Unknown Speaker 15 (recording):  
 What's it been like?
 
-[04:05:06] Unknown Speaker 15 (recording):  
+[04:05:06] Unknown Speaker 14 (recording):  
 What's it been like? Well, it's kind of crushing in from the back here. It's a little tight squeeze. That's all, but-
 
-[04:05:11] Unknown Speaker 17 (recording):  
+[04:05:11] Unknown Speaker 16 (recording):  
 Caged animal.
 
-[04:05:11] Unknown Speaker 15 (recording):  
+[04:05:11] Unknown Speaker 14 (recording):  
 It's a lot of fun. Yeah, caged animal.
 
-[04:05:13] Unknown Speaker 18 (recording):  
+[04:05:13] Unknown Speaker 17 (recording):  
 It's worth it. Definitely worth it because it's the millennium.
 
-[04:05:16] Unknown Speaker 19 (recording):  
+[04:05:16] Unknown Speaker 18 (recording):  
 Once in a lifetime.
 
 [04:05:17] Dan Raviv:  
@@ -3159,10 +3162,10 @@ We just believe it's a bank robbery gone bad.
 [04:06:22] Sam Litzinger:  
 Authorities plan to charge the woman in a few hours. Speaking to a huge crowd of young people in St. Peter's Square in Rome, Pope John Paul the Second has summed up the century that's now coming to an end. What suffering, what dramatic events, but also what incredible achievements. They've been pretty busy at a help hotline in Pittsburgh, taking calls from kids who were worried about Y two K. Officials say many children don't quite know what all the fuss is about. One seven-year-old boy called to say he was afraid to go outside because he was worried terrorists were coming. The counselor reassured him. I'm Sam Litzinger, CBS News.
 
-[04:07:02] Unknown Speaker 20 (recording):  
+[04:07:02] Unknown Speaker 19 (recording):  
 Nonsense.
 
-[04:07:03] Unknown Speaker 4 (recording):  
+[04:07:03] Unknown Speaker 3 (recording):  
 A-
 
 [04:07:58] Art Bell:  
@@ -3177,7 +3180,7 @@ It certainly is, and it is here. The year 2000. Well, we made it here on the Wes
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
 
-[04:09:55] Unknown Speaker 21 (recording):  
+[04:09:55] Unknown Speaker 20 (recording):  
 Ten, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
 
 [04:10:15] Art Bell:  
@@ -3498,11 +3501,23 @@ Ah, but in the Bible it says nobody will know. So it could as easily be 2000 as 
 [04:19:57] Caller 27:  
 Yeah, but at the same time it says if you see clouds coming out of the west, you know there's a storm coming. When the wind blows from the south, you know it's going to be warm. It gives you several things to look at as a sign before the Messiah comes. These signs are not in place yet.
 
-[04:20:13] Unknown Speaker 22:  
+[04:20:13] Unknown Speaker 21:  
 Okay.
 
 [04:20:13] Art Bell:  
-All right. That's not a base. No Messiah in 2000. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
+All right.
+
+[04:20:14] Caller 27:  
+That's what I base it on.
+
+[04:20:15] Art Bell:  
+No Messiah in 2000. I got you, sir.
+
+[04:20:17] Caller 27:  
+Good to talk to you, Art.
+
+[04:20:18] Art Bell:  
+And you. And the trains are not- not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
 
 [04:20:56] Caller 28:  
 Hello.
@@ -3831,10 +3846,10 @@ You would have guessed that? Is that your final answer, Damien?
 [04:27:18] Caller 30 (Damien):  
 Goodbye
 
-[04:27:43] Unknown Speaker 4 (recording):  
+[04:27:43] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[04:27:46] Unknown Speaker 23:  
+[04:27:46] Unknown Speaker 22:  
 Look back on your-
 
 [04:28:31] Art Bell:  
@@ -4029,7 +4044,7 @@ You are.
 [04:34:05] Art Bell:  
 Now listen.
 
-[04:34:07] Unknown Speaker 24 (recording):  
+[04:34:07] Unknown Speaker 23 (recording):  
 American woman.
 
 [04:34:09] Caller 32:  
@@ -4740,10 +4755,10 @@ We're going to be running up on the year 2000 in Anchorage, Fairbanks, Nome and.
 [04:48:49] Art Bell:  
 Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just one hour? All right. Well, if that's really right, you're about to greet the millennium in Alaska. I thought it was two hours, but at this time of year, it may not be. We'll see.
 
-[04:49:24] Unknown Speaker 4 (recording):  
+[04:49:24] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 25:  
+[04:49:25] Unknown Speaker 24:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
@@ -5166,7 +5181,7 @@ You too.
 [05:09:27] Art Bell:  
 All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through 2000 and 2001, don't break that chain.
 
-[05:10:11] Unknown Speaker 4 (recording):  
+[05:10:11] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
 [05:10:30] Ross Mitchell (recording):  
@@ -5319,7 +5334,7 @@ How many songs do I have to get here?
 [05:22:35] Art Bell:  
 That worries me. All right.
 
-[05:22:40] Unknown Speaker 26 (recording):  
+[05:22:40] Unknown Speaker 25 (recording):  
 Sways with a…
 
 [05:22:40] Caller 46 (Tom):  
@@ -5469,7 +5484,7 @@ You're a dangerous person.
 [05:26:07] Caller 47 (Bob):  
 Thank you.
 
-[05:26:10] Unknown Speaker 27 (recording):  
+[05:26:10] Unknown Speaker 26 (recording):  
 There ain't no...
 
 [05:26:11] Caller 47 (Bob):  
@@ -5612,7 +5627,7 @@ But we will indeed send him a personalized check, which he can either he can fra
 [05:29:38] Ramona Bell:  
 Happy New Year! Aloha, Hawaii!
 
-[05:30:29] Unknown Speaker 4 (recording):  
+[05:30:29] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
 [05:30:34] Steve Kathan:  
@@ -5639,10 +5654,10 @@ In the nation's capital, trumpets and fireworks along the Washington Mall. Presi
 [05:33:13] Steve Kathan:  
 All around the globe, the power's on, the phones are working, computers are churning out information, and ATMs are dishing out money. No major problems. Y2K related. This is CBS News. You already know the a familiar sound at midnight in London. Big Ben's thunderous chimes rang in the new millennium, along with fireworks high above the River Thames. In Paris, there was a big light show at the Eiffel Tower, but power problems blamed on recent storms, not Y2K glitches, blacked out the big countdown clock. A Y2K terror scare at the Alexandria Bay, New York border crossing with Canada. Border post was shut down for about three hours last night after a possible chemical residue was found in a car. Experts were called in, but there were no explosives in the vehicle. A lot of planning went into marking the millennium, and there was plenty of planning for cesarean births at Methodist Hospital in Indianapolis. Jacob Wallman was born just after midnight. His sister Jordan was delivered a minute after the stroke of twelve. Similar events with twins taking place at hospitals in Seattle, Fairfax, Virginia, Enid, Oklahoma, and Berlin, Germany. Steve Kathan, CBS News.
 
-[05:34:30] Unknown Speaker 20 (recording):  
+[05:34:30] Unknown Speaker 19 (recording):  
 Nonsense.
 
-[05:34:31] Unknown Speaker 4 (recording):  
+[05:34:31] Unknown Speaker 3 (recording):  
 AM eight...
 
 [05:34:50] Art Bell:  
@@ -6027,7 +6042,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:08] Unknown Speaker 4 (recording):  
+[05:57:08] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell (recording):  
