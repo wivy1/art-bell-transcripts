@@ -770,7 +770,7 @@ So yeah. So here you have Lucifer acknowledging him. You have an exorcism acknow
 Well, well, because that is as it is written. That when when he does come, he will come not as announcing himself as the bad guy you've been expecting, but of course a savior of sorts, and then the big the big con. International line, you're on the air. Hello.
 
 [00:38:52] Caller 11:  
-Hello. Hello. Yes. Hi. I had this is something completely different. this is more along the lines of shadow people and people watching you. And I had a question about mirrors, also. Okay,
+Hello. Hello. Yes. Hi. I had this is something completely different. This is more along the lines of shadow people and people watching you. And I had a question about mirrors, also. Okay,
 
 [00:39:07] Art Bell:  
 Very quickly. Okay,
@@ -1640,7 +1640,7 @@ Well, but any clues in the gathering section of the code that would make you wou
 The judgment I was making was based on having been in software for twenty plus years, being a C master, and then seeing how they approached it. They were not concerned with bandwidth. They were not concerned with volume data, so they had all kinds of potential processing power. And correct, there were some clues as to what they were interested in, and they were very much interested in the same kind of emotional aspects, the if you will, the confidence factors relating to both economic and military. But and in our case, specifically of the United States, but I don't think it's limited to that.
 
 [01:40:09] Art Bell:  
-Huh. that's been your one instance of running into another entity, if you will.
+Huh. That's been your one instance of running into another entity, if you will.
 
 [01:40:18] Clif High:  
 Correct. We've discovered no one else's code or software, but once the Chinese became aware of us, we were suddenly a little hot spot from all over the planet.
@@ -1745,7 +1745,7 @@ I'm sure it is
 Noting the changes.
 
 [01:49:24] Art Bell:  
-Yeah, I'm sure it is. But you're doing so in a already far more disciplined manner. so as you refine this, I really do see it taking over the job of a psychic.
+Yeah, I'm sure it is. But you're doing so in a already far more disciplined manner. So as you refine this, I really do see it taking over the job of a psychic.
 
 [01:49:36] George Ure:  
 There is a problem with it, Art, and the problem with it is that by their nature, web bots only pick up, unfortunately, large scale negative emotions so far.
@@ -1967,7 +1967,7 @@ Reading the emotion of the masses. That's what they're doing, and they're gettin
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:05:03] Art Bell:  
-Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. that's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and get going, isn't it? It already costs you money, I bet.
+Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. That's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and get going, isn't it? It already costs you money, I bet.
 
 [02:07:01] Clif High:  
 It already has. We've been diverted because we kind of like got our focus shifted once we discovered what it was capable of, and no longer really pursued the individual stock kind of thing, and so have kind of I don't want to say abandoned that, but in another larger direction.
@@ -1979,7 +1979,7 @@ Understood. All right, I want to tell the audience it's going to be perhaps prob
 I would presume the former, simply because the way I think about it is the chorus line in the theater analogy. You've got a chorus line, say the Rockettes or something. All these nice women going into a theater. It gets dark. They're going to watch a movie on their break or something. And one woman at the end of a row feels something on her foot, and she instantly thinks it's a mouse, and she jumps up and screams. And in the darkened theater, with the heightened tension of the film and etc., and one woman after another within this line screaming simply because the woman next to her screamed, we get this generated emotion. Now I can see that the people that are involved would be there since they're screaming at their own frequency, so to speak. If they had been psychic and/or were tuned, could have perceived themselves screaming in the future simply because they're the best antenna for their own vibration. Does that make sense?
 
 [02:09:18] Art Bell:  
-I think so. Yes. And and here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. it's all sort of mushed together,
+I think so. Yes. And and here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. It's all sort of mushed together,
 
 [02:09:49] Clif High:  
 One big goulash,

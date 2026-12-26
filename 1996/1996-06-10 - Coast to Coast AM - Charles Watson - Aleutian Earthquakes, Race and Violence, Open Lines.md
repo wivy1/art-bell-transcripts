@@ -174,7 +174,7 @@ And that's impressive. That's really impressive.
 What does history tell you about what will happen next? Will this be followed by something toward Japan in Southeast Asia or the Indian Ocean, South America, here?
 
 [00:12:30] Charles Watson:  
-What I you know that that's really hard to say. You know, you look at some where I've looked at some of the data, and it says that sometimes it gets you know seismicity starts ringing like a bell. The planet starts popping them off right and left, but other times, Art, it just gets quiet again, and it's just, it's just like the twig breaks and the and the forest gets quiet. but other times it's like a herd of buffaloes running through.
+What I you know that that's really hard to say. You know, you look at some where I've looked at some of the data, and it says that sometimes it gets you know seismicity starts ringing like a bell. The planet starts popping them off right and left, but other times, Art, it just gets quiet again, and it's just, it's just like the twig breaks and the and the forest gets quiet. But other times it's like a herd of buffaloes running through.
 
 [00:12:57] Art Bell:  
 And that's this moment. Ah, when will we get to the point? Do you think we'll ever get to the point, Charles? Where you know, as we get a weather forecast, as problematic as it might be regarding correctness for any given time, we'll get an earthquake forecast.
@@ -906,7 +906,7 @@ Get a lawyer and for you can force them to do their job. If this occurred on a p
 I said, problem is the only one. The only lawyer I can get is from out of the county, and every lawyer that we get out of the county automatically loses their cases. There has never been an attorney from out of county that's ever won a case in Trinity County.
 
 [01:04:00] Art Bell:  
-Wow. sounds like you need to move.
+Wow. Sounds like you need to move.
 
 [01:04:03] Caller 5 (Valerie):  
 Well, what do you do when your husband and you are both disabled and you're living in an area where you can afford to live?
@@ -1792,7 +1792,7 @@ Us knew about it.
 Yeah, it's better than thinking you're about to become a volcano.
 
 [01:44:30] Caller 17 (Ralph):  
-Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. and I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
+Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. And I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
 
 That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L A burnings where the riots became very the L.A.
 
@@ -2114,7 +2114,7 @@ All right. In Ohio, you are holding, and we'll be back.
 Live, unscreened, unpredictable talk radio in the nighttime, right here, and we'll talk about anything you want to talk about. I've got a caller holding on line one, so let me take care of business here. You're on the air. Hi. All right. Yes, sir. You're back back on the air again.
 
 [02:04:29] Caller 21:  
-Okay. we were talking about all the hate nonsense.
+Okay. We were talking about all the hate nonsense.
 
 [02:04:33] Art Bell:  
 Yes.
@@ -2123,7 +2123,7 @@ Yes.
 You know, it's you know, you see it at the grocery store. You see it when you're driving. You see it. Not everybody, not everywhere, but too much. I just, I think hate is a learned behavior.
 
 [02:04:48] Art Bell:  
-Ah, I have to absolutely agree with you. I guess it's learned. and I just, what I really want to know is what has changed. What? Why is it increasing? We really need to find out about that.
+Ah, I have to absolutely agree with you. I guess it's learned. And I just, what I really want to know is what has changed. What? Why is it increasing? We really need to find out about that.
 
 [02:05:02] Caller 21:  
 Yeah, that's boy. That's that's a that's a really good question. I really loved your first hour guest. I'd like to be on one of those eight number eight earthquakes with him.
@@ -2211,7 +2211,7 @@ I'm just calling to say we're getting rain here in Anchorage, so that's good for
 That sure is good.
 
 [02:08:55] Caller 22 (Marty):  
-We did not feel the earthquake in Anchorage, but I understand that they felt it quite a ways up the chain. I have to agree with your guest earlier in the show today. I've been through several earthquakes, ranging from closer than I care to admit to an epicenter when I was in Japan with a six point eight ten years ago. fascinating to feel the Earth move.
+We did not feel the earthquake in Anchorage, but I understand that they felt it quite a ways up the chain. I have to agree with your guest earlier in the show today. I've been through several earthquakes, ranging from closer than I care to admit to an epicenter when I was in Japan with a six point eight ten years ago. Fascinating to feel the Earth move.
 
 [02:09:25] Art Bell:  
 It is, but I don't think that I'd race to the center of one.
@@ -2247,7 +2247,7 @@ I'm still okay.
 You should first of all, you should turn it off, or you'll be all confused.
 
 [02:11:10] Caller 23 (Carol):  
-Yeah, I I can't hear it. I did turn it. oh, I got in. okay. I have a request, like for a guest.
+Yeah, I I can't hear it. I did turn it. oh, I got in. Okay. I have a request, like for a guest.
 
 [02:11:21] Art Bell:  
 Who would that be?
@@ -2888,7 +2888,7 @@ That's exactly right. So
 Far, as
 
 [02:39:35] Art Bell:  
-Nearly as I can tell, the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. so I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
+Nearly as I can tell, the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. So I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
 
 [02:40:29] Caller 35 (Kevin):  
 Ah, I knew the thirteenth time would be a charm.
@@ -3680,7 +3680,7 @@ Okay, very good. That's what I thought. Okay, have you had any luck with that? F
 Friday night, Saturday morning at 11 o'clock Pacific.
 
 [03:23:27] Caller 46 (Sandy):  
-Wow. Okay, great. Now, here's I got a suggestion for you. I want to run this by you. How about having a roundtable or like a conference call with, say, Ed Dames, Richard Hoagland, Michael Lindemann? you can pick any one of that, you know, any number of that group, and
+Wow. Okay, great. Now, here's I got a suggestion for you. I want to run this by you. How about having a roundtable or like a conference call with, say, Ed Dames, Richard Hoagland, Michael Lindemann? You can pick any one of that, you know, any number of that group, and
 
 [03:23:53] Art Bell:  
 They all have very different things, sir.

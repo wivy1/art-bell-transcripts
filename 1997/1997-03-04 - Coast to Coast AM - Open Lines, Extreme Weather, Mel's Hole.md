@@ -849,7 +849,7 @@ No, sir. But if you want to consider the case for cloning, then we might be talk
 Oh, there you go.
 
 [00:38:53] Art Bell:  
-You clone yourself. You send them out. in fact, three or four of yourselves. Three or four trucks. we're talking we're talking big money here.
+You clone yourself. You send them out. in fact, three or four of yourselves. Three or four trucks. We're talking we're talking big money here.
 
 [00:39:03] Caller 9 (James):  
 Oh yes.
@@ -1869,7 +1869,7 @@ And I went and met them and saw several different ships. I'm very nervous talkin
 I can understand, sure. And so you went and met them and saw ships.
 
 [01:38:57] Caller 29 (Nancy):  
-Yes, and at one point I was taken aboard. and I was not abducted. I went voluntarily.
+Yes, and at one point I was taken aboard. And I was not abducted. I went voluntarily.
 
 [01:39:06] Art Bell:  
 Really.
@@ -1881,7 +1881,7 @@ Yes.
 Should we ask what happened?
 
 [01:39:14] Caller 29 (Nancy):  
-Well, I didn't recall immediately what had happened. it was quite some time later that I realized what had actually happened, and that I do have an implant. But after that particular encounter, and there were other witnesses, and there is tangible evidence still here, other than my implant.
+Well, I didn't recall immediately what had happened. It was quite some time later that I realized what had actually happened, and that I do have an implant. But after that particular encounter, and there were other witnesses, and there is tangible evidence still here, other than my implant.
 
 [01:39:38] Art Bell:  
 Like what?
@@ -2229,7 +2229,7 @@ Mmm, no, I don't think so. It's been around for a little while.
 Okay, it won't let me dial that one. Anyway, I'm Ben from Arizona, but I'm calling from Ohio. Another truck driver.
 
 [01:52:49] Art Bell:  
-Well, I call area code 707 all the time. that's where the C. Crane Company is in Fortuna, California.
+Well, I call area code 707 all the time. That's where the C. Crane Company is in Fortuna, California.
 
 [01:52:55] Caller 34 (Ben):  
 Okay, well, it won't work for me.
@@ -2244,7 +2244,7 @@ I don't know.
 Are you dialing a one first?
 
 [01:53:00] Caller 34 (Ben):  
-Yes, I yes, sir. well, that's not what I called about. May I have your fax number?
+Yes, I yes, sir. Well, that's not what I called about. May I have your fax number?
 
 [01:53:09] Art Bell:  
 Sure. It's area code 707.
@@ -3641,7 +3641,7 @@ Why not?
 Well, they say that let's see here that the devil is the devil in the Catholic Church is so protected now that he is like an animal protected by the government, put on a game.
 
 [02:38:37] Art Bell:  
-Yeah, I read that. I read that myself. So yeah, I know what you're talking about. But you know what else it said? If you read further in the article, you will find that the Catholic Church is now desperately seeking the services of more exorcists because they believe that evil is on the increase all around the world. and I think they're probably dead on. Don't you? East of the Rockies, you're on the air. Hello.
+Yeah, I read that. I read that myself. So yeah, I know what you're talking about. But you know what else it said? If you read further in the article, you will find that the Catholic Church is now desperately seeking the services of more exorcists because they believe that evil is on the increase all around the world. And I think they're probably dead on. Don't you? East of the Rockies, you're on the air. Hello.
 
 [02:39:07] Caller 54 (Whispers with Wind):  
 Cut the radio off.
@@ -3833,7 +3833,7 @@ Sure.
 Well, he predicted that the world's going to end, starting with a plague of pathogens from Hale-Bopp in Africa.
 
 [02:43:19] Art Bell:  
-Well, that's that's not quite fair. he did not predict the world to end. He said about 80% of the population would be killed.
+Well, that's that's not quite fair. He did not predict the world to end. He said about 80% of the population would be killed.
 
 [02:43:26] Caller 57:  
 Well, okay.
@@ -4280,7 +4280,7 @@ Okay. I'm calling about the new show on TLC. It's called Future Fantastic.
 Ah, I have heard of that somewhere.
 
 [02:56:44] Caller 62 (Bill):  
-Yeah. guys, we're talking about the chicken that's crossed with the quail brain.
+Yeah. Guys, we're talking about the chicken that's crossed with the quail brain.
 
 [02:56:51] Art Bell:  
 That's right. Yes. And so the chicken makes sounds like the quail.
@@ -5374,7 +5374,7 @@ Well, you know, I can't compromise anything though. I can I can give you the com
 The company line, huh? Well, that's fine. That's fine. Well, let's do so on twenty meters some night, huh? I'll write you a letter to your P.O. box and we'll set up a schedule. Are you on the air on twenty over there already?
 
 [03:27:51] Caller 74 (Heavy Barrel):  
-Oh yes. Well, can I give my call? It's protected. it's assigned to a P.O. box. They can't find my yeah. Okay,
+Oh yes. Well, can I give my call? It's protected. It's assigned to a P.O. box. They can't find my yeah. Okay,
 
 [03:27:59] Art Bell:  
 Go ahead and give your call then.

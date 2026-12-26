@@ -356,7 +356,7 @@ Well, I have been a psychiatric nurse for 10 years, and then when I was in my la
 A lot of the movies I've seen about women in the FBI, of course, they they you know they do a lot of comedy on that subject. But the women really have kind of a tough way to go. Was that true when you got in?
 
 [00:50:31] Candice DeLong:  
-In the beginning, in the I would I would say the first from from 1980 to 1990, there was a lot of not a lot, but there was a certain amount of funny business. And when I first started, there were a number of male agents both at the FBI Academy and then in Chicago where I was assigned that just would not only not work with a woman agent, wouldn't even say good morning.
+In the beginning, in the I would I would say the first from 1980 to 1990, there was a lot of not a lot, but there was a certain amount of funny business. And when I first started, there were a number of male agents both at the FBI Academy and then in Chicago where I was assigned that just would not only not work with a woman agent, wouldn't even say good morning.
 
 [00:50:58] Art Bell:  
 Does it have to do? just with the fact. This is going to get real heavy, real fast. I can tell that you know just the fact that you're female, or does it have to do with the fact that there are men who believe that a woman without the same amount of upper body strength, without the same testosterone-driven instincts, you can yell at me when you're ready. That that a woman like that can't keep your back, you know, can't watch your back, and so therefore, as a partner, is more likely to get killed. I'm putting it bluntly.
@@ -1343,7 +1343,7 @@ Yeah, I bet.
 I just at that point I had been retired 14 months, and when I saw those two towers come down, I just thought, "I just that man. I wish I was back in, and I'd be signing up to go to New York right now." My brother's with the bureau, and he was at Ground Zero doing evidence recovery work, and he can hardly even speak of it. It was so devastating.
 
 [02:15:19] Art Bell:  
-And and and now, I mean, I mean, are you satisfied with with what you're doing? You're you're in the media now, talking about all of this, as opposed to being in the middle of it. How do you feel about it now?
+And and and now, I mean, I mean, are you satisfied with what you're doing? You're you're in the media now, talking about all of this, as opposed to being in the middle of it. How do you feel about it now?
 
 [02:15:31] Candice DeLong:  
 I love it. I love it. I was telling a friend the other day, if I'd known the last couple of years of my bureau career that what I was looking at in front of me after retirement, I would have smiled a whole lot more.
@@ -1364,7 +1364,7 @@ Especially anniversaries. I'm told in the Muslim world and in the world of terro
 So we do it in our own society.
 
 [02:16:47] Candice DeLong:  
-In regards to your emailer from from North Carolina, I no sooner had finished saying eleven jetliners when it struck me too. God, eleven. Why eleven? Why not ten or fifteen or twenty?
+In regards to your emailer from North Carolina, I no sooner had finished saying eleven jetliners when it struck me too. God, eleven. Why eleven? Why not ten or fifteen or twenty?
 
 [02:16:59] Art Bell:  
 Yeah. Yeah.

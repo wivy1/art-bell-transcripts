@@ -292,7 +292,7 @@ Said it was all dead
 On. Right on. I thought that was real fascinating. Great, great interview again.
 
 [00:37:13] Art Bell:  
-I thank you, sir. It was a good interview. He is a fascinating man to interview. There's no question about it. Fascinating. Very good interview. And when I'm done with an interview, doing an interview like that really takes it out of you. believe it or not, it draws from you because you are forced to pay extra attention, very, very specific attention to what is said, and you've got to do that for several hours in a row. Otherwise, it is not a good interview. I mean, you've when you have a guest on, you've got to actually sit and really listen to what they say, or it turns into a lousy interview because you're not tracking. So it takes a lot out of you. Doing a really good interview, believe it or not, sort of takes a lot of energy from you because, as I say, you've got to literally listen to each specific word in the content of what's being said, or you cannot ask the proper follow-up questions. Wildcard line, you're on the air. Hi.
+I thank you, sir. It was a good interview. He is a fascinating man to interview. There's no question about it. Fascinating. Very good interview. And when I'm done with an interview, doing an interview like that really takes it out of you. Believe it or not, it draws from you because you are forced to pay extra attention, very, very specific attention to what is said, and you've got to do that for several hours in a row. Otherwise, it is not a good interview. I mean, you've when you have a guest on, you've got to actually sit and really listen to what they say, or it turns into a lousy interview because you're not tracking. So it takes a lot out of you. Doing a really good interview, believe it or not, sort of takes a lot of energy from you because, as I say, you've got to literally listen to each specific word in the content of what's being said, or you cannot ask the proper follow-up questions. Wildcard line, you're on the air. Hi.
 
 [00:38:24] Caller 9 (Jerry):  
 Good morning, Nard. How are you doing? I'm doing okay. This is Jerry from down Riverside.
@@ -912,7 +912,7 @@ Well, that's one interpretation of it. I, in other words, Fortress America, sort
 You might want to give that some thought. Maybe there's some other callers that have some ideas about that.
 
 [01:11:14] Art Bell:  
-That and how drug use is up and crime is down. that part I still don't have together because everybody tells me they are absolutely tied up together. So how can this be?
+That and how drug use is up and crime is down. That part I still don't have together because everybody tells me they are absolutely tied up together. So how can this be?
 
 [01:11:25] Caller 20 (Andy):  
 Yeah, and and one other thing that really struck me was that this isn't this the president who in his last State of the Union address promised us that the era of big government was already over.
@@ -990,7 +990,7 @@ Juvenile, juvenile age groups.
 Wow.
 
 [01:14:47] Art Bell:  
-Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First time caller line, you're on the air. Hello. going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [01:15:09] Caller 23:  
 I'm
@@ -1334,7 +1334,7 @@ I do recall the incident. Yes, Pete.
 That's what I'm thinking about. Although a massive cover-up, it would be so huge, people in the Navy would be talking about it already, wouldn't It?
 
 [01:39:08] Art Bell:  
-Well, Pete, that's the way I've been looking at it. In other words, it certainly is a friendly fire, stupid phrase, incident, is possible, but the cover-up required would be so massive, so criminal, so horrible that it's hard to imagine it could be done. And for that reason, I've been hesitant. However, we have seen other cover-ups, haven't we? Yeah. Mm-hmm. Yeah. Good night, Art. Good night, Pete. Yeah, look, it's possible. It's just not the first likely thing that I would have jumped for. I think that 800 was brought down by a bomb or a missile. That's likelihood. I think it's more likely a missile. but that's all speculation until they finally tell us what it really was. And I'm the more time that goes by, the more likely I think it is that we will never have a definitive answer. And I hope I'm wrong. Wildcard line, you're on the air. Hi.
+Well, Pete, that's the way I've been looking at it. In other words, it certainly is a friendly fire, stupid phrase, incident, is possible, but the cover-up required would be so massive, so criminal, so horrible that it's hard to imagine it could be done. And for that reason, I've been hesitant. However, we have seen other cover-ups, haven't we? Yeah. Mm-hmm. Yeah. Good night, Art. Good night, Pete. Yeah, look, it's possible. It's just not the first likely thing that I would have jumped for. I think that 800 was brought down by a bomb or a missile. That's likelihood. I think it's more likely a missile. But that's all speculation until they finally tell us what it really was. And I'm the more time that goes by, the more likely I think it is that we will never have a definitive answer. And I hope I'm wrong. Wildcard line, you're on the air. Hi.
 
 [01:40:09] Caller 31 (Charlie):  
 That's Charlie, liberal and Californian.
@@ -1839,7 +1839,7 @@ Well,
 You're an incredible man.
 
 [02:14:21] Art Bell:  
-Well, thank you. Until it got there, it didn't exist. and it's something new for Southern Florida. So I. But I'll tell you, we're getting so many calls from down south in Florida that I can only imagine we seem to be attracting a big audience there.
+Well, thank you. Until it got there, it didn't exist. And it's something new for Southern Florida. So I. But I'll tell you, we're getting so many calls from down south in Florida that I can only imagine we seem to be attracting a big audience there.
 
 [02:14:36] Caller 42:  
 Oh, you're great. Yeah, yeah. I have. I'll tell you. The reason I called was I'm so upset with everything I see, you know I don't know I don't know who to vote for. I really don't. I mean, I don't know who to believe in. I don't know what they say and what they're going to do next. It's just and then like you talk about the TWA the eight hundred thing.
@@ -2235,7 +2235,7 @@ Really?
 Yeah. I'm pretty sure that's what it said. And also
 
 [02:33:50] Art Bell:  
-About what? What about if it was a chemical? as you know, if you can take certain chemicals and you can mix them together, and get an explosive result. And you can have something that dissolves slowly, very ever so slowly, kind of like a time bomb type deal. And when the two chemicals meet, there is an explosive reaction. Suppose it was something like that. Now, an alarm would certainly respond to anything that was, for example, metallic in nature, but it would not respond to a bladder within a bladder. If you follow me, with a couple of do you see what I'm saying?
+About what? What about if it was a chemical? As you know, if you can take certain chemicals and you can mix them together, and get an explosive result. And you can have something that dissolves slowly, very ever so slowly, kind of like a time bomb type deal. And when the two chemicals meet, there is an explosive reaction. Suppose it was something like that. Now, an alarm would certainly respond to anything that was, for example, metallic in nature, but it would not respond to a bladder within a bladder. If you follow me, with a couple of do you see what I'm saying?
 
 [02:34:32] Caller 47:  
 Yeah, sure do.
@@ -2304,7 +2304,7 @@ Is that right?
 Is that is right? Yes. Wow. It is the most listened to radio program in the Bay Area. Period.
 
 [02:38:51] Caller 48:  
-All right. sounds great. Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
+All right. Sounds great. Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
 
 [02:39:01] Art Bell:  
 It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.

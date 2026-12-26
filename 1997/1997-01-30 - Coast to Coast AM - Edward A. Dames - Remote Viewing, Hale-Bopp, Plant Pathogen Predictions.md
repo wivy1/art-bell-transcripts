@@ -419,7 +419,7 @@ In other words, if someone uses it to commit a crime or to discern information t
 What if they want to use it for profit?
 
 [00:46:19] Ed Dames:  
-It can be done, Art. It can be done. I I am not. Look at the position I'm in. This was, shall I put it on the streets or shall I keep it to myself? How do? What would you do?
+It can be done, Art. It can be done. I am not. Look at the position I'm in. This was, shall I put it on the streets or shall I keep it to myself? How do? What would you do?
 
 [00:46:34] Art Bell:  
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
@@ -455,7 +455,7 @@ It's `www.trv-psitech.com`. All right. And Psi Tech is P S I T E C H.
 All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
 
 [00:49:02] Ed Dames:  
-Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
+Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
 
 [00:50:36] Ed Dames:  
 I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope
@@ -493,7 +493,7 @@ And and the same thing holds for prudence. I mean, all
 [00:52:51] Art Bell:  
 Right.
 
-Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I I don't know. I have no way of knowing.
+Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I don't know. I have no way of knowing.
 
 [00:53:08] Ed Dames:  
 Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
@@ -547,13 +547,13 @@ We'll take we'll take that one first.
 And and to remote viewing, and I would think you had to have some self interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
 
 [00:57:35] Ed Dames:  
-Well, I think that the damage. I I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.
+Well, I think that the damage. I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.
 
 [00:57:59] Art Bell:  
 Well, the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
 
 [00:58:05] Ed Dames:  
-I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
+I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
 
 [00:58:20] Art Bell:  
 I understand, but let's look at it this way: whoever did it, as you pointed out, got away with it and is still to this moment getting away with it. They're liable to do it again, Ed. Some other photograph, some other place, some other person, maybe. But they'll do it again.
@@ -880,7 +880,7 @@ And they contain an engineered pathogen, which will first a plant pathogen, a pl
 That's correct. Now, luckily, again, this pathogen does not seem to affect phytoplankton in the oceans. Otherwise, we'd be hard pressed to breathe because we'd have no oxygen.
 
 [01:27:35] Art Bell:  
-I believe it is true that most of the oxygen that we get actually does come from the ocean, doesn't it? As opposed to the trees, I I don't know what the breakdown is. Yeah, I think it's about 10 percent
+I believe it is true that most of the oxygen that we get actually does come from the ocean, doesn't it? As opposed to the trees, I don't know what the breakdown is. Yeah, I think it's about 10 percent
 
 [01:27:45] Ed Dames:  
 That. But you better be glad that now we're affecting the oceans. What's killing a lot of the phytoplankton in the ocean are is the ozone, is increased UV B, a short wave ozone. So we're still going to have an aggravated problem with phytoplankton. But I don't think we're going to lose all of it.
@@ -907,7 +907,7 @@ Well, I mean that if if that had been the case, if if Psi Tech had been, we don'
 What were you when this whole Courtney Brown thing was coming down, and you were listening to it, hearing about it? What were your reactions, Ed?
 
 [01:30:31] Ed Dames:  
-You know, I already knew what would happen a year earlier, having remote viewed the future of the the Farsight Institute, and so I I knew essentially what would happen. It was just a matter of time. So I felt very sorry for Courtney, more sorry than I did angry.
+You know, I already knew what would happen a year earlier, having remote viewed the future of the the Farsight Institute, and so I knew essentially what would happen. It was just a matter of time. So I felt very sorry for Courtney, more sorry than I did angry.
 
 [01:30:52] Art Bell:  
 I guess it's too early since you haven't done the work to ask you what a number of factors are asking, and that is if Courtney was set up or had knowledge. That I guess is going to take a quite a session for you to determine.
@@ -1312,7 +1312,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the the study article. I I can just tell you that when when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our bandwidth limited in terms of our vision. It's the part that we see that extends into our our vision band.
+I can't confirm the the study article. I can just tell you that when when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our bandwidth limited in terms of our vision. It's the part that we see that extends into our our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has
@@ -1957,7 +1957,7 @@ Hi, I'm Bill from Washington State, and I live on the Columbia River. So great. 
 All right. Good. I'm glad you asked, Ed.
 
 [02:35:00] Ed Dames:  
-Well, we used in the in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
+Well, we used in the in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
 
 [02:36:06] Art Bell:  
 Ed, as you know, over the years, and we've talked about this many times. You know, I've talked about the quickening. It's just a general observation of a non-remote viewer, me, a talk show host who listens to the news every day. Some might argue overexposed to it, but I really do see events accelerating without question in every category: geophysical, political, economic, social. Every single category, events are definitely quickening toward something. It's
@@ -2697,7 +2697,7 @@ And I mean, actually, be with them during these times because those are the type
 Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, " Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  
-Ma'am. We are so short on time. I I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct?
+Ma'am. We are so short on time. I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct?
 
 [03:22:52] Ed Dames:  
 Technical remote viewing home study course.

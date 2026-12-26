@@ -419,7 +419,7 @@ Well, that's a question that's I think bigger than both of us certainly. Yeah. R
 All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that?
 
 [00:58:09] Don Savage:  
-Well, the latest I heard, we have a mission, a space shuttle mission that will be going to Mir. And let me look up the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with with the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.
+Well, the latest I heard, we have a mission, a space shuttle mission that will be going to Mir. And let me look up the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.
 
 [00:58:40] Art Bell:  
 Right.
@@ -797,7 +797,7 @@ Yes, I'm a first time caller, but and and I have a question for your guests. And
 All right, good question. What did you guys find from that probe?
 
 [01:54:44] Don Savage:  
-Yeah, that that is a terrific question. That occurred back in December of last year. The probe went into to the upper atmosphere. I'm trying, as we speak right now, to get to the the Galileo homepage. If you have access to the internet, they have an excellent site that they discuss all of the findings from from that. We had a press conference, if I'm not mistaken, it was in the middle of middle to late December, in which they released a lot of information that they had, you know, kind of a quick look what they found. They saw some you know weather phenomena. They were looking for water, and I cannot recall. That's why I'm looking.
+Yeah, that that is a terrific question. That occurred back in December of last year. The probe went into to the upper atmosphere. I'm trying, as we speak right now, to get to the the Galileo homepage. If you have access to the internet, they have an excellent site that they discuss all of the findings from that. We had a press conference, if I'm not mistaken, it was in the middle of middle to late December, in which they released a lot of information that they had, you know, kind of a quick look what they found. They saw some you know weather phenomena. They were looking for water, and I cannot recall. That's why I'm looking.
 
 [01:55:39] Art Bell:  
 Seems to me like there was an announcement that they found water in the atmosphere.
@@ -827,7 +827,7 @@ I do. I'm wondering if their decision not to come on opposite Richard Hoagland w
 All right. Good. I'm glad. I'm glad you brought that up. I found, and I asked both these gentlemen, I guess Don actually, if they would be willing to come on with Richard Hoagland or, for that matter, Tom Van Flandern. And their response to me was, I thought, very reasonable, and that is that, well, actually, no, that those gentlemen had been on by themselves, and that they would like to have the opportunity to present their case to the public alone. And I found that a compelling argument, and that's why it is the way it is right now. But I will ask you gentlemen whether you would be willing to appear with anybody who would of of that sort, Richard Hoagland, Tom Van Flandern, or perhaps somebody else who would take a different side and have an adult debate. Would either one of you or both of you consider that?
 
 [01:57:10] Don Savage:  
-Well, let me take that. I think that's a very good question. This is I'm Don Savage from from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to anybody about what our policies are and what our missions are and the kinds of things that we have have done in terms of research and the things we plan to do with space astronomy and and. Okay, that's not. like to engage in debate. I don't know what would be gained by that, but I certainly would would have a good exchange of ideas. I wouldn't rule it out.
+Well, let me take that. I think that's a very good question. This is I'm Don Savage from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to anybody about what our policies are and what our missions are and the kinds of things that we have have done in terms of research and the things we plan to do with space astronomy and and. Okay, that's not. like to engage in debate. I don't know what would be gained by that, but I certainly would would have a good exchange of ideas. I wouldn't rule it out.
 
 [01:57:54] Art Bell:  
 Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please? Yeah,
@@ -926,7 +926,7 @@ Hi. I was just sitting here thinking with what happened up in Yuba City.
 Yes.
 
 [02:17:28] Caller 4 (Dan):  
-And I was just thinking that with with all these bands and firearms and stuff, you know, some of those people out there with guns don't scare me as much as the people with explosives, because they're the ones that are, you know, really way out there. They're going to be in possession of something like that.
+And I was just thinking that with all these bands and firearms and stuff, you know, some of those people out there with guns don't scare me as much as the people with explosives, because they're the ones that are, you know, really way out there. They're going to be in possession of something like that.
 
 [02:17:47] Art Bell:  
 I hear you. I can't think of anything that more concerns me right now. Thank you. And I guess I'll roll over this again with respect to what's going on down in Texas. With respect to the now, I guess, more than rumor that militias are headed in that direction. With all of the explosives being found, we are entering a very, very dangerous time in this country, and everything is at risk.

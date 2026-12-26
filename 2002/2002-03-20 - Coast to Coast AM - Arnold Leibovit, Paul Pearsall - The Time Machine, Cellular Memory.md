@@ -1174,7 +1174,7 @@ No, not not this far. I mean, I interviewed a lady who had a heart and lung tran
 Sylvia, I think.
 
 [01:23:47] Art Bell:  
-Yeah, yeah, exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In in fact, I wonder what can be done to help these people.
+Yeah, yeah, exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In fact, I wonder what can be done to help these people.
 
 [01:24:15] Paul Pearsall:  
 Finally, doing what you're doing, what I'm doing, open this up for discussion. And let me just say this: Let's suppose we're totally wrong tonight. All this is bogus, and it doesn't. It's not true at all. With all the research, and it shows up that I'm totally wrong. We still have to help these people. These stories are still coming. They're still happening.

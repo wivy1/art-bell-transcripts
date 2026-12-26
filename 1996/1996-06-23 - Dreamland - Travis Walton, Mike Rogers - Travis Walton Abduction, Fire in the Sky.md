@@ -23,7 +23,7 @@ Excellent. We've got good connections with you both. I think the best way to do 
 Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts. And I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
 
 [00:01:20] Mike Rogers:  
-And I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. and Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there, and we hadn't gone too very far.
+And I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there, and we hadn't gone too very far.
 
 [00:01:46] Art Bell:  
 What kind of altitude were you at?
@@ -377,7 +377,7 @@ Right, and Allen Dalis was very much like they showed him in the movie. In fact,
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they couldn't figure out.
 
 [00:29:04] Travis Walton:  
-Well, publicly they announced it as inconclusive, but we got a hold of the original police report, and internally they described him as basically telling the truth. but you know the official thing was inconclusive. Just because he got upset and walked out in the middle of his test.
+Well, publicly they announced it as inconclusive, but we got a hold of the original police report, and internally they described him as basically telling the truth. But you know the official thing was inconclusive. Just because he got upset and walked out in the middle of his test.
 
 [00:29:21] Art Bell:  
 All right, there were a total of seven of you, of the others who took the lie detector test. How did it come out?
@@ -695,7 +695,7 @@ Right?
 [00:51:13] Travis Walton:  
 Basically human-looking people.
 
-He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. but they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [00:52:18] Art Bell:  
 So there was some kind of anesthetic.
@@ -800,7 +800,7 @@ Yeah, some of the guys, you know, would rather just forget about it. I guess.
 Well, I can understand that reaction, and they're probably tired of being bugged by the media and all the rest of it. All right, look, there is new information to be told, and I guess it is. Was it Mr. Black? Who was Mr. Black?
 
 [00:56:54] Mike Rogers:  
-Jerry Black is one of Philip Klass's associates, so to speak. at least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film. And his whole purpose was to get Tracy to drop the project, to forget it. He his initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
+Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film. And his whole purpose was to get Tracy to drop the project, to forget it. He his initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
 
 [00:57:29] Art Bell:  
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
