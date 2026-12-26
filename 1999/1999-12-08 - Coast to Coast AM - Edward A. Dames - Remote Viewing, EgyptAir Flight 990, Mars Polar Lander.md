@@ -62,10 +62,10 @@ Politics actually overrules a lot of stuff, Ed.
 Unfortunately, yes.
 
 [00:08:38] Art Bell:  
-A lot of stuff. Listen, we've got a presidential race looming on the horizon, assuming the horizon continues to be there, and George W. Bush is running, and so is McCain, and McCain is now, in some polls, taking a lead over Bush. Have you remote viewed the results of the next
+A lot of stuff. Listen, we've got a presidential race looming on the horizon, assuming the horizon continues to be there, and George W. Bush is running, and so is McCain, and McCain is now, in some polls, taking a lead over Bush. Have you remote viewed the results of the next presidential election?
 
 [00:09:00] Edward A. Dames:  
-I have not. It's not something that I would normally have any interest in whatsoever. But it is eminently doable. In the past, in past elections, we've done things like this. It's tantamount to remote viewing the outcome of a sporting event, the Super Bowl or something like that. Now you can't resolve the problem, however, unless it has already been adjudicated and the likelihood is 100% in terms of the matrix or the collective unconscious. And that may be as as late as two weeks prior to the election, or it could be much earlier, up to six months or seven months.
+No, I have not. It's not something that I would normally have any interest in whatsoever. But it is eminently doable. In the past, in past elections, we've done things like this. It's tantamount to remote viewing the outcome of a sporting event, the Super Bowl or something like that. Now you can't resolve the problem, however, unless it has already been adjudicated and the likelihood is 100% in terms of the matrix or the collective unconscious. And that may be as as late as two weeks prior to the election, or it could be much earlier, up to six months or seven months.
 
 [00:09:43] Art Bell:  
 In other words, until it becomes locked into the timeline, so to speak, you can't say absolutely.
@@ -233,16 +233,46 @@ So that's kind of an interesting result you just gave us. That well, the
 Trajectory appeared to be correct, but the calculations for the atmosphere. We NASA needs to study the Martian atmosphere more before they do this again. And that was the problem.
 
 [00:28:37] Art Bell:  
-Could we even through through remote viewing, Ed? Could we even find out? For example, Mars once had a really thick atmosphere. It once had abundant water. I mean, rivers of water. It had a stronger magnetic field. It was a viable planet. It may well have had life. We've got this rock from Mars that has microbial life. They say within. And I remember you're once saying that something beneath the surface of Mars was awakening. Does whatever awakening beneath Mars have anything to do with our terrible, terrible record, as well as the Russians, of getting probes to
+Could we even through through remote viewing, Ed? Could we even find out? For example, Mars once had a really thick atmosphere. It once had abundant water. I mean, rivers of water. It had a stronger magnetic field. It was a viable planet. It may well have had life. We've got this rock from Mars that has microbial life. They say within. And I remember you're once saying that something beneath the surface of Mars was awakening. Does whatever awakening beneath Mars have anything to do with our terrible, terrible record, as well as the Russians, of getting probes to Mars?
 
 [00:29:25] Edward A. Dames:  
-Mars? Only one probe that I talked about before was, and I'll go over that again momentarily. I did a BBC television show with Ray Bradbury about two years ago, where I called Mars the Forbidden Planet, and predicted that we would have some very bad luck when we attempted to fly some no-fly zones on Mars. No, there is an area on Mars that, for all intents and purposes, could be called a no-fly zone, and there is something inbound objects, and the reason we knew that is because I used my military remote viewing team in the late '80s to take a look at at at this. And then when SciTech was first formed and when I founded it in 1989, the Russians approached us because they were desperately seeking an answer to why they lost the Phobos Two spacecraft. This was a Martian probe. Right. The last thing that published thing, because the Russians held back some information from the public. The last thing that they showed the public was an what appeared to be an elongated bright object that registered on the camera, in the Phobos Two spacecraft. I have seen that photograph.
+Only one probe that I talked about before was, and I'll go over that again momentarily. I did a BBC television show with Ray Bradbury about two years ago, where I called Mars the Forbidden Planet, and predicted that we would have some very bad luck when we attempted to fly some no-fly zones on Mars. No, there is an area on Mars that, for all intents and purposes, could be called a no-fly zone, and there is something there that will react to inbound objects, and the reason we knew that is because I used my military remote viewing team in the late '80s to take a look at at at this. And then when SciTech was first formed and when I founded it in 1989, the Russians approached us because they were desperately seeking an answer to why they lost the Phobos Two spacecraft. This was a Martian probe.
+
+[00:30:29] Art Bell:  
+Right.
+
+[00:30:30] Edward A. Dames:  
+The last thing that published thing, because the Russians held back some information from the public. The last thing that they showed the public was an what appeared to be an elongated bright object that registered on the camera, in the Phobos Two spacecraft.
+
+[00:30:48] Art Bell:  
+I have seen that photograph.
+
+[00:30:50] Edward A. Dames:  
+Mm-hmm.
 
 [00:30:51] Art Bell:  
 Something headed toward it.
 
 [00:30:52] Edward A. Dames:  
-That's what it appears. But appearances can be deceiving. Appearances can always be deceiving, and for us with very fallible minds, appearances mostly are deceiving. This was not an object. It was a burst of energy that impacted on the camera and spacecraft, and appeared to be an object. In fact, there was an object, and it fired a particle beam, not a weapon, but a particle beam. What could be an interrogation beam at the Phobos Two spacecraft? There was something in orbit around Mars that projected this particle beam in Oh, brother! And it and it and it burned up some of the semiconductors in the spacecraft. But what was more interesting to us was this shape. It looked like a big sand dollar. This thing that was settled down in the Martian sand that very rapidly rose from the Martian surface and came into physical contact with the Peepis Two spacecraft. Wow! So we sketched this and returned this to the Russians. And what did the Russians say? Well, they were they were pretty fiber gasseded because it turns out that they held back some of the photos that they did not give to the public.
+That's what it appears. But appearances can be deceiving. Appearances can always be deceiving, and for us with very fallible minds, appearances mostly are deceiving. This was not an object. It was a burst of energy that impacted on the camera and spacecraft, and appeared to be an object. In fact, there was an object, and it fired a particle beam, not a weapon, but a particle beam. What could be an interrogation beam at the Phobos Two spacecraft? There was something in orbit around Mars that projected this particle beam into the Phobos Two spacecraft.
+
+[00:31:30] Art Bell:  
+Oh, brother!
+
+[00:31:31] Edward A. Dames:  
+And it burned up some of the semiconductors in the spacecraft. But what was more interesting to us was this shape. It looked like a big sand dollar. This thing that was settled down in the Martian sand that very rapidly rose from the Martian surface and came into physical contact with the Phobos Two spacecraft.
+
+[00:31:53] Art Bell:  
+Wow!
+
+[00:31:53] Edward A. Dames:  
+So we sketched this and returned this to the Russians.
+
+[00:31:59] Art Bell:  
+And what did the Russians say?
+
+[00:32:00] Edward A. Dames:  
+Well, they were they were pretty fiber gasseded because it turns out that they held back some of the photos that they did not give to the public.
 
 [00:32:07] Art Bell:  
 You mean they've still got photographs we haven't seen?
