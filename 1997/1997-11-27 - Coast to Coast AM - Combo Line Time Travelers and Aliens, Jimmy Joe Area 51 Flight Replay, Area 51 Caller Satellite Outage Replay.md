@@ -1324,7 +1324,13 @@ San Antonio, Texas.
 All right. Why are you calling my combo line?
 
 [01:14:49] Caller 13 (Felix):  
-Is this Art Bell? Yes. Okay. Now the reason I'm calling is because right now you're talking about HAARP.
+Is this Art Bell?
+
+[01:14:50] Art Bell:  
+Yes.
+
+[01:14:51] Caller 13 (Felix):  
+Okay. Now the reason I'm calling is because right now you're talking about HAARP.
 
 [01:14:57] Art Bell:  
 Now, if you're not a time traveler, a man in black, an Area 51 employee, a werewolf, vampire, or alien-you don't belong on this line. Are you one of those?
@@ -2203,7 +2209,19 @@ What aspect of the government?
 Department of Defense.
 
 [01:45:33] Art Bell:  
-DOD, huh? Yeah. Were you what we would currently employed? Oh, you are.
+DOD, huh?
+
+[01:45:34] Caller 20:  
+Yeah.
+
+[01:45:35] Art Bell:  
+Were you what we would-
+
+[01:45:36] Caller 20:  
+Well, I'm still currently employed.
+
+[01:45:37] Art Bell:  
+Oh, you are.
 
 [01:45:38] Caller 20:  
 Yeah.
@@ -3595,13 +3613,19 @@ Well, I mean, they had a family day down there, you know, and you were invited t
 Secret.
 
 [02:36:26] Caller 29:  
-What his organization? Yeah. No, it's not really secret. But I mean, there are ways that you can't get in. You know, I mean.
+What, his organization?
+
+[02:36:28] Art Bell:  
+Yeah.
+
+[02:36:28] Caller 29:  
+No, it's not really secret. But I mean, there are ways that you can't get in. You know, I mean.
 
 [02:36:35] Art Bell:  
-Well,
+Well, that-
 
 [02:36:35] Caller 29:  
-There are definitely
+There are definitely rules.
 
 [02:36:37] Art Bell:  
 It's kind of secret. Well, that's kind of secret. It's like a secret organization, like everybody thinks the Masonic people are.
@@ -4612,7 +4636,37 @@ Well, you know, that might be true.
 That is it.
 
 [03:08:58] Art Bell:  
-I don't like your accent. You know why? What? Because I think it's total baloney. Baloney. Baloney. That's an American term, baloney. You know what it means? No. Yes, you do. That's my whole point. See, you're a fake. You're not real. And I'm not a racist. You tripped yourself up when you started referring to Brother Ali. That just didn't work at all. Caught you cold. East of the Rockies, you're on the air. Hi. Hello, hello. Well, all we're hearing is a radio going offline. One, two, three, gone. First-time caller line, you're on the air. Hello.
+I don't like your accent. You know why?
+
+[03:09:00] Caller 42:  
+What?
+
+[03:09:01] Art Bell:  
+Because I think it's total baloney.
+
+[03:09:02] Caller 42:  
+Baloney?
+
+[03:09:03] Art Bell:  
+Baloney.
+
+[03:09:04] Caller 42:  
+What do you mean, baloney?
+
+[03:09:04] Art Bell:  
+That's an American term, baloney. You know what it mea-
+
+[03:09:07] Caller 42:  
+Baloney?
+
+[03:09:07] Art Bell:  
+You know what it means?
+
+[03:09:09] Caller 42:  
+No.
+
+[03:09:10] Art Bell:  
+Yes, you do. That's my whole point. See, you're a fake. You're not real. And I'm not a racist. You tripped yourself up when you started referring to Brother Ali. That just didn't work at all. Caught you cold. East of the Rockies, you're on the air. Hi. Hello, hello. Well, all we're hearing is a radio going offline. One, two, three, gone. First-time caller line, you're on the air. Hello.
 
 [03:09:44] Caller 43:  
 Yes, Art Bell.

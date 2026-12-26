@@ -92,7 +92,28 @@ Well, you know, in one way you want to really laugh incredibly hard. In another 
 Did the press do its job at that press conference? I mean, they did ask about the six-year gap between the beginning of the experiments with the dummies and the experimental aircraft and the balloon trains and all the rest of it, beginning in 1953 through 1969. They asked this colonel, "How can you explain this six-year minimum difference?" And the colonel said his answer was time compression, that people forget dates and events, and they did come back and say, but six years, Colonel, and he just sort of looked perplexed, paused, and said, Well, I really don't have an answer.
 
 [00:18:59] Jaime Shandera:  
-Yeah, it's a shame somebody didn't ask him about dummy compression because you know with a number of bodies found together we only saw single dummies being dropped in individual parachutes. There's also a major discrepancy pointed out by the Time magazine article when the retired Colonel Weaver, and Weaver is an interesting name because Weaver is the one who gave birth to that six pound baby a couple of years ago. The report on the Mogul balloons, you know that six pound book a textbook and propaganda. It was 1994, right? Right. Yeah. And that was as a response to the GAO investigation. Right.
+Yeah, it's a shame somebody didn't ask him about dummy compression because you know with a number of bodies found together we only saw single dummies being dropped in individual parachutes. There's also a major discrepancy pointed out by the Time magazine article when the retired Colonel Weaver, and Weaver is an interesting name because Weaver is the one who gave birth to that six pound baby a couple of years ago. The report on the Mogul balloons, you know that six pound book of-
+
+[00:19:28] Art Bell:  
+Yes.
+
+[00:19:30] Jaime Shandera:  
+Sort of a textbook in propaganda.
+
+[00:19:32] Art Bell:  
+That was 1994, right?
+
+[00:19:34] Jaime Shandera:  
+Right. Yes.
+
+[00:19:35] Art Bell:  
+Mm-hmm.
+
+[00:19:35] Jaime Shandera:  
+And that was as a response to the GAO investigation.
+
+[00:19:38] Art Bell:  
+Right.
 
 [00:19:40] Art Bell:  
 Why do you think the Air Force felt compelled at this time, and a lot of people ask this question after the 1994 report to come back again, and attempt to explain away, right on the anniversary of Roswell, once again the same thing, only with a little added bonus of dummies, which by the way were full human size. They actually showed photographs of them with some test pilots and so forth. Why did they feel the need to come back now and try and explain the whole thing away again?

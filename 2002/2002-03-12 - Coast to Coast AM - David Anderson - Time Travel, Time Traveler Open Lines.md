@@ -137,7 +137,13 @@ Okay.
 Well, you should watch it. It'll help you with tactics. What are you promising? What's your platform?
 
 [00:07:55] Caller 1 (Connor):  
-My platform? No. I'm trying to give back to the senior class of Strongsville.
+My platform?
+
+[00:07:56] Art Bell:  
+No.
+
+[00:07:57] Caller 1 (Connor):  
+I'm trying to give back to the senior class of Strongsville.
 
 [00:08:00] Art Bell:  
 Less less homework.
@@ -709,13 +715,43 @@ So you didn't actually then you didn't really travel in time. You saw ahead in t
 I'm not exactly sure how you would say that. All I know is that something touched me.
 
 [00:27:10] Art Bell:  
-Were you actually okay? Let's put it this way: Were you actually seemingly actually there? Yeah. Oh. Yeah. Well, it's good to hear that. Well, no,
+Were you actually- Okay, let's put it this way: Were you actually seemingly actually there?
+
+[00:27:16] Caller 4:  
+Yeah.
+
+[00:27:17] Art Bell:  
+Oh.
+
+[00:27:19] Caller 4:  
+Yeah.
+
+[00:27:20] Art Bell:  
+Well, it's good to hear that I-
 
 [00:27:22] Caller 4:  
-Hold on a second. I know what you're going to say, Art. I know what you're going to say. Hold on, man. No, I mean this is what this is something that that happened in an instant.
+Well, no, hold on a second. I know what you're going to say, Art.
+
+[00:27:24] Art Bell:  
+What?
+
+[00:27:24] Caller 4:  
+I know what you're going to say.
+
+[00:27:25] Art Bell:  
+What?
+
+[00:27:26] Caller 4:  
+Hold on, man. No, I mean this is what this is something that that happened in an instant.
 
 [00:27:31] Art Bell:  
-Well, what happened in a moment? No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
+Well, what about-
+
+[00:27:32] Caller 4:  
+It happened in a moment.
+
+[00:27:33] Art Bell:  
+No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
 
 [00:27:44] Caller 4:  
 No, it wasn't a brain spasm.
@@ -1672,7 +1708,7 @@ All right. Have you heard of that work at all, doctor?
 You know, no. I have. Well, have I heard of similar work? Yes. Have I heard of Doctor DePalma? No. The similar work I've heard of in the former Soviet Union, they did a lot of work with small metallic rotating cylinders, half immersed in water, and trying to. I mean, there's many attempted documented papers out available on the internet and other sources about some of that work, but I'm not familiar with Doctor DePalma now.
 
 [01:39:00] Art Bell:  
-Now, okay.
+Okay.
 
 [01:39:00] Richard C. Hoagland:  
 His other experiment was he took a Bulova Accutron watch. Remember those?
@@ -1834,10 +1870,22 @@ Huh. Huh. Do you think? Do you think that's all? You really believe it's all wit
 Actually, we're demonstrating it today, and there's nothing. There's honestly, there's really nothing extreme about this. The real extreme thing will be, can we slow down time rate inside the field? The answer is absolutely yes. Can we speed it up? That's the easy part. No, but can we reverse time inside the field? That is something we do not know if we can do. We do not know that yet. We know that we can put. We believe that the technology will allow putting a living person or animal inside the field and to slow the time so that while years pass on the outside, only a few days or a few minutes eventually pass on the inside. So essentially, you move into the future without aging. But what we can't do right now is we can slow the time rate like that, or we can speed it up so you go you age faster than outside, which I don't think most people would want to do. But we don't know if we can actually reverse time yet.
 
 [01:51:06] Art Bell:  
-Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine-volt battery? Okay. And could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future and keep a stable field with them, keeping them there?
+Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine-volt battery?
+
+[01:51:18] David Anderson:  
+Okay.
+
+[01:51:18] Art Bell:  
+And could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future and keep a stable field with them, keeping them there?
 
 [01:51:39] David Anderson:  
-Oh well, the answer is once you're there, you're there. Okay. In the case of the case of the field, once once once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside. Yes. When we turned off the field, you're not going to go back. You've only aged two days. I mean, this is pure classical relativistic physics. You've aged two days while everybody in the world around you has aged three years. When you step out, that's it. You're there. You're there three years in the future, having only aged two years over two days over the three years.
+Oh well, the answer is once you're there, you're there. Okay. In the case of the case of the field, once once once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
+
+[01:51:57] Art Bell:  
+Yes.
+
+[01:51:57] David Anderson:  
+When we turned off the field, you're not going to go back. You've only aged two days. I mean, this is pure classical relativistic physics. You've aged two days while everybody in the world around you has aged three years. When you step out, that's it. You're there. You're there three years in the future, having only aged two years over two days over the three years.
 
 [01:52:15] Art Bell:  
 Uh huh.
@@ -1984,7 +2032,7 @@ Hello.
 Hello. Where are you?
 
 [02:01:07] Caller 7 (Anne):  
-Malhevia, Ohio.
+Mount Healthy, Ohio.
 
 [02:01:09] Art Bell:  
 Okay. Welcome.
@@ -1993,7 +2041,13 @@ Okay. Welcome.
 Thank you, Doctor Anderson. I was curious. I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
 
 [02:01:24] David Anderson:  
-An MHD reactor? No, it's when I said plasma generator, it's like the plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
+An MHD reactor?
+
+[02:01:25] Caller 7 (Anne):  
+Mm-hmm.
+
+[02:01:27] David Anderson:  
+No, it's when I said a plasma generator, it's like a plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
 
 [02:01:56] Caller 7 (Anne):  
 Ionizing a gas field.
@@ -2502,7 +2556,13 @@ No, no, because that would you couldn't answer that. Are there aspects of it tha
 I'd say it this way: the answer to that question is yes. There are aspects that I cannot talk about, and obviously, any time you have research of this nature, what is released publicly is typically a generation behind what is really going on.
 
 [02:32:29] Art Bell:  
-Oh, really? Yes. Well, that says a whole lot. Gee, we can all wonder where the next generation is that's going on right now. My, my, my, my.
+Oh, really?
+
+[02:32:30] David Anderson:  
+Yes.
+
+[02:32:31] Art Bell:  
+Well, that says a whole lot. Gee, we can all wonder where the next generation is that's going on right now. My, my, my, my.
 
 [02:32:38] David Anderson:  
 Well, no, it just this is going to be a fascinating two years. I mean, when you look at what's going on, and I won't even that's not even if you want to talk about the Time Travel Research Center at all. One of my biggest passions is people really need to take a look at what's going on with our understanding of time. I mean, it is being turned upside down within within the last two years. There have been at least four or five significant events that have totally, you know, validated new views of time. But sometimes we just race through life and we don't see these things.

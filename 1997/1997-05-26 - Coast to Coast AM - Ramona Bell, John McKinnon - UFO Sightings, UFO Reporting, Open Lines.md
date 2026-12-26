@@ -1073,7 +1073,19 @@ Well, it's drawing all this publicity to Door County and it's directly tied to D
 Yeah, but why would that stop tourism? I mean,
 
 [01:11:26] Caller 11 (Eric):  
-It's not the image that they want. No, yeah. You also have to remember, Peterson. I believe it's Peterson Builders. It's been a while since it's been up there. I mean, big naval contracts. There's also there's rumored to have a lot of retired FBI and retired CIA agents that live up there. If not full time, then during the summer or the winter months. Really? Yeah. It's a very- it's a great place to retire. Well, a lot of federal agents up there that are retired.
+It's not the image that they want. No, yeah. You also have to remember, Peterson. I believe it's Peterson Builders. It's been a while since it's been up there. I mean, big naval contracts. There's also there's rumored to have a lot of retired FBI and retired CIA agents that live up there. If not full time, then during the summer or the winter months.
+
+[01:11:46] Art Bell:  
+Really?
+
+[01:11:47] Caller 11 (Eric):  
+Yeah. It's a very- it's a great place to retire.
+
+[01:11:52] John McKinnon:  
+Well, in-
+
+[01:11:52] Caller 11 (Eric):  
+A lot of federal agents up there that are retired.
 
 [01:11:55] Art Bell:  
 Well, John's retired, just not the way he wanted.
@@ -1527,7 +1539,13 @@ That is correct.
 Well, it sounds to me like a dichotomy here.
 
 [01:39:30] Art Bell:  
-You mean like a double standard? Yeah. It may well be. The reason I don't allow scripture read on the air, although I have allowed some guests to read scripture, I don't allow callers to read it, so that this doesn't turn into some sort of religious church service of the air, which I'm not going to allow to occur. So when I have a guest like Elizabeth Clare Prophet, or for that matter, Christian guests that I've had, I have allowed at that time scripture quoting. In one instance, I even did it myself from Revelations.
+You mean like a double standard?
+
+[01:39:32] Caller 22 (Bill):  
+Yeah.
+
+[01:39:33] Art Bell:  
+It may well be. The reason I don't allow scripture read on the air, although I have allowed some guests to read scripture, I don't allow callers to read it, so that this doesn't turn into some sort of religious church service of the air, which I'm not going to allow to occur. So when I have a guest like Elizabeth Clare Prophet, or for that matter, Christian guests that I've had, I have allowed at that time scripture quoting. In one instance, I even did it myself from Revelations.
 
 [01:40:06] Caller 22 (Bill):  
 Do you think that Elizabeth Clare Prophet, her New Age philosophy, is a religion?
@@ -1785,7 +1803,13 @@ Ah, doing quite well. How's, how's the? Oh, I got a fax from the chat club.
 You did?
 
 [01:51:05] Art Bell:  
-In San Antonio, somewhere here, about Victor, and here it is. Ah, let's see. Was this? Yeah. Here here it is. I'll read it to you. It's from Alex.
+In San Antonio, somewhere here, about Victor, and here it is. Ah, let's see. Was this? Yeah. Here here it is. I'll read it to you.
+
+[01:51:15] Caller 27 (Floyd):  
+Uh-huh.
+
+[01:51:16] Art Bell:  
+It's from Alex.
 
 [01:51:18] Caller 27 (Floyd):  
 Right.
@@ -2085,10 +2109,10 @@ Yes, it is.
 Okay. It was open line.
 
 [02:00:18] Art Bell:  
-Is open line.
+Is open lines, yes.
 
 [02:00:19] Caller 30:  
-Yes. Is open line. And anyway, I wanted to know why. Why? Okay. My thing is why me? Because there was this girl that was abducted and she was murdered and like, don't ask me why. I was in the laundromat when I see the advertisement.
+Is open line. And anyway, I wanted to know why. Why? Okay. My thing is why me? Because there was this girl that was abducted and she was murdered and like, don't ask me why. I was in the laundromat when I see the advertisement.
 
 [02:00:36] Art Bell:  
 Wait, wait, wait. Slow down.

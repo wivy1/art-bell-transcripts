@@ -439,10 +439,10 @@ You think so?
 Yeah, of course. Face in the sky. Come on, that's paranormal all the way. Sure, no, no, we can't. Listen, let me instruct all of you now. Again, the reason we can't take these is obvious. There is no way whether I can ask a panel of people whether this man saw a face in the sky. No matter how the story may proceed from there. So, we've got to hold this to non-paranormal. As hard as that is for y'all, we've got to hold it to the non-paranormal arena. First-time caller line, you're on the air. Hello.
 
 [00:34:29] Caller 10:  
-Hi, Art.
+Hi, Art. How are you?
 
 [00:34:31] Art Bell:  
-How are you? Okay. And you're in a big truck.
+Okay. And you're in a big truck.
 
 [00:34:33] Caller 10:  
 I'm in a big truck here. This is for you.
@@ -1240,10 +1240,16 @@ And I'm not a man.
 Oh, sir.
 
 [01:01:05] Art Bell:  
-Not even close to a man. Not a sir either. All right. East of the Rockies, you're on the air.
+Not even close to a man. Not a sir either. Just Art. East of the Rockies, you're on the air.
 
 [01:01:12] Caller 23 (Clifford):  
-Hey, hi, all right, how you doing? Okay. I got a great truth or trash story for you.
+Hey, hi, Art, how you doing?
+
+[01:01:14] Art Bell:  
+Okay.
+
+[01:01:15] Caller 23 (Clifford):  
+I got a great truth or trash story for you.
 
 [01:01:18] Art Bell:  
 Let's hear it.
@@ -1255,7 +1261,13 @@ All right. It is definitely not paranormal.
 Okay.
 
 [01:01:22] Caller 23 (Clifford):  
-I'm a. An office of about seven years old. I'm a little nervous. I'm sorry. That's right. I've been. When I was about seven years old, I lived most of my young life on a farm.
+I'm a- and I was about seven years old. I'm a little nervous. I'm sorry.
+
+[01:01:26] Art Bell:  
+That's all right.
+
+[01:01:26] Caller 23 (Clifford):  
+I've been- When I was about seven years old, I lived most of my young life on a farm.
 
 [01:01:31] Art Bell:  
 Yes.
@@ -1981,7 +1993,13 @@ Huh. You know what? I've got a break coming up. I've got a newscast coming up. T
 No problem.
 
 [01:26:52] Art Bell:  
-Really? Not for you, that's for sure, huh? Yeah. All right. Hold it right there, then. CEO of a drug company. Millionaire. That'll be him. We'll be right back.
+Really? Not for you, that's for sure, huh?
+
+[01:26:55] Caller 38 (Checkmate):  
+Yeah.
+
+[01:26:55] Art Bell:  
+All right. Hold it right there, then. CEO of a drug company. Millionaire. That'll be him. We'll be right back.
 
 [01:28:56] Art Bell:  
 Well, as secrets go, this is a pretty good one. This fellow has, if true, he claims to be CEO of a large drug company. Now retired, on his yacht out in the little middle of Lake Tahoe right now. Retired, I suppose, with some kind of golden parachute, huh?
@@ -5098,10 +5116,22 @@ Well, no, because you see, they don't. It's close enough to what they the outlin
 You know, I'd really rather know why you play harem girl.
 
 [03:13:38] Caller 98:  
-Well, hey, don't you and Moda sometimes play shoot-'em-up cowboy or you know whatever? Yeah. Okay then, but no, that stuff is true.
+Well, hey, don't you and Moda sometimes play shoot-'em-up cowboy or, or, or, you know, whatever?
+
+[03:13:49] Art Bell:  
+Yeah.
+
+[03:13:50] Caller 98:  
+Okay then, but no, that stuff is true.
 
 [03:13:54] Art Bell:  
-Wait, wait, wait! How old are you? Well. The truth.
+Well, wait, wait, wait! How old are you?
+
+[03:13:58] Caller 98:  
+Well-
+
+[03:13:58] Art Bell:  
+The truth.
 
 [03:14:00] Caller 98:  
 Okay, my parents don't like that I do this. Okay, but anyway, I really called to tell you the story about my cat.

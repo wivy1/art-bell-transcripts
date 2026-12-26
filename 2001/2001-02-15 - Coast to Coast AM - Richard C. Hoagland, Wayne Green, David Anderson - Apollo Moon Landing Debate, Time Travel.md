@@ -560,19 +560,43 @@ But in the long term, 20, 30 years out, they died of cancer. This is the technic
 That percentage of people are going to die of cancer.
 
 [00:26:45] Richard C. Hoagland:  
-One out of nine, just on the average. What are the cancer statistics? I think I asked Collier this, and he didn't know.
+One out of nine?
+
+[00:26:46] Wayne Green:  
+Just on the average.
+
+[00:26:47] Richard C. Hoagland:  
+What are the cancer statistics? I think I asked Collier this, and he didn't know.
 
 [00:26:51] Wayne Green:  
 It's about 30%.
 
 [00:26:53] Art Bell:  
-You mean in the end, people who in the end, right? Yeah. Okay. Well, maybe that's about right. I have to be
+You mean in the end, people who-
+
+[00:26:55] Wayne Green:  
+In the end, right.
+
+[00:26:56] Art Bell:  
+Yeah. Okay. Well, maybe that's about right. I- a lot of people-
 
 [00:26:59] Wayne Green:  
-About less than 1%.
+Used to be about less than 1%.
 
 [00:27:01] Art Bell:  
-A lot of people die of cancer, gentlemen. I'd like your own answer to this question, and short as possible. Really are. Gosh, it's sounding familiar. The one laughing knows who it's directed to. My question would be, and I think it's a good one: Why the hell haven't we gone back to the moon? I mean, we've got water that may well be on the moon. I think they've just about conclusively proven that we could actually have a base there. It is strange, is it not, that all these years have gone by and we haven't gone back to the moon?
+A lot of people die of cancer, gentlemen. I'd like your own answer to this question, and short as possible. And the one-
+
+[00:27:11] Richard C. Hoagland:  
+Really, Art?
+
+[00:27:11] Art Bell:  
+The one-
+
+[00:27:12] Richard C. Hoagland:  
+Gosh, it's sounding familiar.
+
+[00:27:13] Art Bell:  
+The one laughing knows who it's directed to. My question would be, and I think it's a good one: Why the hell haven't we gone back to the moon? I mean, we've got water that may well be on the moon. I think they've just about conclusively proven that we could actually have a base there. It is strange, is it not, that all these years have gone by and we haven't gone back to the moon?
 
 [00:27:38] Wayne Green:  
 I think this also helps explain why they're covering up what they've spotted on Mars, because if they let it out that they've spotted artifacts there that need to be looked at more carefully, there's going to be a big outcry. Oh, let's go send somebody up there to look at it, and they can't do it.
@@ -1558,7 +1582,10 @@ But there's no, in other words, you don't have a motion between the receiver and
 All right. Have you heard of that work at all, Doctor?
 
 [01:45:15] David Anderson:  
-You know, no. I have. Well, have I heard of similar work? Yes. Have I heard of Doctor DePalma? No. The similar work I've heard of in the former Soviet Union. They did a lot of work with small metallic rotating cylinders, half immersed in water, and trying to. I mean, there's many attempted documented papers out available on the internet and other sources about some of that work. But I'm not familiar with Doctor Palmer now. Okay.
+You know, no. I have. Well, have I heard of similar work? Yes. Have I heard of Doctor DePalma? No. The similar work I've heard of in the former Soviet Union. They did a lot of work with small metallic rotating cylinders, half immersed in water, and trying to. I mean, there's many attempted documented papers out available on the internet and other sources about some of that work. But I'm not familiar with Doctor Palmer now.
+
+[01:45:41] Art Bell:  
+Okay.
 
 [01:45:41] Richard C. Hoagland:  
 His other experiment was he took a Bulova Accutron watch. Remember those?
@@ -1732,10 +1759,22 @@ Huh. Huh. Do you think? Do you think that's all? You really believe it's all wit
 Actually, we're demonstrating it today, and there's nothing. There's honestly, there's really nothing extreme about this. The real extreme thing will be: can we slow down time rate inside the field? The answer is absolutely yes. Can we speed it up? That's the easy part. Now, all right, well, can we reverse time inside the field? That is something we do not know if we can do. We do not know that yet. We know that we can put. We believe that the technology will allow putting a living person or animal inside the field and to slow the time so that while years pass on the outside, only a few days or a few minutes eventually here pass on the inside. So essentially, you move into the future without aging. But what we can't do right now is we can slow the time rate like that, or we can speed it up so you go you age faster than outside, which I don't think most people would want to do. But we don't know if we can actually reverse time yet.
 
 [01:57:48] Art Bell:  
-Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine volt battery? Okay, and could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future, and keep a stable field with them, keeping them there?
+Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine volt battery?
+
+[01:57:59] David Anderson:  
+Okay.
+
+[01:58:00] Art Bell:  
+And could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future, and keep a stable field with them, keeping them there?
 
 [01:58:20] David Anderson:  
-Oh well, the answer is once you're there. Okay, in the case of in the case of the field, once you if you were inside, if you were inside theoretically, if you were inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside, when we turned off the field, you're not going to go back. You've only aged two days. I mean, this is pure classical relativistic physics. You've aged two days while everybody in the world around you has aged three years. When you step out, that's it. You're there. You're there three years in the future, having only aged two years over two days over the three years.
+Oh well, the answer is once you're there, you're there. Okay, in the case of in the case of the field, once you if you were inside, if you were inside theoretically, if you were inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
+
+[01:58:38] Art Bell:  
+Yes.
+
+[01:58:38] David Anderson:  
+When we turned off the field, you're not going to go back. You've only aged two days. I mean, this is pure classical relativistic physics. You've aged two days while everybody in the world around you has aged three years. When you step out, that's it. You're there. You're there three years in the future, having only aged two years over two days over the three years.
 
 [01:58:57] Art Bell:  
 Uh-huh.
@@ -1861,7 +1900,13 @@ Yeah, we motivate a lot of people to do that, actually.
 You know, we were quite impressed last year. Literally, seriously, we did. We moved to a high volume server after your show last year because unfortunately we crashed once as a result of all the traffic you brought.
 
 [02:07:21] Art Bell:  
-Yeah, we teach lessons in bandwidth. All right. Listen, I've got a lot of people who'd like to talk to you, so let's open the line and see what we get out there. How about that? Okay. All right. First-time caller line. You're on the air with Dr. David Anderson. Hi.
+Yeah, we teach lessons in bandwidth. All right. Listen, I've got a lot of people who'd like to talk to you, so let's open the line and see what we get out there. How about that?
+
+[02:07:29] David Anderson:  
+Okay.
+
+[02:07:29] Art Bell:  
+All right. First-time caller line. You're on the air with Dr. David Anderson. Hi.
 
 [02:07:33] Caller 1 (Anne):  
 Hello.
@@ -1879,7 +1924,13 @@ Okay. Welcome.
 Thank you. Dr. Anderson, I was curious. I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
 
 [02:07:52] David Anderson:  
-An MHD reactor? No. It's when I said a plasma generator, it's like a plasma generator. Typically, what we do is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator.
+An MHD reactor?
+
+[02:07:53] Caller 1 (Anne):  
+Mm-hmm.
+
+[02:07:55] David Anderson:  
+No. It's when I said a plasma generator, it's like a plasma generator. Typically, what we do is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator.
 
 [02:08:24] Caller 1 (Anne):  
 They're just ionizing a gas field.
