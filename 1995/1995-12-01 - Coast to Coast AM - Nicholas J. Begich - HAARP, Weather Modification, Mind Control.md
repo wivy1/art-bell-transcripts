@@ -488,13 +488,25 @@ Yes, sir,
 They sold that Congress on this counter-proliferation, non-proliferation application of the technology and the Congress said to him in the Senate report, you can't have any more money till you make that a principal part of your project. In effect, it delayed the project for a year, which has given gave us time to finish our work, get it out in front of the public, and is delaying it long enough for people to react. And maybe they won't get that second round of funding if enough people complain to the Congress.
 
 [01:07:38] Art Bell:  
-Maybe, maybe. But you know, these kind of projects seem to find a way and a route and funding somehow or another through some black project. That's
+Maybe, maybe. But you know, these kind of projects seem to find a way and a route and funding somehow or another through some black project.
 
 [01:07:46] Nicholas J. Begich:  
-And that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book. What they then did is sell out that subsidiary to a company called E-Systems, which was featured in the Washington Post and 60 Minutes early this year and late last year as being one of the most secret companies in the U.S. I
+That's- and that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book.
+
+[01:08:18] Art Bell:  
+Mm-hmm.
+
+[01:08:19] Nicholas J. Begich:  
+What they then did is sell out that subsidiary to a company called E-Systems, which was featured in the Washington Post and 60 Minutes early this year and late last year-
+
+[01:08:30] Art Bell:  
+Oh, yes.
+
+[01:08:30] Nicholas J. Begich:  
+as being one of the most secret companies in the U.S.
 
 [01:08:32] Art Bell:  
-Recall, yes.
+I recall, yes.
 
 [01:08:33] Nicholas J. Begich:  
 It has $2.1 billion in annual sales, most of which one point eight billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
@@ -1161,16 +1173,22 @@ Oh yes, I do recall that. Yes.
 That they were feeling, and I remarked at the time because I had been having similar feelings. I went, "Gee, what is that?" And there was never anything anybody could pin on that, doctor. Could this be related?
 
 [02:10:31] Nicholas J. Begich:  
-Okay, the HAARP facility did not start operating. The first test was December 15th, 1994. So
+Okay, the HAARP facility did not start operating. The first test was December 15th, 1994. So-
 
 [02:10:37] Art Bell:  
-Ah yes, but you said there were other
+Ah yes, but you said there were other-
 
 [02:10:39] Nicholas J. Begich:  
-Exactly. So there are other radio frequency transmitters, and and you know, and I think there's you know there's probably it would be it would be more unbelievable to suspect that they didn't have smaller units in battlefield use at this particular juncture. And there's a lot of speculation that they utilized smaller systems for the Gulf War and some of these larger systems for other experiments. Battle
+Exactly.
+
+[02:10:41] Art Bell:  
+Uh-huh.
+
+[02:10:42] Nicholas J. Begich:  
+So there are other radio frequency transmitters, and and you know, and I think there's you know there's probably it would be it would be more unbelievable to suspect that they didn't have smaller units in battlefield use at this particular juncture. And there's a lot of speculation that they utilized smaller systems for the Gulf War and some of these larger systems for other experimentation.
 
 [02:11:06] Art Bell:  
-Battlefield HAARP, so to speak, huh?
+Battle- battlefield HAARP, so to speak, huh?
 
 [02:11:08] Nicholas J. Begich:  
 Right, and you know, and what we did in the text is we touched on those things, but we really delineate between what speculation and what the facts are. And as we roll through the book, each place where there's a fact, we footnote it right at the bottom of the page, so a person can go right to it and know where we drew it from.
@@ -1851,46 +1869,46 @@ All right.
 Good talking to you.
 
 [02:52:48] Art Bell:  
-Right. Good talking to you. Three-page limit. And by the way, anybody who faxes me any more than three pages, it never gets to me. My fax machine digests into memory before it prints, and I'm happy to get faxes from you. But if you fax, you're just wasting your money. I'll never see it. It digests, and anything that comes more than three pages is simply dropped in memory prior to printing. I do that to conserve fax paper. I have no choice. So don't make it in excess of three pages. My fax number, though, is area code 702-727-8499, 702-727-8499. My email address is artbell@aol.com. That's easy, artbell@aol.com. Or you may want to join our news group on the internet. And the way you do that, well, actually, if you don't know, I can't. I don't have time to tell you right now. But the news group is alt. That's alternate. Alt. Dot fan. Dot art. Dash in the middle. Bell. So you join it from the internet. I guess any point on the planet. That's alt. Dot fan. Dot art. dot a r t dash in the middle b e l l that is the designation that will take you to our news group east of the Rockies you're on the air and I didn't push the button now east of the Rockies you're on the air
+Right. Good talking to you. Three-page limit. And by the way, anybody who faxes me any more than three pages, it never gets to me. My fax machine digests into memory before it prints, and I'm happy to get faxes from you. But if you fax, you're just wasting your money. I'll never see it. It digests, and anything that comes more than three pages is simply dropped in memory prior to printing. I do that to conserve fax paper. I have no choice. So don't make it in excess of three pages. My fax number, though, is area code 702-727-8499, 702-727-8499. My email address is artbell@aol.com. That's easy, artbell@aol.com. Or you may want to join our news group on the internet. And the way you do that, well, actually, if you don't know, I can't. I don't have time to tell you right now. But the news group is alt. That's alternate. Alt. Dot fan. Dot art. Dash in the middle. Bell. So you join it from the internet. I guess any point on the planet. That's A L T dot F A N dot A R T, dash in the middle, B E L L. That is the designation that will take you to our news group. East of the Rockies, you're on the air. And I didn't push the button. Now, east of the Rockies, you're on the air.
 
 [02:54:40] Caller 25:  
-Almost the last caller as usual
+Almost the last caller, as usual.
 
 [02:54:42] Art Bell:  
-Almost yes
+Almost, yes.
 
 [02:54:43] Caller 25:  
-Your little friend in Minneapolis
+Your little friend in Minneapolis.
 
 [02:54:45] Art Bell:  
-How you doing
+How you doing?
 
 [02:54:46] Caller 25:  
-Good interesting program
+Good. Interesting program.
 
 [02:54:49] Art Bell:  
-I'm glad you enjoy it was yes did
+I'm glad you enjoy- it was, yes.
 
-[02:54:53] Caller 25:  
-Excuse me Steve asked the question I was going to ask you
+[02:54:50] Caller 25:  
+Really did. Excuse me. Steve asked the question I was going to ask you.
 
 [02:54:58] Art Bell:  
-Who did
+Who did?
 
 [02:54:59] Caller 25:  
-Steve
+Steve.
 
 [02:54:59] Art Bell:  
-Steve
+Steve.
 
 [02:55:00] Caller 25:  
-the audio
+About the audio.
 
 [02:55:01] Art Bell:  
-Steve always asks a question yes
+Steve always asks a question.
 
 [02:55:03] Caller 25:  
-He certainly does and Doc always makes a comment.
+Yes, he certainly does, and Doc always makes a comment.
 
 [02:55:10] Art Bell:  
 Yes,

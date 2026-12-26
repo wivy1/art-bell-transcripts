@@ -1570,16 +1570,22 @@ When I'm gone, I'm going to the hole.
 Well, but maybe not now, huh?
 
 [00:56:54] Mel Waters:  
-Well, that's a matter for conjecture. I today I didn't have a chance to mention it. I, you know, after finding out, you know, the story about the black beam, you know, I the other day I thought I'd go out there and do some more research amongst my neighbors who you know may have
+Well, that's a matter for conjecture. I today I didn't have a chance to mention it. I, you know, after finding out, you know, the story about the black beam, you know, I the other day I thought I'd go out there and do some more research amongst my neighbors who, you know, may have-
 
 [00:57:13] Art Bell:  
 That makes sense. You can't go on the property. Might as well talk to the neighbors.
 
 [00:57:16] Mel Waters:  
-Yeah, sure. So you know, you go buy him a cup of coffee and find out a few things here. Anyway, I had talked to one gentleman who's really quite elderly and has lived in the area for a long time. But he said that originally, and this is going way back, so this must go back about 40, 50, maybe longer. That there was a series of around the hole. There was a series of stone columns. I said stone columns and
+Yeah, yeah.
+
+[00:57:17] Art Bell:  
+Sure.
+
+[00:57:17] Mel Waters:  
+So you know, you go buy him a cup of coffee and find out a few things here. Anyway, I had talked to one gentleman who's really quite elderly and has lived in the area for a long time. But he said that originally, and this is going way back, so this must go back about 40, 50, maybe longer, that there was a series of- around the hole, there was a series of stone columns. I said, "Stone columns?" And-
 
 [00:57:45] Art Bell:  
-Stone columns.
+Stone columns?
 
 [00:57:47] Mel Waters:  
 Yeah, and so I asked him, you know, could he like, you know, I sketched out a little how the property looks there and see if he could place the stone columns on it.
@@ -3894,19 +3900,31 @@ Pardon?
 They usually don't like that stuff.
 
 [02:36:43] Mel Waters:  
-No, but we had found some of the plants that I had grown out there had some very remarkable properties and
+No, but we had found some of the plants that I had grown out there had some very remarkable properties, and-
 
 [02:36:52] Art Bell:  
-You think that was has anything to do with the area where they were originally
+You think that would have anything to do with the area where they were originally-
 
 [02:36:56] Mel Waters:  
-Absolutely that
+Absolutely, that-
 
 [02:36:57] Art Bell:  
-Near the hole
+Near the hole?
 
 [02:36:57] Mel Waters:  
-Absolutely because I've had other plants there that were not native to the hole property that did not have similar results so I know that growing in proximity of the hole and we did a lot of cultivation I grew a lot of that one of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did right I try to find similar conditions out there in Australia as well
+Absolutely, because I've had other plants there that were not native to the hole property that did not have similar results. So I know that-
+
+[02:37:08] Art Bell:  
+Huh.
+
+[02:37:09] Mel Waters:  
+growing in proximity of the hole- and we did a lot of cultivation there. I grew a lot of that- one of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did, and-
+
+[02:37:25] Art Bell:  
+Right.
+
+[02:37:26] Mel Waters:  
+I try to find similar conditions out there in Australia as well.
 
 [02:37:29] Art Bell:  
 Yeah but when I say Mel, what happened? I mean, how did you go from being relatively rich and well off in Australia, now you're back here, not well off?
@@ -4548,13 +4566,13 @@ No, no,
 I can't say as I blame you really.
 
 [03:00:59] Mel Waters:  
-Right, right now I'm keeping some of my cards close to the vest because I'd like to put some of the screws on my former wife there to see that hey you know let her know and I hope she's listening that hey you know what happened to me
+Right, right now I'm keeping some of my cards close to the vest because I'd like to put some of the screws on my former wife there to see that- hey, you know, let her know, and I hope she's listening, that, hey, you know, what happened to me-
 
 [03:01:21] Art Bell:  
-Can happen to you
+Can happen to you?
 
 [03:01:22] Mel Waters:  
-Can happen to you and it might be worth your while to keep me a little bit quiet about things you know.
+Can happen to you, and it might be worth your while to, you know, keep me a little bit quiet about things, you know.
 
 [03:01:30] Art Bell:  
 Say, $25,000?
