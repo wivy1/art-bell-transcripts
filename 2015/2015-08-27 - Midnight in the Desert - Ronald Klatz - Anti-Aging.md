@@ -1064,7 +1064,7 @@ We have Ayurvedic medicine, which is the Indian form of medicine that go that go
 Sure.
 
 [01:07:47] Ronald Klatz:  
-Well, patent medicines, you know, cost you know a tenth of a penny to produce, and they can sell them for you know a dollar or a hundred dollars a pill because they're patented. Whereas the empirical medicines, which are you know natural medicines, you know, they might cost you know 3¢, 5¢ a pill because that's you know they only cost a penny to produce, and they're not patentable. And so, from a business, again, a business. You know, I said my position was that we have let medicine become a business instead of a healing art, and that's why medicine is so, you know, messed up,
+Well, patent medicines, you know, cost you know a tenth of a penny to produce, and they can sell them for you know $1 or $100 a pill because they're patented. Whereas the empirical medicines, which are you know natural medicines, you know, they might cost you know 3¢, 5¢ a pill because that's you know they only cost a penny to produce, and they're not patentable. And so, from a business, again, a business. You know, I said my position was that we have let medicine become a business instead of a healing art, and that's why medicine is so, you know, messed up,
 
 [01:08:29] Art Bell:  
 Screwed up, completely messed up.
