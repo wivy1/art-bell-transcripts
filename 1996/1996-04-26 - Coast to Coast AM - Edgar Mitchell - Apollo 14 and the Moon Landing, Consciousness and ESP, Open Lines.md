@@ -1539,7 +1539,7 @@ That chance could have produced that result.
 That result. That's incredible.
 
 [01:45:01] Edgar Mitchell:  
-Yeah, it was very significant. It was quite in keeping with what scientists had found in the laboratory for thirty years or more.
+Yeah, it was very significant. It was quite in keeping with what scientists had found in the laboratory for 30 years or more.
 
 [01:45:08] Art Bell:  
 Did NASA know you were going to do that?

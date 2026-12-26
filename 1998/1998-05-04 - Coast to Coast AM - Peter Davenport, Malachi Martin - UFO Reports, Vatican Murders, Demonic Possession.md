@@ -434,7 +434,7 @@ No, I'm suggesting that he has drawn on himself a demonic attention which he cou
 All right, Father Malachi Martin, hold it right there. That's plenty, thank you, to digest for the moment. From the high desert, this is Coast to Coast AM.
 
 [00:39:26] Art Bell:  
-His wife shot another man. Who shot them? Committed suicide. All of this inside the walls of the Vatican. The killing, the first inside the walls of the Vatican in our living memory. I guess there may have been a hundred and fifty years ago something may have happened, and we were talking about that before the break. Just an incredible occurrence. And Father Martin began to say that Pope John Paul. I think this bears repeating, and some and trying to understand, Father Pope John Paul has been in some way affected himself.
+His wife shot another man. Who shot them? Committed suicide. All of this inside the walls of the Vatican. The killing, the first inside the walls of the Vatican in our living memory. I guess there may have been 150 years ago something may have happened, and we were talking about that before the break. Just an incredible occurrence. And Father Martin began to say that Pope John Paul. I think this bears repeating, and some and trying to understand, Father Pope John Paul has been in some way affected himself.
 
 [00:40:09] Malachi Martin:  
 It must be a cause of great anguish for him.

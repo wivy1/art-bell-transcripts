@@ -1559,7 +1559,7 @@ Now the ASAT was launched in February. That was a definitive test. It was one of
 I thought so. Also, aren't they developing a six engine bomber?
 
 [02:33:45] Charles R. Smith:  
-Right now, their unmanned vehicles and UAV programs are fairly early on, but they have been able to make dramatic improvements in both the range and size of their systems. I would still say that we're a good ten years, fifteen years ahead of them.
+Right now, their unmanned vehicles and UAV programs are fairly early on, but they have been able to make dramatic improvements in both the range and size of their systems. I would still say that we're a good 10 years, 15 years ahead of them.
 
 [02:34:04] Art Bell:  
 Okay, very quickly, Steve in Orange County, you're on with Charles, and not a lot of time.

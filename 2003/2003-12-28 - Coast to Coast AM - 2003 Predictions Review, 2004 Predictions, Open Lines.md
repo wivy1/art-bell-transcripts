@@ -835,7 +835,7 @@ Yes, sir. I think it's number three this tonight from Canada.
 Actually, that may be yes.
 
 [00:41:27] Caller 10 (Derek):  
-Yeah. Anyway, it's a pleasure to talk with you. I've been listening to your show for the full fifteen years plus. Enjoyed it very, very much.
+Yeah. Anyway, it's a pleasure to talk with you. I've been listening to your show for the full 15 years plus. Enjoyed it very, very much.
 
 [00:41:36] Art Bell:  
 Thank you.

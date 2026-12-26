@@ -1103,7 +1103,7 @@ Well, two things here. One, I have heard that long-term prisoners who have been,
 Oh, that's correct.
 
 [01:21:40] Art Bell:  
-You know, people have been in prison thirty and forty years; those kinds.
+You know, people have been in prison 30 and 40 years; those kinds.
 
 [01:21:44] Brendan Cook:  
 In fact, in this prison, there was a man who, I believe, was incarcerated for 40 years, somewhere between 30 and 40 years. And of course, by this time, by the time his parole had come up, he was older. His family had moved away and pretty much forgotten about him. They let him out, and he went onto the front yard of the prison, ate his lunch, and walked back inside and asked to be let back in.

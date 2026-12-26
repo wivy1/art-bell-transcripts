@@ -1457,7 +1457,7 @@ But that's how convoluted the politics of space the hidden agendas of our space 
 Another subject, David. Right at the top of the hour, you were saying sending people up virtually atop firecrackers may not be the ultimate answer. Where were you going?
 
 [02:07:07] David Livingston:  
-Well, that is what we're doing, and our launch technology has really not changed for thirty years or more. And this is true for sending military things up there too. So it's not just in the commercial market. So I keep asking the question: What has happened? Why is technology advancing all around us, and our damn launch technology just stays flat where it is? I mean, you know,
+Well, that is what we're doing, and our launch technology has really not changed for 30 years or more. And this is true for sending military things up there too. So it's not just in the commercial market. So I keep asking the question: What has happened? Why is technology advancing all around us, and our damn launch technology just stays flat where it is? I mean, you know,
 
 [02:07:29] Art Bell:  
 Good question.

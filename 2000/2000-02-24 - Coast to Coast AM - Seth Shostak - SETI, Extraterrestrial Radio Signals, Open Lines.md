@@ -1391,7 +1391,7 @@ So we're kind of the new kids on the block.
 Very short time. Yes.
 
 [01:35:52] Seth Shostak:  
-And there are going to be civilizations out there that are way ahead of ours. I don't mean a hundred years ahead of us. I don't mean a thousand years. They're going to be way ahead of us.
+And there are going to be civilizations out there that are way ahead of ours. I don't mean 100 years ahead of us. I don't mean 1,000 years. They're going to be way ahead of us.
 
 [01:36:00] Art Bell:  
 Right.

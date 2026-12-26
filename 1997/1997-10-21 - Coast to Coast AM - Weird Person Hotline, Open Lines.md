@@ -451,7 +451,7 @@ I'm sorry.
 There would be a definite use for that machine in, say, a sperm bank, right?
 
 [00:45:14] Caller 5:  
-That makes sense. I mean, certainly we've sold a few, but because of the age that we live in, there's a lot of people who either, let's say, in the case of men who do not have access to ladies, or who think that they don't, which amounts to the same thing, and who are afraid to take care of those matters the way people did fifty years ago, or maybe even fifteen or twenty years ago, or ten years ago.
+That makes sense. I mean, certainly we've sold a few, but because of the age that we live in, there's a lot of people who either, let's say, in the case of men who do not have access to ladies, or who think that they don't, which amounts to the same thing, and who are afraid to take care of those matters the way people did 50 years ago, or maybe even 15 or 20 years ago, or 10 years ago.
 
 [00:45:41] Art Bell:  
 And then, of course, there's safe sex and AIDS and all the rest of that too.

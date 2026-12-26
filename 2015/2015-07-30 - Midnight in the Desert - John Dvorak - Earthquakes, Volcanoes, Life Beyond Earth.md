@@ -358,7 +358,7 @@ That's right, for decades. As another example, you probably remember what happen
 Yes, I do.
 
 [00:25:24] John Dvorak:  
-Well, that was not just an isolated earthquake. That was actually part of an earthquake storm. Sumatra was very quiet in terms of earthquakes for over a hundred years, and then in 2001 there was the first magnitude eight earthquake, and they have now had six, six in 14 years.
+Well, that was not just an isolated earthquake. That was actually part of an earthquake storm. Sumatra was very quiet in terms of earthquakes for over 100 years, and then in 2001 there was the first magnitude eight earthquake, and they have now had six, six in 14 years.
 
 [00:25:49] Art Bell:  
 It was horrible. You know, the tsunami from it was horrible.

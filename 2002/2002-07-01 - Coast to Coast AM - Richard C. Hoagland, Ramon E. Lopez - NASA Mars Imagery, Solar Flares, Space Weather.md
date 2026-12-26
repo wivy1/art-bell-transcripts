@@ -2021,7 +2021,7 @@ About every every half a million years or so, every five hundred thousand years,
 There's a big but, but but we then we're overdue.
 
 [02:42:49] Ramon E. Lopez:  
-Yes and no. I mean, when you look at the record, some of them sometimes it's a million years or more in a reversal. Sometimes it's much quicker.
+Yes and no. I mean, when you look at the record, some of them sometimes it's 1 million years or more in a reversal. Sometimes it's much quicker.
 
 [02:42:58] Art Bell:  
 But like the big one for California, it could occur any time. In other words, half million's already passed, and we're headed toward three quarters of a million right now. So you couldn't definitively say that it won't happen next year.

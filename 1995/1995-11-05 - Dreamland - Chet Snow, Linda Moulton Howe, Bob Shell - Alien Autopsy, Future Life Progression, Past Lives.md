@@ -401,7 +401,7 @@ That's right.
 It's - it is possible, in other words, to take somebody into a hypnotic state and progress them into some life they have yet to live. Correct?
 
 [00:37:48] Chet Snow:  
-That's right. That is the consciousness aspect of it. All of this, of course, is in my book, "Mass Dreams of the Future," which I wrote and using some of the techniques from Helen Wambach, whom I was talking about earlier, and which we'll put in the address a little later. We have available and we'd love to have people get in touch with. It's quite a reference book because it not only goes into the future life progressions of both individuals and groups, and talks about the farther ahead future, like a hundred years from now or three hundred years from now. But it has a whole section on what are the ancient prophecies about the near term future.
+That's right. That is the consciousness aspect of it. All of this, of course, is in my book, "Mass Dreams of the Future," which I wrote and using some of the techniques from Helen Wambach, whom I was talking about earlier, and which we'll put in the address a little later. We have available and we'd love to have people get in touch with. It's quite a reference book because it not only goes into the future life progressions of both individuals and groups, and talks about the farther ahead future, like 100 years from now or 300 years from now. But it has a whole section on what are the ancient prophecies about the near term future.
 
 [00:38:28] Art Bell:  
 One...

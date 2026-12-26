@@ -4606,7 +4606,7 @@ Not good or evil goes to him. Yeah. If that child has no chance to know good or 
 See now, that's the way I always figured it. But you know, you hear different stories. What's a person to believe?
 
 [03:04:19] Caller 48:  
-But people who only live here for a hundred years-what do they know?
+But people who only live here for 100 years-what do they know?
 
 [03:04:23] Art Bell:  
 Yeah. What do they know? It's right. Short lives. Whereas you have the overall sort of 42,000-year overview.

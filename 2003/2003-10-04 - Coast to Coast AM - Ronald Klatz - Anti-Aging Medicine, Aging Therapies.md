@@ -442,7 +442,7 @@ Yeah, well if we beat cancer, heart disease, and diabetes right now,
 Yes,
 
 [00:54:48] Ronald Klatz:  
-That's going to get us to about ninety-nine years or ninety-eight years of age. And then if you drive a big car, say over 3,500 pounds, you know, one of those big clunker, you know, SUVs, you know, and you wear your seatbelts and you get all the safety equipment, the side airbags, and all that stuff, you're probably going to make it past a hundred. And you know that's not so bad. And that's what, frankly, the American Academy of Anti-Aging Medicine is promising the baby boomers. We say that 50% of the baby boomers who are alive and well today are going to see their hundredth birthday and beyond. And that that message, by the way, is mirrored by the World Health Organization, who says pretty much the same thing. So making it to a hundred today is pretty much a reasonable expectation if you're following an anti-aging lifestyle. But what you're looking for is you're looking for a little bit more, aren't you, Art?
+That's going to get us to about 99 years or 98 years of age. And then if you drive a big car, say over 3,500 pounds, you know, one of those big clunker, you know, SUVs, you know, and you wear your seatbelts and you get all the safety equipment, the side airbags, and all that stuff, you're probably going to make it past a hundred. And you know that's not so bad. And that's what, frankly, the American Academy of Anti-Aging Medicine is promising the baby boomers. We say that 50% of the baby boomers who are alive and well today are going to see their hundredth birthday and beyond. And that that message, by the way, is mirrored by the World Health Organization, who says pretty much the same thing. So making it to a hundred today is pretty much a reasonable expectation if you're following an anti-aging lifestyle. But what you're looking for is you're looking for a little bit more, aren't you, Art?
 
 [00:55:38] Art Bell:  
 Well,
@@ -1085,7 +1085,7 @@ If you were to take a you know your upper body. Yes. At the nipple line. Yes. Yo
 Do you believe that will occur in his lifetime? I know he.
 
 [01:35:17] Ronald Klatz:  
-I am really. I'd bet money on it in his lifetime. Absolutely. I mean, unless something horrible happens to him. When I'm talking about his lifetime, I'm saying the next ten years, fifteen years, and they'll get there. We should have viable methods for repairing spinal cord injury.
+I am really. I'd bet money on it in his lifetime. Absolutely. I mean, unless something horrible happens to him. When I'm talking about his lifetime, I'm saying the next 10 years, 15 years, and they'll get there. We should have viable methods for repairing spinal cord injury.
 
 [01:35:34] Art Bell:  
 Wow.
@@ -1699,7 +1699,7 @@ Right.
 We need to do a radio telethon to raise the money to create a hospital based or university based center of excellence for clinical anti aging medical research to really move this profession into the mainstream. And you're the guy who can do it, Art. You can be the patron saint of anti aging medicine. I want your listeners to send you letters and you know kind of encourage you in that direction, or at least if not that, to send Bill Gates or Michael Dell or one of those guys to the academy. Do you think you can help out?
 
 [02:17:57] Art Bell:  
-Well, I don't know. What do you say to ten to fifteen years. You clip that off, we'll talk.
+Well, I don't know. What do you say to 10 to 15 years. You clip that off, we'll talk.
 
 [02:18:03] Ronald Klatz:  
 We could clip off 10 years right now.

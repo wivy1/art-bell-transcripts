@@ -254,7 +254,7 @@ Right.
 We certainly have.
 
 [00:36:24] Art Bell:  
-All right. Well, look. A hundred years, five hundred years, a thousand years into the future, ten thousand years, the ethics and morals, as we think of them today, which are undergoing constant change. I mean, look at the last decade. May be very different. Is that also reasonable to conclude?
+All right. Well, look. 100 years, 500 years, 1,000 years into the future, 10,000 years, the ethics and morals, as we think of them today, which are undergoing constant change. I mean, look at the last decade. May be very different. Is that also reasonable to conclude?
 
 [00:36:48] Brian Shock:  
 It's a possibility. On the other hand, I tend to think that unless we have something very similar, at least recognizable to the sort of ethics we have these days, probably we won't be reviving cryonics patients. I mean, a society that doesn't value human life and doesn't value individuals to some degree isn't going to bother with us. We'll you know frozen people will just be meat to them, and they probably wouldn't even bother to maintain them. So I can't make a prediction about the future, but I can say that if cryonics patients are revived, chances are it will be in a future with some sort of recognizable ethics.

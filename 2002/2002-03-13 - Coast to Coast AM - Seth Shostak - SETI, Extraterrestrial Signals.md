@@ -969,7 +969,7 @@ It does. You keep throwing out those computers every couple of years. You got to
 Wow.
 
 [01:25:09] Seth Shostak:  
-Or in twenty years' time, a few million stars.
+Or in 20 years' time, a few million stars.
 
 [01:25:12] Art Bell:  
 Wow.

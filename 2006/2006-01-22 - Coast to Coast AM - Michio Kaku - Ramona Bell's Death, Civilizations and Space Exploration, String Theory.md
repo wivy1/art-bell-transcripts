@@ -411,7 +411,7 @@ That's when the aliens realized that yes, humans have arrived. They're type one.
 That's very depressing that it's going to be that long until we get a base on the moon. I was-
 
 [01:09:41] Michio Kaku:  
-A hundred years, I think, before we have an operating base capable of detecting anomalies like that on the moon, like in the movie, and that means that we are now interesting, worthy of some kind of contact. By the way, those civilizations are probably dime a dozen, and they just destruct.
+100 years, I think, before we have an operating base capable of detecting anomalies like that on the moon, like in the movie, and that means that we are now interesting, worthy of some kind of contact. By the way, those civilizations are probably dime a dozen, and they just destruct.
 
 [01:09:57] Art Bell:  
 By the way, just for fun, how likely is it? How good a scenario is it that there would be something like that, perhaps buried on our moon?

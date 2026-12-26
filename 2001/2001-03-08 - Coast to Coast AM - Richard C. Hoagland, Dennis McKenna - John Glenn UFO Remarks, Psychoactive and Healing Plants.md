@@ -821,7 +821,7 @@ Yeah, did you actually live out with the natives for a while?
 Part of the time, part of the time. But when you are when you're working with ayahuasca in the Amazon among the mestizo populations is really a sort of an urban phenomenon. There are still tribes out in you know up the rivers that are using it, but it's sort of it's become amalgamated into mestizo folk medicine, so it's really on the outskirts of cities like Iquitos and Pucallpa.
 
 [01:12:06] Art Bell:  
-How much longer will all of this even be there? In other words, you're saying it's being assimilated, it's disappearing. In another ten or twenty or fifty years, would you not be able to make that trip with the same results?
+How much longer will all of this even be there? In other words, you're saying it's being assimilated, it's disappearing. In another 10 or 20 or 50 years, would you not be able to make that trip with the same results?
 
 [01:12:20] Dennis McKenna:  
 It would be difficult. It would. I mean, a lot of these indigenous tribes are definitely in a state of cultural decline. They've been impacted by so many factors, you know, relocation, dislocation, and loss of their cultures. But in mestizo folk medicine, where ayahuasca is commonly used and is kind of the you know at the center of a whole pharmacopoeia of medicinal plants that these people use. It's you know I think that tradition is going to survive, especially now that there's so much interest from American tourists. I mean, this whole industry of drug tourism, you know, which I don't necessarily think is entirely a bad thing or a good thing, but it's in a sense it's been a shot in the arm to the traditional people.

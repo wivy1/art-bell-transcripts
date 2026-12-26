@@ -3257,7 +3257,7 @@ I called Mike and I said, okay, Mike, I've got this chemistry. What happens if I
 Sure.
 
 [02:27:43] Richard C. Hoagland:  
-To produce iron sulfide, which is pitch black. So I think the stains are pitch black iron sulfide from the surface sulfur iron materials being wetted by water from underground. Then over time, five years, ten years, twenty years, the little bit of oxygen that's released by the ultraviolet working on the CO2 would oxidize the iron sulfide back into iron oxides and sulfates. So they would go back to faded ground. Except if there are also salts in this water, the salts would remain as a whitish stain. If you look at that picture, number two, you can see the sequence in these images, old medium and young stains.
+To produce iron sulfide, which is pitch black. So I think the stains are pitch black iron sulfide from the surface sulfur iron materials being wetted by water from underground. Then over time, five years, 10 years, 20 years, the little bit of oxygen that's released by the ultraviolet working on the CO2 would oxidize the iron sulfide back into iron oxides and sulfates. So they would go back to faded ground. Except if there are also salts in this water, the salts would remain as a whitish stain. If you look at that picture, number two, you can see the sequence in these images, old medium and young stains.
 
 [02:28:34] Art Bell:  
 Yup,

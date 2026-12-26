@@ -752,7 +752,7 @@ Indeed, thanks, Art.
 It seems, yeah, you bet. It seems like the only thing that's left in the end is gold.
 
 [01:12:52] Andrew Gause:  
-Well, it's been there for five thousand years or more, Art, and that seems to be the only place where you can have any degree of liquidity and security. And it's because no one person controls that market, no one individual corners that supply, and whatever supply there is out there is fixed, in fact, and regulated by a hole in the ground. So if you've got to put your faith in something, gold's the way to go.
+Well, it's been there for 5,000 years or more, Art, and that seems to be the only place where you can have any degree of liquidity and security. And it's because no one person controls that market, no one individual corners that supply, and whatever supply there is out there is fixed, in fact, and regulated by a hole in the ground. So if you've got to put your faith in something, gold's the way to go.
 
 [01:13:13] Art Bell:  
 Why gold? Why not diamonds? Why not platinum? Why not?

@@ -986,7 +986,7 @@ Appreciate you taking my call.
 Sure. Sure.
 
 [01:08:29] Caller 10 (John):  
-Mr. Alexander, I just had a question for you. As far as I mean, does cloning go as far as to like bring back to life a deceased family member or something? You can bring back to a certain age, or are there certain elements that enter into bringing them to ten years old or twenty years old or thirty years old?
+Mr. Alexander, I just had a question for you. As far as I mean, does cloning go as far as to like bring back to life a deceased family member or something? You can bring back to a certain age, or are there certain elements that enter into bringing them to 10 years old or 20 years old or 30 years old?
 
 [01:08:49] Art Bell:  
 I'll tell you what, caller. He already answered that one. They're going to start off as an infant, but he did ask an interesting question. If somebody is deceased, Brian, and their cellular material has been cryogenically saved,

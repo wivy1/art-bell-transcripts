@@ -467,7 +467,7 @@ Great publicity, great publicity, and that's what you you read the media. See, a
 That's a terribly serious allegation.
 
 [00:34:54] Leonard G. Horowitz:  
-Unfortunately, there's based on all the scientific facts as well as the circumstantial evidence. Any fool would have to speculate that that is a seriously plausible theory and explanation for the events. Again, remember. it was the same strain, virtually identical to Ebola Zaire. How could a same virus that mutates extremely rapidly, with no known host species, go twenty years, over a thousand miles, and come out the same exact virus, or virtually identical?
+Unfortunately, there's based on all the scientific facts as well as the circumstantial evidence. Any fool would have to speculate that that is a seriously plausible theory and explanation for the events. Again, remember. it was the same strain, virtually identical to Ebola Zaire. How could a same virus that mutates extremely rapidly, with no known host species, go 20 years, over a thousand miles, and come out the same exact virus, or virtually identical?
 
 [00:35:33] Art Bell:  
 You know what you're saying is so close to outbreak that it's not even funny. None of it's funny, but I mean, it really is very close to the investigative side of outbreak, isn't it?

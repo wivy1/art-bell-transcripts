@@ -68,7 +68,7 @@ Thank you.
 I am getting your last name correct, am I not? Kaczmarek. Kaczmarek. Kaczmarek. Okay. Thank you. You have taken. Let me get begin with my own scary, frightening experience here. You've looked at that photograph on the website. What do you think?
 
 [00:25:37] Dale Kaczmarek:  
-Well, at first glance, and I've actually had a chance to get a copy off there and print it out on my color printer here. Ah. So I'm looking at it right now as I'm talking to you. Again, at first glance, it looks like you aged about thirty or forty years.
+Well, at first glance, and I've actually had a chance to get a copy off there and print it out on my color printer here. Ah. So I'm looking at it right now as I'm talking to you. Again, at first glance, it looks like you aged about 30 or 40 years.
 
 [00:25:55] Art Bell:  
 Yeah, I know.

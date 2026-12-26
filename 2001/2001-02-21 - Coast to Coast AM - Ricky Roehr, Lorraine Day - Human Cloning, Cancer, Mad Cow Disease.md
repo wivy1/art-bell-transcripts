@@ -2154,7 +2154,7 @@ Before the flood.
 Before the flood was absolutely correct? And you attributed to the way they lived and what they ate.
 
 [02:26:18] Lorraine Day:  
-Well, there were several other things. There was first of all, the atmosphere was much different. It was much higher oxygen content before the flood, and so they could live longer. Secondly, there was a water canopy around the earth before the flood, which caused much more temperate conditions, and not the extremes of hot and cold. And then the other thing was they were not eating meat. When they started eating meat and all these other things changed, the oxygen content went down and all that. The life expectancy dropped from close to a thousand years to 120 years in like eight or ten generations.
+Well, there were several other things. There was first of all, the atmosphere was much different. It was much higher oxygen content before the flood, and so they could live longer. Secondly, there was a water canopy around the earth before the flood, which caused much more temperate conditions, and not the extremes of hot and cold. And then the other thing was they were not eating meat. When they started eating meat and all these other things changed, the oxygen content went down and all that. The life expectancy dropped from close to 1,000 years to 120 years in like eight or ten generations.
 
 [02:26:57] Art Bell:  
 All right. Well, there you are, doctor. Hold on. We're at the bottom of the final hour. Doctor Lorraine Day is my guest. Food, and I'll bet even sex is a problem. Oh, it is. We covered that actually in prior shows.

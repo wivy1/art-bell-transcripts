@@ -1367,7 +1367,7 @@ And the only thing driving it is going to be the dollar bill.
 Well, absolutely. The applications in the real world and how much money it's going to generate for the inventors or those people who control their ideas-you know-the economic result of it-that's where it's going to go. I think that's true for just about everything. I mean, from the pocket calculator to power tools to the automobile to everything.
 
 [01:30:36] Art Bell:  
-You're right. It's been true. So why not into the future? But boy, oh boy, oh boy, oh boy, I'm imagining this world that really does fit 2525. But now, just in several years, I mean, maybe you could kind of put together a timeline of when you think various things are going to happen. I mean, can you look out twenty years, twenty five years, thirty years?
+You're right. It's been true. So why not into the future? But boy, oh boy, oh boy, oh boy, I'm imagining this world that really does fit 2525. But now, just in several years, I mean, maybe you could kind of put together a timeline of when you think various things are going to happen. I mean, can you look out 20 years, 25 years, 30 years?
 
 [01:31:04] Charles Shults III:  
 I think that it's developing so rapidly, it would be very difficult to do. I'd like to take a stab at it. It might be worth a show just going over the next twenty thirty years and seeing what comes up. But at this point, you know, I'm a little ill prepared for that sort of thing. I'll say that I do see within 20 years, you know, robotic battlefields absolutely, and I do see within five years some sort of internet interface that you know allows direct pornography and not the stuff you look at, and

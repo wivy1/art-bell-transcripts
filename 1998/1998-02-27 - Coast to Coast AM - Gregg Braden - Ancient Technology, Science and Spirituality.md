@@ -1516,7 +1516,7 @@ I believe I don't think that that we collapse into anarchy. You know, that's I j
 You don't.
 
 [01:52:04] Gregg Braden:  
-I really don't. Because and maybe, you know, Art, It's not the same world that we lived in five years ago or ten years ago. Maybe we weren't ready for it then.
+I really don't. Because and maybe, you know, Art, It's not the same world that we lived in five years ago or 10 years ago. Maybe we weren't ready for it then.
 
 [01:52:12] Art Bell:  
 Maybe we're not now.

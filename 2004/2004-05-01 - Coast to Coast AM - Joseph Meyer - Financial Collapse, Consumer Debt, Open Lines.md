@@ -1484,7 +1484,7 @@ Well, Art, I think if we see a decline in housing as little as 20%, I think it w
 Right.
 
 [01:58:14] Joseph Meyer:  
-A lot of them have taken that equity and they've spent it. They've invested it in the stock market. I mean, they are facing now payments for twenty and thirty years. That right now people will say to you, well, the interest rates are low, my payment's low. But take a look at the amount of money you're going to repay. What happens when the home doesn't appreciate any longer? What happens when the house goes down and you owe more on the mortgage than the house is worth?
+A lot of them have taken that equity and they've spent it. They've invested it in the stock market. I mean, they are facing now payments for 20 and 30 years. That right now people will say to you, well, the interest rates are low, my payment's low. But take a look at the amount of money you're going to repay. What happens when the home doesn't appreciate any longer? What happens when the house goes down and you owe more on the mortgage than the house is worth?
 
 [01:58:44] Art Bell:  
 Everything you've said to me, Joseph, points to economic Armageddon. But you haven't said that. Well, I mean, you've all but said it, so you might as well say it. I mean, if even half of what you've talked about goes over the top, whether our debt gets to be too much, any one of these, the trade imbalance, the outsourcing, all the rest, all of this, any one of these things, the oil could explode and would be like a dagger in the heart of the economy.

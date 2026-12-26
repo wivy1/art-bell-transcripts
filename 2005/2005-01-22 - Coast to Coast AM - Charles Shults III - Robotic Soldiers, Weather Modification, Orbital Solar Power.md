@@ -2660,7 +2660,7 @@ It could be extremely effective. We could get a probe up to nearly the speed of 
 Yes, indeed. Oh, that's fascinating. And so you could reach this near the speed of light in half a year.
 
 [02:53:48] Charles Shults III:  
-That's right. We could actually have lightweight probes in place around some of the nearest stars in ten years or less, sending us data back.
+That's right. We could actually have lightweight probes in place around some of the nearest stars in 10 years or less, sending us data back.
 
 [02:53:55] Art Bell:  
 That's incredible, Sir Charles. Sir Charles, it's been a pleasure having you on here. It always is. You're really something to interview. Thank you.

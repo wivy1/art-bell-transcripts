@@ -1751,7 +1751,7 @@ Well, I mean, how do you put a price on 100 years? If you can get another 100 ye
 Absolutely.
 
 [02:31:41] Art Bell:  
-For a while, biggest business in the world, more billions than the car companies, and more billions than everything you can think of. Because what would somebody pay for a year, five years, ten years, 100 years? How much would you pay for 100 years? There's the answer you'd give right now, and then there's the honest answer when you get to be 99, right?
+For a while, biggest business in the world, more billions than the car companies, and more billions than everything you can think of. Because what would somebody pay for a year, five years, 10 years, 100 years? How much would you pay for 100 years? There's the answer you'd give right now, and then there's the honest answer when you get to be 99, right?
 
 [02:33:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

@@ -991,7 +991,7 @@ You build it, and then real guys show up because of you, Art. I got to tell you,
 Yeah.
 
 [00:56:48] Richard C. Hoagland:  
-So last night after we left, you know, I went digging through the web and found the Australian signal, and I must say that you were partly responsible because after you're at this for fifteen years, and no one seems to give a damn, and the agency goes on and pull the wool over everybody's eyes and make cat box images out of extraordinary data on Mars, you get a little bit tired, cynical, and cynical.
+So last night after we left, you know, I went digging through the web and found the Australian signal, and I must say that you were partly responsible because after you're at this for 15 years, and no one seems to give a damn, and the agency goes on and pull the wool over everybody's eyes and make cat box images out of extraordinary data on Mars, you get a little bit tired, cynical, and cynical.
 
 [00:57:15] Art Bell:  
 Yeah.

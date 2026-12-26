@@ -1274,7 +1274,7 @@ Well, but you have to have frozen it when the gravity field was different, when 
 That's a good point.
 
 [01:38:37] Richard C. Hoagland:  
-I was going to go back to our own moon. If you look at the moon tonight, anybody who's outside, take a portable radio, go out and look at the moon. You are looking at the same side of the moon you see tonight, tomorrow night, the next night, a month, a year, ten years, a thousand years,
+I was going to go back to our own moon. If you look at the moon tonight, anybody who's outside, take a portable radio, go out and look at the moon. You are looking at the same side of the moon you see tonight, tomorrow night, the next night, a month, a year, 10 years, 1,000 years,
 
 [01:38:50] Art Bell:  
 Right?

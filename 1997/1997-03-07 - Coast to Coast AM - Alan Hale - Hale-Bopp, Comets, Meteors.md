@@ -1879,7 +1879,7 @@ Not really. Depending on who you talk to, the chances of a species, life evolvin
 Not very long.
 
 [02:00:14] Alan Hale:  
-In twenty or thirty years, out of a span of four and a half billion.
+In 20 or 30 years, out of a span of four and a half billion.
 
 [02:00:16] Art Bell:  
 You bet.

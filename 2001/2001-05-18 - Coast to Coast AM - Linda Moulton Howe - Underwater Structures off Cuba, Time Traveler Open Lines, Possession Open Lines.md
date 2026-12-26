@@ -644,7 +644,7 @@ What can kill you?
 Almost stuff like you, disease, anything. It's just
 
 [01:01:58] Art Bell:  
-Well, I know, but if you can live to be eight hundred or nine hundred years old, there must be a number of things that no longer kill you.
+Well, I know, but if you can live to be 800 or 900 years old, there must be a number of things that no longer kill you.
 
 [01:02:05] Caller 3 (Chuck):  
 Oh, I'm sure. I don't know. I was eighteen, nineteen years old at the time. It's all this like right now. It's starting with the genetic engineering stuff.

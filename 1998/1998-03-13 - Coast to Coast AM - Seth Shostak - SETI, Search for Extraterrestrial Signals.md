@@ -1895,7 +1895,7 @@ And if there's anybody there who deigns to reply, that's another 21,000 years fo
 Yeah, that's very depressing.
 
 [02:14:52] Seth Shostak:  
-Yeah, so you know all right, but that was just to show that it could be done. You could broadcast to the nearest stars, and then the round trip time for an answer might only be ten years or twenty years or thirty years, but even then, nobody's interested in success 50 years from now. They want success next week or next year or something like that. So that's why we don't broadcast. It isn't a matter of it being dangerous or anything.
+Yeah, so you know all right, but that was just to show that it could be done. You could broadcast to the nearest stars, and then the round trip time for an answer might only be 10 years or 20 years or 30 years, but even then, nobody's interested in success 50 years from now. They want success next week or next year or something like that. So that's why we don't broadcast. It isn't a matter of it being dangerous or anything.
 
 [02:15:15] Art Bell:  
 Laurie, and one last, then we'll go back to the phones. It is as follows. I'm seeing all sorts of traffic on the internet suggesting that people with home computers can actually participate in some way in SETI. What can you tell me about that?

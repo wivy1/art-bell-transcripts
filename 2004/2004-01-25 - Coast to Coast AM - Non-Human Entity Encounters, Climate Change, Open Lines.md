@@ -1889,7 +1889,7 @@ I can't imagine that would hold up. Not under that kind of immense worldwide pre
 Yeah. The idea of sitting down and watching TV and seeing a sports game may be out of the question at this period of time.
 
 [01:52:16] Art Bell:  
-Yes, our entire understanding of life as it is right now, in 10 years, it's hard to think of it. You know, it's hard to think of it. But in ten years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
+Yes, our entire understanding of life as it is right now, in 10 years, it's hard to think of it. You know, it's hard to think of it. But in 10 years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
 
 [01:52:37] Caller 24 (Daniel):  
 Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to have to learn to help ourselves.

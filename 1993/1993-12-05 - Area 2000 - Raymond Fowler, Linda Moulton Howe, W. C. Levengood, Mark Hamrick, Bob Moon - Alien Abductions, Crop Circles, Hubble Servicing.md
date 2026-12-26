@@ -107,7 +107,7 @@ Yes, in when I did A Strange Harvest, I worked with Dr. Leo Sprinkle, who was th
 
 Later, while I was working on A Strange Harvest, that case became known to a group in Arizona that were also working on the entire UFO phenomenon and all its complicated facets. They got me in touch with her, and eventually we did the hypnosis session in which she broke through her amnesia completely and saw a brown and white calf going up in this beam of light.
 
-Ten years later, her daughter, who had been a teenager in '73 and had rejected everything about that night, had rejected her mother's claim that there was something unusual. Finally, sought out help herself, and in her own independent investigation with John Carpenter in Missouri, she also saw a brown and white calf going up in a pale beam of yellow light into yet an unidentified object in the sky. And that's how, throughout my entire research of mutilations, I came into the human abduction syndrome.
+10 years later, her daughter, who had been a teenager in '73 and had rejected everything about that night, had rejected her mother's claim that there was something unusual. Finally, sought out help herself, and in her own independent investigation with John Carpenter in Missouri, she also saw a brown and white calf going up in a pale beam of yellow light into yet an unidentified object in the sky. And that's how, throughout my entire research of mutilations, I came into the human abduction syndrome.
 
 [00:14:06] Art Bell:  
 Boy, this multiple witness business is particularly interesting, isn't it?

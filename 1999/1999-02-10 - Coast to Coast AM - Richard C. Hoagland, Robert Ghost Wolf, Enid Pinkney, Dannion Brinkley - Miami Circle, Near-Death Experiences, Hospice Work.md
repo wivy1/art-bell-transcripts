@@ -1686,7 +1686,7 @@ Now I'm not. I want to correct one thing. I'm not in the VAs every day, but I'm 
 Well, you're in hospices.
 
 [02:04:36] Dannion Brinkley:  
-Hospice every day, every chance I get. If I'm not on the road, I was in it all day yesterday. We lost two on the floor, but heaven gained them. And this is something that we all have to come to find as an important part of our lives. And if a person wants to really change their life, they go see a veteran, and they not only can tell you what hell is like, without any question, but they can teach you so much stuff. I learned so much from these guys, seventy-five and eighty years old, who not only fought in a war because both of us are veterans too, aren't?
+Hospice every day, every chance I get. If I'm not on the road, I was in it all day yesterday. We lost two on the floor, but heaven gained them. And this is something that we all have to come to find as an important part of our lives. And if a person wants to really change their life, they go see a veteran, and they not only can tell you what hell is like, without any question, but they can teach you so much stuff. I learned so much from these guys, 75 and 80 years old, who not only fought in a war because both of us are veterans too, aren't?
 
 [02:05:11] Art Bell:  
 Yep.
