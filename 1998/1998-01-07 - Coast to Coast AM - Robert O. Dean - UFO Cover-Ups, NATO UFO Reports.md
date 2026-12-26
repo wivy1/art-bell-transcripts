@@ -862,13 +862,25 @@ This program, whether you know it or not.
 No, I know. I think I'm a part of it.
 
 [00:41:38] Robert O. Dean:  
-I think all of us who are speaking out honestly about it are probably a part of it, whether we realize it or not. And I do believe that people can be prepared. I just refuse to give up on the fact that the people are not stupid. I mean, I think they can deal with this. Now, the estimate that I've heard recently is that 80 of the American people, literally believe in the reality of UFOs.
+I think all of us who are speaking out honestly about it are probably a part of it, whether we realize it or not. And I do believe that people can be prepared. I just refuse to give up on the fact that the people are not stupid. I mean, I think they can deal with this. Now, the estimate that I've heard recently is that 80% of the American people-
+
+[00:42:01] Art Bell:  
+Yep.
+
+[00:42:01] Robert O. Dean:  
+Literally believe in the reality of UFOs.
 
 [00:42:03] Art Bell:  
 I knew it.
 
 [00:42:04] Robert O. Dean:  
-Now that's true. That's a pretty impressive figure, and that's come up quite a ways over the years.
+Now-
+
+[00:42:05] Art Bell:  
+No, that's true.
+
+[00:42:06] Robert O. Dean:  
+That's a pretty impressive figure, and that's come up quite a ways over the years.
 
 [00:42:09] Art Bell:  
 But it doesn't. It still doesn't say 80% would be cool if they landed.

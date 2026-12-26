@@ -2718,10 +2718,16 @@ My name is Rob. I'm calling from the U.S. Colony, Fairbanks, Alaska. Here I'm li
 The U.S. Colony.
 
 [02:54:46] Caller 46 (Rob):  
-Yeah, well, kind of get that feeling up here sometimes. We've got a 66 of our land is owned by the Fed, so.
+Yeah, well, kind of get that feeling up here sometimes. We've got- 66% of our land is owned by the Fed, so.
 
 [02:54:54] Art Bell:  
-Well, look, I'm calling. I'm in Nevada. Yeah, I sympathize with you. 90% of our land's owned by the federal government.
+Well, look, I'm calling. I'm in Nevada. 90%-
+
+[02:55:00] Caller 46 (Rob):  
+Yeah, well, I can sympathize with you.
+
+[02:55:02] Art Bell:  
+90% of our land's owned by the federal government.
 
 [02:55:05] Caller 46 (Rob):  
 Ouch! Well, who's got has the other 10%? What kind of a?

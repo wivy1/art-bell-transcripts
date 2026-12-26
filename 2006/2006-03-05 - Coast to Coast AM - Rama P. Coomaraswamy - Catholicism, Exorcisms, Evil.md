@@ -1802,7 +1802,7 @@ I'm sorry about that.
 Okay.
 
 [01:55:41] Caller 17:  
-Art, didn't Father Martin say that there was a before he passed away that he there was a really bad problem with homosexuality in the Catholic Church? And Father, wouldn't the John Jay report that 81 of the sexual abuse cases in the Catholic Church were homosexual in nature? Don't we have a major problem? Don't in the scandal homosexual in nature? And do you have any information with the mysterious deaths of Father Minkler and Kunz of the Albany and Madison dioceses?
+Art, didn't Father Martin say that there was a before he passed away that he there was a really bad problem with homosexuality in the Catholic Church? And Father, wouldn't the John Jay report that 81% of the sexual abuse cases in the Catholic Church were homosexual in nature? Don't we have a major problem? Don't- isn't the scandal homosexual in nature? And do you have any information with the mysterious deaths of Father Minkler and Kunz of the Albany and Madison dioceses?
 
 [01:56:12] Rama P. Coomaraswamy:  
 I don't have any information about that. It is true that Father Malachi did speak of the problem of homosexuality long before it was recognized as even a problem.
@@ -1817,10 +1817,10 @@ Yes, is this me, Art?
 It's you.
 
 [01:56:34] Caller 18:  
-Okay, I didn't hear you say East Coast. Or East of the Rockies, Father. I'm a Catholic. I used to go to mass every day. I moved to this small town in Wisconsin, and the priest doesn't even know the order of the mass. I mean, sometimes he'll. No, I mean I don't like the new mass either, but sometimes he'll consecrate the body and not or the blood and not not the bread and or vice versa and so I just quit going. Well, I think you
+Okay, I didn't hear you say East Coast. Or East of the Rockies, Father. I'm a Catholic. I used to go to mass every day. I moved to this small town in Wisconsin, and the priest doesn't even know the order of the mass. I mean, sometimes he'll. No, I mean I don't like the new mass either, but sometimes he'll consecrate the body and not or the blood and not not the bread and or vice versa and so I just quit going. I still-
 
 [01:57:03] Rama P. Coomaraswamy:  
-Were wise.
+Well, I think you were wise.
 
 [01:57:04] Caller 18:  
 I still pray. I do the rosary every day and a bunch of other prayers, and I confess my sins to God. But I'm not going to go to that man.

@@ -1713,7 +1713,7 @@ Well, I'm not there to prevent it. I'm there to identify when it's taking place.
 Ah, that's true. In other words, you can't actually act. Well, how many? How many? Let me ask you this, Roger. How many times do you discover a microphone or surveillance or something illegal, and then get to go to the authorities yourself and say, "Okay, look, here's what we've got here."
 
 [02:07:19] Roger Tolces:  
-Yeah. Well, we discover things around 15 of the time, and though it's going up with these covert cameras, they're turning up a lot.
+Yeah. Well, we discover things around 15% of the time, and though it's going up with these covert cameras, they're turning up a lot.
 
 [02:07:26] Art Bell:  
 My point is, do you get to go to the authorities and the police and say, hey, follow the leads. Here's somebody whose privacy has been violated. Or how do you handle it?

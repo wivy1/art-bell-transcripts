@@ -1616,10 +1616,10 @@ Sounds that way.
 No, I'm planning on educating as many children as possible in second sight, giving them second sight so they can see where the shadow is. That's what I'm planning. I take a lot of hits for dealing with the Chinese for taking the Mindazzle kit to China. Why am I taking the Mindazzle kit to China?
 
 [02:03:47] Art Bell:  
-Yeah, where are you?
+Yeah, why are you?
 
 [02:03:48] Edward A. Dames:  
-Because China has 25 of the world's children, and the children are those are the children that are going to rebuild this planet. Would you rather have the children that hate Americans rebuild the planet, or children that can see us for who we really are?
+Because China has 25% of the world's children, and the children are those are the children that are going to rebuild this planet. Would you rather have the children that hate Americans rebuild the planet, or children that can see us for who we really are?
 
 [02:04:03] Art Bell:  
 Indeed. All right, Ed. Hold on. Stay right there. When we come back, we'll begin to open the phone lines for Major Ed Dames. I know you've got a lot of good questions, so come on ahead. This is Coast to Coast AM, and I'm Art Bell.

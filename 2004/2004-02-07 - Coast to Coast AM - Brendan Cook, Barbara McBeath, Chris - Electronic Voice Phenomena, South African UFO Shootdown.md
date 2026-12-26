@@ -1427,7 +1427,7 @@ I'm not sure how productive it would be for doing on this program, but the answe
 No, it really isn't. And I think a lot of that has to do with the nature of the places that we go. We're not going to a lot of you know places, especially. I mean, we're not going any places outside of the country.
 
 [01:24:41] Art Bell:  
-Well, that certainly would be a worthwhile experiment, even if you could only get to Mexico, for example, to get to a Mexican graveyard, and then see if 98 of what you receive is Spanish.
+Well, that certainly would be a worthwhile experiment, even if you could only get to Mexico, for example, to get to a Mexican graveyard, and then see if 98% of what you receive is Spanish.
 
 [01:24:54] Brendan Cook:  
 Well, and there are other people in other countries that are doing this, and they are getting voices in their native tongue.
