@@ -1948,10 +1948,16 @@ Hi, guys. I have a couple questions I'd like to ask him. I guess first of all, I
 Are you asking whether it's evolution or creation?
 
 [02:47:20] Caller 12:  
-Well, in a sense, which where do yeah
+Well, in a sense, which- where does- yeah.
 
 [02:47:23] Art Bell:  
-Yeah Okay, Doctor.
+Yeah. Okay.
+
+[02:47:24] Brian L. Weiss:  
+Yeah.
+
+[02:47:24] Art Bell:  
+Doctor?
 
 [02:47:25] Brian L. Weiss:  
 Yeah, I think it's both. I think there are two lines of evolution: the physical line, the Darwinian line that we know so well and the scientists have documented, and this spiritual line that isn't coming through the body and through the chromosomes. And what happens around the time of conception is that the soul enters the body more or less, and it's completed around the time of birth. But the soul is not the body, and that's the distinction. So there are two lines of evolution: the physical and then the evolution of the soul. They're not the same thing.

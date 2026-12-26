@@ -2593,19 +2593,16 @@ Hey, I'm looking forward to it.
 Yeah, they're going to pin the whole Millennium thing on me. I'm waiting.
 
 [02:36:54] Caller 16:  
-Captain Millennium.
+Captain Millennium?
 
 [02:36:55] Art Bell:  
-That's no Master Millennium.
+That's- no. Master Millennium.
 
 [02:36:57] Caller 16:  
-Master Millennium.
-
-[02:36:58] Joseph DeLouise:  
-Okay.
+Master Millennium. Okay. Just-
 
 [02:36:59] Joseph DeLouise:  
-You created it. You created.
+Art, you created it. You see, you created-
 
 [02:37:01] Art Bell:  
 That's right. Millennium Master.

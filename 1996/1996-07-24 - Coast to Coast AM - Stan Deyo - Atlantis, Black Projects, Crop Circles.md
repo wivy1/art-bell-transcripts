@@ -3585,7 +3585,13 @@ Hello. Yes, sir.
 Wrong line. Sorry.
 
 [03:04:05] Art Bell:  
-Wrong line. Yes sir. All right, wildcard line, you're on the air. Good morning.
+Wrong line?
+
+[03:04:06] Caller 53:  
+Yes, sir.
+
+[03:04:07] Art Bell:  
+All right, wildcard line, you're on the air. Good morning.
 
 [03:04:09] Caller 54 (Bob):  
 Good evening, Art. How are you?

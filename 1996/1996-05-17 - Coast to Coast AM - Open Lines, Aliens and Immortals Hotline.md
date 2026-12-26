@@ -1953,10 +1953,22 @@ The way, this is Mark from Missouri.
 Yes, Mark.
 
 [01:44:08] Caller 28 (Mark):  
-Oh man, now I forgot. First, I was well. Here's one of the things. You know like the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is that exactly that the Fed is supposed to be doing?
+Oh man, now I forgot. First, I was well. Here's one of the things. You know like the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is-
+
+[01:44:26] Art Bell:  
+Yes.
+
+[01:44:26] Caller 28 (Mark):  
+What is that exactly that the Fed is supposed to be doing?
 
 [01:44:29] Art Bell:  
-Well, they yes they yes sir they would take the position that constitutionally the Fed has no place printing money creating money without backing blah blah blah that the Constitution says that Congress shall be the only institution to coin money and that it shall be backed by gold and so forth and so on.
+Well,
+
+[01:44:30] Caller 28 (Mark):  
+Can you tell me? I mean, what, what-
+
+[01:44:31] Art Bell:  
+They- yes, they- yes, sir, they would take the position that constitutionally the Fed has no place printing money creating money without backing blah blah blah that the Constitution says that Congress shall be the only institution to coin money and that it shall be backed by gold and so forth and so on.
 
 [01:44:52] Caller 28 (Mark):  
 Right.

@@ -944,10 +944,16 @@ On Phaedra.
 By the way, Phaedra is something else special to me. Phaedra is my youngest daughter's. My she's my granddaughter. Phaedra Dawn Stewart is her name, and oh yeah, and she lives in Phoenix, and she's one of the loves of my life.
 
 [01:01:12] Art Bell:  
-Wow. You named your.
+Wow. You named your-
 
 [01:01:13] Lee Hazlewood:  
-I didn't name well Samantha. Her mother, my youngest daughter, named her Phaedra because when we were trying to decide names when she was pregnant and ready to have her, and her and Bob, her husband, are sitting around and going, "This name, Bill, you know, Joanne, Donna, Donna," and I go, and I just said, and she says, "I want something really unique, Dad." And I said, "How about Phaedra?" Of course, Samantha grew up like Deborah and Mark did with these songs and everything else. And she goes, Wow, yeah. Well, there won't be a lot of girls in her class named Phaedra, you know, because everybody's named Samantha, everybody's named Mark, everybody's named Debbie. I wasn't really hunting for names when they were born, but anyway. And so Phaedra exists. She's an exact copy of Samantha, and oh boy, she's something.
+I didn't name-
+
+[01:01:14] Art Bell:  
+Well-
+
+[01:01:15] Lee Hazlewood:  
+Samantha, her mother, my youngest daughter, named her Phaedra because when we were trying to decide names when she was pregnant and ready to have her, and her and Bob, her husband, are sitting around and going, "This name, Bill, you know, Joanne, Donna, Donna," and I go, and I just said, and she says, "I want something really unique, Dad." And I said, "How about Phaedra?" Of course, Samantha grew up like Deborah and Mark did with these songs and everything else. And she goes, Wow, yeah. Well, there won't be a lot of girls in her class named Phaedra, you know, because everybody's named Samantha, everybody's named Mark, everybody's named Debbie. I wasn't really hunting for names when they were born, but anyway. And so Phaedra exists. She's an exact copy of Samantha, and oh boy, she's something.
 
 [01:02:00] Art Bell:  
 Well, bless your heart. Thanks for coming on.

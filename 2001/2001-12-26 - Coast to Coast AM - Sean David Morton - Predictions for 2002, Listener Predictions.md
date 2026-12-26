@@ -1877,7 +1877,13 @@ And that's going to be the biggest change that brings humanity together.
 I'm kind of at the forefront of noting that change because of the kind of program I do.
 
 [02:27:38] Sean David Morton:  
-You're one of the people. I'm telling you, Art, and you people out there, you guys should thank God for Art Bell because I'm telling you, there are no Art. There are only like five firms. There's only five guys that own everything now. You know that. There's like Vivendi, Disney, Capcom. You know, you're it. I mean, there's nothing on the TV anymore. There's no more Sightings. There's no more Strange Universes. You're one of the few alternative sources of information anywhere in the world because everybody else has been shut down except you. And people out there should thank their lucky stars that you're on the radio giving some kind of alternative form of information to people out there.
+You're one of the people. I'm telling you, Art, and you people out there, you guys should thank God for Art Bell because I'm telling you, there are-
+
+[02:27:45] Art Bell:  
+Oh, please.
+
+[02:27:46] Sean David Morton:  
+No, Art, there are only like five forms- There's only five guys that own everything now. You know that. There's like Vivendi, Disney, Capcom. You know, you're it. I mean, there's nothing on the TV anymore. There's no more Sightings. There's no more Strange Universes. You're one of the few alternative sources of information anywhere in the world because everybody else has been shut down except you. And people out there should thank their lucky stars that you're on the radio giving some kind of alternative form of information to people out there.
 
 [02:28:12] Art Bell:  
 Very kind, thank you. East of the Rockies, you're on the air with Sean David Morton. Hello.

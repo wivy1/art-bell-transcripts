@@ -1818,7 +1818,7 @@ Lori, can you hold on just a moment, please? We'll be right back to you. And her
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:51:35] Art Bell:  
-Good morning, good morning everybody. My guest is Lori Toye, and we've been more or less burning her at the stake. And so back to her we go. Hi, Lori. hi Lori.
+Good morning, good morning everybody. My guest is Lori Toye, and we've been more or less burning her at the stake. And so back to her we go. Hi, Lori.
 
 [01:51:45] Lori Toye:  
 Hi, Art.

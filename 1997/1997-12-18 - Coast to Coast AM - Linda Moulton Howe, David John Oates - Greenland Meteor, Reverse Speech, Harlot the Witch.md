@@ -1925,13 +1925,25 @@ I was listening to the other caller and wasn't sure if I was up next or what.
 You're up now. Where? Where are you?
 
 [02:14:05] Caller 9 (Aaron):  
-I'm in Edinboro, Pennsylvania. My name's Aaron.
+I'm in Edinboro, Pennsylvania.
+
+[02:14:07] Art Bell:  
+Okay.
+
+[02:14:07] Caller 9 (Aaron):  
+My name's Aaron.
 
 [02:14:08] Art Bell:  
 Aaron, hi.
 
 [02:14:10] Caller 9 (Aaron):  
-Just well, first, hi Dave. Hi. How are you? Say I just will say that I'm pretty much convinced, but I have a hard time with taking the reverse speech in beyond to the point where you would be able to prove that this is like say you get a reverse on someone and you say well this is what they're you know their subconscious is actually saying.
+Just- well, first, hi, Dave.
+
+[02:14:13] David John Oates:  
+Hi, how are you?
+
+[02:14:15] Caller 9 (Aaron):  
+I'll say- I just will say that I'm pretty much convinced, but I have a hard time with taking the reverse speech in beyond to the point where you would be able to prove that this is like say you get a reverse on someone and you say well this is what they're you know their subconscious is actually saying.
 
 [02:14:38] David John Oates:  
 Not.
