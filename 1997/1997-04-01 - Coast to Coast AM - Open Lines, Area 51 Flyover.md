@@ -73,13 +73,13 @@ A lot of desert.
 You're liable to get yourself killed.
 
 [00:02:47] Caller 1 (Jimmy Joe):  
-I'm sorry, sir. You have to speak so loud. I cranked this engine all the way up here.
+I'm sorry, sir. You have to speak so loud. I cranked this engine all the way up here. I hope... pressure's-
 
 [00:02:51] Art Bell:  
 I said. I said you're liable to get yourself killed.
 
 [00:02:55] Caller 1 (Jimmy Joe):  
-Well, we'll get up there in a few minutes, young. We're just going to see what's going to happen because this is a... I've got red crosses painted on this baby and I got "Hospital" on it, see? And maybe they're going to think that I'm on some kind of a mercy flight and I'm just off course. And I've got the radios cut off, so you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six five, sixty-eight hundred feet.
+Well, we'll get up there in a few minutes, yeah, and we're just going to see what's going to happen because this is a... I've got red crosses painted on this baby and I got "Hospital" on it, see? And maybe they're going to think that I'm on some kind of a mercy flight and I'm just off course. And I've got the radios cut off, so you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six five, sixty-eight hundred feet.
 
 [00:03:23] Art Bell:  
 Why are you doing this? Why are you doing this?

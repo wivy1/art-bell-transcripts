@@ -989,7 +989,13 @@ She could not move. She could not move, and he started walking back and forth, l
 Sure.
 
 [00:49:43] Kathleen Keating:  
-And so, you know, I kept thinking I don't see this, but I do see it. So what do I do now? You know? And it was like, oh Lord, help me. You know? Oh crap, what do I do now? And it was almost as if I couldn't shut the door, which was a terrible feeling. And he kept walking and looking at me, and I started to close. I was able to close the door just a little bit more, and I have my crucifix on my door, and I thank God for that. And he just walked away into thin air, and my dog looked at me, and I looked at her, and she came back in. She didn't care if she had to go. She's coming back inside. And I locked the door, and that was the end of that.
+And so, you know, I kept thinking I don't see this, but I do see it. So what do I do now? You know? And it was like, oh Lord, help me. You know? Oh crap, what do I do now? And it was almost as if I couldn't shut the door, which was a terrible feeling. And he kept walking and looking at me, and I started to close. I was able to close the door just a little bit more, and I have my crucifix on my door, and I thank God for that. And he just walked away into thin air, and my dog looked at me, and I looked at her, and she came back in. She didn't care if she had to go. She's coming back inside.
+
+[00:50:24] Art Bell:  
+Mm-hmm.
+
+[00:50:24] Kathleen Keating:  
+And I locked the door, and that was the end of that.
 
 [00:50:26] Art Bell:  
 How did you interpret that encounter? There was a message there for you, obviously.

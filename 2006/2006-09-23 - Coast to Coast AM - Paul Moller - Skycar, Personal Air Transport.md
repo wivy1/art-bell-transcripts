@@ -1360,7 +1360,7 @@ That's a sore subject. You don't have to answer it. I understand.
 No, no, no, no, no, no. I'll answer. I'm doing quite well. This is repetitive. I've cut down to about a tenth of what I've been smoking in all at all times, except when I'm on the air. Now the radio bone, I can assure you, and radio people out there, you know this is true, is directly connected to the smoking bone. I'm not a drinker, but I believe that anybody who drinks who goes to a bar, will tell you that the drinking bone is connected to the smoking bone. Well, the radio bone is also every bit as much connected to the smoking bone as is the drinking bone. So when I'm on the air, I don't have an opportunity to chew gum, and that's what I've been doing otherwise is chewing nicotine gum to try and cut down. So I would say I'm doing okay in view of how much I did smoke, which was almost all the time. I've done quite well - about a tenth of what I used to smoke. Wildcard line, you're on the air.
 
 [02:29:03] Caller 31 (Jessica):  
-Hi, this is Jessica from Albuquerque, New Mexico.
+Hi, Art. This is Jessica from Albuquerque, New Mexico.
 
 [02:29:06] Art Bell:  
 Howdy.

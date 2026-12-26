@@ -56,13 +56,25 @@ I know. I know it.
 But most people people should prepare themselves and get their. If they own camcorders, get the batteries charged. Get always keep fresh tape in it and be ready to catch something film, if you see it. But interestingly, excuse me, we took two other dramatic sightings from the state of Washington. I have no idea whether these were in any way related to the sightings over Arizona. But we had one object reported from Castle Rock, Washington, tonight by the 911 facility down in that that locale. There was a brilliant, intensely bright flash, followed by a huge veil of cascading sparks coming down out of the sky. We don't know what it was, but we've been taking a lot of calls very similar to that over the last roughly two or three weeks. I would say certainly something's going on, Art. I just thought your listeners tonight would like to get a fresh report of what was seen to occur over Arizona.
 
 [00:17:21] Art Bell:  
-Okay. What? How long ago? When was the last reported sighting in Arizona?
+Okay. What? How long ago? When was the last reported sighting in Arizona? I don't know what time-
 
 [00:17:26] Peter Davenport:  
-The last reported sighting was at about 8:35 p.m. tonight. Okay. That's Arizona time.
+The last reported sighting was at about 8:35 p.m. tonight.
+
+[00:17:31] Art Bell:  
+Okay.
+
+[00:17:32] Peter Davenport:  
+That's Arizona time.
 
 [00:17:34] Art Bell:  
-Well, a lot of people, I guess, enjoyed it. I hope they enjoyed it because I got a lot of calls. You got a lot of calls. Yeah. Something happened.
+Well, a lot of people, I guess, enjoyed it. I hope they enjoyed it because I got a lot of calls. You got a lot of calls.
+
+[00:17:41] Peter Davenport:  
+Yeah.
+
+[00:17:41] Art Bell:  
+Something happened.
 
 [00:17:42] Peter Davenport:  
 Yeah.

@@ -3133,7 +3133,7 @@ Well, the blood was still. You can't ever eliminate totally the blood.
 Yeah, that's true.
 
 [02:37:59] Caller 36:  
-There's always a speck somewhere remaining.
+There's always, always a speck somewhere remaining.
 
 [02:38:01] Art Bell:  
 You're quite correct, and in that speck is all the DNA.

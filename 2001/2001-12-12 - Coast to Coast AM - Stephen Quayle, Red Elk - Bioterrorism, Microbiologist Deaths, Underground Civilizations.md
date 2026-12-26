@@ -1964,10 +1964,10 @@ All right, well then listen. If I got it right, this has been passed down for mo
 This is correct.
 
 [02:16:15] Art Bell:  
-So, that's your answer. I can answer a little
+So, that's your answer. It's old knowledge.
 
 [02:16:18] Red Elk:  
-Bit more if he would like.
+I can answer it a little bit more if he would like.
 
 [02:16:20] Art Bell:  
 Well, go ahead.

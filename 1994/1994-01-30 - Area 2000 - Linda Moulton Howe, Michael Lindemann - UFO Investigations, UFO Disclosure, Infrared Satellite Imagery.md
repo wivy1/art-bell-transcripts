@@ -1093,10 +1093,10 @@ Hello.
 I find your conversation about paradigm shifting rather fascinating this evening, Michael. I was wondering if you're familiar with some of the writings of Carl Jung on this subject, and also French astrophysicist Jacques Vallée.
 
 [01:32:16] Michael Lindemann:  
-Yes, I am.
+Mm-hmm. Yes, I am.
 
 [01:32:18] Caller 1:  
-How how do you feel about you know Vallée thought you know with Jung's feeling that it's this transition period going into a new age and it's actually psychic phenomena that we're experiencing and Vallée who thought about it was some sort of paradigm shifting mind control type thing done by those who oversee the world?
+How do you feel about, you know, their whole thought, you know, with Jung's feeling that it's this transition period going into a new age and it's actually psychic phenomena that we're experiencing and Vallée who thought that it was some sort of paradigm shifting mind control type thing done by those who oversee the world?
 
 [01:32:44] Michael Lindemann:  
 Right.
