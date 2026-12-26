@@ -554,7 +554,7 @@ Why? You have to go down into a gravity field. You don't have anything there for
 Yes.
 
 [00:32:46] Richard C. Hoagland:  
-The reason he did that was pure politics, because instead of going to Mars direct, he was trying to create what some of the opponents of the concept would call the Battlestar Galactica approach, where you involve everything in the kitchen sink, and NASA wound up costing it out at half a trillion dollars. Whereas if you go to Mars Direct, as Zubrin, you know, keeps talking about, you can go for a few billion, you know, under let's say under what it cost to do Apollo, which was $20 billion back then, maybe $40 billion in 2002 dollars. So no, it's much cheaper and more efficient to go to Mars directly.
+The reason he did that was pure politics, because instead of going to Mars direct, he was trying to create what some of the opponents of the concept would call the Battlestar Galactica approach, where you involve everything in the kitchen sink, and NASA wound up costing it out at $500 billion. Whereas if you go to Mars Direct, as Zubrin, you know, keeps talking about, you can go for a few billion, you know, under let's say under what it cost to do Apollo, which was $20 billion back then, maybe $40 billion in 2002 dollars. So no, it's much cheaper and more efficient to go to Mars directly.
 
 [00:33:26] Art Bell:  
 Okay, and you think using what kind of propulsion?

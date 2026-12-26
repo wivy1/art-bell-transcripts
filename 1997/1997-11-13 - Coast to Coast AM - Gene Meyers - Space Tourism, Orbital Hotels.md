@@ -74,7 +74,7 @@ Really, it was. I saw the designs for it over at the Rockwell plant in Downey, C
 So let me understand. The shuttle could conceivably carry 84 at a time up and down. Right. The shuttle could be produced, you believe, in the private sector for about how much?
 
 [00:17:38] Gene Meyers:  
-Well, the shuttles that NASA bought were really prototypes. They were over engineered, which they had to be because nobody had ever done this before. They cost NASA between two and two and a half billion dollars each. That's a huge amount. A 747 fully outfitted costs about $150 million for comparison. A battleship costs, I think, about four and a half billion dollars, a full-blown navy battleship. So, so it's a huge amount of money. The Rockwell engineers that I've spoken with over the last few years feel that if private industry went in with a you know a bag of money and asked Rockwell, which is now owned by Boeing, to build these commercial versions, these second-generation improved versions,
+Well, the shuttles that NASA bought were really prototypes. They were over engineered, which they had to be because nobody had ever done this before. They cost NASA between two and two and a half billion dollars each. That's a huge amount. A 747 fully outfitted costs about $150 million for comparison. A battleship costs, I think, about $4.5 billion, a full-blown navy battleship. So, so it's a huge amount of money. The Rockwell engineers that I've spoken with over the last few years feel that if private industry went in with a you know a bag of money and asked Rockwell, which is now owned by Boeing, to build these commercial versions, these second-generation improved versions,
 
 [00:18:21] Art Bell:  
 Right?
@@ -476,7 +476,7 @@ Right. Now, of course, if you wanted a bigger cabin, you know, a double, or if y
 Oh, of course,
 
 [00:59:58] Gene Meyers:  
-You know these type of people going up first, and that's good. Those people, you know, might be willing to pay. What do you think? A half a million dollars each to be one of the first thousand people that goes aboard a station like that.
+You know these type of people going up first, and that's good. Those people, you know, might be willing to pay. What do you think? $500,000 each to be one of the first thousand people that goes aboard a station like that.
 
 [01:00:09] Art Bell:  
 You could depend on it.

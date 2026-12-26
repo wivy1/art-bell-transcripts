@@ -1052,7 +1052,7 @@ Cataracts in the eyes, all kinds of uses. That's true.
 Glaucoma, absolutely.
 
 [01:47:31] Art Bell:  
-Right. Glaucoma, yes. So you know, there it is. And just in these difficult financial times, I was told that if it were legalized, it would provide about a half trillion dollars. That was some years ago. Probably more now.
+Right. Glaucoma, yes. So you know, there it is. And just in these difficult financial times, I was told that if it were legalized, it would provide about $500 billion. That was some years ago. Probably more now.
 
 [01:47:45] Evelyn Paglini:  
 It would certainly help the economy.

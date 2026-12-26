@@ -229,7 +229,7 @@ Okay, great. Listen, I really want to thank you, Art, for that interview and ask
 Oh, in Waco. I don't think so. I had somebody on about that long ago, but it wasn't him.
 
 [00:27:04] Caller 4:  
-Well, Dan Gifford used to work for the New York Times. He was a professional journalist, and then he spent a million and a half dollars of his own money doing this documentary, and he was nominated for an Academy Award. Siskel and Ebert reviewed it, and
+Well, Dan Gifford used to work for the New York Times. He was a professional journalist, and then he spent $1.5 million of his own money doing this documentary, and he was nominated for an Academy Award. Siskel and Ebert reviewed it, and
 
 [00:27:18] Art Bell:  
 I was very much aware of that. Oh, sure.

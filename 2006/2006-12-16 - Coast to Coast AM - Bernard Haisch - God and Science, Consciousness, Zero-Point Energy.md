@@ -197,7 +197,7 @@ I know it was the Wall Street Journal that ran an article and said that if the U
 Yes,
 
 [00:38:45] Art Bell:  
-It would generate immediately a half trillion dollars. A half trillion dollars. That's five hundred billion dollars in revenue.
+It would generate immediately $0.5 trillion. $0.5 trillion. That's $500 billion in revenue.
 
 [00:38:54] Caller 6 (Joy):  
 It would do so very much that is positive. It would create so much more the border issues. A lot of that would be negated because people could be growing things down in Mexico. They would have income down there also. Also, honorable income. It is one of the most honorable and magnificent plants. For 10,000 years, it has been utilized, and here it has been maybe 70 years or so that it's been lied about and deceived all of us. So, or not all of us, but for some extent. So, I think it's time that we talk about it.

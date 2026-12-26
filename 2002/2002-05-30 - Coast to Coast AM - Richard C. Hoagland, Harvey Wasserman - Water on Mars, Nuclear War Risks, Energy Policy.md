@@ -676,7 +676,7 @@ That's a lot of money. What are they saying? They're telling
 Us what George is going to do.
 
 [00:36:31] Art Bell:  
-Over half a trillion dollars. That's a lot of money. That's a lot of money. So, still, I think that you know NASA could do a cheaper, faster, better-
+Over $500 billion. That's a lot of money. That's a lot of money. So, still, I think that you know NASA could do a cheaper, faster, better-
 
 [00:36:40] Richard C. Hoagland:  
 Well, Bob Zubrin-
@@ -1659,7 +1659,7 @@ You can talk about hemp if you want to. Hemp, they said. What happened, Harvey? 
 Yes, yes, I'm here.
 
 [01:45:17] Art Bell:  
-I understand that hemp, according to the Wall Street Journal, would add about half trillion dollars to our economy. Half trillion dollars-that's a lot of money.
+I understand that hemp, according to the Wall Street Journal, would add about $500 billion to our economy. $500 billion-that's a lot of money.
 
 [01:45:26] Harvey Wasserman:  
 Well, it's you know hemp, industrial hemp, the kind you don't smoke, is a tremendous energy crop. If you've ever grown it, and some people, some of us have, it's hard to not grow. You throw the seeds at the ground, you walk away, and you get a 10-foot plant when you come back in the fall.

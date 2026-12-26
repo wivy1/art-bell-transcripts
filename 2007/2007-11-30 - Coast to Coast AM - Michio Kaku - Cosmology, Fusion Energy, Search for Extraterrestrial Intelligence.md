@@ -1256,7 +1256,7 @@ People are wondering how come it's a European machine? How come it's not an Amer
 Isn't that what we do with most of our money, throwing holes?
 
 [02:10:25] Michio Kaku:  
-That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, $11 billion was too much for Congress. Now, of course, we spend half a trillion dollars in Iraq, but ten billion dollars was considered too much. Well, the Europeans are not shy about this. They spent ten billion dollars building their machine, and it's going to go online in just a few more months. Now,
+That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, $11 billion was too much for Congress. Now, of course, we spend $500 billion in Iraq, but $10 billion was considered too much. Well, the Europeans are not shy about this. They spent $10 billion building their machine, and it's going to go online in just a few more months. Now,
 
 [02:10:52] Art Bell:  
 It is exciting. Is it possible, Professor, that we will be able to figure out what happened to antimatter? Where antimatter? I mean, did it? It's going to be somewhere.

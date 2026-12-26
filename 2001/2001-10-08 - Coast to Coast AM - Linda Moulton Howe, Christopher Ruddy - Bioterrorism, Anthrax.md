@@ -410,7 +410,7 @@ Yeah, or maybe that's correct.
 Still a lot of money.
 
 [01:01:00] Christopher Ruddy:  
-Well, and when they talk about, there's some experts say on the high side. On the high side, the plot that led to September 11th that the terrorists used, they spent probably a half million dollars or less.
+Well, and when they talk about, there's some experts say on the high side. On the high side, the plot that led to September 11th that the terrorists used, they spent probably $500,000 or less.
 
 [01:01:13] Art Bell:  
 Well, I can understand the strategy of taking out their ability to do anything at all in the air. You know, anti-aircraft guns, but probably whatever limited air force they have, take that out. But we're really going to have to go in on the ground, aren't we?

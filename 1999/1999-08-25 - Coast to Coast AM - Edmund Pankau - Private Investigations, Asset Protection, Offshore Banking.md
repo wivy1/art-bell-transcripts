@@ -1165,10 +1165,10 @@ Sure.
 And brought people in with hard dollars. So crime is much lower than it is in our major cities in the United States.
 
 [01:21:53] Art Bell:  
-Isn't that something? And the lifestyle that you could lead there, on let's say you went down there and you were you had a half million dollars, expectations could you have for a lifestyle?
+Isn't that something? And the lifestyle that you could lead there, on let's say you went down there and you were you had $500,000, expectations could you have for a lifestyle?
 
 [01:22:07] Edmund Pankau:  
-Well, if you went down there with half a million dollars, you could live like a king because while your money would only get 3.5 or 4% in a bank here,
+Well, if you went down there with $500,000, you could live like a king because while your money would only get 3.5 or 4% in a bank here,
 
 [01:22:17] Art Bell:  
 Yes.

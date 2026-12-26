@@ -853,7 +853,7 @@ The answer is yes. Nanotechnology. This idea of arranging atoms.
 Yes.
 
 [00:50:43] Ralph Merkle:  
-Has got everybody's interest. The government has a National Nanotechnology Initiative, which is funded at half a billion dollars a year, and it looks like that's going to go up. We're seeing funding by a lot of major companies, IBM, Hewlett-Packard, a lot of the major players in the computer industry are very interested in this because it'll let them make better computers.
+Has got everybody's interest. The government has a National Nanotechnology Initiative, which is funded at $500 million a year, and it looks like that's going to go up. We're seeing funding by a lot of major companies, IBM, Hewlett-Packard, a lot of the major players in the computer industry are very interested in this because it'll let them make better computers.
 
 [00:51:09] Art Bell:  
 Well, they're about to hit a wall at some point. Do you believe they are? From- I mean, there you are in Silicon Valley. At some point, instead of doubling processor speeds every 18 months, they're bound to hit some kind of wall with conventional technology, aren't they?

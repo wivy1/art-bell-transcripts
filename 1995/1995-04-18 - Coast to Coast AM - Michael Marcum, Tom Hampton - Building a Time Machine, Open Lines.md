@@ -3429,7 +3429,7 @@ Yes. I have a comment to make about the hemp issue that was brought up, and I wo
 I heard after the question about hemp was, was asked an Arbor Day Foundation about planting trees. Hemp is not just something that can be used as a political tool to control the drug war. Hemp is some- is something that can also be used to help the paper production and overuse of our country.
 
 [02:34:20] Art Bell:  
-There's no question about it. The Wall Street Journal ran an article saying the government could realize half a trillion dollars a year in profit from the various industries that would be- would spring up from hemp.
+There's no question about it. The Wall Street Journal ran an article saying the government could realize $500 billion a year in profit from the various industries that would be- would spring up from hemp.
 
 [02:34:33] Caller 30:  
 Hemp, and, and, and also what, what the point that I would like to get across is that rather than planting more trees, rather than using things as hemp, even though I do think it is a positive alternative that can definitely be used, other than doing things like that, what needs to be embedded in the minds of Americans is, is the need for a recycling program.

@@ -1595,7 +1595,7 @@ Yeah, amazing. When is NASA going to get its elevator going?
 Douglas?
 
 [02:30:47] Douglas Mulhall:  
-Well, the two things are elevator and NASA, which may not fit into the same sentence. But basically, they've already got it going in the sense that the feasibility studies have already been awarded. This scientist Edwards that I mentioned at the top of the show has been given a half a million dollar grant to go and determine how his Wright brothers version of the space elevator might in fact be developed. So the feasibility studies are already underway.
+Well, the two things are elevator and NASA, which may not fit into the same sentence. But basically, they've already got it going in the sense that the feasibility studies have already been awarded. This scientist Edwards that I mentioned at the top of the show has been given a $500,000 grant to go and determine how his Wright brothers version of the space elevator might in fact be developed. So the feasibility studies are already underway.
 
 [02:31:16] Art Bell:  
 The Wright brothers version. I assume you refer to just the very first of whatever it's going to be, right?

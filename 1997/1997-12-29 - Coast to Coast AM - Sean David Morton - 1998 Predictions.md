@@ -539,7 +539,7 @@ Uh-huh. Near graduation?
 No, actually, I'm just a freshman.
 
 [00:33:19] Art Bell:  
-If somebody were to offer you, let's say, a three quarters of a million dollar per year job, in L.A. Would you go?
+If somebody were to offer you, let's say, a $750,000 per year job, in L.A. Would you go?
 
 [00:33:33] Caller 7:  
 $750,000 is quite a bit of money.

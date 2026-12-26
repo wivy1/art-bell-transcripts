@@ -677,7 +677,7 @@ Yes, this is Olin in Culver City, California.
 Yes, sir. We don't have a lot of time, Olin. So
 
 [00:40:37] Caller 9 (Olin):  
-Right. Last night, Harry said that he could make a gallon of hydrogen with 45 kilowatt hours at one cent a kilowatt hour. It's 45 cents. I have my electric bill from Southern California Edison here, and it's 9.544 cents per kilowatt hour, which would be $4.29 a gallon for hydrogen. That's almost three times the price of gasoline.
+Right. Last night, Harry said that he could make a gallon of hydrogen with 45 kilowatt hours at 1¢ a kilowatt hour. It's 45¢. I have my electric bill from Southern California Edison here, and it's 9.544¢ per kilowatt hour, which would be $4.29 a gallon for hydrogen. That's almost three times the price of gasoline.
 
 [00:41:01] Art Bell:  
 Yeah, but I know. But according to him, gasoline would have to go to that price to support the change, and the air would be the winner. The air over our cities and all the rest of it, and that's a pretty hard point to argue. Even if your math is correct, that's a really hard point to argue. We've got a break here. Top of the hour coming up.

@@ -657,7 +657,7 @@ No, the thing is that he's begun design. What is holding us up is funding. That'
 Well, that's why I asked about money.
 
 [01:38:26] Ronald Mallett:  
-Exactly. We don't know how much. What to get started? What we need to actually one of the things we have to do is to show that the circulating light is going to cause a twisting of space. If we don't see that, then there's no point in going on. That's going to cost at least a quarter of a million dollars to begin. Specific.
+Exactly. We don't know how much. What to get started? What we need to actually one of the things we have to do is to show that the circulating light is going to cause a twisting of space. If we don't see that, then there's no point in going on. That's going to cost at least $250,000 to begin. Specific.
 
 [01:38:46] Art Bell:  
 That's not okay. Well, that's not much. And if you quarter of million dollars, if you can show that, then the rest of it is probably going to work. Is that fair?

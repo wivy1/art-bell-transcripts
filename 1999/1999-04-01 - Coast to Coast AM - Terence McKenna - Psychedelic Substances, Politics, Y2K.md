@@ -870,7 +870,7 @@ Choose your fights carefully.
 Well, I also think that some of the people who make these decisions, these goodwill decisions to go and bomb until there is peace, should be required themselves to do some of the heavy lifting. But they just make the intellectual decisions and spew out the orders to those who must go and do the work.
 
 [01:50:44] Terence McKenna:  
-Well, and it's a strange way of handling the problem, isn't it? I mean, we'll spend probably half a billion dollars. A lot of peasants will be pushed around. Some people will be killed. What do we have covert operations for? What do we have special forces for? The guy to get is Milosevic.
+Well, and it's a strange way of handling the problem, isn't it? I mean, we'll spend probably $500 million. A lot of peasants will be pushed around. Some people will be killed. What do we have covert operations for? What do we have special forces for? The guy to get is Milosevic.
 
 [01:51:04] Art Bell:  
 That's right. That's right. And I would also note that this horrid flood of refugees really did not seem to begin until our bombing did. Do you notice that?

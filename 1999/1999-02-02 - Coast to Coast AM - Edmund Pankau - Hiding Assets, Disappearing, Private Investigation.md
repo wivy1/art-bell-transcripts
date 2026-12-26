@@ -707,7 +707,7 @@ Coming from you, that's a strange thing to say because you spent all of your ear
 True story.
 
 [00:48:18] Art Bell:  
-Tracking people down. I mean, looking for phone records. I don't know. How do you track somebody down? Phone records, and how else? If you've got somebody who absconded with a whole bunch of embezzled money, let's say half a million dollars or so down into South America, or a million dollars. A lot of people do that, right? How do you get them?
+Tracking people down. I mean, looking for phone records. I don't know. How do you track somebody down? Phone records, and how else? If you've got somebody who absconded with a whole bunch of embezzled money, let's say $500,000 or so down into South America, or $1 million. A lot of people do that, right? How do you get them?
 
 [00:48:41] Edmund Pankau:  
 Well, there's a lot of ways. When you travel, there's a record every time you do an airline ticket. There's an agency in Virginia called the Airlines Reporting Corporation that knows where you've gone.

@@ -2150,7 +2150,7 @@ Reefer Madness.
 Yeah, the base. Well, not necessarily Reefer Madness, but yeah, you know, that the whole the marijuana tax.
 
 [02:07:03] Art Bell:  
-Yeah, that's what it is. I think it was the Wall Street Journal published an article that said that if we simply legalized hemp and utilized it for you know clothing and energy sources, as gentlemen is talking about, even marijuana for people to smoke, taxed at all, it would be a half trillion dollars in immediate tax benefit revenue. A very very serious amount of money.
+Yeah, that's what it is. I think it was the Wall Street Journal published an article that said that if we simply legalized hemp and utilized it for you know clothing and energy sources, as gentlemen is talking about, even marijuana for people to smoke, taxed at all, it would be $500 billion in immediate tax benefit revenue. A very very serious amount of money.
 
 [02:07:29] Caller 15 (Chris):  
 That's right. That is serious money.

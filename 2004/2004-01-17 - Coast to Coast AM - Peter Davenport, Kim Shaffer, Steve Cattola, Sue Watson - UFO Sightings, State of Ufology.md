@@ -1402,7 +1402,7 @@ I would be willing to push it back a few decades until we get the budgets under 
 Wow.
 
 [02:03:59] Peter Davenport:  
-I would engage in a lot of astronomy, near-Earth work, but sending men to Mars is an extraordinarily expensive venture. I've heard people talking about half a trillion dollars for a trip like that.
+I would engage in a lot of astronomy, near-Earth work, but sending men to Mars is an extraordinarily expensive venture. I've heard people talking about $500 billion for a trip like that.
 
 [02:04:13] Art Bell:  
 Yes.

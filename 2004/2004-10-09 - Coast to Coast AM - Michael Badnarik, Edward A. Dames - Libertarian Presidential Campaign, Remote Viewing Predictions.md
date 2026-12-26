@@ -476,7 +476,7 @@ Yes, and I mean every one of us, and in fact, even our young people when they mo
 No.
 
 [00:40:38] Michael Badnarik:  
-I mean, why bother putting it down on paper if you're going to miss by over half a trillion dollars?
+I mean, why bother putting it down on paper if you're going to miss by over $500 billion?
 
 [00:40:45] Art Bell:  
 No, I don't know.

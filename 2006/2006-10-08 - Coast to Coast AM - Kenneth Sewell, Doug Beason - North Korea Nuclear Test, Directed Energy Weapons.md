@@ -735,7 +735,7 @@ But the magnetrons were not powerful enough to really affect the planes at that 
 So you're saying that you could bring down a plane?
 
 [01:59:27] Doug Beason:  
-In the future, sometime you might be able to. The problem is, is that the development of high power microwaves are anywhere from 20 to 30 years behind that of laser weapons. And the biggest reason is that the amount of money that's being put into high power microwaves versus lasers for lasers about a half a billion dollars per year has been put into it. For high power microwaves, it's on the order of about $20 million.
+In the future, sometime you might be able to. The problem is, is that the development of high power microwaves are anywhere from 20 to 30 years behind that of laser weapons. And the biggest reason is that the amount of money that's being put into high power microwaves versus lasers for lasers about $500 million per year has been put into it. For high power microwaves, it's on the order of about $20 million.
 
 [01:59:53] Art Bell:  
 Money, money, money. Doctor, hold on. We're at the top of the hour. When we come back, we're going to open the phone lines, and then they will ask you questions that you can't answer.

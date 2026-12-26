@@ -443,7 +443,7 @@ You were the king of the hole, no doubt about it.
 That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration. It was great.
 
 [00:18:00] Art Bell:  
-How many quarter million dollar payments did they actually come through with?
+How many $250,000 payments did they actually come through with?
 
 [00:18:05] Mel Waters:  
 Well, I was there from yeah, I haven't tallied it up there, but I was basically there from March of '97 until right before the millennium. I mean the year 2000.

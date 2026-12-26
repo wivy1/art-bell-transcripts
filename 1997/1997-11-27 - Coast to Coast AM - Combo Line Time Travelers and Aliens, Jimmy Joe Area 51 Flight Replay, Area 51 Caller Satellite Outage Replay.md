@@ -1411,7 +1411,7 @@ I want to believe that myself, but there's a yet another way of looking at time,
 Okay, but if the guys out of Area 51 are listening to the Art Bell show and they hear Ed Dames talking about this, how do we know that HAARP ain't already being geared up? And if the here's the other problem.
 
 [01:17:03] Art Bell:  
-All right, look, that you're exactly right. We do know HAARP is being geared up. Number one. Point number two. I'm trying to point out to my audience. Here we are spending what about a quarter of a billion dollars on a satellite that's not going to last very long. It's going to look at the clouds, try to figure out the weather, improve weather forecasting. And the Russians claim they've got a satellite that can create cyclones.
+All right, look, that you're exactly right. We do know HAARP is being geared up. Number one. Point number two. I'm trying to point out to my audience. Here we are spending what about $250 million on a satellite that's not going to last very long. It's going to look at the clouds, try to figure out the weather, improve weather forecasting. And the Russians claim they've got a satellite that can create cyclones.
 
 [01:17:23] Caller 14:  
 My other argument against the remote viewing thing is, if our government could tell the future, if they had to lay outside naked on the White House lawn with people squirting them with Jell-O, they would do it. They wouldn't be embarrassed by this project and dump it. And I just don't. I don't buy that. I don't. Well, that's right.

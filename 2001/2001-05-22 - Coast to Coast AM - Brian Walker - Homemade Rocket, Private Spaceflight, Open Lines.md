@@ -2477,7 +2477,7 @@ Thank you. Hey, good talking with you, and we'll hope to see you here someday. Y
 All right. All right. Everybody, hold tight. We're talking with Brian Walker, and you know what I want to ask? I want to ask what it's like to be weightless. And he'll be able to see for miles and miles. Take a look at the MiG-25 picture and imagine that time several. Oh man, what a view! This is Coast to Coast AM.
 
 [02:31:17] Art Bell:  
-You know, I thought I'd go ahead and play this since Brian thought it would be appropriate, and I think it's appropriate too. I've always loved this song, as you know, and this whole phrase "want to take a ride" while he does, and he's really serious about it. It's going to cost him a quarter of a million dollars, maybe more. In fact, we'll ask about that in a moment. But he's going where no private citizen has gone in a private rocket ever before. Maybe we'll get back to him and your questions in a moment.
+You know, I thought I'd go ahead and play this since Brian thought it would be appropriate, and I think it's appropriate too. I've always loved this song, as you know, and this whole phrase "want to take a ride" while he does, and he's really serious about it. It's going to cost him $250,000, maybe more. In fact, we'll ask about that in a moment. But he's going where no private citizen has gone in a private rocket ever before. Maybe we'll get back to him and your questions in a moment.
 
 [02:32:16] Art Bell:  
 All right. Since you don't mind email, Brian, why don't you give out your email address? What is it?

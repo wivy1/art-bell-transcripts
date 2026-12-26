@@ -1103,7 +1103,7 @@ Oh, it will happen, Art. It's only a question of time.
 Wow.
 
 [01:36:28] Ronald Klatz:  
-It's only a question of time, and that's why it's so critical that the American public stands up for their own future, and that they get behind biomedical research that can really change the world in a very meaningful way. In America, we're spending a trillion and a half dollars a year on health care, and we sure as heck ain't getting our money's worth.
+It's only a question of time, and that's why it's so critical that the American public stands up for their own future, and that they get behind biomedical research that can really change the world in a very meaningful way. In America, we're spending $1.5 trillion a year on health care, and we sure as heck ain't getting our money's worth.
 
 [01:36:48] Ronald Klatz:  
 Let me tell you, nobody is happy with the health care system as I know it, as it works today.

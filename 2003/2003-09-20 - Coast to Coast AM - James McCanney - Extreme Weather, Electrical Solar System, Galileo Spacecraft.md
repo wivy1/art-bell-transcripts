@@ -1468,7 +1468,7 @@ What I wanted to ask you is on your last show you speculated about NASA possibly
 Yes, James, you do believe there is a possibility, don't you, that they're lying to us, that they're not going to smash it into Jupiter as they say, but so you continue it on some kind of secret mission?
 
 [02:13:19] James McCanney:  
-Well, would you take a perfectly good one and a half billion dollar spacecraft and send it into Jupiter just because it may crash into some moons and contaminate them? Well. Why not just send it off someplace else? And this has been done before, by the way. And I suspect the staff over at Goddard and JPL.
+Well, would you take a perfectly good $1.5 billion spacecraft and send it into Jupiter just because it may crash into some moons and contaminate them? Well. Why not just send it off someplace else? And this has been done before, by the way. And I suspect the staff over at Goddard and JPL.
 
 [02:13:40] Art Bell:  
 Wait a minute! Wait a minute! You're saying they've lied to us before about crashing spacecraft into places and stuff like that?

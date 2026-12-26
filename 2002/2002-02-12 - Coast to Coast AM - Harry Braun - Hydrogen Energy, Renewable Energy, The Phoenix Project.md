@@ -991,10 +991,10 @@ Okay.
 In a windy area, at say 15 or 20 miles an hour, what will that produce? How much will it cost to make? And as it turns, what will it produce?
 
 [01:08:47] Harry Braun:  
-Well, wind machines today, if they're the large kind that utilities use, megawatt size machines, right, are about $1,000 an installed kilowatt. So if you put up a one megawatt wind machine, which is pretty standard for today, that cost is about $1 million for that machine. That gives you the rough numbers, and that will generate electricity in today's market for maybe three and a half cents per kilowatt hour.
+Well, wind machines today, if they're the large kind that utilities use, megawatt size machines, right, are about $1,000 an installed kilowatt. So if you put up a one megawatt wind machine, which is pretty standard for today, that cost is about $1 million for that machine. That gives you the rough numbers, and that will generate electricity in today's market for maybe 3.5¢ per kilowatt hour.
 
 [01:09:10] Art Bell:  
-Yeah, I had heard that about three and a half cents.
+Yeah, I had heard that about 3.5¢.
 
 [01:09:12] Harry Braun:  
 Yeah, and that's competitive with coal plants, nuclear plants, anything out there.

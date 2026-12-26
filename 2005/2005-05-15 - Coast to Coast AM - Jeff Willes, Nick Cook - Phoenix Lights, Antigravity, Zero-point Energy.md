@@ -934,7 +934,7 @@ You wouldn't think army first at all. But in this uncertain era in which we live
 And so, this Chinese scientist you were talking about, she works for us, for the Defense Department.
 
 [01:24:20] Nick Cook:  
-She does. This was a contract. In fact, she was paid. Her company was paid half a million dollars by the U.S. Army's Redstone Arsenal to further develop her superconducting rotating discs, specifically to develop these force field effects.
+She does. This was a contract. In fact, she was paid. Her company was paid $500,000 by the U.S. Army's Redstone Arsenal to further develop her superconducting rotating discs, specifically to develop these force field effects.
 
 [01:24:41] Art Bell:  
 And exactly how far along do we know her to be?
