@@ -1139,13 +1139,40 @@ That was done the second day after Travis's disappearance.
 Now that never made the movie.
 
 [01:17:04] Mike Rogers:  
-No, none of that stuff.
+No, none of that stuff did.
 
 [01:17:05] Travis Walton:  
-Well, you know what's peculiar is that in the movie credits you'll see Geiger counter man, and there is no Geiger counter man in the movie. So somewhere along the line, line, that part was cut for what reason? I can't tell you.
+Well, you know what's peculiar is that in the movie credits you'll see Geiger counter man, and there is no Geiger counter man in the movie. So somewhere along the line,
+
+[01:17:14] Art Bell:  
+Ha ha ha ha ha.
+
+[01:17:15] Travis Walton:  
+That part was cut. For what reason? I can't tell you.
+
+[01:17:18] Art Bell:  
+Do...
 
 [01:17:18] Mike Rogers:  
-You know, and and in most films, you you naturally you know you see a film based on a true story, and you know that they're going to do some changes. But one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened. In this particular case, they under exaggerated. They cut out so much, you know. The bombs included, you know. They made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat, you know, about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played they played things down rather than exaggerate.
+You know, and and in most films, you you naturally you know you see a film based on a true story, and you know that they're going to do some changes. But one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened. In this particular case, they under exaggerated.
+
+[01:17:34] Travis Walton:  
+Well...
+
+[01:17:34] Mike Rogers:  
+They cut out so much, you know, that was
+
+[01:17:37] Travis Walton:  
+Positive.
+
+[01:17:37] Mike Rogers:  
+Included, you know. They made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat, you know, about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before, you know.
+
+[01:17:55] Art Bell:  
+So these were...
+
+[01:17:55] Mike Rogers:  
+They played things down rather than exaggerate.
 
 [01:17:57] Art Bell:  
 Yeah, these these were outright falsehoods.
@@ -1157,7 +1184,19 @@ Yeah.
 Now, do either one of you or both of you suspect that there was an intentional agenda? Because you would think that they would want to sensationalize, document at least as heavily as possible what they were trying to show us in the movie. So why in the hell wouldn't they use the physical evidence?
 
 [01:18:22] Travis Walton:  
-Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But, but actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little conspiratorial glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But see, the audience is supposed to think that that this was a murder up until you know a certain point. So maybe that was their reason.
+Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But, but actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little
+
+[01:18:46] Art Bell:  
+Uh-huh.
+
+[01:18:47] Travis Walton:  
+Conspiratorial glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But...
+
+[01:19:02] Art Bell:  
+Right.
+
+[01:19:02] Travis Walton:  
+See, the audience is supposed to think that... and that this was a murder up until, you know, a certain point. So maybe that was their reason.
 
 [01:19:10] Art Bell:  
 Well, maybe it was, but leaving out the hard and physical evidence at least later, or at some point, seems to me to be very suspicious, very very suspicious.
@@ -1166,7 +1205,10 @@ Well, maybe it was, but leaving out the hard and physical evidence at least late
 Well, this movie was far from a documentary, and you won't find that there.
 
 [01:19:25] Art Bell:  
-All right, but what we will find is the real truth in your book, by the same name, name Fire in the Sky, and once again we will tell people how to get it in a moment. All right, back, Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
+All right, but what we will find is the real truth in your book, by the same name, name Fire in the Sky, and once again we will tell people how to get it in a moment.
+
+[01:19:53] Art Bell:  
+All right, back, Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
 
 [01:20:12] Travis Walton:  
 Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed, people would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean. That he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them, in taking off and getting away like that, they did the only intelligent thing.

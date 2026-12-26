@@ -598,7 +598,13 @@ Here we go.
 Go ahead.
 
 [00:47:23] Unknown Speaker 2 (recording):  
-I was told the crew was out planting trees. About noon, they looked up and saw what they thought it was a parachute coming down. Except as they got closer to the ground, it stopped and started doing some maneuvering, which got the attention of more of the crew members. And they were standing there within 500 yards of- They noticed it was a machine rather than a parachute. After a little bit, it went over. There was a herd of elk in the circuit next to them, and it went over, hovered above the elk, and actually picked one of them up and took it. I'm assuming into the machine. They said it then acted like the weight of that thing was almost too much for them, and it started wobbling. Trying to gain altitude, it was moving over towards the edge of the clear cut, and they thought it was going to crash into the trees, but it stopped, moved back over into the middle of the clear cut, hovered for a minute, and went out of sight vertical.
+I was told the crew was out planting trees. About noon, they looked up and saw what they thought it was a parachute coming down. Except as they got closer to the ground, it stopped and started doing some maneuvering, which got the attention of more of the crew members. And they were standing there within 500 yards of- They noticed it was a machine rather than a parachute after a little bit. It went over. There was a herd of elk in the clear cut next to them, and it went over, hovered above the elk, and actually picked one of them up and took it. I'm assuming into the machine. They said it then acted like the weight of that thing was almost too much for them.
+
+[00:48:14] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:48:14] Unknown Speaker 2 (recording):  
+And it started wobbling. Trying to gain altitude, it was moving over towards the edge of the clear cut, and they thought it was going to crash into the trees, but it stopped, moved back over into the middle of the clear cut, hovered for a minute, and went out of sight vertical.
 
 [00:48:30] Peter Davenport (recording):  
 And it took the elk with it, did it?
@@ -619,6 +625,12 @@ All right. So that started you out. I can see how that would get you going. All 
 Yeah.
 
 [00:48:45] Art Bell:  
+Oh...
+
+[00:48:45] Peter Davenport:  
+We...
+
+[00:48:46] Art Bell:  
 Holy smokes!
 
 [00:48:47] Peter Davenport:  
@@ -1006,25 +1018,55 @@ Reporting a sighting down there. But before we go to that sighting in Ohio that 
 All right, Peter. Just before you do that, Lemont is approximately 40 miles southwest of Chicago.
 
 [01:12:47] Peter Davenport:  
-Okay, I'm glad to know. Interestingly, this young gal described that when they last saw the object tonight, it was going to the east, and it made a turn, and it was going to the south. I presume those are approximate directions. But let's listen to what the mother had to describe. Her daughter came in, called her out, and said, "Mom, you got to look at this." Let's listen to what the mother has to report. Here we are, about seventy second cut.
+Okay, I'm glad to know. Interestingly, this young gal described that when they last saw the object tonight, it was going to the east, and it made a turn, and it was going to the south. I presume those are approximate directions. But let's listen to what the mother had to describe. Her daughter came in, called her out, and said, "Mom, you got to look at this." Let's listen to what the mother has to report.
+
+[01:13:13] Art Bell:  
+All right.
+
+[01:13:13] Peter Davenport:  
+Here we are, about seventy second cut.
 
 [01:13:14] Art Bell:  
 Sure.
 
 [01:13:16] Unknown Speaker 4 (recording):  
-I saw it was triangular shaped, but it was not flying very high. But I think higher by the time I saw it than one said. And seemed to be flying as though it was going.
+I saw it was triangular shaped, but it was not flying very high.
+
+[01:13:23] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:13:23] Unknown Speaker 4 (recording):  
+But I think higher by the time I saw it than one said. And seemed to be flying as though it was going.
 
 [01:13:31] Peter Davenport (recording):  
 Okay.
 
 [01:13:31] Unknown Speaker 4 (recording):  
-Where the point was, okay, probably around 10:35. There were lights all around it. There was one light in the center, underneath. And I can't remember if it was red or blue. It was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
+Where the point was, of-
+
+[01:13:33] Peter Davenport (recording):  
+Yep.
+
+[01:13:33] Unknown Speaker 4 (recording):  
+Saw it probably around 10:35. There were lights all around it. There was one light in the center, underneath.
+
+[01:13:44] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:13:46] Unknown Speaker 4 (recording):  
+And I can't remember if it was red or blue. It was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
 
 [01:13:58] Peter Davenport (recording):  
 Mm-hmm. Have you ever-
 
 [01:13:59] Unknown Speaker 4 (recording):  
-Flying airplane sound at all. And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it at night.
+Flying airplane sound at all. And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it
+
+[01:14:11] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:14:11] Unknown Speaker 4 (recording):  
+At night.
 
 [01:14:11] Peter Davenport (recording):  
 Mm-hmm.
@@ -1039,7 +1081,25 @@ Yeah.
 It was so silent as this object passed over them. They could hear the critters. She says
 
 [01:14:20] Art Bell:  
-That sounds just like my sighting, just like my sighting, and exactly like it. God, what is going on, Peter?
+That sounds just like my sighting.
+
+[01:14:23] Peter Davenport:  
+Yeah.
+
+[01:14:23] Art Bell:  
+Just like my sighting.
+
+[01:14:24] Peter Davenport:  
+And...
+
+[01:14:25] Art Bell:  
+Exactly like it. God, what...
+
+[01:14:25] Peter Davenport:  
+We have...
+
+[01:14:26] Art Bell:  
+What is going on, Peter?
 
 [01:14:27] Peter Davenport:  
 Yeah, I wish I knew, Art. I'm not able to say any more than the average person on the city streets what all of this means. But I am in a privileged position, of course, to be able to have an oversight of the country and what's going on. And my impression is that these sightings are becoming more overt. These things are showing themselves much more brazenly than has been the case in the past, and it's happening much more frequently. You recall the sighting that Roger Leir and I reported on the 2nd of March that we had had in Laughlin on the 27th of February.

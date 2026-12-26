@@ -1863,7 +1863,7 @@ Not to say I'm a coward, but I sure know. You know, I'm not stupid either.
 Well then, yes, but reading not very far between those words, you obviously feel there's probably something to the whole Illuminati business, huh?
 
 [02:18:04] Edward A. Dames:  
-If by Illuminati people mean something like a tripartite or or a worldwide group of people that promulgate power for power's sake and could care less about anything else, yes, there there is a group like that.
+If by Illuminati people mean something like a tripartite or or a worldwide group of people that promulgate power for power's sake and could care less about anything else, but yes, there is a group like that.
 
 [02:18:19] Art Bell:  
 Okay, Wildcard Line, you're on the air with Major Ed Dames. Good morning.
@@ -1878,40 +1878,100 @@ Yes, yes, sir.
 You kind of stole my thunder, Art. I was going to ask about Yellowstone, but I have a follow-up.
 
 [02:18:31] Art Bell:  
-Well, Ed said that that he was afraid to look at Yellowstone.
+Well, Ed said that he was afraid to look at Yellowstone. How's that?
 
 [02:18:35] Caller 2:  
-How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if it came to fruition?
+Yeah, I caught that. I was wondering, given that man has a time on Earth and a time to be called up, what if a predominant figure were targeted for an assassination? And Art, if Ed visualized this happening, what would he do if it came to fruition?
 
 [02:19:07] Art Bell:  
 Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a figure? Ed,
 
 [02:19:20] Edward A. Dames:  
-You know, it's interesting. Geophysical events are just as easy as pie. For instance, if Yellowstone was going to pop, you could find out. It very easily, very easily. However, large events like nuclear weapons use, for instance, or something like that, very easy to look at ahead of time. But when you're dealing with individual people and individual decisions, where you have just a few people making decisions, it's then the over horizon radar. The screen becomes really gray. It's a fuzzy zone. It's not clear and cut. And we've seen this before, time and time again, by trying to track this loose Al Qaeda cell within the boundaries of the continental United States. Every time we look at what they want to hit, you know, it's just a plan. Yes. And you know they may. And we sometimes, in the case of San Diego, for instance, San Diego Harbor, where we told Navy security and Coast Guard security. What the plan was in order to mine, set mines there at the harbor to take out our boomers. Did we or did we prevent that from happening or not? So I don't know if we're dealing with a paradox or whatever.
+You know, it's interesting. Geophysical events are just as easy as pie. For instance, if Yellowstone was going to pop, you could find out. It very easily, very easily. However, large events like nuclear weapons use, for instance, or something like that, very easy to look at ahead of time. But when you're dealing with individual... with people
+
+[02:19:39] Art Bell:  
+Yes.
+
+[02:19:40] Edward A. Dames:  
+And individual decisions, where you have just a few people making decisions, it's then the over horizon radar. The screen becomes really gray. It's a fuzzy zone. It's not clear and cut. And we've seen this before, time and time again, by trying to track this loose Al Qaeda cell within the boundaries of the continental United States. Every time we look at what they want to hit, you know, it's just a plan.
+
+[02:20:05] Art Bell:  
+Yes.
+
+[02:20:06] Edward A. Dames:  
+And they... and you know, they may... and we sometimes, in the case of San Diego, for instance, San Diego Harbor, where we told Navy security and Coast Guard security. What the plan was in order to mine, set mines there at the harbor to take out our boomers. Did we or did we prevent that from happening
+
+[02:20:27] Art Bell:  
+Yeah.
+
+[02:20:27] Edward A. Dames:  
+Or not? So I don't know if we're dealing with a paradox or whatever.
 
 [02:20:30] Art Bell:  
 Our own government has exactly the same difficulty. I mean, they have called potential certainly warnings of potential strikes by terrorists that have not come to pass. Well, did they prevent something that was about to occur by exposing the fact that they knew and were ready for it, or did it just not happen? Well, who knows?
 
 [02:20:53] Edward A. Dames:  
-Yeah, and we've had instances in the in in the past where we've looked ahead at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
+Yeah, and we've had instances in the in in the past where we've looked ahead at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt.
+
+[02:21:14] Art Bell:  
+Mm-hmm.
+
+[02:21:15] Edward A. Dames:  
+But they weren't that... they weren't solid enough to hang our hats on. We...
+
+[02:21:18] Art Bell:  
+Well...
+
+[02:21:18] Edward A. Dames:  
+This has been a real learning experience
 
 [02:21:20] Art Bell:  
-Well, let me let me extend the. Of course, Slee will like it. Then let me extend the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.
+Well, let me...
+
+[02:21:20] Edward A. Dames:  
+The last twenty years.
+
+[02:21:21] Art Bell:  
+Let me extend the... Oh, Curtis Sliwa will like it then. Let me extend the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.
 
 [02:21:43] Edward A. Dames:  
-I don't know. I don't know. Obviously, it's come up always, time and time again, but I still don't know. I'm still not sure about that.
+I don't know. I don't know. Obviously, it's come up always, time and time again, but I still don't know, Art. I'm still not sure about that.
 
 [02:21:52] Art Bell:  
 Well, then let's.
 
 [02:21:53] Edward A. Dames:  
-In terms of an individual, I am. If I tell you that you have, let's say, pancreatic cancer, or that you're, you know, you're going to die in a plane crash, as far as remote viewing can see, right? Very soon, then you as an individual can change that. But in terms of large events, we're not so sure.
+In terms of an individual, I am. If I tell you that you have, let's say, pancreatic cancer,
+
+[02:22:00] Art Bell:  
+Yes.
+
+[02:22:00] Edward A. Dames:  
+Or that you're, you know, you're going to die in a plane crash, as far as remote viewing can see,
+
+[02:22:07] Art Bell:  
+Right.
+
+[02:22:07] Edward A. Dames:  
+Very soon, then you as an individual can change that. But in terms of large events, we're not so sure.
 
 [02:22:14] Art Bell:  
 And there's no problem with the continuum, objecting strongly to your modifying events that are supposed to occur.
 
 [02:22:23] Edward A. Dames:  
-Well, well, well, well. That's a preconceived notion, because if the event itself, if I'm remote viewing you and telling you not to do something that could be part of that data ensemble, in other words, part of the trajectory that says that this is this this is going to happen and therefore you're not going to die that kind of thing.
+Whoa, whoa, whoa, whoa. That's a preconceived notion, because if the event itself, if I'm remote viewing you and telling you not to do something,
+
+[02:22:31] Art Bell:  
+Right.
+
+[02:22:31] Edward A. Dames:  
+That could be part of that data ensemble, in other words, part of the trajectory that says that this is this this is going to happen
+
+[02:22:42] Art Bell:  
+Ah.
+
+[02:22:42] Edward A. Dames:  
+And therefore you're not going to die, that kind of thing.
 
 [02:22:45] Art Bell:  
 And and so your intervention was part of the continuum.
