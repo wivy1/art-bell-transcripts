@@ -116,7 +116,7 @@ So I got some writing from her, and I got some music from my dad, and then all t
 Do you remember making any conscious decision? You know, sitting in jail, saying, "Not again," or did it happen a different way? I mean, did you just sort of get lucky?
 
 [00:15:24] Merle Haggard:  
-And well, when I yeah, I kind of jumped ahead on you there. I went to San Quentin, and I thought it was a joke. I thought, here I am, 19 years old, I got in there, I knew two three guys, we played guitars, and I didn't worry about getting out. And back in those days, they didn't have a definite sentence; they would give you like Six months to fifteen years. That was my sentence. That meant that you could get out in maybe eighteen months or a year, two years, or you could be there the full time, and
+And well, when I yeah, I kind of jumped ahead on you there. I went to San Quentin, and I thought it was a joke. I thought, here I am, 19 years old, I got in there, I knew two three guys, we played guitars, and I didn't worry about getting out. And back in those days, they didn't have a definite sentence; they would give you like 6 months to 15 years. That was my sentence. That meant that you could get out in maybe eighteen months or a year, two years, or you could be there the full time, and
 
 [00:15:55] Art Bell:  
 Depending on how you behaved, I guess, huh?

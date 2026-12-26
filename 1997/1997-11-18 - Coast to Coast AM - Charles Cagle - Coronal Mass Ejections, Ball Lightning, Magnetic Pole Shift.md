@@ -1058,10 +1058,10 @@ Have a magnetic field.
 We have a magnetic field, and literally things expand as this ejecta hits the Earth, and we're protected.
 
 [01:24:01] Charles Cagle:  
-Yeah, yeah, we're yeah. The magnetic field tends to expand and just sort of absorbs the energy. But when that field is not up, then the coronal mass ejection that that intersects the orbit of the Earth will directly heat the atmosphere. Now, and it can deliver its punch in a matter of depending on its size and how much of it we catch, it can deliver its punch in you know four to twelve minutes. And so
+Yeah, yeah, we're yeah. The magnetic field tends to expand and just sort of absorbs the energy. But when that field is not up, then the coronal mass ejection that that intersects the orbit of the Earth will directly heat the atmosphere. Now, and it can deliver its punch in a matter of depending on its size and how much of it we catch, it can deliver its punch in you know 4 to 12 minutes. And so
 
 [01:24:32] Art Bell:  
-Four to twelve minutes.
+4 to 12 minutes.
 
 [01:24:33] Charles Cagle:  
 Yeah, and it will only deliver its punch on the sunward side.

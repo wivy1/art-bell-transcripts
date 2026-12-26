@@ -525,7 +525,7 @@ We will see that this year.
 What?
 
 [00:58:59] Gordon-Michael Scallion:  
-This year we will see numbers that will reach 500. The emissions are going to be building. Warning signs for this to happen will come probably six to ten days, somewhere in that range beforehand, and that is electrical sensations on your physical body.
+This year we will see numbers that will reach 500. The emissions are going to be building. Warning signs for this to happen will come probably 6 to 10 days, somewhere in that range beforehand, and that is electrical sensations on your physical body.
 
 [00:59:24] Art Bell:  
 You'll actually feel it?

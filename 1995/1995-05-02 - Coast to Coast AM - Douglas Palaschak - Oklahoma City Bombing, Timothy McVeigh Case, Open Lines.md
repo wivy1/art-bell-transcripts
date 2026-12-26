@@ -65,7 +65,7 @@ Was there not also something after the traffic stop about Mr. McVeigh being in p
 Exactly. I think that's true. And that doesn't mean he should have been taken to court and promptly been taken before a magistrate. The magistrate would have determined whether there was probable cause to hold him, and if there was, he should have been entitled to bail, and he should have been able to post bail. I understand he had enough cash with him that would have been more than enough for the required bail.
 
 [00:09:04] Art Bell:  
-Are you serious? Well, actually, I- well, with regard to the earlier charges, perhaps as a matter of fact, they were saying he was within five or ten minutes of being released.
+Are you serious? Well, actually, I- well, with regard to the earlier charges, perhaps as a matter of fact, they were saying he was within 5 or 10 minutes of being released.
 
 [00:09:13] Douglas Palaschak:  
 Yes, that's why I understand on those charges.

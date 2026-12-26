@@ -3178,7 +3178,7 @@ All right, cool. But basically, I live in Austin, but I've taken several trips o
 Right.
 
 [02:40:47] Caller 44 (Bond):  
-And this particular person has taught me how to communicate with UFOs through a variety of flashing lights that we name it the UFOs, and they respond within like six to ten seconds.
+And this particular person has taught me how to communicate with UFOs through a variety of flashing lights that we name it the UFOs, and they respond within like 6 to 10 seconds.
 
 [02:40:58] Art Bell:  
 Yeah, well, that's what the Greer organization does.

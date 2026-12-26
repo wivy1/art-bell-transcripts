@@ -499,7 +499,7 @@ It truly does. And I forget who it was. I was interviewing another physician who
 Well, exactly. I've heard stories like that. The stories I've heard were more in relation at periods when narcolepsy was a real fear, when people would actually pass out and appear to be dead, which might you know go on for hours, if not longer, and these people would be buried. Of course, I would question how thorough that physical exam was at the time, but apart from that type of natural medical disorder, I think, you know, there still are cases where people have perhaps been buried when they might might still
 
 [00:49:42] Art Bell:  
-Be alive. Are you? Is there is there anything in science that can explain no brain waves, no heart beating, no respirations, dead, and then thirty minutes, two hours, five hours, three days later, alive? Anything in science that can explain that?
+Be alive. Are you? Is there is there anything in science that can explain no brain waves, no heart beating, no respirations, dead, and then 30 minutes, 2 hours, 5 hours, 3 days later, alive? Anything in science that can explain that?
 
 [00:50:03] T. Lee Baumann:  
 To my knowledge, no. You know, the simple answer is no. I think various people can come up with hypotheses and theories as to why it perhaps was not detected? Maybe just a very low blood pressure, a thready pulse that a you know the physician could not detect, which is possible. Certainly, in the intensive care unit, you would often have patients where their blood pressure was so low, the only way you could even detect a blood pressure or a pulse was through something called a Doppler or an ultrasound. So that does happen, but you know, usually these people are there are ways to detect that they're still alive.

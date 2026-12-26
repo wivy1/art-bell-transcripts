@@ -2851,7 +2851,7 @@ Part of the new world order.
 It just is irritating.
 
 [04:40:01] Art Bell:  
-No, it's actually the phone company did that some number of years ago to ensure that people would not tie up their equipment ringing numbers for days on end. You know, like boyfriends trying to get hold of their girlfriends who aren't there, and so they just let it ring until they answer, even if it's twenty four hours later, three weeks
+No, it's actually the phone company did that some number of years ago to ensure that people would not tie up their equipment ringing numbers for days on end. You know, like boyfriends trying to get hold of their girlfriends who aren't there, and so they just let it ring until they answer, even if it's 24 hours later, 3 weeks
 
 [04:40:24] Caller 23 (Dave):  
 Later.

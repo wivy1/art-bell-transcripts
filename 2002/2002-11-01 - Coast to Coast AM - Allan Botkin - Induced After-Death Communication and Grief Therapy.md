@@ -769,7 +769,7 @@ This is Beth.
 Hi, Beth.
 
 [01:32:13] Caller 2 (Beth):  
-Yes, I do believe in life after. In April of '89, two days before major head surgery that was going to take nine to ten hours, I kept calling the doctor. No, I don't want it. And yes, I wanted it. No, I didn't want it. I ended up with no. Then that night, my godfather, my favorite uncle, who died the year before, sat on my bedside, held my hands, and my husband could see it. And he was in a snowy white uniform. He died of leukemia. He looked healthy. He told me to say yes, and everything would be fine.
+Yes, I do believe in life after. In April of '89, two days before major head surgery that was going to take 9 to 10 hours, I kept calling the doctor. No, I don't want it. And yes, I wanted it. No, I didn't want it. I ended up with no. Then that night, my godfather, my favorite uncle, who died the year before, sat on my bedside, held my hands, and my husband could see it. And he was in a snowy white uniform. He died of leukemia. He looked healthy. He told me to say yes, and everything would be fine.
 
 [01:33:07] Allan Botkin:  
 And did you?

@@ -1741,7 +1741,7 @@ Yeah, I'll give out the address, and let me just say, Art, that people have been
 Yes,
 
 [01:56:22] Peter Davenport:  
-We are being absolutely deluged with information up here. It's a torrent, and if they have sightings they would like to report, particularly if they're past sightings, we invite them. Please go to our website. There's an online report form. They can take five or ten minutes to record a sighting or an unusual event. Send it to us. We don't have to take all the information over the telephone. That's a big help. And our website address is one of those very easy to remember ones. It's `www.ufocenter.com`. That's ufocenter.
+We are being absolutely deluged with information up here. It's a torrent, and if they have sightings they would like to report, particularly if they're past sightings, we invite them. Please go to our website. There's an online report form. They can take 5 or 10 minutes to record a sighting or an unusual event. Send it to us. We don't have to take all the information over the telephone. That's a big help. And our website address is one of those very easy to remember ones. It's `www.ufocenter.com`. That's ufocenter.
 
 [01:56:56] Art Bell:  
 That is easy.

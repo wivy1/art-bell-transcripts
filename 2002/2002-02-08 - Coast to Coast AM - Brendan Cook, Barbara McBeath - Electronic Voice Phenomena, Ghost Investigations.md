@@ -2209,7 +2209,7 @@ If I were to hear a ghost audibly and it became interactive with me in a convers
 No, not so much to where we've had sentences. I mean, we have heard noises, we've heard words, we've heard sounds. What's even more interesting is there's been times we've heard sounds and they don't pick up on the tape recorder, but we've all audibly heard them.
 
 [02:39:09] Art Bell:  
-Okay, I want to suggest something to you that a listener called in during one of the breaks about, and I think we've had this on a previous show, but I don't know how much depth we got into. The technology you're using could be modified in a pretty unique way, and I want you both to think about this. Anybody who knows anything about reel-to-reel recorders knows that, and there's not a lot of difference between a reel-to-reel and what you're using now, really. But they know that you can make a special tape setup, where a tape runs by a record head, and there's seven or eight or ten seconds of space in between before it hits the play head, and so there would be the possibility that you could actually hear. You could sit and listen to what's being recorded. You'd be listening to it about seven or ten seconds later, which would allow you some greater measure, a gigantic greater measure of interactivity, if you wanted to try it. Do you follow me?
+Okay, I want to suggest something to you that a listener called in during one of the breaks about, and I think we've had this on a previous show, but I don't know how much depth we got into. The technology you're using could be modified in a pretty unique way, and I want you both to think about this. Anybody who knows anything about reel-to-reel recorders knows that, and there's not a lot of difference between a reel-to-reel and what you're using now, really. But they know that you can make a special tape setup, where a tape runs by a record head, and there's 7 or 8 or 10 seconds of space in between before it hits the play head, and so there would be the possibility that you could actually hear. You could sit and listen to what's being recorded. You'd be listening to it about 7 or 10 seconds later, which would allow you some greater measure, a gigantic greater measure of interactivity, if you wanted to try it. Do you follow me?
 
 [02:40:22] Brendan Cook:  
 Yes.
@@ -2260,7 +2260,7 @@ It could be possible, or it also could be. And we found this on a lot of our EVP
 That's where they were sitting.
 
 [02:43:28] Art Bell:  
-So then, do you realize the value that seven or ten seconds would have between record and play?
+So then, do you realize the value that 7 or 10 seconds would have between record and play?
 
 [02:43:36] Barbara McBeath:  
 Oh yes.

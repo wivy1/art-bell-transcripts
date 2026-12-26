@@ -1210,7 +1210,7 @@ Oh yeah, that's not the end of the story.
 Okay, go ahead.
 
 [00:57:25] Caller 11 (Dave):  
-About nine months later, maybe nine to ten months later, it's beginning to be fall. You know, I live in Ohio; it was probably late summer.
+About nine months later, maybe 9 to 10 months later, it's beginning to be fall. You know, I live in Ohio; it was probably late summer.
 
 [00:57:33] Art Bell:  
 Right.

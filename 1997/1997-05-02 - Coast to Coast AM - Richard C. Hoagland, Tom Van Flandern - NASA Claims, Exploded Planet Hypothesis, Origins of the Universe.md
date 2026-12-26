@@ -1148,7 +1148,7 @@ I don't know.
 No one knows about them. Tell our. Yes,
 
 [01:41:48] Tom Van Flandern:  
-It was a streak of meteorites that came one after the other over a period of five or ten minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
+It was a streak of meteorites that came one after the other over a period of 5 or 10 minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
 
 Yeah, in a line. By the way, when I'm using the expression breaking apart loosely,
 

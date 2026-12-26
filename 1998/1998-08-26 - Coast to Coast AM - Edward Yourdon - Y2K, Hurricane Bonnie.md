@@ -1469,7 +1469,7 @@ No, he ruined the drive.
 Oh, okay. You're kidding.
 
 [02:24:29] Caller 7 (Joe):  
-No, I'm not. They have to replace the drive. That's the first thing. Now the telephone company, they had a problem up here too with one switch. I think it was a year ago in New Jersey. This one little program that failed, and it took eight to fifteen hours. We couldn't make long-distance calls out of the Boston area. That's how bad this thing is, and I ought to know. I'm a blind person, and Art, you are the only broadcaster who's decent to my people. And I hope you will get in touch with me soon. I hope you got my faxes.
+No, I'm not. They have to replace the drive. That's the first thing. Now the telephone company, they had a problem up here too with one switch. I think it was a year ago in New Jersey. This one little program that failed, and it took 8 to 15 hours. We couldn't make long-distance calls out of the Boston area. That's how bad this thing is, and I ought to know. I'm a blind person, and Art, you are the only broadcaster who's decent to my people. And I hope you will get in touch with me soon. I hope you got my faxes.
 
 [02:24:57] Art Bell:  
 I did. I have your faxes.

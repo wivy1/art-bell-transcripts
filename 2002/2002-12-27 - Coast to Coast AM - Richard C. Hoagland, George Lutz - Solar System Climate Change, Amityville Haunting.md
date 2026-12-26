@@ -980,7 +980,7 @@ He read and spoke nine languages, had an equivalent degree from a law degree fro
 So I guess you all may became fast friends through this process.
 
 [00:59:09] George Lutz:  
-Good friends and talked on the phone maybe once every ten days, seven days, sometimes two weeks, but it was always going to be he was going to come to dinner, meet Kathy and the kids, that kind of thing.
+Good friends and talked on the phone maybe once every 10 days, 7 days, sometimes 2 weeks, but it was always going to be he was going to come to dinner, meet Kathy and the kids, that kind of thing.
 
 [00:59:20] Art Bell:  
 All right, he ended up anyway. You became friends, and he ended up blessing this house, right?

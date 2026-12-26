@@ -177,7 +177,7 @@ Wow.
 Now I have another thing I'd like to relate to you.
 
 [00:18:41] Art Bell:  
-Well, before you do though, that's very interesting. Only eight seconds. People seem to have a lifetime of experience in you know eight seconds or five minutes or ten minutes or an hour. They seem to experience an entire lifetime of things. So it's like there's no relationship between time there and time here.
+Well, before you do though, that's very interesting. Only eight seconds. People seem to have a lifetime of experience in you know 8 seconds or 5 minutes or 10 minutes or an hour. They seem to experience an entire lifetime of things. So it's like there's no relationship between time there and time here.
 
 [00:19:03] Caller 3 (Thomas):  
 True. Yeah, that's very interesting observation.

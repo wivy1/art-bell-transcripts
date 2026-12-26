@@ -179,7 +179,7 @@ But it won't happen overnight. And by the time the effects are felt, Art, you kn
 If you had to make a wild guess, and they always do come in and save it and manipulate, where will the smoke and mirrors and capability to manipulate any longer simply under the best of circumstances no longer be possible?
 
 [00:13:25] Andrew Gause:  
-I see it coming in the next six to twelve months.
+I see it coming in the next 6 to 12 months.
 
 [00:13:28] Art Bell:  
 Wow.

@@ -257,7 +257,7 @@ You can't do that by pinging every so often. Certainly, they don't do it in shal
 And then wouldn't that account also for the military's intense interest in this and their spending of all this money to do it?
 
 [00:36:04] Peter Davenport:  
-That is certainly the next step in the chain of logic, in my opinion. But I would invite people to look at those photographs on your websites. I think after they've analyzed them carefully for perhaps five or ten minutes and they've read the captions and they've sat and ruminated on what the significance of that photograph is, and all of the facts that are reported about it. I will be very curious to know whether I am crazy or whether there's something very special about this photograph that does not meet the eye and which could be potentially very deep, very profound.
+That is certainly the next step in the chain of logic, in my opinion. But I would invite people to look at those photographs on your websites. I think after they've analyzed them carefully for perhaps 5 or 10 minutes and they've read the captions and they've sat and ruminated on what the significance of that photograph is, and all of the facts that are reported about it. I will be very curious to know whether I am crazy or whether there's something very special about this photograph that does not meet the eye and which could be potentially very deep, very profound.
 
 [00:36:40] Art Bell:  
 All right, we're running out of time. If you would like a response from anybody out there, how would they get the response to you? And don't forget, folks, $5 or $10 donations to the above address or the address you're about to hear would be very much appreciated for the work Peter's doing. It's a nonprofit organization.

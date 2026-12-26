@@ -433,7 +433,7 @@ I would think this would be a terrible time to travel, and I have quite a few fr
 So whatever the risk is here, it's much greater elsewhere.
 
 [00:54:44] Charles Ostman:  
-Absolutely so, and I think for us as humans here in this country, the kind of economic penalty might be say nine to twelve months out. Then it might get pretty severe indeed.
+Absolutely so, and I think for us as humans here in this country, the kind of economic penalty might be say 9 to 12 months out. Then it might get pretty severe indeed.
 
 [00:54:54] Art Bell:  
 Our computers right now aren't all that bright. I'm considering my own website right now, which has great servers, but you know, despite the fact that they're Pentium gazillion, whatever it is, they don't know that I'm live tonight. It says repeat up there, right?

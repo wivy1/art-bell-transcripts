@@ -328,7 +328,7 @@ Yes, and the closest thing that I can relate it to that other people have since 
 Wow!
 
 [00:35:21] Jonathan Reed:  
-So this was, and when I say a crippling sickness, I mean unbelievably crippling to the point where I actually thought I was going to die within the first five or ten minutes.
+So this was, and when I say a crippling sickness, I mean unbelievably crippling to the point where I actually thought I was going to die within the first 5 or 10 minutes.
 
 [00:35:33] Art Bell:  
 I believe that. I mean, if you were down for hours, couple hours.

@@ -1562,7 +1562,7 @@ Mean, it's gridlock.
 Yeah, that's right. So, yeah, a detonation, and you've got a big brick on your hands, my friend, for a truck. But a solar flare, probably, you keep on trucking.
 
 [02:10:56] William R. Forstchen:  
-And another key thing to remember with solar flares, we would have eight to twenty-four hours warning that it's coming because it travels slower than the speed of light.
+And another key thing to remember with solar flares, we would have 8 to 24 hours warning that it's coming because it travels slower than the speed of light.
 
 [02:11:05] Art Bell:  
 Actually, I had heard 24 to 36 hours for the heavier particles. Would that be about right?

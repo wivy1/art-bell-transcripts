@@ -260,7 +260,7 @@ That's right. But if that intent and if that action was also highly likely, then
 Right.
 
 [00:21:10] Edward A. Dames:  
-That would be a fairly easy thing to do in most cases. At least oh eight to ten hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place.
+That would be a fairly easy thing to do in most cases. At least oh 8 to 10 hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place.
 
 [00:21:38] Art Bell:  
 Mm.

@@ -89,7 +89,7 @@ He did, then he sent them back to me, and I looked at it. I go, "Yeah, that's wh
 Now you say this object appeared and then disappeared and then reappeared and disappeared.
 
 [00:06:43] Gene DeVito:  
-Yeah, first it sat there, okay, and it was just really bright, and then about five or ten minutes later, another one appeared just west of it, almost about the same altitude. I'd say it was about a couple thousand feet, you know.
+Yeah, first it sat there, okay, and it was just really bright, and then about 5 or 10 minutes later, another one appeared just west of it, almost about the same altitude. I'd say it was about a couple thousand feet, you know.
 
 [00:06:55] Art Bell:  
 All right, and with your naked eye, other than the very, very bright stuff that you saw, this is what you saw.

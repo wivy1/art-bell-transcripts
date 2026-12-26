@@ -3047,7 +3047,7 @@ The SOSUS arrays, yes.
 Yes, the array is there. It's been compromised many years ago.
 
 [02:45:35] Caller 22 (Les):  
-It has. Well, my question was: Did you ever hear of an incident where supposedly in the Marianas Trench area they picked up a sound. I heard an audio tape of it. For lack of anything else, it was spooky. It was a very deep, billowing sound. It's kind of a guttural sound. And as it lasted about eight or ten seconds, and as it continued, it went from a low, very low, like I said, guttural sound to a higher pitch. Repeated about three times. As far as I know, at the time they played this tape, and until now, it's never been identified. They said they don't. They had a biologist on. They said they could not identify this creature, whatever it was, I say, creature, whatever was making the sound, they could never identify it. Have you ever heard anything about that?
+It has. Well, my question was: Did you ever hear of an incident where supposedly in the Marianas Trench area they picked up a sound. I heard an audio tape of it. For lack of anything else, it was spooky. It was a very deep, billowing sound. It's kind of a guttural sound. And as it lasted about 8 or 10 seconds, and as it continued, it went from a low, very low, like I said, guttural sound to a higher pitch. Repeated about three times. As far as I know, at the time they played this tape, and until now, it's never been identified. They said they don't. They had a biologist on. They said they could not identify this creature, whatever it was, I say, creature, whatever was making the sound, they could never identify it. Have you ever heard anything about that?
 
 [02:46:35] Howard Weinstein:  
 No, I have not heard anything about that.

@@ -1217,7 +1217,7 @@ As horrible as it was, but what made the difference was the next 14 years. I got
 What occurred clinically in this second experience? In other words, during this surgery, did you again physically die? Do you know? Do you know what happened? I'm sure they told you.
 
 [02:35:55] Dannion Brinkley:  
-Oh no, they didn't tell me. I just heard about it. They don't tell you that stuff because they worry about malpractice. I look good being dead. One of the nurses said for about between eight and twelve minutes, and then I was gone.
+Oh no, they didn't tell me. I just heard about it. They don't tell you that stuff because they worry about malpractice. I look good being dead. One of the nurses said for about between 8 and 12 minutes, and then I was gone.
 
 [02:36:10] Art Bell:  
 You were gone.

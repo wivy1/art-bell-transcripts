@@ -791,7 +791,7 @@ Yeah, that's going to be an interesting.
 Or Howard will enjoy you.
 
 [01:08:06] Brian Walker:  
-Yes, but so anyway, I've put the launch off until May of 2002. But I'm hoping by September to be launching the actual capsule with a much smaller fuel tank that's going to just allow me to do a dry run and make sure it gets over that hump, that first six-to-ten-second hump. That's where my greatest danger is.
+Yes, but so anyway, I've put the launch off until May of 2002. But I'm hoping by September to be launching the actual capsule with a much smaller fuel tank that's going to just allow me to do a dry run and make sure it gets over that hump, that first 6-to-10-second hump. That's where my greatest danger is.
 
 [01:08:28] Art Bell:  
 Yeah. In other words, if something goes wrong, as you're being blown out as a straw, that was a good visual for me. As you're being catapulted actually into the air and the main engine ignites. Do you actually start the ignition just prior?
@@ -1367,7 +1367,7 @@ That would be an indicator. Secondly, the ground control, which I'll be complete
 Yeah.
 
 [01:35:38] Brian Walker:  
-And of course, it's in the first six to ten seconds when I'm relatively close to the ground.
+And of course, it's in the first 6 to 10 seconds when I'm relatively close to the ground.
 
 [01:35:45] Art Bell:  
 No control.
@@ -2255,7 +2255,7 @@ I'm going to have basic telemetry set up because since it is a line of sight thi
 I mean, what sort of frequencies and license do you use for that communication?
 
 [02:18:45] Brian Walker:  
-Oh, you know what? There again, these are some of the details that I myself know nothing about. But I've had so many people offer their services over the past nine or ten months. I've had people that do telemetry and do remote camera, right?
+Oh, you know what? There again, these are some of the details that I myself know nothing about. But I've had so many people offer their services over the past 9 or 10 months. I've had people that do telemetry and do remote camera, right?
 
 [02:19:02] Art Bell:  
 Right.
@@ -3275,7 +3275,7 @@ These are people that have joined the show late, I suppose.
 Yeah, yeah, but I missed it earlier. Yeah. And how much power does it take to launch? I mean, you know, 747s, MD-80s are 280 miles an hour when they take off, but how what is your speed at takeoff?
 
 [03:10:21] Brian Walker:  
-Well, my speed at takeoff is it's not so much a matter of speed as it's acceleration rate because obviously I go from a standing still position to accelerating upwards, and the speed I'm hoping to accelerate to about or around the 140 mile an hour range in the first four to five seconds, and then from that point on, it's just a steady increase in velocity, and once I clear that six to ten second danger zone. If it's still on a straight course upwards, then there's very little that can go wrong from that point on.
+Well, my speed at takeoff is it's not so much a matter of speed as it's acceleration rate because obviously I go from a standing still position to accelerating upwards, and the speed I'm hoping to accelerate to about or around the 140 mile an hour range in the first four to five seconds, and then from that point on, it's just a steady increase in velocity, and once I clear that 6 to 10 second danger zone. If it's still on a straight course upwards, then there's very little that can go wrong from that point on.
 
 [03:10:59] Art Bell:  
 Have you noticed that most of the callers this morning have been guys?

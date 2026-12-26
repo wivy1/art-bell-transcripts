@@ -2014,7 +2014,7 @@ But it and then they were gone.
 You mean just? What do you mean by gone? You mean
 
 [01:49:26] Caller 22:  
-In, you know, a few, maybe five or ten seconds.
+In, you know, a few, maybe 5 or 10 seconds.
 
 [01:49:30] Art Bell:  
 They, when you say gone, do you mean they just disappeared in front of your eyes?

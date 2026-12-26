@@ -1127,7 +1127,7 @@ That's right.
 I mean, you know, you just begin to see how all of this has changed. And today, with the advent of computers, they say the entire base of Western knowledge doubles every six months.
 
 [02:16:18] Art Bell:  
-Well, I know processor speed. I think is six months or eighteen months or something. And anyway, Hal, look. I just listened to the last newscast. I'm sure you heard part of it. I mean, yes, I going to obviously invade Iraq with a massive force. I mean, they're getting the public ready for it. You can hear it, and you could imagine that in any massive invasion of Iraq, there will be thrown at Israel, probably Jerusalem, weapons of some sort of mass destruction. I mean, it happened last time. It'll happen again.
+Well, I know processor speed. I think is 6 months or 18 months or something. And anyway, Hal, look. I just listened to the last newscast. I'm sure you heard part of it. I mean, yes, I going to obviously invade Iraq with a massive force. I mean, they're getting the public ready for it. You can hear it, and you could imagine that in any massive invasion of Iraq, there will be thrown at Israel, probably Jerusalem, weapons of some sort of mass destruction. I mean, it happened last time. It'll happen again.
 
 [02:16:53] Hal Lindsey:  
 Here's what I think is going to happen. I don't think this is the end, but I think it's what I would call a mini Armageddon. In other words, the stage of prophetic fulfillment hasn't quite reached the stage where the last events will take place.

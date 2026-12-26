@@ -1198,7 +1198,7 @@ All right. Play the forward one on that, and then we'll play the reversal.
 I actually wasn't going to play that one because I thought it was too metaphoric. So there we go. No, let's go for it. But Rich is quite right. You cannot understand reverse speech fully with understanding the entire metaphoric content of it. And this is primarily the major topic of my classes: is understanding the metaphors of the unconscious.
 
 [01:21:30] Michael Malin (recording):  
-Occurs from about eight to about twenty minutes after the closest approach to the planet. Now, the latitude at which that heating pulse occurs, that pass through the occurs, started out about 35 degrees north latitude and has been migrating northwards very slowly.
+Occurs from about 8 to about 20 minutes after the closest approach to the planet. Now, the latitude at which that heating pulse occurs, that pass through the occurs, started out about 35 degrees north latitude and has been migrating northwards very slowly.
 
 [01:21:53] David John Oates:  
 So all he's doing is just casually describing the mission, and now we hear this exceptionally clear reversal. And I'll play the reversal, then I'll give my brief interpretation of it. Then Rich is going to come in and say something too. This reversal very clearly says the wolf serves the throne. That period of time. Sorry, coming up. Wolf serves the throne. Your throne. Wolf serves the throne. And again. Wolf serves the throne.

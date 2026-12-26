@@ -121,7 +121,7 @@ Oh no, it's there. It's right on the front page. You just got to look harder.
 Okay.
 
 [00:31:31] Art Bell:  
-It's right on the front page. So you'll see a picture of me or whatever I choose to put up there, and then. And by the way, it's kind of cool because if I get a really good picture, you know, half the time when I have a guest on, they suddenly drop a really incredible photograph on me. And since we can't have Lex work working seven days, twenty four hours, this little camera site that I put up there will enable me to boom, put a picture up there just like that. So if I get one suddenly of something really cool, I can get it up there.
+It's right on the front page. So you'll see a picture of me or whatever I choose to put up there, and then. And by the way, it's kind of cool because if I get a really good picture, you know, half the time when I have a guest on, they suddenly drop a really incredible photograph on me. And since we can't have Lex work working 7 days, 24 hours, this little camera site that I put up there will enable me to boom, put a picture up there just like that. So if I get one suddenly of something really cool, I can get it up there.
 
 [00:32:02] Caller 2 (Lisa):  
 Well, that looks pretty handsome. What I'm looking at right now.
@@ -551,7 +551,7 @@ Well, there were two aspects. First, it takes a lot of power to drive that Tesla
 Yes,
 
 [00:58:11] James McCanney:  
-And I mean, it took probably forty-five minutes to an hour to two hours, possibly, of this alternating to actually drill through the atmosphere.
+And I mean, it took probably 45 minutes to an hour to 2 hours, possibly, of this alternating to actually drill through the atmosphere.
 
 [00:58:23] Art Bell:  
 And then once they got through.

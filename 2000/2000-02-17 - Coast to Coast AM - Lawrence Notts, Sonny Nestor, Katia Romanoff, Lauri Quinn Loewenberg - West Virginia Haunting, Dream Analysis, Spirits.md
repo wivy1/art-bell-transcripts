@@ -578,7 +578,7 @@ Well, right. They if they want to want to give you problems, I've got found thin
 You bet.
 
 [00:28:51] Lawrence Notts:  
-I've got one of them on each side the bed that I turn on when I go to bed, and I put a blindfold on so I can sleep. And those things do not like that strobe light, so that maybe five or ten minutes is all they'll be there. But one one one comes between two o'clock and three o'clock
+I've got one of them on each side the bed that I turn on when I go to bed, and I put a blindfold on so I can sleep. And those things do not like that strobe light, so that maybe 5 or 10 minutes is all they'll be there. But one one one comes between two o'clock and three o'clock
 
 [00:29:09] Art Bell:  
 In the morning.

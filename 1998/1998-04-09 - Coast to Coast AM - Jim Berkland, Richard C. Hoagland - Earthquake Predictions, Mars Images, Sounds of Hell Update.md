@@ -503,7 +503,7 @@ It was not the accepted scientific notion. Although back in, I heard Dr. Bruce B
 The whole thing could unzip. That doesn't sound good.
 
 [00:38:58] Jim Berkland:  
-No, it's not very likely because in the middle the fault is creeping and relieving most of the strain as it goes. But it's no question in my mind, and I guess in his, that enough strain was propagated along for 500 miles that it popped up, you know, eight hours later, ten hours later.
+No, it's not very likely because in the middle the fault is creeping and relieving most of the strain as it goes. But it's no question in my mind, and I guess in his, that enough strain was propagated along for 500 miles that it popped up, you know, 8 hours later, 10 hours later.
 
 [00:39:17] Art Bell:  
 All right, Jim, hold on. We're at the top of the hour. When we come back, we'll kind of recap a little bit and move forward because I do want to talk about earthquakes because I have this feeling. Actually, I have more than that. I have word from Jack Coles, and I've got a funny little feeling right back here. How about you? This is Coast to Coast AM.

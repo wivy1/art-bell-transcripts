@@ -2303,7 +2303,7 @@ Salt Lake City, first time ever. Yep. Of course, the terrible one in Oklahoma, w
 Actually, they said it might have been six.
 
 [02:49:20] Steve Corrick:  
-Yeah. Well, it was. It was. It was at least 318 miles an hour, which is right at the top of the measurement system. The other class five storms have been on the ground usually for five to ten minutes. This thing was on the ground for three hours. Was a mile wide and just tore everything out. There's never been a storm like that.
+Yeah. Well, it was. It was. It was at least 318 miles an hour, which is right at the top of the measurement system. The other class five storms have been on the ground usually for 5 to 10 minutes. This thing was on the ground for three hours. Was a mile wide and just tore everything out. There's never been a storm like that.
 
 [02:49:38] Art Bell:  
 Actually, if you look, this has been a very unusual year in that all winter long, and I mean all normally, tornadoes subside during the winter months, even in the southern part of the U.S. That's typical. But in the southern third of the U.S., all winter long, tornadoes continued, and that's because there's more warm air coming from the south meeting the cold air coming from the north.

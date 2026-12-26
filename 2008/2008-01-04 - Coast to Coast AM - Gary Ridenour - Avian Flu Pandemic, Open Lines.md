@@ -914,10 +914,10 @@ Hong Kong has already set up to use their stadiums as field hospitals. You know,
 Right, right. But you said that if you were able to isolate yourself for what did you say, ten,
 
 [01:17:09] Gary C. Ridenour:  
-Eight to ten days,
+8 to 10 days,
 
 [01:17:10] Art Bell:  
-Eight to ten days.
+8 to 10 days.
 
 [01:17:11] Gary C. Ridenour:  
 Yeah, it's you know, it's a current. You know, it's a kind of a joke in my office that people come in and go, you know, the flu bug's loose here in town, and I went, yep. And if we all stay home for a week, it would be gone.

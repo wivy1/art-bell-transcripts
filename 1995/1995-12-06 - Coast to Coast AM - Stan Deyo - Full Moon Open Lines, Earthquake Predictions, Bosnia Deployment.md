@@ -2210,7 +2210,7 @@ Oh, you did.
 Yes.
 
 [02:27:08] Caller 33:  
-Well, it was about six forty here in the morning, and my husband, son, and myself went out, and it took about five to ten minutes out there, I guess.
+Well, it was about six forty here in the morning, and my husband, son, and myself went out, and it took about 5 to 10 minutes out there, I guess.
 
 [02:27:17] Art Bell:  
 Oh, you mean did I? Oh, you mean did I go outside and see? No, no, I did not.

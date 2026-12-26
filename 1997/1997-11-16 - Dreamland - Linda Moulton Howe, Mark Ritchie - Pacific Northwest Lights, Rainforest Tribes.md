@@ -71,7 +71,7 @@ It was white, white, white, and it left. I don't even know how to describe it. J
 And from your point of view as president of the Astronomical Society in Vancouver, why was this not a meteor shower?
 
 [00:04:11] Ken Henriksson (recording):  
-Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. It wouldn't have lasted more than three to ten seconds.
+Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. It wouldn't have lasted more than 3 to 10 seconds.
 
 [00:04:46] Linda Moulton Howe (recording):  
 And what you saw with your own eyes lasted about 45 seconds, falling down from the sky.

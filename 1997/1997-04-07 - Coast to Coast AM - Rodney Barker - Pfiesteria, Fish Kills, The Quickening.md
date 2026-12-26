@@ -500,7 +500,7 @@ All right. Now, the thinking is, the theory, ladies and gentlemen, is that this 
 No. Yeah. Altered environmental conditions have allowed it to emerge in numbers and with a ferocity that was unknown before.
 
 [00:47:20] Art Bell:  
-All right, I want to take a couple of calls as this story unwinds, and I realize a lot of you are new to it by about five or ten minutes. But I want to take a couple of calls from near the area, so east to the Rockies. You're on the air with Rodney Barker. Hi.
+All right, I want to take a couple of calls as this story unwinds, and I realize a lot of you are new to it by about 5 or 10 minutes. But I want to take a couple of calls from near the area, so east to the Rockies. You're on the air with Rodney Barker. Hi.
 
 [00:47:36] Caller 1 (Mario):  
 Good morning. This is Mario from Virginia Beach, Virginia. I have the Albemarle Sound to my back door,

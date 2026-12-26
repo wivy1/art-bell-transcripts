@@ -1981,7 +1981,7 @@ Right, what I'm suggesting occurred is that when they were doing the simulations
 Right,
 
 [02:04:52] Marcus Allen:  
-Would experience what it was like, so they could have the change of shift. They could simulate the mission over eight days, ten days, or twelve days, as it was for Apollo 17. And the astronauts would be in their spacesuits. They would be in and out of their lunar module on the simulation set. All of this would have been filmed and photographed extensively for training and debriefing.
+Would experience what it was like, so they could have the change of shift. They could simulate the mission over 8 days, 10 days, or 12 days, as it was for Apollo 17. And the astronauts would be in their spacesuits. They would be in and out of their lunar module on the simulation set. All of this would have been filmed and photographed extensively for training and debriefing.
 
 [02:05:18] Art Bell:  
 Agreed.

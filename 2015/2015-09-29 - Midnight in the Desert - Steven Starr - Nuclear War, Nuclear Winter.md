@@ -62,7 +62,7 @@ We remain closer than the public knows. You know, there's still almost 2,000 lau
 And they would be here how quickly?
 
 [00:09:59] Steven Starr:  
-If they're off, they're launched from a submarine off the coast of the U.S. or you know, off of Russia, then it would take nine to ten minutes. Otherwise, from the Montana or the Ural Mountains, it takes about 30 minutes for them to make their flight.
+If they're off, they're launched from a submarine off the coast of the U.S. or you know, off of Russia, then it would take 9 to 10 minutes. Otherwise, from the Montana or the Ural Mountains, it takes about 30 minutes for them to make their flight.
 
 [00:10:15] Art Bell:  
 The Russians are saying they now have technology that would make it impossible for us to intercept their ICBM should a war begin. Do you believe them?
@@ -122,7 +122,7 @@ Oh no. You know, it's not necessary to have that. Actually, there's very the tra
 Really?
 
 [00:17:42] Steven Starr:  
-Yeah. And I of these U.S. and Russia each have about a thousand strategic nuclear weapons. They call them launch ready. They're ballistic missiles that are armed with nuclear warheads. They can be launched in two to fifteen minutes, and once they're launched, they can't be recalled. And as you know, you mentioned earlier, it takes thirty minutes to as little as nine to ten minutes for them to reach their targets.
+Yeah. And I of these U.S. and Russia each have about a thousand strategic nuclear weapons. They call them launch ready. They're ballistic missiles that are armed with nuclear warheads. They can be launched in 2 to 15 minutes, and once they're launched, they can't be recalled. And as you know, you mentioned earlier, it takes 30 minutes to as little as 9 to 10 minutes for them to reach their targets.
 
 [00:18:05] Art Bell:  
 I had heard years ago that by mutual agreement, I was always in real doubt about this. But by mutual agreement, we had both retargeted all of our ICBMs into the water, into the ocean.
@@ -368,7 +368,7 @@ Right? Right, and that hundred atomic bombs that were detonated in that war have
 I know,
 
 [00:48:38] Steven Starr:  
-Ready to launch, and it only takes two to fifteen minutes.
+Ready to launch, and it only takes 2 to 15 minutes.
 
 [00:48:42] Art Bell:  
 Well, we once, professor, lived in an era where MAD was operational. You know, it was just suicide to even consider it. But now we've got countries like North Korea. North Korea is interesting because they probably are suicidal, or at least the leadership may well be suicidal. And so we can't depend on good old MAD so much anymore, can we?

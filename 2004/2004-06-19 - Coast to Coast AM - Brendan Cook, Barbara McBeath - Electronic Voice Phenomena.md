@@ -1086,7 +1086,7 @@ Okay. Well, this one, I had left the recorder upstairs. We had all decided to go
 Yes.
 
 [01:22:35] Brendan Cook:  
-And I left the recorder, and it had probably been sitting up there, I would say for about five to ten minutes, when this voice was picked up. And everybody was with us. We knew nobody was upstairs when this voice came in, and you're going to hear a child's voice again, and it says "hey," and the "hey" is really kind of loud and distinct, and there's a pause, and then it says, "What is that for?"
+And I left the recorder, and it had probably been sitting up there, I would say for about 5 to 10 minutes, when this voice was picked up. And everybody was with us. We knew nobody was upstairs when this voice came in, and you're going to hear a child's voice again, and it says "hey," and the "hey" is really kind of loud and distinct, and there's a pause, and then it says, "What is that for?"
 
 [01:23:01] Art Bell:  
 This was when, and none of you were involved in provoking this by saying anything.

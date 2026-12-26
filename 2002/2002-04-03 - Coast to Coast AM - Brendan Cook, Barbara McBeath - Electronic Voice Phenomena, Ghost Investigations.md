@@ -1874,7 +1874,7 @@ It varies so much. I mean, there can be times.
 I'm sure they come in clusters, but what I mean is, if you were to average it all out, how many hours are you two or you many actually in GIS sitting down listening to tapes, and if you had to average it out, are you hearing one an hour, one every two hours, one every ten hours, twelve, one every week, what?
 
 [02:25:38] Barbara McBeath:  
-Oh, we probably spend. We can spend eight to ten hours a day listening through our tapes, and we will probably get an average of probably twenty out of the tapes that we listen to. But we are not able to use them all for the show.
+Oh, we probably spend. We can spend 8 to 10 hours a day listening through our tapes, and we will probably get an average of probably twenty out of the tapes that we listen to. But we are not able to use them all for the show.
 
 [02:26:01] Art Bell:  
 Because they're not that legible.

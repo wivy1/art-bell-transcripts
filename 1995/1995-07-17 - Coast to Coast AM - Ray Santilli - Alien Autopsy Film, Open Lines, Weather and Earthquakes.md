@@ -1124,7 +1124,7 @@ right? I'm sitting here at work, and I half the time I expect to look over at th
 Well, then you probably will.
 
 [01:14:34] Caller 16 (Kevin):  
-Yeah, and every half hour or so, I walk outside and look up at the sky and stare at the sky for about five or ten minutes.
+Yeah, and every half hour or so, I walk outside and look up at the sky and stare at the sky for about 5 or 10 minutes.
 
 [01:14:40] Art Bell:  
 Good idea. Big round black eyes, oval shaped, kind of a teardrop head. Yep, coming any moment now.

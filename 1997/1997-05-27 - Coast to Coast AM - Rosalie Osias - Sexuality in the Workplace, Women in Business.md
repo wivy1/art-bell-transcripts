@@ -655,7 +655,7 @@ I don't know if she said that, Rosalie. Did you say that?
 No, I'm not calling women sluts. Well, I'm not.
 
 [01:18:07] Caller 5:  
-I'm sure somebody did. I just started listening about five or ten minutes ago.
+I'm sure somebody did. I just started listening about 5 or 10 minutes ago.
 
 [01:18:13] Art Bell:  
 I see.

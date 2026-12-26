@@ -605,7 +605,7 @@ Not at juncture. Later on in the year, from what we know, possibly.
 Right.
 
 [00:51:51] Edward A. Dames:  
-Now you have there's some warning here too. As long as the as long as the solar flare is not too big and doesn't destroy the satellites that we have in orbit that are looking at X-rays, and you get a big solar flare, it's going to destroy those satellites too. But there's you'll have a three or four day warning because the X-rays only take you know eight to ten minutes to get to Earth and they're registered.
+Now you have there's some warning here too. As long as the as long as the solar flare is not too big and doesn't destroy the satellites that we have in orbit that are looking at X-rays, and you get a big solar flare, it's going to destroy those satellites too. But there's you'll have a three or four day warning because the X-rays only take you know 8 to 10 minutes to get to Earth and they're registered.
 
 [00:52:17] Art Bell:  
 That's right. Yes.

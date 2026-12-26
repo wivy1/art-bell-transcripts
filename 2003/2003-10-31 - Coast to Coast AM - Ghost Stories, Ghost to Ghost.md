@@ -3655,7 +3655,7 @@ And there was a. I don't read Japanese myself, but she translated it, and it was
 Yeah.
 
 [03:26:14] Caller 35:  
-And as soon as I got up to, I basically yanked her over. Yeah, and it's basically about five or ten seconds later of just standing there in shock. Raindrops. It wasn't even. It wasn't even really a gloomy day, but it was almost nighttime, so it was kind of dark. I'm sure you could kind of get the picture of how it would look in a forest.
+And as soon as I got up to, I basically yanked her over. Yeah, and it's basically about 5 or 10 seconds later of just standing there in shock. Raindrops. It wasn't even. It wasn't even really a gloomy day, but it was almost nighttime, so it was kind of dark. I'm sure you could kind of get the picture of how it would look in a forest.
 
 [03:26:37] Art Bell:  
 Yes, just a moment. Just a moment left.

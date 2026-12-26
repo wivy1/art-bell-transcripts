@@ -1120,7 +1120,7 @@ So on. Here we are, you know. I mean, and you know, you think about internationa
 Highway deaths,
 
 [02:03:49] Nicholas J. Begich:  
-Highway deaths or medical malpractice, which killed in the same 15 years a million and a half Americans, according to Harvard, you don't see anything in the newspapers about that. But the point is, it's all proportional risk. You know, when you exist in an environment of fear, then all of a sudden certain things start going out the window. And with technology advancing as rapidly as it is, you know, it actually doubles every nine to ten months.
+Highway deaths or medical malpractice, which killed in the same 15 years a million and a half Americans, according to Harvard, you don't see anything in the newspapers about that. But the point is, it's all proportional risk. You know, when you exist in an environment of fear, then all of a sudden certain things start going out the window. And with technology advancing as rapidly as it is, you know, it actually doubles every 9 to 10 months.
 
 [02:04:13] Art Bell:  
 Well, I can tell you this, doctor. After this hurricane season, there are going to be a lot of people asking hard questions. I'm not sure that they're going to get realistic answers and real answers. But I can tell you that it's been so bad that somebody's going to be asking questions. They're going to be dissecting what's happened here and saying, you know, this is real. Something very serious is going on, and maybe we'll. Is there any chance we'll get any real answers?

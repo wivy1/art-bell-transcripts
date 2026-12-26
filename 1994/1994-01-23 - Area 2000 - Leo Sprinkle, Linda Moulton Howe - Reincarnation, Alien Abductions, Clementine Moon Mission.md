@@ -790,7 +790,7 @@ It works both ways. We have a UFO conference in Laramie each year. This next Jun
 
 The 1991 August issue of the Atlantic Monthly magazine featured an article by Dr. Jim Gordon, a psychiatrist, a professor at the George Washington University in Washington, D.C.
 
-And each year we have about 150 people who come together to talk about their experiences. We'll have experts describe their research, but our bread and butter is several hours in which we allow interested persons to stand up for five or ten minutes and talk about their experience, their sightings or their encounters, and what influence it's had on them.
+And each year we have about 150 people who come together to talk about their experiences. We'll have experts describe their research, but our bread and butter is several hours in which we allow interested persons to stand up for 5 or 10 minutes and talk about their experience, their sightings or their encounters, and what influence it's had on them.
 
 And many people say that this is very therapeutic. That they no longer become afraid that somebody's going to claim that they're silly or crazy or whatever. They may not go public, but they become more able to talk to anybody about their experience if the other person's interested in listening.
 

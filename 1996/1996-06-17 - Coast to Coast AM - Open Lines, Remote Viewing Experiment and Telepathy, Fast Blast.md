@@ -5477,4 +5477,4 @@ Listen- listen, the show's over.
 Okay. Good night, America.
 
 [03:22:57] Art Bell:  
-That's a man who knows what he's doing. All right, I'm going to probably in five or ten minutes pop up on 75 meters on short wave, lower sideband on 3,885. That's 3.885. Uh, lower sideband for the hams that are out there, the shortwave listeners and such. You all have a great night from the great American Southwest and the high desert. Don't forget Graham Hancock tomorrow night. Good night, America.
+That's a man who knows what he's doing. All right, I'm going to probably in 5 or 10 minutes pop up on 75 meters on short wave, lower sideband on 3,885. That's 3.885. Uh, lower sideband for the hams that are out there, the shortwave listeners and such. You all have a great night from the great American Southwest and the high desert. Don't forget Graham Hancock tomorrow night. Good night, America.

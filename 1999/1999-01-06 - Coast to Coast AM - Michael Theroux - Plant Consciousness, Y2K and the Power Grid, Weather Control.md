@@ -2242,7 +2242,7 @@ I'm calling from Opa-locka. It was founded by an aviator way back in the '20s, a
 Okay.
 
 [02:55:27] Caller 14 (Joe):  
-Make a long story short, Art. Back in 1956, I was a punk kid, 15 years old, and I, along with I, somewhere between three and ten thousand people, saw a alien spacecraft attempt to land at the Opa-locka Marine Air Naval Air Training Center here, which is now the largest airport, private airport in the United States. And make a long story short, this was a sphere. It was a like a brass colored thing that turned red, you know, on and off. Had heat coming off it, and I'd say it's about the size of the Goodyear blimp. This damn fool thing was around here for like oh eight to ten hours during daylight, and then finally was chased off about sunset by some Panther class fighter jets, who which were used as training jets, who were leftovers from the Korean War.
+Make a long story short, Art. Back in 1956, I was a punk kid, 15 years old, and I, along with I, somewhere between three and ten thousand people, saw a alien spacecraft attempt to land at the Opa-locka Marine Air Naval Air Training Center here, which is now the largest airport, private airport in the United States. And make a long story short, this was a sphere. It was a like a brass colored thing that turned red, you know, on and off. Had heat coming off it, and I'd say it's about the size of the Goodyear blimp. This damn fool thing was around here for like oh 8 to 10 hours during daylight, and then finally was chased off about sunset by some Panther class fighter jets, who which were used as training jets, who were leftovers from the Korean War.
 
 [02:56:29] Art Bell:  
 Is this a incident you're familiar with?

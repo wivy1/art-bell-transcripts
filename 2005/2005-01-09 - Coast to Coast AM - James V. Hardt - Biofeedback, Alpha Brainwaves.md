@@ -2375,7 +2375,7 @@ Not good. But I was able to do it because of the alpha energy.
 And-
 
 [02:05:43] James V. Hardt:  
-I'd recommend you know more like nine or ten hours of sleep. But if you have to, you can draw on it from within.
+I'd recommend you know more like 9 or 10 hours of sleep. But if you have to, you can draw on it from within.
 
 [02:05:50] Art Bell:  
 Aren't you depleting your natural reserves and tempting fate to do such a thing?

@@ -461,7 +461,7 @@ So, you know, in fact, we probably wouldn't have gotten our research funded if w
 Yes.
 
 [00:38:09] Melvin Morse:  
-You know, I looked at her. You know, when she told me this whole story, you know, went to heaven, all this kind of stuff. You know, I was looking at her with obvious skepticism, and she reaches over and she pats me on the wrist and she goes, "You'll see, Doctor Morse. Heaven is fun." You know, I mean, after you have an experience like that, or you resuscitate a three-year-old that again, you know, has been at the bottom of a swimming pool for five or ten minutes, and they look you in the eye and they go, "I saw the sun, I saw the sun, and it had a happy face." And you know, and that was on an overcast day that you know there was no sun out.
+You know, I looked at her. You know, when she told me this whole story, you know, went to heaven, all this kind of stuff. You know, I was looking at her with obvious skepticism, and she reaches over and she pats me on the wrist and she goes, "You'll see, Doctor Morse. Heaven is fun." You know, I mean, after you have an experience like that, or you resuscitate a three-year-old that again, you know, has been at the bottom of a swimming pool for 5 or 10 minutes, and they look you in the eye and they go, "I saw the sun, I saw the sun, and it had a happy face." And you know, and that was on an overcast day that you know there was no sun out.
 
 [00:38:45] Art Bell:  
 I guess that's how a child would react.

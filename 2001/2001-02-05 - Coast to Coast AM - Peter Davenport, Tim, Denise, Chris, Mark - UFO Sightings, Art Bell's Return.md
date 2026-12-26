@@ -281,7 +281,7 @@ Thank you very much. Same to you. It's delightful to be here. I had a few button
 Good for you.
 
 [00:48:29] Peter Davenport:  
-But boy, do we have a program for our listeners tonight. You were ticking off some of the stations that are with us tonight, and there are about four or five of them that we have reports for, reports in their specific areas, and I think people are going to really enjoy hearing what's been going on over the last nine or ten months since I've been on this program. It has been a lot. You're right.
+But boy, do we have a program for our listeners tonight. You were ticking off some of the stations that are with us tonight, and there are about four or five of them that we have reports for, reports in their specific areas, and I think people are going to really enjoy hearing what's been going on over the last 9 or 10 months since I've been on this program. It has been a lot. You're right.
 
 [00:48:51] Art Bell:  
 Yeah, I know I am.
@@ -1947,7 +1947,7 @@ That's fast.
 It did not generate a sonic boom. What I would like to do is play about a 60-second audio cut of my conversation with one of three young Canadian youth from Aldergrove, British Columbia, who also saw this object. But they saw it when it stopped. Let me just play this audio clip. It's about 60 seconds of what they reported from straight north of Seattle, about 100, 120 miles. Here we are.
 
 [03:13:09] Unknown Speaker 6 (recording):  
-It was Friday, April 28th, at approximately 10 o'clock p.m. Me and two other friends were driving down 216th and 264th in Aldergrove, BC, and we just were on our way, right almost to the intersection of 264th, when out from the clouds a bright blue object came down. Seemed like it came out of the clouds, and it stopped and it stayed stationary for, I'd say about five or ten seconds, and then it just started shooting across the sky, and there was a long tail with it, and it just ripped right across the sky, and then once again became stationary, and went up and vanished. And that's the last I seen of it. I would say probably a quarter of the moon.
+It was Friday, April 28th, at approximately 10 o'clock p.m. Me and two other friends were driving down 216th and 264th in Aldergrove, BC, and we just were on our way, right almost to the intersection of 264th, when out from the clouds a bright blue object came down. Seemed like it came out of the clouds, and it stopped and it stayed stationary for, I'd say about 5 or 10 seconds, and then it just started shooting across the sky, and there was a long tail with it, and it just ripped right across the sky, and then once again became stationary, and went up and vanished. And that's the last I seen of it. I would say probably a quarter of the moon.
 
 [03:13:57] Peter Davenport (recording):  
 Quarter of the diameter of the full moon?

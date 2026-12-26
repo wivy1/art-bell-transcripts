@@ -775,7 +775,7 @@ Oh, you know, I don't think anything is 100%. You know, but I would have to say 
 That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that we get through this time period.
 
 [01:39:46] Art Bell:  
-Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about two minutes and fifty seconds.
+Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about 2 minutes and 50 seconds.
 
 [01:41:02] Unknown Speaker 6:  
 Right now you're listening to 840 KXNT. The best in talk radio. But when you're in the mood for some music...

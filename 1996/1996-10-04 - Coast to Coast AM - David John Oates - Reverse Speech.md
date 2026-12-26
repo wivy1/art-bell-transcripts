@@ -757,7 +757,7 @@ The loan behind them. The loan behind them. The loan behind them.
 Oh, that could not be more clear.
 
 [00:50:51] David John Oates:  
-Yeah, absolutely. These things are extremely clear. They're occurring once every five or ten seconds of speech, and I'm quite frankly stunned that no one's ever found this before. You know, it's a common functional language. It's there all the time, and you know people have been playing tapes backwards for years. You know, it's it's. Well, yeah,
+Yeah, absolutely. These things are extremely clear. They're occurring once every 5 or 10 seconds of speech, and I'm quite frankly stunned that no one's ever found this before. You know, it's a common functional language. It's there all the time, and you know people have been playing tapes backwards for years. You know, it's it's. Well, yeah,
 
 [00:51:12] Art Bell:  
 But I'm telling you, and I said this last time, and I'm going to say it again now. You know, some guys in suits are going to come see you.

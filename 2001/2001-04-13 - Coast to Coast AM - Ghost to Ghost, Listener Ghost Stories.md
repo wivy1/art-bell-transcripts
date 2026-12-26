@@ -2182,7 +2182,7 @@ Huh. Now, after that incident, we never, ever, ever brought out that Ouija board
 Well, you know, you're lucky that what you- what obviously decided to interact with you didn't decide to stay and/or cross over.
 
 [02:11:21] Caller 29:  
-Huh. Well, it's just kind of funny. You know, we're talking about construction day era, and it just kind of freaked us out a little bit because I mean, you don't just see clocks like turning on walls and things like that, and we didn't physically see it turn. We just happened to notice later on, within about five or ten minutes.
+Huh. Well, it's just kind of funny. You know, we're talking about construction day era, and it just kind of freaked us out a little bit because I mean, you don't just see clocks like turning on walls and things like that, and we didn't physically see it turn. We just happened to notice later on, within about 5 or 10 minutes.
 
 [02:11:43] Art Bell:  
 Well, yeah, sure. It's pretty specific. If it says "clock" and then the clock is physically turned, huh. That'd be enough. That'd be more than enough for me, especially after all that spelling.

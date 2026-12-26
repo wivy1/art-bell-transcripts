@@ -270,7 +270,7 @@ Excuse me.
 How, in other words, I guess I'm asking. Others might say they went up there and saw something that was a UFO. You're saying you've classified them as military. How have you done that?
 
 [00:26:51] Glenn Campbell:  
-Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for five or ten minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are connected with the bombing exercises and ground exercises on the Nellis Range.
+Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for 5 or 10 minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are connected with the bombing exercises and ground exercises on the Nellis Range.
 
 [00:27:25] Art Bell:  
 All right, that makes sense.

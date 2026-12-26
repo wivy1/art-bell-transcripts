@@ -2295,7 +2295,7 @@ All the way around, you're an incredible person, Bonnie, and I want to thank you
 I will answer email, and I look forward to it.
 
 [02:45:29] Art Bell:  
-Well, you're in for it. All right, Bonnie, thank you for being on the program, and in a few minutes here, five or ten minutes, see you on 3830, huh?
+Well, you're in for it. All right, Bonnie, thank you for being on the program, and in a few minutes here, 5 or 10 minutes, see you on 3830, huh?
 
 [02:45:36] Bonnie Crystal:  
 We'll see you on the other part of the air.

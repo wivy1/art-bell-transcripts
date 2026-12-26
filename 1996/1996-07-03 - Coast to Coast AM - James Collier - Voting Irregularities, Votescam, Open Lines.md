@@ -116,7 +116,7 @@ Correct.
 Now, does that show that, in fact, the other party won? In other words, is it is it you're talking about a rigged election, or are you talking about bad reporting?
 
 [00:12:32] James Collier:  
-No, no, we're talking about a rigged election. The reporting was all made up in advance because, as we point out in the book, we had to go prove how they once we found out that they did it, and that you couldn't do such a thing in three minutes or twenty minutes because nobody called anything back. There was no program, and you couldn't do it in three minutes anyway because you can't call two hundred and fifty numbers off of a machine in three minutes.
+No, no, we're talking about a rigged election. The reporting was all made up in advance because, as we point out in the book, we had to go prove how they once we found out that they did it, and that you couldn't do such a thing in 3 minutes or 20 minutes because nobody called anything back. There was no program, and you couldn't do it in three minutes anyway because you can't call two hundred and fifty numbers off of a machine in three minutes.
 
 [00:12:57] Art Bell:  
 Right.

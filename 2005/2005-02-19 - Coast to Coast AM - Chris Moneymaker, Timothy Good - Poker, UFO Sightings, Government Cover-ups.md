@@ -1482,7 +1482,7 @@ Listen.
 Former President Bush knows a great deal about the subject. That I can tell you.
 
 [02:17:44] Art Bell:  
-Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'll be up there very shortly. In the meantime, here are some people who want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
+Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next 5 or 10 minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'll be up there very shortly. In the meantime, here are some people who want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
 
 [02:18:28] Caller 1 (Bob):  
 How you doing?

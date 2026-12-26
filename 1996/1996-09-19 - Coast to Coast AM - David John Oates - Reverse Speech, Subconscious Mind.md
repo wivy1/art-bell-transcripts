@@ -230,7 +230,7 @@ Correct.
 He would have been feeling it's an honor, and that was quite clear.
 
 [00:17:22] David John Oates:  
-Yeah. Well, these reversals are quite clear. I mean, the most amazing thing to me is that someone hasn't discovered this before because they are occurring as clear as this once every five or ten seconds of speech. Well, now once again, it depends on the speech itself because the reverse speech is a right brain hemisphere function. Forward speech is left brain, and reverse speech is right brain. So as speech becomes more emotionally charged, the speech reversals will increase quite dramatically. So you could have a left brain situation like a public media broadcast or a politician speaking, and you may only get reversals once every 20 or 30 seconds.
+Yeah. Well, these reversals are quite clear. I mean, the most amazing thing to me is that someone hasn't discovered this before because they are occurring as clear as this once every 5 or 10 seconds of speech. Well, now once again, it depends on the speech itself because the reverse speech is a right brain hemisphere function. Forward speech is left brain, and reverse speech is right brain. So as speech becomes more emotionally charged, the speech reversals will increase quite dramatically. So you could have a left brain situation like a public media broadcast or a politician speaking, and you may only get reversals once every 20 or 30 seconds.
 
 [00:18:08] David John Oates:  
 But as soon as you go into normal, relaxed conversation or highly emotional speech, they will increase quite dramatically. And you know, we've done many tests. For example, I've just run a tape backwards, and I've just noted the percentages of speech reversal that occur in any given time frame. And you can get a fairly good indication of what type of speech it is coming from without knowing what's on the forward.
@@ -965,7 +965,7 @@ And that one should have been fairly clear. Yeah, and that anyone who knows Whoo
 All right.
 
 [00:58:20] David John Oates:  
-Yeah. So that one was fairly clear too. And see, I need to stress these things are happening once every five or ten seconds of speech, as clear as that. And I mean, it's a monumental find. It's a monumental discovery, and I firmly believe it's going to.
+Yeah. So that one was fairly clear too. And see, I need to stress these things are happening once every 5 or 10 seconds of speech, as clear as that. And I mean, it's a monumental find. It's a monumental discovery, and I firmly believe it's going to.
 
 [00:58:40] Art Bell:  
 All right. When you sent me a fax, first sent me a fax, you said in fact a wire service is reportedly coming out with news reports about it in the next few weeks.

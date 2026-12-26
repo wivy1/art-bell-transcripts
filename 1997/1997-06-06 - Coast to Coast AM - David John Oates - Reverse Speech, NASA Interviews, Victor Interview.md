@@ -44,7 +44,7 @@ Right. Well, especially when I first started my broadcasts, you know, I was thin
 All right. Look. In a nutshell, what is reverse speech?
 
 [00:08:04] David John Oates:  
-The theory I'm proposing is that language is twofold. That as the human brain is constructing the sounds of speech, it's putting those speech sounds together in such a manner that we are delivering two messages at once. The first one is consciously or forwards, which is how you're speaking to me now, and the second message or reverse speech is embedded automatically backwards into our normal speech. So that literally, if human speech is recorded and played backwards once every five or ten seconds, depends on the emotional content of the conversation, you will hear very clear and grammatically correct sentences that, in most cases, have a direct relationship to what's being spoken forward.
+The theory I'm proposing is that language is twofold. That as the human brain is constructing the sounds of speech, it's putting those speech sounds together in such a manner that we are delivering two messages at once. The first one is consciously or forwards, which is how you're speaking to me now, and the second message or reverse speech is embedded automatically backwards into our normal speech. So that literally, if human speech is recorded and played backwards once every 5 or 10 seconds, depends on the emotional content of the conversation, you will hear very clear and grammatically correct sentences that, in most cases, have a direct relationship to what's being spoken forward.
 
 [00:08:48] Art Bell:  
 Right, and again, the more emotional the person is,

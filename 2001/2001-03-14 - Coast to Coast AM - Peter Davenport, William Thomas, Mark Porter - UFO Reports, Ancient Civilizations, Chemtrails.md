@@ -682,7 +682,7 @@ Now let me mention one thing: these flights that are occurring over our city are
 Yeah, that's pretty low for anything. Obviously, that's not cruising altitude for a commercial airliner. There's no question about that.
 
 [01:17:01] Mark Porter:  
-No, and they've also mentioned to me at the airport authority that a regular contrail dissipates in five to forty-five seconds.
+No, and they've also mentioned to me at the airport authority that a regular contrail dissipates in 5 to 45 seconds.
 
 [01:17:08] Art Bell:  
 That's right. That's right. And you can watch that happen on most days. Yeah. Mark, you're a real trooper for coming on the air with us. I really want to thank you.

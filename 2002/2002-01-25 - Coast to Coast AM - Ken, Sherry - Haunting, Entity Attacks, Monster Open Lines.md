@@ -3167,7 +3167,7 @@ Polk fish is fish that has been buried in the permafrost
 For oh oh
 
 [02:49:39] Caller 19:  
-Six to twelve months, and then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned eighteen, I met her in Alaska. She's my cousin.
+6 to 12 months, and then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned eighteen, I met her in Alaska. She's my cousin.
 
 [02:50:15] Art Bell:  
 Really?

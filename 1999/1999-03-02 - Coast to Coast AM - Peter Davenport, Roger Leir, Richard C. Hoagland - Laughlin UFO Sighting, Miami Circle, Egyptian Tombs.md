@@ -255,7 +255,7 @@ Oh, thank you for saying that, Art. Yes, I hope our listeners understand tonight
 Also, if they can confirm the sighting that you just described tonight from another location, I think that would be particularly interesting.
 
 [00:30:32] Peter Davenport:  
-Absolutely, and if they happen to see anything unusual in the greater area of Arizona, Nevada, or California on Saturday night, the 27th of February, at any hour, actually, we would be most grateful if they'd take just five or ten minutes to submit a brief report over our website, the standardized online report form, and I'll be able to take a look at those reports tomorrow when I get back to Seattle.
+Absolutely, and if they happen to see anything unusual in the greater area of Arizona, Nevada, or California on Saturday night, the 27th of February, at any hour, actually, we would be most grateful if they'd take just 5 or 10 minutes to submit a brief report over our website, the standardized online report form, and I'll be able to take a look at those reports tomorrow when I get back to Seattle.
 
 [00:30:58] Art Bell:  
 Excellent. Well, I want to thank you both for coming on tonight and telling us what you saw of all places at a UFO conference. That's astounding. And among the whole group of you, even though it would have been impossible, not one photograph.

@@ -2312,7 +2312,7 @@ No, there is a company out of Colorado that does claim to certify their readers.
 I see. Okay, so you're not a certified psychic.
 
 [03:27:09] Caller 15 (Dee):  
-Well, I'm not certified by that company. I'm not certified, so to speak, by the company that I work with. So we're not put through any test other than reading for the people. But I think when you go on a line like that, what they want you to do in the reading is to try and keep the reading going. My readings range anywhere between seven and ten minutes. I don't encourage people that call in the 900 lines to stay on the phone for a long time because a lot of these people that call in are very despondent.
+Well, I'm not certified by that company. I'm not certified, so to speak, by the company that I work with. So we're not put through any test other than reading for the people. But I think when you go on a line like that, what they want you to do in the reading is to try and keep the reading going. My readings range anywhere between 7 and 10 minutes. I don't encourage people that call in the 900 lines to stay on the phone for a long time because a lot of these people that call in are very despondent.
 
 [03:27:41] Art Bell:  
 Yes.

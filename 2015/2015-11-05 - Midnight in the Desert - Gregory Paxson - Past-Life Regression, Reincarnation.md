@@ -2050,7 +2050,7 @@ Dark Matter Network News. This is Amy Martin. Mysterious UFOs appearing in cloud
 A lot of people asking on computer and otherwise, Gregory, if people can learn to do regressions themselves,
 
 [02:06:25] Gregory Paxson:  
-They can, and I can. But I can't like maintain the focus for more than five or ten minutes, which is not long enough.
+They can, and I can. But I can't like maintain the focus for more than 5 or 10 minutes, which is not long enough.
 
 [02:06:42] Art Bell:  
 Uh huh.

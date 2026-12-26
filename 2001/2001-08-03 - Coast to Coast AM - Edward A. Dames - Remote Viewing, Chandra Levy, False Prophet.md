@@ -1148,7 +1148,7 @@ If you'd like to know more about the Mindazzle, is a phenomenal kit, and it's a 
 Okay, what kind of now that it's been out there for a while, Ed? What kind of response have you had to Mindazzle? Do you get you know return letters and emails?
 
 [01:36:59] Edward A. Dames:  
-There's an incredible response. I have seen my teenage sons used it with their classmates, and they find it addictive. It's so much fun, and they you know have a hard time breaking away because simply. And we get doctors and scientists that use it and love it because it shows people immediately within five to ten minutes. There's a quick start guide in there. You don't have to watch lengthy videos or study any books. You go right into it. It shows you that you can do it, and that it's real, and that it is a tremendous amount of fun. It's all of a sudden something new for the first time in your life.
+There's an incredible response. I have seen my teenage sons used it with their classmates, and they find it addictive. It's so much fun, and they you know have a hard time breaking away because simply. And we get doctors and scientists that use it and love it because it shows people immediately within 5 to 10 minutes. There's a quick start guide in there. You don't have to watch lengthy videos or study any books. You go right into it. It shows you that you can do it, and that it's real, and that it is a tremendous amount of fun. It's all of a sudden something new for the first time in your life.
 
 [01:37:35] Art Bell:  
 It really does sound like fun, yes.
