@@ -1852,16 +1852,28 @@ First of all, is the caller who called in, and you read the fax, I guess, or I g
 Yes,
 
 [02:01:32] Caller 28:  
-And you have back problems. I've had two major back surgeries. There's no question about the fact that the man has suffered and has some physical problems. And I think this is an indication, you know, of how narrow minded the public is and how they're looking for a candidate for president. That's my comment. But the other one that's more important is I'm really frustrated hearing you say time and time again, and you said several times tonight and the other night about how you're lumping Bob Dole in with and the Republicans with your frustration with politics in general. It's true. Bob Dole has done nothing wrong. The Republicans
+And you have back problems. I've had two major back surgeries. There's no question about the fact that the man has suffered and has some physical problems.
+
+[02:01:40] Art Bell:  
+Mm-hmm.
+
+[02:01:40] Caller 28:  
+And I think this is an indication, you know, of how narrow minded the public is and how they're looking for a candidate for president. That's my comment. But the other one that's more important is I'm really frustrated hearing you say time and time again, and you said several times tonight and the other night about how you're lumping Bob Dole in with and the Republicans with your frustration with politics in general.
+
+[02:02:07] Art Bell:  
+It's true.
+
+[02:02:07] Caller 28:  
+Bob Dole has done nothing- Bob Dole has done nothing wrong. The Republicans-
 
 [02:02:10] Art Bell:  
 Actually, he's done nothing much at all.
 
 [02:02:13] Caller 28:  
-Well, he hasn't. But the election is five months away. He's out of money until the convention occurs. And why would it make sense for him to get into the news right now when there's so much going on negative in the Clinton administration? But
+Well, he hasn't. But the election is five months away. He's out of money until the convention occurs. And why would it make sense for him to get into the news right now when there's so much going on negative in the Clinton administration?
 
 [02:02:26] Art Bell:  
-Evens are at moments of opportunity where the press and the coverage has been free. And an example of that I will give you is a response the other day that he had that he could have made to the whole filegate business. All he did was make a weak little joke and a chuckle, and that was his response to filegate.
+But even, sir, at moments of opportunity where the press and the coverage has been free. And an example of that I will give you is a response the other day that he had that he could have made to the whole filegate business. All he did was make a weak little joke and a chuckle, and that was his response to filegate.
 
 [02:02:46] Caller 28:  
 I saw that, and I agree with you. I would be right down right down Clinton's throat. But I think it's very unfair to have almost equal criticism of Bob Dole when there is actually crimes that have been committed in this Clinton administration, so let's try to really balance it out.

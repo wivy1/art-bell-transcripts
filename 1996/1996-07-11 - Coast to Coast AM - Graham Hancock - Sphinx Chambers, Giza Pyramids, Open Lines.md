@@ -803,16 +803,16 @@ You've heard of this person?
 Well, I know that Constantine and the jackbooted involvement of the Roman Empire in Christianity was the worst thing that ever happened to this otherwise beautiful religion.
 
 [01:35:13] Caller 8:  
-And there was this one man that people remembered, but not Christ. They didn't remember Christ, but they really did remember him. He really is in history, Apollinist. I don't know what to say. This,
+And there was this one man that people remembered, but not Christ. They didn't remember Christ, but they really did remember him. He really is in history, Apollinist. I don't- I don't know if I'm saying it right.
 
-[01:35:24] Graham Hancock:  
-That does not ring a bell with me.
+[01:35:23] Graham Hancock:  
+This- this- that- that does not ring a bell with me.
 
 [01:35:27] Art Bell:  
-All right,
+All right. Um-
 
 [01:35:28] Graham Hancock:  
-But I want to. I just want to. I really would like to strongly stress to you that if you immerse yourself as I have done in the ancient Egyptian texts themselves, and they are all available in translation today, we can read all of the Egyptian books of the dead, the pyramid texts, these wonderful, the *Book of What Is in the Duat*. If you study their scriptures and ideas, and look closely at their monuments, you will realize that this was a society that was filled through and through with beauty and truth, and a deep and abiding understanding of the mystery of existence.
+But- but I want to- I just want to- I really would like to strongly stress to you that if you immerse yourself as I have done in the ancient Egyptian texts themselves, and they are all available in translation today, we can read all of the Egyptian books of the dead, the pyramid texts, these wonderful, the *Book of What Is in the Duat*. If you study their scriptures and ideas, and look closely at their monuments, you will realize that this was a society that was filled through and through with beauty and truth, and a deep and abiding understanding of the mystery of existence.
 
 [01:36:04] Art Bell:  
 East of the Rockies, you're on the air with Graham Hancock. Good morning.
@@ -839,10 +839,16 @@ Did you ever see inside any of the pyramids the carvings of a pharaoh inside of 
 There are no carvings or inscriptions in any of the three great pyramids of Egypt. The only place where I have seen carvings which look a bit like somebody operating some kind of technological device, may or may not be a spaceship, could be a telescope, could be any kind of device, but it certainly doesn't fit with the historical picture, is in Central America, notably in Mexico and in the Olmec area of Mexico and in the Maya, some of the Maya monuments, such as Palenque, and in the Olmec area along from La Venta through Villahermosa in Mexico.
 
 [01:37:07] Art Bell:  
-All right,
+All right, let me, let me-
 
 [01:37:08] Graham Hancock:  
-You can find artifacts, carvings, very old from the oldest strata that do appear to be people manipulating some kind of technical device.
+You can find artifacts, carvings, very old, from-
+
+[01:37:11] Art Bell:  
+Yes.
+
+[01:37:11] Graham Hancock:  
+The oldest strata that do appear to be people manipulating some kind of technical device.
 
 [01:37:16] Art Bell:  
 All right, well let me follow up. Mr. Hancock has set my mind on fire with his latest assertion of the pyramids being some sort of spiritual alarm clock. Please ask him about the Mayans and their pyramids. Could they be of the same design? Ever since I've been a child, I was fascinated by pyramids, but when I learned about the Mayan culture and civilization, became obsessed, reading everything I could, trying to understand about them, so it captures my imagination. Could these be of the same genre?

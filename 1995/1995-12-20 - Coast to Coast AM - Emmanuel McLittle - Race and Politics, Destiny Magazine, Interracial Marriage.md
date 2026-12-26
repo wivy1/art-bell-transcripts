@@ -2027,18 +2027,22 @@ In the argument that you just had, or the discussion, we'll call it with Charlie
 Yes.
 
 [02:22:09] Art Bell:  
-I found myself easily, without strain, on your side. You're undeniably right with regard to what liberalism, as a political philosophy, has done, and you're undeniably right that blacks across America are beginning to slowly change change their minds. They're catching on.
+I found myself easily, without strain, on your side. You're undeniably right with regard to what liberalism, as a political philosophy, has done, and you're undeniably right that blacks across America are beginning to slowly change-
 
-[02:22:31] Emmanuel McLittle:  
-Yeah,
+[02:22:28] Emmanuel McLittle:  
+Catch on.
 
-[02:22:31] Art Bell:  
-I agree with all that, Emanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's
+[02:22:29] Art Bell:  
+Change their minds.
 
-[02:22:49] Emmanuel McLittle:  
+[02:22:30] Emmanuel McLittle:  
 Yes.
 
-No, I don't.
+[02:22:30] Art Bell:  
+They're catching on. Yeah, I agree with all that, Emmanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's-
+
+[02:22:49] Emmanuel McLittle:  
+Yes, I- no, I don't.
 
 [02:22:50] Art Bell:  
 Yeah, yeah. So that that is that is the difference. We have similarities. We have differences. East of the Rockies, you're on the air with Emmanuel McLittle.

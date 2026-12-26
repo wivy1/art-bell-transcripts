@@ -2621,7 +2621,7 @@ The state capital. There's going to be some a group there. There's going to be s
 What are you talking about?
 
 [02:38:36] Caller 25:  
-And this MTBE they put in the gas, it's poisoned over 18.
+And this MTBE they put in the gas, it's poisoned over 1,800.
 
 [02:38:41] Art Bell:  
 Yes, I've heard a great deal about it. And you're saying now there are going to be protests there in Sacramento.
@@ -2639,9 +2639,21 @@ From MTBE.
 How do they prove it?
 
 [02:38:52] Caller 25:  
-And there's a blood test for it too. Uh-huh. And did you know that they are going to other states, telling them we can help clear up your environmental problem by what California is doing to the gasoline.
+And there's a blood test for it too.
+
+[02:38:54] Art Bell:  
+Uh-huh.
+
+[02:38:55] Caller 25:  
+And did you know that they are going to other states, telling them, "We can help clear up your environmental problem by what California is doing to the gasoline"?
 
 [02:39:05] Art Bell:  
+Mm-hmm.
+
+[02:39:06] Caller 25:  
+I guess-
+
+[02:39:06] Art Bell:  
 Well, you know, I was in L.A. not very long ago at all, and it looked just as smoggy to me as ever.
 
 [02:39:14] Caller 25:  

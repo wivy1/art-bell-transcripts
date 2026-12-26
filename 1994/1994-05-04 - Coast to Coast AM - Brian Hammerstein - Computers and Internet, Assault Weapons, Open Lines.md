@@ -4207,25 +4207,37 @@ Yeah, but what kind of rationale is there?
 Yes,
 
 [03:21:49] Caller 57 (Charles):  
-It's a it's a reaction of fear. People who, for the most part, I would guess-I'm not certain, but I would guess that most of the people who are in favor of banning these type things know very, very little about them, or worse, they know what they've seen on television about them. And the problem is that they think that by because they're not violent people, they think that because they're people of law, or people of of they're people
+It's a it's a reaction of fear. People who, for the most part, I would guess-I'm not certain, but I would guess that most of the people who are in favor of banning these type things know very, very little about them, or worse, they know what they've seen on television about them. And the problem is that they think that by because they're not violent people, they think that because they're people of law, or people of of- they're people who-
 
 [03:22:19] Art Bell:  
-Law law-abiding citizens.
+Law- law-abiding citizens.
 
 [03:22:21] Caller 57 (Charles):  
-Law-abiding citizens. They believe that everyone else is, and they believe if they pass a law that they can get other people to comply and therefore be nice, and these are the kind of people who, if they were being criminally attacked, I mean, at the point of death, would try to dial nine one one instead of would pick up, turn their back on the attacker, and try to dial the phone instead of doing the logical thing, which is defend against the attack.
+Law-abiding citizens. They believe that everyone else is, and they believe if they pass a law that they can get other people to comply and therefore be nice, and these are the kind of people who, if they were being criminally attacked, I mean, at the point of death, would try to dial nine one one instead of would pick up, turn their back on the attacker, and try to dial the phone instead of doing the logical thing-
+
+[03:22:45] Art Bell:  
+Mm-hmm.
+
+[03:22:46] Caller 57 (Charles):  
+Which is defend against the attack.
 
 [03:22:48] Art Bell:  
-Yes,
+Yes.
 
 [03:22:48] Caller 57 (Charles):  
-And you know there are several other things. I don't want to hog all your time,
+And you know there are several other things. I don't want to hog all your time, but-
 
 [03:22:52] Art Bell:  
-But but I guess I'm asking why not take assault weapons if you're going to change their status and make them as they have made automatic weapons?
+But I guess I'm asking why not take assault weapons if you're going to change their status and make them as they have made automatic weapons?
 
 [03:23:00] Caller 57 (Charles):  
-Well, they're doing that with the Striker-12 and the Streetsweeper. They've already BATF has already reclassified them as destructive devices. Therefore, anyone who's got one has got to go register it as a machine gun. Oh, they say that they've already done that.
+Well, they're doing that with the Striker-12 and the Streetsweeper. They've already BATF has already reclassified them as destructive devices. Therefore, anyone who's got one has got to go register it as a machine gun.
+
+[03:23:13] Art Bell:  
+Oh.
+
+[03:23:13] Caller 57 (Charles):  
+They say that they've already done that.
 
 They've also very quietly, by executive order, banned the importation of all guns and all ammunition from Russia and China, which means all your cheap SKSs are going to dry up.
 

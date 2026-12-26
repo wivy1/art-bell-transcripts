@@ -107,16 +107,28 @@ Yes, that is the yes, that is the reason given. And again, Art, this you know th
 Well, I understand. I feel I have mixed emotions about it as well. In other words, Norio, I feel that the U.S. has every right to have a secret area. In fact, a responsibility. I'm sure that we are several generations ahead, as you have pointed out, of what we know to be stealth technology, and maybe we can cloak, and maybe we can do all kinds of things that the American public doesn't know about, and we're just generations ahead, and it's happening up there. I believe all of that, and I'm not sure that we should be trying to pry open the secrets of Area 51. I'm just not sure about that, Norio.
 
 [00:11:00] Norio Hayakawa:  
-Yes, I agree with you, Art. Definitely, we have to have a strong national defense, and there's every right for that. But what we fear is the of some of the privileges.
+Yes, I agree with you, Art. Definitely, we have to have a strong national defense, and there's every right for that. But what we fear is the possible misuse of some of the privileges.
 
 [00:11:16] Art Bell:  
-Yes,
+Yes.
 
 [00:11:17] Norio Hayakawa:  
 And one of the main concern is the denial that there is such a facility, and that is the main stumbling block. If they come out open and say that there is this facility known as Area 51 or Groom Lake facility,
 
 [00:11:35] Art Bell:  
-Yeah, the denials are stupid. I mean, the Russians know it's there. They take satellite photographs of it. Up the street from me every morning at the VFW, they park buses that have Area 51 written on the side of them. Norio, every morning.
+Yeah, the denials are stupid. I mean-
+
+[00:11:37] Norio Hayakawa:  
+Yeah.
+
+[00:11:37] Art Bell:  
+The Russians know it's there. They take-
+
+[00:11:39] Norio Hayakawa:  
+And-
+
+[00:11:39] Art Bell:  
+Satellite photographs of it. Up the street from me every morning at the VFW, they park buses that have Area 51 written on the side of them. Norio, every morning.
 
 [00:11:48] Norio Hayakawa:  
 Yes, and Art, never before has a group of people assembled peacefully over there at the restricted area. This will be the first time.
@@ -155,10 +167,10 @@ Yes, no question about it. And the reason for this is that I believe that there 
 Sure,
 
 [00:15:14] Norio Hayakawa:  
-And that is my main, you know, fight against the possible misuse of technologies that could backfire in the future, and you know, could to-
+And that is my main, you know, fight against the possible misuse of technologies that could backfire in the future, and you know, could-
 
 [00:15:29] Art Bell:  
-Make all of us something so dramatic that it would make all of us say, "Please bring on the global government." The only way we can fight this; otherwise, we're all dead. Something like that, right?
+To make all of us- something so dramatic that it would make all of us say, "Please bring on the global government. It's the only way we can fight this. Otherwise, we're all dead." Something like that, right?
 
 [00:15:39] Norio Hayakawa:  
 Oh, yes, that has always been the tactic to bring about those globalist agenda, in fact, a crisis has to be created. In fact, wars, political scandals, you name it, natural disasters.

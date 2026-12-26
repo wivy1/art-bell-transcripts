@@ -620,10 +620,16 @@ Good morning, Mr. Bell. I have four things to bring up. Nick, have you met Wayne
 The name is familiar. I'm trying to place from where though.
 
 [01:51:36] Art Bell:  
-Seventy, seventy-three magazines. Oh yeah, yes,
+Seventy, seventy-three magazines. Wayne Green.
 
-[01:51:39] Nicholas J. Begich:  
-I have. New Hampshire, Florida, last year, almost about this time.
+[01:51:38] Nicholas J. Begich:  
+Oh yeah. Yes, I have.
+
+[01:51:39] Caller 3:  
+Ham radio up in New Hampshire.
+
+[01:51:40] Nicholas J. Begich:  
+I met him in Florida last year, almost about this time.
 
 [01:51:42] Caller 3:  
 All right. I wonder if you are taking into consideration that we are in the minimum of the solar flux cycle,
@@ -695,13 +701,25 @@ Doctor, over the last couple of years, we have had at least two truly massive, u
 Right.
 
 [01:56:26] Art Bell:  
-And they never have been really adequately explained. They finally end up talking about well, this power station or that in Idaho took down the whole thing, the whole thing, for extended periods of time. And I know that sunspots or solar storms are capable of affecting long line electrical transmission lines.
+And they never have been really adequately explained. They finally end up talking about well, this power station or that in Idaho took down the whole thing, the whole thing, for extended periods of time. And I know that sunspots or solar storms are capable of affecting long line electrical transmission-
+
+[01:56:51] Nicholas J. Begich:  
+Right.
+
+[01:56:51] Art Bell:  
+Lines.
 
 [01:56:52] Nicholas J. Begich:  
-Right. And this is again, this is something that has come up repeatedly. When you look at the HAARP planning documents by the military, they talk about other transmitters around the world being similar.
+Right. And this is again, this is something that has come up repeatedly. When you look at the HAARP planning documents by the military, they talk about other transmitters around the world-
+
+[01:57:00] Art Bell:  
+Yes.
+
+[01:57:00] Nicholas J. Begich:  
+Being similar.
 
 [01:57:01] Art Bell:  
-Yes,
+Yes.
 
 [01:57:02] Nicholas J. Begich:  
 Several that they point to are in the former Soviet Union. That back in the mid '70s were attributed in early '70s to creating the woodpecker signal, which was interfered with ham radio operators as a little

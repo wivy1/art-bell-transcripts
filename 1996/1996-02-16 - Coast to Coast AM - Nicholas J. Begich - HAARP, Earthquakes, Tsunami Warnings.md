@@ -328,13 +328,19 @@ They talk about EMP research to stop automobiles, they talk about genetic soldie
 You know, and that's and that is our concern. I mean, the military is not in the business of promoting human health; they're in the business of defending the country. And we believe very strongly that our country needs and other countries of the world do need a strong defense system.
 
 [01:11:51] Art Bell:  
-Yes,
+Yes.
 
 [01:11:51] Nicholas J. Begich:  
-But we need to be responsible with what we're developing there, and we need to be open about some of that development. We don't have to tell people how to build some of these things, but we certainly have a right to debate the cons that's behind these weapon systems in terms of their ethics, their morality, and their risk. All right,
+But- but we need to be responsible with what we're developing there, and we need to be open about some of that development. We don't have to tell people how to build some of these things, but we certainly have a right to debate the concepts behind these weapon systems in terms of their ethics, their morality, and their risk.
 
 [01:12:09] Art Bell:  
-Is is is HAARP? I'll just put it straight to you: Is HAARP, in your opinion, an irresponsible project?
+All right.
+
+[01:12:09] Nicholas J. Begich:  
+And, and we don't-
+
+[01:12:09] Art Bell:  
+Is, is, is HAARP- I'll just put it straight to you: Is HAARP, in your opinion, an irresponsible project?
 
 [01:12:15] Nicholas J. Begich:  
 At this point, I believe it is. It's irresponsible on a couple of levels. The first level is the fact that they're being deliberately misleading in the explanation of this science, and the second place where I think it's a project that needs to be stopped or at least a moratorium placed on it until we can have an open review by independent scientists. And I'm not talking about scientists necessarily in university settings because many of those universities derive a great deal of their money from the military establishment. I'm talking about truly independent scientists. This needs an international look. You know, it's the ionosphere belongs to everyone on the planet. If one country, whether it be the United States, the former Soviet Union, you know, or a country in Europe, starts to play with the ionosphere, I think everyone on the planet has a right to be involved in the decision making process leading up to that, because it is too, too serious of a matter to just tamper with willy nilly on the basis of creating new defense systems.

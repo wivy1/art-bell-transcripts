@@ -2308,7 +2308,19 @@ Big time.
 I know. Look, most of the meteorologists who have spoken on this have said the jet stream came and touched the ground.
 
 [01:51:38] Caller 32 (Walt):  
-That's it. You got it. We've been running on. You ready for this? We've been running on a World War II submarine diesel engine on a big generator since Sunday night. Wow. And I and the solid state transmitters don't like it because it's not frequency stable. So I had to fire up the old tube type.
+That's it. You got it. We've been running on. You ready for this? We've been running on a World War II submarine diesel engine on a big generator since Sunday night.
+
+[01:51:48] Art Bell:  
+Wow!
+
+[01:51:49] Caller 32 (Walt):  
+And I had to- and the solid state transmitters don't like it because it's not frequency stable.
+
+[01:51:53] Art Bell:  
+That's right.
+
+[01:51:53] Caller 32 (Walt):  
+So I had to fire up the old tube type.
 
 [01:51:55] Art Bell:  
 That's right. That's right. Solid state gets real picky when you start getting a few cycles off.
@@ -2320,25 +2332,37 @@ Oh yeah, especially the transmitters because they-they their modulation scheme i
 Well, I know that, and I had to go and get a much better generator for my location here.
 
 [01:52:15] Caller 32 (Walt):  
-That's what we're thinking about here too. We had a problem getting the old diesel bird fired up, but we got it up and we kept yon.
+That's what we're thinking about here too. We had a problem getting the old diesel bird fired up, but we got it up and we kept you on.
 
 [01:52:22] Art Bell:  
 When do you expect that you're going to get commercial power back?
 
 [01:52:26] Caller 32 (Walt):  
-Well, the thing is, we're the we've been on sporadically with the generator, but steady since about early Monday morning, and we had the power company. I finally called and complained and said, "We're media, get us back on." They showed up here about eleven thirty with a truck and started going down the road and we haven't seen it since. Oh man! Who knows? But in the state of Michigan, they still got over 200,000 people out of power.
+Well, the thing is, we're the we've been on sporadically with the generator, but steady since about early Monday morning, and we had the power company. I finally called and complained and said, "We're media, get us back on." They showed up here about eleven thirty with a truck and started going down the road and we haven't seen it since.
+
+[01:52:45] Art Bell:  
+Oh man!
+
+[01:52:46] Caller 32 (Walt):  
+Who knows? But in the state of Michigan, they still got over 200,000 people out of power.
 
 [01:52:49] Art Bell:  
-My God, 200,000!
+My God, 200,000?
 
 [01:52:52] Caller 32 (Walt):  
-Yeah,
+Yeah.
 
 [01:52:53] Art Bell:  
-That's absolute. People have no idea how violent the weather has been. This
+That's abso- people have no idea how violent the weather has been. They-
 
 [01:52:56] Caller 32 (Walt):  
-Oh, it was. I stood with at my front door and watched the storm come through, and it came through at 70 miles an hour. They said, and it was horizontal rain. I could swear those trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
+Oh, it was. Well, I stood with- at my front door and watched the storm come through, and it came through at 70 miles an hour, they said.
+
+[01:53:05] Art Bell:  
+Uh-huh.
+
+[01:53:06] Caller 32 (Walt):  
+And it was horizontal rain. I could swear- there's trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
 
 [01:53:17] Art Bell:  
 That's scary stuff.

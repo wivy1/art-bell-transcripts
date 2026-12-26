@@ -1838,20 +1838,34 @@ One of our members brought some advanced audio processing equipment, and we atte
 [01:51:57] Caller 27 (Floyd):  
 Well, you take the words right from my mouth.
 
-[01:52:00] Art Bell:  
-Okay,
+Okay. It was- it was very effective, and the thing that it was that I thought of later was people who are using these voice changers, whatever you call them.
 
-[01:52:01] Caller 27 (Floyd):  
-It was it was very effective, and the thing that it was that I thought of later was people who are using these voice changers, whatever you call them. Yep. They're very easily undone. I mean, if some group organization really and truly wanted to find out, you know, who was doing the speaking,
+[01:52:12] Art Bell:  
+Yep.
+
+[01:52:13] Caller 27 (Floyd):  
+They're very easily undone. I mean, if some group organization really and truly wanted to find out, you know, who was doing the speaking,
 
 [01:52:20] Art Bell:  
-right?
+Right.
 
 [01:52:20] Caller 27 (Floyd):  
-They ought to be able to do what we did there with a little amateur setup in a bookstore. Is just do our reverse masking because when they were doing this, of course, you and Sean Morton sounded like chipmunks, of course, because they were reversing it. You know, he was going low, so they had to go back up high to get it. But they played with it and got it to where the
+They ought to be able to do what we did there with a little amateur setup in a bookstore. Is just do our reverse masking because when they were doing this, of course, you and Sean Morton sounded like chipmunks, of course, because they were reversing it. You know, he was going low, so they had to go back up high to get it. But they played with it and got it to where the-
 
 [01:52:42] Art Bell:  
-Yeah, but when you see when you're using a voice changer like this, right? Example,
+Yeah, but when- you see, when you're using a voice changer-
+
+[01:52:45] Caller 27 (Floyd):  
+Uh-huh.
+
+[01:52:46] Art Bell:  
+Like this-
+
+[01:52:46] Caller 27 (Floyd):  
+Right.
+
+[01:52:47] Art Bell:  
+For example-
 
 [01:52:48] Caller 27 (Floyd):  
 Uh huh.

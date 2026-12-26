@@ -4139,7 +4139,13 @@ Right. Well, I've got some updated information and that that personal video that
 I can barely hear you, dear.
 
 [03:17:13] Caller 52 (Nisa):  
-Oh, I'm sorry. Oh, see, it must be this phone.
+Oh, I'm sorry.
+
+[03:17:14] Art Bell:  
+Oh, see-
+
+[03:17:14] Caller 52 (Nisa):  
+It must be this phone.
 
 [03:17:15] Art Bell:  
 No, no. See, the phone is fine. It's just that you got to talk. Your chin doesn't talk. Your mouth talks.
@@ -4148,25 +4154,25 @@ No, no. See, the phone is fine. It's just that you got to talk. Your chin doesn'
 Oh, okay. Is that better?
 
 [03:17:22] Art Bell:  
-Yeah,
+Yeah, much better.
 
 [03:17:22] Caller 52 (Nisa):  
-Much better. Okay. Anyway, this green flash story was out in that area. I used to live in Yucca Valley, and one night I just looked out my window, and it lit up the sky from where the base is out there at Twenty Nine Palms, all the way down the hill, which would be probably to Banning, you know, way, way down. It just lit up the sky like what you're talking about, but I didn't see any fireball. It was just this huge, like daylight,
+Okay. Anyway, this green flash story was out in that area. I used to live in Yucca Valley, and one night I just looked out my window, and it lit up the sky from where the base is out there at Twenty Nine Palms, all the way down the hill, which would be probably to Banning, you know, way, way down. It just lit up the sky like what you're talking about, but I didn't see any fireball. It was just this huge, like daylight.
 
 [03:17:47] Art Bell:  
-And
+Hmm.
 
 [03:17:48] Caller 52 (Nisa):  
-This was 20 years ago.
+And this was 20 years ago.
 
 [03:17:49] Art Bell:  
-So
+Mm-hmm.
 
 [03:17:50] Caller 52 (Nisa):  
-I don't. Well, maybe
+So I don't think-
 
 [03:17:50] Art Bell:  
-They've been coming down for 20 years.
+Well, maybe they've been coming down for 20 years.
 
 [03:17:52] Caller 52 (Nisa):  
 Well, maybe they have, or and you know, they have. They did war games out at the base, so I thought, well, what the heck? Maybe it's something out there, but it wasn't, and so maybe this has just been happening all along, and people weren't awake to see it, or they didn't report it. I don't know, but I think it's the same thing.

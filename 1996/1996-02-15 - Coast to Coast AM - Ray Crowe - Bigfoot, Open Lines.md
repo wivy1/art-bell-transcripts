@@ -381,22 +381,22 @@ We don't think. We think it's a model of some kind. There's all kinds of things 
 All right, now despite the fact that you looked at some of these things that have really made the headlines, and you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you?
 
 [00:37:20] Ray Crowe:  
-Exactly, right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
+Exactly, right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump there.
 
 [00:37:56] Art Bell:  
-There.
+Hmm.
 
 [00:37:57] Ray Crowe:  
-Point being is that had he not gone to investigate that, then it would have gone down as a good sighting just because it was a state policeman. And so there are good stories, and there are going to be poor stories. That's why I say, even a drunk or dope addict or whatever, they can see one just as well as anybody else.
+Point being is that had he not gone to investigate that, then it would have gone down as a good sighting just because it was a state policeman. And so there are good stories, and there are going to be poor stories. That's why I say, even a drunk or dope addict or whatever, they could see one just as well as anybody else.
 
-[00:38:14] Art Bell:  
-Sure,
+[00:38:13] Art Bell:  
+Anybody could, sure. Sure.
 
 [00:38:15] Ray Crowe:  
-Just have to look at the stories. We have one that just came in recently, and we'll be going to investigate that very soon, as soon as the roads are open again. They're all
+We just have to look at the stories. We have one that just came in recently, and we'll be going to investigate that very soon, as soon as the roads are open again. They're all-
 
 [00:38:25] Art Bell:  
-What it out
+Flooded out.
 
 [00:38:26] Ray Crowe:  
 Landslides closed the roads east of Estacada, and this is where a couple had gone into an old mining tunnel, and they were just poking around, and here was one of these things inside the front entrance of it. This is just east of the town of Estacada in Oregon, and that was let me glance at my note here. That was January the 2nd. We want to go up there and check that one out real close. They reported also that there was a or a bed inside, made of sticks and moss and ferns. We'd like to check that out.

@@ -306,13 +306,19 @@ Seized by the FBI upon his death in January of 1943.
 Oh my.
 
 [00:29:12] J.W. McGinnis:  
-Okay, there are- this is what gives so so many people so much to talk about.
+Okay, there are- this is what gives so so many people-
+
+[00:29:16] Art Bell:  
+I see.
+
+[00:29:16] J.W. McGinnis:  
+So much to talk about.
 
 [00:29:17] Art Bell:  
-Sure,
+Sure.
 
 [00:29:19] J.W. McGinnis:  
-Is number one. We have the case of our government withholding information from the public, and if it made sense, Art, I could understand it. But the man's been dead for 50 years, and in spite of that,
+Is, number one, we have the case of our government withholding information from the public, and if it made sense, Art, I could understand it. But the man's been dead for 50 years, and in spite of that,
 
 [00:29:33] Art Bell:  
 Well, is there any indication that his technology is being used or was developed further based on what was-

@@ -2319,25 +2319,37 @@ No, no. What a night! My gosh, Stan Deyo really has information. He seems like a
 Ah, no, I don't have the names. But when, as long as we're on the subject of names, let me hear you say it correctly. It is chupacabra.
 
 [02:23:09] Caller 35 (Ed):  
-Okay,
+Okay. Chupacabra.
 
-[02:23:12] Art Bell:  
-Chupacabra. No, say say say chupa chupa
+[02:23:10] Art Bell:  
+Now say- chupa- no, say, say, say chupa. Chupa.
 
 [02:23:14] Caller 35 (Ed):  
-Chupa
+Chupa.
 
-[02:23:14] Art Bell:  
-Chupa,
+[02:23:15] Art Bell:  
+Cabra.
 
 [02:23:15] Caller 35 (Ed):  
-Cobra, cobra, chupa, cobra, chupacabra, chupacabra.
+Chupa.
+
+[02:23:15] Art Bell:  
+Cabra.
+
+[02:23:15] Caller 35 (Ed):  
+Cabra.
+
+[02:23:16] Art Bell:  
+Cabra. Chupacabra. Chupacabra.
+
+[02:23:18] Caller 35 (Ed):  
+Chupacabra.
 
 [02:23:19] Art Bell:  
-Now you've got it. Yeah, great.
+Now you've got it!
 
-[02:23:21] Caller 35 (Ed):  
-And one last thing on the Atlantis. I tried to get on, but you know the line was really jammed up. Everybody trying to get to to stand. I heard that the Canary Islands were part of Atlantis, and they even had a native population that was wiped out by Spanish conquistadors. So I'll have to write him or email him and see if he knows anything about that. So, and also you're going on your trip and have a great time. But if you're anywhere near the goatherd areas, don't touch a cat's neck.
+[02:23:20] Caller 35 (Ed):  
+Yeah, great. And one last thing on the Atlantis. I tried to get on, but you know the line was really jammed up. Everybody trying to get to- to Stan. I heard that the Canary Islands were part of Atlantis, and they even had a native population that was wiped out by Spanish conquistadors. So I'll have to write him or email him and see if he knows anything about that. So, and also you're going on your trip and have a great time. But if you're anywhere near the goatherd areas, don't touch a cat's neck.
 
 [02:23:55] Art Bell:  
 All right, thank you.

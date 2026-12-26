@@ -1827,19 +1827,25 @@ How do you, how—wait a minute. How do you do that without a computer?
 Well, I go down to an internet cafe.
 
 [02:18:06] Art Bell:  
-Ah, an internet.
+Ah, an internet cafe.
 
 [02:18:07] Caller 21 (Lynn):  
-I log on down there.
+And I log on down there.
 
 [02:18:08] Art Bell:  
 There you are.
 
 [02:18:09] Caller 21 (Lynn):  
-Yeah, and it's wonderful. But I have a suggestion that I'd like to see.
+Yeah.
+
+[02:18:10] Art Bell:  
+As-
+
+[02:18:10] Caller 21 (Lynn):  
+And it's wonderful. But I- I have a suggestion that I'd like to see.
 
 [02:18:14] Art Bell:  
-All right,
+All right.
 
 [02:18:14] Caller 21 (Lynn):  
 And that is that when Gordon-Michael Scallion does his earthquake prediction,

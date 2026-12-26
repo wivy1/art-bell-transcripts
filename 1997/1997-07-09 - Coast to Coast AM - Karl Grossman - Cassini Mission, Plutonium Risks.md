@@ -2177,13 +2177,19 @@ How many vampires do you think are there now in America?
 Over a million.
 
 [02:20:53] Art Bell:  
-A million vampires.
+A million vampires?
 
 [02:20:57] Caller 20:  
 Yes, Mr. Bell.
 
 [02:20:59] Art Bell:  
-Well, that's frightening. That really is frightening. You can read up,
+Well, that's frightening. That really is frightening.
+
+[02:21:02] Caller 20:  
+You can read up-
+
+[02:21:02] Art Bell:  
+Million vampires.
 
 [02:21:02] Caller 20:  
 Pick up any magazine.
@@ -2195,7 +2201,7 @@ Yes,
 People, Variety, and read names, and 20% of the names you'll read in Variety are vampires.
 
 [02:21:15] Art Bell:  
-Really,
+Really?
 
 [02:21:16] Caller 20:  
 We're talking major studio heads, major corporate executives.

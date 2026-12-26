@@ -1010,13 +1010,37 @@ Yes,
 Which brings out this very clearly that there is a common. They have a common heredity.
 
 [01:27:51] Art Bell:  
-Yes,
+Yes.
 
 [01:27:51] Malachi Martin:  
-They marry the same type of woman. Yes, they're bald in the same way. Yes, their pubic hair is the same, and their height and girth and their inclinations, but they have distinct personalities. They're very distinct personas, and the wife of one twin couldn't be attached to the- couldn't be attached to his twin.
+They- they marry the same type of woman.
+
+[01:27:53] Art Bell:  
+Yes.
+
+[01:27:53] Malachi Martin:  
+They're bald in the same way.
+
+[01:27:55] Art Bell:  
+Yes.
+
+[01:27:55] Malachi Martin:  
+Their pubic hair is the same, and their height and girth and their inclinations, but they have distinct personalities. They're very distinct personas, and the wife of one twin couldn't be attached to the- if- couldn't be attached to his twin.
 
 [01:28:12] Art Bell:  
-But is it not possible to imagine that with the miracles that Christ performed, they if they get intact DNA, they will discover a difference in the DNA of Christ?
+But is it not possible to imagine-
+
+[01:28:15] Malachi Martin:  
+Huh?
+
+[01:28:16] Art Bell:  
+That with the miracles that Christ performed-
+
+[01:28:19] Malachi Martin:  
+Yes.
+
+[01:28:20] Art Bell:  
+They- if they get intact DNA, they will discover a difference in the DNA of Christ?
 
 [01:28:28] Malachi Martin:  
 I'm sure they will find a distinction, a difference. I'm sure they will because-

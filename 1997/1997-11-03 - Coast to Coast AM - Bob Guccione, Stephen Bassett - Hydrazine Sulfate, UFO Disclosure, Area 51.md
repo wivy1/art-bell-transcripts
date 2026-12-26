@@ -1547,28 +1547,40 @@ I'm sure a lot of people would like it.
 Uh-huh. Okay. If he did, then we've opened Roswell up all over again.
 
 [02:48:10] Stephen Bassett:  
-Well, you haven't. You haven't under oath. I mean, if he testifies in a committee hearing under oath, I think even at that point, the New York Times, Washington Post, and other papers have got to say, well, you know, he certainly is pressing this matter. He certainly is going awful far with this. Should we assign a reporter? This? Oh, I don't know.
+Well, you haven't. You haven't under oath. I mean, if he testifies in a committee hearing under oath, I think even at that point, the New York Times, Washington Post, and other papers have got to say, well, you know, he certainly is pressing this matter. He certainly is going awful far with this. Should we assign a reporter to this? Oh, I don't know.
 
 [02:48:28] Art Bell:  
-Well, yeah, but look, remember the Schiff investigation, the GAO Schiff investigation, which found how many records missing? Just beyond it.
+Well, yeah, but look, remember the Schiff investigation, the GAO Schiff investigation-
 
-[02:48:38] Stephen Bassett:  
-Sure,
+[02:48:33] Stephen Bassett:  
+Right.
+
+[02:48:33] Art Bell:  
+Which found how many records missing? Just gone?
+
+[02:48:36] Stephen Bassett:  
+Oh yeah. Yeah. Sure.
 
 [02:48:38] Art Bell:  
-And so it's going to be covered it
+Well, so it- it's gonna open up a-
 
-[02:48:39] Stephen Bassett:  
-A little bit.
+[02:48:38] Stephen Bassett:  
+And, and, and the media covered it a little bit.
 
 [02:48:40] Art Bell:  
-Yeah, it's covered
+Yeah, it's-
 
 [02:48:40] Stephen Bassett:  
-The shifting somewhat.
+Covered the Schiff thing somewhat.
 
 [02:48:41] Art Bell:  
-It's going to open up all of that. All right, Wildcard line. You're on the air with Stephen Bassett. Hi.
+It's gonna- it's going to open up all of that.
+
+[02:48:43] Stephen Bassett:  
+Yeah, sure.
+
+[02:48:43] Art Bell:  
+All right, Wildcard line. You're on the air with Stephen Bassett. Hi.
 
 [02:48:46] Caller 2:  
 Oh, great. How are you doing, Art?
@@ -1577,7 +1589,13 @@ Oh, great. How are you doing, Art?
 All right.
 
 [02:48:48] Caller 2:  
-Thanks for taking my call. Hi, Steve. Hi. Okay, so you're not a UFO. I mean, you're not a researcher. I find that bizarre. You being a UFO lobbyist, nevertheless, I take it verbatim. You follow the most popular sightings.
+Thanks for taking my call. Hi, Steve.
+
+[02:48:50] Stephen Bassett:  
+Hi.
+
+[02:48:50] Caller 2:  
+Okay, so you're not a UFO- I mean, you're not a researcher. I find that bizarre. You being a UFO lobbyist, nevertheless, I take it verbatim. You follow the most popular sightings.
 
 [02:49:00] Stephen Bassett:  
 I'm pretty up on things, but again, a researcher, someone's intensely focused in a particular area, and I don't have the background to do that.

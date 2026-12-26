@@ -185,13 +185,13 @@ And I'm not a prophet. I'm just a talk show host. But Lori, I know something's c
 Because you are an aware and observant individual, but not everyone is. You know, I don't. I think it's undeniable truth that is you know happening right now. The Hopis have a prophecy. They say that it is an honor to be alive at this time. That not everyone you know can withstand what is coming.
 
 [00:23:13] Art Bell:  
-Well, perhaps in the spirit of today is a good day to die.
+Well, perhaps in the spirit of "Today is a good day to die."
 
 [00:23:17] Lori Toye:  
-Yeah,
+Yeah.
 
 [00:23:18] Art Bell:  
-Maybe in that spirit. Yeah,
+You know, maybe in that spirit. Yes.
 
 [00:23:19] Lori Toye:  
 And I guess if we embrace the idea of reincarnation, it's a good day to live, live and die, to be spiritually immortal, to realize that we go beyond this existence.
