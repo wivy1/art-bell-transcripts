@@ -561,7 +561,7 @@ Yeah, that makes it pretty safe. It's like the cases of racial discrimination we
 That's it. So my question again is: 50 years from now, what do you imagine some president, if we still have one by then, might be apologizing for?
 
 [00:41:06] Caller 7 (Marcus):  
-I think two things: they're going to be apologizing for the cover up of the most pivotal event in human history, Roswell, and the events thereafter, and they are going to be apologizing for all the atrocities done to surviving U.S. veterans, from the sacrifice of the 1,800 MIA's in Vietnam to the 600,000 written off as expendable.
+I think two things: they're going to be apologizing for the cover-up of the most pivotal event in human history, Roswell, and the events thereafter, and they are going to be apologizing for all the atrocities done to surviving U.S. veterans, from the sacrifice of the 1,800 MIA's in Vietnam to the 600,000 written off as expendable.
 
 [00:41:26] Art Bell:  
 All right, well that that makes absolute sense to me. I appreciate your call, and we will continue with these themes and whatever else you want to talk about right after the news.

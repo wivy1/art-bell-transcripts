@@ -286,7 +286,7 @@ So it's getting to the point where we've got photographs from at least half a do
 Some kind of sane response from the astronomical community, rather than what we've gotten so far, which is is not been adequate.
 
 [00:13:30] Chuck Shramek:  
-I think combined. You know, in my mind, the other major factor. I smelled a cover up before any of this started, and was wondering and wondering aloud, where are the good pictures?
+I think combined. You know, in my mind, the other major factor. I smelled a cover-up before any of this started, and was wondering and wondering aloud, where are the good pictures?
 
 [00:13:42] Whitley Strieber:  
 And even for example, the Hubble has imaged this a number of times. They're supposed to have imaged it in 1996, but practically nothing has been released.

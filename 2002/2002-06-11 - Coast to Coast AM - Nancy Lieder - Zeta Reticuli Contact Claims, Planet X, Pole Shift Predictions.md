@@ -443,7 +443,7 @@ Exactly.
 Exactly correct. I had it on the night it happened. We had nothing going, but that's all we talked about for days. Then three months went by, and then boom! It was like someone threw a switch, and there was a big report. Yeah, yeah.
 
 [00:44:12] Nancy Lieder:  
-It's not so much the news; it's the delay that people should look at. Why the delay and why the synchronized reporting in the major media? That's an evidence of a cover up. If there's a cover up, it's evidence that somebody does not want you to know about the alien presence. And it's similarly, why aren't we hearing about the weather changes and the poles melting and the like? There are more active volcanoes now than in the memory of man. You know, they're activating. Their earthquakes are on the rise. They're actually underreported.
+It's not so much the news; it's the delay that people should look at. Why the delay and why the synchronized reporting in the major media? That's an evidence of a cover-up. If there's a cover-up, it's evidence that somebody does not want you to know about the alien presence. And it's similarly, why aren't we hearing about the weather changes and the poles melting and the like? There are more active volcanoes now than in the memory of man. You know, they're activating. Their earthquakes are on the rise. They're actually underreported.
 
 [00:44:44] Art Bell:  
 Oh.

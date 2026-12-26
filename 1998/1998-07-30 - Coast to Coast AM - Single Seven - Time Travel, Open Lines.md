@@ -754,7 +754,7 @@ I'm calling from Miami, Florida.
 Miami. All right. Could you speak up a little? Yeah, you're going to have to yell at us.
 
 [00:37:05] Caller 3:  
-Yeah, I'm calling from Miami. The first question I have is: there's a lot of talk about government secrecy and Area 51 and the cover up and UFO abductions. Does this information ever get revealed? And if it does, what's the outcome of the revelation?
+Yeah, I'm calling from Miami. The first question I have is: there's a lot of talk about government secrecy and Area 51 and the cover-up and UFO abductions. Does this information ever get revealed? And if it does, what's the outcome of the revelation?
 
 [00:37:22] Art Bell:  
 All right. The question is about alien abductions. In fact, in this time period, we're getting a lot of reports of people being taken on board ships, people with implants in various parts of their bodies.

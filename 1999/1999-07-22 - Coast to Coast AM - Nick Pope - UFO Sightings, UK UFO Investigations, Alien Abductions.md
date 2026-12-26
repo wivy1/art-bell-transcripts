@@ -607,7 +607,7 @@ Yeah, I think the truth of the matter is that if there isn't a cover-up, and I k
 I was just about to say that. That's the only other reasonable explanation. That is that since they cannot control it and cannot tell us what it is, they don't want to scare us by telling us that, so they say it's nothing.
 
 [01:03:36] Nick Pope:  
-I would tend to agree with that more than I would support a cover up.
+I would tend to agree with that more than I would support a cover-up.
 
 [01:03:40] Art Bell:  
 All right, east of the Rockies, you're on the air with Nick Pope. Hi.

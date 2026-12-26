@@ -653,7 +653,7 @@ Of the major part of the major media picks it up.
 Direction. That's all I can tell you right now.
 
 [01:09:09] William Birnes:  
-Well, if part of the major media picks it up and the book is published and the pictures are in the book, and let's just say that the New York Times, somebody at the New York Times reads this and says, "Okay, I'm going to take this seriously." They open an investigation. The Washington Post looks at this and says, "And I know people at both of these papers because they cover my books." So, and I intend to write to them. So, let's say that a Howard Fineman at Huffington Post or a Jonathan Capehart at the Washington Post picks this up, basically says, "Well, I'm going to make an inquiry," and they get stonewalled, but they actually have the physical photos, and they begin writing. Well, that's going to create some kind of a stir in the media. So there are two things that are going to happen. One, since this is falsification of evidence and obstruction of justice, somebody has to account for that. So they're going to look at the people where this whole cover-up started. Then this is going to be 2016. So who are they going to look at? Who's the president who's sitting in the White House when all this thing is going on? Well, it's obviously Bill Clinton. So is this going to be an issue in the 2016 campaign? Because this is a perfect issue for anybody who's running against Hillary. Hey, look what you guys did. Is this true? Is it false? Is this another mail server? Is this Benghazi? What is this? So those are the questions that are going to be raised. Where will it go? I think somebody's going to have to be accountable. Whether it's Louis Freeh at the FBI or somebody else, accountable for who ran this cover up and why.
+Well, if part of the major media picks it up and the book is published and the pictures are in the book, and let's just say that the New York Times, somebody at the New York Times reads this and says, "Okay, I'm going to take this seriously." They open an investigation. The Washington Post looks at this and says, "And I know people at both of these papers because they cover my books." So, and I intend to write to them. So, let's say that a Howard Fineman at Huffington Post or a Jonathan Capehart at the Washington Post picks this up, basically says, "Well, I'm going to make an inquiry," and they get stonewalled, but they actually have the physical photos, and they begin writing. Well, that's going to create some kind of a stir in the media. So there are two things that are going to happen. One, since this is falsification of evidence and obstruction of justice, somebody has to account for that. So they're going to look at the people where this whole cover-up started. Then this is going to be 2016. So who are they going to look at? Who's the president who's sitting in the White House when all this thing is going on? Well, it's obviously Bill Clinton. So is this going to be an issue in the 2016 campaign? Because this is a perfect issue for anybody who's running against Hillary. Hey, look what you guys did. Is this true? Is it false? Is this another mail server? Is this Benghazi? What is this? So those are the questions that are going to be raised. Where will it go? I think somebody's going to have to be accountable. Whether it's Louis Freeh at the FBI or somebody else, accountable for who ran this cover-up and why.
 
 [01:10:48] Art Bell:  
 Well, this is Benghazi. Should get pardoned. Yeah, it's Benghazi times a hundred.
@@ -737,7 +737,7 @@ So
 Yeah.
 
 [01:20:18] Art Bell:  
-I guess I better ask you straight out the question. I don't think that nine eleven was a cover up.
+I guess I better ask you straight out the question. I don't think that nine eleven was a cover-up.
 
 [01:20:24] Jim Sanders:  
 Yeah, I don't know if it was or not. I'm just saying they're capable of doing it.
@@ -749,7 +749,7 @@ I think I did see airplanes crash into the buildings. No, I'm asking you.
 Yeah.
 
 [01:20:29] Art Bell:  
-Is it your view it was a cover up?
+Is it your view it was a cover-up?
 
 [01:20:31] Jim Sanders:  
 I don't know. I don't have time to go into anything but what I'm doing. I'm just saying they... if they... if there was a critical national security issue that was going to get them unseated from their positions of power, then yeah.
@@ -1397,7 +1397,7 @@ They did. They did as well as TWA. But and Jim can take it after this. But Boein
 Gentlemen, you know, other than your video, which is blockbuster stuff, and is going to blow the lid off this, the other thing that I heard that really impressed me tonight was, why didn't they ground the fleet until they knew what the hell happened?
 
 [02:07:09] Jim Sanders:  
-Yeah, exactly. Boeing, they were a powerful company, and still are, of course. And they finally kind of. My interpretation is they kind of finally had it up to here on there, and they growled very loudly to the defense attorneys and to the government. If you knock off this crap, you don't knock off this crap. We are going to have go to court, and we will have a missile defense. And at that point, everybody came to terms. TWA, a very weak company, particularly after the shootdown, they had the goods on the federal government every night. Their number two legal person met with my informant and other people that were TWA within the NTSB investigation, and they tracked the cover up. They tracked all of the alterations and all you know everything that they were doing. So they had basically a criminal case going against the FBI and the NTSB, but they were too weak to growl and make anything happen. Yeah, all right.
+Yeah, exactly. Boeing, they were a powerful company, and still are, of course. And they finally kind of. My interpretation is they kind of finally had it up to here on there, and they growled very loudly to the defense attorneys and to the government. If you knock off this crap, you don't knock off this crap. We are going to have go to court, and we will have a missile defense. And at that point, everybody came to terms. TWA, a very weak company, particularly after the shootdown, they had the goods on the federal government every night. Their number two legal person met with my informant and other people that were TWA within the NTSB investigation, and they tracked the cover-up. They tracked all of the alterations and all you know everything that they were doing. So they had basically a criminal case going against the FBI and the NTSB, but they were too weak to growl and make anything happen. Yeah, all right.
 
 [02:08:24] William Birnes:  
 And they were basically forced out of business. And the other piece of evidence too, which is important, is the actual debris field where the crash material came down. And what Jim found out, again as a crash scene investigator, is that the records of the debris field, the official NTSB records of where the debris was lying on the bottom of the ocean floor, that was altered after the fact to comport with a mechanical causation for the crash. The big thing that comes down first from the aircraft is the number three engine, which, if the center wing tank exploded, the number three engine wouldn't be knocked off the wing. I mean, and they altered those records.
@@ -1439,7 +1439,7 @@ Hi. Do you hear me?
 I hear you. We tried you before and it didn't work.
 
 [02:12:15] Caller 19 (Marty):  
-Sorry about that. Some technical gremlin. Sorry again this time. Pleasure to speak to you all this morning. Considering the scale of the cover up, are your guests not concerned with any possible repercussions for bringing this to light now?
+Sorry about that. Some technical gremlin. Sorry again this time. Pleasure to speak to you all this morning. Considering the scale of the cover-up, are your guests not concerned with any possible repercussions for bringing this to light now?
 
 [02:12:30] Art Bell:  
 Oh, it's a really, really, really good question. In other words, do you fear for your lives, gentlemen?

@@ -917,7 +917,7 @@ Is this better?
 Much better, yes.
 
 [01:25:50] David Livingston:  
-Okay, and I think it's really important after I lay out this timeline, to show why even mainline authorities on space tourism are accusing NASA of a cover up. But here's what happened. In 1903, the Wright brothers had their famous flight. And then in 24 years, we went to Charles Lindbergh in 1927, who crossed the ocean. And then in 1939, we experienced our first trans-Pacific and trans-Atlantic flight. This was 36 years since the Wright brothers' flight, so we went from that plane in Kitty Hawk to crossing both oceans in 36 years.
+Okay, and I think it's really important after I lay out this timeline, to show why even mainline authorities on space tourism are accusing NASA of a cover-up. But here's what happened. In 1903, the Wright brothers had their famous flight. And then in 24 years, we went to Charles Lindbergh in 1927, who crossed the ocean. And then in 1939, we experienced our first trans-Pacific and trans-Atlantic flight. This was 36 years since the Wright brothers' flight, so we went from that plane in Kitty Hawk to crossing both oceans in 36 years.
 
 [01:26:31] Art Bell:  
 Huh.

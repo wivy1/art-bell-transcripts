@@ -695,7 +695,7 @@ But have you ever heard the name of Bobby Ray Inman?
 Of course.
 
 [00:44:42] Robert O. Dean:  
-Well, Bobby Ray is up to his neck, not only in the reality of it, but in the cover up itself, and he's only one of a couple of hundred, I think, of top-ranking military people who are a part of this. Now, a lot of them are involved in the national security apparatus, you know, National Security Agency, CIA, DIA, NRO. There are guys in all of those organizations who are involved.
+Well, Bobby Ray is up to his neck, not only in the reality of it, but in the cover-up itself, and he's only one of a couple of hundred, I think, of top-ranking military people who are a part of this. Now, a lot of them are involved in the national security apparatus, you know, National Security Agency, CIA, DIA, NRO. There are guys in all of those organizations who are involved.
 
 [00:45:11] Art Bell:  
 You're describing kind of a Majestic 12.
@@ -1187,7 +1187,7 @@ Yeah, it was pretty well thought out.
 And should we expect soon something like that to happen?
 
 [01:07:23] Robert O. Dean:  
-Well, I happen to know that the policy at the highest levels right now, and I've gotten this from some very, very dependable and reliable sources that the policy is not to tell the public about the extraterrestrial reality, and that if the guys upstairs, as the Canadian researcher years ago said, the boys upstairs, if they decide to end the cover up, they can do it any damn time. But we're not going to do it on a national level.
+Well, I happen to know that the policy at the highest levels right now, and I've gotten this from some very, very dependable and reliable sources that the policy is not to tell the public about the extraterrestrial reality, and that if the guys upstairs, as the Canadian researcher years ago said, the boys upstairs, if they decide to end the cover-up, they can do it any damn time. But we're not going to do it on a national level.
 
 [01:07:56] Art Bell:  
 Let's talk a little bit about motive of this one particular species. What exactly is it that they're doing that it would be so impossible to reveal?
@@ -1487,7 +1487,7 @@ Well, Bobby Ray, as you maybe remember, was a. I think he was a director of the 
 Yes, indeed.
 
 [01:27:36] Robert O. Dean:  
-And he was a deputy director of CIA, and in his position over the years, he was deeply involved in not only the reality, but the cover up, and now he's working for one of the largest aerospace industry organizations on the planet. And as I said, if anybody is a member of you know Majestic 12, Bobby Ray is, and I really do believe that he is probably in the policy making level. But he, we've never been able to get him to come forward. I mean, he's been very courteous, but he won't you know he's very, very cool. He won't say very much.
+And he was a deputy director of CIA, and in his position over the years, he was deeply involved in not only the reality, but the cover-up, and now he's working for one of the largest aerospace industry organizations on the planet. And as I said, if anybody is a member of you know Majestic 12, Bobby Ray is, and I really do believe that he is probably in the policy making level. But he, we've never been able to get him to come forward. I mean, he's been very courteous, but he won't you know he's very, very cool. He won't say very much.
 
 [01:28:18] Art Bell:  
 What attempts have you made?

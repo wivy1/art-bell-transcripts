@@ -2868,7 +2868,7 @@ Yeah, in other words, it's you. You really deserve some congratulations for bein
 Oh yes.
 
 [03:02:49] Caller 31 (John):  
-I remember asking him about the cover up, if you want to call it that, with the driving accident. And he said it was interesting how they hushed that up so quickly. Anyway, some things are happening, and I think they're in large part due to you. So I hope you get some response from what you're doing, Art.
+I remember asking him about the cover-up, if you want to call it that, with the driving accident. And he said it was interesting how they hushed that up so quickly. Anyway, some things are happening, and I think they're in large part due to you. So I hope you get some response from what you're doing, Art.
 
 [03:03:05] Art Bell:  
 I thank you, my friend. Okay, take care. I'm not an investigator. I am... I repeat, I am just a talk show host, and I'm just trying to follow the truth, follow the path to the truth. And I think it was a great book title, wasn't it? Referring to religion, Evidence That Demands a Verdict. Well, let's change it a little and say evidence that demands an investigation.

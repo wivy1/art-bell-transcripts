@@ -4043,7 +4043,7 @@ And it was it was a glow that they it was just like a glow seen up in the sky, a
 Oh please, yeah, you know we've got you've got a glow in the sky. They say it looks like a triangle. Now, does any of that sound like a meteorite? We've all seen meteorite meteorites fall, and they don't sit there and glow and look like triangles.
 
 [03:16:40] Caller 38:  
-They certainly don't. It's I suppose it's just as much of a cover up here as it is any other part of the world, and it's really good to know that there's a show that actually talks about it and gets the truth out.
+They certainly don't. It's I suppose it's just as much of a cover-up here as it is any other part of the world, and it's really good to know that there's a show that actually talks about it and gets the truth out.
 
 [03:16:51] Art Bell:  
 Ah, well, that's what we try to do, and it's also kind of good to know that it goes on all around the world, including in New Zealand.

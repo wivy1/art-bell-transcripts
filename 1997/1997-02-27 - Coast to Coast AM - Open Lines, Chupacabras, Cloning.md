@@ -361,7 +361,7 @@ Money?
 Do you think it's only money?
 
 [00:37:01] Art Bell:  
-Not only money, but there is another thing that occurs. Once a cover up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two-thirds of the records are missing. You know what they attributed to? A computer virus.
+Not only money, but there is another thing that occurs. Once a cover-up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two-thirds of the records are missing. You know what they attributed to? A computer virus.
 
 [00:37:33] Caller 6 (Derek):  
 Oh God.

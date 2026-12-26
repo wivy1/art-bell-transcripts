@@ -35,13 +35,13 @@ Oh, and so we shall. But just one more thing, Bill.
 Sure.
 
 [00:12:28] Art Bell:  
-For it to be a lie, it means it is a cover up.
+For it to be a lie, it means it is a cover-up.
 
 [00:12:31] William S. Donaldson:  
 Right.
 
 [00:12:32] Art Bell:  
-For it to be a cover up, how many people would, of necessity, have to be part of it?
+For it to be a cover-up, how many people would, of necessity, have to be part of it?
 
 [00:12:37] William S. Donaldson:  
 It's not really as simple as that because of the way the organized particularly, and the FBI on the way they investigate things. The NTSB, for instance, will have all these different working groups, and each one of these groups will focus on a narrow range of the investigation. One group may be looking at just at the edges of pieces of metal, and they'll come out with a report, and they have literally almost no idea what the group right next to them is doing. So they'll see something that'll point, hey, this looks pretty suspicious, but it's not overwhelming because they don't know all the other pieces that are coming together, pointing at the conclusion.

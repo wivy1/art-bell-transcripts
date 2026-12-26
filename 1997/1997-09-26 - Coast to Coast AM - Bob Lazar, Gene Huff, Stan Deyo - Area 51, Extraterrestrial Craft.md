@@ -1940,7 +1940,7 @@ I think the accident that occurred was more along the lines of radiation injurie
 People coming up in the middle of the metal and all.
 
 [03:20:10] Bob Lazar:  
-Yeah, I think there was a much more prosaic explanation for what happened, and you know, in my opinion, and from the small amount of information that I was able to get my hands on, because that had always fascinated me too, as to what happened with that. But I think that's you know all we're looking at is just a an accident along those lines, and the reason for the cover up, I think, is the same thing, same reason for the cover ups we see around Area 51, is more of a legal reason because of the injuries involved, just like the toxic waste problem
+Yeah, I think there was a much more prosaic explanation for what happened, and you know, in my opinion, and from the small amount of information that I was able to get my hands on, because that had always fascinated me too, as to what happened with that. But I think that's you know all we're looking at is just a an accident along those lines, and the reason for the cover-up, I think, is the same thing, same reason for the cover ups we see around Area 51, is more of a legal reason because of the injuries involved, just like the toxic waste problem
 
 [03:20:42] Art Bell:  
 You bet

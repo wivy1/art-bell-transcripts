@@ -1360,7 +1360,7 @@ Oh Lord!
 Well,
 
 [01:50:05] Kevin Randle:  
-Major Keyhoe, Major Keyhoe worked with Lindbergh at one point. Flew chase planes for Lindbergh. Okay, and he's been around forever, and I he did an awful lot to bring forward the hidden cases from the Pentagon and suggest that things in the UFO field, Project Blue Book, for example, were not what the public was being led to believe, and exposed quite a bit of the cover up himself.
+Major Keyhoe, Major Keyhoe worked with Lindbergh at one point. Flew chase planes for Lindbergh. Okay, and he's been around forever, and I he did an awful lot to bring forward the hidden cases from the Pentagon and suggest that things in the UFO field, Project Blue Book, for example, were not what the public was being led to believe, and exposed quite a bit of the cover-up himself.
 
 [01:50:32] Caller 11:  
 Well, maybe you know some of his associates or something that Art could interview. We have to have a live one, though.

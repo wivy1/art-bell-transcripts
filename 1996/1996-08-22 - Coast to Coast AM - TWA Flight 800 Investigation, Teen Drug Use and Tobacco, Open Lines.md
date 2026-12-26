@@ -445,7 +445,7 @@ Good morning, Art.
 Good morning.
 
 [00:49:07] Caller 6:  
-I agree, it's a cover up, but I look at it a little differently. The more or less, what can I say? The Berkeley generation or the '60s people have been wanting to legalize marijuana for a long time.
+I agree, it's a cover-up, but I look at it a little differently. The more or less, what can I say? The Berkeley generation or the '60s people have been wanting to legalize marijuana for a long time.
 
 [00:49:20] Art Bell:  
 What does marijuana have to do with it?

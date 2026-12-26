@@ -2672,7 +2672,7 @@ I think that this experience with Victor has convinced me more than anything els
 I've got to agree. I don't see how anybody could come away from listening to those without being marked. Yeah. And
 
 [03:12:09] David John Oates:  
-You know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover up that's going on. It must change.
+You know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover-up that's going on. It must change.
 
 [03:12:29] Caller 12 (Ken):  
 Now another aspect of this was very interesting for those of us that are interested in political truth, weighing the statements of our leaders, right, and ascertaining their honesty. Right. I think that's an incredible area that we should look at. Right.

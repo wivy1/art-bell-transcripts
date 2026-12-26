@@ -133,7 +133,7 @@ Well, Art, you sound kind of like I did back in 1973 or 74 down here when I real
 Well, you are, and I should tell the audience, an author. You have written something called the Cosmic Conspiracy and the Vindicator Scrolls. What are those books?
 
 [00:24:21] Stan Deyo:  
-Well, the first book I wrote 18 years ago as kind of life insurance. I name names, and they've never ever come back on me. I've talked about Teller, Maxfield, Sir John Williams, a lot of them that were involved in my particular intelligence group in the cover up, and I wrote that book so that they would know that I was prepared to tell that much, and would go further if they didn't get off my back, and so we came to a stalemate for 18 years. Now a lot of those guys are not even in power anymore, or if they are, they're not quite as strong as they used to be, and so I think it's probably time to say more.
+Well, the first book I wrote 18 years ago as kind of life insurance. I name names, and they've never ever come back on me. I've talked about Teller, Maxfield, Sir John Williams, a lot of them that were involved in my particular intelligence group in the cover-up, and I wrote that book so that they would know that I was prepared to tell that much, and would go further if they didn't get off my back, and so we came to a stalemate for 18 years. Now a lot of those guys are not even in power anymore, or if they are, they're not quite as strong as they used to be, and so I think it's probably time to say more.
 
 [00:25:00] Art Bell:  
 Well, okay, I would like you to be able to use your own words and tell us what you know exists and where it is. In other words, tell us as much as you can. And would you view yourself as putting yourself in danger right now by doing this?

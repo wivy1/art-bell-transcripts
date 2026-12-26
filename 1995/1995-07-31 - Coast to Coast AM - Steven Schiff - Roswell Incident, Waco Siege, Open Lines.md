@@ -430,7 +430,7 @@ Well, certainly in this particular instance, let's stay with this one.
 Fine.
 
 [00:32:50] Steven Schiff:  
-Even if there was no no cover up here, the Air Force acted like there was a cover up, and that's just as bad because it puts that idea in people's minds. In other words, when I first wrote to the military, they should have responded with whatever they were going to respond with. And when they don't do that, when they send, in this case, me, but also a number of other members of Congress, I have since learned, to an agency, the National Archives, which has no information on the subject, what are people supposed to think? And so, there's no way I can definitively resolve the matter. Should you trust your government?
+Even if there was no no cover up here, the Air Force acted like there was a cover-up, and that's just as bad because it puts that idea in people's minds. In other words, when I first wrote to the military, they should have responded with whatever they were going to respond with. And when they don't do that, when they send, in this case, me, but also a number of other members of Congress, I have since learned, to an agency, the National Archives, which has no information on the subject, what are people supposed to think? And so, there's no way I can definitively resolve the matter. Should you trust your government?
 
 [00:33:27] Art Bell:  
 How would you...

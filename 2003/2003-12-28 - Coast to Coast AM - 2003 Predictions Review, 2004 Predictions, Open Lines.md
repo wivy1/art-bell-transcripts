@@ -2047,7 +2047,7 @@ Yes.
 Begins to report abductions.
 
 [01:39:03] Caller 27 (Ramona):  
-Yes. And this is not a cover up, and it's going to be where it's going to start coming out. And Ripley and Richard are really going to be busy, and so aren't these chat lines on the internet. Because I feel that this is going to happen. Because for three days, when Iran, California, and other areas have earthquakes as well, yes, I get these really bad headaches. And I knew that California and Iran was going to have an earthquake.
+Yes. And this is not a cover-up, and it's going to be where it's going to start coming out. And Ripley and Richard are really going to be busy, and so aren't these chat lines on the internet. Because I feel that this is going to happen. Because for three days, when Iran, California, and other areas have earthquakes as well, yes, I get these really bad headaches. And I knew that California and Iran was going to have an earthquake.
 
 [01:39:40] Art Bell:  
 All right. Well, I appreciate it. Your prediction is number twenty-six, but I have a hard time imagining Tom Brokaw saying there was an abduction tonight in Cincinnati, and now the details from NBC so and so. I don't know. The saucer hovered at a hundred feet. The body was seen flying through the air, through the wall, above the bed, and then into the saucer, where unspeakable things were. Can you see that as an NBC report? I don't know. West of the Rockies, you're on the air.

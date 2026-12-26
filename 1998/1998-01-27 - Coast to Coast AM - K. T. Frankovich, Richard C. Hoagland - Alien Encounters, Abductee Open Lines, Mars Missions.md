@@ -2132,13 +2132,13 @@ Well, I don't think it has to do with spaceships. I think it has to do with know
 Oh yes,
 
 [02:34:34] Richard C. Hoagland:  
-I knew Gene very well. Gene was a good guy, all right. I cannot, absolutely, will not believe that Gene was part of the dark side. If you want to put a dark side on this, but I think that good guys can be spun. I mean, if you present good guys with an option that it's either keep your counsel, keep the secrets, or horrible things will befall the human race, most good guys will go along with the cover up to preserve the human race, right?
+I knew Gene very well. Gene was a good guy, all right. I cannot, absolutely, will not believe that Gene was part of the dark side. If you want to put a dark side on this, but I think that good guys can be spun. I mean, if you present good guys with an option that it's either keep your counsel, keep the secrets, or horrible things will befall the human race, most good guys will go along with the cover-up to preserve the human race, right?
 
 [02:35:04] Art Bell:  
 I would think so.
 
 [02:35:05] Richard C. Hoagland:  
-Yeah, and they're going to do it for the right reasons. But eventually, after 10, 20, 30 years, and nothing bad is happening, maybe some of these good guys get to the point where, hey, wait a minute, we were told this, and you know it's now decades later, and this hasn't happened. And I begin, we're I think we're beginning to see from a lot of sources, Greer and some of our sources and Bassett's activities and others that the cover up is falling apart from within. If that's true, then the next tier, the next level, the guys that thought the game was going one way, and are now beginning to find out it's going another way, they would want to get their own information. So you'd have this second tier of NASA that would basically want to go back and find out for themselves. Not going to trust us, right?
+Yeah, and they're going to do it for the right reasons. But eventually, after 10, 20, 30 years, and nothing bad is happening, maybe some of these good guys get to the point where, hey, wait a minute, we were told this, and you know it's now decades later, and this hasn't happened. And I begin, we're I think we're beginning to see from a lot of sources, Greer and some of our sources and Bassett's activities and others that the cover-up is falling apart from within. If that's true, then the next tier, the next level, the guys that thought the game was going one way, and are now beginning to find out it's going another way, they would want to get their own information. So you'd have this second tier of NASA that would basically want to go back and find out for themselves. Not going to trust us, right?
 
 [02:35:57] Art Bell:  
 Right.

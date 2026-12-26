@@ -80,7 +80,7 @@ So you don't question the fact of a cover-up? You believe that factions at least
 One young man asked me, he said, Leo, do you think there's a cover-up? And I said, yes, I think there's evidence for a cover-up at the ET level. I think there's evidence for cover-up at the governmental level. But I said, I know damn well there's cover-up at the personal level. And he looked at me kind of strangely because he just got to tell me, Leo, don't tell anybody about my sighting. So I said, if we don't talk about our personal sightings, then how can we expect people in governmental circles to talk about what they know. So I know a lot of people want it to come from the top down, but I think the push is from the bottom up. I think as we, as a humanity, become more and more aware, then we will almost automatically give encouragement to the authorities to release information.
 
 [00:11:36] Art Bell:  
-Academically, just toying with the idea for a moment, if there is a cover up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
+Academically, just toying with the idea for a moment, if there is a cover-up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
 
 [00:11:59] R. Leo Sprinkle:  
 I don't know myself, but people I trust, who are closer to the compartmentalization, claim that it's much more like a shadow government or much more like

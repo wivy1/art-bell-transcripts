@@ -760,7 +760,7 @@ So, but there it's just looking at flying and attacking without a human pilot on
 And who's the enemy? And who's not? I mean, yeah, I just see unintended consequences.
 
 [01:02:26] Kevin Warwick:  
-Well, yes, exactly. It may take some mistake, some problem, some situation where somebody is killed or a whole group of people are killed, where that was not the human intention, but it's clearly the machine's intention based on its own experience and so on that would raise people's awareness to it. But whether it would, because most likely there would be something of a cover up as to what has gone on. I doubt if we'd ever get to hear fully what the situation was.
+Well, yes, exactly. It may take some mistake, some problem, some situation where somebody is killed or a whole group of people are killed, where that was not the human intention, but it's clearly the machine's intention based on its own experience and so on that would raise people's awareness to it. But whether it would, because most likely there would be something of a cover-up as to what has gone on. I doubt if we'd ever get to hear fully what the situation was.
 
 [01:02:56] Art Bell:  
 Speaking of unintended consequences, there was a robot that I'm reading about in here, Roger the half marathon robot.

@@ -359,7 +359,7 @@ Well, let me start by answering that by saying I was going back to 1975. I was o
 What does that mean?
 
 [00:19:32] Bruce Wallace:  
-Well, part of a cover up. There was. You mentioned the com centers, the top secret com centers earlier. There were leaks here and there, and to cover those leaks up, at certain times, certain people would be eliminated, and they would use reactionary to do that. Like that's like a Marine Corps SWAT team. Like I was on, I was would be put on reactionary, and called out on a reactionary call or SWAT call, and in order to open fire, and they dress it up as a you know some kind of a disturbance on base. But basically, it's good Marines taking out bad Marines and bad Marines taking out good Marines, with the CIA mixed in for you know various reasons to control the flow of bogus and real top secret.
+Well, part of a cover-up. There was. You mentioned the com centers, the top secret com centers earlier. There were leaks here and there, and to cover those leaks up, at certain times, certain people would be eliminated, and they would use reactionary to do that. Like that's like a Marine Corps SWAT team. Like I was on, I was would be put on reactionary, and called out on a reactionary call or SWAT call, and in order to open fire, and they dress it up as a you know some kind of a disturbance on base. But basically, it's good Marines taking out bad Marines and bad Marines taking out good Marines, with the CIA mixed in for you know various reasons to control the flow of bogus and real top secret.
 
 [00:20:43] Art Bell:  
 A lot of people, a lot of people, you know, I'm getting email here. A lot of people think you're out of your mind, crazy.

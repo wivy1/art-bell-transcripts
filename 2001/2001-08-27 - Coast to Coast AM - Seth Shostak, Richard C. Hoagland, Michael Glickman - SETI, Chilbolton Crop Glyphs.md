@@ -448,7 +448,7 @@ Well, but, you know I'm intrigued that Art's audience almost to a person says th
 You know though this is the exact same reason that Seth says that a similar signal received at SETI could not be covered up because of all the networks and because of the internet and all the rest, right, Seth?
 
 [00:23:12] Seth Shostak:  
-That's correct. In fact, we have some proof of that because during a false alarm we had in 1997, we saw exactly what happens when we do get a signal, and the first thing that happens is that the New York Times starts calling you up. So there is no possibility of a cover up from a radio signal as well, and a radio signal has the advantage that you get a lot more information, and anybody anywhere in the world can receive it.
+That's correct. In fact, we have some proof of that because during a false alarm we had in 1997, we saw exactly what happens when we do get a signal, and the first thing that happens is that the New York Times starts calling you up. So there is no possibility of a cover-up from a radio signal as well, and a radio signal has the advantage that you get a lot more information, and anybody anywhere in the world can receive it.
 
 [00:23:34] Art Bell:  
 Well, now I didn't say I believe that, Seth. I just said that's what you say.

@@ -355,7 +355,7 @@ During the Siskel and Ebert, now it took a generation for 2001 to become that cl
 Well, yeah. When people first went to it, the critics said, "What the hell?" Many people to this very day are saying, "What the hell?" But they still watch it. It's a great movie.
 
 [00:20:14] Richard C. Hoagland:  
-Well, it's now like modern art, where if you don't understand it, you're with the in crowd. Therefore, you kind of go, go, yes, wonderful, great depth. Look, I think this film will become a classic if for no other reason. We know there's a face on Mars. We know there's a cover up. We know there's an alien ancient civilization with some connections, and this is the first major film dealing in the history of film with that reality. It cannot help but become a classic.
+Well, it's now like modern art, where if you don't understand it, you're with the in crowd. Therefore, you kind of go, go, yes, wonderful, great depth. Look, I think this film will become a classic if for no other reason. We know there's a face on Mars. We know there's a cover-up. We know there's an alien ancient civilization with some connections, and this is the first major film dealing in the history of film with that reality. It cannot help but become a classic.
 
 [00:20:40] Art Bell:  
 David, this other trailer in mind, do you think two endings have been written for this movie?

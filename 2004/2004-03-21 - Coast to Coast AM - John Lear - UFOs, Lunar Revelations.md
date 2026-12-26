@@ -2054,7 +2054,7 @@ I'm, I am, and I'm saying, heretically, perhaps, that, you know, it's as logical
 Yeah, well, I've got a question, and that is simply, John, what do you suspect about Venus that's contrary to what we've been told?
 
 [02:43:05] John Lear:  
-As I mentioned last time, I think it's a planet just like Earth. There's beings probably very similar to us, and we're just not supposed to know about it. There were several Navy research projects that went on in the late '50s that said that there was water vapor on the planet, and it looked like a you know that it could support life. That those were quickly shut up, and then you know the cover up went into place. That you know it was molten lava, and it had 90 bars of pressure, and they went to the point of going too far explaining there was nothing on Venus. I mean, you can just see some guys said, "Now I want you to come up with a program that nobody is ever going to think that there is you know life on Venus."
+As I mentioned last time, I think it's a planet just like Earth. There's beings probably very similar to us, and we're just not supposed to know about it. There were several Navy research projects that went on in the late '50s that said that there was water vapor on the planet, and it looked like a you know that it could support life. That those were quickly shut up, and then you know the cover-up went into place. That you know it was molten lava, and it had 90 bars of pressure, and they went to the point of going too far explaining there was nothing on Venus. I mean, you can just see some guys said, "Now I want you to come up with a program that nobody is ever going to think that there is you know life on Venus."
 
 [02:43:54] Art Bell:  
 Sure.

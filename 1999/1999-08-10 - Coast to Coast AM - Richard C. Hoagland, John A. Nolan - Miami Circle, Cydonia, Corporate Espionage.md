@@ -287,7 +287,7 @@ You gotta copy your faxes and a duplicate copy to Ted Koppel. Now, why Ted Koppe
 Okay.
 
 [00:14:47] Richard C. Hoagland:  
-We are pitching the Nightline staff to make Cydonia and Mars and the cover up and Malin's complicity in all of this one of their new shows. So you want to send a copy of your Goldin fax to Ted Koppel at Nightline, which is 202-222-7976.
+We are pitching the Nightline staff to make Cydonia and Mars and the cover-up and Malin's complicity in all of this one of their new shows. So you want to send a copy of your Goldin fax to Ted Koppel at Nightline, which is 202-222-7976.
 
 [00:15:08] Art Bell:  
 Okay,

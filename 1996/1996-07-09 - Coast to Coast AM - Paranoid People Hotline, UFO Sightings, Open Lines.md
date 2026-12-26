@@ -1684,7 +1684,7 @@ What if, say, the government or the military knows everything about the UFOs, yo
 Right. I mean, why would they tell him? He, I mean, that way, if he, if anybody asked him, they.
 
 [01:23:34] Art Bell:  
-Well, if you were the guy in charge of the cover up of all UFO information,
+Well, if you were the guy in charge of the cover-up of all UFO information,
 
 [01:23:38] Caller 24:  
 Right,

@@ -311,7 +311,7 @@ Yes, thank you very much, and indeed, all the world of ufology is at one place r
 Is it? Is it everything you expected it would be, Michael?
 
 [00:37:03] Michael Hesemann:  
-Actually, it is much more. And today, the press conference at 9 o'clock with Linda and Paul reported about it was amazing. I tell you, I was in the audience all the time, and I saw so many television crews from all over the world, including three different crews from Germany and journalists and whatever from every paper you can imagine. And if indeed nobody writes about it. If indeed the world only gets the images of you know the funny people with the funny hats, then there is a cover up, not from the government side, surely also from the government side, but also from the media who don't want to tell the people the truth about UFOs for whatever reason.
+Actually, it is much more. And today, the press conference at 9 o'clock with Linda and Paul reported about it was amazing. I tell you, I was in the audience all the time, and I saw so many television crews from all over the world, including three different crews from Germany and journalists and whatever from every paper you can imagine. And if indeed nobody writes about it. If indeed the world only gets the images of you know the funny people with the funny hats, then there is a cover-up, not from the government side, surely also from the government side, but also from the media who don't want to tell the people the truth about UFOs for whatever reason.
 
 [00:37:49] Art Bell:  
 So, in other words, you were impressed also then with the hard evidence presented.

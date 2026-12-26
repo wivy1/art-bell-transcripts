@@ -742,7 +742,7 @@ Well, who? I can't. I wouldn't lie because I couldn't keep up with my lies. I do
 I think that people don't want to believe this kind of thing, Elaine. I mean, it scares them. If they think it's real, it scares them, and maybe it should.
 
 [01:00:58] Elaine:  
-Well, it kind of bothers me that the I know that there's cameras and technology out there that can see these creatures walking around the forest at night. But there's there's no no one talks about it. It's never on the news. I hate to say this, but I think there's a cover up.
+Well, it kind of bothers me that the I know that there's cameras and technology out there that can see these creatures walking around the forest at night. But there's there's no no one talks about it. It's never on the news. I hate to say this, but I think there's a cover-up.
 
 [01:01:21] Art Bell:  
 Well, I guess that would be a thing to imagine, if you know, if the reality is happening to you, and it could be easily captured by, say, a camera crew or something, and
