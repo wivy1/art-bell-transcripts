@@ -802,7 +802,7 @@ All right. No, I understand. Actually, doing what you do has taken so much of a 
 Ah, I've never been able to do that. I have. I think I started publishing the newsletter. We haven't had a vacation. Our days are typically from 5 in the morning until about 12 at night.
 
 [01:56:49] Art Bell:  
-Oh, brother! All right, hold on right there. Gordon-Michael Scallion is my guest. To get a copy of this program, the one you're hearing now, you can call 1-800-917-4278. That's 1-800-917-4278. Twenty-four hours a day. We'll take a break and be right back. This is Coast to Coast AM.
+Oh, brother! All right, hold on right there. Gordon-Michael Scallion is my guest. To get a copy of this program, the one you're hearing now, you can call 1-800-917-4278. That's 1-800-917-4278. 24 hours a day. We'll take a break and be right back. This is Coast to Coast AM.
 
 See Gordon's map, and you can click on specific continents so that you can have your questions answered. If you have a computer, go to my website at `www.artbell.com`. Scroll down until you see our guest area. You'll see the name Gordon-Michael Scallion. There are several links there. Notes from the Cosmos, A Futurist's Insights into the World of Dream Prophecy and Intuition, `matrixinstitute.com`, and then a third link, `earthchanges.com`. Click on that, and you will get to the map. Back now to Gordon-Michael Scallion. Gordon?
 

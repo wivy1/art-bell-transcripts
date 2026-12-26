@@ -1427,7 +1427,7 @@ And again, this is a hypothesis, and I'm raising it because there could be peopl
 Right.
 
 [02:11:45] Richard C. Hoagland:  
-I want you to send the photographs to 122 Dodd, to the Enterprise Mission. Look up our website. Go into Art's website. It's 122 Dodd, Weehawken, New Jersey, 07087, or fax me at 201 two seven one one seven zero three, and as many people who can provide me independent confirmation that these symbols in fact identify the interesting Old Navy stores from just the run of the mill Old Navy stores, the better.
+I want you to send the photographs to 122 Dodd, to the Enterprise Mission. Look up our website. Go into Art's website. It's 122 Dodd, Weehawken, New Jersey, 07087, or fax me at 201-271-1703, and as many people who can provide me independent confirmation that these symbols in fact identify the interesting Old Navy stores from just the run of the mill Old Navy stores, the better.
 
 [02:12:22] Art Bell:  
 Ah, all right. Well, we'll see what happens. Now, Comet Hale-Bopp. Ah, there has been a great continuing argument about whether we have got a single large snowball, dirty snowball comet. That's what they call it. It's what Alan Hale called it on this program, or whether, as Tom Van Flandern suggested, several or even many orbiting objects that make up what we think is one object. Do I have that about right?

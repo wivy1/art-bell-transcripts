@@ -800,7 +800,7 @@ We've got most of the stragglers covered, but there's still some that are out th
 Right,
 
 [01:23:16] Edward A. Dames:  
-The delivery has gone from about 10 days to 30 days now, but that's not what we do. We have picked up most of the early orders, if and we are handling it. All I can say is that we're backed up to thirty days now. Module two is not it is in limited production at the end of October, early November, and that's only going to be mail on a first come first served basis. So the demand has been more than we ever expected, and we're doing the best that we can.
+The delivery has gone from about 10 days to 30 days now, but that's not what we do. We have picked up most of the early orders, if and we are handling it. All I can say is that we're backed up to 30 days now. Module two is not it is in limited production at the end of October, early November, and that's only going to be mail on a first come first served basis. So the demand has been more than we ever expected, and we're doing the best that we can.
 
 [01:23:51] Art Bell:  
 All right, and if they have not yet received their tape but ordered it, and they want to check on the status of their order, is there a number?

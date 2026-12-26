@@ -578,7 +578,7 @@ Yeah, I mean, I'm so long story short, I basically got busted red handed. So
 Okay, all right, so in you go. They sweat you, I'm sure, for your buddies' names and all that kind of stuff, and then eventually you have a court date, right?
 
 [00:41:19] Michael Marcum:  
-Yep. Ended up doing sixty days in jail and five years probation.
+Yep. Ended up doing 60 days in jail and five years probation.
 
 [00:41:24] Art Bell:  
 God, five years probation, and that brings another another thing to mind.

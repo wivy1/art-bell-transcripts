@@ -1110,7 +1110,7 @@ Good morning.
 Good morning.
 
 [02:23:13] Caller 28 (Chris):  
-Hey, I wanted to share with you guys a story that kind of spooked the bejesus out of me, but at the same time was kind of a relief. I used to be an over-the-road trucker, and I was cruising down I-40 in New Mexico, and I got flagged over on the CB from another trucker that there had been a rollover accident, and all the passengers in the vehicle had been ejected, and took a long time to get any kind of state patrol or flight for life medics or anything out there. But there was a young girl that had gone into shock, and I wrapped her up in a blanket and was holding her. And about an hour and fifteen minutes later, they finally got there and got the major triage taken care of, and-
+Hey, I wanted to share with you guys a story that kind of spooked the bejesus out of me, but at the same time was kind of a relief. I used to be an over-the-road trucker, and I was cruising down I-40 in New Mexico, and I got flagged over on the CB from another trucker that there had been a rollover accident, and all the passengers in the vehicle had been ejected, and took a long time to get any kind of state patrol or flight for life medics or anything out there. But there was a young girl that had gone into shock, and I wrapped her up in a blanket and was holding her. And about an hour and 15 minutes later, they finally got there and got the major triage taken care of, and-
 
 [02:24:01] Art Bell:  
 My God, that is a long time.

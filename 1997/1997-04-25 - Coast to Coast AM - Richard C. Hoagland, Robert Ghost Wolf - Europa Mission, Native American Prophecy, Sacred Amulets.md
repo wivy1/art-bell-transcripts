@@ -473,7 +473,7 @@ I am, of course, available.
 And what is the best way to contact you?
 
 [00:47:42] Richard C. Hoagland:  
-You can fax us at two zero one two seven one one seven zero three. We now have an enterprise email up on the web, which is enterprise at carol dot com. C a r r o l l. Obviously, through the web discussions, you know the conference area and enterprise, we can be reached. And if all else fails, I can call you.
+You can fax us at 201-271-1703. We now have an enterprise email up on the web, which is enterprise at carol dot com. C a r r o l l. Obviously, through the web discussions, you know the conference area and enterprise, we can be reached. And if all else fails, I can call you.
 
 [00:48:09] Art Bell:  
 Well, I've got my website will take them to many places, including your website as well at `www.artbell.com`. so you don't think, you really don't think that the reason they don't want to go is because they think or they know that life is there. In other words, you really think that this has more to do with an embarrassment quotient?
@@ -557,7 +557,7 @@ Reticent?
 Not at all. So give out your fax number once more if any media would like to talk to you.
 
 [00:51:38] Richard C. Hoagland:  
-Two zero one two seven one one seven zero three.
+201-271-1703.
 
 [00:51:43] Art Bell:  
 What do you think the chances are, Richard, very quickly, because we're about out of time, that we are going to be able through media pressure that we're going to be able to convince NASA to change their minds?
@@ -1322,7 +1322,7 @@ It's available now in manuscript form, and it will be available in a few weeks. 
 They're beautiful
 
 [03:08:15] Robert Ghost Wolf:  
-And thank you. And they can reach us through your site, or they can reach us at my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org. And there's two phone numbers they can call in on five zero nine six two three two four nine six.
+And thank you. And they can reach us through your site, or they can reach us at my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org. And there's two phone numbers they can call in on 509-623-2496.
 
 [03:08:38] Art Bell:  
 Wait a minute. Five zero nine.
@@ -1334,13 +1334,13 @@ Five zero nine six two three two four nine six.
 Right.
 
 [03:08:44] Robert Ghost Wolf:  
-Or five zero nine four six five one six zero six.
+Or 509-465-1606.
 
 [03:08:49] Art Bell:  
 Again.
 
 [03:08:50] Robert Ghost Wolf:  
-Five zero nine four six five one six zero six. They can get. They can order the manuscript through there. They can find out some detailed information on the amulets and the petroglyphs that go with the amulets, and they can also find out about some of the wilderness excursions that I'm going to be taking people to these ancient sites, so they can experience it themselves.
+509-465-1606. They can get. They can order the manuscript through there. They can find out some detailed information on the amulets and the petroglyphs that go with the amulets, and they can also find out about some of the wilderness excursions that I'm going to be taking people to these ancient sites, so they can experience it themselves.
 
 [03:09:13] Art Bell:  
 All right, let's go to the phones. On the first-time caller line, you're on the air with Robert Ghost Wolf. Hello.
@@ -1920,7 +1920,7 @@ Yes.
 All right. We have a full bank of lines. I would like to give you an opportunity, though, to once again give out the numbers, so people can get this incredible manuscript called Last Cry. It's going to be out eventually in paperback, but trust me, folks, the quality of Last Cry is what you really want. How do they get that?
 
 [04:06:24] Robert Ghost Wolf:  
-Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Times*, and they can get it through my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org, or they can call five zero nine six two three two four nine six.
+Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Times*, and they can get it through my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org, or they can call 509-623-2496.
 
 [04:06:45] Art Bell:  
 Do it again.
@@ -2168,7 +2168,7 @@ And how do we go about getting that?
 All right, one more time. Here we go.
 
 [04:19:47] Robert Ghost Wolf:  
-Okay, they can contact us at the website, which is www. Wolf Lodge, one word, dot org, O-R-G, www.wolflodge.org. They can call five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six. Five zero nine four six five one six zero six. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
+Okay, they can contact us at the website, which is www. Wolf Lodge, one word, dot org, O-R-G, www.wolflodge.org. They can call 509-623-2496. That's 509-623-2496, or 509-465-1606. 509-465-1606. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
 
 [04:20:20] Art Bell:  
 All right. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
@@ -2578,7 +2578,7 @@ Well, I have quite a few in my book, but let's try. But basically, you know, jus
 All right, we are coming to the end of the program. So Robert, one more time, give us clearly the numbers, the two numbers where people can get Last Cry.
 
 [04:51:23] Robert Ghost Wolf:  
-If they're interested in getting the Native American prophecies, they can get us at www.wolflodge.org. That's www.wolflodge.org, or they can call us at five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six five zero nine four six five one six zero six, and they'll answer the phone. Magical intricacies because they handle all of the orders for me.
+If they're interested in getting the Native American prophecies, they can get us at www.wolflodge.org. That's www.wolflodge.org, or they can call us at 509-623-2496. That's 509-623-2496, or 509-465-1606 509-465-1606, and they'll answer the phone. Magical intricacies because they handle all of the orders for me.
 
 [04:51:55] Art Bell:  
 All right, my friend. It has been a great pleasure once again, and it is not goodbye, but until we do it next.

@@ -2167,7 +2167,7 @@ I
 All right. I hope that lady will send it. I just thought I would pass it on to you.
 
 [02:42:37] Richard C. Hoagland:  
-Please fax it or email it. Our email is enterprise at carol dot com. Our fax number is two zero one two seven one one seven zero three, and I would love to know the details and to publish this.
+Please fax it or email it. Our email is enterprise at carol dot com. Our fax number is 201-271-1703, and I would love to know the details and to publish this.
 
 [02:42:51] Art Bell:  
 All right,

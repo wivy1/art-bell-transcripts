@@ -1247,7 +1247,7 @@ Good night. Thank you for letting us talk.
 Right, stay right there, Lyn.
 
 [02:12:22] Art Bell:  
-Good morning. My guest is Lyn Buchanan, and now we are going to open the phone lines. If you have questions, come now. East of the Rockies, one eight hundred eight two five five zero three three. First time callers, area code seven zero two seven two seven one two two two. Lyn Buchanan and you, coming up. Well, all right, here we go. This is your opportunity. My guest is Lyn Buchanan. We have had Lyn, Joe McMoneagle, and Paul Smith with us for the previous three hours. And Lyn caught a little bit of a nap. I hope enough of a nap to make it through the next hour. How are you doing out there, Lyn?
+Good morning. My guest is Lyn Buchanan, and now we are going to open the phone lines. If you have questions, come now. East of the Rockies, 1-800-825-5033. First time callers, area code 702-727-1222. Lyn Buchanan and you, coming up. Well, all right, here we go. This is your opportunity. My guest is Lyn Buchanan. We have had Lyn, Joe McMoneagle, and Paul Smith with us for the previous three hours. And Lyn caught a little bit of a nap. I hope enough of a nap to make it through the next hour. How are you doing out there, Lyn?
 
 [02:13:06] Lyn Buchanan:  
 Oh, I have enough coffee in me to go for a week now.
@@ -1934,7 +1934,7 @@ I, I really would like to believe that will occur. But when I look at today's so
 it's scary.
 
 [02:50:41] Art Bell:  
-I don't know, Lyn. All right, hold on, Lyn. We'll be right back to you. My guest is Lyn Buchanan, and this is probably the definitive program on remote viewing that I suspect has been done. He'll be back. Next hour, if you want a copy of this program, please dial beginning now one eight hundred nine one seven four two seven eight. We'll be right back.
+I don't know, Lyn. All right, hold on, Lyn. We'll be right back to you. My guest is Lyn Buchanan, and this is probably the definitive program on remote viewing that I suspect has been done. He'll be back. Next hour, if you want a copy of this program, please dial beginning now 1-800-917-4278. We'll be right back.
 
 [02:52:41] Art Bell:  
 Good morning, everybody. My guest is Lyn Buchanan. In the last hours, Joe McMoneagle and Paul Smith were here. All three involved in Project Stargate, the military's remote viewing project. If you would like a copy of this program, please, please, please, please make note of the number that'll get it to you.

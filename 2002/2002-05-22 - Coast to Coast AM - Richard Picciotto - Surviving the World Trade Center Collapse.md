@@ -791,7 +791,7 @@ Yeah, well, at this point, we just kind of froze. It was just such a powerful, d
 Yeah.
 
 [01:08:52] Richard Picciotto:  
-It took 10 seconds for that. 10 seconds for the South Tower to collapse. So this tremendous noise is going on, and ten seconds later, there's a deathly silence. When that building did collapse, it wiped out our command post. It wiped out our communication truck. A lot of communications were bad to begin with, but now they were just about non-existent.
+It took 10 seconds for that. 10 seconds for the South Tower to collapse. So this tremendous noise is going on, and 10 seconds later, there's a deathly silence. When that building did collapse, it wiped out our command post. It wiped out our communication truck. A lot of communications were bad to begin with, but now they were just about non-existent.
 
 [01:09:20] Art Bell:  
 So you mean you weren't getting information about what just happened?

@@ -1229,7 +1229,7 @@ Our address is P. O. Box seven one zero nine three, and that's Los Angeles, Cali
 All right. Any phone numbers?
 
 [02:07:08] Chris Conrad:  
-Yes, we have a phone number which is the area code three one zero two eight eight four one five two.
+Yes, we have a phone number which is the area code 310-288-4152.
 
 [02:07:18] Art Bell:  
 And when is that manned?

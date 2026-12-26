@@ -2090,7 +2090,7 @@ Mobile number. That's the old ways. Now, you know, people are usually using frau
 Right,
 
 [02:22:35] Kevin Mitnick:  
-So they go on the you know they go to `verizon.com` or whatever it is, and they get a fraudulent card, and they you know, and then they add a hundred minutes to a phone that they bought at 7-Eleven or whatever.
+So they go on the you know they go to `verizon.com` or whatever it is, and they get a fraudulent card, and they you know, and then they add 100 minutes to a phone that they bought at 7-Eleven or whatever.
 
 [02:22:45] Art Bell:  
 This is such a war, right?

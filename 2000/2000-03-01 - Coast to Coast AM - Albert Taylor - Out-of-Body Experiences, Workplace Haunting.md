@@ -1204,7 +1204,7 @@ Exactly.
 And so I can only imagine what it looks like from say one hundred and twenty thousand.
 
 [01:12:30] Albert Taylor:  
-I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and forty five minutes.
+I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and 45 minutes.
 
 [01:12:50] Art Bell:  
 I think, yeah, I think I heard that.

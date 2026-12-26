@@ -986,6 +986,6 @@ Well, thank you very much, Art. I enjoyed it tremendously.
 [01:44:23] Art Bell:  
 Good night.
 
-All right. If you would like a copy of this program or any Dreamland program, or you would like to subscribe to our newsletter, the Art Bell After Dark newsletter, the number to call is 1-800-917-4278. That's 1-800-917-4278. Twenty four hours a day. Or don't forget our bulletin board system. Lots of new stuff up there this weekend. Just put up there this weekend. Area code 702-727-1709.
+All right. If you would like a copy of this program or any Dreamland program, or you would like to subscribe to our newsletter, the Art Bell After Dark newsletter, the number to call is 1-800-917-4278. That's 1-800-917-4278. 24 hours a day. Or don't forget our bulletin board system. Lots of new stuff up there this weekend. Just put up there this weekend. Area code 702-727-1709.
 
 Well, it's been another good one. Thank you all, and from the high desert, good night.

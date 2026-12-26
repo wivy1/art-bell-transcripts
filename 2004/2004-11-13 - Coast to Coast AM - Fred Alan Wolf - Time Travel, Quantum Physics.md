@@ -742,7 +742,7 @@ And you could be in there for 10 minutes and come out ten years younger. And peo
 They would only be 10 minutes older?
 
 [01:16:17] Fred Alan Wolf:  
-If you were in for ten minutes, and during that ten minutes you went back in time 10 years.
+If you were in for 10 minutes, and during that 10 minutes you went back in time 10 years.
 
 [01:16:21] Art Bell:  
 Wait, wait, wait! I do have to grasp this. You go back 10 years.

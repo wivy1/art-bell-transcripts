@@ -929,7 +929,7 @@ Oh, absolutely. It could make you absolutely go blind. Or it could ruin your equ
 All right, John. Listen, we're out of time. I've got to run, John. But thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at the very least, you've got some incredible videotapes, you two. How do we? How do people get them? I want to give you a chance to promo those tapes. How do they get them?
 
 [01:25:09] Lee Elders:  
-Okay, it's very simple, Art. We have a direct toll free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is one eight eight eight eight one four six four nine four.
+Okay, it's very simple, Art. We have a direct toll free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is 1-888-814-6494.
 
 [01:25:29] Art Bell:  
 Is it a 24-hour number?
@@ -938,7 +938,7 @@ Is it a 24-hour number?
 Yes, it is.
 
 [01:25:31] Art Bell:  
-All right, that's one eight eight eight, eight one four six four nine four, and you have three tapes, right?
+All right, that's 1-888-814-6494, and you have three tapes, right?
 
 [01:25:40] Lee Elders:  
 We have a what we call the Mexico trilogy. The first tape was produced in ’92 and it covers through ’94 the activity. Then we thought it was all over with. Then the second wave started, and that led to the second video, which is called Masters of the Stars, and that wave lasted two years. And then we started the third tape, which is Voyagers, which we were talking about the other night with you.
@@ -962,7 +962,7 @@ All right, it's going to be hard for people to choose. If you were to say right 
 I would say Voyagers of the Sixth Sun. That's their newest, that has the best footage to date, and it gives the story of the pilots and the collision that took place. Really. The air traffic controllers, they're on camera, they're backlit, but they talk about what's happening over their skies, what they're tracking on radar.
 
 [01:26:45] Art Bell:  
-All right, so there you have it, folks, and that number again is one eight eight eight eight one four six four nine four. Voyagers of the Sixth Sun would be the recommended tape. Let's take a few calls with the remaining time. West of the Rockies, you're on the air with Lee and Brit Elders. Hi.
+All right, so there you have it, folks, and that number again is 1-888-814-6494. Voyagers of the Sixth Sun would be the recommended tape. Let's take a few calls with the remaining time. West of the Rockies, you're on the air with Lee and Brit Elders. Hi.
 
 [01:27:06] Caller 1:  
 Hi.
@@ -1331,7 +1331,7 @@ And there are a lot of people who say, well, there's got to be something beyond 
 Oh, very much so. I think there's a clandestine organization, perhaps military, perhaps career-type personnel, who control this flow of information and control the hard evidence that the government does have, I believe they have hard evidence. The thing that's frustrating to us and other investigators like us is we don't have that data pool to pull from. And I think we could help them. I know they could help us.
 
 [01:44:32] Art Bell:  
-All right, listen, you two, we're out of time. I really want to thank you both for being here tonight again to order their videotape. One eight eight eight eight one four six four nine four. We will have you on. To the lines. Anything goes. Anything you want to talk about? Fair game. West of the Rockies, you're on the air. Hi.
+All right, listen, you two, we're out of time. I really want to thank you both for being here tonight again to order their videotape. 1-888-814-6494. We will have you on. To the lines. Anything goes. Anything you want to talk about? Fair game. West of the Rockies, you're on the air. Hi.
 
 [01:44:50] Caller 8:  
 Hi, Art.

@@ -3459,7 +3459,7 @@ She was. I I didn't know it either. I've known her all these years, and two week
 I did not know that.
 
 [02:59:42] Art Bell:  
-And I'm pressuring her to send a photograph of when she was Miss Idaho, and she's stalling. She's stalling. Yeah, that's right. So everybody should fax Linda Moulton Howe at area code two one five four nine one nine eight four two, and tell her to turn that photograph over.
+And I'm pressuring her to send a photograph of when she was Miss Idaho, and she's stalling. She's stalling. Yeah, that's right. So everybody should fax Linda Moulton Howe at area code 215-491-9842, and tell her to turn that photograph over.
 
 [03:00:07] Caller 72 (Matt):  
 Well, have you seen the new Miss Idaho?

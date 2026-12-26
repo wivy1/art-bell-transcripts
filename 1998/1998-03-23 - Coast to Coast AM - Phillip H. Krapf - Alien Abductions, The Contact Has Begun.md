@@ -191,7 +191,7 @@ So those would have been some very tough decisions indeed to make, and you would
 No, I don't. I don't think so. I really couldn't put myself in his place.
 
 [00:24:48] Art Bell:  
-All right, having done what the first twenty-five minutes or something with you in this interview, do you think the audience has even a hint of where we're going with this interview?
+All right, having done what the first 25 minutes or something with you in this interview, do you think the audience has even a hint of where we're going with this interview?
 
 [00:25:04] Phillip H. Krapf:  
 I don't know. I'm not even sure I know.

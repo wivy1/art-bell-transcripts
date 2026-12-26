@@ -278,7 +278,7 @@ Yeah, it's about two minutes. It's done with a not professional equipment, but y
 Play it.
 
 [00:26:13] Caller 5 (Mike):  
-It runs two minutes and seventeen seconds.
+It runs two minutes and 17 seconds.
 
 [00:26:15] Art Bell:  
 This is not a commercial tape, is it?

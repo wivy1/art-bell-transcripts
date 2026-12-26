@@ -1621,7 +1621,7 @@ Yes, sir. Yes, sir.
 Very impressive. And
 
 [02:05:42] Caller 17:  
-That and that particular crop circle has actually been notorious on the website for being one of the more complicated ones. There was an actual alien script that came up twenty days after that initial radar dish crop circle showed up, and then after the radar dish showed up on June 2nd, 2009, this mysterious script showed up shortly after. And I was really hoping to hear how he had interpreted that script, but that's all you know, water under the bridge in that case. But anyway, you did bring up you know Ellie Arroway coming together with a third dimensional construct from the message that she received, and I've put a lot of thought into.
+That and that particular crop circle has actually been notorious on the website for being one of the more complicated ones. There was an actual alien script that came up 20 days after that initial radar dish crop circle showed up, and then after the radar dish showed up on June 2nd, 2009, this mysterious script showed up shortly after. And I was really hoping to hear how he had interpreted that script, but that's all you know, water under the bridge in that case. But anyway, you did bring up you know Ellie Arroway coming together with a third dimensional construct from the message that she received, and I've put a lot of thought into.
 
 [02:06:31] Art Bell:  
 Oh, into what? You're gone. It's too bad. Just gone.

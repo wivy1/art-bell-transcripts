@@ -910,7 +910,7 @@ Well, it could alienate some listeners because you know some people think we've 
 Yes, but it does amount to a full belief system.
 
 [02:23:17] Maurice Cotterell:  
-Oh, it certainly is a full belief system. And just going back to the caller, it does bring tears to your eyes. When I decoded the picture of Lord Pacal on the tomb lid at Palenque, after working for 12 months, ten hours a day, seven days a week, I came out with the first picture of the man in the tomb himself. That brought tears to my eyes, and I'm telling you, I felt completely insignificant in the universe when I realised the intelligence that lay before me. Sure. So once you grasp this knowledge, you are overwhelmed, not frightened. Certainly not frightened. Some people are frightened; they turn and walk away. Some people burst into tears when I give my lectures and show them the pictures.
+Oh, it certainly is a full belief system. And just going back to the caller, it does bring tears to your eyes. When I decoded the picture of Lord Pacal on the tomb lid at Palenque, after working for 12 months, 10 hours a day, seven days a week, I came out with the first picture of the man in the tomb himself. That brought tears to my eyes, and I'm telling you, I felt completely insignificant in the universe when I realised the intelligence that lay before me. Sure. So once you grasp this knowledge, you are overwhelmed, not frightened. Certainly not frightened. Some people are frightened; they turn and walk away. Some people burst into tears when I give my lectures and show them the pictures.
 
 [02:23:56] Art Bell:  
 And Maurice, some people would get very angry.

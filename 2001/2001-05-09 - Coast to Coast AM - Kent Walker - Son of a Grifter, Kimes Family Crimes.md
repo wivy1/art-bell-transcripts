@@ -1181,7 +1181,7 @@ A Court TV reporter by the name of Maria Zone was interviewing him for a documen
 And he grabbed her.
 
 [01:31:16] Kent Walker:  
-He grabbed her and held a Paper Mate pen to her throat for four hours and twenty minutes.
+He grabbed her and held a Paper Mate pen to her throat for four hours and 20 minutes.
 
 [01:31:22] Art Bell:  
 Oh my God.

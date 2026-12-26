@@ -5,7 +5,7 @@
 **Topics:** Phoenix Lights, Witness recording  
 
 [00:00:00] Art Bell:  
-It's about three minutes and ten seconds. It comes out of Luke Air Force Base within hours of the event over Phoenix. Here we go.
+It's about three minutes and 10 seconds. It comes out of Luke Air Force Base within hours of the event over Phoenix. Here we go.
 
 [00:00:08] Peter Davenport (recording):  
 Let me start the tape and I'll put a time mark on. For the record, it's 03:20 hours on Friday, the 14th of March, 97. I'm talking with a gentleman who's just calling from Phoenix. Okay, sir, go ahead.

@@ -1211,7 +1211,7 @@ A year ago?
 No, no, no, no. About three months ago.
 
 [02:15:28] Caller 12:  
-Boy, I tell you, I heard him on C-SPAN tonight. I went down to check it. I copy a lot of stuff on C-SPAN, and I'm telling you, he was just absolutely marvelous. An hour and fifteen minutes answering questions, and not a single one did he falter on. He really is the only man in my mind.
+Boy, I tell you, I heard him on C-SPAN tonight. I went down to check it. I copy a lot of stuff on C-SPAN, and I'm telling you, he was just absolutely marvelous. An hour and 15 minutes answering questions, and not a single one did he falter on. He really is the only man in my mind.
 
 [02:15:47] Art Bell:  
 I hit him with all

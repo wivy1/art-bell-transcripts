@@ -2618,7 +2618,7 @@ I watched my mom. She had an old retired leader dog, and I watched that happen o
 Yeah.
 
 [02:57:51] Caller 18 (Kay):  
-About ten minutes or so before she'd come home, that dog knew she was coming home. It was just strange, and people said, "Oh, come on, you're nuts! No way!" I mean, it was it was weird.
+About 10 minutes or so before she'd come home, that dog knew she was coming home. It was just strange, and people said, "Oh, come on, you're nuts! No way!" I mean, it was it was weird.
 
 [02:58:01] Art Bell:  
 Well, maybe if they can read our minds, That's why they're beginning to attack.

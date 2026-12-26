@@ -1840,7 +1840,7 @@ And then the last thing, I'm a computer geek, and I actually used. You remember 
 Oh yes.
 
 [01:44:31] Caller 21 (Michael):  
-I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to forty five milliseconds, so I just had to dial and dial, and it finally got through to you. It took me 34 minutes.
+I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to 45 milliseconds, so I just had to dial and dial, and it finally got through to you. It took me 34 minutes.
 
 [01:44:42] Art Bell:  
 All right. I appreciate your.

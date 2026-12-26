@@ -2499,7 +2499,7 @@ Yes. Yes. This is Carl. Carl up in Palmer, Alaska, next door to Wasilla, where t
 You're close to it, then.
 
 [02:51:29] Caller 39 (Carl):  
-I just drove through it an hour and forty five minutes ago. Through it, not past it.
+I just drove through it an hour and 45 minutes ago. Through it, not past it.
 
 [02:51:33] Art Bell:  
 What can you tell us?

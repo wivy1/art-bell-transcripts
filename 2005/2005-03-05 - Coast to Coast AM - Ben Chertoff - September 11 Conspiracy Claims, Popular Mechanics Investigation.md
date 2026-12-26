@@ -64,7 +64,7 @@ I just have a question about the molten steel.
 Oh well, go. You're a little early. I mean, the guy to really answer this is about to be on the air. But what is your question?
 
 [00:40:56] Caller 1:  
-Well, the pools of molten steel were burning 70 feet below the street level for about a hundred days after 9/11, and jet fuel burns off within a couple of minutes, and so that's why we saw the black plumes of smoke rising because it was the fires were starving. My question is, if it takes 5,182 degrees Fahrenheit to make steel into a liquid molten state, then I would like to know how these how hydrocarbon fires, which can't burn in an oxygen-starved environment, as these underground fires did, how this could have happened. How does he explain the pools of molten steel burning 70 feet below street level?
+Well, the pools of molten steel were burning 70 feet below the street level for about 100 days after 9/11, and jet fuel burns off within a couple of minutes, and so that's why we saw the black plumes of smoke rising because it was the fires were starving. My question is, if it takes 5,182 degrees Fahrenheit to make steel into a liquid molten state, then I would like to know how these how hydrocarbon fires, which can't burn in an oxygen-starved environment, as these underground fires did, how this could have happened. How does he explain the pools of molten steel burning 70 feet below street level?
 
 [00:41:38] Art Bell:  
 All right, I can assure you, we're going to get to all of that. We are going to get to all of that. We're going to talk about the temperature that steel will begin to melt at, and more importantly, we're going to talk about the temperature at which steel will begin to weaken.

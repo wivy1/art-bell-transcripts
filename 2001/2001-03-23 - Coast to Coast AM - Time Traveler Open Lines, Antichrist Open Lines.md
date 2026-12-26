@@ -2131,7 +2131,7 @@ And I could not figure out what happened. And by the way, at one point I asked m
 Yes.
 
 [01:41:51] Caller 15:  
-And he told me a time that was approximately an hour and twenty minutes later than it should have been.
+And he told me a time that was approximately an hour and 20 minutes later than it should have been.
 
 [01:41:56] Art Bell:  
 So in other words, there's a- there's time that just-

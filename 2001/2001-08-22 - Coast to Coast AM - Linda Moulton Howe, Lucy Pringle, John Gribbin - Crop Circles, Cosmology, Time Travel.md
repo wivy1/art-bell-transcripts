@@ -127,7 +127,7 @@ Linda. Yes, he will. And Lucy, what did the farmer Ron Reed say to you about bei
 Oh no, no, no. He's absolutely denied that, and he's also denied that to Polly Carson.
 
 [00:19:20] Art Bell:  
-Well, CNN was saying, you two, that in order for a man to have made this, they would have had to make one circle every thirty seconds or something like that, which obviously is totally, completely impossible.
+Well, CNN was saying, you two, that in order for a man to have made this, they would have had to make one circle every 30 seconds or something like that, which obviously is totally, completely impossible.
 
 [00:19:32] Lucy Pringle:  
 Absolutely correct. Yes.

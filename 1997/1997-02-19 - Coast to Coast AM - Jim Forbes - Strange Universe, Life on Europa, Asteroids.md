@@ -2443,7 +2443,7 @@ No, not of tanks. No.
 Okay, and I enjoyed your two shows while you were off there. But I'm glad you're back, and it's a pleasure to hear you. You're just about through with your show this evening, too.
 
 [02:34:05] Art Bell:  
-Well, I've got actually another hour and ten minutes to go.
+Well, I've got actually another hour and 10 minutes to go.
 
 [02:34:08] Caller 29 (John):  
 Well, I'm gonna have to probably I'm picking you up from Kansas City. I'm in Houston.

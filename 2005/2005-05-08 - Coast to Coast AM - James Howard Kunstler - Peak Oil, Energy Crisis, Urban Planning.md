@@ -1116,7 +1116,7 @@ Well, first of all, you're going to have severe problems with water. You're alre
 That's quite right.
 
 [01:53:48] James Howard Kunstler:  
-And they're only going to be exacerbated by the problems that you have with petroleum and natural gas. It's hard to you know, people think about, you know, cheap air conditioning in Phoenix. Phoenix is virtually unlivable without some kind of air conditioning relief. You get a hundred days a year with three digit temperatures.
+And they're only going to be exacerbated by the problems that you have with petroleum and natural gas. It's hard to you know, people think about, you know, cheap air conditioning in Phoenix. Phoenix is virtually unlivable without some kind of air conditioning relief. You get 100 days a year with three digit temperatures.
 
 [01:54:17] Art Bell:  
 Correct.

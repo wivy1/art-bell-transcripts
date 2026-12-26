@@ -793,7 +793,7 @@ Yes, we actually moved. We remote viewed this particular heavenly body, and it m
 Now I know that timelines are the most difficult thing with remote viewing, but any chance of any guess at a timeline on this one?
 
 [01:15:45] Ed Dames:  
-No, Art. We can't do it. It's just too difficult for us. Mind is outside of time. We can describe the event, but we'd have to sit down with archaeologists or geologists and together in tandem. And we as observers would have to be interrogated by these people. They could ask us, for instance, could you describe what was going on here or there at the time? We could turn our attention to that, and forty-five minutes later-that's how long it takes to do it-to technically remote view a target. We could describe the answer to their question, and they might be able to deduce what window, what time frame, what aperture in time, particular event.
+No, Art. We can't do it. It's just too difficult for us. Mind is outside of time. We can describe the event, but we'd have to sit down with archaeologists or geologists and together in tandem. And we as observers would have to be interrogated by these people. They could ask us, for instance, could you describe what was going on here or there at the time? We could turn our attention to that, and 45 minutes later-that's how long it takes to do it-to technically remote view a target. We could describe the answer to their question, and they might be able to deduce what window, what time frame, what aperture in time, particular event.
 
 [01:16:23] Art Bell:  
 If you talk to a geologist, they will say at twenty-two hundred feet, you're talking about millions and millions of years. Disagree, aren't? Last, well, they say the last ice age accounted for about a 300 feet difference.

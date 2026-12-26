@@ -172,7 +172,7 @@ Well, okay, there are more people, I suppose, looking into the sky for one reaso
 You sure got it. Yeah. Well, sounds like you're going to have an American child. It can be born in America, huh?
 
 [00:26:18] Art Bell:  
-Well, and there are certain advantages to that. Now, my child, whether it would be born here or in the Philippines, would be American by virtue of the fact that I'm the father. However, however, if it's born in the Philippines, you've then got to go to the embassy. After you get a birth certificate, then you've got to apply for a passport. It's a long, complicated, difficult thing to do. Whereas, if the baby is born here in the U.S., you get a birth certificate right away. You carry it. You send a copy of it in, and ten days later, you've got a passport.
+Well, and there are certain advantages to that. Now, my child, whether it would be born here or in the Philippines, would be American by virtue of the fact that I'm the father. However, however, if it's born in the Philippines, you've then got to go to the embassy. After you get a birth certificate, then you've got to apply for a passport. It's a long, complicated, difficult thing to do. Whereas, if the baby is born here in the U.S., you get a birth certificate right away. You carry it. You send a copy of it in, and 10 days later, you've got a passport.
 
 [00:26:56] Caller 6 (David):  
 That's great. Plus, your wife is a citizen too. Immediately, pretty much like millions of Mexicans.

@@ -644,7 +644,7 @@ Seven six two. Seven two. three, three.
 Is that a 24 hour number?
 
 [01:02:17] Alexander Jason:  
-Yeah, that's eight hundred seven six two seven two three three. And these are used by police departments around the world.
+Yeah, that's 800-762-7233. And these are used by police departments around the world.
 
 [01:02:25] Art Bell:  
 Oh, they are.
@@ -1396,7 +1396,7 @@ Right
 Seven six two seven two three three eight hundred seven six two seven two three three, and that's the *Deadly Weapons* tape I described. I made that about 10 years ago. Still being used all over the world. Then deadly effects, wound ballistics. Subtitle is what bullets do to bodies. This is a very technical, dry exposition and explanation of what bullets do. Is a lot of gory or graphic footage for people. If you're not, if you don't like that sort of thing, you shouldn't look at it. These are used in medical schools and for police training. Just done from a scientific point of view and with a lot of anatomical drawings. And there's a surgeon in there who's the world's expert on this. And then they have deadly force, firearms, self-defense, and the law, which is what you should know if you're going to have a gun for self-defense about when you can use it and when you can't.
 
 [02:00:09] Alexander Jason:  
-And there I have another tape I just mentioned because we have so many law enforcement listeners. We have another tape that we don't generally market, but it's called forensic firearms evidence, and that is for police departments. It's a whole training course. The tapes I mentioned cost $29.95. The other one, this forensic firearms evidence, costs $295. It's a training course with two tapes and a book and an exam. A lot of police departments use that for training in terms of how to utilize evidence from shooting incidents for forensic use, to what to look for, how to preserve the, how to collect the evidence, how to recognize it, how to preserve it, and how to use it in court, and that's been real popular. It's very important thing in what I do with using this type of evidence. So those tapes are available. I'll tell you again, you can call any time eight hundred seven six two seven two three three.
+And there I have another tape I just mentioned because we have so many law enforcement listeners. We have another tape that we don't generally market, but it's called forensic firearms evidence, and that is for police departments. It's a whole training course. The tapes I mentioned cost $29.95. The other one, this forensic firearms evidence, costs $295. It's a training course with two tapes and a book and an exam. A lot of police departments use that for training in terms of how to utilize evidence from shooting incidents for forensic use, to what to look for, how to preserve the, how to collect the evidence, how to recognize it, how to preserve it, and how to use it in court, and that's been real popular. It's very important thing in what I do with using this type of evidence. So those tapes are available. I'll tell you again, you can call any time 800-762-7233.
 
 [02:01:02] Art Bell:  
 Good. Here's somebody who is a martial arts teacher, and he asks what he has to do before he gets involved physically with somebody. In other words, is it true we've always heard that your hands are deadly weapons when you're trained as a martial artist?
@@ -1778,7 +1778,7 @@ So
 Right.
 
 [02:22:58] Alexander Jason:  
-Just if you want to buy a tape, it's the eight hundred seven six two seven two three three eight hundred seven six two seven two three three. And you can call. They'll give you the address if you want to send in for a check, or if you want more information or something, they'll help you there.
+Just if you want to buy a tape, it's the 800-762-7233 800-762-7233. And you can call. They'll give you the address if you want to send in for a check, or if you want more information or something, they'll help you there.
 
 [02:23:13] Art Bell:  
 Yeah, they're probably asking the poor operators about specific situations, and they're probably going, "I'm sorry, I couldn't begin to advise you." That's right.
@@ -2145,7 +2145,7 @@ Reasonable person, exactly the reasonable test, test of reasonableness. Would an
 All right, listen, my friend. We are out of time. You have videotapes there. I guess world renowned because I'm hearing so much about them. If people want them,
 
 [02:46:08] Alexander Jason:  
-There is they can call eight hundred seven six two seven two three three. Eight hundred seven six two seven two three three, and I'll send you information about them, and you can buy them with a credit card or whatever.
+There is they can call 800-762-7233. 800-762-7233, and I'll send you information about them, and you can buy them with a credit card or whatever.
 
 [02:46:20] Art Bell:  
 Well, it has been a very illuminating night, say the least, and I appreciate you being here, Alex.

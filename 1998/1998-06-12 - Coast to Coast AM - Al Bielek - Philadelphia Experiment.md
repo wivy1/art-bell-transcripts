@@ -2072,7 +2072,7 @@ I find this one to be alarming. Again, everything we report at this stage is ten
 Right.
 
 [02:18:21] Peter Davenport:  
-We may find out certain facts that may change our opinion in the future. But what our listeners are hearing tonight is our best guesstimate of what happened just about twelve nights ago over the state of Washington. I'd like to play one or two more cuts here that will give our listeners a little deeper understanding of what was seen further to the south, and it underscores just how anomalous this object and this event apparently were. We had several reports in rapid sequence, making this case what we refer to as a self-corroborating case.
+We may find out certain facts that may change our opinion in the future. But what our listeners are hearing tonight is our best guesstimate of what happened just about 12 nights ago over the state of Washington. I'd like to play one or two more cuts here that will give our listeners a little deeper understanding of what was seen further to the south, and it underscores just how anomalous this object and this event apparently were. We had several reports in rapid sequence, making this case what we refer to as a self-corroborating case.
 
 [02:19:00] Art Bell:  
 Sure.

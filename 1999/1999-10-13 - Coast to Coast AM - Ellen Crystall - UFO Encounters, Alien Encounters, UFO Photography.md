@@ -2829,7 +2829,7 @@ Well, and that's the case because there are a whole load of different shapes, an
 Zero to light speed in less than sixty.
 
 [03:30:52] Ellen Crystall:  
-Yeah, less than sixty milliseconds.
+Yeah, less than 60 milliseconds.
 
 [03:30:55] Art Bell:  
 West of the Rockies, you're on the air with Dr. Ellen Crystall. Hi. Hello.

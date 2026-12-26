@@ -2293,7 +2293,7 @@ Hi, Art. Bill from Youngstown, Ohio.
 Hi, Bill.
 
 [02:39:59] Caller 36 (Bill):  
-You went off the air here about an hour and fifteen minutes ago, and I only caught the last half hour. And did I hear you correctly to say that Richard Hoagland won't be covered by TV?
+You went off the air here about an hour and 15 minutes ago, and I only caught the last half hour. And did I hear you correctly to say that Richard Hoagland won't be covered by TV?
 
 [02:40:10] Art Bell:  
 Well, there's going to be some television there, certainly, but we don't think at this moment C-SPAN is going to cover it, but it might. You know, plans could change at the last moment. We just don't know.

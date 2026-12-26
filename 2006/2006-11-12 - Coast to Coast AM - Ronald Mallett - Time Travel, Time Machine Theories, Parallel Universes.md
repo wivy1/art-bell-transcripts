@@ -269,7 +269,7 @@ Oh no! Quite the opposite. In fact, in old physics, the physics, so-called physi
 By how much, Professor?
 
 [00:45:38] Ronald Mallett:  
-It was only about forty nanoseconds. In fact, it turns out that the faster you go, the more time slows down. And what this demonstrated was the principle. This means that if we were able to go sufficiently fast, and for example, NASA is in fact trying to develop rocket engines that can theoretically go close to the speed of light eventually, that you would find that it wouldn't just slow down by forty nanoseconds. You could have its time slowing down by days, hours, months, years. So the fact, the closer you go to the speed of light, the more it slows down. And what this demonstrated with the clocks on the jet was the fact that time does slow down with speed.
+It was only about 40 nanoseconds. In fact, it turns out that the faster you go, the more time slows down. And what this demonstrated was the principle. This means that if we were able to go sufficiently fast, and for example, NASA is in fact trying to develop rocket engines that can theoretically go close to the speed of light eventually, that you would find that it wouldn't just slow down by 40 nanoseconds. You could have its time slowing down by days, hours, months, years. So the fact, the closer you go to the speed of light, the more it slows down. And what this demonstrated with the clocks on the jet was the fact that time does slow down with speed.
 
 [00:46:25] Art Bell:  
 All right, but what I've always wanted, and I sense what you definitely want is not a fast rocket or a fast plane, but a machine that can somehow achieve the same goal. Yes?

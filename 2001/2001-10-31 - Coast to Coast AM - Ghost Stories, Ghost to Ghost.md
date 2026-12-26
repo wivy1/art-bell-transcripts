@@ -2335,7 +2335,7 @@ And there was nothing there, nothing anywhere. I got back in the truck and my da
 Okay, we don't have much time here.
 
 [01:58:37] Caller 25:  
-So he went on down the road, and about he hadn't been driving but maybe an hour and forty minutes or something like that. Came upon a crashed car in the middle of the median.
+So he went on down the road, and about he hadn't been driving but maybe an hour and 40 minutes or something like that. Came upon a crashed car in the middle of the median.
 
 [01:58:47] Art Bell:  
 Yes.

@@ -1436,7 +1436,7 @@ Dreamland. I never heard of any of that. All I heard was just called a Groom Lak
 And so they put you on that black airplane,
 
 [01:34:05] David Adair:  
-Right? And we get on the DC-9, we go, and about an hour and forty five minutes, we're there. And they were right. Not to worry about twin 10,000-foot runways there and intersecting taxiways.
+Right? And we get on the DC-9, we go, and about an hour and 45 minutes, we're there. And they were right. Not to worry about twin 10,000-foot runways there and intersecting taxiways.
 
 [01:34:17] Art Bell:  
 So you landed. You landed at Groom Lake Area 51.

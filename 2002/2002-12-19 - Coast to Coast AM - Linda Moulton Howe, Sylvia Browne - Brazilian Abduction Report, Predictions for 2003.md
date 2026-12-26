@@ -215,7 +215,7 @@ All right.
 In changes on this earth.
 
 [00:18:35] Art Bell:  
-All right. I'm looking, you know, at these photographs. Good God Almighty! It looks like he was scorched off that bed. It looks like he went right through that ceiling. And they are a mirror image. The photographs at `earthfiles.com` are extremely clear, folks. The problem is that the site is so busy. It took me fifteen minutes to get through. But oh,
+All right. I'm looking, you know, at these photographs. Good God Almighty! It looks like he was scorched off that bed. It looks like he went right through that ceiling. And they are a mirror image. The photographs at `earthfiles.com` are extremely clear, folks. The problem is that the site is so busy. It took me 15 minutes to get through. But oh,
 
 [00:18:54] Linda Moulton Howe:  
 No kidding!

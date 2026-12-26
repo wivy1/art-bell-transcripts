@@ -996,7 +996,7 @@ Lewiston, Idaho.
 Lewiston, yes, sir.
 
 [01:18:10] Caller 15:  
-We feel the same way everybody else does. Just like blew our socks off and you know in disbelief for the first thirty minutes or so. But now that everything has come in, you know, it's pretty hard to deny. I mean, there's nothing fake about it.
+We feel the same way everybody else does. Just like blew our socks off and you know in disbelief for the first 30 minutes or so. But now that everything has come in, you know, it's pretty hard to deny. I mean, there's nothing fake about it.
 
 [01:18:29] Art Bell:  
 Do you think there's more to come, or do you think this is it?

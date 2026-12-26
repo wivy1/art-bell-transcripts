@@ -716,7 +716,7 @@ You had mentioned to me during the break that you were, you're a ham operator.
 Yes, I am.
 
 [01:30:03] Art Bell:  
-Huh. I recognize that what I played in the first hour and twenty minutes or so was very hard for a lot of people to decipher and understand. But I take it you heard it, at least probably understood parts of it. And what do you think of what you heard?
+Huh. I recognize that what I played in the first hour and 20 minutes or so was very hard for a lot of people to decipher and understand. But I take it you heard it, at least probably understood parts of it. And what do you think of what you heard?
 
 [01:30:20] Caller 7 (Scott):  
 Maybe 60 or 70% of it. I could pick out every word. But of course I've been doing that for 15 years.
@@ -890,7 +890,7 @@ Yeah, half there and half gone.
 Yes, my father said to her, "Hello, you know, who are you? Can we help you?" And the woman turned and looked down at all of them, and proceeded to walk right through the wall and never seen again. And again, the thing that I think is interesting here is that all eight people saw this.
 
 [01:39:53] Art Bell:  
-Yes, eight witnesses. All right. Well, listen. Thank you very much. Eight witnesses. Our world is so full of the unexplainable, the inexplicable. You just can't explain it. Many times, you cannot scientifically prove what happened. Well, maybe with the exception of what I played in the first hour and twenty minutes, which was some pretty damn hard evidence from my point of view, and deserves to be followed up on. But many you just can't prove. That doesn't mean it didn't happen. And again, if you listen to the voices, it's quite apparent that these people are not saying things just to be talking.
+Yes, eight witnesses. All right. Well, listen. Thank you very much. Eight witnesses. Our world is so full of the unexplainable, the inexplicable. You just can't explain it. Many times, you cannot scientifically prove what happened. Well, maybe with the exception of what I played in the first hour and 20 minutes, which was some pretty damn hard evidence from my point of view, and deserves to be followed up on. But many you just can't prove. That doesn't mean it didn't happen. And again, if you listen to the voices, it's quite apparent that these people are not saying things just to be talking.
 
 [01:40:35] Caller 10 (Valya):  
 Vancouver, British Columbia.
@@ -1094,7 +1094,7 @@ You're absolutely well. There might be some problems. In other words, if you yea
 Yeah, but there's an imprint left behind, especially if you use computers. There's an imprint left behind that can be enhanced.
 
 [01:47:14] Art Bell:  
-Well, I have absolute faith that if somebody were to review the work that produced what we heard in the first hour and twenty minutes or so of the show, and use modern technology, which is what you're talking about, computers and so forth, to enhance it, what we would get would be clear, two-way, real-time communication with the dead. That would be awesome. From the high desert in the middle of the night, I'm Art Bell.
+Well, I have absolute faith that if somebody were to review the work that produced what we heard in the first hour and 20 minutes or so of the show, and use modern technology, which is what you're talking about, computers and so forth, to enhance it, what we would get would be clear, two-way, real-time communication with the dead. That would be awesome. From the high desert in the middle of the night, I'm Art Bell.
 
 [01:47:47] Ross Mitchell (recording):  
 Would you pay fifteen cents to hear this show in its entirety? That's the daily charge for StreamLink. Sign up at www.coasttocoastam.com. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

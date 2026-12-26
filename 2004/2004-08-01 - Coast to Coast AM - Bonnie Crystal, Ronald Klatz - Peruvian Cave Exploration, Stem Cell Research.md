@@ -514,7 +514,7 @@ Okay, and I have pretty much the same genetics as he does. I have a problem with
 How did you feel about your PET scan? Was it? Did you smile and say, "Boy, look at me," or did you go, "What the hell is that?"
 
 [00:54:14] Ronald Klatz:  
-No, I just laid there and relaxed, and it was no big deal. And twenty minutes later, I came out. I looked on the screen, and I saw this three dimensional image of all these little dots and you know, little little flickers on the screen. And I said, "Wow, no big Christmas tree lights. Good news, no cancer." So I don't have cancer, and that's one less thing I have to worry about right now. And I'll do it again in another two years or three years. But I'm not going to be as concerned about taking cancer preventive therapy as I might have been had I not had access to this wonderful test.
+No, I just laid there and relaxed, and it was no big deal. And 20 minutes later, I came out. I looked on the screen, and I saw this three dimensional image of all these little dots and you know, little little flickers on the screen. And I said, "Wow, no big Christmas tree lights. Good news, no cancer." So I don't have cancer, and that's one less thing I have to worry about right now. And I'll do it again in another two years or three years. But I'm not going to be as concerned about taking cancer preventive therapy as I might have been had I not had access to this wonderful test.
 
 [00:54:54] Art Bell:  
 I suppose that's true. If we conducted a Manhattan-style project, which is I think what Ron Reagan suggested, into stem cell research or other areas of anti-aging medicine, Doctor Klatz, and we poured you had all the money you could legitimately use in the effort, what could be done?
