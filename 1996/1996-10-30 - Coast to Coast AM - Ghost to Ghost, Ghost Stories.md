@@ -2384,9 +2384,7 @@ Yeah, I know. Those. This goes back to your teenage girl thing.
 Yes, it does.
 
 [02:06:05] Caller 27 (Heather):  
-And well, the Ouija board kind of led on because we were also looking into supernatural and looking into that, we found out about channeling.
-
-And it led on that my friend could channel spirits.
+And well, the Ouija board kind of led on because we were also looking into supernatural and looking into that, we found out about channeling. And it led on that my friend could channel spirits.
 
 [02:06:19] Art Bell:  
 Yes.

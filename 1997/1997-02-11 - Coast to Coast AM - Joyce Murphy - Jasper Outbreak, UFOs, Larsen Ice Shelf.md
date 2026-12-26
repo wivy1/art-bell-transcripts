@@ -999,9 +999,7 @@ So you're pretty sure that whatever it was, it is no more.
 Yes, I'm. I feel safe with you know that opinion.
 
 [00:56:39] Art Bell:  
-All right. Well, the lady who called, I'm sure you heard it, right?
-
-Said that she was not satisfied with regard to what she was being told about what it was. Do you feel the same way?
+All right. Well, the lady who called, I'm sure you heard it, right? Said that she was not satisfied with regard to what she was being told about what it was. Do you feel the same way?
 
 [00:56:50] Caller 5 (Alan):  
 Well, something happened, and you know it could have been something that the school did. You know it could have been insecticide spraying, or it could have been something in the area locally that that the you know the local officials were responsible for. I'm like a lot of people. I don't trust the government. They like to cover themselves, and it could very well have been something of that nature.

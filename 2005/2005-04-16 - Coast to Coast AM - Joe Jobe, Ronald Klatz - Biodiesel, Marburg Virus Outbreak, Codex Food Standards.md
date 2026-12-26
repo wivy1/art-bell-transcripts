@@ -306,9 +306,7 @@ And so, biodiesel is getting less expensive, and it's closing that gap.
 The other thing is Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
 
 [00:30:56] Joe Jobe:  
-America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get 80% protein meal and 20% oil.
-
-The protein meal is used for food and feed, and the oil is used for cooking oil and salad dressings.
+America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get 80% protein meal and 20% oil. The protein meal is used for food and feed, and the oil is used for cooking oil and salad dressings.
 
 [00:31:19] Art Bell:  
 There's a good deal,

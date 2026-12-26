@@ -1488,9 +1488,7 @@ I could no longer. Yeah, like I said, I could no longer see my work. Everything 
 It was all. It was all gone.
 
 [01:52:02] Caller 13 (Sue):  
-Yeah, everything was gone. I was standing there and trying to, you know, you know, you try to be. I work in customer service. These kind of things can't happen.
-
-You know what I mean?
+Yeah, everything was gone. I was standing there and trying to, you know, you know, you try to be. I work in customer service. These kind of things can't happen. You know what I mean?
 
 [01:52:11] Art Bell:  
 Actually, I think they've happened to a number of customer service people that I've been talking to.

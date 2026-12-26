@@ -546,9 +546,7 @@ With reference to journalistic things,
 Things journalistic. That's exactly how I felt about it. And by the way, I want to say that I gave permission without remembering very well what I said. But after you had played it, I was fine with it. I was glad to put it on. It was okay. I didn't say anything I wouldn't- I didn't say anything I was ashamed of.
 
 [00:51:40] Art Bell:  
-All right. Well, let me say this. In journalism, Doctor, if a reporter sits down and writes a false story, a fraudulent story, they lose their careers, and rightly so.
-
-And the way I see this absolute fraudulent photograph is no different. In other words, whoever did this deserves to lose their career.
+All right. Well, let me say this. In journalism, Doctor, if a reporter sits down and writes a false story, a fraudulent story, they lose their careers, and rightly so. And the way I see this absolute fraudulent photograph is no different. In other words, whoever did this deserves to lose their career.
 
 [00:52:06] Courtney Brown:  
 You know, I'm in agreement with you. The only problem is,

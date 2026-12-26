@@ -246,9 +246,7 @@ It does. Cool. Under web links on your website, there's one called Low Power FM,
 To those people that don't, I understand a lot of people don't have the internet. I've said you know for a couple bucks to cover the cost of copying and postage. It's a dollar postage to send this out first class. I will go to the trouble of making a copy and mailing it to people that would like to read it that don't have it.
 
 [00:14:16] Art Bell:  
-Let me ask you your position on the FCC. A lot of people think the FCC should not even exist. There should be no regulation of broadcasting, and anybody who wants to broadcast should be able to broadcast. You know, broadcast anarchy.
-
-Do you?
+Let me ask you your position on the FCC. A lot of people think the FCC should not even exist. There should be no regulation of broadcasting, and anybody who wants to broadcast should be able to broadcast. You know, broadcast anarchy. Do you?
 
 [00:14:31] Rodger Skinner:  
 That's folly. That's pure folly.
@@ -2337,9 +2335,7 @@ Sure.
 Yeah, to make the low power work, you have to have it licensed.
 
 [01:52:44] Art Bell:  
-Oh. Well, now that brings up a whole different set of questions because the FCC is moving away from more work, more licensing, more regulation.
-
-And so, how are you going to get that one through?
+Oh. Well, now that brings up a whole different set of questions because the FCC is moving away from more work, more licensing, more regulation. And so, how are you going to get that one through?
 
 [01:53:03] Pat Murphy:  
 You know, the FCC manpower has been reduced drastically.

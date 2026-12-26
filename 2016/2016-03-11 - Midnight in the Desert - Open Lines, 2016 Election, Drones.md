@@ -1293,9 +1293,7 @@ I actually thought they did a pretty good job. The only thing is, the sixth epis
 How can you possibly end it that way and not have more episodes?
 
 [01:31:47] Caller 18 (Josh):  
-Yes, and the other thing too is a while a long time ago when I was in scouts and everybody would talk about fireballs and stuff like that.
-
-I remember seeing one that was bright orange, almost like the size of a basketball from a distance.
+Yes, and the other thing too is a while a long time ago when I was in scouts and everybody would talk about fireballs and stuff like that. I remember seeing one that was bright orange, almost like the size of a basketball from a distance.
 
 [01:32:06] Art Bell:  
 Right.

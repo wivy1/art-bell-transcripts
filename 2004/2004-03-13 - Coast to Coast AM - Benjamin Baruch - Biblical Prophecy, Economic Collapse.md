@@ -670,9 +670,7 @@ I was on my way to stardom, or so I thought.
 Yes. So what the hell happened? What the heck happened?
 
 [00:51:14] Benjamin Baruch:  
-Well, what happened is by late 1996, the market's internal valuation measurements got to what were historic peaks.
-
-Talking about price-earnings multiple, dividend yield, all these other fundamental measurements of the stock market.
+Well, what happened is by late 1996, the market's internal valuation measurements got to what were historic peaks. Talking about price-earnings multiple, dividend yield, all these other fundamental measurements of the stock market.
 
 [00:51:34] Art Bell:  
 Everything was pumped up to the point where it was going to blow up.

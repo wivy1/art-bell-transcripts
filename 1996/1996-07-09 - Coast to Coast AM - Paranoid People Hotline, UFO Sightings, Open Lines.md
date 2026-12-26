@@ -2886,9 +2886,7 @@ Oh, now is that a movie review?
 It was. It was okay. It was an okay movie, but I don't know. I wouldn't drive 120 miles there to see it.
 
 [02:08:00] Art Bell:  
-Well, I'm not either. Plus, I know the lines are very long. The weather is hot. My temper is short, and so I haven't made the trip yet. You know, but the time will come. I'll be in town for some reason or another, and I'll go see it.
-
-Or, or, next month when I go to Europe, they will show it in the aircraft.
+Well, I'm not either. Plus, I know the lines are very long. The weather is hot. My temper is short, and so I haven't made the trip yet. You know, but the time will come. I'll be in town for some reason or another, and I'll go see it. Or, or, next month when I go to Europe, they will show it in the aircraft.
 
 [02:08:23] Caller 36 (Mike):  
 There you go.
@@ -3233,9 +3231,7 @@ Right. Right.
 It's amazing.
 
 [02:17:40] Caller 41 (Greg):  
-Yeah, just the reason we were calling is I wanted to let you know that you are the man on AudioNet.
-
-You get seriously in a week's time, you get more hits than anything or anyone else on AudioNet.
+Yeah, just the reason we were calling is I wanted to let you know that you are the man on AudioNet. You get seriously in a week's time, you get more hits than anything or anyone else on AudioNet.
 
 [02:17:54] Art Bell:  
 Is that so?
