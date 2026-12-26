@@ -661,7 +661,7 @@ Madison, and I owe you a whole case of fax paper, Art.
 Madison, Wisconsin. Yes, sir.
 
 [01:11:54] Caller 1:  
-Okay, I hate to throw gasoline on the fire here, but my wife is monitoring the - on our shortwave, and she just called me to tell me that there is a report of Italian doctors treating someone who arrived on a flight from Africa.
+Okay, I hate to throw gasoline on the fire here, but my wife is monitoring the BBC on our shortwave, and she just called me to tell me that there is a report of Italian doctors treating someone who arrived on a flight from Africa.
 
 [01:12:09] Art Bell:  
 Okay, you're the second person to report that.
@@ -675,9 +675,15 @@ And I also want to note that chlorophyll and hemoglobin are identical carbon cha
 All right, thank you. So that's a pretty good question, Lindsey. What say you?
 
 [01:13:13] Lindsey Williams:  
-Oh, I agree with the caller completely. I have been a avid health food person for many, many years. Last week I was in Seattle, Washington. The newspaper is the Seattle Post-Intelligencer, dated Monday, May 1, 1995. An article that I never thought I'd see in a secular newspaper. It - "Poor Nutrition May Make Viruses Deadly." Let me read just the first sentence. "Scientists say that they have the first direct evidence that viruses can mutate and become deadly because of nutritional deficiencies in the host they infect." And it goes on for paragraph after paragraph talking about the fact that if a person eats right, lives right, gets the proper nutrition, but that without that, it - the virus can actually get in there and mutate very easily. Just exactly what the call is saying is true.
+Oh, I agree with the caller completely. I have been a avid health food person for many, many years. Last week I was in Seattle, Washington. The newspaper is the Seattle Post-Intelligencer, dated Monday, May 1, 1995. An article that I never thought I'd see in a secular newspaper. It says, "Poor Nutrition May Make Viruses Deadly." Let me read just the first sentence. "Scientists say that they have the first direct evidence that viruses can mutate and become deadly because of nutritional deficiencies in the host they infect." And it goes on for paragraph after paragraph talking about the fact that if a person eats right, lives right, gets the proper nutrition, but that without that, it - the virus can actually get in there and mutate very easily. Just exactly what the call is saying is true.
 
-With this outbreak being evident as it is, before we go too much further tonight, I'd like to give my personal five-point plan for staying healthy. Since I'm out here on the road day after day after day, I shake hands with people who may have AIDS. I'm coughed on by those who may have the new strain of TB. I'm in contact with those who have the new strep A in Minneapolis, Minnesota, two weeks ago.
+With this outbreak being evident as it is, before we go too much further tonight, I'd like to give my personal five-point plan for staying healthy. Since I'm out here on the road day after day after day, I shake hands with people who may have AIDS. I'm coughed on by those who may have the new strain of TB. I'm in contact with those who have the new strep A in Minneapolis, Minnesota,
+
+[01:14:30] Art Bell:  
+In other words-
+
+[01:14:31] Lindsey Williams:  
+Two weeks ago.
 
 [01:14:32] Art Bell:  
 You see a lot of people.
@@ -689,7 +695,13 @@ Oh, I see a lot of people, and I could come in contact with any of this on any g
 All right, what?
 
 [01:14:58] Lindsey Williams:  
-Well, a five-point plan. This is for Lindsey Williams only because I don't dare prescribe, and I'm not going to mention any products.
+Well, a five-point plan. This is for Lindsey Williams only because I don't dare prescribe.
+
+[01:15:03] Art Bell:  
+Correct.
+
+[01:15:03] Lindsey Williams:  
+And I'm not going to mention any products.
 
 [01:15:05] Art Bell:  
 Right, you just tell us what you're doing.
@@ -1346,7 +1358,7 @@ Lindsey, what do you know about that?
 [02:23:26] Lindsey Williams:  
 I understand it's only a matter of hours, Art, and a person would have symptoms that are cold, flu-like, and then, of course, they developed into more and more drastic symptoms.
 
-The subject tonight has come up a number of times about airborne. I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. One wants to discuss them. But 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles,
+The subject tonight has come up a number of times about airborne. I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. No one wants to discuss them, but 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles,
 
 [02:24:09] Art Bell:  
 So...

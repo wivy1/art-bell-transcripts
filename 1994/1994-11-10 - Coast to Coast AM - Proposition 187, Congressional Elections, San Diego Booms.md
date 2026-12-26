@@ -2081,7 +2081,13 @@ Yes, and he. Another one is the guy from Pennsylvania, and I can't remember his 
 Now that doesn't come to mind.
 
 [02:08:04] Caller 36 (Pat):  
-Well, he built. He used government money, millions and millions and millions of dollars, to build a railroad museum in Wilkes-Barre or Scranton, somewhere in the coal country in Pennsylvania. Yep. Byrd was the head of the Appropriations Committee. He has now gotten kicked out, and guess who's replacing him?
+Well, he built. He used government money, millions and millions and millions of dollars, to build a railroad museum in Wilkes-Barre or Scranton, somewhere in the coal country in Pennsylvania.
+
+[02:08:19] Art Bell:  
+Yep.
+
+[02:08:20] Caller 36 (Pat):  
+Byrd was the head of the Appropriations Committee. He has now gotten kicked out, and guess who's replacing him?
 
 [02:08:28] Art Bell:  
 Who's replacing?
@@ -2096,7 +2102,7 @@ Yeah, well.
 So.
 
 [02:08:32] Art Bell:  
-Yeah, there's going to be some.
+Yeah, there's going to be some of that.
 
 [02:08:33] Caller 36 (Pat):  
 Everybody's got to keep an eye out for this guy because it'll he he will probably do the same thing that Byrd has done.
@@ -2447,7 +2453,7 @@ Why?
 Well, then after this would all take place. Well, then Newt Gingrich would be…
 
 [02:25:10] Art Bell:  
-Why would Al Gore resign?
+Why would Al Gore resign, though?
 
 [02:25:12] Caller 42 (Bob):  
 Well, so Newt Gingrich could step in as president then.

@@ -282,7 +282,7 @@ Right.
 And you know, people in Europe, people in Asia, they don't have the same mentality we have here. You know, they've seen war and death on their soil, and they have a much more conservative and personally defensive attitude. So I think that you know we need to take on a more sober reality about life and the potentials for disaster in our own backyards here.
 
 [00:20:58] Art Bell:  
-All right, well, let's talk about the man-made variety. Now, this is really serious stuff. I've been hearing more than rumors that Osama bin Laden, the terrorist guy, may have some number of suitcase nuclear devices, and he's not exactly the first person you'd want to be in possession of those. Have you heard that? And do you think that is true?
+All right, well, let's talk about the man-made variety first. Now, this is really serious stuff. I've been hearing more than rumors that Osama bin Laden, the terrorist guy, may have some number of suitcase nuclear devices, and he's not exactly the first person you'd want to be in possession of those. Have you heard that? And do you think that is true?
 
 [00:21:24] Philip Hoag:  
 Yeah. Yes. Why don't I? I'll discuss that, but just to defend you and your reputation, so they don't say that you and I are a bunch of kooky fanatics. Can I read a portion of an article here, really, really quick, from Defense Secretary William S. Cohen? He gave on July 26 of this year.

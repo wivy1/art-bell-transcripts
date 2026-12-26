@@ -128,7 +128,7 @@ In fact, I have the name of the abductee who Hopkins was hypnotically regressing
 All right, so he was regressing somebody, and we can imagine that he was getting close to information that obviously they did not want out.
 
 [00:17:15] Jim Keith:  
-And that's a familiar theme, of course, with the Men in Black, is that people find out about the secret of the UFOs, or they see a particularly spectacular sighting, and then they are encouraged in no uncertain terms to keep their mouths shut about it.
+Right, and that's a familiar theme, of course, with the Men in Black, is that people find out about the secret of the UFOs, or they see a particularly spectacular sighting, and then they are encouraged in no uncertain terms to keep their mouths shut about it.
 
 [00:17:31] Art Bell:  
 Well, you know, I can imagine that if somebody like that came to my door, assuming that I lived through the initial sighting of this thing, and it placed it, you know, did that to me with a penny in my hand, I would be inclined to go along with Dr. Hopkins. Now it's easy to sit out here and for the audience to say, oh, wouldn't have stopped me, baloney. If that occurred to you, you'd think twenty-five times when something occurred in your very own hand, and you were told, "Well, that's what happened to somebody else's heart," and the obvious direct indication is, "This could be your heart."
@@ -872,7 +872,7 @@ I hear you.
 And I just had to composure myself, and I said, " Get out of my room. Get out of my room. You don't belong here, and I don't want you ever coming back. And before I knew it, the arm stretched back and snapped into its normal shape, and the face was gone. And the man just looked at me again in the strange face and said, " You'll never know, and you'll never tell." And I said again, " Get out of my room! Get out of my room!" And it stood up before me. It went in a counterclockwise spin into my hardwood floor until it was gone.
 
 [01:14:00] Art Bell:  
-Oh my!
+Oh my God!
 
 [01:14:01] Caller 8 (Gina):  
 I have no idea if this is a real MIB experience or if I was just having a very bizarre dream.

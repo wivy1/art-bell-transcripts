@@ -431,7 +431,7 @@ Well, I wanted to make a statement that you had said last month that you didn't 
 No, it's not a contradiction in philosophy at all. I make no absolute statement about the U.S. government. Well, you just asked me, and I gave you an answer. I can't say for sure that they're holding that secret.
 
 [00:55:53] Caller 5:  
-So, what are your personal?
+So, what are your personal opinions?
 
 [00:55:55] Art Bell:  
 So, it's not a contradiction in philosophy. I don't make an absolute statement about anything that I can't know for sure. What I gave with respect to 9/11 was my opinion. I said that if it was an inside job, if the U.S. government, if we did this to ourselves, then I'm living in a country I don't want to live in anymore. That's what I said.
@@ -1109,10 +1109,10 @@ Then you know when people say that the media is kind of, you know, they're doing
 No.
 
 [01:59:09] Caller 23:  
-You want to watch it, enjoy it, but you know, there's plenty of other stuff out there, and you can shut-
+If you want to watch it, enjoy it, but you know, there's plenty of other stuff out there, and you can shut the TV off.
 
 [01:59:15] Art Bell:  
-Much, sir? How much do you consider that you personally are affected by what's on television?
+How much, sir? How much do you consider that you personally are affected by what's on television?
 
 [01:59:26] Caller 23:  
 It affects my thinking about you know how messed up our world has become, but you know it really doesn't put me in a bad enough mood to you know change me or change-

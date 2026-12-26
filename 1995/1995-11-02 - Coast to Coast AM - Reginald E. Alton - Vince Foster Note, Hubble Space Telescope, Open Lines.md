@@ -2290,7 +2290,7 @@ He's probably not being ignored.
 Uh huh. Do you remember White... Do you remember the Watergate hearings?
 
 [02:34:00] Caller 25 (Don):  
-Yeah, I'm not that old, but I faintly remember.
+Yeah, I'm not that old, but I faintly remember them.
 
 [02:34:02] Art Bell:  
 That's too bad. That's too bad because there was a lot of noise. You know, a big investigation and a lot of noise, and we have more evidence right now that should scream for an investigation than they had when Watergate began, by far. And there is a deafening silence - a better silence than I can get out my front door. So, I don't know what to say to you. It's not Art Bell. It's the guy in Oxford.

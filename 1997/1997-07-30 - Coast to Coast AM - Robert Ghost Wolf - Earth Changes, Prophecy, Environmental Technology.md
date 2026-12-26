@@ -178,10 +178,28 @@ Yes.
 And so now we've been eating that and for 50 years, and so has everything else. Now, this is a direct reason for seeing a lot of these physical mutations in life.
 
 [00:19:21] Art Bell:  
-Interestingly, the fishery I mentioned with the millions of fish. What's happening to those fish is when they die, they're being eaten by the birds. Now that's going to lead to a change for the birds. I don't know who eats the birds, but I mean that's the way it works, isn't it? It's a sort of chain.
+Interestingly, the Pfiesteria I mentioned with the millions of fish.
+
+[00:19:25] Robert Ghost Wolf:  
+Mm-hmm.
+
+[00:19:25] Art Bell:  
+What's happening to those fish is when they die, they're being eaten by the birds.
+
+[00:19:31] Robert Ghost Wolf:  
+Yes.
+
+[00:19:31] Art Bell:  
+Now that's going to lead to a change for the birds. I don't know who eats the birds, but I mean that's the way it works, isn't it? It's a sort of chain.
 
 [00:19:40] Robert Ghost Wolf:  
-You're going to have a change in the birds. The birds fly over, they leave their droppings. The little berry trees grow from their droppings, and they turn into little berry bushes. And the bears eat the berry bushes, and then you may have a five legged bear. We're seeing a lot of that. We're also seeing a lot of, from the elders' point of view, what you're seeing is that the balance in nature has been so damaged and thrown out of balance that there is not by the cutting of grandfather trees, by the wholesale slaughtering of whole species of animals by programs that are being initiated to restore wildlife to certain areas, but it's not being done in balance. It's there's a lot that needs to be looked at before you start to bring wolves back to a certain area. Or what kind of wolf are you bringing back? For instance, in New Mexico, I know that they're bringing back the red wolf, and the red Mexican wolf is actually a coyote hybrid. It's not a wolf, so it doesn't really belong in that area. And then you go to another area and you chop down a certain type of tree, and then you plant another tree because it's a good timber crop. But that's not necessarily what would have grown there. This is throwing everything out of whack to such a degree that now the animals themselves no longer can relate to the consciousness of the animal world. They are now picking up. This is interesting. They are picking up human traits, and I said, " What do you mean they're picking up human traits? Yeah, and they're saying, well, they're becoming vicious. They're fighting with each other. There's cannibalism going on in the forest. This has never been heard of before. So it's sort of like the way we fight with each other and tear each other down, and picking up our attitudes.
+You're going to have a change in the birds. The birds fly over, they leave their droppings. The little berry trees grow from their droppings, and they turn into little berry bushes. And the bears eat the berry bushes, and then you may have a five legged bear. We're seeing a lot of that. We're also seeing a lot of, from the elders' point of view, what you're seeing is that the balance in nature has been so damaged and thrown out of balance that there is not by the cutting of grandfather trees, by the wholesale slaughtering of whole species of animals by programs that are being initiated to restore wildlife to certain areas, but it's not being done in balance. It's there's a lot that needs to be looked at before you start to bring wolves back to a certain area. Or what kind of wolf are you bringing back? For instance, in New Mexico, I know that they're bringing back the red wolf, and the red Mexican wolf is actually a coyote hybrid. It's not a wolf, so it doesn't really belong in that area. And then you go to another area and you chop down a certain type of tree, and then you plant another tree because it's a good timber crop. But that's not necessarily what would have grown there. This is throwing everything out of whack to such a degree that now the animals themselves no longer can relate to the consciousness of the animal world. They are now picking up. This is interesting. They are picking up human traits, and I said, "What do you mean they're picking up human traits?"
+
+[00:21:17] Art Bell:  
+Yeah. What do you-
+
+[00:21:18] Robert Ghost Wolf:  
+And they're saying, well, they're becoming vicious. They're fighting with each other. There's cannibalism going on in the forest. This has never been heard of before. So it's sort of like the way we fight with each other and tear each other down, and picking up our attitudes.
 
 [00:21:35] Art Bell:  
 There is a true, profound, basic change going on,
@@ -259,10 +277,28 @@ And if so, we look at the characteristic of it. If you look at the behavior of i
 Yes, yes.
 
 [00:41:23] Robert Ghost Wolf:  
-So we're seeing it in the woods. We're seeing it in the trees. Whether you whatever you want to call that the trees are dying from now, and it's filtering down through all life forms. And we're seeing the mutation of genetics, DNA. We're seeing the mutation of the very substance that makes up what that being is. Whatever that whether it's the chicken or the egg that we eat, or the fish that we eat, or the vegetable that we eat, we're then taking in that mutated gene or that mutated cell, and it in turn giving us cancer.
+So we're seeing it in the woods. We're seeing it in the trees. Whether you whatever you want to call that the trees are dying from now, and it's filtering down through all life forms. And we're seeing the mutation of genetics, DNA. We're seeing the mutation of the very substance that makes up what that being is. Whatever that whether it's the chicken or the egg that we eat, or the fish that we eat, or the vegetable that we eat, we're then taking in that mutated gene or that mutated cell, and it in turn is giving us cancer.
 
 [00:42:01] Art Bell:  
-Well, among ourselves. Yeah, yeah, we are referring to a couple of things. A lot of people have suggested that these mutated frogs and so forth are a result of some sort. Perhaps they say some sort of parasite, and that may explain it. It does not explain why it's occurring not just here, but worldwide in Europe. And in Europe, it's occurring everywhere. Parasites tend to be a more localized problem. And so at the end of the day, they say, "Well, we think it could or might be parasites, but we really don't know." With regard to the bacteria causing millions of fish to die, this is apparent. It's called the cell from hell, and this is a little jewel that, apparently, according to Linda Moulton Howe and other scientists, lies at the bottom of fresh or salt water, and weighs like a little ticking bacteriological time bomb. And when enough pollutants, pesticides, reach it activates. It comes alive, and it begins eating living things: fish, human flesh, that kind of thing. That's what's going on. That's a
+Well...
+
+[00:42:02] Robert Ghost Wolf:  
+Eating ourselves.
+
+[00:42:03] Art Bell:  
+Yeah, yeah, we are. Referring to a couple of things, A lot of people have suggested that these mutated frogs and so forth are a result of some sort. Perhaps they say some sort of parasite, and that may explain it. It does not explain why it's occurring not just here, but worldwide in Europe. And in Europe, it's occurring everywhere. Parasites tend to be a more localized problem. And so at the end of the day, they say, "Well, we think it could or might be parasites, but we really don't know." With regard to the bacteria causing millions of fish to die, this is apparent. It's called the cell from hell, and this is a little jewel that, apparently, according to Linda Moulton Howe and other scientists, lies at the bottom of fresh or salt water, and waits like a little ticking bacteriological time bomb. And when enough pollutants, pesticides, reach it, it activates. It comes alive, and it begins eating living things.
+
+[00:43:09] Robert Ghost Wolf:  
+Yes.
+
+[00:43:10] Art Bell:  
+Fish, human flesh, that kind of thing.
+
+[00:43:12] Robert Ghost Wolf:  
+Mm-hmm.
+
+[00:43:14] Art Bell:  
+That's what's going on. That's a
 
 [00:43:15] Robert Ghost Wolf:  
 Mutated life form.
@@ -271,7 +307,13 @@ Mutated life form.
 Yes,
 
 [00:43:18] Robert Ghost Wolf:  
-And it also that would support Shakespeare. Where we go to medicine, we basically come from two schools of thought. You have Louis Pasteur and monomorphism, and then you have Bouchon, who's got plurimorphism, which is that life will adapt and take on many forms. And when we die, they put us in a little box and they seal it up hermetically, and we spend a lot of money for that. And then they put us into the ground. And if you were to go back a couple of months later and pick up that box, you would find all sorts of creepy crawlies in there. Where do they come from? Everything was taken out. The blood was taken out. Fungal hyphae was put in. Everything was taken out that would sustain life, and yet life mutates, and all of a sudden you have a new life form. If you go to places that I've been shown where they dump nuclear waste, and some of these things are leaking, and there's nothing growing, and nothing can grow.
+And it also that would support Bechamp's theory. Where we go to medicine, we basically come from two schools of thought. You have Louis Pasteur and monomorphism, and then you have Bechamp, who's got plurimorphism, which is that life will adapt and take on many forms. And when we die, they put us in a little box and they seal it up hermetically, and we spend a lot of money for that. And then they put us into the ground. And if you were to go back a couple of months later and pick up that box, you would find all sorts of creepy crawlies in there.
+
+[00:43:59] Art Bell:  
+Yeah.
+
+[00:44:00] Robert Ghost Wolf:  
+Where do they come from? Everything was taken out. The blood was taken out. Formaldehyde was put in. Everything was taken out that would sustain life, and yet life mutates, and all of a sudden you have a new life form. If you go to places that I've been shown where they dump nuclear waste, and some of these things are leaking, and there's nothing growing, and nothing can grow.
 
 [00:44:22] Art Bell:  
 Yes.

@@ -854,10 +854,22 @@ And how does it do that?
 It does that with the well, that's what computers do, and they
 
 [00:58:23] Lyn Buchanan:  
-Well, that's what our mind does as well. You know, you tell it the target you want, and it somehow searches, and I guess God wrote the program on this one, but it somehow searches and comes up with the information. It comes up with a lot of garbage, but it also comes up with the information you need.
+Well, that's what our mind does as well. You know, you tell it the target you want, and it somehow searches.
+
+[00:58:30] Art Bell:  
+Yeah.
+
+[00:58:31] Lyn Buchanan:  
+And I guess God wrote the program on this one, but it somehow searches and comes up with the information. It comes up with a lot of garbage, but it also comes up with the information you need.
 
 [00:58:44] Art Bell:  
-But Lyn, I know the practical applications of remote viewing. You know, locating missing children, obviously that kind of thing. Sure, and I know you've done that. But if that's the kind of access and the kind of field that you can fire questions at and make inquiries of, then can't you begin to ask this great Google of God's world some of the questions that we all want to know about our own existence, about how we got here, who we are. So many of the questions a little child might ask that you literally, in remote viewing, could probe.
+But Lyn, I know the practical applications of remote viewing. You know, locating missing children, obviously that kind of thing.
+
+[00:58:52] Lyn Buchanan:  
+Sure.
+
+[00:58:52] Art Bell:  
+And I know you've done that. But if that's the kind of access and the kind of field that you can fire questions at and make inquiries of, then can't you begin to ask this great Google of God's world some of the questions that we all want to know about our own existence, about how we got here, who we are. So many of the questions a little child might ask that you literally, in remote viewing, could probe.
 
 [00:59:27] Lyn Buchanan:  
 Absolutely, and I think that everyone who gets trained in this and experienced in it winds up asking those questions. I have seen very few people who have followed this conscientiously and who have practiced and done their practice and done their work.
@@ -1154,7 +1166,19 @@ I can sit smug and think, you know, I was beneficial in this one place.
 Is there any way to tell when you look at an event how whether it has a certain degree of inevitability, you know, a high degree of inevitability, or is everything equally malleable and changeable if you need to change it?
 
 [01:19:02] Lyn Buchanan:  
-I don't know of anyone who has found a way to tell those. I have an analogy that I use about the pond of time. You're a bug sitting on the pond of time, and you see another bug across the pond, sitting beside a rock, and you think, oh, that would make a good meal. You go skittering across the pond, and you set up waves in front of you, and those waves can scare away that bug. But when you get there, that rock is still going to be there. There are rocks in the pond of time that we're not going to move. And you know, everyone has always said that if you change one thing today, then it changes the entire future. Actually, it seems to just take the path of future off at an angle, and it slowly curves back to that next rock in the pond of time.
+I don't know of anyone who has found a way to tell those. I have an analogy that I use about the pond of time. You're a bug sitting on the pond of time, and you see another bug across the pond,
+
+[01:19:15] Art Bell:  
+Yes.
+
+[01:19:15] Lyn Buchanan:  
+Sitting beside a rock, and you think, oh, that would make a good meal. You go skittering across the pond, and you set up waves in front of you.
+
+[01:19:25] Art Bell:  
+Right.
+
+[01:19:26] Lyn Buchanan:  
+And those waves can scare away that bug. But when you get there, that rock is still going to be there. There are rocks in the pond of time that we're not going to move. And you know, everyone has always said that if you change one thing today, then it changes the entire future. Actually, it seems to just take the path of future off at an angle, and it slowly curves back to that next rock in the pond of time.
 
 [01:19:55] Art Bell:  
 Really? So, as we move forward in this now like going down a road in time, there are certain things that are going to happen almost no matter what. In other words, if you were able to manipulate something, something else would be manipulated to bring us right back to the same rock.

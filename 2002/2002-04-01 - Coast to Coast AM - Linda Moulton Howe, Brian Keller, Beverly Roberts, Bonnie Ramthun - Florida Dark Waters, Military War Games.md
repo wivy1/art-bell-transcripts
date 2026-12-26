@@ -1490,13 +1490,25 @@ Believe me, the title of my second book is "Earthquake Games," and isn't it inte
 Yes, I thought it was interesting.
 
 [01:51:58] Bonnie Ramthun:  
-Yeah, it's the premise of my book, "Earthquake Games," is that the United States government has a Tesla machine, originally designed by Nikola Tesla, which generates magnetic Earth resonance pulse, which causes a fault line then to vibrate harmonically and sets off an earthquake. Now, I originally got this idea because in 1994.
+Yeah, it's the premise of my book, "Earthquake Games," is that the United States government has a Tesla machine, originally designed by Nikola Tesla, which generates magnetic Earth resonance pulse, which causes a fault line then to vibrate harmonically and sets off an earthquake.
+
+[01:52:21] Art Bell:  
+Uh-huh.
+
+[01:52:22] Bonnie Ramthun:  
+Now, I originally got this idea because in 1994-
 
 [01:52:26] Art Bell:  
 Not really so wild, Bonnie.
 
 [01:52:27] Bonnie Ramthun:  
-Not so wild. In 1994, there was an earthquake in Northridge, in California, and I heard that all of the National Guard and police were on alert
+Not so wild. In 1994, there was an earthquake in Northridge, in California,
+
+[01:52:33] Art Bell:  
+Right.
+
+[01:52:33] Bonnie Ramthun:  
+And I heard that all of the National Guard and police were on alert
 
 [01:52:39] Art Bell:  
 Prior to the earthquake.

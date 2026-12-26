@@ -1739,7 +1739,19 @@ Is a fantasy, is a non-reality. Scooby Doo and Clubber Doo and Glam Chomp and Gh
 Well, look. I'll say this much: I'm not a geologist, and I'm not Richard C. Hoagland. But the one very interesting photograph, the high-resolution photograph that we now confirm really was theirs, was removed intentionally for some reason from their site. Thank God for mirror sites that caught it. But why would they remove such an interesting, high-resolution photograph. That is a very reasonable question, and it demands a reasonable answer.
 
 [02:23:21] Richard C. Hoagland:  
-Well, there's a correlation to the question. If you go and look at the website for the public relations press release for that day, yes, where Doctor Smith, I mean you just heard his own voice, yes, nothing he said was quoted about this picture, and this is a stunningly important picture. It proves the technology. This group at Ames has worked very hard to prove this technology. It was asked early, early on in the mission, right after landing, one of the reporters who knew about the mission said, "When are you going to do the super-resolution stuff?"
+Well, there's a correlation to the question. If you go and look at the website for the public relations press release for that day,
+
+[02:23:29] Art Bell:  
+Yes.
+
+[02:23:29] Richard C. Hoagland:  
+Where Doctor Smith, I mean you just heard his own voice,
+
+[02:23:32] Art Bell:  
+Yes.
+
+[02:23:32] Richard C. Hoagland:  
+Nothing he said was quoted about this picture, and this is a stunningly important picture. It proves the technology. This group at Ames has worked very hard to prove this technology. It was asked early, early on in the mission, right after landing, one of the reporters who knew about the mission said, "When are you going to do the super-resolution stuff?"
 
 [02:23:52] Art Bell:  
 Yeah.
@@ -1748,13 +1760,19 @@ Yeah.
 For NASA, not to tout it, to brag about it, to send it all over, but to withdraw it, to hide it, is very, very telling.
 
 [02:24:02] Art Bell:  
-Well, unless they just hate you so much, Richard, that they said let's pull this photograph. It'll drive Richard C. Hoagland absolutely out of his mind. Ron, do you want to?
+Well, unless they just hate you so much, Richard, that they said let's pull this photograph. It'll drive Richard C. Hoagland absolutely out of his mind. Ron, do you want to-
 
 [02:24:15] Richard C. Hoagland:  
 This isn't the devil that made them do it. It's Hoagland.
 
 [02:24:17] Art Bell:  
-Yeah, do you want to hold on, Ron? All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on Mir Sight was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
+Yeah, do you want to hold on, Ron?
+
+[02:24:18] Ron Nicks:  
+Sure.
+
+[02:24:19] Art Bell:  
+All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on mirror sites, was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
 
 [02:25:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

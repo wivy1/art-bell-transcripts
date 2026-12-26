@@ -199,10 +199,10 @@ Made an evasive maneuver to avoid contact with him. And then I sent you the foot
 Yes.
 
 [00:14:41] Jose Escamilla:  
-This rod goes around the waist of the mariachi.
+This rod goes around the waist of the mariachi kid.
 
 [00:14:45] Art Bell:  
-That's right. That's right. You can see it on -
+That's right. That's right. You can see it on the screen.
 
 [00:14:46] Jose Escamilla:  
 Around him, and you know the little boy is singing, and he raises his right hand just in time for the rod to pass around him without hitting him. I mean, how that rod knew to fly at that such velocity. Doctor Jack felt it was flying close to 95, maybe 100 miles an hour. Okay, for it to be able to maneuver around the little boy's waist without striking his right hand - I mean, that was - that's incredible.
@@ -490,7 +490,13 @@ And they could either be beneficial or detrimental to us.
 Exactly. They're a very pervasive type of entity that exists among us. That is there, and nothing can stop them, as far as we know. You know. I mean, even -
 
 [00:33:31] Art Bell:  
-All right. Here's a question: Can anything capture one of them? In other words, would it be possible under some circumstance to actually - You would think you could, for example, go to the - get a giant metal box, and capture one. Or would it just sail right through the metal box the way it does Earth or the water?
+All right. Here's a question: Can anything capture one of them? In other words, would it be possible under some circumstance to actually - You would think you could, for example, go to the cave, get a giant metal box,
+
+[00:33:48] Jose Escamilla:  
+Mm-hmm.
+
+[00:33:48] Art Bell:  
+And capture one. Or would it just sail right through the metal box the way it does Earth or the water?
 
 [00:33:54] Jose Escamilla:  
 Well, that's the curious thing about science. I mean, you know, we're dealing with an unknown entity, so we don't know what it's going to take to capture one. It's going to be trial and error, just like it's been with video capturing of them. It's been trial and error until we found a way to capture them where it's irrefutable that they exist. So now we have to attempt to capture something that we can barely see, and we're going to have to use traps and different techniques.
@@ -1606,7 +1612,19 @@ You do?
 We have objects that look like a dark cloud, and then all of a sudden, out emerges a rod out of nowhere. That I can't explain, okay? But these are singular instances where, like I said, it's not a repeated video of the same type of phenomenon behind these things. So I cannot present it as a - okay, This thing emerges from out of nowhere as an invisible thing coming out of nowhere, and now it emerges out of a puff of cloud.
 
 [01:37:28] Art Bell:  
-All right. Then here's one for you. This is from David, who is an opera singer in Las Vegas. You will see why he's asking this question. An opera singer, Jose. What would happen if a person, while yawning, or perhaps singing with their mouth wide open, should inhale and swallow a rod?
+All right. Then here's one for you.
+
+[01:37:30] Jose Escamilla:  
+Okay.
+
+[01:37:30] Art Bell:  
+This is from David, who is an opera singer in Las Vegas. You will see why he's asking this question. An opera singer.
+
+[01:37:36] Jose Escamilla:  
+Okay.
+
+[01:37:37] Art Bell:  
+Jose, what would happen if a person, while yawning, or perhaps singing with their mouth wide open, should inhale and swallow a rod?
 
 [01:37:51] Jose Escamilla:  
 They'll hit the high C.

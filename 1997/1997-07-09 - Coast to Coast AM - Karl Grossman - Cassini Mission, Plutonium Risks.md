@@ -110,16 +110,16 @@ Well, it sure got a bank vault. That was bank vaults. Willie Sutton would have e
 All right, listen. Oh my, Carl, hold on. We're at the bottom of the hour, and we'll be right back.
 
 [00:19:11] Art Bell:  
-Imagine 72.3 pounds of plutonium oxide coming back at Earth like a bullet at 42,000 miles an hour, somewhere between two and 500 miles above Earth, to slingshot it towards Saturn. Now, I'm sure that NASA would tell us nothing can go wrong, and in effect, they are telling us that. But even should it go wrong, they're telling us that they've got this stuff in bank vault-like conditions, right? So we're going to once again lay out these bank vault-like conditions for you in a moment. Listen, tomorrow night, John Kirby is going to be here at the beginning of the program, and he will bring with him some interviews that I think you're going to be very interested in. Walter Haut, who was the base PR officer at Roswell, Frank Kaufman, one of the men in charge of the cleanup at Roswell, will be interviewed. He'll play a very historic audio tape of Jesse Marcel Sr., now of course passed on, calling his son Jesse Marcel Jr., whom I've interviewed on this program, and you're going to hear a lot of very interesting stuff, like Major Edwin Easley from the 509th Bomb Group, Provost Marshal, saying that he still can't talk about the incident because he's still sworn to secrecy. Colonel Thomas DuBose, Chief of Staff of the Eighth Air Force, saying the balloon story was indeed a cover story to keep the press off General Ramey's back. So that should be a very interesting program. That's tomorrow night, John Kirby. All right, we will get back to our Plutonium friend, Karl Grossman, in just a moment. Now back to Karl Grossman. You're where in New York?
+Imagine 72.3 pounds of plutonium oxide coming back at Earth like a bullet at 42,000 miles an hour, somewhere between two and 500 miles above Earth, to slingshot it towards Saturn. Now, I'm sure that NASA would tell us nothing can go wrong, and in effect, they are telling us that. But even should it go wrong, they're telling us that they've got this stuff in bank vault-like conditions, right? So we're going to once again lay out these bank vault-like conditions for you in a moment. Listen, tomorrow night, John Kirby is going to be here at the beginning of the program, and he will bring with him some interviews that I think you're going to be very interested in. Walter Haut, who was the base PR officer at Roswell, Frank Kaufman, one of the men in charge of the cleanup at Roswell, will be interviewed. He'll play a very historic audio tape of Jesse Marcel Sr., now of course passed on, calling his son Jesse Marcel Jr., whom I've interviewed on this program, and you're going to hear a lot of very interesting stuff, like Major Edwin Easley from the 509th Bomb Group, Provost Marshal, saying that he still can't talk about the incident because he's still sworn to secrecy. Colonel Thomas DuBose, Chief of Staff of the Eighth Air Force, saying the balloon story was indeed a cover story to keep the press off General Ramey's back. So that should be a very interesting program. That's tomorrow night, John Kirby. All right, we will get back to our Plutonium friend, Karl Grossman, in just a moment. Now back to Karl Grossman. Karl, you're where? In New York?
 
 [00:22:32] Karl Grossman:  
-I am in New
+I am in New York.
 
-[00:22:32] Art Bell:  
-York. Okay, all right. Let us now again discuss the bank vault conditions that this 72.3 pounds of plutonium is going to be encased in, so that should it come flying back, why they will simply go to wherever this bank vault falls and pick it up intact and take it away safely, right?
+[00:22:33] Art Bell:  
+Okay, all right. Let us now again discuss the bank vault conditions that this 72.3 pounds of plutonium is going to be encased in, so that should it come flying back, why they will simply go to wherever this bank vault falls and pick it up intact and take it away safely, right?
 
 [00:22:54] Karl Grossman:  
-Well, that's what they would. The impression that the PR people from NASA would like to lead. But as I say, Poehler, and indeed he wrote a letter when he's on the draft environmental impact statement for Cassini, where he goes through these measurements, and I should just perhaps add it. It starts off with the 0.02 inches or three 1/28 of an inch of iridium, and then it's followed, he notes, by two graphite shells, each less than a quarter inch thick, insulating foil, and finally a quarter 1/16 inch thin aluminum. And you know, he says this is not hardly shielding at all. This isn't heavily shielded. And he goes on and on about there's the possibility here for, as he describes it, Dr. Poehler, the mother of all accidents, if the tallest plutonium gets out. And
+Well, that's what they would. The impression that the PR people from NASA would like to lead. But as I say, Poehler, and indeed he wrote a letter when he's on the draft environmental impact statement for Cassini, where he goes through these measurements, and I should just perhaps add it. It starts off with the 0.02 inches or three 1/28 of an inch of iridium, and then it's followed, he notes, by two graphite shells, each less than a quarter inch thick, insulating foil, and finally a quarter 1/16 inch thin aluminum. And you know, he says this is not hardly shielding at all. This isn't heavily shielded. And he goes on and on about there's the possibility here for, as he describes it, Dr. Poehler, the mother of all accidents, if all this plutonium gets out. And-
 
 [00:23:52] Art Bell:  
 All right, let's examine the facts. You described the shielding.
@@ -128,16 +128,22 @@ All right, let's examine the facts. You described the shielding.
 Right.
 
 [00:23:56] Art Bell:  
-What exactly would that really withstand? What do we
+What exactly would that really withstand? What do we know?
 
 [00:24:02] Karl Grossman:  
-It wouldn't withstand much. It wouldn't withstand a serious flyby accident where the thing would be coming in at forty-two thousand miles an hour. The that that reentry scenario would, and again, NASA admits would break up the modules containing the plutonium and.
+It wouldn't withstand much. It wouldn't withstand a serious flyby accident where the thing would be coming in at forty-two thousand miles an hour. The that that reentry scenario would, and again, NASA admits would break up the modules containing the plutonium and-
 
 [00:24:24] Art Bell:  
 Oh, they do admit that.
 
 [00:24:25] Karl Grossman:  
-Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October sixth, in an accident, the cement will bust open. This stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa. Right. And they admit in the environmental impact statement that there's an accident and the stuff, these modules fall on Africa. If they hit rocks on Africa, the plutonium gets out. And the next big concern is the flyby. So, no, these are not bank vaults whatsoever. It's iridium is very strong metal, of course, but we're talking here about a very, very strong likelihood of rupture in all these various cases. What NASA has going for it, I suppose, is the claim. I mean, this is the basic defense: the likelihood, the probability of a catastrophic accident dispersing this plutonium.
+Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October sixth, in an accident, the cement will bust open. This stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa.
+
+[00:25:08] Art Bell:  
+Right.
+
+[00:25:09] Karl Grossman:  
+And they admit in the environmental impact statement if there's an accident and the stuff, these modules fall on Africa. If they hit rocks on Africa, the plutonium gets out. And the next big concern is the flyby. So, no, these are not bank vaults whatsoever. It's iridium is very strong metal, of course, but we're talking here about a very, very strong likelihood of rupture in all these various cases. What NASA has going for it, I suppose, is the claim. I mean, this is the basic defense: the likelihood, the probability of a catastrophic accident dispersing this plutonium.
 
 [00:25:52] Art Bell:  
 Slim.
@@ -2099,10 +2105,10 @@ Beats most skin creams. But you know, it's such a distasteful thing, this drinki
 It's actually flavored.
 
 [02:18:44] Art Bell:  
-Flavored.
+Flavored?
 
 [02:18:44] Caller 20:  
-Flavorings, it's not what you see in the movies where someone just goes to someone's neck or rips open a vein or it's ingested through other means. Like I say at our bar, the Blue Crystal,
+Different flavorings. It's not what you see in the movies where someone just goes to someone's neck or rips open a vein or it's ingested through other means. Like I say at our bar, the Blue Crystal,
 
 [02:19:00] Art Bell:  
 Yeah,

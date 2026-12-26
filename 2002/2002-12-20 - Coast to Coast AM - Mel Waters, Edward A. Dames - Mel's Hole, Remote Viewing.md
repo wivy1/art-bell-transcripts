@@ -1252,10 +1252,22 @@ Ah, well, that may well occur anyway, as you know, my wife was born in Hawaii, a
 I'll show you my lair.
 
 [01:15:43] Art Bell:  
-Your lair, huh? That place where you're going to just ride it out, it will be something we can ride out.
+Your lair, huh?
+
+[01:15:44] Edward A. Dames:  
+Uh-huh.
+
+[01:15:45] Art Bell:  
+That place where you're going to just ride it out?
+
+[01:15:47] Edward A. Dames:  
+Right.
+
+[01:15:48] Art Bell:  
+It will be something we can ride out?
 
 [01:15:51] Edward A. Dames:  
-Well, no, it's going to affect everybody, everybody, and there's nobody's going to the entire world is going to suffer in this one. This is catastrophic, and I agree with Sylvia Browne that this it's so big, it's so very big. There's something almost supernatural ahead. It's so very big,
+Well, no, it's going to affect everybody, everybody, and there's nobody's going to- the entire world is going to suffer on this one. This is catastrophic, and I agree with Sylvia Browne that this it's so big, it's so very big. There's something almost supernatural ahead. It's so very big,
 
 [01:16:16] Art Bell:  
 Almost supernatural.

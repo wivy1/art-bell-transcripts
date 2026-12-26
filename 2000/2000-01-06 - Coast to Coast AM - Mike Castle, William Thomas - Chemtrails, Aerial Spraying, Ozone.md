@@ -589,28 +589,40 @@ Hello. Hello. Oh, am I on here?
 Yes, you are.
 
 [00:59:13] Caller 3:  
-Okay, I'm calling from Vancouver, British Columbia. If I'm talking too fast, please slow me down because I got a lot to say here, but I got questions. We have a lot of contrails happening here, and yet most people don't realize because they're so high up. I wanted to just, the Learjet really enjoyed your program with Wayne Green last night. Art Bell. Thank you. And thank you for your other side of the story, Mike Castle. Jimmy Pattison was mentioned on Wayne Green's program last night. He has a Learjet. He loves Vancouver. He's from Vancouver. We're concerned about Vancouver. Get a hold of Jimmy Pattison. I bet you he's in Palm Springs there, and Frank Sinatra's old house. We hear.
+Okay, I'm calling from Vancouver, British Columbia. If I'm talking too fast, please slow me down because I got a lot to say here, but I got questions. We have a lot of contrails happening here, and yet most people don't realize because they're so high up. I want to suggest Learjet. Really enjoyed your program with Wayne Green last night, Art Bell.
+
+[00:59:34] Art Bell:  
+Thank you.
+
+[00:59:35] Caller 3:  
+And thank you for your other side of the story, Mike Castle. Jimmy Pattison was mentioned on Wayne Green's program last night. He has a Learjet. He loves Vancouver. He's from Vancouver. We're concerned about Vancouver. Get a hold of Jimmy Pattison. I bet you he's in Palm Springs there, and Frank Sinatra's old house. We hear.
 
 [00:59:59] Art Bell:  
 Okay, well, it's a good guess that somebody will volunteer their services with an aircraft that can get to altitude.
 
 [01:00:06] Caller 3:  
-Yeah, well, I just figured he cared a lot. He cares a lot about Vancouver and a lot for our beautiful city up here. And these chemtrails, I'm very concerned about. Now, incidentally, I have a 38-page hard copy from Will Thomas where he has already taken samples from a small airplane, and I want to know how can anyone justify such deadly pathogens that Will Thomas states in this hard copy? I've got it in my hand, right? Including the fact that the chemtrails base is in a diethyl bromide base, which is on the OSHA occupational safety and hazardous list as a highly carcinogenic substance. Do you agree with that, Mike?
+Yeah, well, I just figured he cared a lot. He cares a lot about Vancouver and a lot for our beautiful city up here. And these chemtrails, I'm very concerned about. Now, incidentally, I have a 38-page hard copy from Will Thomas where he has already taken samples from a small airplane, and I want to know how can anyone justify such deadly pathogens that Will Thomas states in this hard copy? I've got it in my hand.
+
+[01:00:34] Art Bell:  
+Right.
+
+[01:00:34] Caller 3:  
+Including the fact that the chemtrails base is in a diethyl bromide base, which is on the OSHA occupational safety and hazardous list as a highly carcinogenic substance.
+
+[01:00:47] Art Bell:  
+Do you agree with that, Mike?
 
 [01:00:48] Mike Castle:  
 Yes.
 
-[01:00:50] Caller 3:  
-How can it be justified?
+[01:00:50] Art Bell:  
+How can it be justified? I don't know.
 
 [01:00:52] Mike Castle:  
-I don't know. Oh no, I thought you meant is it highly carcinogenic?
+Oh no, I thought you meant is it highly carcinogenic?
 
-[01:00:55] Caller 3:  
-Yeah, that is what I meant with respect to the question to you, Mike. And you said yes. How can it be justified?
-
-[01:01:16] Mike Castle:  
-I don't know. I have no answer.
+[01:00:55] Art Bell:  
+Oh, yeah, that is what I meant with respect to the question to you, Mike. And you said yes. How can it be justified? I don't know. I have no answer.
 
 [01:01:21] Caller 3:  
 Okay. At some of the other substances, according to Will Thomas's report, like I say, I've got the hard copy in my hand, is that there are funguses and in form informed of yeast, fungus, mold spores, mycoplasma. He's mentioned mycoplasma, fermentans, mycoplasma, chlamydia, which causes half the heart attacks because it's a similar cellular structure to our heart, the cell structure. N. N. pneumococci bacteria, pneumonia viruses, meningococci bacteria. I've written them all down. I think I've got every report that. He's ever been on the radio, and we're very concerned about these highly pathogenic substances.
@@ -634,10 +646,10 @@ Yeah. Well, like you.
 I was not aware of the thirty-eight page report.
 
 [01:02:42] Caller 3:  
-Well, he, yeah, yeah, yeah. He wants to get it out to medical people. I've got a nursing teaching background, but I got it through another nurse, and he wants to get it out to doctors mostly and to media. And darn, media doesn't want to touch any of this. I know that.
+Well, he, yeah, yeah, yeah. He wants to get it out to medical people. I've got a nursing teaching background, but I got it through another nurse, and he wants to get it out to doctors mostly and to media. And darn, media doesn't want to touch any of this.
 
-[01:03:01] Art Bell:  
-Right. They don't. And William Thomas, if you're listening, you have my private number. Give me a call right now. So, you're right, ma'am. I it's a nasty little mixture, and I have no idea what it is. But I think we better. I guess we better find out. I hope we're not running right into some really secret black project.
+[01:02:59] Art Bell:  
+I know that. You're right, they don't. And William Thomas, if you're listening, you have my private number. Give me a call right now. So, you're right, ma'am. I it's a nasty little mixture, and I have no idea what it is. But I think we better. I guess we better find out. I hope we're not running right into some really secret black project.
 
 [01:03:23] Mike Castle:  
 Art.
@@ -768,11 +780,14 @@ I think it is. I've come to the conclusion that the word I used in the beginning
 [01:17:03] Art Bell:  
 People don't understand how serious this is. A couple of storms across France, and 300 million trees are down. 300 million trees in France. That's incredible, and so then I take you both agree to some, at least to some point, that these are connected. This environmental, whatever it is, and what's going on with our weather.
 
-[01:17:29] William Thomas:  
-I would agree that whoever is behind this program, this black operation, has deemed civilian casualties on the ground as acceptable losses. That the operation itself overrides those concerns, and I'll just note to both you gentlemen that this afternoon, one of my researchers came forward with a paper from one of the biggest national laboratories in the United States, written in drawing on Freeman Dyson's work, Mike, you'll be familiar with the physicist's work.
+[01:17:29] Mike Castle:  
+Yes.
 
-[01:18:06] Art Bell:  
-Yeah.
+[01:17:29] William Thomas:  
+I would agree that whoever is behind this program, this black operation, has deemed civilian casualties on the ground as acceptable losses. That the operation itself overrides those concerns, and I'll just note to both you gentlemen that this afternoon, one of my researchers came forward with a paper from one of the biggest national laboratories in the United States, written in 1998, drawing on Freeman Dyson's work, Mike, you'll be familiar with the physicist's work.
+
+[01:18:06] Mike Castle:  
+Yep.
 
 [01:18:06] William Thomas:  
 In 79, he called for the spraying of fine particles into the atmosphere to cool the planet and protect against greenhouse warming. In 1998, this paper was written. I have it here in front of me. It outlines a similar program costing $1 billion a year, a fraction, the paper says, of the 100 billion dollars it would cost to curtail petroleum emissions. One billion dollar a year program to cool the planet by 1%. From my work during the Gulf War in the Gulf, talking to atmospheric scientists in Jordan. In fact, the chief scientific advisor to the King of Jordan, I learned that a 1% drop in temperatures is a major, major contribution to climate change. In this case, perhaps to soften the greenhouse warming. So, I'm prepared to look at either the ozone or the greenhouse warming scenarios in terms of this spraying. Particularly when we look at the U.S. Air Force's own document, owning the weather, and they talk about cloud screens. A question for you, Mike. Bacteria released into the atmosphere around 20,000 feet or so, traveling upwards, I would assume would be destroyed by ultraviolet radiation and the cold temperatures at higher altitudes.
