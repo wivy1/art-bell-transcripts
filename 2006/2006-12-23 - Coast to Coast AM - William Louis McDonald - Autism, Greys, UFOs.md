@@ -254,10 +254,10 @@ I do.
 Okay.
 
 [00:47:13] Art Bell:  
-And I also have had people like the human calculator on my program. His social skills are pretty much intact, but he can do things that they're just not human. Bill, that's all there is to it. He can do numbers and all the rest of it, calculate things at a speed that nobody can keep up with on a calculator. It's just it's mind boggling, literally. That means that all our brains are really if if whatever is doing this manifests, all our brains are capable of this superhuman type behavior. but
+And I also have had people like the human calculator on my program. His social skills are pretty much intact, but he can do things that- well, they're just not human, Bill. That's all there is to it. He can do numbers and all the rest of it, calculate things at a speed that nobody can keep up with on a calculator. It's just it's mind boggling, literally. That means that all our brains are really if if whatever is doing this manifests, all our brains are capable of this superhuman type behavior, I guess.
 
 [00:47:55] William Louis McDonald:  
-In some autistics, Art, the superhuman behavior has not yet manifested. They haven't found their talent,
+But in some autistics, Art, the superhuman behavior has not yet manifested. They haven't found their talent,
 
 [00:48:01] Art Bell:  
 Right?

@@ -1525,10 +1525,16 @@ Many areas, then he is altogether too liberal for you.
 Well, too liberal. I see. I regard liberalism and the way he is liberal as fatal errors. I regard. But listen, I'm a little man. No wonder they didn't make me pope. I couldn't manage it at. But I mean, I can't judge him just from my poor little mind. It is very dangerous what he is attempting to do outside of sexual morality. It is very dangerous. He is endangering the integrity of his organization, not of Catholic faith, but the organization itself is in danger due to his liberalism as regards sharing things with other religions.
 
 [02:03:41] Art Bell:  
-So then, given an opportunity, you would urge him to resign. that's
+So then, given an opportunity, you would urge him to resign.
+
+[02:03:47] Malachi Martin:  
+Ah.
+
+[02:03:48] Art Bell:  
+Aha.
 
 [02:03:49] Malachi Martin:  
-That's a judgment I'd be afraid to make because, as I say, I'm just a poor little fella.
+That's- that's a judgment, Art, I'd be afraid to make because I'm- as I say, I'm just a poor little fella. I really have-
 
 [02:03:54] Art Bell:  
 On the air, doctor, or off the air?

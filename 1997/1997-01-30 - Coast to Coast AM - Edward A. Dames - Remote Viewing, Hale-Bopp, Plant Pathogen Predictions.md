@@ -404,10 +404,10 @@ At least.
 Right. So you're telling me that you've created a videotape that will teach people how to do what you do.
 
 [00:43:39] Ed Dames:  
-We have an introductory video that will show everyone that this is real and that they can do it themselves. It's quite a shocking thing when you do it for yourself in the privacy of your own home. After going through some very easy step-by-step instructions, your work shows you that you can do that, and you look around and you're the only one there. That can that's quite a mind-boggling thing. And there is a four-tape intermediate course, a module that is the complete home study course. Advanced modules are in development, and those are medical, space sciences, things like that. but those the. Why are you
+We have an introductory video that will show everyone that this is real and that they can do it themselves. It's quite a shocking thing when you do it for yourself in the privacy of your own home. After going through some very easy step-by-step instructions, your work shows you that you can do that, and you look around and you're the only one there. That can- that's quite a mind-boggling thing. And there is a four-tape intermediate course, a module that is the complete home study course. Advanced modules are in development, and those are medical, space sciences, things like that. But those, the basic-
 
 [00:44:17] Art Bell:  
-Why are you doing this, Ed?
+Why are you do- why are you doing this, Ed?
 
 [00:44:18] Ed Dames:  
 We have two reasons. It's just not effective to train 30 people a year in this. It's just you know what in the wind. That's one reason.
@@ -2692,7 +2692,13 @@ Well, what's being done here is giving people information and giving them a chan
 Right.
 
 [03:16:22] Caller 27:  
-We're still in a situation. Most people in this country are in a situation of having like a mortgaged home. going to What's going to happen as far as the economic picture? I mean, are we going to be told to take our supplies and move out on the street, or do you see just such a sudden economic collapse? It's just going to collapse. There's not going to be anybody in the mortgage companies to collect.
+We're still in a situation. Most people in this country are in a situation of having like a mortgaged home. What's going to happen as far as the economic picture? I mean, are we going to be told to take our supplies and move out on the street, or do you see just such a sudden economic collapse-
+
+[03:16:45] Ed Dames:  
+It's just going to collapse.
+
+[03:16:45] Caller 27:  
+That there's not going to be anybody in the mortgage companies to collect?
 
 [03:16:48] Ed Dames:  
 It's just going to collapse. It's going to collapse all around their ears, all at once, like the one-hoss shay.

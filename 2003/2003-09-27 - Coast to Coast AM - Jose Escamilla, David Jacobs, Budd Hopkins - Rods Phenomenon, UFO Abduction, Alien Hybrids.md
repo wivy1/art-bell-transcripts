@@ -314,10 +314,10 @@ But you are willing to meet with this Mr. Bessent and under the right circumstan
 By all means, I did it with Fox TV. We set up five cameras at different shutter settings, and we you know, rods flew through, insects flew through, birds flew through. We got rods, we got insects, we got birds. I mean,
 
 [00:29:13] Art Bell:  
-All right. Well, it's been
+All right. Well, it's been a long-
 
 [00:29:14] Jose Escamilla:  
-No problem. problem.
+Sure. No problem. Let's do it.
 
 [00:29:15] Art Bell:  
 A long time since I have spoken to you, so let me ask you this: Is there any recent breaking news about rods and what you believe them to be that would help us? I mean, we've always asked, well, what are they? What do they want? What are they doing here? A million questions. Why no one's ever found one? Is there anything new in the rod world as you see it?
