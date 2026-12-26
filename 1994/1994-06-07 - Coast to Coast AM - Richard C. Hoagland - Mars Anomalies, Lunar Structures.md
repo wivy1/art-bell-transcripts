@@ -2276,7 +2276,13 @@ Hello. Where are you, sir?
 I'm in Goleta.
 
 [01:55:37] Art Bell:  
-Goleta, California. All right. Good.
+Goleta, California.
+
+[01:55:37] Caller 4:  
+California.
+
+[01:55:38] Art Bell:  
+All right. Good.
 
 [01:55:38] Caller 4:  
 Listen to you on 990. I just wanted to tell you, Art. Thanks God that you're out here. That that we actually this is America, and that we actually have this information available to us. And it you broke the story, and thank you very much.

@@ -26,7 +26,19 @@ Well, hi, thank you. It's a pleasure to be here, Art. This is Chunga and I'm a l
 Thank you. Can I call you Jimmy?
 
 [00:23:36] Jimmy Chunga:  
-Sure, absolutely. You can call me yeah Chunga. Everybody, you know, all my friends call me Chunga, but if you're more comfortable calling me Jimmy, that's you know, be my guest.
+Sure, absolutely. You can call me-
+
+[00:23:38] Art Bell:  
+Chunga is-
+
+[00:23:38] Jimmy Chunga:  
+Yeah, Chunga. Everybody, you know, all my friends call me Chunga, but if you're more comfortable-
+
+[00:23:41] Art Bell:  
+Chunga.
+
+[00:23:42] Jimmy Chunga:  
+Calling me Jimmy, that's you know, be my guest.
 
 [00:23:43] Art Bell:  
 Definitely, Jimmy. And well, it's great to have you on, Jimmy. It's a good free open format where we have more actual show than commercials, and I assume we also have with us tonight Brendan Cook.

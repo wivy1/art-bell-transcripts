@@ -2338,7 +2338,7 @@ Hello.
 Hello there.
 
 [02:29:45] Caller 6:  
-Hi. Hi, Art. Hi Anderson. There. I was just wondering if you've tried this. I know you said you're having trouble. I guess with the Doppler effect. There, I said that's basically our harmonic problem you're having. Is that with the stability of the lasers? Basically, is what you had a problem with?
+Hi. Hi, Art. Hi, Anderson there. I was just wondering if you've tried this. I know you said you're having trouble. I guess with the Doppler effect. There, I said that's basically our harmonic problem you're having. Is that with the stability of the lasers, basically, is what you're having a problem with?
 
 [02:30:01] David Anderson:  
 Well, what happens is, you know, the boundary layer of the field always has a Doppler effect, but when we slow the time rate, the thickness of the boundary layer expands into the core of the field. So typically, the about the Doppler effect is constricted to the outer shell of the field. When we retard the time rate or slow down the time rate in the core and that boundary layer becomes thicker, it collapses into the core, and basically anything inside the field, most of it can be exposed to the Doppler. Typically, we like to keep it on the outside where it's away from the samples or instrumentation inside the core.

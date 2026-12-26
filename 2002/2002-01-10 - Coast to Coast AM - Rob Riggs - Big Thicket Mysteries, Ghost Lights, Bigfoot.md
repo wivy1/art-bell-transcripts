@@ -2155,7 +2155,13 @@ You know, I mean, and a couple of other crazy things have happened to me up ther
 Where was this?
 
 [02:02:21] Caller 10 (George):  
-This is up at this is in the High Sierras. Uh-huh. It's a real sort of sacred ground there, you know.
+This is up at this is in the High Sierras.
+
+[02:02:24] Rob Riggs:  
+Uh-huh.
+
+[02:02:25] Caller 10 (George):  
+It's a real sort of sacred ground there, you know.
 
 [02:02:27] Rob Riggs:  
 Right.
@@ -2176,10 +2182,22 @@ Yeah, there are some traditions that claim that they are like familiars to
 You know that they come into they call them in you know they come in and that's why you know they're like a spirit so that's why nobody ever finds them you know.
 
 [02:03:06] Rob Riggs:  
-So they live in two worlds.
+So they live in two worlds, as they say.
 
 [02:03:08] Caller 10 (George):  
-Exactly, you know they come they coming in and out of you know this you know and it's yeah Art you ought to look up a couple of Ayurveda medicine man you're right in the thick of it.
+Exactly, you know-
+
+[02:03:09] Rob Riggs:  
+Yeah.
+
+[02:03:10] Caller 10 (George):  
+They come, they coming in and out of, you know, this-
+
+[02:03:12] Rob Riggs:  
+Uh-huh.
+
+[02:03:12] Caller 10 (George):  
+You know, and it's- Yeah, Art, you ought to look up a couple of Paiute medicine men. You're right in the thick of it.
 
 [02:03:19] Art Bell:  
 In the thick of it, all right. Your book,

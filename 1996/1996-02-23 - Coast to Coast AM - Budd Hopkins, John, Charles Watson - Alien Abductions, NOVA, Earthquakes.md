@@ -111,7 +111,13 @@ Oh, absolutely. And a vicious one. A thoroughly vicious one. Because of the fact
 Well, they didn't even really try to investigate.
 
 [00:19:24] Budd Hopkins:  
-Oh, there's no investigation done at all. And as John will explain, one of the most important things is John Volunteered uh he said he would do any kind of test that they wanted uh he would do any psychological test if they wanted any medical examinations MRIs x-rays he would volunteer he would volunteer that they come to his home and check out his family and his son who was uh actually uh john remembered seeing his son in an abduction experience his son has already uh described abduction experiences all right They refuse to investigate
+Oh, there's no investigation done at all. And as John will explain, one of the most important things is John Volunteered uh he said he would do any kind of test that they wanted uh he would do any psychological test if they wanted any medical examinations MRIs x-rays he would volunteer he would volunteer that they come to his home and check out his family and his son who was uh actually uh john remembered seeing his son in an abduction experience his son has already uh described abduction experiences.
+
+[00:19:54] Art Bell:  
+All right. Hold-
+
+[00:19:56] Budd Hopkins:  
+They refuse to investigate.
 
 [00:19:57] Art Bell:  
 Hold it right there, Budd and John. And we'll come back and we will find out what John's story is. That's coming next. My guest is Budd Hopkins and John. Coming next.

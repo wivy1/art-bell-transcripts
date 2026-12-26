@@ -1415,6 +1415,9 @@ Hello.
 My name is Hi Father Coomaraswamy. Basically, want to number one offer a little bit of assistance into a demonstration on the existence of the devil. And Art, I think that at least as far as you have said before, I think you have a feeling that there is truly evil in the world, and there are evil people.
 
 [01:35:17] Art Bell:  
+It-
+
+[01:35:17] Caller 11:  
 Is it true?
 
 [01:35:18] Art Bell:  

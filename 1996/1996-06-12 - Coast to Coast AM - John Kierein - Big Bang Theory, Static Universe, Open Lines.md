@@ -2850,22 +2850,28 @@ Hello, Mark.
 Hey, about this deal with
 
 [03:16:51] Art Bell:  
-You're not Mark the atheist, right?
+You're not Mark the atheist, are you?
 
 [03:16:53] Caller 45 (Mark):  
-Oh no, sir,
+Oh no, sir. No, sir, no, sir.
 
 [03:16:53] Art Bell:  
-No sir, no sir. Well, there is an atheist down there among you.
+All right, all right. Well, there is an atheist down there among you.
 
 [03:16:57] Caller 45 (Mark):  
-Yeah, I know. He's called the atheist in
+Yeah, I know. He's called the atheist in Louisiana.
 
 [03:17:00] Art Bell:  
-Louisiana. Really? Well,
+Really?
 
 [03:17:00] Caller 45 (Mark):  
-I mean, when he says it, it's a thing. When you read it, you see Mark the atheist in Louisiana, but I don't know what city that is. Anyway, I'm, I want to kind of address the deal with the universe, rather static, a stationary, or expanding, or contracting.
+Well, I mean, when he says it, it's a thing. When you read it, you see-
+
+[03:17:03] Art Bell:  
+Oh, I see.
+
+[03:17:04] Caller 45 (Mark):  
+Mark the atheist in Louisiana, but I don't know what city that is. Anyway, I'm, I want to kind of address the deal with the universe, rather static, a stationary, or expanding, or contracting.
 
 [03:17:15] Art Bell:  
 Yes.

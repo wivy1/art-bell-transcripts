@@ -675,7 +675,19 @@ Well, that object that other people saw was 15 minutes after the event of which 
 All right, that helps a lot.
 
 [01:19:02] Derrel Sims:  
-And this was it was crucial for Michael in his discussions concerning this event with him as well. And the general has a very how shall I say, a civilian oriented quality to his a lot of his work, and it doesn't well Well, look, it's a very unique and unusual job title description, and which, of course, he will not get into for various reasons. But there's no question, Mr. General.
+And this was it was crucial for Michael in his discussions concerning this event with him as well. And the general has a very how shall I say, a civilian oriented quality to his a lot of his work, and it doesn't-
+
+[01:19:30] Art Bell:  
+Well, look, I-
+
+[01:19:30] Derrel Sims:  
+It's a very unique and unusual job title description, and which, of course, he will not get into for various reasons. But-
+
+[01:19:44] Art Bell:  
+I can vouch-
+
+[01:19:44] Derrel Sims:  
+There's no question he's a general.
 
 [01:19:45] Art Bell:  
 Yeah, I can vouch for Michael Lindemann a thousand percent. He is one of the toughest, most skeptical investigators that I think we've got in the entire field. So, if he has verified the general's validity, then I have no question about it. And of course, Dr. Leir, if you have known the man for 30 years, then again, I have no question about the validity of the general at all. I am simply surprised that he's willing to come forward, and even with his voice modified as it is, there has got to be some danger to this. So, gentlemen, hold on. We will come back after the break and continue with this. How many of you out there have wondered about some apparent flaming object seen crossing our skies with sparks behind it? And of course, everybody always says it's a meteorite. I'm about the only one who's been saying, "How do you know it's a meteorite?" And they never have an answer to that until you find one on the ground and you see, uh huh, a meteorite. You have no way of knowing, do you? And now, with what you have just heard, and what you are yet to hear, you have more of a reason than ever to doubt. I really do wonder how long they're going to let me do this, don't you? This is Coast to Coast AM. Stay right where you are.

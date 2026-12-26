@@ -2273,7 +2273,7 @@ That was amazing.
 That was really, really something. But I had to call and say hi and you know welcome back from your vacation.
 
 [03:04:20] Art Bell:  
-Oh, it's good to be back.
+Oh, it's- God, it's good to be back.
 
 [03:04:22] Caller 34 (Steve):  
 I bet it is.
@@ -2282,10 +2282,10 @@ I bet it is.
 You'll never know.
 
 [03:04:23] Caller 34 (Steve):  
-Thank you sir. All right take care.
+Thank you, sir.
 
-[03:04:25] Art Bell:  
-You'll never know how good it is to be back. I have done I meant to say something about that. I done entirely too much traveling. I am sick of traveling. I am staying home now for a long time. I'm going to enjoy staying home, looking at familiar surroundings, talking to people who speak my language, and eating food that I am familiar with. Things like hamburgers, American things. The one complaint that I have about going to foreign countries is food. I am hopelessly addicted to American food, and I am absolutely convinced that most people in Europe don't have a hint of how to cook meat, particularly in France, I might add, and I might add also the Italians. The Italians and the French don't have a clue how to serve and cook meat, and so in a lot of ways I'm very, very, very pleased to be home. And if I don't have to do any more travel for at least a number of months, I'm happy. West of the Rockies, your first-time callers, area 702-727-1222. So Julie, we've got to start all over again. I'm afraid.
+[03:04:24] Art Bell:  
+All right, take care. You'll never know how good it is to be back. I have done I meant to say something about that. I done entirely too much traveling. I am sick of traveling. I am staying home now for a long time. I'm going to enjoy staying home, looking at familiar surroundings, talking to people who speak my language, and eating food that I am familiar with. Things like hamburgers, American things. The one complaint that I have about going to foreign countries is food. I am hopelessly addicted to American food, and I am absolutely convinced that most people in Europe don't have a hint of how to cook meat, particularly in France, I might add, and I might add also the Italians. The Italians and the French don't have a clue how to serve and cook meat, and so in a lot of ways I'm very, very, very pleased to be home. And if I don't have to do any more travel for at least a number of months, I'm happy. West of the Rockies, your first-time callers, area 702-727-1222. So Julie, we've got to start all over again. I'm afraid.
 
 [03:05:50] Caller 35 (Julie):  
 That's right. I forgot. I can't say my last name.
