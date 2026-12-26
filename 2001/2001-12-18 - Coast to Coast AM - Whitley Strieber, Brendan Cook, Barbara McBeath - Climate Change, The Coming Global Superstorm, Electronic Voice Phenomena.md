@@ -2058,7 +2058,7 @@ All right, if we were to bring these on the air, they would be so indecipherable
 Yes, we have some in German, Spanish. I believe we've got some in what sounds like French.
 
 [02:28:18] Art Bell:  
-Okay. Oh, wildcard line, you're on the air with the G I S. Hello.
+Okay. Oh, wildcard line, you're on the air with the GIS. Hello.
 
 [02:28:23] Caller 2:  
 Hi. This is almost as chilling as Some Velvet Morning, Art.

@@ -157,22 +157,22 @@ On these, on the same day?
 [00:11:39] Louis Turi:  
 Yes, including oil spill. It's all ahead. I see it very clearly. That's why I'm not afraid to put my signature on my prediction.
 
-Are you going to realize the value of my work? As I said, thousands of people here in California and in Arizona have seen me on two TV and on the radio at the same time, giving the exact date of the Kobe, Japan, earthquake and the exact date for the second aftershock, including - I can't even remember, but it's all certified. Whoever does not believe me, I have the TV shows, I have the audio tape. My prediction of the Hurricane Andrew was certified, sent to George Bush. The, the Russian coup, name it. I can't even remember. Even the O. J. Simpson. Let me, let me just show you. When I was in San Diego and I was actually predicting O. J. Simpson. Listen to this, just a second.
+Are you going to realize the value of my work? As I said, thousands of people here in California and in Arizona have seen me on two TV and on the radio at the same time, giving the exact date of the Kobe, Japan, earthquake and the exact date for the second aftershock, including - I can't even remember, but it's all certified. Whoever does not believe me, I have the TV shows, I have the audio tape. My prediction of the Hurricane Andrew was certified, sent to George Bush. The, the Russian coup, name it. I can't even remember. Even the O.J. Simpson. Let me, let me just show you. When I was in San Diego and I was actually predicting O.J. Simpson. Listen to this, just a second.
 
 [00:12:28] Art Bell:  
 All right. Oh, we're going to get some audio.
 
 [00:12:31] Mike Berger (recording):  
-It's Mike Berger from San Diego, the radio station San Diego, calling, returning your phone call. And yes, we remember your prediction about a major catastrophe with a sports, a major sports figure. And that worked out. Wow, unbelievable. By the way, you wanted O. J. Simpson's birthday. Here it is, July 9, 1947.
+It's Mike Berger from San Diego, the radio station San Diego, calling, returning your phone call. And yes, we remember your prediction about a major catastrophe with a sports, a major sports figure. And that worked out. Wow, unbelievable. By the way, you wanted O.J. Simpson's birthday. Here it is, July 9, 1947.
 
 [00:12:53] Louis Turi:  
 Wow! I got tons of this from my mail, from my mailbox, from my telephone, from the newspaper write-up. So I'm going to show you and prove to you the value of what it means to be a good astrologer, not somebody which is mainly financially oriented, but somebody concerned who wanted to help people save their life with nature's devastating force. God has given me the gift, and I want to prove it to the people who are helping me.
 
 [00:13:17] Art Bell:  
-All right, let me ask you: How did you make the prediction about O. J. Simpson?
+All right, let me ask you: How did you make the prediction about O.J. Simpson?
 
 [00:13:21] Louis Turi:  
-O. J. Simpson, I also said. Sudden enough, if this person heard the show, probably call you or call me back. Now -
+O.J. Simpson, I also said. Sudden enough, if this person heard the show, probably call you or call me back. Now -
 
 [00:13:28] Art Bell:  
 Now, now, wait a minute. I understand that from what I just heard there, you made a prediction regarding a disaster about a major sports figure, right?

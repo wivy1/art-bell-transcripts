@@ -2017,7 +2017,7 @@ So if you ask the question where are they, it's like a bug on a balloon saying w
 
 Okay, in fact there's a TV program called Sliders which talks about opening up wormholes between parallel universes. In the very first episode of Sliders, a boy reads a book and gets the idea. That book is my book. That's hyperspace. He's reading hyperspace in the first episode of Sliders. So they do in some sense occupy the same space, but it's in hyperspace. It's in the other dimension.
 
-In H. G. Wells' famous novel The Invisible Man, the invisible man was blown in an explosion a few inches off our universe. So think of a tabletop with a man living just an inch off the surface. He would be invisible. The people on the tabletop could not see this invisible man floating just inches above the tabletop. He'd be floating in the fourth dimension, and that was the origin of invisibility in H.G. Wells' famous novel, The Invisible Man. That's why he was invisible.
+In H.G. Wells' famous novel The Invisible Man, the invisible man was blown in an explosion a few inches off our universe. So think of a tabletop with a man living just an inch off the surface. He would be invisible. The people on the tabletop could not see this invisible man floating just inches above the tabletop. He'd be floating in the fourth dimension, and that was the origin of invisibility in H.G. Wells' famous novel, The Invisible Man. That's why he was invisible.
 
 [03:16:13] Art Bell:  
 Well, Doctor, we're out of time, and I'm out of time, and it has been, I cannot tell you, over now the years actually having you on the program, such a pleasure. You're such a treat. I want to thank you for being here tonight. Thank you for being part of my final program on the air.

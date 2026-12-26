@@ -1109,7 +1109,7 @@ Well, don't lose that amateur radio license of yours.
 I know. I have that. I definitely have that, and I have emergency power with which to run it. And you can bet that you would find me on shortwave frequencies, finding some way to disseminate information. Obviously, not commercial radio, but I'd get on there, and there would be information. I guarantee you, somehow I'd get it out there. Somehow.
 
 [01:20:18] Edward A. Dames:  
-Well, the A R R L, the Amateur Radio Relay League, would support you.
+Well, the ARRL, the Amateur Radio Relay League, would support you.
 
 [01:20:25] Art Bell:  
 Well, they might. I've taken a few shots at them over the years too. Hold on, Ed. Stay right where you are. I was never exactly an ARRL person. I- they did something called incentive licensing. While I was out of the country, I spent a decade in the Far East, and when I came back, I found out that the license I had when I left wasn't the license I had when I got back, and I got very angry at the ARRL. So I'm not so sure about that. Bygones be bygones, Maybe so. This is Coast to Coast AM. All of a sudden, these prefeed hours are being picked up all across the nation. It's actually pretty exciting. In a moment, as well, cattle eating it may survive, but they could pass it on to humans. Sounds like something through milk. Sounds like something Ed said. So again, fungus. All of a sudden, we're getting all of these fungus stories.

@@ -170,7 +170,7 @@ So I mean, this machine had. I mean, this machine. You really feel like this. Yo
 I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time machine. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
 
 [00:18:19] Arnold Leibovit:  
-No, and I think a lot of that is attributed to Oliver, who designed it, and he was the fellow that did Independence Day. He was production designer, and also the director Simon Wells, who was the great-grandson of H. G. Wells, who directed actually ended up directing the film, and they toyed with a lot of. One of the things I respect a lot, and why I think the film really deserves a lot of attention and accolade, is what you're talking about. They spent a lot of time trying to be accurate in ways that George Pal really wasn't, in terms of the mechanics of the machine, the time sphere that surrounds the machine when it travels.
+No, and I think a lot of that is attributed to Oliver, who designed it, and he was the fellow that did Independence Day. He was production designer, and also the director Simon Wells, who was the great-grandson of H.G. Wells, who directed actually ended up directing the film, and they toyed with a lot of. One of the things I respect a lot, and why I think the film really deserves a lot of attention and accolade, is what you're talking about. They spent a lot of time trying to be accurate in ways that George Pal really wasn't, in terms of the mechanics of the machine, the time sphere that surrounds the machine when it travels.
 
 [00:19:00] Art Bell:  
 Well, these things are really important to science fiction nuts, and I'm one of them. So believe me, that's important. Whoever said it was dead right.
@@ -404,7 +404,7 @@ What?
 That's right.
 
 [00:33:06] Arnold Leibovit:  
-So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
+So, you know, you talk about H.G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
 
 [00:33:28] Art Bell:  
 That's a good point.

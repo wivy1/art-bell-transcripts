@@ -1418,7 +1418,7 @@ Yes, sir.
 I listened to you on the AM dial, 630. CHED.
 
 [02:22:01] Art Bell:  
-Yes, C H E D.
+Yes, CHED.
 
 [02:22:03] Caller 1 (Jim):  
 Right. Sorry to disagree with you, Art. I'm favoring Mr. Hoagland's.

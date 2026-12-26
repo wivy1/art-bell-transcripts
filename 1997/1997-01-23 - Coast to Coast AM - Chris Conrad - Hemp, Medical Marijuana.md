@@ -1223,7 +1223,7 @@ Well, my book that is currently available is called Hemp: Lifeline to the Future
 Yes,
 
 [02:06:51] Chris Conrad:  
-Our address is P. O. Box seven one zero nine three, and that's Los Angeles, California, and the zip is nine zero zero seven one.
+Our address is P.O. Box seven one zero nine three, and that's Los Angeles, California, and the zip is nine zero zero seven one.
 
 [02:07:05] Art Bell:  
 All right. Any phone numbers?

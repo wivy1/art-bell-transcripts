@@ -2021,7 +2021,7 @@ Well, I thought she was rather blatantly honest. Now, I certainly don't agree wi
 No, no, I am not the Satan. I want to purge and clean America. Purge and clean America.
 
 [02:49:50] Art Bell:  
-Is your middle name? Are you J. C. Adolf?
+Is your middle name? Are you J.C. Adolf?
 
 [02:49:53] Caller 31 (JC):  
 Who's that?

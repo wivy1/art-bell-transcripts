@@ -2685,7 +2685,7 @@ I wanted to just talk back to you a little bit about the lights over Phoenix.
 Yes, sir.
 
 [03:13:47] Caller 26:  
-The night after that, coming over Central California on I forty, actually coming out of L. A. to be closer to Southern. We saw saw the same lights.
+The night after that, coming over Central California on I forty, actually coming out of L.A. to be closer to Southern. We saw saw the same lights.
 
 [03:14:00] Art Bell:  
 A lot of people saw them, sir.

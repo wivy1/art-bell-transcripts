@@ -2396,7 +2396,7 @@ Hello,
 Hello, hello.
 
 [02:12:55] Caller 32:  
-Hi, yeah, I'm calling from L. A. I originally was dialing to confirm that, in fact, the numbers Wednesday were six six six.
+Hi, yeah, I'm calling from L.A. I originally was dialing to confirm that, in fact, the numbers Wednesday were six six six.
 
 [02:13:04] Art Bell:  
 Yeah, I know it's true. I've got it in front of me, so everybody stop sending it to me. What do you think about? I mean, I'm not crazy about numbers, you know. I don't go crazy over that sort of thing,

@@ -2275,7 +2275,7 @@ Yeah, I've got a solution to the welfare problem.
 Yeah, what is that?
 
 [03:06:39] Caller 26:  
-All right, now if you're going to get welfare, you have to turn in your TV. Okay, and also on on the on you know what happened up in L. A. yesterday with the kid getting killed. You know it does. You know I agree. We'll incorporate your ATF into getting those gangs. Of course, you know they're not-they're not going to be going after a church this time.
+All right, now if you're going to get welfare, you have to turn in your TV. Okay, and also on on the on you know what happened up in L.A. yesterday with the kid getting killed. You know it does. You know I agree. We'll incorporate your ATF into getting those gangs. Of course, you know they're not-they're not going to be going after a church this time.
 
 [03:07:02] Art Bell:  
 Yeah.

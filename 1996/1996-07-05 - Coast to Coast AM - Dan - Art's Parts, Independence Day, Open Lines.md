@@ -2800,7 +2800,7 @@ Yes, sir.
 How is Jim Berkland's predictions holding up?
 
 [02:40:31] Art Bell:  
-So far so good. I'm afraid to say it, or depending on how you look at it. Two quakes in the San Francisco area that match, one in Seattle that matches. L. A. Is hanging.
+So far so good. I'm afraid to say it, or depending on how you look at it. Two quakes in the San Francisco area that match, one in Seattle that matches. L.A. Is hanging.
 
 [02:40:42] Caller 36 (Maverick):  
 Okay. Guest suggestion. I heard the gentleman. I think he would be a very interesting interview. Would be at Stanley Hilton.

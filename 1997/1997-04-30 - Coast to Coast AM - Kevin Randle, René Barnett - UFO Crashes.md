@@ -898,7 +898,7 @@ Mad. No, no, no, no. A wild card line. Let me try this. You're on the air with K
 My name's George. Calling from L.A.
 
 [01:26:14] Art Bell:  
-L. A. Hi, George.
+L.A. Hi, George.
 
 [01:26:15] Caller 4 (George):  
 Kevin, I wonder, have you ever heard any kind of report, official or otherwise, coming from Palomar concerning possible sightings of any kind of UFOs?

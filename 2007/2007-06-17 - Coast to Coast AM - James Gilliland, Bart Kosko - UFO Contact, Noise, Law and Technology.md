@@ -1207,7 +1207,7 @@ I call it tinnitus. Answer is it often is. It can also be a bump on a head. An a
 But because so many people have already subjected themselves to hearing loss, doesn't that mean that a new rock band, sensitive as they might be to the idea that they're causing hearing damage, has to make it loud, or they're gonna they're gonna flop?
 
 [02:09:34] Bart Kosko:  
-Yeah, they do seem to be playing to an expectation there, and a lot of hard of hearing people. I know a lot of people here in L. A. in the music business, and they're all hard of hearing. A friend of mine produces obscure bands, and I always have to make sure I'm speaking to the correct ear-the left or the right one. He's almost totally deaf in the other one, and that's all too symptomatic, Art.
+Yeah, they do seem to be playing to an expectation there, and a lot of hard of hearing people. I know a lot of people here in L.A. in the music business, and they're all hard of hearing. A friend of mine produces obscure bands, and I always have to make sure I'm speaking to the correct ear-the left or the right one. He's almost totally deaf in the other one, and that's all too symptomatic, Art.
 
 [02:09:54] Art Bell:  
 Yeah, but as I'm saying, doesn't a new group have to make it loud? They have to play to the addiction.

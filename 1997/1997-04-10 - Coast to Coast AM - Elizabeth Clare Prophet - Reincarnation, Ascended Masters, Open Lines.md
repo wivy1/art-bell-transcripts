@@ -50,7 +50,7 @@ Well, I then decided. Well, I have to find a church. I have to find out about Go
 You are convinced that there is a big missing part of Christianity, not told that involves the teachings of reincarnation. Is that about right?
 
 [00:07:13] Elizabeth Clare Prophet:  
-That's absolutely true. That that reincarnation was removed in three twenty five A. D. In the Council of Nicaea.
+That's absolutely true. That that reincarnation was removed in three twenty five A.D. In the Council of Nicaea.
 
 [00:07:21] Art Bell:  
 I believe that is absolutely correct. Yes. Why was it taken out? Was it a fear?

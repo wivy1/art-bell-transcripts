@@ -598,7 +598,7 @@ Gordon. Short on time, you have a newsletter. All of these predictions and much 
 [01:00:10] Gordon-Michael Scallion:  
 The easiest way is that you can call our eight hundred number between 9 o'clock and 5 o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
 
-Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will get some information out your way.
+Or they can write for a free information package from our institute, and they can write to Matrix P.O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will get some information out your way.
 
 [01:00:53] Art Bell:  
 That is where you are, is in New Hampshire.

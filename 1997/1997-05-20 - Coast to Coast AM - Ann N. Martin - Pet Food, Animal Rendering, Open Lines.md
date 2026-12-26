@@ -319,7 +319,7 @@ Yes, because their heads are usually sent to labs for testing to be sure that it
 Huh. What is the actual rendering process? In other words, how do you take a whole animal, bag, tag, fur, and all, and render it into something that can be turned into food? How do you do that? I'm not sure. I really want to know, but I've got to ask.
 
 [00:22:42] Ann N. Martin:  
-No, it is disgusting. But what is done is the animals are taken to a rendering plant, and these there are quite a few all over Canada and the U. S. The animals are put in a machine that grinds, I mean grinds everything up. From there, they go down into a cauldron, more or less, where it's cooked at well, I guess it's around 220 Fahrenheit for about 20 minutes, the grease and everything. Now this isn't just dogs and cats; they're combined with all the other garbage. The grease floats to the top, and what goes to the bottom is dried and spun, and there's your meat meal.
+No, it is disgusting. But what is done is the animals are taken to a rendering plant, and these there are quite a few all over Canada and the U.S. The animals are put in a machine that grinds, I mean grinds everything up. From there, they go down into a cauldron, more or less, where it's cooked at well, I guess it's around 220 Fahrenheit for about 20 minutes, the grease and everything. Now this isn't just dogs and cats; they're combined with all the other garbage. The grease floats to the top, and what goes to the bottom is dried and spun, and there's your meat meal.
 
 [00:23:36] Art Bell:  
 What other animals are thrown into this process? I mean, horses?

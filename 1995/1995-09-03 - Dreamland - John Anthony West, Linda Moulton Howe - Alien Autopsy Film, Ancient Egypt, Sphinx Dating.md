@@ -535,7 +535,7 @@ You've got about seven minutes.
 Oh, great!
 
 [01:03:14] Art Bell:  
-All right, all right. We'll be right back. This is C B C.
+All right, all right. We'll be right back. This is CBC.
 
 [01:03:24] John Anthony West:  
 Mexico and so on, mainly Mexico, are certainly newer than the ones in Egypt, and they're they use they're they use a very different geometry and mathematics, and yet there are numerical relationships. My sense of it is that is that both stem... there's not a direct connection, I think, between Egypt and that earlier pre-Maya Mayan or pre-Mayan civilization, but I think both probably stem from a common source, and which which I think is that Atlantean civilization that went down around 10,000 B.C. Because there are enough parallels in the way that they use geometry and mathematics to make me think that the same order of knowledge is there, but not a direct connection. In other words, ancient Egyptians didn't go over and colonize Mexico and then subsequently build their pyramids in a totally different way, even though they're pyramids.

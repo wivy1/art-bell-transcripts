@@ -3085,7 +3085,7 @@ As you can tell, I am also a true native New Yorker.
 Oh.
 
 [02:40:25] Caller 39 (Steve):  
-I came from L. A. I get a little nervous whenever I talk to Art. He's so prolific. And I tuned into KFYI one night, being bored to death, basically, and there he was. And you know, I've been listening ever since. But I want to say something. I was I lived in Jericho, Long Island. You know where that is?
+I came from L.A. I get a little nervous whenever I talk to Art. He's so prolific. And I tuned into KFYI one night, being bored to death, basically, and there he was. And you know, I've been listening ever since. But I want to say something. I was I lived in Jericho, Long Island. You know where that is?
 
 [02:40:46] Jane Bell:  
 I've heard of it. I'm from Connecticut, actually, and moved to the end of Long Island from there. So I don't know much about toward the west, you know. But I know I've heard Jericho.

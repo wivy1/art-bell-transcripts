@@ -1728,7 +1728,7 @@ Hi, Art, how you doing?
 Okay, where are you?
 
 [02:09:05] Caller 2:  
-I am in L. A.
+I am in L.A.
 
 [02:09:07] Art Bell:  
 Okay.

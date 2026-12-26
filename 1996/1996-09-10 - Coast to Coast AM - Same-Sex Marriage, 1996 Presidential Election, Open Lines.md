@@ -1066,7 +1066,7 @@ But I thought those were pretty good. I love the raving lunatic. You know, he's 
 Would I would not say Choate was a good choice.
 
 [01:19:35] Caller 15:  
-Well, on the all news station here in L. A. the the big one, not the network.
+Well, on the all news station here in L.A. the the big one, not the network.
 
 [01:19:42] Art Bell:  
 Ten seventy.

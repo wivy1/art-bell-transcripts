@@ -2556,7 +2556,7 @@ Okay, because it could have been your astral arms and your physical arms. They f
 Yeah, this is one of the things that kind of led me to believe that it could very well have been an out of body experience. Because when I started exploring, when I started to try to figure out slowly what was going on with my body, I was moving my fingers, and this was very slowly, very gradual. But when I moved my fingers, and finally I had controlled my arms, they were flat down next to me on the bed, not above me.
 
 [02:38:55] Albert Taylor:  
-Makes perfectly good sense. Classic O B E.
+Makes perfectly good sense. Classic OBE.
 
 [02:38:57] Art Bell:  
 Oh boy, that's really something.
@@ -2571,7 +2571,7 @@ Whoa.
 I even mentioned the little finger trick in my book on how to reconnect, and that's all part of it. It's interesting that you discovered that on your own.
 
 [02:39:07] Art Bell:  
-Okay. Final answer O B E.
+Okay. Final answer OBE.
 
 [02:39:09] Caller 7:  
 Thank you. Thank you very much.

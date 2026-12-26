@@ -703,7 +703,7 @@ Well.
 I think that's kind of fun.
 
 [01:12:48] Art Bell:  
-I'm an adventurous person, but I've not yet tried it. O B E. Well,
+I'm an adventurous person, but I've not yet tried it. OBE. Well,
 
 [01:12:53] Albert Taylor:  
 I would rather do this than take on real terrorists or take a risk. I feel a lot safer doing this than going to Jerusalem.

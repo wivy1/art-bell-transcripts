@@ -449,7 +449,7 @@ Right.
 How much influence do you think popular media has on the answers that you are getting in these surveys?
 
 [00:33:56] Colm Kelleher:  
-Well, we think it's a strong influence. Your previous question about a second survey may actually bear that out, but you remember the Steven Spielberg movies in the '70s, Close Encounters and E. T.
+Well, we think it's a strong influence. Your previous question about a second survey may actually bear that out, but you remember the Steven Spielberg movies in the '70s, Close Encounters and E.T.
 
 [00:34:14] Art Bell:  
 Yes.

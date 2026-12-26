@@ -1300,7 +1300,7 @@ Okay, that's what happens. Here it is one more time. Listen very carefully. It's
 That's pretty grim.
 
 [01:35:38] Art Bell:  
-Here it is again. Ah, you know, if I was in an 18-wheeler in the middle of the night driving across the country and I heard that, I would be a mess, an absolute mess. Gentlemen, hold on. EVP, the G I S are here tonight.
+Here it is again. Ah, you know, if I was in an 18-wheeler in the middle of the night driving across the country and I heard that, I would be a mess, an absolute mess. Gentlemen, hold on. EVP, the GIS are here tonight.
 
 [01:37:33] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.

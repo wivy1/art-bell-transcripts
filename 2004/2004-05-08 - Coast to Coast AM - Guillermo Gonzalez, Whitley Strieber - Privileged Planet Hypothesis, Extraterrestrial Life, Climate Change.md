@@ -1668,7 +1668,7 @@ No, no, no, no. But see, I'm really open-minded. I love having these discussions
 Well, perhaps as a man who believes in God, you'd like to answer?
 
 [02:19:40] Guillermo Gonzalez:  
-Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or, sorry, of the mind. Say, work by philosopher J. P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics, on the Copenhagen interpretation.
+Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or, sorry, of the mind. Say, work by philosopher J.P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics, on the Copenhagen interpretation.
 
 [02:20:17] Art Bell:  
 They talk a lot about non-locality.

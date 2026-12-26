@@ -56,7 +56,7 @@ Yeah, that's right, it is.
 But I think the person that sent me the email was a little confused on the name of the newspaper. And then I got another email that it was seen in the Seattle Weekly. Matter of fact, two therapists that work with abductees saw it.
 
 [00:12:34] Art Bell:  
-Well, before we go any farther, we ought to tell the audience what it said. It said basically the ad said, among I guess other things, if aliens, now why would R.J. Reynolds be concerned with aliens at all? But it said, if aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth? Now, it's strange, isn't it? Yeah, let's sit and think about why R. J. Reynolds would say something like that, deriding those who claim abduction and even talking about aliens and sort of speculating about if they're smart enough to get here, then why do they keep abducting dumb people? That's-it's not just strange; it's downright weird.
+Well, before we go any farther, we ought to tell the audience what it said. It said basically the ad said, among I guess other things, if aliens, now why would R.J. Reynolds be concerned with aliens at all? But it said, if aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth? Now, it's strange, isn't it? Yeah, let's sit and think about why R.J. Reynolds would say something like that, deriding those who claim abduction and even talking about aliens and sort of speculating about if they're smart enough to get here, then why do they keep abducting dumb people? That's-it's not just strange; it's downright weird.
 
 [00:13:23] Peter Gersten:  
 Well, that's only part of the newspaper. The other part is a one-page photo of something that I guess is supposed to be a UFO, and it's interesting. This object, whatever it is, I don't know if it's real, if it's fake, or it's some kind of UFO. I called RJ Reynolds, and I spoke to the customer service department.
@@ -275,7 +275,7 @@ That's right.
 Nineteen point five each one of them. Right. I don't know. So what else are we to say about this? Actually.
 
 [00:27:17] Peter Gersten:  
-Well, I guess nothing until I finally make contact with R. J. Reynolds, or they make contact with me.
+Well, I guess nothing until I finally make contact with R.J. Reynolds, or they make contact with me.
 
 [00:27:24] Art Bell:  
 More likely they'll get to me first. Well, if they have any cojones at all, they'll call me.
@@ -284,10 +284,10 @@ More likely they'll get to me first. Well, if they have any cojones at all, they
 Well, let's hope so. They. You going to give them a?
 
 [00:27:31] Art Bell:  
-I'll give you a fax number. Fax number for you, R. J. Reynolds. My fax number is area code 775-727-8499. All you have to do is fax me and say yes. A representative would just love to come on, Art, and explain this ad. Or maybe, Peter, the whole concept was put out something so inexplicable, so puzzling, that it will cause a gigantic controversy on places like the Art Bell show. And you know, our name gets out. That's advertising in itself, in a way. I mean, you've got to think like Madison Avenue thinks.
+I'll give you a fax number. Fax number for you, R.J. Reynolds. My fax number is area code 775-727-8499. All you have to do is fax me and say yes. A representative would just love to come on, Art, and explain this ad. Or maybe, Peter, the whole concept was put out something so inexplicable, so puzzling, that it will cause a gigantic controversy on places like the Art Bell show. And you know, our name gets out. That's advertising in itself, in a way. I mean, you've got to think like Madison Avenue thinks.
 
 [00:28:19] Peter Gersten:  
-Anything is possible. So you're saying that R. J. Reynolds owes me some money for continuing this controversy?
+Anything is possible. So you're saying that R.J. Reynolds owes me some money for continuing this controversy?
 
 [00:28:26] Art Bell:  
 They may, they may, and they may owe me some too.
@@ -404,7 +404,7 @@ Or he'd have a good time with you. Either way, one way or the other, it'd be a g
 Right, I'm from New York.
 
 [00:32:55] Art Bell:  
-Yeah, and there's a lot to chew on here. I mean, the lawsuit itself is one big story, and you could even cover the R. J. Reynolds thing with him as well. And it seemed, look, if the media would like to contact you for an interview, you're a very dynamic interview. How would they get hold of you?
+Yeah, and there's a lot to chew on here. I mean, the lawsuit itself is one big story, and you could even cover the R.J. Reynolds thing with him as well. And it seemed, look, if the media would like to contact you for an interview, you're a very dynamic interview. How would they get hold of you?
 
 [00:33:12] Peter Gersten:  
 Well, they can do it through email, `ufolawyer@caus.org`, C-A-U-S dot O-R-G. `Ufolawyer@caus.org`. That's all strung together, right? Ufolawyer at, yeah, CAUS, C-A-U-S dot O-R-G. Dot org. They can go to the website `www.caus.org`.
@@ -482,13 +482,13 @@ That's your home phone number?
 Well, it's the CAUS office. Let's put it that way. The phone's in the office.
 
 [00:34:58] Art Bell:  
-Okay, R. J. Reynolds. Call 480-609-9120. Peter, thank you for being on the air with me tonight.
+Okay, R.J. Reynolds. Call 480-609-9120. Peter, thank you for being on the air with me tonight.
 
 [00:35:12] Peter Gersten:  
 Anytime, Arthur.
 
 [00:35:13] Art Bell:  
-It has been a pleasure. And when we get R. J. Reynolds, I beg him to come on the show and explain this ad. I will immediately call you and we will interview them together.
+It has been a pleasure. And when we get R.J. Reynolds, I beg him to come on the show and explain this ad. I will immediately call you and we will interview them together.
 
 [00:35:24] Peter Gersten:  
 Great. And you put in a good word with Phil for me, won't you?
@@ -2642,7 +2642,7 @@ Why do you think they would do that?
 Well, basically, it's funny. I mean, you got to just like lighten up about. I mean, I believe in UFOs. I've seen a couple weird things in my life, but I mean that's it's just humor. They're just selling humor. People think that's funny, and they notice the name on the ad, and they want to buy the product. It could be nothing more than that. But I think that's all it is.
 
 [02:25:19] Art Bell:  
-I would really like to have a representative of the company on R. J. Reynolds to explain their strategy.
+I would really like to have a representative of the company on R.J. Reynolds to explain their strategy.
 
 [02:25:27] Caller 14 (Jeff):  
 Yeah.

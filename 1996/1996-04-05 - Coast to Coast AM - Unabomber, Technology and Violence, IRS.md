@@ -304,7 +304,7 @@ By the way, you are correct. They are ugly.
 Yes.
 
 [00:33:06] Caller 5 (Gina):  
-My mom had one. She wanted to specifically show it to me. That thing just doesn't look right. I don't know if you heard it was on the local all news station out here in L. A. That somebody on the East Coast, a teenager no less, with a laser printer and a computer's already beaten it.
+My mom had one. She wanted to specifically show it to me. That thing just doesn't look right. I don't know if you heard it was on the local all news station out here in L.A. That somebody on the East Coast, a teenager no less, with a laser printer and a computer's already beaten it.
 
 [00:33:23] Art Bell:  
 Yes, I heard that story. I guess the kid, printed the new bills, and his dad got arrested for trying to spend one or something.

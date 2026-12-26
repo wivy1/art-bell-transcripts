@@ -1595,13 +1595,13 @@ Well, Stan and I have some disagreements also. I think SETI, like all science, d
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. Other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway.
 
 [01:47:05] H. Paul Shuch:  
-That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are in the SETI field as well. So we have to be very careful when we analyze data.
+That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the UFO field charlatans, and of course there are in the SETI field as well. So we have to be very careful when we analyze data.
 
 [01:47:24] Stanton Friedman:  
 Hey, what did you just say? You mean there are charlatans?
 
 [01:47:27] H. Paul Shuch:  
-There, you said yourself that there are charlatans in the U F O field.
+There, you said yourself that there are charlatans in the UFO field.
 
 [01:47:30] Stanton Friedman:  
 Oh, yes,
@@ -2000,7 +2000,7 @@ Hello. Do you hear me?
 We hear you.
 
 [02:12:29] Caller 10 (Bob):  
-Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L. A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event. Oh no!
+Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L.A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event. Oh no!
 
 [02:13:15] Art Bell:  
 Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well. That's true. So yeah, guys.

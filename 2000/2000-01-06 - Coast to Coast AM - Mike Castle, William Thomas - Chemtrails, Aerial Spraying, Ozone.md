@@ -1041,7 +1041,7 @@ Is this R.L.?
 It is.
 
 [01:48:56] Art Bell:  
-Hey, R. L., how's it going tonight?
+Hey, R.L., how's it going tonight?
 
 [01:48:58] Caller 6 (R.L.):  
 I'm fine.

@@ -2142,7 +2142,7 @@ Sure. Sure. Do you have a pencil?
 Yes, sir.
 
 [01:54:15] Art Bell:  
-Art Bell, P. O. Box four seven five five, in Pahrump. Not to laugh, please. It's no funnier than Juno. P. A. H. R. U. M. P. Pahrump, Nevada. A zip code eight nine zero four one dash four seven five five. And we are as dry as Juno is wet.
+Art Bell, P.O. Box four seven five five, in Pahrump. Not to laugh, please. It's no funnier than Juno. P. A. H. R. U. M. P. Pahrump, Nevada. A zip code eight nine zero four one dash four seven five five. And we are as dry as Juno is wet.
 
 [01:54:44] Caller 32 (John):  
 Yeah, we're real. It's been raining lots here lately.

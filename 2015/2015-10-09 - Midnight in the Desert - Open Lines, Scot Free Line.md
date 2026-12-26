@@ -92,7 +92,7 @@ Yeah,
 And it was blue and like smoky blue, like you could see like a haze, almost like a tie dye effect. But it was like lightning, just zap, but no sound.
 
 [00:23:30] Art Bell:  
-Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H. W. Bush and what he might have said if this is a true story. He said stuff before, and now he said that we couldn't take the truth. What are you thinking?
+Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H.W. Bush and what he might have said if this is a true story. He said stuff before, and now he said that we couldn't take the truth. What are you thinking?
 
 [00:23:55] Caller 1 (Mike):  
 Well, I think he said that. I believe that. I mean, they probably think that most people would be terrified if they told them all the truth.
@@ -1136,7 +1136,7 @@ Yeah, it's always hard remembering when you die. There is that.
 Anyway.
 
 [01:09:36] Art Bell:  
-Yeah. What do you think about this H. W. Bush story? True.
+Yeah. What do you think about this H.W. Bush story? True.
 
 [01:09:41] Caller 16:  
 Well.
@@ -1166,7 +1166,7 @@ It's not ambiguous at all. The American people couldn't take it. What's ambiguou
 Isn't that just a line from some movie or anyway?
 
 [01:10:02] Art Bell:  
-No. Oh no, sir. No, no, no, no. That's from the Brookings report. A great study was done on this at the Brookings Institution, and the Brookings Institution found that the American people could not take it. That institutions would collapse. That terrible things would happen. Now, I'm not saying George Bush said this, but you know what I am saying is that number one, if he said it seems like it could be real because of Brookings. Number two, he's made other comments, and number three, he was in the he was head of the CIA, and number four, he was president. That is four, right? He was president, so he would know if anybody would know. H. W. would know. Now, maybe he didn't say it. Maybe this is an internet rumor, but I have my suspicions. It may be true, and if it is, then it may eventually hit the mainstream media. And again, I call to your attention Roswell. No, well, yes, Roswell, and then Phoenix, where the lights appeared, the craft appeared. We screamed and yelled about it on the air here. And then two months later, when they darn well got ready to talk about it, they talked about it, and it was like somebody threw a switch, and it was on every major network, every major wire service carried it. Two months later. On my Scot-Free line, you're on the air. Hello.
+No. Oh no, sir. No, no, no, no. That's from the Brookings report. A great study was done on this at the Brookings Institution, and the Brookings Institution found that the American people could not take it. That institutions would collapse. That terrible things would happen. Now, I'm not saying George Bush said this, but you know what I am saying is that number one, if he said it seems like it could be real because of Brookings. Number two, he's made other comments, and number three, he was in the he was head of the CIA, and number four, he was president. That is four, right? He was president, so he would know if anybody would know. H.W. would know. Now, maybe he didn't say it. Maybe this is an internet rumor, but I have my suspicions. It may be true, and if it is, then it may eventually hit the mainstream media. And again, I call to your attention Roswell. No, well, yes, Roswell, and then Phoenix, where the lights appeared, the craft appeared. We screamed and yelled about it on the air here. And then two months later, when they darn well got ready to talk about it, they talked about it, and it was like somebody threw a switch, and it was on every major network, every major wire service carried it. Two months later. On my Scot-Free line, you're on the air. Hello.
 
 [01:11:45] Caller 17:  
 Hello.
@@ -1706,7 +1706,7 @@ Be respectful, sir, when you eat beef jerky. That's all I can say.
 And we got back out in one piece. So I mean, that was very scot-free. I'm sure I would still be inhabiting a cell somewhere in Leavenworth because we actually found what we thought was a nuclear facility in there. But aside from it, you know, we got out. We all grew up. Past my sixth decade, an amateur operator like you, and you see me occasionally sign off of my calls.
 
 [01:34:37] Art Bell:  
-Right, we don't put those on the air. But all right, thank you very much. I appreciate it, and you take care. Seven threes, as they say. I think everybody has had one of those moments when you get away with something that you probably have no right getting away with. He mixed up his own body heat with cows. Ah, life is like that. Sometimes you get away with things, and sometimes you simply don't get away with them. And then you spend well time with other people who are also incarcerated for reasons of not getting away with whatever they were doing. Anybody wanting to comment on this George H. W. Bush story, are certainly welcome to. I think it is the question of the weekend. Is it a true story? Is it a false story? Is it something that is, well, kind of true, but not being reported by mainstream media? I don't know.
+Right, we don't put those on the air. But all right, thank you very much. I appreciate it, and you take care. Seven threes, as they say. I think everybody has had one of those moments when you get away with something that you probably have no right getting away with. He mixed up his own body heat with cows. Ah, life is like that. Sometimes you get away with things, and sometimes you simply don't get away with them. And then you spend well time with other people who are also incarcerated for reasons of not getting away with whatever they were doing. Anybody wanting to comment on this George H.W. Bush story, are certainly welcome to. I think it is the question of the weekend. Is it a true story? Is it a false story? Is it something that is, well, kind of true, but not being reported by mainstream media? I don't know.
 
 [01:36:05] Ross Mitchell (recording):  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.

@@ -1105,7 +1105,7 @@ Well, I guess, but I.
 It's a little subterranean room below the Denver airport.
 
 [01:05:35] Caller 20:  
-Yeah. Well, listen. There's been plenty of other. I mean, Close Encounters was well received, and you know, E. T. and other movies. So it's not like you know. I don't know.
+Yeah. Well, listen. There's been plenty of other. I mean, Close Encounters was well received, and you know, E.T. and other movies. So it's not like you know. I don't know.
 
 [01:05:44] Art Bell:  
 Yeah, but see, they took a different tact.
@@ -1114,7 +1114,7 @@ Yeah, but see, they took a different tact.
 Right.
 
 [01:05:47] Art Bell:  
-Close Encounters of the Third Kind. We had a warm, fuzzy little E. T. who was a friend to kids and lived in a closet for a while. The contact is a serious presentation of. Sure. So there's a big difference, and this, of course, they scoff at.
+Close Encounters of the Third Kind. We had a warm, fuzzy little E.T. who was a friend to kids and lived in a closet for a while. The contact is a serious presentation of. Sure. So there's a big difference, and this, of course, they scoff at.
 
 [01:06:03] Caller 20:  
 Yeah. Well, I didn't think it was propaganda.

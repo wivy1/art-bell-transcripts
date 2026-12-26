@@ -1762,7 +1762,7 @@ All right, and again, folks, if you can spare a few bucks, would they make a che
 If they would, please target donation 5 or 10 bucks is what we prefer, and it's a big help to us.
 
 [01:57:34] Art Bell:  
-All right, National UFO Reporting Center, P. O. Box 45623. That's P. O. Box 45623, University Station, in Seattle, Washington, zip code 98145. Peter, thank you as always. Thank you so much.
+All right, National UFO Reporting Center, P.O. Box 45623. That's P.O. Box 45623, University Station, in Seattle, Washington, zip code 98145. Peter, thank you as always. Thank you so much.
 
 [01:57:51] Peter Davenport:  
 Thank you, Art. It's always a privilege to be here.

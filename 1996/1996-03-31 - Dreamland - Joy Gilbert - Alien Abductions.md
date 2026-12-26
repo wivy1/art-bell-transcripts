@@ -1370,7 +1370,7 @@ Is area code 541-935-5256.
 And your address is is
 
 [01:14:42] Joy Gilbert:  
-Joy Gilbert, P. O. Box four zero seven eight eight, Eugene, Oregon nine seven four zero four.
+Joy Gilbert, P.O. Box four zero seven eight eight, Eugene, Oregon nine seven four zero four.
 
 One
 
@@ -1378,7 +1378,7 @@ One
 More time.
 
 [01:14:53] Joy Gilbert:  
-J. That's Joy Gilbert, P. O. Box four zero seven zero seven eight eight Eugene Oregon nine seven four zero four.
+J. That's Joy Gilbert, P.O. Box four zero seven zero seven eight eight Eugene Oregon nine seven four zero four.
 
 [01:15:05] Art Bell:  
 Well, I can see how you would be a big attraction in a lot of these seminars and so forth, because you're so up about the whole thing. You're very different than a lot of people that I've had on about it. When you go to these things and you encounter others who tell and believe many negative things about them, whoever we think they are, how do you deal with that?

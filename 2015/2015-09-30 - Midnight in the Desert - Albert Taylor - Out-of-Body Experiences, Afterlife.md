@@ -1066,7 +1066,7 @@ Right, I've heard of it.
 Who bulbs do blow out. I it happens. It happens quite a bit, and it's happened years and years ago, and it's happening now. So if we're just machines, organic machines, that doesn't make any sense that we should be able to affect these items.
 
 [01:41:40] Art Bell:  
-Well, I was going to say if you are that kind of a person, they should keep you the heck away from the shuttle with the million moving parts. All right, let's try the first time caller line up in Victoria, B. C. I think. Hello.
+Well, I was going to say if you are that kind of a person, they should keep you the heck away from the shuttle with the million moving parts. All right, let's try the first time caller line up in Victoria, B.C. I think. Hello.
 
 [01:41:58] Caller 3:  
 Hello. Yeah, I love the show. I'm really interested in the subject.

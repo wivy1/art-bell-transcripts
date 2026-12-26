@@ -3282,7 +3282,7 @@ Well, that that would be fine, but but it has a lot of long-term benefits. I mea
 Percent. No, it doesn't.
 
 [02:37:43] Caller 33:  
-Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's been published, in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
+Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U.S. You know what's been published, in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:38:18] Unknown Speaker 4:  
 No,
