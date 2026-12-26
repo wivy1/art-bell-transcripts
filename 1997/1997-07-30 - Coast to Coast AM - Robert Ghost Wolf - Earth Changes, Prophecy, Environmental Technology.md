@@ -334,7 +334,7 @@ It's hilarious. It's unbelievable, and the contamination that's going on. And I 
 Well, it's like we're we are a life form. You and I and we're a life form, and when the environment becomes such that that life form can no longer exist, then what's going to happen is that that life form is going to take a hollow leap. It's going to take a jump. It's going to mutate. And that's what's happening. And what we're going through is the experiencing of it happening on so many different levels at once.
 
 [00:46:08] Art Bell:  
-All right. I want my audience to hear something. This is too synchronistic not to do. You heard it months ago. It's my favorite group in all the world, Robert. So rest for a moment. This, ladies and gentlemen, after our discussion, I think you ought to hear. This is Cusco. No, it isn't. That's not Cusco. That isn't what I want. That's a very nice song, but that isn't what I want. This is Cusco, and this is something called Ghost Dance. And I'm going to do something I don't normally do, and I'm going to let it go. Listen very carefully. Michael Holm and Cusco. It's called Ghost-
+All right. I want my audience to hear something. This is too synchronistic not to do. You heard it months ago. It's my favorite group in all the world, Robert. So rest for a moment. This, ladies and gentlemen, after our discussion, I think you ought to hear. This is Cusco. No, it isn't. That's not Cusco. That isn't what I want. That's a very nice song, but that isn't what I want. This is Cusco, and this is something called Ghost Dance. And I'm going to do something I don't normally do, and I'm going to let it go. Listen very carefully. Michael Holm and Cusco. It's called Ghost Dance.
 
 [00:51:24] Unknown Speaker 1:  
 This is CBC.
@@ -681,7 +681,7 @@ The militant Muslim Hamas group is claiming responsibility and has given Israel 
 A landslide at a popular Australian ski resort demolished two lodges, but rescue workers are unable to search for survivors because the area is so unstable. Senior Constable John Perry says police and fire rescue squads are standing by to go in as soon as experts figure out how to keep the mountain slide from continuing to slide.
 
 [01:56:35] Unknown Speaker 5:  
-It caused two stop ski lodges, one called Carinya and one called Bimbadeen, ski lodges to collapse on each other, and as a result, there are a number of people trapped. We think about 20 people.
+It caused two staff ski lodges, one called Carinya and one called Bimbadeen, ski lodges to collapse on each other, and as a result, there are a number of people trapped. We think about 20 people.
 
 [01:56:49] Heather Fraley:  
 Eyewitnesses said they initially heard voices from beneath the rubble, but police said no contact had been made. Saudi bombing suspect Hani Al Sayyur has pulled out of a plea deal with U.S. prosecutors, under which he would have helped the investigation into last year's bombing at a U.S. military base in Saudi Arabia, the suspect instead pleaded innocent to charges of plotting an earlier attack, which was never carried out. This is USA News.
