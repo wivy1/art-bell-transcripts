@@ -400,26 +400,86 @@ All right, you headed the data and photo control department for a period of time
 [00:48:34] Ken Johnston:  
 Well, I it's interesting. Back in those days, when NASA would complete a mission, they would have a lot of extra copies of pictures made and make them available to the rank and file people working out at the Johnson Space Center.
 
+[00:48:46] Art Bell:  
+Uh-huh.
+
 [00:48:47] Ken Johnston:  
-Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just get rid of them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
+In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just get rid of them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
 
 [00:49:07] Art Bell:  
 Why would they? Excuse me, Ken. Why would they tell you to destroy them?
 
 [00:49:11] Ken Johnston:  
-Well, it didn't seem totally well. It did seem kind of strange to me at the time. I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been out to show the 60 millimeters frequent camera film of the Apollo 14 mission,
+Well, it didn't seem totally- well, it did seem kind of strange to me at the time, or I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been asked to show the 60-millimeter sequence camera film of the Apollo 14 mission.
 
 [00:49:31] Art Bell:  
-Right?
+Right.
 
 [00:49:32] Ken Johnston:  
-And it was during that showing for Dr. Thornton Page, who was the chief scientist, chief astronomer for the space program there. And it was during that showing that on the backside of the moon, as the command module was coming around, filming that there was a particular crater that had a cluster of about five or six really bright lights on in the shadow portion of it, and looked like a column of steam plume or something like that coming up. And Dr. Page had me stop the camera, and I was using what they call a film camera, analysis sequence camera, like a stop and go frame by frame and zoom in and out. Sure. Sure. He turned to his other about nine other astronomers, scientists, and kind of said, "But isn't that interesting?" They all kind of chuckled and laughed, kind of like an inside joke, and I was told to complete the showing and then check the film back into the NASA photo laboratory, which I did. The next day, I had to check the same film out and show it to the rest of the rank and file at the main assembly building we had at JSC. And I was excited, telling the guys, "You can't believe what's on the backside of the moon. It was it was coming up at that phase of it, and then we came up in a crater and clicked right on by. I checked the film, and there were no cuts or splices. It was exactly what it. You're telling me that same shot wasn't there? That's exactly right. Oh my God! It vanished. It vanished. The only way they could have done it is that they would have had to cut out that section and then duplicated the film so that it looked absolutely pristine. Overnight. Overnight. 24 hours.
+And it was during that showing for Dr. Thornton Page, who was the chief scientist, chief astronomer for the space program there. And it was during that showing that on the backside of the moon, as the command module was coming around, filming that there was a particular crater that had a cluster of about five or six really bright lights down in the shadow portion of it, and looked like a column or a steam plume or something like that coming up.
+
+[00:49:55] Art Bell:  
+Mm-hmm.
+
+[00:49:56] Ken Johnston:  
+And Dr. Page had had me stop the camera, and I was using what they call a gun camera analysis sequence camera,
+
+[00:50:03] Art Bell:  
+Mm.
+
+[00:50:03] Ken Johnston:  
+Where I could stop and go frame by frame and
+
+[00:50:05] Art Bell:  
+Sure.
+
+[00:50:05] Ken Johnston:  
+Zoom in and out.
+
+[00:50:06] Art Bell:  
+Sure.
+
+[00:50:07] Ken Johnston:  
+He turned to his other about nine other astronomers and scientists, and kind of said, "Well, isn't that interesting?" They all kind of chuckled and laughed, kind of like an inside joke, and I was told to complete the showing and then check the film back into the NASA photo laboratory, which I did. The next day, I had to check the same film out and show it to the rest of the rank and file at the main assembly building we had at JSC. And I was excited, telling the guys, "You can't believe what's on the backside of the moon." It was- it was coming up at that phase of it, and then we came up in the crater and clicked right on by. I checked the film, and the film, there were no cuts or splices. It was exactly what it- in other words-
+
+[00:50:44] Art Bell:  
+You're telling me that same shot wasn't there?
+
+[00:50:46] Ken Johnston:  
+That's exactly right.
+
+[00:50:48] Art Bell:  
+Oh my God!
+
+[00:50:49] Ken Johnston:  
+And, uh-
+
+[00:50:49] Richard C. Hoagland:  
+It vanished.
+
+[00:50:50] Art Bell:  
+It vanished.
+
+[00:50:51] Ken Johnston:  
+The only way they could have done it, Art, is that they would have had to cut out that section and then duplicated the film so that it looked absolutely pristine.
+
+[00:50:59] Richard C. Hoagland:  
+Overnight.
+
+[00:50:59] Ken Johnston:  
+Overnight. 24 hours.
 
 [00:51:01] Art Bell:  
 Oh, it was on the phone. That's incredible. See that that just underscores everything that Richard says. And I, you know, I want to believe that NASA is honest. But after you hear this sort of thing, it's really hard. It's hard to believe. But and then when did this order to destroy? I mean I can't believe what the justification could be for destroying archives of film.
 
 [00:51:26] Richard C. Hoagland:  
-Let me interrupt for a second. Yeah. Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
+Let me interrupt for a second.
+
+[00:51:28] Art Bell:  
+Yeah.
+
+[00:51:28] Richard C. Hoagland:  
+Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
 
 [00:52:11] Art Bell:  
 Yeah, we're going to have to throw this away if you don't take it.

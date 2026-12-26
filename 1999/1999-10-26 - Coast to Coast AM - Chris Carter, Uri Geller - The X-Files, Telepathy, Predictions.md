@@ -1963,7 +1963,13 @@ And, Art, since we're coming to the top of the hour,
 Yes.
 
 [02:27:57] Uri Geller:  
-My last words are these. First of all, I thank you for being so nice to me. I you're wonderful, and I thank you. You're very welcome. Secondly, I love all your listeners, and thank you all of you all across the United States and Hawaii, and I guess overseas too. And my last words are: all of you out there, always remember, try to be positive, always be optimistic, believe in yourself, smile a lot, and very good things will come your way sooner or later.
+My last words are these. First of all, I thank you for being so nice to me. I- you're wonderful, and I thank you for that.
+
+[02:28:06] Art Bell:  
+You're very welcome.
+
+[02:28:08] Uri Geller:  
+Secondly, I love all your listeners, and thank you all of you all across the United States and Hawaii, and I guess overseas too. And my last words are: all of you out there, always remember, try to be positive, always be optimistic, believe in yourself, smile a lot, and very good things will come your way sooner or later.
 
 [02:28:35] Art Bell:  
 So you create your own reality.

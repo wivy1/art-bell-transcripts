@@ -2054,13 +2054,31 @@ All right, doctor, let's continue on the phones here and see what we get. Wildca
 Hello, thank you. I'll be brief. We're running out of time. Great show, Art. I have been studied from a very early age because I happen to have been gifted with all of the clairvoyant, telepathic, psychokinesis, you name it, gifts. But I've also had an extremely traumatic life, and in fact, without my name in the records, I've been documented. I was severely sexually abused and tortured for double-digit years, which I have survived, and I will tell you just a few things. It can be physically proven. These the there are things that happen. I mean, the trance state you mentioned, whereby they put me on a treadmill, and immediately I left my body. I mean, I find it hard to stay in my body, but I left my body. My heart rate stopped. Everything stopped. It was like I was dead, but I wasn't dead. And, Art, I remember calling you oh ages ago and talking about how I would put my hands under the taps that were supposed to feel that there was a human hand underneath it, and then they would turn on, but they wouldn't turn on. I could stand in front of electric doors; they wouldn't turn on if I wasn't in my body. And I just also wanted to say that there's some fantastic work coming out of Britain. I don't know if you know about the late Sir Oliver Lodge and the work that's carrying on there, using basically the concept that radio waves and television, well, the radio waves and the speed of light are similar, and that using a medium, the two, the sort of technological world can meet the spiritual world. And I have.
 
 [02:37:17] Art Bell:  
-Well, that's a good takeoff point right there, Doctor. That the technological world can meet the spiritual world. Now, it seems to me that with what you're doing with ADCs, you have the opportunity to create that meeting. Mm-hmm. Mm-hmm. In other words, get in a lab, begin to find out what is actually occurring in the brain at the moment that people begin to experience these things, and I don't know, take some measurements, find out if there's any electromagnetic field increase around people, whether there's exactly exactly right. These are the things that you've got to do
+Well, that's a good takeoff point right there, Doctor. That the technological world can meet the spiritual world. Now, it seems to me that with what you're doing with ADCs, you have the opportunity to create that meeting.
+
+[02:37:38] Allan L. Botkin:  
+Mm-hmm.
+
+[02:37:39] Art Bell:  
+Mm-hmm. In other words, get in a lab, begin to find out what is actually occurring in the brain at the moment that people begin to experience these things, and I don't know, take some measurements, find out if there's any electromagnetic field increase around people, whether there's-
+
+[02:37:57] Allan L. Botkin:  
+Exactly. Exactly.
+
+[02:37:58] Art Bell:  
+Right? These are the things that you've got to do
 
 [02:38:01] Allan L. Botkin:  
 Exactly, and that's all part of the basic research around this kind of stuff, and we need to get on that and you know get to the bottom of it
 
 [02:38:12] Art Bell:  
-Because when we get to that magic point where these two meet, then we get the resources of science really bearing down on, on trying to. Once they figure they can nail one thing down, then they'll plunge in and we'll get research into all kinds of things that have been sort of blown off by science. Yeah. Okay. East of the Rockies, you're on the air with Dr. Botkin. Hello.
+Because when we get to that magic point where these two meet, then we get the resources of science really bearing down on, on trying to. Once they figure they can nail one thing down, then they'll plunge in and we'll get research into all kinds of things that have been sort of blown off by science.
+
+[02:38:32] Allan L. Botkin:  
+Yeah.
+
+[02:38:34] Art Bell:  
+Okay. East of the Rockies, you're on the air with Dr. Botkin. Hello.
 
 [02:38:37] Caller 14 (Michael):  
 Yes, Dr. Botkin. This is Michael in Norfolk, Virginia.

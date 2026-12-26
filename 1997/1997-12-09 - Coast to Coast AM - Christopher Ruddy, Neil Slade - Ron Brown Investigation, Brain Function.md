@@ -2339,10 +2339,10 @@ Yeah,
 You know, and I'm tuned into it, and I have to realize when I'm tuned out of it, because I can, you know, you can use it; it can be used against you.
 
 [02:53:23] Art Bell:  
-Well, that's the hard part. I appreciate the call, sir. Thank you. That verifies, in a way, what Neil Slade was saying. The hard part is not doing it when it's not there, and that's where almost everybody fails, and that's how they build these great big casinos, right? First-time caller line, you're on the air.
+Well, that's the hard part. I appreciate the call, sir. Thank you. That verifies, in a way, what Neil Slade was saying. The hard part is not doing it when it's not there, and that's where almost everybody fails, and that's how they build these great big casinos, right? First-time caller line, you're on the air. Hello.
 
 [02:53:47] Caller 14:  
-Hello. Hello.
+Hello.
 
 [02:53:48] Art Bell:  
 Hi.
@@ -2351,7 +2351,13 @@ Hi.
 Hi. That's the first time I called, so.
 
 [02:53:52] Art Bell:  
-Right. Well, alright then. Then let us go through the basics. Yes, we're on the air. Turn your radio off, please.
+Right. Well, alright then. Then let us go through the basics. Yes, we're on the air.
+
+[02:53:55] Caller 14:  
+Okay.
+
+[02:53:56] Art Bell:  
+Turn your radio off, please.
 
 [02:53:57] Caller 14:  
 Okay.
